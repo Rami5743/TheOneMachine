@@ -3394,8 +3394,324 @@ const SCENES = {
         "read": "מצוין! הכל עובד. מחר בבוקר נציג הכל לרוברט. תבוא בשמונה לוודא שהכול מוכן. אני אגיע עם רוברט בסביבות שמונה וחצי."
       },
       {
-        "comment": "Night over Los Alamos again, and the story stops here for now: the slide carries the \"המשך יבוא...\" itself, so the released build does not strand the player at the end of 5.2.",
+        "comment": "Night over Los Alamos again, before the morning of the demonstration.",
         "image": "assets/panels/281_5.2_night.svg",
+        "year": "1944",
+        "read": ""
+      },
+      {
+        "comment": "08:05, the morning of the demonstration: the finished room without von Neumann. A yes/no box asks whether the machine is ready; כן walks on to Oppenheimer's visit, לא shrinks the box to a button at the bottom and lets the learner click around the room (everything but the note — the tasks are done). See panel.prompt in renderStory.",
+        "image": "assets/panels/282_5.2_morning-check.svg",
+        "year": "08:05",
+        "read": "",
+        "prompt": {
+          "text": "מוכן להציג להנהלה?",
+          "yes": "כן",
+          "no": "לא"
+        },
+        "hotspots": [
+          {
+            "action": "panel-object",
+            "objectId": "workArea",
+            "ariaLabel": "אזור העבודה",
+            "left": 0.0,
+            "top": 48.08,
+            "width": 100.0,
+            "height": 53.02
+          },
+          {
+            "action": "panel-object",
+            "objectId": "cpuRack",
+            "ariaLabel": "ארון ה-CPU",
+            "left": 34.88,
+            "top": 18.88,
+            "width": 20.03,
+            "height": 38.67
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramRack",
+            "ariaLabel": "ארונות ה-RAM",
+            "left": 59.53,
+            "top": 15.84,
+            "width": 40.47,
+            "height": 47.42
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramIn0",
+            "ariaLabel": "פורט כניסה IN0",
+            "left": 68.78,
+            "top": 81.59,
+            "width": 3.04,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramIn1",
+            "ariaLabel": "פורט כניסה IN1",
+            "left": 72.16,
+            "top": 80.67,
+            "width": 3.04,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramIn2",
+            "ariaLabel": "פורט כניסה IN2",
+            "left": 76.24,
+            "top": 80.85,
+            "width": 3.04,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramIn3",
+            "ariaLabel": "פורט כניסה IN3",
+            "left": 79.9,
+            "top": 81.04,
+            "width": 3.04,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramOut0",
+            "ariaLabel": "פורט יציאה OUT0",
+            "left": 82.73,
+            "top": 81.13,
+            "width": 3.11,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramOut1",
+            "ariaLabel": "פורט יציאה OUT1",
+            "left": 86.81,
+            "top": 81.4,
+            "width": 3.18,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramOut2",
+            "ariaLabel": "פורט יציאה OUT2",
+            "left": 91.5,
+            "top": 81.86,
+            "width": 3.18,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "ramOut3",
+            "ariaLabel": "פורט יציאה OUT3",
+            "left": 96.34,
+            "top": 82.05,
+            "width": 3.18,
+            "height": 4.24
+          },
+          {
+            "action": "panel-object",
+            "objectId": "resetSwitch",
+            "ariaLabel": "המפסק של הריסט",
+            "left": 54.01,
+            "top": 77.62,
+            "width": 3.18,
+            "height": 5.34
+          },
+          {
+            "action": "panel-object",
+            "objectId": "nuclearWaste",
+            "ariaLabel": "פסולת גרעינית",
+            "left": 4.04,
+            "top": 38.49,
+            "width": 11.46,
+            "height": 11.05
+          },
+          {
+            "action": "panel-object",
+            "objectId": "popy",
+            "ariaLabel": "פופי",
+            "left": 2.76,
+            "top": 56.35,
+            "width": 27.28,
+            "height": 31.26
+          },
+          {
+            "action": "panel-object",
+            "objectId": "tapeReader",
+            "ariaLabel": "קורא סרטים מנוקבים",
+            "left": 55.25,
+            "top": 54.14,
+            "width": 10.5,
+            "height": 17.13
+          }
+        ]
+      },
+      {
+        "comment": "Oppenheimer's visit (art: drafts/ending-scene/280_5.2_entrance-group-1945.png). Left to right: Oppenheimer, von Neumann, Feynman, Livesay; each bubble's tail points at its speaker. The demonstration slides ring the part von Neumann points at in a Highlight layer.",
+        "image": "assets/panels/283_5.2_who-is-he.svg",
+        "year": "1944",
+        "read": "אופנהיימר: ג'ון, מי זה הבחור הזה, ולמה אני לא רואה עליו אישור כניסה?"
+      },
+      {
+        "image": "assets/panels/284_5.2_recruited.svg",
+        "year": "1944",
+        "read": "פון נוימן: הוא הסתובב כאן באזור, אז גייסתי אותו לבנות את המכונה הזאת."
+      },
+      {
+        "image": "assets/panels/285_5.2_no-clearance.svg",
+        "year": "1944",
+        "read": "אופנהיימר: הבאת לכאן אזרח בלי שום סיווג!? ועוד לחדר רדיואקטיבי!? אתה יודע מה הגנרל גרובס יעשה לנו אם הוא יגלה!?"
+      },
+      {
+        "image": "assets/panels/286_5.2_groves-security.svg",
+        "year": "1944",
+        "read": "פון נוימן: אז אולי עדיף שלא יגלה בינתיים? בכל מקרה, הביטחון הוא באחריותו, אז אם הבחור הזה הגיע לכאן בלי סיווג אז זה אחריות של גרובס, ואם יש לו סיווג אז אין בעיה. זה לא אחריות שלי לעשות בדיקה ביטחונית."
+      },
+      {
+        "image": "assets/panels/287_5.2_groves-radiation.svg",
+        "year": "1944",
+        "read": "פון נוימן: הרדיואקטיביות אגב אף פעם לא הדאיגה את גרובס. הוא תמיד אומר שזה המצאה של מדענים כדי לא לתת לאנשי צבא להסתובב להם בין הרגליים."
+      },
+      {
+        "image": "assets/panels/288_5.2_not-how-it-works.svg",
+        "year": "1944",
+        "read": "אופנהיימר: ג'ון, אתה יודע שזה לא עובד כך..."
+      },
+      {
+        "image": "assets/panels/289_5.2_let-me-show.svg",
+        "year": "1944",
+        "read": "פון נוימן: בסדר, אבל לפני שאתה תולה אותי, תן לי להציג לך את המכונה?"
+      },
+      {
+        "image": "assets/panels/290_5.2_well.svg",
+        "year": "1944",
+        "read": "אופנהיימר: טוב..."
+      },
+      {
+        "comment": "From here the art is drafts/ending-scene/280_5.2_full-room-group-neutral.png.",
+        "image": "assets/panels/291_5.2_show-instructions.svg",
+        "year": "1944",
+        "read": "פון נוימן: תראה, כאן אנחנו שמים את ההוראות שלה."
+      },
+      {
+        "image": "assets/panels/292_5.2_show-operation.svg",
+        "year": "1944",
+        "read": "פון נוימן: כאן את הפעולה שאנחנו רוצים לעשות."
+      },
+      {
+        "image": "assets/panels/293_5.2_show-multiply.svg",
+        "year": "1944",
+        "read": "פון נוימן: עכשיו זה על כפל."
+      },
+      {
+        "image": "assets/panels/294_5.2_show-numbers.svg",
+        "year": "1944",
+        "read": "פון נוימן: וכאן את המספרים שאנחנו רוצים לעשות עליהם את הפעולה."
+      },
+      {
+        "image": "assets/panels/295_5.2_show-result.svg",
+        "year": "1944",
+        "read": "פון נוימן: כאן יוצאת התוצאה."
+      },
+      {
+        "image": "assets/panels/296_5.2_ibm-multiplier.svg",
+        "year": "1944",
+        "read": "אופנהיימר: זה יפה, אבל בדיוק קנינו מכונת כפל מ-IBM, מה אנחנו צריכים עוד אחת?"
+      },
+      {
+        "image": "assets/panels/297_5.2_not-only-multiply.svg",
+        "year": "1944",
+        "read": "פון נוימן: זה עושה לא רק כפל."
+      },
+      {
+        "image": "assets/panels/298_5.2_show-divide.svg",
+        "year": "1944",
+        "read": "פון נוימן: תראה, כאן אנחנו יכולים לעשות גם חילוק."
+      },
+      {
+        "image": "assets/panels/299_5.2_interesting.svg",
+        "year": "1944",
+        "read": "אופנהיימר: מעניין..."
+      },
+      {
+        "image": "assets/panels/300_5.2_anything-explained.svg",
+        "year": "1944",
+        "read": "פון נוימן: אבל זה לא העניין העיקרי, אנחנו יכולים לעשות כל דבר שאנחנו יכולים להסביר בצורה מסודרת. בשביל זה יש לנו את ההוראות."
+      },
+      {
+        "image": "assets/panels/301_5.2_one-machine.svg",
+        "year": "1944",
+        "read": "פון נוימן: היא יכולה לעשות כל מה שנגיד לה. זאת מכונה אחת שתחליף את כל מכונות החישוב."
+      },
+      {
+        "image": "assets/panels/302_5.2_from-prison.svg",
+        "year": "1944",
+        "read": "אופנהיימר: וואו, זה באמת מכונה מדהימה. היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא..."
+      },
+      {
+        "image": "assets/panels/303_5.2_inefficient.svg",
+        "year": "1944",
+        "read": "פיינמן: מכונה פנטסטית, רק למה כתבתם הוראות כל-כך לא יעילות? בזמן שהיא מכפילה 2 מספרים תלת-ספרתיים, אני יכול לעשות את זה 3 פעמים בראש..."
+      },
+      {
+        "image": "assets/panels/304_5.2_lead-programming.svg",
+        "year": "1944",
+        "read": "פון נוימן: זה מצוין שאתה אומר את זה. מה דעתך על להוביל את צוות התכנות של המכונה? אתה תוכל לתת לה את ההוראות הכי יעילות שתרצה."
+      },
+      {
+        "image": "assets/panels/305_5.2_want-livesay.svg",
+        "year": "1944",
+        "read": "פיינמן: אמ... אה... אני אשמח. אבל אני רוצה את נעמי לייבסיי איתי."
+      },
+      {
+        "image": "assets/panels/306_5.2_brilliant.svg",
+        "year": "1944",
+        "read": "פיינמן: אני מזמן אמרתי לרוברט, שבחורה מבריקה כזאת לא הייתה צריכה לבזבז את הזמן על תואר במתמטיקה, היא הייתה צריכה להיות פיזיקאית. אבל, עם הכישורים שלה, כאן היא תוכל לעשות מהפכה של ממש."
+      },
+      {
+        "image": "assets/panels/307_5.2_me-too-math.svg",
+        "year": "1944",
+        "read": "פון נוימן: אתה יודע שגם אני למדתי מתמטיקה?"
+      },
+      {
+        "image": "assets/panels/308_5.2_you-dont-count.svg",
+        "year": "1944",
+        "read": "פיינמן: אהא-אא, טוב, אתה לא נחשב..."
+      },
+      {
+        "image": "assets/panels/309_5.2_focus.svg",
+        "year": "1944",
+        "read": "אופנהיימר: חברים, להתמקד. דיק, אתה תעבוד עם לייבסיי על התוכנות למכונה המדהימה הזאת. אני מניח שג'וליוס אשקין יוכל להחליף אותך בניהול צוות 4. אבל אני צריך מישהו שיחליף את לייבסיי."
+      },
+      {
+        "image": "assets/panels/310_5.2_ewing.svg",
+        "year": "1944",
+        "read": "לייבסיי: פרופסור אופנהיימר, אני חושבת שאלינור יואינג תוכל לעשות עבודה מצוינת. היא אמנם חדשה, אבל היא הבן אדם החזק ביותר בצוות שלי."
+      },
+      {
+        "image": "assets/panels/311_5.2_approved.svg",
+        "year": "1944",
+        "read": "אופנהיימר: מצוין. אני מאשר."
+      },
+      {
+        "image": "assets/panels/312_5.2_one-more-request.svg",
+        "year": "1944",
+        "read": "פיינמן: יש לי עוד בקשה אחת. אני רוצה את הבחור שבנה את המכונה לצוות החדש שלי."
+      },
+      {
+        "image": "assets/panels/313_5.2_your-call.svg",
+        "year": "1944",
+        "read": "אופנהיימר: ג'ון, החלטה שלך."
+      },
+      {
+        "image": "assets/panels/314_5.2_deal.svg",
+        "year": "1944",
+        "read": "פון נוימן: קיבלת."
+      },
+      {
+        "comment": "The story stops here for now: the slide carries the \"המשך יבוא...\" itself, so the released build does not strand the player.",
+        "image": "assets/panels/315_5.2_to-be-continued.svg",
         "year": "1944",
         "read": ""
       }

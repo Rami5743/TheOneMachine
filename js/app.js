@@ -2067,6 +2067,10 @@
     demoNoteList: false,
     // 5.2's note, the same shape as 5.1's.
     casesNoteList: false,
+    // A slide's yes/no box (panel.prompt) that the learner answered "לא" to: it is
+    // shrunk to a button at the bottom, and the room under it can be clicked.
+    // Holds the slide's image; a reload shows the box again.
+    storyPromptMinimized: null,
     // "נקה התקדמות" on the exercise page, waiting for a yes.
     sheetClearConfirm: null,
     // The free square of the page being written in right now: { row, col }.
@@ -3644,7 +3648,7 @@
     // normalizeLoadedState). Every other transient dialog stays cleared on save.
     return { ...value, soundOn: false, dialog: null, taskDialog: null, notTest: null, hintDialog: null, hintSlides: null, bitDialog: null, paceDialog: false, infoDialog: null, explRoutingInfo: null, componentMonologue: null, converterInfo: null, converterValueEdit: null, busesNoteList: false, arithNoteList: false, aluNoteList: false, portsNoteList: false, prgNoteList: false, aluIntroDialog: null, cardCreation: null, cardDeleteConfirm: null, binClearConfirm: false, noteClearConfirm: null, panelAnswer: null, panelObjectDialog: null, wordsBytesDialog: null, sheetDialog: null, sheetClearConfirm: null, sheetScratchCell: null, programDialog: null, programTaskId: null, programClearConfirm: null, programAssembler: null, programDestMenu: null, programJumpMenu: null, programNumberEdit: null, programCalcMenu: null, programInputMenu: null, programSelection: null, programTableSelection: null, programContextMenu: null, programManualTest: null, programRunTest: null, programHintOpen: null, programSolution: null, programSaveIntro: false,
       programSaveArrow: false, programSaveDialog: null, programSaveAsk: false, programSolutionAfterSave: false, programLoadDialog: false,
-      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, workspace };
+      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, storyPromptMinimized: null, workspace };
   }
 
   function stateForStorage() {
@@ -11392,7 +11396,7 @@
     const blockingHotspots = blockingPanelHotspots(panel);
     // A panel with a numeric question is the way forward: המשך (and דלג) are
     // blocked until the learner types the right answer (see checkPanelAnswer).
-    const questionGate = Boolean(panel.question);
+    const questionGate = panelGated(panel);
     const nextDisabled = (blockingHotspots.length || questionGate || !globalHasNext()) ? "disabled" : "";
     const skipDisabled = (isSkipDisabled() || questionGate) ? "disabled" : "";
 
@@ -11404,7 +11408,7 @@
           <div class="image-frame">
             <div class="image-shell">
               <object class="panel-image" data="${esc(imageSrc)}" type="image/svg+xml" width="1448" height="1086" aria-label="קומיקס" role="img"></object>
-              ${renderHotspots(panel)}
+              ${storyPromptOpen(panel) ? "" : renderHotspots(panel)}
               ${renderNandClickHint(panel)}
               ${renderPanelObjectPopover(panel)}
               ${renderInstructionBits(panel)}
@@ -11413,6 +11417,7 @@
           </div>
         </section>
         ${panel.question ? renderPanelQuestion(panel) : ""}
+        ${renderStoryPrompt(panel)}
         ${renderWordsBytesDialog()}
         <div class="panel-spinner" data-panel-spinner aria-hidden="true"><span class="panel-spinner-icon">⏳</span></div>
         ${(explanationReplayActive("nand-intro") || explanationReplayActive("why-route") || explanationReplayActive("ram-story") || explanationReplayActive("computer-structure") || explanationReplayActive("loops")) ? renderNandIntroExplanationControls() : `
@@ -11427,6 +11432,7 @@
           ${renderBitInfoButton()}
           ${renderXorTableHelpButton()}
           ${renderRoutingCardsButton()}
+          ${storyPromptMinimizedNow(panel) ? `<button class="btn btn-primary story-prompt-restore" data-action="story-prompt-restore" type="button">${esc(panel.prompt.text)}</button>` : ""}
           ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
         </section>`}
       </main>
@@ -11478,6 +11484,45 @@
     // Starts pending, like the slide itself: setupPanelStage reveals both at the
     // same moment, once the slide's box is final.
     return `<div class="panel-bits is-pending" aria-hidden="true">${cells.join("")}</div>`;
+  }
+
+  // A slide that cannot be walked on from with המשך / the arrow keys: one with a
+  // numeric question, or one with a yes/no box (panel.prompt) whose כן is the way on.
+  function panelGated(panel) {
+    return Boolean(panel && (panel.question || panel.prompt));
+  }
+
+  // panel.prompt = { text, yes, no }: a yes/no box over the slide. כן walks on to
+  // the next slide; לא shrinks it to a button among the story controls (which
+  // opens it again) and hands the slide's click-zones back to the learner. While
+  // the box is open the zones are not drawn, so the room cannot be clicked.
+  function storyPromptMinimizedNow(panel) {
+    return Boolean(panel && panel.prompt && state.storyPromptMinimized === panel.image);
+  }
+
+  function storyPromptOpen(panel) {
+    return Boolean(panel && panel.prompt && !storyPromptMinimizedNow(panel));
+  }
+
+  function renderStoryPrompt(panel) {
+    if (!storyPromptOpen(panel)) return "";
+    const prompt = panel.prompt;
+    return `
+      <div class="dialog-overlay story-prompt-overlay" role="presentation">
+        <section class="dialog-card dialog-card-small story-prompt-card" role="dialog" aria-modal="false" aria-label="${esc(prompt.text)}">
+          <h2 class="dialog-title">${esc(prompt.text)}</h2>
+          <div class="dialog-actions">
+            <button class="btn btn-primary" data-action="story-prompt-yes" type="button">${esc(prompt.yes || "כן")}</button>
+            <button class="btn" data-action="story-prompt-no" type="button">${esc(prompt.no || "לא")}</button>
+          </div>
+        </section>
+      </div>`;
+  }
+
+  function answerStoryPromptYes() {
+    if (!currentPanel().prompt) return;
+    state.storyPromptMinimized = null;
+    nextPanel();
   }
 
   // The numeric-answer box for a gating story panel. The value is kept live in
@@ -28889,7 +28934,7 @@
         !state.dialog &&
         !state.taskDialog &&
         !state.bitDialog &&
-        !currentPanel().question &&
+        !panelGated(currentPanel()) &&
         event.target.closest(".image-shell") &&
         !panelHotspots(currentPanel()).length
       ) {
@@ -28951,7 +28996,7 @@
     // click anywhere outside it just closes it (and a click on another object's
     // zone opens that one instead). Its own two actions pass through.
     if (state.panelObjectDialog && !isGlobalNavigationAction(action)
-        && !["panel-object", "panel-object-link", "panel-object-take"].includes(action)) {
+        && !["panel-object", "panel-object-link", "panel-object-take", "story-prompt-restore"].includes(action)) {
       event.preventDefault();
       return setState({ panelObjectDialog: null }, false);
     }
@@ -29207,6 +29252,9 @@
     if (action === "bit-info-open") return openBitDialog(false);
     if (action === "bit-dialog-next") return advanceBitDialog();
     if (action === "bit-dialog-ok") return finishBitDialog();
+    if (action === "story-prompt-yes") return answerStoryPromptYes();
+    if (action === "story-prompt-no") return setState({ storyPromptMinimized: currentPanel().image || null, panelObjectDialog: null }, false);
+    if (action === "story-prompt-restore") return setState({ storyPromptMinimized: null, panelObjectDialog: null }, false);
     if (action === "dialog-yes") return continueInteractiveDialog();
     if (action === "dialog-no") return rejectInteractiveDialog();
     if (action === "panel-hotspot") return activatePanelHotspot();
@@ -30186,6 +30234,14 @@
     // A gating question panel: Enter submits the answer; the "next" keys are
     // blocked until it is right. Typing/arrows inside the answer box are left to
     // the input itself.
+    // A yes/no box: Enter answers כן while it is open; the "next" keys stay blocked
+    // (כן is the way on), the back key still goes back.
+    if (currentPanel().prompt) {
+      if (event.key === "Enter" && storyPromptOpen(currentPanel())) { event.preventDefault(); return answerStoryPromptYes(); }
+      if (event.key === "ArrowRight") { event.preventDefault(); return previousPanel(); }
+      if (event.key === "ArrowLeft" || event.key === " ") { event.preventDefault(); return; }
+      return;
+    }
     if (currentPanel().question) {
       if (event.key === "Enter") { event.preventDefault(); return checkPanelAnswer(); }
       if (event.target && event.target.closest && event.target.closest(".panel-question-input")) return;

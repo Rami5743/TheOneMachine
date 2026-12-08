@@ -6575,3 +6575,11 @@ body.prog-marking .prog-label-input {
 .prog-view-paper .prog-label-input {
   cursor: cell;
 }
+
+/* A slide's yes/no box (panel.prompt — 5.2's "מוכן להציג להנהלה?"): the room
+   stays visible behind it, and once answered "לא" it waits as a button among the
+   story controls. */
+.story-prompt-overlay { background: rgba(0,0,0,0.38); }
+.story-prompt-card { min-height: 0; width: min(440px, 100%); }
+.story-prompt-card .dialog-actions { justify-content: center; }
+.story-prompt-restore { white-space: nowrap; }
