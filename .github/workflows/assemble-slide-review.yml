@@ -1,0 +1,38 @@
+name: Assemble the slide comparison PDF
+on:
+  push:
+    branches: [claude/github-project-editing-bw3mcp]
+    paths: ['.github/workflows/assemble-slide-review.yml']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Assemble and verify the review file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          python3 - <<'PYTHON'
+          import base64, hashlib, json, os, urllib.request
+          url = 'https://api.github.com/repos/' + os.environ['REPOSITORY'] + '/git/blobs'
+          headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'}
+          parts = ['2568aae9b5f2db82cb510e35d8210cd541deac8d', 'a92326e5df36e4c4274f1f9494df989aa201fd15', '0c048845a1ea33bf33caec38b177b0f815e85c52', '7834e255d1dc32e1374cad5784e1911d680d55d9', '11e4b98666c26b2ed8527db49eb174221dc6bcd4', '411d3be9dc7f05432133360ea673e59d3a69d890', '038823d8864ef239a92254869894dcf20b6cb367', '3b3dc7f8de0ae9677081b4e03a7cf7dd849176a7', '2669e4eb4177839aedcd7a107c82ab649a9498e0', 'd8db760c18fe5e5ed4329f0a070f310b35c13bc2']
+          result = bytearray()
+          for sha in parts:
+              request = urllib.request.Request(url + '/' + sha, headers=headers)
+              with urllib.request.urlopen(request) as response:
+                  item = json.load(response)
+              part = base64.b64decode(item['content'])
+              assert hashlib.sha1(b'blob ' + str(len(part)).encode() + b'\x00' + part).hexdigest() == sha
+              result.extend(part)
+          assert hashlib.sha256(result).hexdigest() == '43775a33455c276ad141a1e0677bfa683558d3f42b01bb36192df839330ed56e'
+          data = json.dumps({'content': base64.b64encode(result).decode(), 'encoding': 'base64'}).encode()
+          with urllib.request.urlopen(urllib.request.Request(url, headers=headers, data=data, method='POST')) as response:
+              blob = json.load(response)
+          assert blob['sha'] == '516c4186759fb91c426c4637d8ebdf0a508ef8a0'
+          print('Verified PDF blob', blob['sha'])
+          PYTHON
