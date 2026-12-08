@@ -9,7 +9,7 @@
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="283_5.2_who-is-he.jpg" xlink:href="283_5.2_who-is-he.jpg" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 559.51169,130 H 1390.48831 C 1403.49611,130 1410,137.33333 1410,152 V 380.0 C 1410,394.66667 1403.4961,402.0 1390.48831,402.0 H 559.51169 C 546.50389,402.0 540,394.66667 540,380.0 V 292.0 L 314,310 L 540,240.0 V 152 C 540,137.33333 546.50389,130 559.51169,130 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 559.51169,130 H 1390.48831 C 1403.49611,130 1410,137.33333 1410,152 V 380.0 C 1410,394.66667 1403.4961,402.0 1390.48831,402.0 H 559.51169 C 546.50389,402.0 540,394.66667 540,380.0 V 292.0 L 312,312 L 540,240.0 V 152 C 540,137.33333 546.50389,130 559.51169,130 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="start" direction="rtl" unicode-bidi="plaintext"
        font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"

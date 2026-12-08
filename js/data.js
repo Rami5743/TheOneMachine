@@ -3548,7 +3548,7 @@ const SCENES = {
         ]
       },
       {
-        "comment": "Oppenheimer's visit (art: drafts/ending-scene/280_5.2_entrance-group-1945.png). Left to right: Oppenheimer, von Neumann, Feynman, Livesay; each bubble's tail points at its speaker. The demonstration slides ring the part von Neumann points at in a Highlight layer.",
+        "comment": "Oppenheimer's visit (art: drafts/ending-scene/280_5.2_full-room-group-neutral.png, on every slide of the visit for now). Left to right: Oppenheimer, von Neumann, Feynman, Livesay; each bubble's tail points at its speaker. The demonstration slides ring the part von Neumann points at in a Highlight layer.",
         "image": "assets/panels/283_5.2_who-is-he.svg",
         "year": "08:30",
         "read": "אופנהיימר: ג'ון, מי זה הבחור הזה, ולמה אני לא רואה עליו אישור כניסה?"
@@ -3589,7 +3589,6 @@ const SCENES = {
         "read": "אופנהיימר: טוב..."
       },
       {
-        "comment": "From here the art is drafts/ending-scene/280_5.2_full-room-group-neutral.png.",
         "image": "assets/panels/291_5.2_show-instructions.svg",
         "year": "08:30",
         "read": "פון נוימן: תראה, כאן אנחנו שמים את ההוראות שלה."
