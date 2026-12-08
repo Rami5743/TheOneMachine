@@ -74,6 +74,10 @@ https://rami5743.github.io/TheOneMachine-dev/**
 `Rami5743/TheOneMachine-dev`
 ואז האתר שלו נבנה מחדש מעצמו.
 
+המפתח מורשה לכתוב קבצים, אבל לא קבצי תהליך. לכן כל העתקה היא גרסה אחת חדשה בענף הראשי של הריפו החדש, שהקבצים שלה הם בדיוק קבצי ענף הפיתוח — בלי התיקייה
+`.github/workflows`.
+האתר זהה; היסטוריית הגרסאות לא.
+
 שני תנאים:
 - הקובץ חייב להיות **בתוך ענף הפיתוח עצמו** (הסשן הראשי ממזג אותו מהענף שבו הוא נוצר).
 - בריפו המקורי צריך להיות סוד בשם
@@ -84,7 +88,7 @@ https://rami5743.github.io/TheOneMachine-dev/**
 
 ### 1. הקישור
 
-https://github.com/settings/personal-access-tokens/new?name=TheOneMachine-dev%20mirror&description=Push%20dev%20branch%20to%20TheOneMachine-dev&target_name=Rami5743&expires_in=none&contents=write&workflows=write
+https://github.com/settings/personal-access-tokens/new?name=TheOneMachine-dev%20mirror&description=Push%20dev%20branch%20to%20TheOneMachine-dev&target_name=Rami5743&expires_in=none&contents=write
 
 ### 2. ההוראות
 
@@ -94,7 +98,6 @@ https://github.com/settings/personal-access-tokens/new?name=TheOneMachine-dev%20
    TheOneMachine-dev
    (רק אותו).
 4. בחלק "Permissions" שמתחתיו, ודא שליד "Contents" כתוב "Read and write". אם לא — פתח את "Repository permissions", ובשורה "Contents" בחר "Read and write" מהתיבה שבצד השורה.
-   אותו דבר בשורה "Workflows" — גם בה צריך "Read and write". (בלי זה GitHub דוחה את הדחיפה, כי הענף מכיל קובץ תהליך.)
 5. לחץ על הכפתור הירוק "Generate token" שבתחתית הדף, ואשר בחלון שנפתח.
 6. לבסוף תראה בראש הדף מפתח שמתחיל ב-
    github_pat_
@@ -126,39 +129,3 @@ DEV_MIRROR_TOKEN
 אחרי שהקובץ נמצא בענף הפיתוח והסוד שמור — בכל דחיפה לענף הפיתוח תופיע ריצה בשם
 "Mirror dev branch to TheOneMachine-dev"
 בלשונית Actions של הריפו המקורי, ודקה-שתיים אחריה האתר מתעדכן.
-
-## אם המפתח כבר קיים בלי הרשאת Workflows
-
-סימן: הריצה נכשלת עם
-`refusing to allow a Personal Access Token to create or update workflow ... without workflow scope`
-
-### 1. הקישור
-
-https://github.com/settings/personal-access-tokens
-
-### 2. ההוראות
-
-1. ברשימת המפתחות שבמרכז הדף, לחץ על שם המפתח שיצרת לריפו החדש.
-2. בדף המפתח, לחץ על הכפתור "Edit" שבפינה הימנית-עליונה.
-3. גלול לחלק "Permissions", לחץ על "Add permissions" (או פתח את "Repository permissions"), ובשורה "Workflows" בחר "Read and write" מהתיבה שבצד השורה.
-4. לחץ על הכפתור הירוק "Update" שבתחתית הדף.
-5. לבסוף תראה בדף המפתח, תחת ההרשאות, את השורה "Read and write access to ... workflows". המפתח עצמו לא משתנה — אין צורך לעדכן את הסוד.
-
-### אם הרשימה שם ריקה — המפתח הוא מפתח "קלאסי"
-
-הודעת השגיאה שמזכירה
-`workflow scope`
-(ולא
-`workflows permission`)
-מעידה על מפתח קלאסי. הוא נמצא בדף אחר:
-
-#### 1. הקישור
-
-https://github.com/settings/tokens
-
-#### 2. ההוראות
-
-1. ברשימה שבמרכז הדף, לחץ על שם המפתח (הוא מופיע כקישור כחול).
-2. בחלק "Select scopes" שבאמצע הדף, סמן את התיבה "workflow" (היא מתחת לתיבה "repo").
-3. לחץ על הכפתור הירוק "Update token" שבתחתית הדף.
-4. לבסוף תראה שוב את רשימת המפתחות, ולצד המפתח יופיע גם "workflow". המפתח עצמו לא משתנה — אין צורך לעדכן את הסוד.
