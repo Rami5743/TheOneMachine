@@ -36,3 +36,30 @@ git clone --single-branch --branch claude/github-project-editing-bw3mcp https://
 cd TheOneMachine-dev
 git push https://github.com/Rami5743/TheOneMachine-dev.git HEAD:main
 ```
+
+---
+
+# התחברות עם Google באתר של הריפו החדש
+
+האתר של הריפו החדש:
+https://rami5743.github.io/TheOneMachine-dev/
+
+אם כפתור "התחבר עם Google" באתר החדש מחזיר לאתר הישן, צריך להוסיף את הכתובת החדשה לרשימת הכתובות המותרות ב-Supabase.
+
+## 1. הקישור
+
+https://supabase.com/dashboard/project/oemhzqjfamqbinikmvfd/auth/url-configuration
+
+## 2. ההוראות
+
+1. בדף שנפתח, גלול לחלק "Redirect URLs" שבאמצע הדף.
+2. לחץ על הכפתור "Add URL" שבפינה הימנית של החלק הזה.
+3. הדבק את הטקסט שבחלק 3 לתיבת הכתובת שבחלון שנפתח.
+4. לחץ על הכפתור הירוק "Save URLs" שבתחתית החלון.
+5. לבסוף תראה את הכתובת החדשה ברשימה שבחלק "Redirect URLs".
+
+## 3. הטקסט להדבקה
+
+```
+https://rami5743.github.io/TheOneMachine-dev/**
+```
