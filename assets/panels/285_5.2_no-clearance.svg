@@ -9,10 +9,10 @@
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="283_5.2_who-is-he.jpg" xlink:href="283_5.2_who-is-he.jpg" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 559.51169,130 H 1390.48831 C 1403.49611,130 1410,137.33333 1410,152 V 279.0 C 1410,293.66667 1403.4961,301.0 1390.48831,301.0 H 559.51169 C 546.50389,301.0 540,293.66667 540,279.0 V 241.5 L 240,310 L 540,189.5 V 152 C 540,137.33333 546.50389,130 559.51169,130 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 119.51169,30 H 1063.42581 C 1076.43361,30 1082.9375,37.33333 1082.9375,52 V 128.5 C 1082.9375,143.16667 1076.4336,150.5 1063.42581,150.5 H 296.0 L 246,253 L 252.0,150.5 H 119.51169 C 106.50389,150.5 100,143.16667 100,128.5 V 52 C 100,37.33333 106.50389,30 119.51169,30 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="start" direction="rtl" unicode-bidi="plaintext"
        font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="1382" y="170.0" id="tspan1">הבאת לכאן אזרח בלי שום סיווג!? ועוד לחדר</tspan><tspan x="1382" y="220.5" id="tspan2">רדיואקטיבי!? אתה יודע מה הגנרל גרובס</tspan><tspan x="1382" y="271.0" id="tspan3">יעשה לנו אם הוא יגלה!?</tspan></text>
+       stroke="none" xml:space="preserve"><tspan x="1054.9375" y="70.0" id="tspan1">הבאת לכאן אזרח בלי שום סיווג!? ועוד לחדר רדיואקטיבי!? אתה</tspan><tspan x="1054.9375" y="120.5" id="tspan2">יודע מה הגנרל גרובס יעשה לנו אם הוא יגלה!?</tspan></text>
   </g>
 </svg>
