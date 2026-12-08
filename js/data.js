@@ -3717,12 +3717,6 @@ const SCENES = {
         "image": "assets/panels/316_5.2_deal.svg",
         "year": "08:30",
         "read": "פון נוימן: קיבלת."
-      },
-      {
-        "comment": "The story stops here for now: the slide carries the \"המשך יבוא...\" itself, so the released build does not strand the player.",
-        "image": "assets/panels/317_5.2_to-be-continued.svg",
-        "year": "1944",
-        "read": ""
       }
     ]
   }
