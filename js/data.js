@@ -3550,163 +3550,163 @@ const SCENES = {
       {
         "comment": "Oppenheimer's visit (art: drafts/ending-scene/280_5.2_entrance-group-1945.png). Left to right: Oppenheimer, von Neumann, Feynman, Livesay; each bubble's tail points at its speaker. The demonstration slides ring the part von Neumann points at in a Highlight layer.",
         "image": "assets/panels/283_5.2_who-is-he.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: ג'ון, מי זה הבחור הזה, ולמה אני לא רואה עליו אישור כניסה?"
       },
       {
         "image": "assets/panels/284_5.2_recruited.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: הוא הסתובב כאן באזור, אז גייסתי אותו לבנות את המכונה הזאת."
       },
       {
         "image": "assets/panels/285_5.2_no-clearance.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: הבאת לכאן אזרח בלי שום סיווג!? ועוד לחדר רדיואקטיבי!? אתה יודע מה הגנרל גרובס יעשה לנו אם הוא יגלה!?"
       },
       {
         "image": "assets/panels/286_5.2_groves-security.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: אז אולי עדיף שלא יגלה בינתיים? בכל מקרה, הביטחון הוא באחריותו, אז אם הבחור הזה הגיע לכאן בלי סיווג אז זה אחריות של גרובס, ואם יש לו סיווג אז אין בעיה. זה לא אחריות שלי לעשות בדיקה ביטחונית."
       },
       {
         "image": "assets/panels/287_5.2_groves-radiation.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: הרדיואקטיביות אגב אף פעם לא הדאיגה את גרובס. הוא תמיד אומר שזה המצאה של מדענים כדי לא לתת לאנשי צבא להסתובב להם בין הרגליים."
       },
       {
         "image": "assets/panels/288_5.2_not-how-it-works.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: ג'ון, אתה יודע שזה לא עובד כך..."
       },
       {
         "image": "assets/panels/289_5.2_let-me-show.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: בסדר, אבל לפני שאתה תולה אותי, תן לי להציג לך את המכונה?"
       },
       {
         "image": "assets/panels/290_5.2_well.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: טוב..."
       },
       {
         "comment": "From here the art is drafts/ending-scene/280_5.2_full-room-group-neutral.png.",
         "image": "assets/panels/291_5.2_show-instructions.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: תראה, כאן אנחנו שמים את ההוראות שלה."
       },
       {
         "image": "assets/panels/292_5.2_show-operation.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: כאן את הפעולה שאנחנו רוצים לעשות."
       },
       {
         "image": "assets/panels/293_5.2_show-multiply.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: עכשיו זה על כפל."
       },
       {
         "image": "assets/panels/294_5.2_show-numbers.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: וכאן את המספרים שאנחנו רוצים לעשות עליהם את הפעולה."
       },
       {
         "image": "assets/panels/295_5.2_show-result.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: כאן יוצאת התוצאה."
       },
       {
         "image": "assets/panels/296_5.2_ibm-multiplier.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: זה יפה, אבל בדיוק קנינו מכונת כפל מ-IBM, מה אנחנו צריכים עוד אחת?"
       },
       {
         "image": "assets/panels/297_5.2_not-only-multiply.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: זה עושה לא רק כפל."
       },
       {
         "image": "assets/panels/298_5.2_show-divide.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: תראה, כאן אנחנו יכולים לעשות גם חילוק."
       },
       {
         "image": "assets/panels/299_5.2_interesting.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: מעניין..."
       },
       {
         "image": "assets/panels/300_5.2_anything-explained.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: אבל זה לא העניין העיקרי, אנחנו יכולים לעשות כל דבר שאנחנו יכולים להסביר בצורה מסודרת. בשביל זה יש לנו את ההוראות."
       },
       {
         "image": "assets/panels/301_5.2_one-machine.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: היא יכולה לעשות כל מה שנגיד לה. זאת מכונה אחת שתחליף את כל מכונות החישוב."
       },
       {
         "image": "assets/panels/302_5.2_from-prison.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: וואו, זה באמת מכונה מדהימה. היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא..."
       },
       {
         "image": "assets/panels/303_5.2_inefficient.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פיינמן: מכונה פנטסטית, רק למה כתבתם הוראות כל-כך לא יעילות? בזמן שהיא מכפילה 2 מספרים תלת-ספרתיים, אני יכול לעשות את זה 3 פעמים בראש..."
       },
       {
         "image": "assets/panels/304_5.2_lead-programming.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: זה מצוין שאתה אומר את זה. מה דעתך על להוביל את צוות התכנות של המכונה? אתה תוכל לתת לה את ההוראות הכי יעילות שתרצה."
       },
       {
         "image": "assets/panels/305_5.2_want-livesay.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פיינמן: אמ... אה... אני אשמח. אבל אני רוצה את נעמי לייבסיי איתי."
       },
       {
         "image": "assets/panels/306_5.2_brilliant.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פיינמן: אני מזמן אמרתי לרוברט, שבחורה מבריקה כזאת לא הייתה צריכה לבזבז את הזמן על תואר במתמטיקה, היא הייתה צריכה להיות פיזיקאית. אבל, עם הכישורים שלה, כאן היא תוכל לעשות מהפכה של ממש."
       },
       {
         "image": "assets/panels/307_5.2_me-too-math.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: אתה יודע שגם אני למדתי מתמטיקה?"
       },
       {
         "image": "assets/panels/308_5.2_you-dont-count.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פיינמן: אהא-אא, טוב, אתה לא נחשב..."
       },
       {
         "image": "assets/panels/309_5.2_focus.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: חברים, להתמקד. דיק, אתה תעבוד עם לייבסיי על התוכנות למכונה המדהימה הזאת. אני מניח שג'וליוס אשקין יוכל להחליף אותך בניהול צוות 4. אבל אני צריך מישהו שיחליף את לייבסיי."
       },
       {
         "image": "assets/panels/310_5.2_ewing.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "לייבסיי: פרופסור אופנהיימר, אני חושבת שאלינור יואינג תוכל לעשות עבודה מצוינת. היא אמנם חדשה, אבל היא הבן אדם החזק ביותר בצוות שלי."
       },
       {
         "image": "assets/panels/311_5.2_approved.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: מצוין. אני מאשר."
       },
       {
         "image": "assets/panels/312_5.2_one-more-request.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פיינמן: יש לי עוד בקשה אחת. אני רוצה את הבחור שבנה את המכונה לצוות החדש שלי."
       },
       {
         "image": "assets/panels/313_5.2_your-call.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "אופנהיימר: ג'ון, החלטה שלך."
       },
       {
         "image": "assets/panels/314_5.2_deal.svg",
-        "year": "1944",
+        "year": "08:30",
         "read": "פון נוימן: קיבלת."
       },
       {
