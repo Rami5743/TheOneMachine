@@ -1,0 +1,30 @@
+# On every push to the development branch, copy that branch to the main branch of
+# Rami5743/TheOneMachine-dev, whose GitHub Pages site then rebuilds by itself.
+# Needs the repository secret DEV_MIRROR_TOKEN (setup: docs/NEW_REPO_FROM_BRANCH.md).
+# A push event runs the workflow file of the pushed commit, so this file must be ON the
+# development branch itself. In the copy (TheOneMachine-dev) it is skipped by the `if`.
+name: Mirror dev branch to TheOneMachine-dev
+
+on:
+  push:
+    branches: [claude/github-project-editing-bw3mcp]
+
+concurrency:
+  group: mirror-dev-to-dev-repo
+  cancel-in-progress: true
+
+jobs:
+  mirror:
+    if: github.repository == 'Rami5743/TheOneMachine'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Push the branch to TheOneMachine-dev main
+        env:
+          TOKEN: ${{ secrets.DEV_MIRROR_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "::error::secret DEV_MIRROR_TOKEN is missing"; exit 1; fi
+          git push --force "https://x-access-token:${TOKEN}@github.com/Rami5743/TheOneMachine-dev.git" HEAD:refs/heads/main
