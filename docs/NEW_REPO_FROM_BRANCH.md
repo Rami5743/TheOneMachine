@@ -63,3 +63,65 @@ https://supabase.com/dashboard/project/oemhzqjfamqbinikmvfd/auth/url-configurati
 ```
 https://rami5743.github.io/TheOneMachine-dev/**
 ```
+
+---
+
+# עדכון אוטומטי של הריפו החדש בכל דחיפה לענף הפיתוח
+
+הקובץ
+`.github/workflows/mirror-dev-to-dev-repo.yml`
+מעתיק, בכל דחיפה לענף הפיתוח, את הענף לענף הראשי של
+`Rami5743/TheOneMachine-dev`
+ואז האתר שלו נבנה מחדש מעצמו.
+
+שני תנאים:
+- הקובץ חייב להיות **בתוך ענף הפיתוח עצמו** (הסשן הראשי ממזג אותו מהענף שבו הוא נוצר).
+- בריפו המקורי צריך להיות סוד בשם
+  `DEV_MIRROR_TOKEN`
+  — מפתח גישה שמותר לו לכתוב לריפו החדש. יוצרים אותו בשלב א' ושומרים בשלב ב'.
+
+## שלב א' — יצירת מפתח הגישה
+
+### 1. הקישור
+
+https://github.com/settings/personal-access-tokens/new?name=TheOneMachine-dev%20mirror&description=Push%20dev%20branch%20to%20TheOneMachine-dev&target_name=Rami5743&expires_in=none&contents=write
+
+### 2. ההוראות
+
+1. בדף שנפתח, בדוק שבשדה "Token name" שבראש הדף כבר מופיע שם, ושבשדה "Resource owner" שמתחתיו מופיע Rami5743.
+2. בחלק "Repository access" שבאמצע הדף, סמן את "Only select repositories".
+3. בתיבה הנפתחת "Select repositories" שמופיעה מתחתיו, בחר את
+   TheOneMachine-dev
+   (רק אותו).
+4. בחלק "Permissions" שמתחתיו, ודא שליד "Contents" כתוב "Read and write". אם לא — פתח את "Repository permissions", ובשורה "Contents" בחר "Read and write" מהתיבה שבצד השורה.
+5. לחץ על הכפתור הירוק "Generate token" שבתחתית הדף, ואשר בחלון שנפתח.
+6. לבסוף תראה בראש הדף מפתח שמתחיל ב-
+   github_pat_
+   — לחץ על כפתור ההעתקה שלידו. (הוא מוצג פעם אחת בלבד.)
+
+## שלב ב' — שמירת המפתח כסוד בריפו המקורי
+
+### 1. הקישור
+
+https://github.com/Rami5743/TheOneMachine/settings/secrets/actions/new
+
+### 2. ההוראות
+
+1. הדבק את הטקסט שבחלק 3 לתיבה "Name" שבראש הדף.
+2. בתיבה הגדולה "Secret" שמתחתיה, הדבק את המפתח שהעתקת בשלב א'.
+3. לחץ על הכפתור הירוק "Add secret" שבתחתית הדף.
+4. לבסוף תראה את
+   DEV_MIRROR_TOKEN
+   ברשימה "Repository secrets" שבדף שנפתח.
+
+### 3. הטקסט להדבקה
+
+```
+DEV_MIRROR_TOKEN
+```
+
+## איך בודקים
+
+אחרי שהקובץ נמצא בענף הפיתוח והסוד שמור — בכל דחיפה לענף הפיתוח תופיע ריצה בשם
+"Mirror dev branch to TheOneMachine-dev"
+בלשונית Actions של הריפו המקורי, ודקה-שתיים אחריה האתר מתעדכן.
