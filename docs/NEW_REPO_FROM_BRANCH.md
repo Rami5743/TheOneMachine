@@ -143,3 +143,22 @@ https://github.com/settings/personal-access-tokens
 3. גלול לחלק "Permissions", לחץ על "Add permissions" (או פתח את "Repository permissions"), ובשורה "Workflows" בחר "Read and write" מהתיבה שבצד השורה.
 4. לחץ על הכפתור הירוק "Update" שבתחתית הדף.
 5. לבסוף תראה בדף המפתח, תחת ההרשאות, את השורה "Read and write access to ... workflows". המפתח עצמו לא משתנה — אין צורך לעדכן את הסוד.
+
+### אם הרשימה שם ריקה — המפתח הוא מפתח "קלאסי"
+
+הודעת השגיאה שמזכירה
+`workflow scope`
+(ולא
+`workflows permission`)
+מעידה על מפתח קלאסי. הוא נמצא בדף אחר:
+
+#### 1. הקישור
+
+https://github.com/settings/tokens
+
+#### 2. ההוראות
+
+1. ברשימה שבמרכז הדף, לחץ על שם המפתח (הוא מופיע כקישור כחול).
+2. בחלק "Select scopes" שבאמצע הדף, סמן את התיבה "workflow" (היא מתחת לתיבה "repo").
+3. לחץ על הכפתור הירוק "Update token" שבתחתית הדף.
+4. לבסוף תראה שוב את רשימת המפתחות, ולצד המפתח יופיע גם "workflow". המפתח עצמו לא משתנה — אין צורך לעדכן את הסוד.
