@@ -1975,7 +1975,26 @@ window.I18N_EN = {
 "ג'ון לא ידע את כל האמת, אם אתה רוצה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחץ כאן.": "John didn't know the whole truth. If you want to know how things like this are handled in the modern world, click here.",
 "5.3 (story only) opens at 08:05, the morning of the demonstration: the finished room without von Neumann. A yes/no box asks whether the machine is ready; כן walks on to Oppenheimer's visit, לא shrinks the box to a button at the bottom and lets the learner click around the room (everything but the note — the tasks are done). See panel.prompt in renderStory.": "5.3 (story only) opens at 08:05, the morning of the demonstration: the finished room without von Neumann. A yes/no box asks whether the machine is ready; Yes walks on to Oppenheimer's visit, No shrinks the box to a button at the bottom and lets the learner click around the room (everything but the note — the tasks are done). See panel.prompt in renderStory.",
 "מוכן להציג להנהלה?": "Ready to present to management?",
-"Epilogue, only from age 14 (minAge): a few months later — the bomb over Berlin. Both slides are marked epilogue so דלג stops at 'קיבלת'.": "Epilogue, only from age 14 (minAge): a few months later — the bomb over Berlin. Both slides are marked epilogue so Skip stops at 'Got it'."
+"Epilogue, only from age 14 (minAge): a few months later — the bomb over Berlin. Both slides are marked epilogue so דלג stops at 'קיבלת'.": "Epilogue, only from age 14 (minAge): a few months later — the bomb over Berlin. Both slides are marked epilogue so Skip stops at 'Got it'.",
+"תורת היחסות": "The theory of relativity",
+"פרויקט Y": "Project Y",
+"מכניקת הקוונטים": "Quantum mechanics",
+"ברלין 1945": "Berlin 1945",
+"ה-2": "2",
+"ה-4": "4",
+"ה-8": "8",
+"ה-16": "16",
+"ה-32": "32",
+"ה-64": "64",
+"ה-128": "128",
+"ה-256": "256",
+"ה-512": "512",
+"ה-1024": "1024",
+"ה-2048": "2048",
+"ה-4096": "4096",
+"ה-8192": "8192",
+"ה-16384": "16384",
+"ה-32768": "32768"
 },
 "patterns": [
 [
@@ -2521,6 +2540,14 @@ window.I18N_EN = {
 [
 "גרור {1} לשולחן",
 "Drag {1} to the table"
+],
+[
+"אתה צריך לבנות את הכרטיס בתוך המסגרת. אל תשכח לחבר את הכניסות והיציאה של {0} לרכיבים שאתה שם בפנים.",
+"You need to build the card inside the frame. Don't forget to connect the inputs and output of {0} to the parts you put inside."
+],
+[
+"את צריכה לבנות את הכרטיס בתוך המסגרת. אל תשכחי לחבר את הכניסות והיציאה של {0} לרכיבים שאת שמה בפנים.",
+"You need to build the card inside the frame. Don't forget to connect the inputs and output of {0} to the parts you put inside."
 ]
 ],
 "reads": {
@@ -2801,6 +2828,7 @@ window.I18N_EN = {
 "322_5.3_berlin-1945": "Berlin, 1945"
 },
 "assets": [
+"components/source_en.svg",
 "hints/livesay/office_en.svg",
 "hints/livesay/office_female_en.svg",
 "hints/xor/1_en.svg",

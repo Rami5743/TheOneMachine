@@ -61,7 +61,9 @@
   var cache = new Map();
   var missing = new Set();
   function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
-  function norm(s) { return String(s).replace(/\s+/g, " ").trim(); }
+  // Bidi marks the Hebrew layout puts around Latin runs (⁦Nand⁩) and non-breaking
+  // spaces are not part of the text.
+  function norm(s) { return String(s).replace(/[\u200E\u200F\u202A-\u202E\u2066-\u2069]/g, "").replace(/[\s\u00A0]+/g, " ").trim(); }
   function compile() {
     var d = window.I18N_EN || {};
     var exact = new Map();
@@ -92,13 +94,61 @@
       var m = p.re.exec(core);
       if (!m) continue;
       var vals = {};
-      p.order.forEach(function (n, j) { vals[n] = m[j + 1]; });
-      return p.en.replace(/\{(\d+)\}/g, function (_, n) {
-        var v = vals[n] == null ? "" : vals[n];
-        return depth < 3 && HEB.test(v) ? translate(v, depth + 1) : v;
+      var ok = true;
+      p.order.forEach(function (n, j) {
+        var v = m[j + 1] == null ? "" : m[j + 1];
+        if (HEB.test(v)) {
+          // A Hebrew slot must itself translate; otherwise the pattern swallowed a
+          // sentence it does not own (a trailing lazy slot) — try the next one.
+          var t = depth < 3 ? translateQuiet(v, depth + 1) : null;
+          if (t == null || HEB.test(t)) { ok = false; return; }
+          v = t;
+        }
+        vals[n] = v;
       });
+      if (!ok) continue;
+      return p.en.replace(/\{(\d+)\}/g, function (_, n) { return vals[n] == null ? "" : vals[n]; });
     }
     return null;
+  }
+
+  // translate() without recording a miss: null when the text has no English.
+  function translateQuiet(text, depth) {
+    var s = String(text);
+    if (!HEB.test(s)) return s;
+    var lead = /^\s*/.exec(s)[0];
+    var tail = /\s*$/.exec(s)[0];
+    var hit = findHit(norm(s), depth);
+    return hit == null ? null : lead + hit + tail;
+  }
+
+  function findHit(core, depth) {
+    var hit = lookup(core, depth || 0);
+    if (hit == null) {
+      // The same text with a colon or full stop added by the page ("…:").
+      var pm = /^([\s\S]*?)\s*([:.!?…]+)$/.exec(core);
+      if (pm && pm[1]) { var h2 = lookup(pm[1], depth || 0); if (h2 != null) hit = h2 + pm[2]; }
+    }
+    if (hit == null && (depth || 0) < 3) {
+      // Glued together from parts: cover it with the longest runs of whole
+      // sentences that each have an English entry, left to right.
+      var parts = core.split(/(?<=[.!?:])\s+/);
+      if (parts.length > 1) {
+        var outs = [], i = 0;
+        while (i < parts.length) {
+          var found = null, j;
+          for (j = parts.length; j > i; j--) {
+            if (i === 0 && j === parts.length) continue;
+            found = lookup(parts.slice(i, j).join(" "), (depth || 0) + 1);
+            if (found != null) break;
+          }
+          if (found == null) { outs = null; break; }
+          outs.push(found); i = j;
+        }
+        if (outs) hit = outs.join(" ");
+      }
+    }
+    return hit;
   }
 
   function translate(text, depth) {
@@ -107,20 +157,7 @@
     var lead = /^\s*/.exec(s)[0];
     var tail = /\s*$/.exec(s)[0];
     var core = norm(s);
-    var hit = lookup(core, depth || 0);
-    if (hit == null) {
-      // The same text with a colon or full stop added by the page ("…:").
-      var pm = /^([\s\S]*?)\s*([:.!?…]+)$/.exec(core);
-      if (pm && pm[1]) { var h2 = lookup(pm[1], depth || 0); if (h2 != null) hit = h2 + pm[2]; }
-    }
-    if (hit == null) {
-      // Sentence by sentence, when the whole was glued together from parts.
-      var parts = core.split(/(?<=[.!?:])\s+/);
-      if (parts.length > 1) {
-        var outs = parts.map(function (p) { return lookup(p, (depth || 0) + 1); });
-        if (outs.every(function (o) { return o != null; })) hit = outs.join(" ");
-      }
-    }
+    var hit = findHit(core, depth || 0);
     if (hit == null) { missing.add(core); return s; }
     return lead + hit + tail;
   }

@@ -15,7 +15,9 @@
 function createComponentVisuals({ esc, gateComponentType, taskDefById, busGateSpec, ramGateSpec, wideRoutingGateSpec, savedCardMarkup, componentDefs }) {
   const WORKSPACE_DEFS_FOR_VISUALS = componentDefs || null;
   function componentSvgImage(filename, x, y, width, height) {
-    const href = `assets/components/${filename}`;
+    const path = `assets/components/${filename}`;
+    // An English twin (e.g. source_en.svg) replaces art with Hebrew words in it.
+    const href = window.I18N ? window.I18N.asset(path) : path;
     return `<image class="component-svg" href="${esc(href)}" x="${x}" y="${y}" width="${width}" height="${height}" preserveAspectRatio="xMidYMid meet"></image>`;
   }
 

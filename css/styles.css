@@ -6709,3 +6709,25 @@ html[dir="ltr"] .nav-icon.is-directional { transform: scaleX(-1); }
 .topbar .lang-switch { flex-direction: column; gap: 2px; }
 .topbar .lang-switch a { padding-block: 0; padding-inline: 3px 6px; font-size: 0.68rem; line-height: 1.25; gap: 4px; }
 .topbar .lang-switch svg { width: 17px; height: 12px; }
+/* Truth tables are written output-first for a right-to-left reader. In English
+   they mirror, so the inputs come first and the output last. The bit-per-cell
+   bus table builds its English order itself (bits stay most-significant first). */
+html[lang|="en"] .workspace-task-hint-table:not(.bits-table),
+html[lang|="en"] .nand-truth-table table,
+html[lang|="en"] .expl-truth-table { direction: rtl; }
+html[lang|="en"] .workspace-task-hint-table:not(.bits-table) :is(th, td),
+html[lang|="en"] .nand-truth-table table :is(th, td),
+html[lang|="en"] .expl-truth-table :is(th, td) { direction: ltr; }
+/* In English the output sits on the right, so the thick rule moves to its left. */
+html[lang|="en"] .workspace-task-hint-table .truth-output-cell,
+html[lang|="en"] .nand-truth-table .truth-output-cell,
+html[lang|="en"] .xor-hint-truth-table.workspace-task-hint .workspace-task-hint-table .truth-output-cell {
+  border-right-width: 1px !important;
+  border-right-style: solid !important;
+  border-left: 4px solid #111 !important;
+}
+html[lang|="en"] .expl-truth-table th.expl-tt-sep,
+html[lang|="en"] .expl-truth-table td.expl-tt-sep {
+  border-left: 1px solid rgba(120, 120, 120, 0.6);
+  border-right: 3px solid #f3d27a;
+}

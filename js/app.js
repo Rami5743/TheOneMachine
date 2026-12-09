@@ -2475,7 +2475,7 @@
   // English (js/i18n.js): the game writes its interface in Hebrew; this observer
   // runs I18N.tr over every text node and label that lands in the page, and swaps
   // outside links for their English pages. data-i18n-keep opts an element out.
-  const I18N_ATTRS = ["aria-label", "title", "placeholder", "alt", "href"];
+  const I18N_ATTRS = ["aria-label", "title", "placeholder", "alt", "href", "data-tooltip"];
   const I18N_SKIP_TAGS = new Set(["SCRIPT", "STYLE", "TEXTAREA", "INPUT", "OBJECT", "IFRAME", "CODE", "PRE"]);
   function i18nFixAttr(el, a) {
     const v = el.getAttribute && el.getAttribute(a);
@@ -17865,8 +17865,12 @@
   // isolate a left-to-right math run so digits/operators keep their order
   // inside the surrounding right-to-left Hebrew.
   function binParagraphsHtml(text) {
-    return String(text).split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
-      const safe = esc(p)
+    // English: translate the whole marked-up sentence here, before the @[...] runs
+    // split it into pieces the page observer could only translate one by one.
+    const en = Boolean(window.I18N && window.I18N.isEn());
+    const whole = en ? window.I18N.tr(String(text)) : String(text);
+    return whole.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
+      const safe = esc(en ? window.I18N.tr(p) : p)
         .replace(/@\[([^\]]+)\]/g, '<span class="bin-ltr" dir="ltr">$1</span>')
         .replace(/\*([^*]+)\*/g, "<strong>$1</strong>");
       return `<p>${safe}</p>`;

@@ -110,15 +110,21 @@ function createTaskModeView({
     const outHead = `<th class="truth-output-cell" colspan="${row.outputs.length}">יציאה</th>`;
     const outCells = row.outputs.slice().reverse().map((b) => cell(b, true)).join("");
     let inHeads = "", inCells = "";
-    for (let j = n - 1; j >= 0; j -= 1) {
+    // English reads left to right: inputs first, then the output. Each group's bits
+    // stay most-significant first either way (numbers read left to right).
+    const english = Boolean(window.I18N && window.I18N.isEn());
+    for (let k = 0; k < n; k += 1) {
+      const j = english ? k : n - 1 - k;
       inHeads += `<th colspan="${row.inputs[j].length}">${n > 1 ? `כניסה ${j + 1}` : "כניסה"}</th>`;
       inCells += row.inputs[j].slice().reverse().map((b) => cell(b, false)).join("");
     }
+    const heads = english ? inHeads + outHead : outHead + inHeads;
+    const cells = english ? inCells + outCells : outCells + inCells;
     return `
       <div class="workspace-task-hint-scroll" data-check-scroll>
-        <table class="workspace-task-hint-table bus-check-table">
-          <thead><tr>${outHead}${inHeads}</tr></thead>
-          <tbody><tr class="truth-row-active">${outCells}${inCells}</tr></tbody>
+        <table class="workspace-task-hint-table bus-check-table bits-table">
+          <thead><tr>${heads}</tr></thead>
+          <tbody><tr class="truth-row-active">${cells}</tr></tbody>
         </table>
       </div>`;
   }
