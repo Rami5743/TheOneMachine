@@ -147,6 +147,7 @@ In `js/data.js` a panel is `{ image, read, ... }`:
 - optional `hotspots: [{ariaLabel, action, left, top, width, height}]` (percent).
 - interactive extras that CANNOT be baked into art are HTML rendered by `renderStory`: `cornerLink` (a red teaser link → an action) and `question` (`{answer, wrong}`, a numeric-answer gate that blocks המשך / plain-click / arrow-nav until correct; state in `state.panelAnswer`).
 - `unlocksExplanation: "<id>"` unlocks an explanation just by reaching the slide.
+- `minAge: N` hides the slide from players younger than N (stepped over like any hidden panel; if nothing visible is left the scene ends there). `epilogue: true` keeps דלג from landing on it or skipping back from it. Used by 5.3's Berlin epilogue (321–322, age 14+).
 - The renderer uses `<object type="image/svg+xml">`; `panelHeavyUrl()` guesses the `.jpg` for preloading (a wrong guess 404s harmlessly).
 - There is a helper generator approach for making many slide SVGs (wrap Hebrew text, size a rounded bubble+tail, embed the jpg). PIL is available for PNG→JPG.
 

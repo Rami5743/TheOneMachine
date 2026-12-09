@@ -4607,6 +4607,7 @@
     if (busesClosingMonologue()) return false;
     if (aluAtWorktable()) return true;          // 2.6 ALU tasks note: no skip here
     if (aluSkipToNextChapter()) return false;   // 2.6 after the worktable: jumps to 3.1
+    if (currentPanel()?.epilogue) return true;  // 5.3's epilogue: nothing to skip to
     return skipTargetPanelIndex() === state.panelIndex;
   }
 
@@ -10936,6 +10937,9 @@
   function panelHiddenAtIndex(scene, index) {
     const panel = scene && scene.panels ? scene.panels[index] : null;
     if (!panel) return false;
+    // A slide for older players only (the 5.3 epilogue: minAge 14) is stepped
+    // over by anyone younger — for them the scene ends on the slide before it.
+    if (panel.minAge && effectiveAge() < panel.minAge) return true;
     if (!panelImageIs(panel, "276_5.1_demo-room.svg") && !panelImageIs(panel, "277_5.1_demo-room-done.svg")) return false;
     return !panelImageIs(panel, demoRoomImage());
   }
@@ -18857,7 +18861,12 @@
     if (shouldShowPostTasksXorHint()) return openPostTasksXorHintSlides();
 
     if (state.panelIndex < scene.panels.length - 1) {
-      return setState({ panelIndex: stepOverHiddenPanels(state.panelIndex + 1, 1), started: true, replayNonce: state.replayNonce + 1, dialog: null, panelAnswer: null }, true);
+      const to = stepOverHiddenPanels(state.panelIndex + 1, 1);
+      // Everything left in the scene is hidden (the epilogue for a younger
+      // player): the scene is over, as if this were its last slide.
+      if (!panelHiddenAtIndex(scene, to)) {
+        return setState({ panelIndex: to, started: true, replayNonce: state.replayNonce + 1, dialog: null, panelAnswer: null }, true);
+      }
     }
 
     if (isHelpDecisionPoint()) return setState({ dialog: "helpPrompt" });
@@ -26343,7 +26352,10 @@
     }
     const worktableIndex = panelIndexByImage(scene, "102_2.4_worktable.svg");
     const nextWorktableIndex = panelIndexByImage(scene, "109_2.4_worktable-next.svg");
-    const lastIndex = Math.max(scene.panels.length - 1, 0);
+    // The scene's last slide — not counting an epilogue (5.3's Berlin slides),
+    // which דלג never jumps into: it stops on the last slide of the story itself.
+    let lastIndex = Math.max(scene.panels.length - 1, 0);
+    while (lastIndex > 0 && scene.panels[lastIndex]?.epilogue) lastIndex -= 1;
     // Past the next-tasks worktable (the closing "go to sleep" monologue) → skip
     // to the end of the scene.
     if (nextWorktableIndex >= 0 && state.panelIndex > nextWorktableIndex) return lastIndex;

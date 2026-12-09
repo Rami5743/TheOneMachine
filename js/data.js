@@ -4699,6 +4699,21 @@ const SCENES = {
           { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
           { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
         ]
+      },
+      {
+        "comment": "Epilogue, only from age 14 (minAge): a few months later — the bomb over Berlin. Both slides are marked epilogue so דלג stops at 'קיבלת'.",
+        "image": "assets/panels/321_5.3_months-later.svg",
+        "year": "",
+        "minAge": 14,
+        "epilogue": true,
+        "read": "כעבור מספר חודשים"
+      },
+      {
+        "image": "assets/panels/322_5.3_berlin-1945.svg",
+        "year": "ברלין 1945",
+        "minAge": 14,
+        "epilogue": true,
+        "read": "ברלין 1945"
       }
     ]
   }
