@@ -8,11 +8,64 @@
   <!-- Livesay's visit, step 3: the human computers' office, Livesay with the women at the calculators (art: drafts/ibm-room/1943-livesay-mici-teller.jpg). -->
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="office.jpg" xlink:href="office.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-naomiLivesay"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="naomiLivesay"
+     data-aria-label="נעמי לייבסיי"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="945.00"
+     y="220.00"
+     width="320.00"
+     height="370.00" />
+  <rect
+     id="hotspot-panel-object-miciTeller"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="miciTeller"
+     data-aria-label="מיצי טלר"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="200.00"
+     y="410.00"
+     width="440.00"
+     height="676.00" />
+  <rect
+     id="hotspot-panel-object-slideRule"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="slideRule"
+     data-aria-label="סרגל לוגריתמי"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="750.00"
+     y="860.00"
+     width="540.00"
+     height="205.00" />
+  <rect
+     id="hotspot-panel-object-slideRuleHeld"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="slideRuleHeld"
+     data-aria-label="סרגל לוגריתמי"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="1045.00"
+     y="592.00"
+     width="255.00"
+     height="98.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 349.512,40 H 926.488 C 939.496,40 946,47.333 946,62.000 V 140.000 L 985.000,292.000 L 946,185.000 V 189.000 C 946,203.667 939.496,211.000 926.488,211.000 H 349.512 C 336.504,211.000 330,203.667 330,189.000 V 62.000 C 330,47.333 336.504,40 349.512,40 Z" fill="#ffffff" stroke="#000000"
-       stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
-    <text id="bubble-text" text-anchor="start" direction="rtl" unicode-bidi="plaintext"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="918" y="80.0" id="tspan1">הי, אתה הבחור של פרופסור פון-נוימן.</tspan><tspan x="918" y="130.5" id="tspan2">אתה יכול לחזור לעמדה שלך, אגש</tspan><tspan x="918" y="181.0" id="tspan3">אליך עוד מספר דקות.</tspan></text>
+    <path id="speech-bubble" d="M 332.857,30 H 914.424 c 20.5759,0 20.5759,0 20.5759,26 V 168.000 L 968,262 L 935,206.000 c 0,26 0,26 -20.5759,26 H 332.857 c -20.5759,0 -20.5759,0 -20.5759,-26 V 56 c 0,-26 0,-26 20.5759,-26 z" fill="#ffffff" stroke="#000000"
+       stroke-width="4.11818" stroke-linejoin="round" stroke-linecap="round" />
+    <text xml:space="preserve" id="bubble-text"
+       style="font-weight:400;font-size:38px;line-height:1.4737;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;direction:rtl;unicode-bidi:plaintext;text-anchor:middle;fill:#000000;stroke:none"
+       x="623.641" y="82.000"><tspan sodipodi:role="line" x="623.641" y="82.000">הי, אתה הבחור של פרופסור</tspan><tspan sodipodi:role="line" x="623.641" y="138.000">פון-נוימן. אתה יכול לחזור לעמדה</tspan><tspan sodipodi:role="line" x="623.641" y="194.000">שלך, אגש אליך עוד מספר דקות.</tspan></text>
   </g>
 </svg>

@@ -14690,6 +14690,18 @@
   // The corridor's way on is its entrance door (the "computers" door on the left),
   // in percent of the 1448x1086 slide; there is no המשך button on that slide.
   const LIVESAY_DOOR = { left: 15.9, top: 0.9, width: 21.4, height: 85.6 };
+  // The office slide's info zones (Livesay, Mici Teller, the slide rules): the
+  // same "panel-object" windows as on the story slides. The rects in office.svg
+  // place them; these percentages are the fallback.
+  const LIVESAY_OFFICE_PANEL = {
+    image: "assets/hints/livesay/office.svg",
+    hotspots: [
+      { action: "panel-object", objectId: "naomiLivesay", ariaLabel: "נעמי לייבסיי", left: 65.3, top: 20.3, width: 22.1, height: 34.1 },
+      { action: "panel-object", objectId: "miciTeller", ariaLabel: "מיצי טלר", left: 13.8, top: 37.8, width: 30.4, height: 62.2 },
+      { action: "panel-object", objectId: "slideRule", ariaLabel: "סרגל לוגריתמי", left: 51.8, top: 79.2, width: 37.3, height: 18.9 },
+      { action: "panel-object", objectId: "slideRuleHeld", ariaLabel: "סרגל לוגריתמי", left: 72.2, top: 54.5, width: 17.6, height: 9.0 }
+    ]
+  };
 
   // Livesay belongs to the arithmetic exercises of the binary booklet only, as
   // opened in the 2.5 warehouse: not a booklet solution played from the
@@ -14721,6 +14733,7 @@
           <div class="image-frame">
             <div class="image-shell">
               <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${["המחסן", "המסדרון", "משרד המחשבים"][step]}" role="img"></object>
+              ${step === 2 ? renderHotspots(LIVESAY_OFFICE_PANEL) + renderPanelObjectPopover(LIVESAY_OFFICE_PANEL) : ""}
               ${step === 1 ? `<button class="panel-hotspot livesay-door" data-action="livesay-door" type="button" aria-label="הדלת לחדר המחשבים" style="left:${LIVESAY_DOOR.left}%;top:${LIVESAY_DOOR.top}%;width:${LIVESAY_DOOR.width}%;height:${LIVESAY_DOOR.height}%"></button>` : ""}
             </div>
           </div>
@@ -14745,7 +14758,7 @@
       return;
     }
     // Back at the workbench: the hint the learner asked for opens now.
-    setState({ livesayVisit: null, livesayMet: true, livesayBubblePending: true }, false);
+    setState({ livesayVisit: null, livesayMet: true, livesayBubblePending: true, panelObjectDialog: null }, false);
     binOpenHints();
     if (state.notebook?.dialog !== "hints" && state.livesayBubblePending) {
       setState({ livesayBubblePending: false, livesayBubble: true }, false);

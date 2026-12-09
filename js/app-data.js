@@ -1677,6 +1677,24 @@ And ו־Not הם כרטיסים שמבצעים חישוב.`,
   };
 
   const PANEL_OBJECTS = {
+    // The human computers' office in Livesay's visit (2.5). Neither woman has a
+    // Hebrew Wikipedia or a Grokipedia page, so they link to English Wikipedia.
+    naomiLivesay: {
+      label: "נעמי לייבסיי",
+      url: "https://en.wikipedia.org/wiki/Naomi_Livesay"
+    },
+    miciTeller: {
+      label: "מיצי טלר",
+      url: "https://en.wikipedia.org/wiki/Augusta_H._Teller"
+    },
+    slideRule: {
+      label: "סרגל לוגריתמי",
+      url: "https://he.wikipedia.org/wiki/סרגל_חישוב"
+    },
+    slideRuleHeld: {
+      label: "סרגל לוגריתמי",
+      url: "https://he.wikipedia.org/wiki/סרגל_חישוב"
+    },
     dosimeter: {
       label: "תא עיפרון",
       url: "https://grokipedia.com/page/quartz_fiber_dosimeter",
