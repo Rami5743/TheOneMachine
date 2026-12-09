@@ -6598,18 +6598,15 @@ body.prog-marking .prog-label-input {
   direction: ltr;
   pointer-events: none;
 }
+/* Her head cut out of the art (transparent background), no frame around it. */
 .livesay-portrait {
-  width: 104px;
-  height: 104px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid #f3e3bf;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.55);
-  background: #2a2117;
+  width: 128px;
+  height: auto;
+  filter: drop-shadow(0 6px 10px rgba(0,0,0,0.6));
 }
 .livesay-bubble {
   position: relative;
-  margin-top: 18px;
+  margin-top: 56px;
   max-width: min(360px, 60vw);
   padding: 12px 16px;
   border: 3px solid #000;

@@ -14816,7 +14816,7 @@
     return `
       ${bubble ? `<button class="livesay-dismiss" data-action="livesay-dismiss" type="button" aria-label="סגור"></button>` : ""}
       <div class="livesay-corner${bubble ? " is-speaking" : ""}" aria-hidden="${bubble ? "false" : "true"}">
-        <img class="livesay-portrait" src="assets/hints/livesay/portrait.jpg" alt="נעמי לייבסיי" />
+        <img class="livesay-portrait" src="assets/hints/livesay/portrait.png" alt="נעמי לייבסיי" />
         ${bubble ? `<div class="livesay-bubble" role="status">${esc(adaptGender(LIVESAY_ALONE_TEXT))}</div>` : ""}
       </div>`;
   }
