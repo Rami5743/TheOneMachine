@@ -5,3 +5,13 @@
   מקור: B. J. Archer, "The Los Alamos Computing Facility during the Manhattan
   Project", איור 8, עמוד 11 (LA-UR-21-20164), https://arxiv.org/abs/2103.05705 .
   התמונה עצמה מארכיון National Security Research Center של מעבדת לוס אלמוס.
+
+- `human-computers-room-1943.jpg` — חדר של מחשבות אנושיות עם מכונות חישוב
+  שולחניות, 1943. לא בלוס אלמוס: מרכז המחקר Ames של NACA, מעבדות נתוני מנהרת
+  הרוח בגודל 16 רגל. משמש רפרנס לסגנון החדר של קבוצת החישוב הידני T-5 (מרי
+  פרנקל) בלוס אלמוס, שאין ממנו תמונה ידועה. מקור: NASA, ‏ARC-1943-AAL-4961,
+  https://images.nasa.gov/details/ARC-1943-AAL-4961 (נחלת הכלל).
+  הבדלים מהחדר בלוס אלמוס (לפי N. Lewis, "Trinity by the Numbers",
+  arXiv:2103.06211): שם זה היה בניין עץ שנבנה בחופזה, בקומה השנייה, מעל חדר
+  מכונות יבמ; כמעט רק מכונות Marchant; 5–6 מחשבות במשמרת; רעש ואבק מהחלונות
+  הפתוחים.
