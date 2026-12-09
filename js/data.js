@@ -4549,7 +4549,7 @@ const SCENES = {
       {
         "image": "assets/panels/307_5.3_from-prison.svg",
         "year": "08:30",
-        "read": "אופנהיימר: וואו, זה באמת מכונה מדהימה. היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא...",
+        "read": "אופנהיימר: וואו, זו באמת מכונה מדהימה. היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא...",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
