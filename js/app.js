@@ -4242,7 +4242,7 @@
   // to the worktable note.
   function aluDoneMonologueTarget() {
     const chapter = chapterById("chapter-9");
-    const index = panelIndexByImage(sceneByChapter(chapter), "141_2.6_alu-done-1.svg");
+    const index = panelIndexByImage(sceneByChapter(chapter), "144_2.6_alu-done-1.svg");
     return storyTarget(chapter, index >= 0 ? index : 0);
   }
 
@@ -4530,7 +4530,7 @@
     const scene = SCENES["simple-computer"] || { panels: [] };
     // It opens on "what is left to build" — the slide before it is the closing
     // word of chapter 4.0's work, not part of this.
-    const index = panelIndexByImage(scene, "188_4.1_alu-to-cpu.svg");
+    const index = panelIndexByImage(scene, "191_4.1_alu-to-cpu.svg");
     return Number.isInteger(index) && index >= 0 ? index : 1;
   }
 
@@ -4538,7 +4538,7 @@
     const scene = SCENES["simple-computer"] || { panels: [] };
     // It ends on the control unit — what the computer is MADE of. What follows
     // (the instruction's layout and the worked examples) is another subject.
-    const index = panelIndexByImage(scene, "199_4.1_control-unit.svg");
+    const index = panelIndexByImage(scene, "202_4.1_control-unit.svg");
     return Number.isInteger(index) && index >= 0 ? index : Math.max(scene.panels.length - 1, 0);
   }
 
@@ -4547,13 +4547,13 @@
   // warning that a reset keeps the memory) belongs to the tasks, not to this.
   function loopsStoryStartIndex() {
     const scene = SCENES["demonstrations"] || { panels: [] };
-    const index = panelIndexByImage(scene, "265_5.1_babbage-lovelace.svg");
+    const index = panelIndexByImage(scene, "268_5.1_babbage-lovelace.svg");
     return Number.isInteger(index) && index >= 0 ? index : 0;
   }
 
   function loopsStoryEndIndex() {
     const scene = SCENES["demonstrations"] || { panels: [] };
-    const index = panelIndexByImage(scene, "269_5.1_why-loops.svg");
+    const index = panelIndexByImage(scene, "272_5.1_why-loops.svg");
     return Number.isInteger(index) && index >= 0 ? index : Math.max(scene.panels.length - 1, 0);
   }
 
@@ -7908,7 +7908,7 @@
     const chapter = chapterById("chapter-18");
     const scene = chapter ? sceneByChapter(chapter) : null;
     if (!scene) return {};
-    const idx = panelIndexByImage(scene, "245_4.3_groves-message.svg");
+    const idx = panelIndexByImage(scene, "248_4.3_groves-message.svg");
     if (idx < 0) return {};
     return { ...storyTarget(chapter, idx), replayNonce: state.replayNonce + 1 };
   }
@@ -10638,7 +10638,7 @@
     const chapter = chapterById("chapter-16");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return { screen: "story" };
-    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("235_4.2_build-room.svg"));
+    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("238_4.2_build-room.svg"));
     return {
       screen: "story",
       chapterId: chapter.id,
@@ -10787,7 +10787,7 @@
     const chapter = chapterById("chapter-19");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return { screen: "story" };
-    const idx = panelIndexByImage(scene, "259_4.4_build-room.svg");
+    const idx = panelIndexByImage(scene, "262_4.4_build-room.svg");
     return {
       screen: "story",
       chapterId: chapter.id,
@@ -10809,7 +10809,7 @@
     if (!allDone) return { ...jumpReturnTarget(), jumpNoteList: true, infoDialog: null };
     const chapter = chapterById("chapter-19");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
-    const idx = scene ? panelIndexByImage(scene, "260_4.4_we-did-it.svg") : -1;
+    const idx = scene ? panelIndexByImage(scene, "263_4.4_we-did-it.svg") : -1;
     if (idx < 0) return { ...jumpReturnTarget(), jumpNoteList: false, infoDialog: "המשך יבוא..." };
     return {
       ...transientUiClearPatch(),
@@ -10873,8 +10873,8 @@
   // the learner is concerned.
   function demoRoomImage() {
     return taskCompleted("demo-infinite-loop")
-      ? "274_5.1_demo-room-done.svg"
-      : "273_5.1_demo-room.svg";
+      ? "277_5.1_demo-room-done.svg"
+      : "276_5.1_demo-room.svg";
   }
 
   // …which is why the arrows step straight over whichever of the pair is not the
@@ -10883,7 +10883,7 @@
   function panelHiddenAtIndex(scene, index) {
     const panel = scene && scene.panels ? scene.panels[index] : null;
     if (!panel) return false;
-    if (!panelImageIs(panel, "273_5.1_demo-room.svg") && !panelImageIs(panel, "274_5.1_demo-room-done.svg")) return false;
+    if (!panelImageIs(panel, "276_5.1_demo-room.svg") && !panelImageIs(panel, "277_5.1_demo-room-done.svg")) return false;
     return !panelImageIs(panel, demoRoomImage());
   }
 
@@ -11006,7 +11006,7 @@
     const chapter = chapterById("chapter-21");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return { screen: "story" };
-    const idx = panelIndexByImage(scene, "279_5.2_room.svg");
+    const idx = panelIndexByImage(scene, "282_5.2_room.svg");
     return {
       screen: "story",
       chapterId: chapter.id,
@@ -11022,7 +11022,7 @@
     const chapter = chapterById("chapter-21");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return null;
-    const idx = panelIndexByImage(scene, "280_5.2_all-works.svg");
+    const idx = panelIndexByImage(scene, "283_5.2_all-works.svg");
     if (idx < 0) return null;
     return { screen: "story", chapterId: chapter.id, sceneId: chapter.sceneId,
              panelIndex: idx, started: true };
@@ -15227,7 +15227,7 @@
   function exitSubtractionDemoToStory() {
     const chapter = chapterById("chapter-9");
     const scene = sceneByChapter(chapter);
-    const idx = panelIndexByImage(scene, "145_2.6_alu-done-2.svg");
+    const idx = panelIndexByImage(scene, "148_2.6_alu-done-2.svg");
     setState({
       ...transientUiClearPatch(),
       screen: "story",
@@ -18671,14 +18671,14 @@
 
     // The 2.6 closing monologue's teaser slide ("הנה תראה משהו מגניב:") leads into
     // the scripted subtraction demo on the workbench (not another story panel).
-    if (state.screen === "story" && String(currentPanel()?.image || "").includes("145_2.6_alu-done-2.svg")) {
+    if (state.screen === "story" && String(currentPanel()?.image || "").includes("148_2.6_alu-done-2.svg")) {
       return openSubtractionDemo();
     }
     // Chapter 3.1 (flip-flop): panel130's "המשך" ("הנה, תנסה לחבר את ה-NOT
     // במעגל") hands the player straight into the clocked (sequential) table. Keyed
     // to panel130 specifically — the warehouse "more memory" panels (131–134) come
     // AFTER the table (reached from finishMuxDemo) and must NOT re-enter it.
-    if (state.screen === "story" && state.chapterId === "chapter-10" && String(currentPanel()?.image || "").includes("148_3.1_try-not-loop.svg")) {
+    if (state.screen === "story" && state.chapterId === "chapter-10" && String(currentPanel()?.image || "").includes("151_3.1_try-not-loop.svg")) {
       return enterClockedTable();
     }
 
@@ -18686,7 +18686,7 @@
     // closing message (what replaced the punched tape, and where RAM sits beside
     // long-term storage), and dismissing THAT is what walks on into 3.4.
     if (state.screen === "story"
-        && String(currentPanel()?.image || "").includes("163_3.3_ram-volatile.svg")) {
+        && String(currentPanel()?.image || "").includes("166_3.3_ram-volatile.svg")) {
       return setState({ aluIntroDialog: { page: 0, taskId: RAM_OUTRO_KEY }, infoDialog: null });
     }
 
@@ -19326,7 +19326,7 @@
     // The FF explanation ends chapter 3.1 and opens chapter 3.2 (רגיסטרים),
     // whose first slide is panel131 ("we need much more memory").
     const scene = SCENES["registers"];
-    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("149_3.2_more-memory.svg"));
+    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("152_3.2_more-memory.svg"));
     setState({
       ...transientUiClearPatch(),
       screen: "story",
@@ -22791,7 +22791,7 @@
         const allMemoryDone = (typeof MEMORY_TASKS !== "undefined" ? MEMORY_TASKS : []).every((t) => completedTasks.includes(t.id));
         if (allMemoryDone) {
           const scene = SCENES["registers"];
-          const idx = scene.panels.findIndex((p) => String(p.image || "").includes("154_3.2_good-work.svg"));
+          const idx = scene.panels.findIndex((p) => String(p.image || "").includes("157_3.2_good-work.svg"));
           return setState({
             screen: "story", chapterId: "chapter-11", sceneId: "registers",
             panelIndex: idx >= 0 ? idx : scene.panels.length - 1,
@@ -22887,18 +22887,18 @@
   // slide that opens once the last RAM card is built, to the last slide of the
   // chapter — whose "המשך" opens the closing message rather than walking on.
   function ramStoryStartIndex() {
-    const index = panelIndexByImage(SCENES["ram"], "160_3.3_ram-thousand.svg");
+    const index = panelIndexByImage(SCENES["ram"], "163_3.3_ram-thousand.svg");
     return Number.isInteger(index) && index >= 0 ? index : 0;
   }
 
   function ramStoryEndIndex() {
-    const index = panelIndexByImage(SCENES["ram"], "163_3.3_ram-volatile.svg");
+    const index = panelIndexByImage(SCENES["ram"], "166_3.3_ram-volatile.svg");
     return Number.isInteger(index) && index >= 0 ? index : SCENES["ram"].panels.length - 1;
   }
 
   function ramEpilogueTarget() {
     const chapter = chapterById("chapter-12");
-    const index = panelIndexByImage(SCENES["ram"], "160_3.3_ram-thousand.svg");
+    const index = panelIndexByImage(SCENES["ram"], "163_3.3_ram-thousand.svg");
     return Number.isInteger(index) && index >= 0 ? storyTarget(chapter, index) : null;
   }
 
@@ -24613,7 +24613,7 @@
       };
       if (allMemoryDone) {
         const scene = SCENES["registers"];
-        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("154_3.2_good-work.svg"));
+        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("157_3.2_good-work.svg"));
         return setState({
           screen: "story", chapterId: "chapter-11", sceneId: "registers",
           panelIndex: idx >= 0 ? idx : scene.panels.length - 1, started: true,
@@ -24842,7 +24842,7 @@
       const allMemoryDone = (typeof MEMORY_TASKS !== "undefined" ? MEMORY_TASKS : []).every((t) => completedTasks.includes(t.id));
       if (allMemoryDone) {
         const scene = SCENES["registers"];
-        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("154_3.2_good-work.svg"));
+        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("157_3.2_good-work.svg"));
         return setState({
           screen: "story", chapterId: "chapter-11", sceneId: "registers",
           panelIndex: idx >= 0 ? idx : scene.panels.length - 1,
@@ -25773,9 +25773,9 @@
     // learner is standing in is the one that only exists BECAUSE it was written.
     // Step back to the room as it was, so the counters are on the floor again.
     const backToRoom = state.screen === "story"
-      && panelImageIs(currentPanel(), "274_5.1_demo-room-done.svg")
+      && panelImageIs(currentPanel(), "277_5.1_demo-room-done.svg")
       && idSet.has("demo-infinite-loop")
-      ? { panelIndex: Math.max(panelIndexByImage(currentScene(), "273_5.1_demo-room.svg"), 0),
+      ? { panelIndex: Math.max(panelIndexByImage(currentScene(), "276_5.1_demo-room.svg"), 0),
           replayNonce: state.replayNonce + 1 }
       : {};
     setState({
@@ -26111,7 +26111,7 @@
     if (!scene) return null;
     const afterLibrary = panelIndexByImage(scene, "115_2.5_library-vn.svg");
     const booklet = panelIndexByImage(scene, "120_2.5_workshop.svg");
-    const noteTasks = panelIndexByImage(scene, "134_2.5_worktable.svg");
+    const noteTasks = panelIndexByImage(scene, "137_2.5_worktable.svg");
     const p = state.panelIndex;
     if (afterLibrary >= 0 && p < afterLibrary) return afterLibrary;
     if (booklet >= 0 && p < booklet) return booklet;
@@ -26125,7 +26125,7 @@
   // the closing monologue and the subtraction demo — "דלג" jumps to chapter 3.1.
   function aluWorktablePanelIndex() {
     const scene = currentScene();
-    return scene ? panelIndexByImage(scene, "140_2.6_alu-worktable.svg") : -1;
+    return scene ? panelIndexByImage(scene, "143_2.6_alu-worktable.svg") : -1;
   }
   function aluAtWorktable() {
     if (currentChapter()?.id !== "chapter-9") return false;

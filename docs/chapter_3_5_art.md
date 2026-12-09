@@ -7,12 +7,12 @@
 
 | הקובץ | מה מופיע בו | באילו שקפים |
 | --- | --- | --- |
-| `assets/panels/178_3.6_dosimeter-placed.jpg` | פון-נוימן נשען פנימה ומניח את תא העיפרון על השולחן | שקף 3 (ללא מילים) |
-| `assets/panels/179_3.6_dosimeter-brief.jpg` | פון-נוימן עומד בדלת ותא העיפרון מונח על השולחן | שקפים 4 (התדריך) ו-5 (ההקלקה) |
-| `assets/panels/149_3.2_more-memory.jpg` | אותו חדר בלי תא העיפרון (הציור מפרק 3.1) | שקפים 1, 2 ו-6 |
-| `assets/panels/182_3.6_project-y.jpg` | ההאנגר במדבר — PROJECT Y, BLDG. 1, מאחורי שלטי הקרינה | שקף 7 (ללא מילים) |
-| `assets/panels/183_3.6_hangar-space.jpg` | מבפנים: פון-נוימן בין חביות הפסולת הרדיואקטיבית | שקפים 8 ו-9 |
-| `assets/panels/185_3.6_hangar-objects.jpg` | אותו האנגר אחרי שפון-נוימן הלך — החביות והפופי | שקף 10 (איזורי ההקלקה) |
+| `assets/panels/181_3.6_dosimeter-placed.jpg` | פון-נוימן נשען פנימה ומניח את תא העיפרון על השולחן | שקף 3 (ללא מילים) |
+| `assets/panels/182_3.6_dosimeter-brief.jpg` | פון-נוימן עומד בדלת ותא העיפרון מונח על השולחן | שקפים 4 (התדריך) ו-5 (ההקלקה) |
+| `assets/panels/152_3.2_more-memory.jpg` | אותו חדר בלי תא העיפרון (הציור מפרק 3.1) | שקפים 1, 2 ו-6 |
+| `assets/panels/185_3.6_project-y.jpg` | ההאנגר במדבר — PROJECT Y, BLDG. 1, מאחורי שלטי הקרינה | שקף 7 (ללא מילים) |
+| `assets/panels/186_3.6_hangar-space.jpg` | מבפנים: פון-נוימן בין חביות הפסולת הרדיואקטיבית | שקפים 8 ו-9 |
+| `assets/panels/188_3.6_hangar-objects.jpg` | אותו האנגר אחרי שפון-נוימן הלך — החביות והפופי | שקף 10 (איזורי ההקלקה) |
 
 > הציור של ההאנגר הגיע בגודל 1536×1024 (יחס 3:2) ולא בגודל השקף (4:3), אז חתכתי
 > אותו לרוחב המתאים — 100 פיקסלים מהצד השמאלי (מדבר ריק) ו-71 מימין — כך שכל
@@ -55,8 +55,8 @@
 
 | השקף | המלבנים שבתוכו |
 | --- | --- |
-| `180_3.6_dosimeter-pick.svg` | `hotspot-panel-object-dosimeter` — תא העיפרון |
-| `185_3.6_hangar-objects.svg` | `hotspot-panel-object-nuclear-waste` (החביות בקיר הימני), `hotspot-panel-object-nuclear-waste-left` (החביות ליד הדלת), `hotspot-panel-object-popy` (המכשיר על השולחן) |
+| `183_3.6_dosimeter-pick.svg` | `hotspot-panel-object-dosimeter` — תא העיפרון |
+| `188_3.6_hangar-objects.svg` | `hotspot-panel-object-nuclear-waste` (החביות בקיר הימני), `hotspot-panel-object-nuclear-waste-left` (החביות ליד הדלת), `hotspot-panel-object-popy` (המכשיר על השולחן) |
 
 ### איך מזיזים אזור הקלקה
 

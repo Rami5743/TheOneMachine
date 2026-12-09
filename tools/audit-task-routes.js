@@ -75,7 +75,7 @@ push(/panelIndexByImage\([^,]+,\s*"([^"]+)"/g, 1);
 push(/panelImageIs\([^,]+,\s*"([^"]+)"/g, 1);
 push(/\.includes\("([0-9]{3}_[^"]+)"\)/g, 1);
 push(/\.includes\("(panel[^"]*)"\)/g, 1);          // the OLD naming, always stale now
-// A room/behaviour keyed on a panel's file stem: stem === "170_3.4_ports-worktable"
+// A room/behaviour keyed on a panel's file stem: stem === "173_3.4_ports-worktable"
 push(/stem\s*===\s*"([^"]+)"/g, 1);
 push(/panel\s*===\s*"([^"]+)"/g, 1);
 const stem = (n) => String(n).replace(/\.[a-z0-9]+$/i, '');

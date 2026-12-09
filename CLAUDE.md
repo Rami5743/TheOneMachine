@@ -127,7 +127,7 @@ We do NOT push to main casually — but when I explicitly ask to push to main / 
 ## Panel / SVG convention (IMPORTANT)
 
 **File names are the running order.** A panel is named
-`NNN_<chapter>_<slug>.svg` — `001_1.1_einstein-letter.svg`, `235_4.2_build-room.svg`
+`NNN_<chapter>_<slug>.svg` — `001_1.1_einstein-letter.svg`, `238_4.2_build-room.svg`
 — where NNN is the slide's position in the WHOLE game, counted through CHAPTERS
 in order and each scene's panels in order. So sorting the folder by name is
 reading the game front to back, and the chapter is on the file. Its raster carries
@@ -153,11 +153,11 @@ In `js/data.js` a panel is `{ image, read, ... }`:
 ### Renaming a panel breaks behaviour SILENTLY — run the audit
 
 Code keys behaviour to panel **file stems**, in two places:
-- `js/app.js` — `panelIndexByImage(scene, "170_3.4_ports-worktable.svg")`,
+- `js/app.js` — `panelIndexByImage(scene, "173_3.4_ports-worktable.svg")`,
   `panelImageIs(panel, …)`, `String(panel.image).includes(…)`: "go back to the
   build room", "is this the worktable slide", "which slide opens the booklet".
 - `js/warehouse-hotspots.js` — `warehouseKind()` maps a slide's stem to a ROOM
-  (`stem === "170_3.4_ports-worktable"`). No match = the slide has **no
+  (`stem === "173_3.4_ports-worktable"`). No match = the slide has **no
   click-zones at all**, so the table/note/converters simply cannot be clicked.
   This is what "I can't click on the table in 3.4" was, twice.
 
@@ -217,7 +217,7 @@ three and had no zones at all.
 Story runs chapters 1.1–2.5. Chapter 2.5 (`arithmetic` scene) currently ends
 with: library → binary explanation → workshop → the binary booklet → (after
 completing it) the "bits-range" von Neumann dialogue (121_2.5_bits-1–129_2.5_add-4) →
-task handover (130_2.5_handover wordless, 131_2.5_doorway doorway speech, 134_2.5_worktable empty
+task handover (130_2.5_handover wordless, 131_2.5_doorway doorway speech, 137_2.5_worktable empty
 worktable). The worktable's tasks-note zone (`arith-tasks-note`) is a
 placeholder ("המשך יבוא...") — the arithmetic build tasks (2-digit adder,
 3-digit adder, multi-digit adder) are NOT yet implemented.
