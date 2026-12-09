@@ -5,7 +5,7 @@
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg">
-  <!-- Livesay's visit: the 2.5 warehouse (the corridor art is not ready yet, so this stands in for it too). -->
+  <!-- Livesay's visit, step 1: the 2.5 warehouse, asking whether to go find her. -->
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="warehouse.jpg" xlink:href="warehouse.jpg" />
 </svg>

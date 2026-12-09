@@ -6649,3 +6649,11 @@ body.prog-marking .prog-label-input {
   background: rgba(0,0,0,0.001);
   cursor: pointer;
 }
+
+/* Livesay's visit: the corridor's entrance door is the way on. */
+.livesay-door:hover,
+.livesay-door:focus-visible {
+  outline: 3px solid rgba(255, 214, 120, 0.85);
+  outline-offset: -3px;
+  background: rgba(255, 214, 120, 0.12);
+}

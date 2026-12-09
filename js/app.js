@@ -14686,7 +14686,17 @@
   const LIVESAY_ASK_TEXT = "אתה רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?";
   const LIVESAY_OFFICE_TEXT = "הי, אתה הבחור של פרופסור פון-נוימן. אתה יכול לחזור לעמדה שלך, אגש אליך עוד מספר דקות.";
   const LIVESAY_ALONE_TEXT = "בפעם הבאה תנסה להסתדר לבד, אנחנו לא רוצים שאנשים יתחילו לשאול שאלות.";
-  const LIVESAY_SLIDES = ["assets/hints/livesay/warehouse.svg", "assets/hints/livesay/warehouse.svg", "assets/hints/livesay/office.svg"];
+  const LIVESAY_SLIDES = ["assets/hints/livesay/warehouse.svg", "assets/hints/livesay/corridor.svg", "assets/hints/livesay/office.svg"];
+  // The corridor's way on is its entrance door (the "computers" door on the left),
+  // in percent of the 1448x1086 slide; there is no המשך button on that slide.
+  const LIVESAY_DOOR = { left: 15.9, top: 0.9, width: 21.4, height: 85.6 };
+
+  // Livesay belongs to the 2.5 warehouse arithmetic tasks only: a real build of
+  // one of them in chapter 2.5, not a solution replay or any other task.
+  function livesayTaskHere(taskId = workspaceTaskId()) {
+    return Boolean(taskId) && isArithTask(taskId) && state.screen === "workspace"
+      && state.chapterId === "chapter-8" && !state.explanationReplay && !state.solutionDialog;
+  }
 
   function renderLivesayVisit() {
     const visit = state.livesayVisit || {};
@@ -14708,13 +14718,14 @@
         <section class="image-stage image-stage-no-year">
           <div class="image-frame">
             <div class="image-shell">
-              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${step === 2 ? "משרד המחשבים" : "המחסן"}" role="img"></object>
+              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${["המחסן", "המסדרון", "משרד המחשבים"][step]}" role="img"></object>
+              ${step === 1 ? `<button class="panel-hotspot livesay-door" data-action="livesay-door" type="button" aria-label="הדלת לחדר המחשבים" style="left:${LIVESAY_DOOR.left}%;top:${LIVESAY_DOOR.top}%;width:${LIVESAY_DOOR.width}%;height:${LIVESAY_DOOR.height}%"></button>` : ""}
             </div>
           </div>
         </section>
         <div class="panel-spinner" data-panel-spinner aria-hidden="true"><span class="panel-spinner-icon">⏳</span></div>
         <section class="controls">
-          ${step === 0 ? "" : navButton("livesay-next", "arrow-left", "המשך", { primary: true })}
+          ${step === 2 ? navButton("livesay-next", "arrow-left", "המשך", { primary: true }) : ""}
           ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
         </section>
         ${ask}
@@ -14742,8 +14753,8 @@
   // Her portrait (top-left) while an arithmetic hint is open, and her line once
   // the first one closes; a click anywhere takes both away.
   function renderLivesayCorner() {
-    if (state.screen !== "workspace" || !state.livesayMet) return "";
-    const hintOpen = Boolean(state.hintDialog && isArithTask(state.hintDialog.taskId || workspaceTaskId()));
+    if (!state.livesayMet || !livesayTaskHere()) return "";
+    const hintOpen = Boolean(state.hintDialog);
     const bubble = state.livesayBubble;
     if (!hintOpen && !bubble) return "";
     return `
@@ -25574,7 +25585,7 @@
     if (!hintButtonVisible()) return;
     const taskId = workspaceTaskId();
     // The first hint of the arithmetic tasks is a trip to Naomi Livesay instead.
-    if (isArithTask(taskId) && !state.livesayMet) {
+    if (livesayTaskHere(taskId) && !state.livesayMet) {
       return setState({ livesayVisit: { step: 0, taskId }, hintDialog: null }, false);
     }
     const progress = hintProgress(taskId);
@@ -28090,7 +28101,7 @@
     if (event.key === "Tab" || event.metaKey || event.ctrlKey || event.altKey) return;
     event.preventDefault();
     event.stopImmediatePropagation();
-    if ((Number(state.livesayVisit.step) || 0) > 0 && (event.key === "ArrowLeft" || event.key === " " || event.key === "Enter")) {
+    if ((Number(state.livesayVisit.step) || 0) === 2 && (event.key === "ArrowLeft" || event.key === " " || event.key === "Enter")) {
       livesayVisitNext();
     }
   }, true);
@@ -29364,6 +29375,7 @@
     if (action === "livesay-try-more") return setState({ livesayVisit: null, screen: "workspace" }, false);
     if (action === "livesay-go") return setState({ livesayVisit: { ...state.livesayVisit, step: 1 }, replayNonce: state.replayNonce + 1 }, false);
     if (action === "livesay-next") return livesayVisitNext();
+    if (action === "livesay-door") return livesayVisitNext();
     if (action === "livesay-dismiss") return setState({ livesayBubble: false, livesayBubblePending: false }, false);
     if (action === "story-prompt-yes") return answerStoryPromptYes();
     if (action === "story-prompt-no") return setState({ storyPromptMinimized: currentPanel().image || null, panelObjectDialog: null }, false);
