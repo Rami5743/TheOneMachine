@@ -7,6 +7,30 @@
   <link rel="icon" type="image/svg" href="assets/icon.svg" />
   <link rel="apple-touch-icon" href="assets/icon.svg" />
   <link rel="stylesheet" href="css/styles.css?v=v292-livesay-door-1" />
+  <script>
+    // A host such as GitHub Pages lets the browser keep this page for minutes, so a
+    // returning visitor can run an old build. Fetch the page fresh; if its ?v=
+    // versions differ from the ones this copy loaded, reload once (the fetch has
+    // already refreshed the browser's copy).
+    (function () {
+      if (location.protocol === "file:" || !window.fetch) return;
+      var pattern = /(?:src|href)="([^"]*\?v=[^"]*)"/g;
+      var versions = function (html) { var out = [], m; while ((m = pattern.exec(html))) out.push(m[1]); return out.join(" "); };
+      var fresh = fetch(location.pathname, { cache: "reload" }).then(function (r) { return r.ok ? r.text() : ""; });
+      document.addEventListener("DOMContentLoaded", function () {
+        var here = Array.prototype.map.call(document.querySelectorAll('link[href*="?v="], script[src*="?v="]'), function (el) {
+          return el.getAttribute("href") || el.getAttribute("src");
+        }).join(" ");
+        fresh.then(function (html) {
+          var there = versions(html);
+          if (!there || there === here) return;
+          var key = "fresh-reload:" + there;
+          try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) { return; }
+          location.reload();
+        }).catch(function () {});
+      });
+    })();
+  </script>
 </head>
 <body>
   <div id="app" class="app"></div>
