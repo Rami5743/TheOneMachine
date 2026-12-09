@@ -2405,7 +2405,64 @@
   // Resolve a shared-data string to its feminine form for a girl player.
   function adaptGender(text) {
     if (!isFemalePlayer() || typeof text !== "string") return text;
-    return feminineTextMap().get(text) || text;
+    const hit = feminineTextMap().get(text);
+    if (hit) return hit;
+    return typeof window.feminizeHebrew === "function" ? window.feminizeHebrew(text) : text;
+  }
+
+  // Girl players: every interface text the game renders — hints, notes, dialogs,
+  // buttons, in app.js and in every view module — is written in the masculine.
+  // This observer runs js/feminine-text.js over whatever lands in the page.
+  // The story slides are <object> documents of their own and are not touched:
+  // they carry hand-made girl versions (femaleImage). An element can opt out
+  // with data-gender-keep.
+  const GENDER_ATTRS = ["aria-label", "title", "placeholder"];
+  const GENDER_SKIP_TAGS = new Set(["SCRIPT", "STYLE", "TEXTAREA", "INPUT", "OBJECT", "IFRAME", "CODE", "PRE"]);
+  function feminizeTree(root) {
+    const f = window.feminizeHebrew;
+    if (!root || typeof f !== "function") return;
+    const fixText = (node) => {
+      const v = node.nodeValue;
+      if (v && /[\u05D0-\u05EA]/.test(v)) { const g = f(v); if (g !== v) node.nodeValue = g; }
+    };
+    const fixAttrs = (el) => {
+      for (const a of GENDER_ATTRS) {
+        const v = el.getAttribute && el.getAttribute(a);
+        if (v && /[\u05D0-\u05EA]/.test(v)) { const g = f(v); if (g !== v) el.setAttribute(a, g); }
+      }
+    };
+    if (root.nodeType === 3) {
+      const p = root.parentElement;
+      if (p && !GENDER_SKIP_TAGS.has(p.tagName) && !p.isContentEditable && !p.closest("[data-gender-keep]")) fixText(root);
+      return;
+    }
+    if (root.nodeType !== 1 || GENDER_SKIP_TAGS.has(root.tagName) || root.closest("[data-gender-keep]")) return;
+    fixAttrs(root);
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        if (n.nodeType === 1) return GENDER_SKIP_TAGS.has(n.tagName) || n.isContentEditable || n.hasAttribute("data-gender-keep")
+          ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    let n;
+    while ((n = walker.nextNode())) { if (n.nodeType === 3) fixText(n); else fixAttrs(n); }
+  }
+  function installFeminineObserver() {
+    if (typeof MutationObserver !== "function" || !document.body) return;
+    const obs = new MutationObserver((muts) => {
+      if (!isFemalePlayer()) return;
+      for (const m of muts) {
+        if (m.type === "childList") m.addedNodes.forEach(feminizeTree);
+        else if (m.type === "characterData") feminizeTree(m.target);
+        else if (m.type === "attributes" && m.target.nodeType === 1 && !m.target.closest("[data-gender-keep]")) {
+          const v = m.target.getAttribute(m.attributeName);
+          if (v && typeof window.feminizeHebrew === "function") { const g = window.feminizeHebrew(v); if (g !== v) m.target.setAttribute(m.attributeName, g); }
+        }
+      }
+    });
+    obs.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: GENDER_ATTRS });
+    if (isFemalePlayer()) feminizeTree(document.body);
   }
 
   // Component & terminal structure model lives in js/component-model.js. Created
@@ -3817,7 +3874,7 @@
   }
 
   function speakCurrent() {
-    if (state.hintSlides) return speak(currentHintSlideReadText());
+    if (state.hintSlides) return speak(adaptGender(currentHintSlideReadText()));
     if (state.screen !== "story" || state.dialog) return;
     speak(panelReadText(currentPanel()));
   }
@@ -14760,7 +14817,8 @@
   function renderLivesayVisit() {
     const visit = state.livesayVisit || {};
     const step = Math.min(Math.max(Number(visit.step) || 0, 0), 2);
-    const image = LIVESAY_SLIDES[step];
+    // The office slide has a girl version ("הי, את הבחורה של פרופסור פון-נוימן").
+    const image = step === 2 && isFemalePlayer() ? "assets/hints/livesay/office_female.svg" : LIVESAY_SLIDES[step];
     const ask = step === 0 ? `
         <div class="dialog-overlay story-prompt-overlay" role="presentation">
           <section class="dialog-card dialog-card-small story-prompt-card" role="dialog" aria-modal="false" aria-label="${esc(LIVESAY_ASK_TEXT)}">
@@ -14799,7 +14857,7 @@
     if ((Number(visit.step) || 0) < 2) {
       const step = (Number(visit.step) || 0) + 1;
       setState({ livesayVisit: { ...visit, step }, replayNonce: state.replayNonce + 1 }, false);
-      if (step === 2) speak(LIVESAY_OFFICE_TEXT);
+      if (step === 2) speak(adaptGender(LIVESAY_OFFICE_TEXT));
       return;
     }
     // Back at the workbench: the hint the learner asked for opens now.
@@ -30480,6 +30538,7 @@
     if (workspaceNandMonologueActive()) requestAnimationFrame(positionWorkspaceNandMonologue);
   });
 
+  installFeminineObserver();
   render();
   loadMuxSolutionLayouts();
   loadSvgPinDefinitions().then((changed) => {
