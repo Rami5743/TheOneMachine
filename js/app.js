@@ -4082,7 +4082,7 @@
   function labeledButton(action, iconName, label, options = {}) {
     const classes = `btn labeled-btn${options.primary ? " btn-primary" : ""}`;
     const attrs = options.attrs ? ` ${options.attrs}` : "";
-    return `<button class="${classes}" data-action="${esc(action)}"${attrs}>${navIcon(iconName)}<span class="btn-label">${esc(label)}</span></button>`;
+    return `<button class="${classes}" data-action="${esc(action)}"${attrs}>${navIcon(iconName)}<span class="btn-label">${esc(label).replace(/\bGoogle\b/, '<span translate="no">Google</span>')}</span></button>`;
   }
 
   // "My cards" is a permanent menu entry, but in step-by-step mode it stays
@@ -5935,7 +5935,7 @@
           <h1>${esc(APP.title)}</h1>
           <p class="menu-subtitle">
             לומדה על פי הקורס
-            <a href="https://www.nand2tetris.org/" target="_blank" rel="noopener noreferrer">nand2tetris</a>
+            <a href="https://www.nand2tetris.org/" target="_blank" rel="noopener noreferrer" translate="no">nand2tetris</a>
             של נועם ניסן ושמעון שוקן
           </p>
           <div class="menu-buttons">
@@ -5972,11 +5972,25 @@
     const site = ext("https://www.nand2tetris.org/course", "אתר הקורס");
     const youtube = ext("https://www.youtube.com/results?search_query=nand2tetris+part+2", "ביוטיוב");
     const mail = `<a href="mailto:aizenr@gmail.com" dir="ltr">aizenr@gmail.com</a>`;
+    // Each paragraph is a sentence with slots: the links and the gendered words.
+    // In English the whole sentence is translated first, then the slots filled —
+    // translated piece by piece around the links it would not read as one text.
+    const en = Boolean(window.I18N && window.I18N.isEn());
+    const fill = (tpl, vals) => {
+      const t = en ? window.I18N.tr(tpl) : tpl;
+      return t.replace(/\{(\d+)\}/g, (_, n) => {
+        const v = vals[Number(n)];
+        return v.html ? v.html : (en ? window.I18N.tr(v) : v);
+      });
+    };
+    const link = (html) => ({ html });
     const paragraphs = [
-      `ברכותי! גמרת את כל המשחק!!! אילו היית בזמן הנכון במקום הנכון היית ${g("יכול", "יכולה")} לשנות את ההיסטוריה.`,
-      `${g("אתה יכול", "את יכולה")} לחזור אל המשחק, לשפר את הביצועים שלך ולהשיג עוד שיאים והישגים. ${g("אתה יכול", "את יכולה")} גם ללמוד את הקורס המקורי. המשחק הוא לפי החלק הראשון של הקורס, אבל הוא קצת פשוט יותר. הקורס זמין ב${course}. ההבדל המרכזי הוא שהקורס מכיל גם משימת כתיבת אסמבלר (בחיים האמתיים לא מדובר בגמד אלא בתוכנת מחשב שעושה את העבודה שלו). הקורס עושה את זה בפרק 6. ${g("אתה יכול", "את יכולה")} לקפוץ ישר לפרק הזה, אבל מומלץ לעבור גם על הפרקים האחרים. יש עוד כמה הבדלים קטנים, למשל, המעבד במשחק קצת יותר פשוט מאשר בקורס.`,
-      `החלק השני של הקורס לא פחות מעניין, אם כי יותר מאתגר. הוא זמין ב${site} והווידאואים זמינים ${youtube}. כרגע אין לי תוכנית לעשות משחק גם בשבילו. עיקר העבודה שם זה לכתוב קוד אמתי בשפות תכנות אמיתיות, כך שזה פחות מתאים למשחק. אשמח לשמוע את המחשבות שלך בנושא. אשמח גם לשמוע כל משוב אחר שיש לך.`,
-      `${g("אתה מוזמן", "את מוזמנת")} לכתוב לי ב־${mail}.`,
+      fill("ברכותי! גמרת את כל המשחק!!! אילו היית בזמן הנכון במקום הנכון היית {0} לשנות את ההיסטוריה.", [g("יכול", "יכולה")]),
+      fill("{0} לחזור אל המשחק, לשפר את הביצועים שלך ולהשיג עוד שיאים והישגים. {1} גם ללמוד את הקורס המקורי. המשחק הוא לפי החלק הראשון של הקורס, אבל הוא קצת פשוט יותר. הקורס זמין ב{2}. ההבדל המרכזי הוא שהקורס מכיל גם משימת כתיבת אסמבלר (בחיים האמתיים לא מדובר בגמד אלא בתוכנת מחשב שעושה את העבודה שלו). הקורס עושה את זה בפרק 6. {3} לקפוץ ישר לפרק הזה, אבל מומלץ לעבור גם על הפרקים האחרים. יש עוד כמה הבדלים קטנים, למשל, המעבד במשחק קצת יותר פשוט מאשר בקורס.",
+        [g("אתה יכול", "את יכולה"), g("אתה יכול", "את יכולה"), link(course), g("אתה יכול", "את יכולה")]),
+      fill("החלק השני של הקורס לא פחות מעניין, אם כי יותר מאתגר. הוא זמין ב{0} והווידאואים זמינים {1}. כרגע אין לי תוכנית לעשות משחק גם בשבילו. עיקר העבודה שם זה לכתוב קוד אמתי בשפות תכנות אמיתיות, כך שזה פחות מתאים למשחק. אשמח לשמוע את המחשבות שלך בנושא. אשמח גם לשמוע כל משוב אחר שיש לך.",
+        [link(site), link(youtube)]),
+      fill("{0} לכתוב לי ב־{1}.", [g("אתה מוזמן", "את מוזמנת"), link(mail)]),
       `להתראות,<br>רמי`
     ];
     return `
@@ -5997,7 +6011,7 @@
       <main class="screen about-screen">
         <section class="about-card">
           <h1>אודות</h1>
-          <p>זהו פיילוט ראשוני של לומדה לפי הקורס <a href="https://www.nand2tetris.org/" ${linkAttrs}>nand2tetris</a>.</p>
+          <p>זהו פיילוט ראשוני של לומדה לפי הקורס <a href="https://www.nand2tetris.org/" ${linkAttrs} translate="no">nand2tetris</a>.</p>
           <p>מטרת הלומדה היא להנגיש באופן פשוט וחווייתי את התשובה לשאלה "איך בונים מחשב?". הלומדה מיועדת לקהל רחב עם התמקדות בילדים ובני נוער. מתחת לגיל 10 מומלץ ליווי מבוגר. הלומדה מתאימה גם לבוגרים, אבל אם יש לכם את הבגרות והקשב ללמוד קורס ברמה אוניברסיטאית, עדיף ללמוד את <a href="https://campus.gov.il/course/huji-acd-huji-nand2tetris/" ${linkAttrs}>הקורס המקורי באתר קמפוס.il</a> ולבוא לבקר כאן, בשביל החוויה.</p>
           <p>יצירת הלומדה היא באישור יוצרי הקורס המקורי <a href="https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A9%D7%95%D7%A7%D7%9F" ${linkAttrs}>שמעון שוקן</a> ו<a href="https://he.wikipedia.org/wiki/%D7%A0%D7%A2%D7%9D_%D7%A0%D7%99%D7%A1%D7%9F" ${linkAttrs}>נעם ניסן</a>, אך הם אינם נושאים בכל אחריות לתוכן הלומדה.</p>
           <p>העלילה בלומדה שואבת השראה מאירועים היסטוריים, אך היא בדיונית לחלוטין. אל תשתמשו בה כדי ללמוד היסטוריה.</p>
@@ -29086,6 +29100,8 @@
       event.preventDefault();
       const language = flag.getAttribute("data-set-lang");
       if (state.settings.language !== language) setState({ settings: { ...state.settings, language } });
+      // Already in that language: still put it in the address, so it can be sent.
+      else if (window.I18N) window.I18N.set(language);
       return;
     }
     if (suppressNextClick) {

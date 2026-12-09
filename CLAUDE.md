@@ -220,6 +220,26 @@ three and had no zones at all.
     text that must stay as written, e.g. a quoted register signal.
   A new slide that addresses the player needs its `_female.svg` twin; a new UI string is
   usually covered by the observer, but check it as a girl.
+- **English version** — Hebrew stays the source; English is a layer over it.
+  - **Choosing it**: the flags at the top right (`langSwitch()`, `[data-set-lang]`) and the
+    language select in Settings set `state.settings.language` ("he" | "en"). An address with
+    `?lang=en` / `?lang=he` wins over the saved setting. `js/i18n.js` (loaded first, sync)
+    sets `<html lang dir>` and exposes `window.I18N` (`isEn()`, `tr()`, `asset()`, `read()`, `url()`).
+  - **Texts**: `js/i18n-en.js` holds the English (`exact`, `patterns` with `{n}` slots, slide
+    `reads`, `assets`, `urls`) — edit it directly. `installTranslationObserver()` translates
+    every text node and `aria-label`/`title`/`placeholder`/`alt`/`data-tooltip` in English, and
+    maps `<a href>` and `window.open` links through `urls`. `[data-i18n-keep]` is left as written.
+    A sentence the page splits into pieces (a link, a bold word or an `@[…]` run inside it) must
+    be translated WHOLE where it is built — see `binParagraphsHtml`, `renderGameEndDialog`,
+    the Nand monologue. Gender does not apply in English.
+  - **Slides**: an English slide is a twin `<name>_en.svg` (same art, English bubble), listed in
+    `assets`; its narration is `reads[<stem>]`. A slide with no twin shows the Hebrew file.
+    Other art with Hebrew words gets a twin too (`assets/components/source_en.svg`).
+  - **Direction**: CSS uses `var(--dir)` / `var(--start-side)`; truth tables mirror in English
+    (inputs first, output last); directional nav icons flip; the arrow keys swap.
+  - **Links in English**: never Hebrew Wikipedia — Grokipedia, else an English alternative.
+  - **A new Hebrew string, slide or link needs its English.** Run `node tools/i18n-coverage.js`
+    after any text change; it fails on every string, slide or Hebrew-Wikipedia link without one.
 - **Achievements** (`ACHIEVEMENTS` in app-data.js; page = `renderAchievements`): two columns (progress/special), "X מתוך Y" counts, earned-first then greyed locked ones (in see-everything). `renderAchievementIcon(id)` returns a unique colourful trophy SVG per achievement. Most unlocks are DERIVED in `syncAchievements()` from persistent state; one-shot ones are unlocked at their event site (`unlockAchievement(id)`), which arms a "new achievement" fly-to-topbar animation. Sibling modules earn achievements via the `APP.unlockAchievement` bridge.
 - **Explanations menu** (`EXPLANATION_SECTIONS`, `EXPLANATION_ITEMS`, `renderExplanationsMenu`, `startExplanation`): sections with in-game vs enrichment columns. Items are story replays, gate solutions, a routing-info dialog, or a paged text dialog ("מילים ובתים" → `renderWordsBytesDialog`, `state.wordsBytesDialog = {page}`). `unlockExplanation(id)` + fly animation.
 - **Binary booklet** (החוברת, chapter 2.5 / `chapter-8`, scene `arithmetic`): stages `["bin2dec","dec2bin","binadd"]` (`BIN_STAGES`). `state.binBookletDone`, `binFirstTryClean`, `binMenuResolved`. `binWalkthroughFinish` handles completion; when all three are first done it calls `goToBitsRange()` (the post-booklet plot dialogue), gated by `state.bitsRangeSeen` (also fired from `openBinaryBooklet` for players who finished earlier). Dev solve: Ctrl+Shift+9.

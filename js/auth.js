@@ -190,7 +190,7 @@
     } else {
       el.innerHTML =
         '<button data-auth-action="signin" type="button" aria-label="התחבר עם חשבון Google">' +
-        googleGlyph() + "<span>התחבר עם Google</span></button>";
+        googleGlyph() + "<span>התחבר עם <span translate=\"no\">Google</span></span></button>";
     }
   }
   document.addEventListener("click", function (event) {
