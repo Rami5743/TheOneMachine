@@ -4515,7 +4515,7 @@ const SCENES = {
       {
         "image": "assets/panels/304_5.3_anything-explained.svg",
         "year": "08:30",
-        "read": "פון נוימן: אבל זה לא העניין העיקרי, אנחנו יכולים לעשות כל דבר שאנחנו יכולים להסביר בצורה מסודרת. בשביל זה יש לנו את ההוראות.",
+        "read": "פון נוימן: אבל זה לא העניין העיקרי, אנחנו יכולים לעשות כל דבר שאנחנו יכולים להסביר בצורה מסודרת.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
@@ -4524,7 +4524,19 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/305_5.3_one-machine.svg",
+        "comment": "5.3: von Neumann points at the tape reader again (art and highlight as 295_5.3_show-instructions).",
+        "image": "assets/panels/305_5.3_instructions-for-it.svg",
+        "year": "08:30",
+        "read": "פון נוימן: בשביל זה יש לנו את ההוראות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
+      },
+      {
+        "image": "assets/panels/306_5.3_one-machine.svg",
         "year": "08:30",
         "read": "פון נוימן: היא יכולה לעשות כל מה שנגיד לה. זאת מכונה אחת שתחליף את כל מכונות החישוב.",
         "hotspots": [
@@ -4535,7 +4547,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/306_5.3_from-prison.svg",
+        "image": "assets/panels/307_5.3_from-prison.svg",
         "year": "08:30",
         "read": "אופנהיימר: וואו, זה באמת מכונה מדהימה. היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא...",
         "hotspots": [
@@ -4546,7 +4558,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/307_5.3_inefficient.svg",
+        "image": "assets/panels/308_5.3_inefficient.svg",
         "year": "08:30",
         "read": "פיינמן: מכונה פנטסטית, רק למה כתבתם הוראות כל-כך לא יעילות? בזמן שהיא מכפילה 2 מספרים תלת-ספרתיים, אני יכול לעשות את זה 3 פעמים בראש...",
         "hotspots": [
@@ -4557,7 +4569,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/308_5.3_lead-programming.svg",
+        "image": "assets/panels/309_5.3_lead-programming.svg",
         "year": "08:30",
         "read": "פון נוימן: זה מצוין שאתה אומר את זה. מה דעתך על להוביל את צוות התכנות של המכונה? אתה תוכל לתת לה את ההוראות הכי יעילות שתרצה.",
         "hotspots": [
@@ -4568,7 +4580,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/309_5.3_want-livesay.svg",
+        "image": "assets/panels/310_5.3_want-livesay.svg",
         "year": "08:30",
         "read": "פיינמן: אמ... אה... אני אשמח. אבל אני רוצה את נעמי לייבסיי איתי.",
         "hotspots": [
@@ -4579,7 +4591,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/310_5.3_brilliant.svg",
+        "image": "assets/panels/311_5.3_brilliant.svg",
         "year": "08:30",
         "read": "פיינמן: אני מזמן אמרתי לרוברט, שבחורה מבריקה כזאת לא הייתה צריכה לבזבז את הזמן על תואר במתמטיקה, היא הייתה צריכה להיות פיזיקאית.",
         "hotspots": [
@@ -4590,7 +4602,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/311_5.3_revolution.svg",
+        "image": "assets/panels/312_5.3_revolution.svg",
         "year": "08:30",
         "read": "פיינמן: אבל, עם הכישורים שלה, כאן היא תוכל לעשות מהפכה של ממש.",
         "hotspots": [
@@ -4601,7 +4613,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/312_5.3_me-too-math.svg",
+        "image": "assets/panels/313_5.3_me-too-math.svg",
         "year": "08:30",
         "read": "פון נוימן: אתה יודע שגם אני למדתי מתמטיקה?",
         "hotspots": [
@@ -4612,7 +4624,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/313_5.3_you-dont-count.svg",
+        "image": "assets/panels/314_5.3_you-dont-count.svg",
         "year": "08:30",
         "read": "פיינמן: אהא-אא, טוב, אתה לא נחשב...",
         "hotspots": [
@@ -4623,7 +4635,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/314_5.3_focus.svg",
+        "image": "assets/panels/315_5.3_focus.svg",
         "year": "08:30",
         "read": "אופנהיימר: חברים, להתמקד. דיק, אתה תעבוד עם לייבסיי על התוכנות למכונה המדהימה הזאת. אני מניח שג'וליוס אשקין יוכל להחליף אותך בניהול צוות 4. אבל אני צריך מישהו שיחליף את לייבסיי.",
         "hotspots": [
@@ -4634,7 +4646,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/315_5.3_ewing.svg",
+        "image": "assets/panels/316_5.3_ewing.svg",
         "year": "08:30",
         "read": "לייבסיי: פרופסור אופנהיימר, אני חושבת שאלינור יואינג תוכל לעשות עבודה מצוינת. היא אמנם חדשה, אבל היא הבן אדם החזק ביותר בצוות שלי.",
         "hotspots": [
@@ -4645,7 +4657,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/316_5.3_approved.svg",
+        "image": "assets/panels/317_5.3_approved.svg",
         "year": "08:30",
         "read": "אופנהיימר: מצוין. אני מאשר.",
         "hotspots": [
@@ -4656,7 +4668,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/317_5.3_one-more-request.svg",
+        "image": "assets/panels/318_5.3_one-more-request.svg",
         "year": "08:30",
         "read": "פיינמן: יש לי עוד בקשה אחת. אני רוצה את הבחור שבנה את המכונה לצוות החדש שלי.",
         "hotspots": [
@@ -4667,7 +4679,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/318_5.3_your-call.svg",
+        "image": "assets/panels/319_5.3_your-call.svg",
         "year": "08:30",
         "read": "אופנהיימר: ג'ון, החלטה שלך.",
         "hotspots": [
@@ -4678,7 +4690,7 @@ const SCENES = {
         ]
       },
       {
-        "image": "assets/panels/319_5.3_deal.svg",
+        "image": "assets/panels/320_5.3_deal.svg",
         "year": "08:30",
         "read": "פון נוימן: קיבלת.",
         "hotspots": [
