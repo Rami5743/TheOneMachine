@@ -6657,3 +6657,18 @@ body.prog-marking .prog-label-input {
   outline-offset: -3px;
   background: rgba(255, 214, 120, 0.12);
 }
+
+/* The closing letter over the main menu at the end of the game. */
+.pace-dialog-card.game-end-card {
+  width: min(94vw, 720px);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+}
+.game-end-body {
+  overflow-y: auto;
+  min-height: 0;
+  display: grid;
+  gap: 14px;
+}
+.game-end-body a { color: #8cc8ff; }

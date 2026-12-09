@@ -2078,6 +2078,8 @@
     // that the visit opened closes; livesayBubble = it is showing.
     livesayMet: false,
     livesayVisit: null,
+    // The closing letter shown over the main menu once the story's last slide is passed.
+    gameEndDialog: false,
     livesayBubblePending: false,
     livesayBubble: false,
     // "נקה התקדמות" on the exercise page, waiting for a yes.
@@ -3348,6 +3350,7 @@
 
   function transientUiClearPatch() {
     return {
+      gameEndDialog: false,
       livesayVisit: null,
       livesayBubblePending: false,
       livesayBubble: false,
@@ -3660,7 +3663,7 @@
     // normalizeLoadedState). Every other transient dialog stays cleared on save.
     return { ...value, soundOn: false, dialog: null, taskDialog: null, notTest: null, hintDialog: null, hintSlides: null, bitDialog: null, paceDialog: false, infoDialog: null, explRoutingInfo: null, componentMonologue: null, converterInfo: null, converterValueEdit: null, busesNoteList: false, arithNoteList: false, aluNoteList: false, portsNoteList: false, prgNoteList: false, aluIntroDialog: null, cardCreation: null, cardDeleteConfirm: null, binClearConfirm: false, noteClearConfirm: null, panelAnswer: null, panelObjectDialog: null, wordsBytesDialog: null, sheetDialog: null, sheetClearConfirm: null, sheetScratchCell: null, programDialog: null, programTaskId: null, programClearConfirm: null, programAssembler: null, programDestMenu: null, programJumpMenu: null, programNumberEdit: null, programCalcMenu: null, programInputMenu: null, programSelection: null, programTableSelection: null, programContextMenu: null, programManualTest: null, programRunTest: null, programHintOpen: null, programSolution: null, programSaveIntro: false,
       programSaveArrow: false, programSaveDialog: null, programSaveAsk: false, programSolutionAfterSave: false, programLoadDialog: false,
-      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, storyPromptMinimized: null, livesayVisit: null, livesayBubblePending: false, livesayBubble: false, workspace };
+      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, storyPromptMinimized: null, livesayVisit: null, livesayBubblePending: false, livesayBubble: false, gameEndDialog: false, workspace };
   }
 
   function stateForStorage() {
@@ -5793,7 +5796,36 @@
           <input type="file" data-progress-file-input accept="application/json,.json" hidden />
         </section>
       </main>
-      ${renderDialog()}`;
+      ${renderDialog()}
+      ${renderGameEndDialog()}`;
+  }
+
+  // The closing letter, shown over the main menu once the last slide of the
+  // story ("קיבלת") is passed. Rami's own words; the links are the only markup.
+  function renderGameEndDialog() {
+    if (!state.gameEndDialog) return "";
+    const g = genderText;
+    const ext = (href, text) => `<a href="${href}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`;
+    const course = ext("https://campus.gov.il/course/huji-acd-huji-nand2tetris/", "קמפוס.il");
+    const site = ext("https://www.nand2tetris.org/course", "אתר הקורס");
+    const youtube = ext("https://www.youtube.com/results?search_query=nand2tetris+part+2", "ביוטיוב");
+    const mail = `<a href="mailto:aizenr@gmail.com" dir="ltr">aizenr@gmail.com</a>`;
+    const paragraphs = [
+      `ברכותי! גמרת את כל המשחק!!! אילו היית בזמן הנכון במקום הנכון היית ${g("יכול", "יכולה")} לשנות את ההיסטוריה.`,
+      `${g("אתה יכול", "את יכולה")} לחזור אל המשחק, לשפר את הביצועים שלך ולהשיג עוד שיאים והישגים. ${g("אתה יכול", "את יכולה")} גם ללמוד את הקורס המקורי. המשחק הוא לפי החלק הראשון של הקורס, אבל הוא קצת פשוט יותר. הקורס זמין ב${course}. ההבדל המרכזי הוא שהקורס מכיל גם משימת כתיבת אסמבלר (בחיים האמתיים לא מדובר בגמד אלא בתוכנת מחשב שעושה את העבודה שלו). הקורס עושה את זה בפרק 6. ${g("אתה יכול", "את יכולה")} לקפוץ ישר לפרק הזה, אבל מומלץ לעבור גם על הפרקים האחרים. יש עוד כמה הבדלים קטנים, למשל, המעבד במשחק קצת יותר פשוט מאשר בקורס.`,
+      `החלק השני של הקורס לא פחות מעניין, אם כי יותר מאתגר. הוא זמין ב${site} והווידאואים זמינים ${youtube}. כרגע אין לי תוכנית לעשות משחק גם בשבילו. עיקר העבודה שם זה לכתוב קוד אמתי בשפות תכנות אמיתיות, כך שזה פחות מתאים למשחק. אשמח לשמוע את המחשבות שלך בנושא. אשמח גם לשמוע כל משוב אחר שיש לך.`,
+      `${g("אתה מוזמן", "את מוזמנת")} לכתוב לי ב־${mail}.`,
+      `להתראות,<br>רמי`
+    ];
+    return `
+      <div class="pace-dialog-overlay" role="presentation">
+        <section class="pace-dialog-card game-end-card" role="dialog" aria-modal="true" aria-label="סיום המשחק">
+          <div class="game-end-body">${paragraphs.map((p) => `<p>${p}</p>`).join("")}</div>
+          <div class="pace-dialog-actions">
+            <button class="btn btn-primary" data-action="game-end-close" type="button">לתפריט הראשי</button>
+          </div>
+        </section>
+      </div>`;
   }
 
   function renderAbout() {
@@ -18846,8 +18878,8 @@
     }
 
     // Past the last slide of the last chapter (5.3's "קיבלת") the game is over:
-    // המשך leads back to the main menu.
-    return setState({ ...transientUiClearPatch(), ...leaveExplanationPatch(), screen: "menu" });
+    // המשך leads back to the main menu, with the closing letter over it.
+    return setState({ ...transientUiClearPatch(), ...leaveExplanationPatch(), screen: "menu", gameEndDialog: true });
   }
 
   function previousPanel() {
@@ -28119,6 +28151,15 @@
   // Livesay's visit lies over the workbench: its keys are its own (the board
   // underneath must not hear them). Captured first, before every other handler.
   document.addEventListener("keydown", (event) => {
+    if (!state.gameEndDialog || state.screen !== "menu") return;
+    if (event.key === "Escape" || event.key === "Enter") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      setState({ gameEndDialog: false });
+    }
+  }, true);
+
+  document.addEventListener("keydown", (event) => {
     if (!state.livesayVisit) return;
     if (event.key === "Tab" || event.metaKey || event.ctrlKey || event.altKey) return;
     event.preventDefault();
@@ -29232,6 +29273,7 @@
     }
     if (action === "pace-dialog-ok") return setState({ paceDialog: false });
     if (action === "info-dialog-ok") return setState({ infoDialog: null });
+    if (action === "game-end-close") return setState({ gameEndDialog: false });
     if (action === "buses-note") return openBusesNote();
     if (action === "buses-note-close") return setState({ busesNoteList: false });
     if (action === "bus-note-task") return handleBusNoteTask(Number(button.dataset.taskIndex));
