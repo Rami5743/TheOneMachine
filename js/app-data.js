@@ -1679,12 +1679,23 @@ And ו־Not הם כרטיסים שמבצעים חישוב.`,
   const PANEL_OBJECTS = {
     // The human computers' office in Livesay's visit (2.5). Neither woman has a
     // Hebrew Wikipedia or a Grokipedia page, so they link to English Wikipedia.
+    // The historical figures on the story slides: their Hebrew Wikipedia articles.
+    // `figure` marks a person's info zone: a slide that has only these still
+    // walks on with a plain click (see figureHotspot in app.js).
+    einstein: { label: "אלברט איינשטיין", url: "https://he.wikipedia.org/wiki/אלברט_איינשטיין", figure: true },
+    szilard: { label: "לאו סילארד", url: "https://he.wikipedia.org/wiki/לאו_סילארד", figure: true },
+    oppenheimer: { label: "רוברט אופנהיימר", url: "https://he.wikipedia.org/wiki/רוברט_אופנהיימר", figure: true },
+    roosevelt: { label: "פרנקלין דלאנו רוזוולט", url: "https://he.wikipedia.org/wiki/פרנקלין_דלאנו_רוזוולט", figure: true },
+    vonNeumann: { label: "ג'ון פון נוימן", url: "https://he.wikipedia.org/wiki/ג'ון_פון_נוימן", figure: true },
+    feynman: { label: "ריצ'רד פיינמן", url: "https://he.wikipedia.org/wiki/ריצ'רד_פיינמן", figure: true },
     naomiLivesay: {
       label: "נעמי לייבסיי",
+      figure: true,
       url: "https://en.wikipedia.org/wiki/Naomi_Livesay"
     },
     miciTeller: {
       label: "מיצי טלר",
+      figure: true,
       url: "https://en.wikipedia.org/wiki/Augusta_H._Teller"
     },
     slideRule: {

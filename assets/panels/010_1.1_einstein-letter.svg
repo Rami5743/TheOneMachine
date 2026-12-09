@@ -42,6 +42,33 @@
      preserveAspectRatio="none"
      href="010_1.1_einstein-letter.jpg"
      xlink:href="010_1.1_einstein-letter.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-szilard"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="szilard"
+     data-aria-label="לאו סילארד"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="332.00"
+     y="90.00"
+     width="368.00"
+     height="483.00" />
+  <rect
+     id="hotspot-panel-object-einstein"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="einstein"
+     data-aria-label="אלברט איינשטיין"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="754.00"
+     y="241.00"
+     width="679.00"
+     height="724.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"

@@ -42,6 +42,20 @@
      preserveAspectRatio="none"
      href="105_2.4_vn-multibit.jpg"
      xlink:href="105_2.4_vn-multibit.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="217.00"
+     y="75.00"
+     width="290.00"
+     height="589.00" />
   <path
      id="speech-bubble"
      d="m 498.12043,100.50039 h 638.75077 c 14.2454,0 21.3681,8.22025 21.3681,24.66076 v 414.82919 c 0,16.44051 -7.1227,24.66076 -21.3681,24.66076 H 498.12043 c -14.24535,0 -21.36802,-8.22025 -21.36802,-24.66076 V 183.29008 l -73.05512,-6.65749 73.05512,-14.18647 v -37.28497 c 0,-16.44051 7.12267,-24.66076 21.36802,-24.66076 z"

@@ -175,71 +175,139 @@ const SCENES = {
     "panels": [
       {
         "image": "assets/panels/001_1.1_einstein-letter.svg",
-        "read": "איינשטיין: ליאו, טוב לראות אותך."
+        "read": "איינשטיין: ליאו, טוב לראות אותך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/002_1.1_einstein-letter.svg",
-        "read": "סילארד: אלברט, אנחנו צריכים לדבר..."
+        "read": "סילארד: אלברט, אנחנו צריכים לדבר...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/003_1.1_einstein-letter.svg",
-        "read": "איינשטיין: אנחנו מדברים..."
+        "read": "איינשטיין: אנחנו מדברים...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/004_1.1_einstein-letter.svg",
-        "read": "סילארד: אתה זוכר שאמרת לי לא לכתוב, לא לדבר ואפילו לא לחשוב, על העניין ההוא?"
+        "read": "סילארד: אתה זוכר שאמרת לי לא לכתוב, לא לדבר ואפילו לא לחשוב, על העניין ההוא?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/005_1.1_einstein-letter.svg",
-        "read": "איינשטיין: זוכר..."
+        "read": "איינשטיין: זוכר...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/006_1.1_einstein-letter.svg",
-        "read": "סילארד: אז אנחנו צריכים לדבר על זה."
+        "read": "סילארד: אז אנחנו צריכים לדבר על זה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/007_1.1_einstein-letter.svg",
-        "read": "איינשטיין: השתגעת, עכשיו, עם כל המתיחות באירופה, להעלות את הנושא של חשמל מביקוע גרעיני, זה סכנת נפשות. הרי דיברנו על זה, אפשר לעשות עם זה ממש לא רק חשמל. רק כשתהיה ממשלה עולמית חזקה, מונהגת על ידי מדענים יהיה אפשר לדבר על זה."
+        "read": "איינשטיין: השתגעת, עכשיו, עם כל המתיחות באירופה, להעלות את הנושא של חשמל מביקוע גרעיני, זה סכנת נפשות. הרי דיברנו על זה, אפשר לעשות עם זה ממש לא רק חשמל. רק כשתהיה ממשלה עולמית חזקה, מונהגת על ידי מדענים יהיה אפשר לדבר על זה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/008_1.1_einstein-letter.svg",
-        "read": "סילארד: אז זהו, שלא באתי לדבר על ייצור חשמל."
+        "read": "סילארד: אז זהו, שלא באתי לדבר על ייצור חשמל.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/009_1.1_einstein-letter.svg",
-        "read": "איינשטיין: אז על מה!?"
+        "read": "איינשטיין: אז על מה!?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/010_1.1_einstein-letter.svg",
-        "read": "סילארד: אתה יודע על מה! אנשים קוראים את המאמר שכתבתי לפני 5 שנים. האן ושטרסמן עשו ניסויים עם אורניום, שהוכיחו שהוא מתבקע. הייזנברג חושב על זה. נילס בור כתב לי שהייזנברג נפגש איתו ושאל שאלות. נילס כמובן נפנף אותו, אבל אתה יודע שהייזנברג לא טיפש."
+        "read": "סילארד: אתה יודע על מה! אנשים קוראים את המאמר שכתבתי לפני 5 שנים. האן ושטרסמן עשו ניסויים עם אורניום, שהוכיחו שהוא מתבקע. הייזנברג חושב על זה. נילס בור כתב לי שהייזנברג נפגש איתו ושאל שאלות. נילס כמובן נפנף אותו, אבל אתה יודע שהייזנברג לא טיפש.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 22.9, "top": 8.3, "width": 25.4, "height": 44.5 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/011_1.1_einstein-letter.svg",
-        "read": "איינשטיין: כן. נאצי - כן, טיפש - ממש לא."
+        "read": "איינשטיין: כן. נאצי - כן, טיפש - ממש לא.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/012_1.1_einstein-letter.svg",
-        "read": "סילארד: הם עובדים על זה. אנחנו צריכים לעשות את זה לפניהם."
+        "read": "סילארד: הם עובדים על זה. אנחנו צריכים לעשות את זה לפניהם.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 5.5, "width": 30.2, "height": 47.2 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 50.0, "top": 16.7, "width": 49.0, "height": 72.2 }
+        ]
       },
       {
         "image": "assets/panels/013_1.1_einstein-letter.svg",
-        "read": "איינשטיין: אנחנו!? אתה מתכוון לממשלה? הדבר שאתה מדבר עליו יכול ליצור פצצה יותר חזקה מכל הפצצות בעולם ביחד. אי אפשר לסמוך על אף ממשלה להחזיק כוח כזה. אני אסיר תודה למדינה הזאת על הרבה דברים, אבל אני לא סומך עליה, או על אף מדינה אחרת. עם אנרגיה גרעינית, אני אסמוך רק על ממשלה עולמית, וגם אז היא לעולם לא תפתח פצצות גרעיניות."
+        "read": "איינשטיין: אנחנו!? אתה מתכוון לממשלה? הדבר שאתה מדבר עליו יכול ליצור פצצה יותר חזקה מכל הפצצות בעולם ביחד. אי אפשר לסמוך על אף ממשלה להחזיק כוח כזה. אני אסיר תודה למדינה הזאת על הרבה דברים, אבל אני לא סומך עליה, או על אף מדינה אחרת. עם אנרגיה גרעינית, אני אסמוך רק על ממשלה עולמית, וגם אז היא לעולם לא תפתח פצצות גרעיניות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 6.2, "top": 6.9, "width": 36.5, "height": 45.9 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 47.9, "top": 16.7, "width": 51.0, "height": 72.2 }
+        ]
       },
       {
         "image": "assets/panels/014_1.1_einstein-letter.svg",
-        "read": "סילארד: אתה יודע שאני שותף לחזון שלך של ממשלה עולמית, אבל אני מדבר איתך על המציאות, לא על החזון. אתה לימדת אותנו שהכול יחסי. השאלה היא לא האם אתה סומך על ארצות הברית, אלא על מי אתה סומך יותר: על רוזוולט וממשלת ארצות הברית או על היטלר והממשלה של גרמניה הנאצית. אני לא חושב שזאת שאלה קשה..."
+        "read": "סילארד: אתה יודע שאני שותף לחזון שלך של ממשלה עולמית, אבל אני מדבר איתך על המציאות, לא על החזון. אתה לימדת אותנו שהכול יחסי. השאלה היא לא האם אתה סומך על ארצות הברית, אלא על מי אתה סומך יותר: על רוזוולט וממשלת ארצות הברית או על היטלר והממשלה של גרמניה הנאצית. אני לא חושב שזאת שאלה קשה...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/015_1.1_einstein-letter.svg",
-        "read": "איינשטיין: אתה צודק... אז מה אתה מציע?"
+        "read": "איינשטיין: אתה צודק... אז מה אתה מציע?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/016_1.1_einstein-letter.svg",
-        "read": "סילארד: אנחנו צריכים לכתוב מכתב לנשיא. להסביר לו את העניין. הוא צריך להקצות משאבים לפיתוח פצצה המבוססת על ביקוע גרעיני. הוא חייב לעשות את זה לפני היטלר. חשוב שאתה תחתום על המכתב, את השם אלברט איינשטיין כולם מכירים. את השם ליאו סילארד לא ממש."
+        "read": "סילארד: אנחנו צריכים לכתוב מכתב לנשיא. להסביר לו את העניין. הוא צריך להקצות משאבים לפיתוח פצצה המבוססת על ביקוע גרעיני. הוא חייב לעשות את זה לפני היטלר. חשוב שאתה תחתום על המכתב, את השם אלברט איינשטיין כולם מכירים. את השם ליאו סילארד לא ממש.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       },
       {
         "image": "assets/panels/017_1.1_einstein-letter.svg",
-        "read": "איינשטיין: תכתוב. אני אחתום."
+        "read": "איינשטיין: תכתוב. אני אחתום.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "szilard", "ariaLabel": "לאו סילארד", "left": 12.5, "top": 8.3, "width": 32.3, "height": 43.1 },
+          { "action": "panel-object", "objectId": "einstein", "ariaLabel": "אלברט איינשטיין", "left": 52.1, "top": 22.2, "width": 46.9, "height": 66.7 }
+        ]
       }
     ]
   },
@@ -296,97 +364,174 @@ const SCENES = {
       },
       {
         "image": "assets/panels/029_1.2_berkeley-1942.svg",
-        "read": "מזכירה: פרופסור אופנהיימר, נשיא ארצות הברית רוצה לדבר איתך."
+        "read": "מזכירה: פרופסור אופנהיימר, נשיא ארצות הברית רוצה לדבר איתך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 25.0, "width": 34.4, "height": 49.9 }
+        ]
       },
       {
         "image": "assets/panels/030_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: מה?!"
+        "read": "אופנהיימר: מה?!",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 25.0, "width": 34.4, "height": 49.9 }
+        ]
       },
       {
         "image": "assets/panels/031_1.2_berkeley-1942.svg",
-        "read": "מזכירה: אתה יכול לדבר איתו?"
+        "read": "מזכירה: אתה יכול לדבר איתו?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 25.0, "width": 34.4, "height": 49.9 }
+        ]
       },
       {
         "image": "assets/panels/032_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: כן..."
+        "read": "אופנהיימר: כן...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 25.0, "width": 34.4, "height": 49.9 }
+        ]
       },
       {
         "image": "assets/panels/033_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: הלו?"
+        "read": "אופנהיימר: הלו?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 }
+        ]
       },
       {
         "image": "assets/panels/034_1.2_berkeley-1942.svg",
-        "read": "מהצד השני: מדברים מהבית הלבן. האם אתה יכול לדבר עם הנשיא?"
+        "read": "מהצד השני: מדברים מהבית הלבן. האם אתה יכול לדבר עם הנשיא?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 }
+        ]
       },
       {
         "image": "assets/panels/035_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: כן."
+        "read": "אופנהיימר: כן.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 }
+        ]
       },
       {
         "image": "assets/panels/036_1.2_berkeley-1942.svg",
-        "read": "רוזוולט: שלום פרופסור אופנהיימר, מדבר הנשיא רוזוולט."
+        "read": "רוזוולט: שלום פרופסור אופנהיימר, מדבר הנשיא רוזוולט.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/037_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: כן, אדוני הנשיא."
+        "read": "אופנהיימר: כן, אדוני הנשיא.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/038_1.2_berkeley-1942.svg",
-        "read": "רוזוולט: המולדת צריכה שתנהל עבורה פרויקט לאומי בעל חשיבות עליונה."
+        "read": "רוזוולט: המולדת צריכה שתנהל עבורה פרויקט לאומי בעל חשיבות עליונה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/039_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: במה מדובר, אדוני הנשיא?"
+        "read": "אופנהיימר: במה מדובר, אדוני הנשיא?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/040_1.2_berkeley-1942.svg",
-        "read": "רוזוולט: אני לא יכול להגיד את זה בטלפון, אתה תקבל את כל הפרטים עם שליח, אבל אתה צריך להתחייב לשמור על סודיות מוחלטת."
+        "read": "רוזוולט: אני לא יכול להגיד את זה בטלפון, אתה תקבל את כל הפרטים עם שליח, אבל אתה צריך להתחייב לשמור על סודיות מוחלטת.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/041_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: אמ.."
+        "read": "אופנהיימר: אמ..",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/042_1.2_berkeley-1942.svg",
-        "read": "רוזוולט: אתה תוכל כמובן לסרב, אבל לא תוכל לדבר על זה עם איש."
+        "read": "רוזוולט: אתה תוכל כמובן לסרב, אבל לא תוכל לדבר על זה עם איש.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/043_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: בסדר."
+        "read": "אופנהיימר: בסדר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/044_1.2_berkeley-1942.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 26.4, "width": 38.5, "height": 50.0 }
+        ]
       },
       {
         "image": "assets/panels/045_1.2_berkeley-1942.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 26.4, "width": 38.5, "height": 50.0 }
+        ]
       },
       {
         "image": "assets/panels/046_1.2_berkeley-1942.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 26.4, "width": 38.5, "height": 50.0 }
+        ]
       },
       {
         "image": "assets/panels/047_1.2_berkeley-1942.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 26.4, "width": 38.5, "height": 50.0 }
+        ]
       },
       {
         "image": "assets/panels/048_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: מה לעזאזל?!"
+        "read": "אופנהיימר: מה לעזאזל?!",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 26.4, "width": 38.5, "height": 50.0 }
+        ]
       },
       {
         "image": "assets/panels/049_1.2_berkeley-1942.svg",
-        "read": "מזכירה: פרופסור אופנהיימר, הכול בסדר?"
+        "read": "מזכירה: פרופסור אופנהיימר, הכול בסדר?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 10.4, "top": 20.8, "width": 37.5, "height": 55.6 }
+        ]
       },
       {
         "image": "assets/panels/050_1.2_berkeley-1942.svg",
-        "read": "אופנהיימר: אה... כן.. הם פשוט רוצים שאני אנתח תוצאות של ניסוי מוזר במזג האוויר."
+        "read": "אופנהיימר: אה... כן.. הם פשוט רוצים שאני אנתח תוצאות של ניסוי מוזר במזג האוויר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 8.4, "top": 18.0, "width": 38.5, "height": 56.9 }
+        ]
       },
       {
         "image": "assets/panels/051_1.2_berkeley-1942.svg",
         "youngImage": "assets/panels/051_1.2_berkeley-1942_young.svg",
         "read": "אופנהיימר: לעזאזל עם רוזוולט, לעזאזל עם איינשטיין, לעזאזל עם סילארד, ולעזאזל איתי. כולנו בני כלבות.",
-        "youngRead": "אופנהיימר: לעזאזל עם רוזוולט, לעזאזל עם איינשטיין, לעזאזל עם סילארד, ולעזאזל איתי."
+        "youngRead": "אופנהיימר: לעזאזל עם רוזוולט, לעזאזל עם איינשטיין, לעזאזל עם סילארד, ולעזאזל איתי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 12.5, "top": 27.8, "width": 37.5, "height": 55.5 }
+        ]
       }
     ]
   },
@@ -402,48 +547,92 @@ const SCENES = {
       },
       {
         "image": "assets/panels/053_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "אופנהיימר: שלום ג'ון, מדבר רוברט, רוברט אופנהיימר."
+        "read": "אופנהיימר: שלום ג'ון, מדבר רוברט, רוברט אופנהיימר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/054_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: שלום רוברט, שנים שלא דיברנו. מה שלומך?"
+        "read": "פון נוימן: שלום רוברט, שנים שלא דיברנו. מה שלומך?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/055_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "אופנהיימר: יכול היה להיות יותר טוב. אני קורס בעבודה."
+        "read": "אופנהיימר: יכול היה להיות יותר טוב. אני קורס בעבודה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/056_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: על מה אתה עובד?"
+        "read": "פון נוימן: על מה אתה עובד?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/057_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "אופנהיימר: אז זהו, על זה רציתי לדבר איתך. אני צריך את עזרתך בפרויקט לאומי בעל חשיבות עליונה. אני לא יכול להגיד לך בשלב זה במה מדובר, אבל..."
+        "read": "אופנהיימר: אז זהו, על זה רציתי לדבר איתך. אני צריך את עזרתך בפרויקט לאומי בעל חשיבות עליונה. אני לא יכול להגיד לך בשלב זה במה מדובר, אבל...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "comment": "\"לברוך הזה\" is Yiddish slang (a brokh — a calamity), not a typo for בוץ. Leave it.",
         "image": "assets/panels/058_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: תפסיק עם הפורמליות. אני יודע בדיוק על מה מדובר. מי אתה חושב שכנע את סילארד לדבר עם איינשטיין? אתה יודע כמה הייתי צריך לחפור לו? אתם והגישה הפציפיסטית שלכם הביאו אותנו לברוך הזה. אני שמח שסוף סוף התעשתם. בטח שאשמח לעזור. זה או אנחנו או היטלר או סטלין. אני מעדיף שזה יהיה אנחנו. זה לא ממש התחום שלי, אבל אני יכול לנסות."
+        "read": "פון נוימן: תפסיק עם הפורמליות. אני יודע בדיוק על מה מדובר. מי אתה חושב שכנע את סילארד לדבר עם איינשטיין? אתה יודע כמה הייתי צריך לחפור לו? אתם והגישה הפציפיסטית שלכם הביאו אותנו לברוך הזה. אני שמח שסוף סוף התעשתם. בטח שאשמח לעזור. זה או אנחנו או היטלר או סטלין. אני מעדיף שזה יהיה אנחנו. זה לא ממש התחום שלי, אבל אני יכול לנסות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/059_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "אופנהיימר: מתי אתה יכול להגיע ללוס אלמוס, ניו-מקסיקו?"
+        "read": "אופנהיימר: מתי אתה יכול להגיע ללוס אלמוס, ניו-מקסיקו?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/060_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: ניו-מקסיקו!? מכל המקומות בעולם בחרת דווקא את ניו-מקסיקו? טוב, שיהיה. לכמה זמן?"
+        "read": "פון נוימן: ניו-מקסיקו!? מכל המקומות בעולם בחרת דווקא את ניו-מקסיקו? טוב, שיהיה. לכמה זמן?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/061_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "אופנהיימר: עד סוף המלחמה, או עד סוף הפרויקט, המוקדם מביניהם."
+        "read": "אופנהיימר: עד סוף המלחמה, או עד סוף הפרויקט, המוקדם מביניהם.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/062_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: אממ... תן לי שבועיים, אני צריך לסגור את זה עם המכון. קלרה והילדה יבואו תוך חודש, אני צריך שתסדר לנו דירה."
+        "read": "פון נוימן: אממ... תן לי שבועיים, אני צריך לסגור את זה עם המכון. קלרה והילדה יבואו תוך חודש, אני צריך שתסדר לנו דירה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/063_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "אופנהיימר: מה שתגיד."
+        "read": "אופנהיימר: מה שתגיד.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+        ]
       },
       {
         "image": "assets/panels/064_1.3_oppenheimer-von-neumann-1943.svg",
@@ -451,51 +640,81 @@ const SCENES = {
       },
       {
         "image": "assets/panels/065_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: מה עם החישוב שביקשתי?"
+        "read": "פון נוימן: מה עם החישוב שביקשתי?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/066_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: כמה זמן אתם צריכים?"
+        "read": "פון נוימן: כמה זמן אתם צריכים?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/067_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: שלושה ימים זה הרבה מדי. זה תוקע אותי. תשתדלו לגמור עד מחר."
+        "read": "פון נוימן: שלושה ימים זה הרבה מדי. זה תוקע אותי. תשתדלו לגמור עד מחר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/068_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: אי אפשר לעבוד כך. החישובים לוקחים יותר מדי זמן. עד שנגמור את הפצצה הנאצים יהרסו את כל אירופה. יש לי עדיין קרובים בהונגריה, כרגע הם יחסית בטוחים, אבל זה יכול להשתנות בכל רגע, אומרים שהנאצים רוצחים את כל היהודים שהם יכולים."
+        "read": "פון נוימן: אי אפשר לעבוד כך. החישובים לוקחים יותר מדי זמן. עד שנגמור את הפצצה הנאצים יהרסו את כל אירופה. יש לי עדיין קרובים בהונגריה, כרגע הם יחסית בטוחים, אבל זה יכול להשתנות בכל רגע, אומרים שהנאצים רוצחים את כל היהודים שהם יכולים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/069_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: כל חישוב לוקח ימים כי הם צריכים לבנות את המכונה מחדש, לכל חישוב בנפרד. זה לא צריך להיות כך. לא באמצע המאה ה-20. בבג' הבין את זה עוד במאה הקודמת. אפשר לבנות מכונה אחת שתוכל לבצע כל חישוב. גם טיורינג כתב על זה לפני כמה שנים. בבג' היו רק גלגלי שיניים אז הוא לא הצליח לבנות את המכונה הזאת. אבל לנו יש טריודות מבוססות שפופרות ריק. אנחנו יכולים לעשות את זה. אנחנו חייבים לעשות את זה."
+        "read": "פון נוימן: כל חישוב לוקח ימים כי הם צריכים לבנות את המכונה מחדש, לכל חישוב בנפרד. זה לא צריך להיות כך. לא באמצע המאה ה-20. בבג' הבין את זה עוד במאה הקודמת. אפשר לבנות מכונה אחת שתוכל לבצע כל חישוב. גם טיורינג כתב על זה לפני כמה שנים. בבג' היו רק גלגלי שיניים אז הוא לא הצליח לבנות את המכונה הזאת. אבל לנו יש טריודות מבוססות שפופרות ריק. אנחנו יכולים לעשות את זה. אנחנו חייבים לעשות את זה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/070_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "פון נוימן: רוברט לא יאשר לקחת לזה אנשים. הוא לא אוהב לקחת סיכונים. אני צריך לבוא אליו עם משהו שעובד לפני שאני מבקש משהו. אבל אני לא יכול להתעסק בזה בעצמי. רוברט הפיל עליי יותר מדי פרויקטים. אני צריך למצוא מישהו חכם אחד שיוכל לעשות את זה, בלי שרוברט ידע. רק איפה אני אמצא מישהו כזה?"
+        "read": "פון נוימן: רוברט לא יאשר לקחת לזה אנשים. הוא לא אוהב לקחת סיכונים. אני צריך לבוא אליו עם משהו שעובד לפני שאני מבקש משהו. אבל אני לא יכול להתעסק בזה בעצמי. רוברט הפיל עליי יותר מדי פרויקטים. אני צריך למצוא מישהו חכם אחד שיוכל לעשות את זה, בלי שרוברט ידע. רק איפה אני אמצא מישהו כזה?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/071_1.3_oppenheimer-von-neumann-1943.svg",
         "femaleImage": "assets/panels/071_1.3_oppenheimer-von-neumann-1943_female.svg",
         "read": "פון נוימן: אתה! אתה נראה לי ברנש לעניין. יש לי משימה סודית עבורך. אתה מכיר את המקצוע מחשב, אתה יודע, בן אדם שהתפקיד שלו זה לחשב.",
-        "femaleRead": "פון נוימן: את! את נראית לי בחורה לעניין. יש לי משימה סודית עבורך. את מכירה את המקצוע מחשב, את יודעת, בן אדם שהתפקיד שלו זה לחשב."
+        "femaleRead": "פון נוימן: את! את נראית לי בחורה לעניין. יש לי משימה סודית עבורך. את מכירה את המקצוע מחשב, את יודעת, בן אדם שהתפקיד שלו זה לחשב.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/072_1.3_oppenheimer-von-neumann-1943.svg",
         "femaleImage": "assets/panels/072_1.3_oppenheimer-von-neumann-1943_female.svg",
         "read": "פון נוימן: אתה תצטרך לבנות מכונה שעושה את זה במקום הבן-אדם. זאת תהיה מכונת חישוב שתוכל לעשות כל חישוב. נקרא לה מחשב אלקטרוני. אולי פעם היא תחליף את המחשבים, ואז יקראו לה מחשב.",
-        "femaleRead": "פון נוימן: את תצטרכי לבנות מכונה שעושה את זה במקום הבן-אדם. זאת תהיה מכונת חישוב שתוכל לעשות כל חישוב. נקרא לה מחשב אלקטרוני. אולי פעם היא תחליף את המחשבים, ואז יקראו לה מחשב."
+        "femaleRead": "פון נוימן: את תצטרכי לבנות מכונה שעושה את זה במקום הבן-אדם. זאת תהיה מכונת חישוב שתוכל לעשות כל חישוב. נקרא לה מחשב אלקטרוני. אולי פעם היא תחליף את המחשבים, ואז יקראו לה מחשב.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/073_1.3_oppenheimer-von-neumann-1943.svg",
         "femaleImage": "assets/panels/073_1.3_oppenheimer-von-neumann-1943_female.svg",
         "read": "פון נוימן: אל תדאג, זה בטח יהיה עוד המון שנים, אז לא יפטרו אותם כל כך מהר.",
-        "femaleRead": "פון נוימן: אל תדאגי, זה בטח יהיה עוד המון שנים, אז לא יפטרו אותם כל כך מהר."
+        "femaleRead": "פון נוימן: אל תדאגי, זה בטח יהיה עוד המון שנים, אז לא יפטרו אותם כל כך מהר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       },
       {
         "image": "assets/panels/074_1.3_oppenheimer-von-neumann-1943.svg",
         "femaleImage": "assets/panels/074_1.3_oppenheimer-von-neumann-1943_female.svg",
         "read": "פון נוימן: אני לא יכול לספר לך כרגע למה צריך את המכונה, אבל תאמין לי, זה חשוב לכל האנושות. אני אתן לך את מה שאתה צריך, אבל אתה תצטרך לעשות הכול לבד. אסור לך לדבר על זה עם אף אחד. אפילו לא עם רוברט.",
-        "femaleRead": "פון נוימן: אני לא יכול לספר לך כרגע למה צריך את המכונה, אבל תאמיני לי, זה חשוב לכל האנושות. אני אתן לך את מה שאת צריכה, אבל את תצטרכי לעשות הכול לבד. אסור לך לדבר על זה עם אף אחד. אפילו לא עם רוברט."
+        "femaleRead": "פון נוימן: אני לא יכול לספר לך כרגע למה צריך את המכונה, אבל תאמיני לי, זה חשוב לכל האנושות. אני אתן לך את מה שאת צריכה, אבל את תצטרכי לעשות הכול לבד. אסור לך לדבר על זה עם אף אחד. אפילו לא עם רוברט.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 2.1, "top": 4.1, "width": 66.7, "height": 90.3 }
+        ]
       }
     ]
   },
@@ -509,7 +728,10 @@ const SCENES = {
         "image": "assets/panels/075_2.1_ch4-intro.svg",
         "femaleImage": "assets/panels/075_2.1_ch4-intro_female.svg",
         "read": "פון נוימן: מצוין. זה המחסן שלנו. תתחיל להכיר את הציוד. אני צריך לרוץ לפגישה עם רוברט.",
-        "femaleRead": "פון נוימן: מצוין. זה המחסן שלנו. תתחילי להכיר את הציוד. אני צריך לרוץ לפגישה עם רוברט."
+        "femaleRead": "פון נוימן: מצוין. זה המחסן שלנו. תתחילי להכיר את הציוד. אני צריך לרוץ לפגישה עם רוברט.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 4.1, "width": 20.4, "height": 55.6 }
+        ]
       },
       {
         "image": "assets/panels/076_2.1_nand-workshop-1943.svg",
@@ -576,19 +798,31 @@ const SCENES = {
     "panels": [
       {
         "image": "assets/panels/086_2.2_simple-gates-01.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 5.5, "width": 20.0, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/087_2.2_simple-gates-02.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 12.5, "top": 5.5, "width": 32.3, "height": 63.9 }
+        ]
       },
       {
         "image": "assets/panels/088_2.2_simple-gates-03.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 12.5, "top": 4.1, "width": 32.3, "height": 65.3 }
+        ]
       },
       {
         "image": "assets/panels/089_2.2_simple-gates-04.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 11.5, "top": 5.5, "width": 34.4, "height": 72.3 }
+        ]
       },
       {
         "image": "assets/panels/090_2.2_simple-gates-worktable.svg",
@@ -623,22 +857,34 @@ const SCENES = {
     "panels": [
       {
         "image": "assets/panels/091_2.3_intro.svg",
-        "read": "פון נוימן: מצוין. עבודה טובה"
+        "read": "פון נוימן: מצוין. עבודה טובה",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 12.5, "top": 6.9, "width": 19.2, "height": 48.6 }
+        ]
       },
       {
         "image": "assets/panels/092_2.3_routing-concept.svg",
         "read": "פון נוימן: אנחנו רוצים שהמחשב שלנו יוכל לעשות פעולות שונות. לכן אנחנו רוצים להיות מסוגלים להגיד לו לבחור בין אפשרויות. בשביל זה נבנה שני כרטיסים מיוחדים. בסופו של דבר מדובר בכרטיסים שעושים חישוב רגיל, כמו אלה שכבר בנית. אפשר אפילו לכתוב להם טבלת אמת, אבל הם יאפשרו לנו לבחור בין תוצאות חישוב שונות, או להפעיל כרטיסים שונים, כאילו יש שם איש קטן שמחבר כבלים שונים לפי מה שאומרים לו.",
-        "unlocksExplanation": "why-route"
+        "unlocksExplanation": "why-route",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 12.1, "top": 6.9, "width": 19.6, "height": 50.0 }
+        ]
       },
       {
         "image": "assets/panels/093_2.3_note-placed.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.6, "top": 6.9, "width": 30.2, "height": 72.3 }
+        ]
       },
       {
         "image": "assets/panels/094_2.3_tasks-intro.svg",
         "femaleImage": "assets/panels/094_2.3_tasks-intro_female.svg",
         "read": "פון נוימן: יש פה 2 כרטיסים שאתה צריך לבנות.",
-        "femaleRead": "פון נוימן: יש פה 2 כרטיסים שאת צריכה לבנות."
+        "femaleRead": "פון נוימן: יש פה 2 כרטיסים שאת צריכה לבנות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 32.1, "height": 72.3 }
+        ]
       },
       {
         "image": "assets/panels/095_2.3_feynman-meeting.svg",
@@ -647,7 +893,10 @@ const SCENES = {
         "read": "פון נוימן: אני צריך ללכת לפגישה עם בחור צעיר אחד, קוראים לו דיק פיינמן. הוא טיפוס בלתי נסבל, מתנהג כמו ילד בן 5 ומשוכנע שהוא האיש הכי חכם בעולם, הבעיה היא שהוא כנראה צודק... אולי אני צריך לערוך לכם היכרות בהזדמנות. עכשיו נכנס לו הרעיון שכדאי לספר לסטודנטים שעוזרים כאן עם החישובים מה אנחנו עושים כאן באמת, כדי שיפסיקו להתבטל ויתחילו לעבוד כמו בני אדם. גם כאן הוא כנראה צודק...",
         "babyRead": "פון נוימן: אני צריך ללכת לפגישה עם בחור צעיר אחד, קוראים לו דיק פיינמן. הוא טיפוס בלתי נסבל, מתנהג כמו תינוק ומשוכנע שהוא האיש הכי חכם בעולם, הבעיה היא שהוא כנראה צודק... אולי אני צריך לערוך לכם היכרות בהזדמנות. עכשיו נכנס לו הרעיון שכדאי לספר לסטודנטים שעוזרים כאן עם החישובים מה אנחנו עושים כאן באמת, כדי שיפסיקו להתבטל ויתחילו לעבוד כמו בני אדם. גם כאן הוא כנראה צודק...",
         "olderRead": "פון נוימן: אני צריך ללכת לפגישה עם בחור צעיר אחד, קוראים לו דיק פיינמן. הוא טיפוס בלתי נסבל, מתנהג כמו ילד בן 15 ומשוכנע שהוא האיש הכי חכם בעולם, הבעיה היא שהוא כנראה צודק... אולי אני צריך לערוך לכם היכרות בהזדמנות. עכשיו נכנס לו הרעיון שכדאי לספר לסטודנטים שעוזרים כאן עם החישובים מה אנחנו עושים כאן באמת, כדי שיפסיקו להתבטל ויתחילו לעבוד כמו בני אדם. גם כאן הוא כנראה צודק...",
-        "year": ""
+        "year": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 12.5, "top": 6.9, "width": 20.9, "height": 57.6 }
+        ]
       },
       {
         "image": "assets/panels/096_2.3_worktable.svg",
@@ -682,25 +931,41 @@ const SCENES = {
     "panels": [
       {
         "image": "assets/panels/097_2.4_intro.svg",
-        "read": "פון נוימן: עבודה מצוינת. כל הכרטיסים שבנית טובים מאוד, אבל הם עובדים עם ביטים בודדים. אנחנו צריכים להיות מסוגלים לעבוד עם הרבה ביטים בו זמנית."
+        "read": "פון נוימן: עבודה מצוינת. כל הכרטיסים שבנית טובים מאוד, אבל הם עובדים עם ביטים בודדים. אנחנו צריכים להיות מסוגלים לעבוד עם הרבה ביטים בו זמנית.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.6, "top": 5.5, "width": 20.4, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/098_2.4_equipment.svg",
-        "read": "פון נוימן: יש לך כאן ציוד שיעזור לך עם זה."
+        "read": "פון נוימן: יש לך כאן ציוד שיעזור לך עם זה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.6, "top": 5.5, "width": 20.4, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/099_2.4_placing.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 13.5, "top": 5.5, "width": 27.1, "height": 57.0 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 13.5, "top": 5.5, "width": 27.1, "height": 57.0 }
+        ]
       },
       {
         "image": "assets/panels/100_2.4_tasks.svg",
-        "read": "פון נוימן: והנה עוד כמה משימות."
+        "read": "פון נוימן: והנה עוד כמה משימות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 5.5, "width": 20.9, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/101_2.4_break.svg",
         "read": "פון נוימן: טוב אני צריך הפסקה. השיחה עם דיק הרגה אותי. הוא באמת טיפוס בלתי נסבל. ממש מוכשר אבל בלתי נסבל. אתה תמשיך לעבוד.",
         "femaleImage": "assets/panels/101_2.4_break_female.svg",
-        "femaleRead": "פון נוימן: טוב אני צריך הפסקה. השיחה עם דיק הרגה אותי. הוא באמת טיפוס בלתי נסבל. ממש מוכשר אבל בלתי נסבל. את תמשיכי לעבוד."
+        "femaleRead": "פון נוימן: טוב אני צריך הפסקה. השיחה עם דיק הרגה אותי. הוא באמת טיפוס בלתי נסבל. ממש מוכשר אבל בלתי נסבל. את תמשיכי לעבוד.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 6.9, "width": 20.0, "height": 50.0 }
+        ]
       },
       {
         "image": "assets/panels/102_2.4_worktable.svg",
@@ -744,21 +1009,33 @@ const SCENES = {
         "image": "assets/panels/103_2.4_von-neumann.svg",
         "read": "פון נוימן: שוב אתה משחק במקום לעבוד?",
         "femaleImage": "assets/panels/103_2.4_von-neumann_female.svg",
-        "femaleRead": "פון נוימן: שוב את משחקת במקום לעבוד?"
+        "femaleRead": "פון נוימן: שוב את משחקת במקום לעבוד?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 19.6, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/104_2.4_vn-done.svg",
-        "read": "פון נוימן: אהה, גמרת הכול. טוב, עבודה טובה."
+        "read": "פון נוימן: אהה, גמרת הכול. טוב, עבודה טובה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 21.7, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/105_2.4_vn-multibit.svg",
-        "read": "פון נוימן: עכשיו אנחנו צריכים לבנות כרטיסים שיודעים לבחור בין יותר מ-2 אפשרויות. בשביל זה הם יצטרכו יותר מביט בקרה אחד. למשל, כדי לבחור בין 4 אפשרויות אנחנו צריכים 2 ביטים. הראשון בוחר אם אנחנו רוצים אחת משתי האפשרויות הראשונות או אחת משתי האחרונות, והשני בוחר אחת מבין השתיים שבחר הביט הראשון."
+        "read": "פון נוימן: עכשיו אנחנו צריכים לבנות כרטיסים שיודעים לבחור בין יותר מ-2 אפשרויות. בשביל זה הם יצטרכו יותר מביט בקרה אחד. למשל, כדי לבחור בין 4 אפשרויות אנחנו צריכים 2 ביטים. הראשון בוחר אם אנחנו רוצים אחת משתי האפשרויות הראשונות או אחת משתי האחרונות, והשני בוחר אחת מבין השתיים שבחר הביט הראשון.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 6.9, "width": 20.0, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/106_2.4_vn-eight.svg",
         "read": "פון נוימן: תנסה לחשוב כמה ביטים צריך כדי לבחור בין 8 אפשרויות...",
         "femaleImage": "assets/panels/106_2.4_vn-eight_female.svg",
-        "femaleRead": "פון נוימן: תנסי לחשוב כמה ביטים צריך כדי לבחור בין 8 אפשרויות..."
+        "femaleRead": "פון נוימן: תנסי לחשוב כמה ביטים צריך כדי לבחור בין 8 אפשרויות...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 19.6, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/099_2.4_placing.svg",
@@ -766,7 +1043,10 @@ const SCENES = {
       },
       {
         "image": "assets/panels/108_2.4_fermi.svg",
-        "read": "פון נוימן: הנה המשימות שלך. אני צריך לפגוש את אנריקו פרמי, הוא בדיוק הגיע משיקגו. עכשיו הם צריכים להעתיק את הכור שהוא בנה שם לכאן, ובקנה מידה גדול יותר."
+        "read": "פון נוימן: הנה המשימות שלך. אני צריך לפגוש את אנריקו פרמי, הוא בדיוק הגיע משיקגו. עכשיו הם צריכים להעתיק את הכור שהוא בנה שם לכאן, ובקנה מידה גדול יותר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 6.9, "width": 20.0, "height": 55.6 }
+        ]
       },
       {
         "image": "assets/panels/109_2.4_worktable-next.svg",
@@ -808,11 +1088,17 @@ const SCENES = {
       },
       {
         "image": "assets/panels/110_2.4_vn-midnight.svg",
-        "read": "פון נוימן: עבודה מצוינת. עכשיו כבר חצות. אתה יכול ללכת לישון. נמשיך לעבוד מחר ב-8 בבוקר. אנחנו צריכים ללמד את המחשב שלנו לעבוד עם מספרים, ולא סתם עם ביטים. אני צריך שתיזכר איך עושים פעולות חשבון עם מספרים גדולים."
+        "read": "פון נוימן: עבודה מצוינת. עכשיו כבר חצות. אתה יכול ללכת לישון. נמשיך לעבוד מחר ב-8 בבוקר. אנחנו צריכים ללמד את המחשב שלנו לעבוד עם מספרים, ולא סתם עם ביטים. אני צריך שתיזכר איך עושים פעולות חשבון עם מספרים גדולים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 21.7, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/111_2.4_vn-library.svg",
-        "read": "פון נוימן: מחר ב-7 בבוקר גש לספרייה ועבור על הספר באריתמטיקה של סטון-מיילס כדי שתהיה מוכן."
+        "read": "פון נוימן: מחר ב-7 בבוקר גש לספרייה ועבור על הספר באריתמטיקה של סטון-מיילס כדי שתהיה מוכן.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/112_2.4_night.svg",
@@ -841,43 +1127,67 @@ const SCENES = {
       {
         "image": "assets/panels/115_2.5_library-vn.svg",
         "year": "07:55",
-        "read": "פון נוימן: אני מקווה שעברת על החומר כמו שצריך. בוא, יש לנו הרבה עבודה."
+        "read": "פון נוימן: אני מקווה שעברת על החומר כמו שצריך. בוא, יש לנו הרבה עבודה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 17.7, "top": 26.4, "width": 19.8, "height": 54.1 }
+        ]
       },
       {
         "image": "assets/panels/116_2.5_binary-1.svg",
         "year": "1943",
-        "read": "פון נוימן: אני צריך לספר לך איך מכונות חישוב עובדות עם מספרים. זה לא נוח לעבוד עם ספרות. אנחנו מעדיפים לעבוד עם ביטים. לביט יש רק שתי אפשרויות: 0 ו-1. כך שעם ביט אחד אפשר לכתוב רק את המספרים האלה. אם אנחנו רוצים לכתוב את 2 אנחנו נצטרך ביט נוסף. בדיוק כמו שכשמשתמשים בספרות אנחנו צריכים ספרה נוספת למספרים שגדולים מ-9."
+        "read": "פון נוימן: אני צריך לספר לך איך מכונות חישוב עובדות עם מספרים. זה לא נוח לעבוד עם ספרות. אנחנו מעדיפים לעבוד עם ביטים. לביט יש רק שתי אפשרויות: 0 ו-1. כך שעם ביט אחד אפשר לכתוב רק את המספרים האלה. אם אנחנו רוצים לכתוב את 2 אנחנו נצטרך ביט נוסף. בדיוק כמו שכשמשתמשים בספרות אנחנו צריכים ספרה נוספת למספרים שגדולים מ-9.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.6, "top": 5.5, "width": 20.4, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/117_2.5_binary-2.svg",
         "year": "1943",
-        "read": "פון נוימן: השיטה לכתוב מספרים עם ביטים נקראת השיטה הבינרית, כתיבה בבסיס ספירה 2. היא דומה לשיטה העשרונית שאתה מכיר אבל הבסיס הוא 2 במקום 10. כשכותבים בשיטה הבינרית הספרה הימנית ביותר היא ספרת האחדות (כמו בשיטה העשרונית). הספרה הבאה מימין היא ספרת ה-2, אחריה ספרת ה-4 אז ספרת ה-8 וכך הלאה (כל פעם מכפילים פי-2). כל ספרה היא בעצם ביט (היא יכולה להיות רק 0 או 1). למשל המספר 101 בשיטה הבינרית הוא 5: ה-1 הימני מייצג 1, ה-0 שאחריו מייצג 0 פעמים 2 (שהם 0) וה-1 שאחריו מייצג 4. דוגמה נוספת היא המספר 111 שהוא המספר התלת-ספרתי הגדול ביותר בשיטה הבינרית. הוא למעשה המספר 1+2+4=7. בשביל לכתוב 8 יש צורך בספרה נוספת: 1000. באופן כללי התפקיד של כל ספרה הוא פי 2 יותר מאשר של הספרה הקודמת, בדיוק כמו שבשיטה העשרונית התפקיד של כל ספרה הוא פי-10 יותר משל הספרה הקודמת."
+        "read": "פון נוימן: השיטה לכתוב מספרים עם ביטים נקראת השיטה הבינרית, כתיבה בבסיס ספירה 2. היא דומה לשיטה העשרונית שאתה מכיר אבל הבסיס הוא 2 במקום 10. כשכותבים בשיטה הבינרית הספרה הימנית ביותר היא ספרת האחדות (כמו בשיטה העשרונית). הספרה הבאה מימין היא ספרת ה-2, אחריה ספרת ה-4 אז ספרת ה-8 וכך הלאה (כל פעם מכפילים פי-2). כל ספרה היא בעצם ביט (היא יכולה להיות רק 0 או 1). למשל המספר 101 בשיטה הבינרית הוא 5: ה-1 הימני מייצג 1, ה-0 שאחריו מייצג 0 פעמים 2 (שהם 0) וה-1 שאחריו מייצג 4. דוגמה נוספת היא המספר 111 שהוא המספר התלת-ספרתי הגדול ביותר בשיטה הבינרית. הוא למעשה המספר 1+2+4=7. בשביל לכתוב 8 יש צורך בספרה נוספת: 1000. באופן כללי התפקיד של כל ספרה הוא פי 2 יותר מאשר של הספרה הקודמת, בדיוק כמו שבשיטה העשרונית התפקיד של כל ספרה הוא פי-10 יותר משל הספרה הקודמת.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.6, "top": 5.5, "width": 20.4, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/118_2.5_binary-3.svg",
         "year": "1943",
-        "read": "פון נוימן: כדי לציין שאנחנו כותבים מספר בשיטה הבינרית אנחנו מוסיפים 2 קטן בתחתית המספר. למשל 110₂=6."
+        "read": "פון נוימן: כדי לציין שאנחנו כותבים מספר בשיטה הבינרית אנחנו מוסיפים 2 קטן בתחתית המספר. למשל 110₂=6.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.6, "top": 5.5, "width": 20.4, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/119_2.5_workshop-vn.svg",
         "year": "1943",
-        "read": "פון נוימן: יש כאן כמה תרגילים על השיטה הבינרית. לפני שאתה מלמד את המחשב לעבוד עם השיטה הבינרית, כדאי שתכיר אותה טוב בעצמך. אני הולך עכשיו לפגוש את נילס בוהר. הוא הגיע מאנגליה. מזל שהוא הצליח לצאת מדנמרק ברגע האחרון."
+        "read": "פון נוימן: יש כאן כמה תרגילים על השיטה הבינרית. לפני שאתה מלמד את המחשב לעבוד עם השיטה הבינרית, כדאי שתכיר אותה טוב בעצמך. אני הולך עכשיו לפגוש את נילס בוהר. הוא הגיע מאנגליה. מזל שהוא הצליח לצאת מדנמרק ברגע האחרון.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "comment": "Before the booklet, von Neumann points the learner to Naomi Livesay next door (same art and bubble as 119_2.5_workshop-vn).",
         "image": "assets/panels/120_2.5_naomi-help.svg",
         "year": "1943",
-        "read": "אם אתה מסתבך, אתה יכול לגשת לנעמי לייבסיי בחדר השכן. היא אחראית על הכשרת המחשבים שלנו (האנושיים). היא תוכל לעזור לך."
+        "read": "אם אתה מסתבך, אתה יכול לגשת לנעמי לייבסיי בחדר השכן. היא אחראית על הכשרת המחשבים שלנו (האנושיים). היא תוכל לעזור לך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/121_2.5_trust-her.svg",
         "year": "1943",
-        "read": "אפשר לסמוך עליה. היא לא תשאל אותך מה אתה עושה כאן, ואתה אל תספר."
+        "read": "אפשר לסמוך עליה. היא לא תשאל אותך מה אתה עושה כאן, ואתה אל תספר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/122_2.5_manage-alone.svg",
         "year": "1943",
-        "read": "תנסה להסתדר בלי עזרה, שכמה שפחות אנשים יראו אותך"
+        "read": "תנסה להסתדר בלי עזרה, שכמה שפחות אנשים יראו אותך",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/123_2.5_workshop.svg",
@@ -896,74 +1206,113 @@ const SCENES = {
         "image": "assets/panels/124_2.5_bits-1.svg",
         "year": "1943",
         "read": "מצוין, אני רואה שהבנת את הפרינציפ. עכשיו צריך ללמד את זה את המחשב שלנו. אנחנו יכולים לייצג מספרים באמצעות רצף של ביטים. אם אנחנו רוצים לבנות כרטיס שיבצע פעולה עם מספרים, אנחנו נכניס לתוכו בסים שייצגו מספרים. בס ברוחב 4 יכול לייצג מספר 4 ספרתי בשיטה הבינרית. אני לא בטוח שזה מספיק לנו. מה המספר הכי גדול שאפשר לייצג כך?",
-        "question": { "answer": 15, "wrong": "אני לא חושב" }
+        "question": { "answer": 15, "wrong": "אני לא חושב" },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/125_2.5_bits-2.svg",
         "year": "1943",
-        "read": "נכון. המספר החמש ספרתי הכי קטן הוא 10000 בבינרית שזה בעצם 16. לכן המספר הארבע ספרתי הכי גדול, הוא אחד פחות מזה 1111 בבינרית שזה בעצם 15."
+        "read": "נכון. המספר החמש ספרתי הכי קטן הוא 10000 בבינרית שזה בעצם 16. לכן המספר הארבע ספרתי הכי גדול, הוא אחד פחות מזה 1111 בבינרית שזה בעצם 15.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/126_2.5_bits-3.svg",
         "year": "1943",
         "read": "זה ממש לא מספיק לנו. אנחנו צריכים לפעמים מספרים בגודל של עשרות אלפים. אני מניח שמספרים עד 50,000 יספיקו לנו. כמה ביטים נצטרך בשביל זה?",
-        "question": { "answer": 16, "wrong": "אני לא חושב" }
+        "question": { "answer": 16, "wrong": "אני לא חושב" },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/127_2.5_bits-4.svg",
         "year": "1943",
         "read": "נכון. עם 10 ביטים אפשר לייצג 1024 מספרים שזה בערך 1000. לאחר מכן כל ביט מכפיל פי-2, לכן עם 15 ביטים אפשר לייצג בערך 32,000 מספרים, שזה עוד לא מספיק לנו. אבל עם 16 ביטים אפשר לייצג 64,000 מספרים שזה כבר סבבה בינתיים.",
         "unlocksExplanation": "words-bytes",
-        "cornerLink": { "text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת את האמת? לחץ כאן", "action": "open-words-bytes" }
+        "cornerLink": { "text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת את האמת? לחץ כאן", "action": "open-words-bytes" },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/128_2.5_bits-5.svg",
         "year": "1943",
-        "read": "כשאני מדבר על מספרים 16 ספרתיים אני כמובן כולל גם מספרים עם פחות ספרות, פשוט אפשר לכתוב 0 בספרות שלא מופיעות. אפשר לעשות את זה גם בשיטה העשרונית. למשל, לכתוב 032 במקום 32. ביום יום זה לא מקובל, כי ה-0 סתם נראה מיותר, אבל בעולם של מכונות חישוב, זה מאוד נוח, כי המכונות שלנו עובדות עם מספר קבוע של ספרות, אנחנו הרי לא רוצים לחבר כל פעם את החוטים מחדש. לכן, אנחנו קובעים מראש את מספר הספרות וכותבים 0 בספרות שלא צריך. אנחנו גם מקפידים שלא לחרוג ממספר הספרות שקבענו."
+        "read": "כשאני מדבר על מספרים 16 ספרתיים אני כמובן כולל גם מספרים עם פחות ספרות, פשוט אפשר לכתוב 0 בספרות שלא מופיעות. אפשר לעשות את זה גם בשיטה העשרונית. למשל, לכתוב 032 במקום 32. ביום יום זה לא מקובל, כי ה-0 סתם נראה מיותר, אבל בעולם של מכונות חישוב, זה מאוד נוח, כי המכונות שלנו עובדות עם מספר קבוע של ספרות, אנחנו הרי לא רוצים לחבר כל פעם את החוטים מחדש. לכן, אנחנו קובעים מראש את מספר הספרות וכותבים 0 בספרות שלא צריך. אנחנו גם מקפידים שלא לחרוג ממספר הספרות שקבענו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/129_2.5_add-1.svg",
         "year": "1943",
-        "read": "פעולת החשבון הכי בסיסית היא חיבור. אנחנו רוצים לבנות כרטיס שמחבר 2 מספרים. הוא יקבל 2 בסים של 16 ביטים (שמייצגים 2 מספרים) ויוציא בס של 16 ביטים (שמייצג את הסכום שלהם). אנחנו נעשה את זה בדיוק כמו שאתה עשית כשחישבת סכום של 2 מספרים בטור. השלב הבסיסי הוא לחבר 2 ספרות. שים לב שהתוצאה יכולה להיות דו ספרתית. יש לה ספרת אחדות וספרת 2. בספרת האחדות נשתמש כמו שהיא, ואת ספרת ה-2 נעביר הלאה לספרה הבאה. קוראים לספרה שמעבירים הלאה נשיאה ובאנגלית carry."
+        "read": "פעולת החשבון הכי בסיסית היא חיבור. אנחנו רוצים לבנות כרטיס שמחבר 2 מספרים. הוא יקבל 2 בסים של 16 ביטים (שמייצגים 2 מספרים) ויוציא בס של 16 ביטים (שמייצג את הסכום שלהם). אנחנו נעשה את זה בדיוק כמו שאתה עשית כשחישבת סכום של 2 מספרים בטור. השלב הבסיסי הוא לחבר 2 ספרות. שים לב שהתוצאה יכולה להיות דו ספרתית. יש לה ספרת אחדות וספרת 2. בספרת האחדות נשתמש כמו שהיא, ואת ספרת ה-2 נעביר הלאה לספרה הבאה. קוראים לספרה שמעבירים הלאה נשיאה ובאנגלית carry.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/130_2.5_add-2.svg",
         "year": "1943",
-        "read": "הבעיה היא שכרטיס שמחבר 2 ספרות לא מספיק לנו. כי לאחר שנחבר את ספרת האחדות, נצטרך גם להתמודד עם ה-carry הקודם. לכן אנו צריכים לבנות גם כרטיס שמחבר 3 ספרות."
+        "read": "הבעיה היא שכרטיס שמחבר 2 ספרות לא מספיק לנו. כי לאחר שנחבר את ספרת האחדות, נצטרך גם להתמודד עם ה-carry הקודם. לכן אנו צריכים לבנות גם כרטיס שמחבר 3 ספרות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/131_2.5_add-3.svg",
         "year": "1943",
-        "read": "אחרי שהוא יהיה מוכן יהיה אפשר לבנות כרטיס שמחבר מספרים רב ספרתיים (במקרה שלנו 16 ספרתיים בכתיבה בינרית)."
+        "read": "אחרי שהוא יהיה מוכן יהיה אפשר לבנות כרטיס שמחבר מספרים רב ספרתיים (במקרה שלנו 16 ספרתיים בכתיבה בינרית).",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "image": "assets/panels/132_2.5_add-4.svg",
         "year": "1943",
-        "read": "יש רק בעיה קטנה אחת: סכום של שני מספרים 16 ספרתיים הוא לעיתים 17 ספרתי. אנחנו נתעלם מהספרה המובילה, כי במחשב כל החיבורים קבועים, ואנחנו לא יכולים להרחיב אותם עד אינסוף. כל עוד כל המספרים המעורבים (כולל התוצאה) לא יעלו על 64,000, זה יהיה בסדר. אם נעבור את הגודל המותר זה יוביל לתקלה שנקראת גלישה נומרית. ננסה להימנע מזה..."
+        "read": "יש רק בעיה קטנה אחת: סכום של שני מספרים 16 ספרתיים הוא לעיתים 17 ספרתי. אנחנו נתעלם מהספרה המובילה, כי במחשב כל החיבורים קבועים, ואנחנו לא יכולים להרחיב אותם עד אינסוף. כל עוד כל המספרים המעורבים (כולל התוצאה) לא יעלו על 64,000, זה יהיה בסדר. אם נעבור את הגודל המותר זה יוביל לתקלה שנקראת גלישה נומרית. ננסה להימנע מזה...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
+        ]
       },
       {
         "comment": "Wordless beat: von Neumann picks up the note to hand over the tasks.",
         "image": "assets/panels/133_2.5_handover.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 17.1, "top": 6.9, "width": 27.1, "height": 66.7 }
+        ]
       },
       {
         "comment": "Von Neumann in the doorway, handing over the tasks.",
         "image": "assets/panels/134_2.5_doorway.svg",
         "year": "1943",
-        "read": "טוב, הנה המשימות שלך."
+        "read": "טוב, הנה המשימות שלך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 6.9, "width": 20.0, "height": 52.9 }
+        ]
       },
       {
         "comment": "Von Neumann leaves the binary→decimal converter devices for checking work.",
         "image": "assets/panels/135_2.5_converters.svg",
         "year": "1943",
-        "read": "אני משאיר לך כאן מכשירים שממירים בסים עם מספרים בינריים למספרים עשרוניים. תוכל להשתמש בהם בשביל לבדוק מה אתה עושה."
+        "read": "אני משאיר לך כאן מכשירים שממירים בסים עם מספרים בינריים למספרים עשרוניים. תוכל להשתמש בהם בשביל לבדוק מה אתה עושה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Von Neumann's farewell before leaving for Bohr (moved out of the doorway slide).",
         "image": "assets/panels/136_2.5_farewell.svg",
         "year": "1943",
-        "read": "אני צריך לחזור לנילס. יש לו רעיון הזוי לחלוק עם הקומוניסטים את הפרויקט שלנו. אני צריך להוריד אותו מזה, ומהר. אומנם עכשיו יש לנו אויב משותף, אבל סטלין לא הרבה פחות גרוע מהיטלר, וזה יהיה אסון לתת לו נשק כזה, גם אם זה יקדם אותנו קצת בפרויקט. מצד שני קשה לשפוט את נילס, הוא היה בדנמרק כשהנאצים נכנסו ושמע מקרוב על הזוועות של הנאצים שעליהם אנחנו שומעים מרחוק."
+        "read": "אני צריך לחזור לנילס. יש לו רעיון הזוי לחלוק עם הקומוניסטים את הפרויקט שלנו. אני צריך להוריד אותו מזה, ומהר. אומנם עכשיו יש לנו אויב משותף, אבל סטלין לא הרבה פחות גרוע מהיטלר, וזה יהיה אסון לתת לו נשק כזה, גם אם זה יקדם אותנו קצת בפרויקט. מצד שני קשה לשפוט את נילס, הוא היה בדנמרק כשהנאצים נכנסו ושמע מקרוב על הזוועות של הנאצים שעליהם אנחנו שומעים מרחוק.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "The empty arithmetic worktable. Click-zones mirror panel107, plus a (not-yet-implemented) tasks-note zone. These are fallback percentages until a hotspot-carrying SVG is authored.",
@@ -992,29 +1341,44 @@ const SCENES = {
         "comment": "Chapter 2.6 (ALU) opening: von Neumann speech over the reused 2.5 farewell room. Speech is baked into each SVG; read is the TTS narration.",
         "image": "assets/panels/138_2.6_alu-1.svg",
         "year": "1943",
-        "read": "מצוין. עבודה טובה. עכשיו יש לנו מכונה שמחברת מספרים. אנחנו נצטרך עוד מכונות שעושות עוד חישובים. אנחנו רוצים לבנות מכונה אחת שתעשה את כל החישובים שנצטרך. היא תקבל את המספרים שעליהם אנחנו רוצים לעשות את החישוב ובס נוסף שיגיד לה איזה חישוב לעשות."
+        "read": "מצוין. עבודה טובה. עכשיו יש לנו מכונה שמחברת מספרים. אנחנו נצטרך עוד מכונות שעושות עוד חישובים. אנחנו רוצים לבנות מכונה אחת שתעשה את כל החישובים שנצטרך. היא תקבל את המספרים שעליהם אנחנו רוצים לעשות את החישוב ובס נוסף שיגיד לה איזה חישוב לעשות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/139_2.6_alu-2.svg",
         "year": "1943",
-        "read": "תזכור, בפועל המכונה לא באמת בוחרת שום דבר. היא עושה את כל החישובים ובסוף רק אחד מהם יוצא. כמו שאתה זוכר יש לנו כרטיס שיכול \"לבחור\" בין אפשרויות. זה עדיין לא המחשב שאנחנו רוצים לעשות, כי המכונה הזאת תוכל לבצע רק חישובים פשוטים - של צעד אחד. וצריך \"להגיד\" לה לעשות כל חישוב בנפרד. היא יותר דומה למחשבון. אבל זה צעד חשוב בבניית המחשב. בסופו של דבר כל חישוב מורכב בנוי מהרבה צעדים פשוטים."
+        "read": "תזכור, בפועל המכונה לא באמת בוחרת שום דבר. היא עושה את כל החישובים ובסוף רק אחד מהם יוצא. כמו שאתה זוכר יש לנו כרטיס שיכול \"לבחור\" בין אפשרויות. זה עדיין לא המחשב שאנחנו רוצים לעשות, כי המכונה הזאת תוכל לבצע רק חישובים פשוטים - של צעד אחד. וצריך \"להגיד\" לה לעשות כל חישוב בנפרד. היא יותר דומה למחשבון. אבל זה צעד חשוב בבניית המחשב. בסופו של דבר כל חישוב מורכב בנוי מהרבה צעדים פשוטים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "image": "assets/panels/140_2.6_alu-3.svg",
         "year": "1943",
-        "read": "נקרא לה ALU ראשי תיבות באנגלית של \"יחידה לוגית אריתמטית\". היא תוכל לעשות פעולות אריתמטיות כמו חיבור ופעולות לוגיות כמו AND."
+        "read": "נקרא לה ALU ראשי תיבות באנגלית של \"יחידה לוגית אריתמטית\". היא תוכל לעשות פעולות אריתמטיות כמו חיבור ופעולות לוגיות כמו AND.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "Von Neumann leans over the worktable placing the ALU tasks note. No speech bubble.",
         "image": "assets/panels/141_2.6_alu-handover.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 17.7, "top": 8.3, "width": 27.1, "height": 61.1 }
+        ]
       },
       {
         "comment": "Von Neumann's farewell (reused 2.5 farewell room) as he hands over the ALU tasks and leaves.",
         "image": "assets/panels/142_2.6_alu-farewell.svg",
         "year": "1943",
-        "read": "הנה המשימות שלך. אני צריך לחזור לעבודה. סוף-סוף חזרו התוצאות של החישוב שביקשתי, ואני יכול להמשיך לעבוד על ניתוח של תנועת הגזים בפיצוץ. זה פיצוץ רגיל, אבל אנחנו צריכים לדעת לכוון אותו במדויק כדי לגרום ל.... טוב לא משנה...."
+        "read": "הנה המשימות שלך. אני צריך לחזור לעבודה. סוף-סוף חזרו התוצאות של החישוב שביקשתי, ואני יכול להמשיך לעבוד על ניתוח של תנועת הגזים בפיצוץ. זה פיצוץ רגיל, אבל אנחנו צריכים לדעת לכוון אותו במדויק כדי לגרום ל.... טוב לא משנה....",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "The ALU worktable. Same room and click-zones as panel119, but the tasks note opens the 2.6 ALU list (alu-tasks-note).",
@@ -1035,31 +1399,46 @@ const SCENES = {
         "comment": "Reached after ALL the 2.6 ALU cards are built: von Neumann back in the doorway, the room as it was before the tasks. His 'you built an ALU' monologue runs over four slides (126, 126b, 126c, 126d) — same art and same balloon, only the text changes. Speech is baked into each SVG.",
         "image": "assets/panels/144_2.6_alu-done-1.svg",
         "year": "1943",
-        "read": "מצוין, בנית ALU, זאת לא סתם מכונה שעושה חישוב אחד, אלא ממש מכונה שאפשר להגיד לה איזה חישוב היא תעשה."
+        "read": "מצוין, בנית ALU, זאת לא סתם מכונה שעושה חישוב אחד, אלא ממש מכונה שאפשר להגיד לה איזה חישוב היא תעשה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "The monologue continues: what the ALU's control bus IS — the 12-bit \"instructions\".",
         "image": "assets/panels/145_2.6_alu-instructions.svg",
         "year": "1943",
-        "read": "בס הבקרה של ה-ALU נקרא \"הוראות\", כי הוא מורה לו איזה חישוב לעשות. ההוראות של ה-ALU שלנו מורכבות מ-12 ביטים. הן יכולות לבחור על איזה 2 מתוך שלוש הכניסות של ה-ALU תתבצע הפעולה. הן גם יכולות לבחור שלא תתבצע פעולה כלל ובמקום זה ה-ALU יוציא את ההוראות עצמן, אבל הכי חשוב, הן מאפשרות לבחור בין 64 פעולות ולבצע אותן על שני בסים של 16 ביט כל אחד."
+        "read": "בס הבקרה של ה-ALU נקרא \"הוראות\", כי הוא מורה לו איזה חישוב לעשות. ההוראות של ה-ALU שלנו מורכבות מ-12 ביטים. הן יכולות לבחור על איזה 2 מתוך שלוש הכניסות של ה-ALU תתבצע הפעולה. הן גם יכולות לבחור שלא תתבצע פעולה כלל ובמקום זה ה-ALU יוציא את ההוראות עצמן, אבל הכי חשוב, הן מאפשרות לבחור בין 64 פעולות ולבצע אותן על שני בסים של 16 ביט כל אחד.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "And what those 64 operations are worth: some duplicates, some odd ones, still plenty that matter.",
         "image": "assets/panels/146_2.6_alu-operations.svg",
         "year": "1943",
-        "read": "חלק מ-64 הפעולות האלה זהות זו לזו, חלקן מוזרות וכנראה לא שימושיות, אבל אחרי כל זה אנחנו עדיין נשארים עם לא מעט פעולות שימושיות שיאפשרו לנו לבצע חישובים מסובכים."
+        "read": "חלק מ-64 הפעולות האלה זהות זו לזו, חלקן מוזרות וכנראה לא שימושיות, אבל אחרי כל זה אנחנו עדיין נשארים עם לא מעט פעולות שימושיות שיאפשרו לנו לבצע חישובים מסובכים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "The closing beat of the monologue: not a computer yet, but progress.",
         "image": "assets/panels/147_2.6_alu-progress.svg",
         "year": "1943",
-        "read": "ה-ALU הוא עדיין לא מחשב שיכול לעשות חישובים רב שלביים, אבל זאת התקדמות."
+        "read": "ה-ALU הוא עדיין לא מחשב שיכול לעשות חישובים רב שלביים, אבל זאת התקדמות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "Second half of the monologue: the teaser about subtraction, leading into the (still to be scripted) inactive workbench with side bubbles.",
         "image": "assets/panels/148_2.6_alu-done-2.svg",
         "year": "1943",
-        "read": "אתה אולי שאלת את עצמך איך עושים חיסור, זו הרי פעולה לא פחות חשובה מחיבור. הנה תראה משהו מגניב:"
+        "read": "אתה אולי שאלת את עצמך איך עושים חיסור, זו הרי פעולה לא פחות חשובה מחיבור. הנה תראה משהו מגניב:",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       }
     ]
   },
@@ -1073,19 +1452,28 @@ const SCENES = {
         "comment": "Chapter 3.1 (part 3, memory) opening: von Neumann back in the warehouse, introducing the need for memory (speech baked into the SVG). Reached after the subtraction demo.",
         "image": "assets/panels/149_3.1_memory.svg",
         "year": "1943",
-        "read": "טוב, נפסיק לברבר ונמשיך לעבוד. כדי שהמחשב שלנו יוכל לבצע חישובים מסובכים הוא צריך אפשרות לזכור את מה שהוא עושה. בשביל זה הוא צריך זיכרון. עד עכשיו כל הכרטיסים שבנינו ידעו לבצע חישוב אבל לא ידעו לשמור שום דבר. אנחנו צריכים לבנות כרטיסים שיכולים לשמור משהו. זאת אומרת שחוץ מכניסות ויציאות הם יוכלו להימצא גם במצבים שונים ונוכל להעביר אותם ממצב למצב על ידי שינוי הכניסות."
+        "read": "טוב, נפסיק לברבר ונמשיך לעבוד. כדי שהמחשב שלנו יוכל לבצע חישובים מסובכים הוא צריך אפשרות לזכור את מה שהוא עושה. בשביל זה הוא צריך זיכרון. עד עכשיו כל הכרטיסים שבנינו ידעו לבצע חישוב אבל לא ידעו לשמור שום דבר. אנחנו צריכים לבנות כרטיסים שיכולים לשמור משהו. זאת אומרת שחוץ מכניסות ויציאות הם יוכלו להימצא גם במצבים שונים ונוכל להעביר אותם ממצב למצב על ידי שינוי הכניסות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "Chapter 3.1: how to build memory - feedback (connect outputs back to inputs) and the idea that NANDs have propagation delay. Same raster as panel128 (reuses panel118c), fresh baked bubble.",
         "image": "assets/panels/150_3.1_feedback.svg",
         "year": "1943",
-        "read": "הדרך לעשות את זה היא לחבר יציאות חזרה לכניסות, כך שנוצר מעין מעגל. שים לב, ה-NANDים ברכיבים השונים לא מגיבים מיד. אם אתה משנה את הכניסה לוקח זמן מה עד שהיציאה משתנה בהתאם."
+        "read": "הדרך לעשות את זה היא לחבר יציאות חזרה לכניסות, כך שנוצר מעין מעגל. שים לב, ה-NANDים ברכיבים השונים לא מגיבים מיד. אם אתה משנה את הכניסה לוקח זמן מה עד שהיציאה משתנה בהתאם.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
       {
         "comment": "Chapter 3.1: hand-off to the workbench - try connecting a NOT in a loop. Leads into the clocked (sequential) scenario workbench. Same raster as panel128.",
         "image": "assets/panels/151_3.1_try-not-loop.svg",
         "year": "1943",
-        "read": "הנה, תנסה לחבר את ה-NOT במעגל."
+        "read": "הנה, תנסה לחבר את ה-NOT במעגל.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 16.2, "top": 6.9, "width": 18.8, "height": 52.9 }
+        ]
       },
     ]
   },
@@ -1099,25 +1487,37 @@ const SCENES = {
         "comment": "Chapter 3.1 warehouse epilogue (reached AFTER the clocked table collapses the MUX-latch into a single FF card, via finishMuxDemo → exitFlipflopToWarehouse). Von Neumann in the doorway looking at the FF on the worktable: one bit of memory is not enough.",
         "image": "assets/panels/152_3.2_more-memory.svg",
         "year": "1943",
-        "read": "טוב, יש לנו המון עבודה. לא יספיק לנו ליצור זיכרון של ביט אחד. צריך הרבה יותר זיכרון."
+        "read": "טוב, יש לנו המון עבודה. לא יספיק לנו ליצור זיכרון של ביט אחד. צריך הרבה יותר זיכרון.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Wordless beat: von Neumann leans over the worktable and lays down a card (a 16-bit register) next to the flip-flop.",
         "image": "assets/panels/153_3.2_place-card.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 17.7, "top": 8.3, "width": 26.5, "height": 54.2 }
+        ]
       },
       {
         "comment": "Back to the doorway pose (reuses panel131's raster): the card he laid down is a 16-bit memory — and it has a name, רגיסטר / אוגר. The basic unit of information the machine works with.",
         "image": "assets/panels/154_3.2_sixteen-bits.svg",
         "year": "1943",
-        "read": "תתחיל מזה. זה כרטיס שיודע לשמור 16 ביטים. קוראים לכרטיס כזה \"רגיסטר\" (בעברית \"אוגר\"). כמו שאמרנו קודם, אנחנו נשתמש ב-16 ביטים בשביל לשמור מספרים. ובכלל, זאת תהיה היחידה הבסיסית של מידע שהמחשב שלנו עובד איתה."
+        "read": "תתחיל מזה. זה כרטיס שיודע לשמור 16 ביטים. קוראים לכרטיס כזה \"רגיסטר\" (בעברית \"אוגר\"). כמו שאמרנו קודם, אנחנו נשתמש ב-16 ביטים בשביל לשמור מספרים. ובכלל, זאת תהיה היחידה הבסיסית של מידע שהמחשב שלנו עובד איתה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Von Neumann's parting line before going back to work (reuses panel131's raster).",
         "image": "assets/panels/155_3.2_back-to-work.svg",
         "year": "1943",
-        "read": "אני חוזר לעבודה. סוף סוף לא צריך לחכות המון זמן לחישובים."
+        "read": "אני חוזר לעבודה. סוף סוף לא צריך לחכות המון זמן לחישובים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Chapter 3.2 memory worktable: the tasks note opens the memory-card list (Register4 → Register), and the נעץ (nail) box has its own optional monologue. The REAL geometry lives in the panel SVG (hotspot-action-* rects, editable in Inkscape) and is posted to the app; the percentages below are only the fallback used until that message arrives.",
@@ -1139,7 +1539,10 @@ const SCENES = {
         "comment": "Reached AFTER both memory cards (Register4, Register) are built (completion-gating wired with the task build). Von Neumann standing in the doorway (reuses panel131's raster): good work, it's past midnight, get some sleep.",
         "image": "assets/panels/157_3.2_good-work.svg",
         "year": "1943",
-        "read": "אני רואה שהסתדרת עם הרגיסטרים. עבודה טובה. הספקנו היום הרבה. שוב אחרי חצות. לך לישון. מחר מתחילים לעבוד ב-7:30."
+        "read": "אני רואה שהסתדרת עם הרגיסטרים. עבודה טובה. הספקנו היום הרבה. שוב אחרי חצות. לך לישון. מחר מתחילים לעבוד ב-7:30.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The night that passes between the register cards and the RAM briefing: a Los Alamos night exterior (reuses the 2.4 night raster).",
@@ -1157,19 +1560,28 @@ const SCENES = {
         "comment": "Chapter 3.3 RAM beat, next morning. Von Neumann back in the doorway (reuses panel131's raster).",
         "image": "assets/panels/159_3.3_ram-intro.svg",
         "year": "1943",
-        "read": "אני מקווה שישנת טוב. יש לנו המון עבודה."
+        "read": "אני מקווה שישנת טוב. יש לנו המון עבודה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The RAM briefing itself — a wide bubble on the same doorway raster: 1000 registers, one written at a time, the two inputs plus control, and the MUX that picks which register is active.",
         "image": "assets/panels/160_3.3_ram-brief.svg",
         "year": "1943",
-        "read": "אנחנו נרצה שלמחשב שלנו יהיה זיכרון הרבה יותר גדול מרגיסטר אחד. 1000 רגיסטרים אמורים להספיק בינתיים. זה לא מעשי לכתוב בו זמנית ל-1000 רגיסטרים. לכן בכל רגע נכתוב רק לרגיסטר אחד. לזיכרון שלנו יהיו 2 כניסות. אחת אומרת מה אנחנו רוצים לכתוב לתוכו והשנייה אומרת לאיזה רגיסטר אנחנו רוצים לכתוב. כמובן יש גם את כניסת הבקרה שאומרת האם אנחנו רוצים לכתוב. כמו שאתה יודע, אי אפשר לשנות את החיבורים בזמן פעולת המחשב, כך שהכניסות צריכות להיות מחוברות לכל הרגיסטרים, אבל אנחנו יכולים להשתמש ב-MUX כדי לגרום רק לרגיסטר אחד להיות פעיל. תתחיל עם זיכרונות קטנים, ותעבור בהדרגתיות ליותר גדולים."
+        "read": "אנחנו נרצה שלמחשב שלנו יהיה זיכרון הרבה יותר גדול מרגיסטר אחד. 1000 רגיסטרים אמורים להספיק בינתיים. זה לא מעשי לכתוב בו זמנית ל-1000 רגיסטרים. לכן בכל רגע נכתוב רק לרגיסטר אחד. לזיכרון שלנו יהיו 2 כניסות. אחת אומרת מה אנחנו רוצים לכתוב לתוכו והשנייה אומרת לאיזה רגיסטר אנחנו רוצים לכתוב. כמובן יש גם את כניסת הבקרה שאומרת האם אנחנו רוצים לכתוב. כמו שאתה יודע, אי אפשר לשנות את החיבורים בזמן פעולת המחשב, כך שהכניסות צריכות להיות מחוברות לכל הרגיסטרים, אבל אנחנו יכולים להשתמש ב-MUX כדי לגרום רק לרגיסטר אחד להיות פעיל. תתחיל עם זיכרונות קטנים, ותעבור בהדרגתיות ליותר גדולים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Wordless beat: von Neumann lays the new tasks note on the worktable (reuses the 2.6 handover raster).",
         "image": "assets/panels/161_3.3_ram-handover.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 17.1, "top": 8.3, "width": 27.1, "height": 54.2 }
+        ]
       },
       {
         "comment": "Chapter 3.3 RAM worktable: the same click-zones as panel135, but the tasks note opens the RAM list (RAM4 → RAM1024). None of those is implemented yet, so a tapped card answers 'המשך יבוא...'. The REAL geometry lives in the panel SVG (hotspot-action-* rects, editable in Inkscape); the percentages below are only the fallback used until that message arrives.",
@@ -1193,25 +1605,37 @@ const SCENES = {
         "year": "1943",
         "read": "מצוין. בנית זיכרון גדול למדי שיכול לשמור 1000 רגיסטרים. זה אולי לא מספיק בשביל לשמור את כל המידע שצריך לשמור, אך בהחלט מספיק כדי לבצע חישובים רב שלביים מורכבים למדי.",
         "unlocksExplanation": "ram-story",
-        "announceExplanationLater": true
+        "announceExplanationLater": true,
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "What the name RAM means, and why it is a silly one.",
         "image": "assets/panels/164_3.3_ram-name.svg",
         "year": "1943",
-        "read": "לזיכרון הזה יש תכונה מיוחדת, אפשר לגשת במהירות לכל רגיסטר בזיכרון ולשנות אותו או לקרוא ממנו. קוראים לזיכרון כזה RAM אלו הן ראשי תיבות של Random Access Memory או בעברית זיכרון גישה אקראית. זהו שם די מטופש, אין כאן שום דבר אקראי, שם מתאים יותר היה יכול להיות \"זיכרון גישה ישירה\", אבל נתקענו עם השם הזה."
+        "read": "לזיכרון הזה יש תכונה מיוחדת, אפשר לגשת במהירות לכל רגיסטר בזיכרון ולשנות אותו או לקרוא ממנו. קוראים לזיכרון כזה RAM אלו הן ראשי תיבות של Random Access Memory או בעברית זיכרון גישה אקראית. זהו שם די מטופש, אין כאן שום דבר אקראי, שם מתאים יותר היה יכול להיות \"זיכרון גישה ישירה\", אבל נתקענו עם השם הזה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The alternative: paper tape — cheap and big, but you cannot jump about in it.",
         "image": "assets/panels/165_3.3_ram-paper-tape.svg",
         "year": "1943",
-        "read": "יש לנו זיכרונות אחרים גדולים וזולים יותר, אבל אין להם את התכונה של גישה ישירה. למשל יש לנו סרטי נייר עליהם יש שורות שורות של נקבים. 16 מקומות לנקב בכל שורה, אך לא כל 16 המקומות מנוקבים. יש לנו מכשיר שאפשר להעביר דרכו את הסרט ובכל שורה הוא בודק איפה יש את הנקבים (לפי איפה שעובר החשמל; הנייר לא נותן לחשמל לעבור) ומוציא את המידע הזה לבס של 16 כבלים. אפשר להזין את המידע הזה למכונות חישוב כמו ה-ALU למשל. אם רוצים לעבור על כל השורות מהתחלה ועד הסוף, זה אפילו די מהיר (יותר איטי מהזיכרון שלנו, בגלל שזה מכני ולא חשמלי אבל עדיין סביר). אולם אם רוצים לגשת למקום ספציפי זה נהיה בעייתי, צריך לגלגל חלק ניכר מהסרט כדי להגיע למקום הרצוי. אם כל פעם רוצים לקפוץ לאזור אחר בסרט נייר זה נהיה לא מעשי בכלל. ב-RAM שלנו לעומת זאת, זה פשוט מאוד."
+        "read": "יש לנו זיכרונות אחרים גדולים וזולים יותר, אבל אין להם את התכונה של גישה ישירה. למשל יש לנו סרטי נייר עליהם יש שורות שורות של נקבים. 16 מקומות לנקב בכל שורה, אך לא כל 16 המקומות מנוקבים. יש לנו מכשיר שאפשר להעביר דרכו את הסרט ובכל שורה הוא בודק איפה יש את הנקבים (לפי איפה שעובר החשמל; הנייר לא נותן לחשמל לעבור) ומוציא את המידע הזה לבס של 16 כבלים. אפשר להזין את המידע הזה למכונות חישוב כמו ה-ALU למשל. אם רוצים לעבור על כל השורות מהתחלה ועד הסוף, זה אפילו די מהיר (יותר איטי מהזיכרון שלנו, בגלל שזה מכני ולא חשמלי אבל עדיין סביר). אולם אם רוצים לגשת למקום ספציפי זה נהיה בעייתי, צריך לגלגל חלק ניכר מהסרט כדי להגיע למקום הרצוי. אם כל פעם רוצים לקפוץ לאזור אחר בסרט נייר זה נהיה לא מעשי בכלל. ב-RAM שלנו לעומת זאת, זה פשוט מאוד.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The rest of the trade: easy to write to, expensive to make, and volatile.",
         "image": "assets/panels/166_3.3_ram-volatile.svg",
         "year": "1943",
-        "read": "ל-RAM יש עוד יתרון, אפשר לכתוב לתוכו בקלות ולא רק לקרוא ממנו. החיסרון המרכזי של ה-RAM הוא שהוא יקר וקשה ליצור, לכן אנחנו נאלצים להסתפק ב-1000 רגיסטרים. ל-RAM יש עוד חיסרון - אם מנתקים אותו מהחשמל הכל הופך ל-0 כי אין מתח בשום מקום. לכן אומרים שזה זיכרון נדיף - המידע מתנדף ממנו. זה לא מאוד מפריע לנו כי גם כך ה-RAM שלנו קטן מדי כדי לשמור בו דברים חשובים לאורך זמן. אנחנו נשתמש בו רק בשביל שהמחשב יוכל לעשות חישובים."
+        "read": "ל-RAM יש עוד יתרון, אפשר לכתוב לתוכו בקלות ולא רק לקרוא ממנו. החיסרון המרכזי של ה-RAM הוא שהוא יקר וקשה ליצור, לכן אנחנו נאלצים להסתפק ב-1000 רגיסטרים. ל-RAM יש עוד חיסרון - אם מנתקים אותו מהחשמל הכל הופך ל-0 כי אין מתח בשום מקום. לכן אומרים שזה זיכרון נדיף - המידע מתנדף ממנו. זה לא מאוד מפריע לנו כי גם כך ה-RAM שלנו קטן מדי כדי לשמור בו דברים חשובים לאורך זמן. אנחנו נשתמש בו רק בשביל שהמחשב יוכל לעשות חישובים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       }
     ]
   },
@@ -1223,37 +1647,55 @@ const SCENES = {
         "comment": "Chapter 3.4 Ports: von Neumann back in the doorway (panel131 art). Why the machine has to be able to talk to devices at all.",
         "image": "assets/panels/167_3.4_ports-intro.svg",
         "year": "1943",
-        "read": "יש עוד עניין שאנחנו צריכים לטפל בו. אנחנו רוצים להיות מסוגלים לחבר מכשירים למחשב שלנו כדי לקבל ממנו מידע ולהעביר לו מידע. אחרת, לא באמת נוכל להשתמש בו."
+        "read": "יש עוד עניין שאנחנו צריכים לטפל בו. אנחנו רוצים להיות מסוגלים לחבר מכשירים למחשב שלנו כדי לקבל ממנו מידע ולהעביר לו מידע. אחרת, לא באמת נוכל להשתמש בו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The route chosen: do it through the memory.",
         "image": "assets/panels/168_3.4_ports-memory.svg",
         "year": "1943",
-        "read": "יש כל מיני דרכים לעשות זאת, אנחנו נשתמש בזיכרון שלו למטרה הזאת."
+        "read": "יש כל מיני דרכים לעשות זאת, אנחנו נשתמש בזיכרון שלו למטרה הזאת.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Eight more registers, each with its own bus straight out to a device — no address needed.",
         "image": "assets/panels/169_3.4_ports-eight-registers.svg",
         "year": "1943",
-        "read": "נוסיף לזיכרון עוד 8 רגיסטרים שאליהם נוכל לחבר מכשירים מחוץ למחשב שיוכלו לכתוב ולקרוא מידע מהם. הם יהיו דומים לכרטיסי זיכרון רגילים, רק שבנוסף לכניסות והיציאות הרגילות יהיו להם עוד כניסות ויציאות שמאפשרות גישה ישירה לרגיסטרים, בלי כתובות - לכל רגיסטר בס משלו."
+        "read": "נוסיף לזיכרון עוד 8 רגיסטרים שאליהם נוכל לחבר מכשירים מחוץ למחשב שיוכלו לכתוב ולקרוא מידע מהם. הם יהיו דומים לכרטיסי זיכרון רגילים, רק שבנוסף לכניסות והיציאות הרגילות יהיו להם עוד כניסות ויציאות שמאפשרות גישה ישירה לרגיסטרים, בלי כתובות - לכל רגיסטר בס משלו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "To the computer they are ordinary memory addresses; to the world they are a way in.",
         "image": "assets/panels/170_3.4_ports-part-of-memory.svg",
         "year": "1943",
-        "read": "מבחינת המחשב שלנו הם יהיו חלק בלתי נפרד מהזיכרון, והוא יוכל לפנות אליהם עם כתובות כמו שהוא פונה לרגיסטרים האחרים, אבל הם יאפשרו לו לתקשר עם העולם החיצוני, בגלל שגם מכשירים אחרים יכולים לקרוא ולכתוב לשם."
+        "read": "מבחינת המחשב שלנו הם יהיו חלק בלתי נפרד מהזיכרון, והוא יוכל לפנות אליהם עם כתובות כמו שהוא פונה לרגיסטרים האחרים, אבל הם יאפשרו לו לתקשר עם העולם החיצוני, בגלל שגם מכשירים אחרים יכולים לקרוא ולכתוב לשם.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The one difference the computer can feel: some of those registers are read-only, so two writers never collide.",
         "image": "assets/panels/171_3.4_ports-read-only.svg",
         "year": "1943",
-        "read": "למעשה גם מבחינת המחשב שלנו יהיה הבדל קטן. לחלק מהרגיסטרים האלה לא נוכל לכתוב, אלא רק לקרוא, זאת מכיוון שאנחנו לא רוצים לאפשר לשני גורמים לכתוב בו זמנית לאותו רגיסטר. זה ייצור בלגן. אבל זה לא אמור להדאיג אותך, אם המחשב ינסה לכתוב לכתובת שאסור לו, אז פשוט לא יקרה כלום."
+        "read": "למעשה גם מבחינת המחשב שלנו יהיה הבדל קטן. לחלק מהרגיסטרים האלה לא נוכל לכתוב, אלא רק לקרוא, זאת מכיוון שאנחנו לא רוצים לאפשר לשני גורמים לכתוב בו זמנית לאותו רגיסטר. זה ייצור בלגן. אבל זה לא אמור להדאיג אותך, אם המחשב ינסה לכתוב לכתובת שאסור לו, אז פשוט לא יקרה כלום.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Wordless beat: von Neumann lays the 3.4 tasks note on the worktable (3.3's handover art).",
         "image": "assets/panels/172_3.4_ports-handover.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 17.1, "top": 8.3, "width": 27.1, "height": 54.2 }
+        ]
       },
       {
         "comment": "Chapter 3.4 ports worktable: the same click-zones as panel141, but the tasks note opens the ports list (OPorts / IPorts / Ports / RAM). The REAL geometry lives in the panel SVG (hotspot-action-* rects, editable in Inkscape); the percentages below are only the fallback.",
@@ -1281,25 +1723,37 @@ const SCENES = {
         "comment": "Chapter 3.5 program memory: von Neumann in the doorway again (the 3.4 opening art). The data memory is done; now the machine needs somewhere to keep its instructions.",
         "image": "assets/panels/174_3.5_program-memory-intro.svg",
         "year": "1943",
-        "read": "מצוין, עכשיו יש לנו זיכרון שבו נוכל לשמור את כל המידע שהמחשב שלנו יצטרך בשביל החישובים (קוראים לזה זיכרון מידע או זיכרון דאטה). אנחנו עוד צריכים זיכרון שישמור את הפקודות שאנחנו נותנים למחשב. בסופו של דבר, כדי שהמחשב יבצע את החישובים שאנחנו רוצים הוא צריך לבצע רצף של הוראות (שנקראות פקודות) ואנחנו צריכים מקום נוח בשביל לשמור אותן כדי שהוא יוכל לקרוא אותן. אולי פעם נלמד להשתמש ב-RAM גם למטרה הזאת. כרגע, יותר פשוט לנו להפריד בין זיכרון התוכנה לזיכרון הדאטה."
+        "read": "מצוין, עכשיו יש לנו זיכרון שבו נוכל לשמור את כל המידע שהמחשב שלנו יצטרך בשביל החישובים (קוראים לזה זיכרון מידע או זיכרון דאטה). אנחנו עוד צריכים זיכרון שישמור את הפקודות שאנחנו נותנים למחשב. בסופו של דבר, כדי שהמחשב יבצע את החישובים שאנחנו רוצים הוא צריך לבצע רצף של הוראות (שנקראות פקודות) ואנחנו צריכים מקום נוח בשביל לשמור אותן כדי שהוא יוכל לקרוא אותן. אולי פעם נלמד להשתמש ב-RAM גם למטרה הזאת. כרגע, יותר פשוט לנו להפריד בין זיכרון התוכנה לזיכרון הדאטה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The whole design of the program memory in one breath: like the RAM but no ports, read-only to the computer, and a SECOND address just for writing — which the control input switches to.",
         "image": "assets/panels/175_3.5_program-memory-design.svg",
         "year": "1943",
-        "read": "הזיכרון הזה נקרא זיכרון תוכנה. הוא יהיה כמעט זהה ל-RAM. אבל עם כמה הבדלים קטנים. לא נצטרך שום פורטים ולא נצטרך לאפשר למחשב שלנו לכתוב לתוכו, רק לקרוא ממנו. אולם אנחנו כן רוצים לכתוב לתוכו ממקום אחר. כך שלא נוותר על כניסת הדאטה של הזיכרון. אנחנו לא רוצים לנתק אותו בכל פעם שאנחנו רוצים לכתוב לתוכו, לכן ניתן לו עוד כניסת כתובת ונשתמש בה בשביל לכתוב. מכיוון שהזיכרונות שלנו לא מאפשרים כתיבה וקריאה לכתובות שונות בפועל, כאשר כניסת הבקרה של הזיכרון תפתח אותו לכתיבה נצטרך לגרום לזיכרון להתעלם מכתובת הקריאה הרגילה שלו ולהשתמש רק בכתובת הכתיבה. בדרך כלל הוא יהיה נעול לכתיבה, ואז נתעלם מכתובת הכתיבה. גם כאן נסתפק בזיכרון בגודל 1024 רגיסטרים."
+        "read": "הזיכרון הזה נקרא זיכרון תוכנה. הוא יהיה כמעט זהה ל-RAM. אבל עם כמה הבדלים קטנים. לא נצטרך שום פורטים ולא נצטרך לאפשר למחשב שלנו לכתוב לתוכו, רק לקרוא ממנו. אולם אנחנו כן רוצים לכתוב לתוכו ממקום אחר. כך שלא נוותר על כניסת הדאטה של הזיכרון. אנחנו לא רוצים לנתק אותו בכל פעם שאנחנו רוצים לכתוב לתוכו, לכן ניתן לו עוד כניסת כתובת ונשתמש בה בשביל לכתוב. מכיוון שהזיכרונות שלנו לא מאפשרים כתיבה וקריאה לכתובות שונות בפועל, כאשר כניסת הבקרה של הזיכרון תפתח אותו לכתיבה נצטרך לגרום לזיכרון להתעלם מכתובת הקריאה הרגילה שלו ולהשתמש רק בכתובת הכתיבה. בדרך כלל הוא יהיה נעול לכתיבה, ואז נתעלם מכתובת הכתיבה. גם כאן נסתפק בזיכרון בגודל 1024 רגיסטרים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Wordless beat: von Neumann lays the tasks note on the worktable (the same handover art 3.3 and 3.4 use).",
         "image": "assets/panels/176_3.5_program-memory-handover.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 17.1, "top": 8.3, "width": 27.1, "height": 54.2 }
+        ]
       },
       {
         "comment": "The send-off, on the STANDING art (the one two beats back) — not the handover picture beside it.",
         "image": "assets/panels/177_3.5_program-memory-good-luck.svg",
         "year": "1943",
-        "read": "בהצלחה"
+        "read": "בהצלחה",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Chapter 3.5 worktable: the very click-zones of 3.4's, except that the tasks note opens the program-memory list (one card, Prg). The REAL geometry lives in the panel SVG (hotspot-action-* rects, editable in Inkscape); the percentages below are only the fallback.",
@@ -1330,25 +1784,37 @@ const SCENES = {
         "comment": "3.5 opens where 3.4 did: von Neumann in the doorway (panel131 art). The design is finished; the machine does not exist.",
         "image": "assets/panels/179_3.6_production-intro.svg",
         "year": "1943",
-        "read": "מצוין, עכשיו יש לנו את כל הזיכרון שאנחנו צריכים ביחד עם הפורטים. יש רק בעיה אחת, אין לנו אותו. יש לנו רק תכנון. כל פעם שאתה משתמש בכרטיס שכבר בנית, אתה רק מסמן, ומישהו צריך להרכיב. קודם היית יכול לדחוף את זה לאנשים שבונים מכונות חישוב בלי שהם ישימו לב. אבל פה מדובר בכרטיס עצום. הם ישימו לב..."
+        "read": "מצוין, עכשיו יש לנו את כל הזיכרון שאנחנו צריכים ביחד עם הפורטים. יש רק בעיה אחת, אין לנו אותו. יש לנו רק תכנון. כל פעם שאתה משתמש בכרטיס שכבר בנית, אתה רק מסמן, ומישהו צריך להרכיב. קודם היית יכול לדחוף את זה לאנשים שבונים מכונות חישוב בלי שהם ישימו לב. אבל פה מדובר בכרטיס עצום. הם ישימו לב...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "The move: a big roomy place, barely reachable — and there is a good reason for that.",
         "image": "assets/panels/180_3.6_production-move.svg",
         "year": "1943",
-        "read": "אין ברירה, תצטרך לעשות את זה בעצמך. אתה לא תוכל להמשיך לעבוד כאן. אין כאן מספיק מקום. מצאתי מקום גדול ומרווח בשבילך. בקושי מגיעים לשם, כך שתוכל לעבוד בשקט בלי שישאלו אותך שאלות מיותרות. יש רק בעיה אחת. יש סיבה טובה למה בקושי מגיעים לשם, כך שנצטרך להיזהר."
+        "read": "אין ברירה, תצטרך לעשות את זה בעצמך. אתה לא תוכל להמשיך לעבוד כאן. אין כאן מספיק מקום. מצאתי מקום גדול ומרווח בשבילך. בקושי מגיעים לשם, כך שתוכל לעבוד בשקט בלי שישאלו אותך שאלות מיותרות. יש רק בעיה אחת. יש סיבה טובה למה בקושי מגיעים לשם, כך שנצטרך להיזהר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Wordless: he leans in and lays the pen dosimeter on the table.",
         "image": "assets/panels/181_3.6_dosimeter-placed.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 8.3, "width": 22.9, "height": 55.6 }
+        ]
       },
       {
         "comment": "The briefing: check the meter every few minutes, and what to do at 100 and at 200.",
         "image": "assets/panels/182_3.6_dosimeter-brief.svg",
         "year": "1943",
-        "read": "קח את זה. כל כמה דקות תצטרך להציץ בעינית ולבדוק את המד. אם המספר שם מעל ל-100, תפסיק מיד הכול ולך הביתה עד למחרת. אם מאיזושהי סיבה הוא הגיע למקסימום (200), עזוב הכול ורוץ מיד אליי. אם אני לא במשרד, תבוא למגורים שלי. לא חשוב מה השעה. תעיר אותי אם צריך. בוא נקווה שזה לא יקרה."
+        "read": "קח את זה. כל כמה דקות תצטרך להציץ בעינית ולבדוק את המד. אם המספר שם מעל ל-100, תפסיק מיד הכול ולך הביתה עד למחרת. אם מאיזושהי סיבה הוא הגיע למקסימום (200), עזוב הכול ורוץ מיד אליי. אם אני לא במשרד, תבוא למגורים שלי. לא חשוב מה השעה. תעיר אותי אם צריך. בוא נקווה שזה לא יקרה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 15.5, "height": 51.5 }
+        ]
       },
       {
         "comment": "The same picture without the speech: a click-zone over the dosimeter opens its reference window, whose 'לקחת' button walks on to the next slide. The zone's percentages were measured off the art: the pen lies at x 485-538, y 745-812 of 1448x1086, and the zone pads that.",
@@ -1364,14 +1830,18 @@ const SCENES = {
             "top": 65.5,
             "width": 9,
             "height": 11
-          }
+          },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 15.5, "height": 51.5 }
         ]
       },
       {
         "comment": "The dosimeter is taken, so the table is bare again (panel131 art).",
         "image": "assets/panels/184_3.6_lets-go.svg",
         "year": "1943",
-        "read": "בוא נלך."
+        "read": "בוא נלך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 18.3, "top": 8.3, "width": 17.5, "height": 52.9 }
+        ]
       },
       {
         "comment": "Wordless: where they were going — Project Y, Bldg. 1, behind the radiation-hazard signs.",
@@ -1383,13 +1853,19 @@ const SCENES = {
         "comment": "Inside the hangar: room to build in, and the order of work — ports and frame first, then registers from address 0 up.",
         "image": "assets/panels/186_3.6_hangar-space.svg",
         "year": "1943",
-        "read": "כמו שאתה רואה, יש כאן הרבה מקום. תוכל לבנות כאן את הזיכרון בנחת. אנסה להביא לך רגיסטרים מוכנים מדי פעם. אני אביא לך גם כונניות שתוכל לסדר עליהן את מה שאתה בונה. תתחיל מלבנות את הפורטים ואת המסגרת הכללית, ואז למלא אותה ברגיסטרים. תתחיל מכתובת 0 ותתקדם משם, כך שאם נראה שאנחנו לא יכולים לבנות הכול בזמן סביר, יהיה לנו זיכרון מתפקד קטן יותר, שנוכל להשתמש בו להדגמות, ובהמשך, כשנקבל עוד אנשים, נוכל להשלים אותו."
+        "read": "כמו שאתה רואה, יש כאן הרבה מקום. תוכל לבנות כאן את הזיכרון בנחת. אנסה להביא לך רגיסטרים מוכנים מדי פעם. אני אביא לך גם כונניות שתוכל לסדר עליהן את מה שאתה בונה. תתחיל מלבנות את הפורטים ואת המסגרת הכללית, ואז למלא אותה ברגיסטרים. תתחיל מכתובת 0 ותתקדם משם, כך שאם נראה שאנחנו לא יכולים לבנות הכול בזמן סביר, יהיה לנו זיכרון מתפקד קטן יותר, שנוכל להשתמש בו להדגמות, ובהמשך, כשנקבל עוד אנשים, נוכל להשלים אותו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 26.7, "top": 12.5, "width": 13.3, "height": 50.0 }
+        ]
       },
       {
         "comment": "The last warning: loud noises from the popy mean stop everything and come.",
         "image": "assets/panels/187_3.6_popy-warning.svg",
         "year": "1943",
-        "read": "דבר אחרון. אם אתה שומע קולות חזקים מהפופי, תפסיק את מה שאתה עושה ותגיע אליי מיד."
+        "read": "דבר אחרון. אם אתה שומע קולות חזקים מהפופי, תפסיק את מה שאתה עושה ותגיע אליי מיד.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 26.7, "top": 12.5, "width": 13.3, "height": 50.0 }
+        ]
       },
       {
         "comment": "Von Neumann has gone; the hangar is the learner's. Two reference click-zones: the radioactive-waste drums along the right wall, and the popy (a proportional counter) on the table. המשך from here ends the chapter on \"המשך יבוא...\".",
@@ -1445,86 +1921,128 @@ const SCENES = {
         "comment": "4.1 opens in the finished computer room: the RAM shelves are wired and working.",
         "image": "assets/panels/190_4.1_memory-works.svg",
         "year": "1944",
-        "read": "נהדר! יש לנו זיכרון מתפקד. זה בסדר שלא בנית את כל הרגיסטרים, זה יספיק לנו כדי להדגים יכולת. אחר כך יהיה לנו הרבה יותר קל להשלים את העבודה."
+        "read": "נהדר! יש לנו זיכרון מתפקד. זה בסדר שלא בנית את כל הרגיסטרים, זה יספיק לנו כדי להדגים יכולת. אחר כך יהיה לנו הרבה יותר קל להשלים את העבודה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "What is left: turning the ALU into a processor.",
         "image": "assets/panels/191_4.1_alu-to-cpu.svg",
         "year": "1944",
         "read": "יש לנו גם ALU שיכול לעשות חישובים רבים. מה שנשאר עכשיו זה להפוך את ה-ALU למעבד. המעבד יוכל לא רק לעשות חישובים אלא גם לכתוב בזיכרון את התוצאה וגם לקרוא ממנו את הפקודה הבאה שהוא צריך לעשות.",
-        "unlocksExplanation": "computer-structure"
+        "unlocksExplanation": "computer-structure",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The fetch-execute cycle: processor and memory feed each other, forever.",
         "image": "assets/panels/192_4.1_fetch-execute.svg",
         "year": "1944",
-        "read": "המעבד והזיכרון יהיו מחוברים באופן קבוע ויזינו אחד את השני. יחד הם יהוו את המחשב שלנו. הם יפעלו במחזור פעולה: המעבד קורא מהזיכרון פקודה המעבד מבצע את הפקודה וחוזר חלילה. זה יאפשר לנו לבצע תוכנות ארוכות ומסובכות שיהיו בזיכרון המחשב."
+        "read": "המעבד והזיכרון יהיו מחוברים באופן קבוע ויזינו אחד את השני. יחד הם יהוו את המחשב שלנו. הם יפעלו במחזור פעולה: המעבד קורא מהזיכרון פקודה המעבד מבצע את הפקודה וחוזר חלילה. זה יאפשר לנו לבצע תוכנות ארוכות ומסובכות שיהיו בזיכרון המחשב.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "An instruction is nothing but a 16-bit word — the machine understands nothing else.",
         "image": "assets/panels/193_4.1_instructions-are-bits.svg",
         "year": "1944",
-        "read": "שים לב. הפקודות שאנחנו מדברים עליהן הן למעשה רצפי ביטים. המכונות שלנו לא מבינות שום דבר אחר. מכיוון שקבענו שהיחידה הבסיסית של המחשב שלנו תהיה 16 ביטים, גם הפקודות שלנו יהיו 16 ביטים."
+        "read": "שים לב. הפקודות שאנחנו מדברים עליהן הן למעשה רצפי ביטים. המכונות שלנו לא מבינות שום דבר אחר. מכיוון שקבענו שהיחידה הבסיסית של המחשב שלנו תהיה 16 ביטים, גם הפקודות שלנו יהיו 16 ביטים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The memory splits in two: data memory (the RAM he built) and program memory.",
         "image": "assets/panels/194_4.1_two-memories.svg",
         "year": "1944",
-        "read": "הפקודות יהיו רשומות בזיכרון. כדי להקל על העבודה, הזיכרון שלנו יהיה מחולק ל-2 חלקים: זיכרון דאטה (בקיצור \"הזיכרון\") — זה כרטיס ה-RAM שבנית — הוא יכיל את המידע שעליו אנחנו רוצים לבצע את החישובים זיכרון תוכנה — זה כרטיס ה-Prg שבנית — עליו תישמר רשימת הפקודות"
+        "read": "הפקודות יהיו רשומות בזיכרון. כדי להקל על העבודה, הזיכרון שלנו יהיה מחולק ל-2 חלקים: זיכרון דאטה (בקיצור \"הזיכרון\") — זה כרטיס ה-RAM שבנית — הוא יכיל את המידע שעליו אנחנו רוצים לבצע את החישובים זיכרון תוכנה — זה כרטיס ה-Prg שבנית — עליו תישמר רשימת הפקודות",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Program memory is read-only to the computer; we write it from the outside.",
         "image": "assets/panels/195_4.1_program-memory-readonly.svg",
         "year": "1944",
-        "read": "המחשב שלנו לא יוכל לכתוב לזיכרון התוכנה, אלא רק לקרוא ממנו. אנחנו נוכל לכתוב לזיכרון התוכנה מבחוץ וכך נוכל לתכנת את המחשב שלנו לעשות מה שנרצה. אולי בעתיד נאפשר למחשב לכתוב לזיכרון התוכנה וכך נוכל לתכנת אותו מתוך המחשב עצמו."
+        "read": "המחשב שלנו לא יוכל לכתוב לזיכרון התוכנה, אלא רק לקרוא ממנו. אנחנו נוכל לכתוב לזיכרון התוכנה מבחוץ וכך נוכל לתכנת את המחשב שלנו לעשות מה שנרצה. אולי בעתיד נאפשר למחשב לכתוב לזיכרון התוכנה וכך נוכל לתכנת אותו מתוך המחשב עצמו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The word 'processor', and why CPU is a slightly silly name here.",
         "image": "assets/panels/196_4.1_cpu-name.svg",
         "year": "1944",
-        "read": "למעבד קוראים באנגלית processor. לפעמים גם קוראים לו CPU שהם ראשי תיבות של central processing unit — יחידת עיבוד מרכזית. זה שם לא ממש רלוונטי בשבילנו, כי זה לא שיש לנו עוד יחידות עיבוד, אבל נשתמש בו מדי פעם כי הוא קצר."
+        "read": "למעבד קוראים באנגלית processor. לפעמים גם קוראים לו CPU שהם ראשי תיבות של central processing unit — יחידת עיבוד מרכזית. זה שם לא ממש רלוונטי בשבילנו, כי זה לא שיש לנו עוד יחידות עיבוד, אבל נשתמש בו מדי פעם כי הוא קצר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The processor's three parts.",
         "image": "assets/panels/197_4.1_cpu-parts.svg",
         "year": "1944",
-        "read": "המעבד יהיה מורכב מ-3 חלקים: ה-ALU רגיסטרים יחידת בקרה"
+        "read": "המעבד יהיה מורכב מ-3 חלקים: ה-ALU רגיסטרים יחידת בקרה",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Its three registers, by name.",
         "image": "assets/panels/198_4.1_cpu-registers.svg",
         "year": "1944",
-        "read": "המעבד יכיל 3 רגיסטרים: A D PC"
+        "read": "המעבד יכיל 3 רגיסטרים: A D PC",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Why more registers when the memory already holds a thousand: an address is a detour.",
         "image": "assets/panels/199_4.1_why-registers.svg",
         "year": "1944",
-        "read": "אתה בטח רוצה לשאול למה אנחנו צריכים עוד רגיסטרים כשיש לנו כבר יותר מ-1000 רגיסטרים בזיכרון. העניין הוא שכדי לפנות לרגיסטר בזיכרון אנחנו צריכים כתובת, מה שמסבך את הפנייה. הרגיסטרים של המעבד מחוברים באופן ישיר לאן שהם צריכים להיות מחוברים ולכן קל בהרבה לטפל בהם."
+        "read": "אתה בטח רוצה לשאול למה אנחנו צריכים עוד רגיסטרים כשיש לנו כבר יותר מ-1000 רגיסטרים בזיכרון. העניין הוא שכדי לפנות לרגיסטר בזיכרון אנחנו צריכים כתובת, מה שמסבך את הפנייה. הרגיסטרים של המעבד מחוברים באופן ישיר לאן שהם צריכים להיות מחוברים ולכן קל בהרבה לטפל בהם.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "\"Where is the data?\" is itself data — and it has to stop somewhere.",
         "image": "assets/panels/200_4.1_where-is-the-data.svg",
         "year": "1944",
-        "read": "הם מאפשרים לנו לשמור מידע בלי לשמור גם איפה הוא נמצא. במידה מסוימת זה הכרחי, כי \"איפה המידע נמצא?\" זה גם מידע שגם אותו צריך לשמור איפשהו, ואם נצטרך לשמור איפה המידע הזה נמצא אז לא יהיה לדבר סוף."
+        "read": "הם מאפשרים לנו לשמור מידע בלי לשמור גם איפה הוא נמצא. במידה מסוימת זה הכרחי, כי \"איפה המידע נמצא?\" זה גם מידע שגם אותו צריך לשמור איפשהו, ואם נצטרך לשמור איפה המידע הזה נמצא אז לא יהיה לדבר סוף.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "What each of A, D and PC is for.",
         "image": "assets/panels/201_4.1_register-roles.svg",
         "year": "1944",
-        "read": "לכל רגיסטר של המעבד יהיה תפקיד מוגדר למדי: רגיסטר A יכיל כתובת בזיכרון הדאטה שאליה נרצה לכתוב וממנה נרצה לקרוא. אנחנו גם נשתמש בו לעוד דברים רגיסטר D יכיל מידע שהמעבד יוכל לעבוד עליו באופן ישיר הרגיסטר PC (קיצור של Program counter; בעברית: מונה תוכנה) יכיל את הכתובת בזיכרון התוכנה של הפקודה אותה המעבד צריך לבצע"
+        "read": "לכל רגיסטר של המעבד יהיה תפקיד מוגדר למדי: רגיסטר A יכיל כתובת בזיכרון הדאטה שאליה נרצה לכתוב וממנה נרצה לקרוא. אנחנו גם נשתמש בו לעוד דברים רגיסטר D יכיל מידע שהמעבד יוכל לעבוד עליו באופן ישיר הרגיסטר PC (קיצור של Program counter; בעברית: מונה תוכנה) יכיל את הכתובת בזיכרון התוכנה של הפקודה אותה המעבד צריך לבצע",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The control unit is the one that 'knows'.",
         "image": "assets/panels/202_4.1_control-unit.svg",
         "year": "1944",
-        "read": "יחידת הבקרה היא זאת שתפקח על פעולת המעבד. היא \"תדע\" לאן לרשום את תוצאת הפעולה של ה-ALU ומה הפקודה הבאה שצריך לבצע."
+        "read": "יחידת הבקרה היא זאת שתפקח על פעולת המעבד. היא \"תדע\" לאן לרשום את תוצאת הפעולה של ה-ALU ומה הפקודה הבאה שצריך לבצע.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "First a simpler computer — a base for changes, not a component.",
         "image": "assets/panels/203_4.1_simple-first.svg",
         "year": "1944",
-        "read": "לבנות את המחשב זו משימה מורכבת. לכן בשלב הראשון נתחיל מגרסה פשוטה יותר של המחשב. היא לא תוכל לבצע כל חישוב אבל היא תהיה טובה בתור התחלה. אנחנו לא נשתמש בה בתור רכיב של המחשב שלנו אלא בתור בסיס לשינויים."
+        "read": "לבנות את המחשב זו משימה מורכבת. לכן בשלב הראשון נתחיל מגרסה פשוטה יותר של המחשב. היא לא תוכל לבצע כל חישוב אבל היא תהיה טובה בתור התחלה. אנחנו לא נשתמש בה בתור רכיב של המחשב שלנו אלא בתור בסיס לשינויים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The instruction layout: 16 cells, cut 12 + 2 + 2.",
@@ -1533,7 +2051,10 @@ const SCENES = {
         "read": "הנה מבנה הפקודה של המחשב הפשוט:",
         "instruction": {
           "bits": ""
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The first 12 bits are the ALU's own instruction; its three inputs are wired for good.",
@@ -1546,7 +2067,10 @@ const SCENES = {
             1,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The next 2 bits: where the result is written (0-3).",
@@ -1559,7 +2083,10 @@ const SCENES = {
             13,
             14
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "The last 2 bits are ignored in the simple computer.",
@@ -1572,7 +2099,10 @@ const SCENES = {
             15,
             16
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Example 1: add D and A, write the result into A.",
@@ -1581,7 +2111,10 @@ const SCENES = {
         "read": "אתן לך כמה דוגמאות: הפקודה הזאת אומרת: חבר את D עם A וכתוב את התוצאה ל-A",
         "instruction": {
           "bits": "1000000100001000"
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bit 1: the ALU computes.",
@@ -1594,7 +2127,10 @@ const SCENES = {
             1,
             1
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 7-12: addition.",
@@ -1607,7 +2143,10 @@ const SCENES = {
             7,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bit 6: operate on the ALU's first two inputs — D and A.",
@@ -1620,7 +2159,10 @@ const SCENES = {
             6,
             6
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "All 12 together: \"add D and A\".",
@@ -1633,7 +2175,10 @@ const SCENES = {
             1,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 13-14: write the answer into A.",
@@ -1646,7 +2191,10 @@ const SCENES = {
             13,
             14
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Example 2: put the number 1025 into D.",
@@ -1655,7 +2203,10 @@ const SCENES = {
         "read": "עוד דוגמה: הפקודה הזאת אומרת: שים את המספר 1025 ב-D",
         "instruction": {
           "bits": "0100000000010100"
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bit 1 = 0: the ALU computes nothing, it just emits its instruction.",
@@ -1668,7 +2219,10 @@ const SCENES = {
             1,
             1
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 2-12 spell 1025.",
@@ -1681,7 +2235,10 @@ const SCENES = {
             2,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "All 12 together: \"emit the number 1025\".",
@@ -1694,7 +2251,10 @@ const SCENES = {
             1,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 13-14: write the answer into D.",
@@ -1707,7 +2267,10 @@ const SCENES = {
             13,
             14
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Example 3: add D to the memory register addressed by A, back into it.",
@@ -1716,7 +2279,10 @@ const SCENES = {
         "read": "עוד דוגמה: הפקודה הזאת אומרת: חבר את D עם *A וכתוב את התוצאה ל-*A",
         "instruction": {
           "bits": "1000010100001100"
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bit 6 = 1: the first and the third input.",
@@ -1729,7 +2295,10 @@ const SCENES = {
             6,
             6
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 7-12: addition, the same six as in the first example.",
@@ -1742,7 +2311,10 @@ const SCENES = {
             7,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "All 12 together.",
@@ -1755,7 +2327,10 @@ const SCENES = {
             1,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 13-14 = 3: back into that same memory register.",
@@ -1768,7 +2343,10 @@ const SCENES = {
             13,
             14
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Example 4: subtract A from D into D.",
@@ -1777,7 +2355,10 @@ const SCENES = {
         "read": "דוגמה אחרונה: הפקודה הזאת אומרת: חסר את A מ-D וכתוב את התוצאה ל-D",
         "instruction": {
           "bits": "1000001100100100"
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bit 6 = 0: the first two inputs again, D and A.",
@@ -1790,7 +2371,10 @@ const SCENES = {
             6,
             6
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 7-12 = 110010: subtraction, the code from the 2.6 demo.",
@@ -1803,7 +2387,10 @@ const SCENES = {
             7,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "All 12 together.",
@@ -1816,7 +2403,10 @@ const SCENES = {
             1,
             12
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Bits 13-14: write the answer into D.",
@@ -1829,37 +2419,55 @@ const SCENES = {
             13,
             14
           ]
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Enough theory — he does not expect it to click straight away.",
         "image": "assets/panels/229_4.1_dont-worry.svg",
         "year": "1944",
-        "read": "טוב, נפסיק לחפור. אני לא מצפה שתבין את זה מיד. זה מסובך, אבל אם תשבור את הראש על זה מספיק אז תבין."
+        "read": "טוב, נפסיק לחפור. אני לא מצפה שתבין את זה מיד. זה מסובך, אבל אם תשבור את הראש על זה מספיק אז תבין.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Before building it: we must be able to test it, which means knowing the answer first.",
         "image": "assets/panels/230_4.1_need-a-test.svg",
         "year": "1944",
-        "read": "לפני שאנחנו מתחילים לבנות את המחשב הפשוט אנחנו צריכים להיות מסוגלים לבדוק אותו. הדרך לעשות את זה תהיה להכניס לו כמה פקודות ולוודא שהתוצאה היא מה שהיא צריכה להיות. בשביל זה אנחנו צריכים לדעת מה היא צריכה להיות."
+        "read": "לפני שאנחנו מתחילים לבנות את המחשב הפשוט אנחנו צריכים להיות מסוגלים לבדוק אותו. הדרך לעשות את זה תהיה להכניס לו כמה פקודות ולוודא שהתוצאה היא מה שהיא צריכה להיות. בשביל זה אנחנו צריכים לדעת מה היא צריכה להיות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 5.5, "width": 22.9, "height": 68.0 }
+        ]
       },
       {
         "comment": "Wordless: he leans in and lays a sheet of paper on the worktable.",
         "image": "assets/panels/231_4.1_paper-placed.svg",
         "year": "1944",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 22.2, "width": 22.9, "height": 58.4 }
+        ]
       },
       {
         "comment": "The exercise: fill in the registers and the first three memory cells after each instruction.",
         "image": "assets/panels/232_4.1_the-exercise.svg",
         "year": "1944",
-        "read": "יש לך כאן מספר פקודות, אתה צריך לכתוב לי ליד כל אחת מה היה רשום ברגיסטרים של המעבד וב-3 הרגיסטרים הראשונים של הזיכרון לאחר הפעלתה. זכור שהמצב ההתחלתי של כל הרגיסטרים הוא 0, ושהפקודות מבוצעות בזו אחר זו, כך שהן משפיעות אחת על השנייה. אל תטרח לכתוב מספרים בכתיב בינרי. אנחנו חושבים על כל רגיסטר כעל מספר, מספיק שתכתוב לי את הצורה העשרונית שלו."
+        "read": "יש לך כאן מספר פקודות, אתה צריך לכתוב לי ליד כל אחת מה היה רשום ברגיסטרים של המעבד וב-3 הרגיסטרים הראשונים של הזיכרון לאחר הפעלתה. זכור שהמצב ההתחלתי של כל הרגיסטרים הוא 0, ושהפקודות מבוצעות בזו אחר זו, כך שהן משפיעות אחת על השנייה. אל תטרח לכתוב מספרים בכתיב בינרי. אנחנו חושבים על כל רגיסטר כעל מספר, מספיק שתכתוב לי את הצורה העשרונית שלו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 20.8, "width": 22.9, "height": 58.4 }
+        ]
       },
       {
         "comment": "He goes back to work, and lets slip what the other team is building.",
         "image": "assets/panels/233_4.1_back-to-work.svg",
         "year": "1944",
-        "read": "טוב. אני חוזר לעבודה. החבר'ה שעובדים על המנגנון השני עוקפים אותנו. אם יהיה לנו מחשב אלקטרוני, אנחנו נעקוף אותם. הם לא צריכים חישובים, רק המון צנטריפוגות. טוב, לא משנה, אני לא אמור לדבר איתך על זה..."
+        "read": "טוב. אני חוזר לעבודה. החבר'ה שעובדים על המנגנון השני עוקפים אותנו. אם יהיה לנו מחשב אלקטרוני, אנחנו נעקוף אותם. הם לא צריכים חישובים, רק המון צנטריפוגות. טוב, לא משנה, אני לא אמור לדבר איתך על זה...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 20.8, "width": 22.9, "height": 58.4 }
+        ]
       },
       {
         "comment": "Wordless: von Neumann is gone; the room, the racks and the note are left behind.",
@@ -2097,19 +2705,28 @@ const SCENES = {
         "comment": "He will check the exercise himself too — an error there would hide an error in the machine.",
         "image": "assets/panels/235_4.2_checked-it.svg",
         "year": "1944",
-        "read": "טוב מאוד. אנחנו נשתמש בזה כדי לבדוק את המחשב. אני מקווה מאוד שבדקת בשבע עיניים. אם יש לנו טעות לא נוכל לדעת מה קורה עם המחשב. אבדוק גם בעצמי ליתר ביטחון."
+        "read": "טוב מאוד. אנחנו נשתמש בזה כדי לבדוק את המחשב. אני מקווה מאוד שבדקת בשבע עיניים. אם יש לנו טעות לא נוכל לדעת מה קורה עם המחשב. אבדוק גם בעצמי ליתר ביטחון.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 20.8, "width": 22.9, "height": 58.4 }
+        ]
       },
       {
         "comment": "Wordless: he lays the second note — the build tasks — on the worktable.",
         "image": "assets/panels/236_4.2_tasks-placed.svg",
         "year": "1944",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 22.2, "width": 22.9, "height": 58.4 }
+        ]
       },
       {
         "comment": "The tasks for building the simple computer, and back to his own work.",
         "image": "assets/panels/237_4.2_here-are-the-tasks.svg",
         "year": "1944",
-        "read": "הנה המשימות לבניית המחשב הפשוט. אני חוזר לעבודה."
+        "read": "הנה המשימות לבניית המחשב הפשוט. אני חוזר לעבודה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 27.5, "top": 20.8, "width": 22.9, "height": 58.4 }
+        ]
       },
       {
         "comment": "Wordless: the room again, with the note of build tasks on the table.",
@@ -2347,49 +2964,73 @@ const SCENES = {
         "comment": "The simple computer stands — but it is not yet THE one machine.",
         "image": "assets/panels/239_4.3_fantastic.svg",
         "year": "1944",
-        "read": "פנטסטי! יש לנו מחשב פשוט. זו עדיין לא המכונה האחת שתחליף את כולן, אבל אנחנו כבר קרובים."
+        "read": "פנטסטי! יש לנו מחשב פשוט. זו עדיין לא המכונה האחת שתחליף את כולן, אבל אנחנו כבר קרובים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 32.7, "top": 19.4, "width": 13.5, "height": 52.8 }
+        ]
       },
       {
         "comment": "The tests written on the exercise page are not enough — the whole process needs checking.",
         "image": "assets/panels/240_4.3_not-enough-tests.svg",
         "year": "1944",
-        "read": "אנחנו צריכים לבדוק אותו טוב טוב לפני שאנחנו מתקדמים. הבדיקות שכתבת קודם הן טובות אבל לא מספיקות. אנחנו רוצים לכתוב תוכנה שתבדוק גם את הקלט והפלט ובכלל את כל התהליך מהתחלה ועד הסוף."
+        "read": "אנחנו צריכים לבדוק אותו טוב טוב לפני שאנחנו מתקדמים. הבדיקות שכתבת קודם הן טובות אבל לא מספיקות. אנחנו רוצים לכתוב תוכנה שתבדוק גם את הקלט והפלט ובכלל את כל התהליך מהתחלה ועד הסוף.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 32.7, "top": 19.4, "width": 13.5, "height": 52.8 }
+        ]
       },
       {
         "comment": "The learner writes the program: a sequence of instructions, on paper.",
         "image": "assets/panels/241_4.3_you-will-write.svg",
         "year": "1944",
-        "read": "אתה תכתוב את התוכנה הזאת. זאת אומרת שאתה תכתוב על דף את רצף הפקודות של התוכנה."
+        "read": "אתה תכתוב את התוכנה הזאת. זאת אומרת שאתה תכתוב על דף את רצף הפקודות של התוכנה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 32.7, "top": 19.4, "width": 13.5, "height": 52.8 }
+        ]
       },
       {
         "comment": "The two devices: a puncher for 16-hole rows, and a reader that puts a coil out on two buses.",
         "image": "assets/panels/242_4.3_punch-and-reader.svg",
         "year": "1944",
-        "read": "אני אתן לך מכשיר שמנקב סרטי נייר בשורות נקבים באורך 16 כל אחת. אני גם אתן לך מכשיר שקורא כאלה סרטים ומוציא את התוכן שלהם לשני בסים."
+        "read": "אני אתן לך מכשיר שמנקב סרטי נייר בשורות נקבים באורך 16 כל אחת. אני גם אתן לך מכשיר שקורא כאלה סרטים ומוציא את התוכן שלהם לשני בסים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 32.7, "top": 19.4, "width": 13.5, "height": 52.8 }
+        ]
       },
       {
         "comment": "The reader's buses go to Prg-Adr / Prg — and the reset must be held while loading.",
         "image": "assets/panels/243_4.3_connect-the-buses.svg",
         "year": "1944",
-        "read": "אתה תחבר את הבסים האלה לבסים שכותבים בזיכרון התוכנה. אל תשכח לוודא שה-reset לחוץ בזמן שאתה מזין את המחשב בתוכנה."
+        "read": "אתה תחבר את הבסים האלה לבסים שכותבים בזיכרון התוכנה. אל תשכח לוודא שה-reset לחוץ בזמן שאתה מזין את המחשב בתוכנה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 32.7, "top": 19.4, "width": 13.5, "height": 52.8 }
+        ]
       },
       {
         "comment": "Release the reset and the machine starts computing by the instructions.",
         "image": "assets/panels/244_4.3_release-the-reset.svg",
         "year": "1944",
-        "read": "לבסוף תשחרר את ה-reset ונראה שהמכונה מחשבת לפי ההוראות."
+        "read": "לבסוף תשחרר את ה-reset ונראה שהמכונה מחשבת לפי ההוראות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 32.7, "top": 19.4, "width": 13.5, "height": 52.8 }
+        ]
       },
       {
         "comment": "Wordless: he lays the description of the program to be written on the worktable.",
         "image": "assets/panels/245_4.3_paper-placed.svg",
         "year": "1944",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 26.7, "top": 26.4, "width": 18.8, "height": 50.0 }
+        ]
       },
       {
         "comment": "The description is on the table, with a table of common ALU calculations beside it.",
         "image": "assets/panels/246_4.3_here-is-the-description.svg",
         "year": "1944",
-        "read": "כאן יש את התיאור של התוכנה שתצטרך לכתוב. אני שמתי לך גם טבלה שאומרת לך איך לעשות כמה חישובים נפוצים ב-ALU. בהצלחה!"
+        "read": "כאן יש את התיאור של התוכנה שתצטרך לכתוב. אני שמתי לך גם טבלה שאומרת לך איך לעשות כמה חישובים נפוצים ב-ALU. בהצלחה!",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 32.7, "top": 19.4, "width": 13.5, "height": 52.8 }
+        ]
       },
       {
         "comment": "Wordless: the room, with the computer built and the description on the table.",
@@ -2557,13 +3198,19 @@ const SCENES = {
         "comment": "The program ran. Von Neumann is called away by General Groves.",
         "image": "assets/panels/248_4.3_groves-message.svg",
         "year": "1944",
-        "read": "נהדר! הכל עבד. נמשיך מחר. עכשיו רק 11 בערב, אבל הגנרל גרובס רוצה לספר לנו משהו דחוף. למזלך אתה פטור מביזבוזי הזמן האלה, אני לא. טוב, אין לי מה להתלונן, הוא כמעט ולא מפריע לעבוד בזכותו כל הבסיס הזה מתקתק כמו שעון."
+        "read": "נהדר! הכל עבד. נמשיך מחר. עכשיו רק 11 בערב, אבל הגנרל גרובס רוצה לספר לנו משהו דחוף. למזלך אתה פטור מביזבוזי הזמן האלה, אני לא. טוב, אין לי מה להתלונן, הוא כמעט ולא מפריע לעבוד בזכותו כל הבסיס הזה מתקתק כמו שעון.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "He says goodnight before leaving.",
         "image": "assets/panels/249_4.3_see-you-tomorrow.svg",
         "year": "1944",
-        "read": "נתראה מחר ב-07:00"
+        "read": "נתראה מחר ב-07:00",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "Night over Los Alamos — the day is over; 4.4 opens the next morning.",
@@ -2583,67 +3230,100 @@ const SCENES = {
         "comment": "The next morning: Normandy. The war is won — the question is when.",
         "image": "assets/panels/251_4.4_normandy.svg",
         "year": "1944",
-        "read": "בוקר טוב, שמעת את החדשות? הכוחות שלנו נחתו בנורמנדי. אלה חדשות נהדרות, זו כבר לא שאלה של האם ננצח אלא מתי ננצח. אבל זה לא הופך את הפרויקט שלנו למיותר. להפך, רק לדחוף יותר. בפלישה עצמה נהרגו לנו אלפי חיילים, אנחנו עוד לא יודעים בדיוק כמה. בכל יום נהרגים הרבה אלפים של אנשים. ככל שנגמור מוקדם יותר, נציל יותר אנשים."
+        "read": "בוקר טוב, שמעת את החדשות? הכוחות שלנו נחתו בנורמנדי. אלה חדשות נהדרות, זו כבר לא שאלה של האם ננצח אלא מתי ננצח. אבל זה לא הופך את הפרויקט שלנו למיותר. להפך, רק לדחוף יותר. בפלישה עצמה נהרגו לנו אלפי חיילים, אנחנו עוד לא יודעים בדיוק כמה. בכל יום נהרגים הרבה אלפים של אנשים. ככל שנגמור מוקדם יותר, נציל יותר אנשים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "Why it is personal: his family is in occupied Hungary.",
         "image": "assets/panels/252_4.4_hungary.svg",
         "year": "1944",
-        "read": "לפני כמה חודשים הנאצים כבשו את הונגריה. אבד לי הקשר עם המשפחה שלי שם. לא יודע כמה מהם שרדו, אבל אני יודע שאם לא נמהר הנאצים ירצחו את כולם. זה שנדבר על זה לא יעזור. הדבר היחיד שאנחנו יכולים לעשות בשבילם עכשיו זה להמשיך לעבוד בכל הכוח."
+        "read": "לפני כמה חודשים הנאצים כבשו את הונגריה. אבד לי הקשר עם המשפחה שלי שם. לא יודע כמה מהם שרדו, אבל אני יודע שאם לא נמהר הנאצים ירצחו את כולם. זה שנדבר על זה לא יעזור. הדבר היחיד שאנחנו יכולים לעשות בשבילם עכשיו זה להמשיך לעבוד בכל הכוח.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "Turing's analysis: the machine as built cannot do every computation.",
         "image": "assets/panels/253_4.4_turing-limits.svg",
         "year": "1944",
-        "read": "כשטיורינג ניתח מה יכולה לעשות מכונת חישוב, הוא הבין שכדי שמכונה אחת תוכל לבצע את כל החישובים צריכות להיות לה מספר יכולות בסיסיות. למחשב שבנינו אין את כל היכולות האלה. הפעולות הבסיסיות של ה-ALU מספיקות כדי לבצע כל חישוב, אבל העובדה שההוראות שהוא מקבל תלויות מראש ולא יכולות להיות תלויות בתוצאות ביניים של החישוב מגבילה אותנו יותר מדי"
+        "read": "כשטיורינג ניתח מה יכולה לעשות מכונת חישוב, הוא הבין שכדי שמכונה אחת תוכל לבצע את כל החישובים צריכות להיות לה מספר יכולות בסיסיות. למחשב שבנינו אין את כל היכולות האלה. הפעולות הבסיסיות של ה-ALU מספיקות כדי לבצע כל חישוב, אבל העובדה שההוראות שהוא מקבל תלויות מראש ולא יכולות להיות תלויות בתוצאות ביניים של החישוב מגבילה אותנו יותר מדי",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "What is missing: a conditional jump.",
         "image": "assets/panels/254_4.4_conditional-jump.svg",
         "year": "1944",
-        "read": "מתברר שכל מה שצריך להוסיף למכונה שלנו כדי שתוכל לבצע כל חישוב, זה מה שנקרא יכולת קפיצה מותנת. זה אומר שצריך להוסיף פקודה שאומרת שבמקום לבצע את הפקודה הבאה המכונה תקפוץ למקום אחר בתוכנה ותמשיך משם. יתר על כן, צריך לאפשר למכונה להחליט האם היא עושה את זה, לפי תוצאת החישוב."
+        "read": "מתברר שכל מה שצריך להוסיף למכונה שלנו כדי שתוכל לבצע כל חישוב, זה מה שנקרא יכולת קפיצה מותנת. זה אומר שצריך להוסיף פקודה שאומרת שבמקום לבצע את הפקודה הבאה המכונה תקפוץ למקום אחר בתוכנה ותמשיך משם. יתר על כן, צריך לאפשר למכונה להחליט האם היא עושה את זה, לפי תוצאת החישוב.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "Register A holds the jump address — the same A that addresses the RAM.",
         "image": "assets/panels/255_4.4_a-as-address.svg",
         "year": "1944",
-        "read": "מכיוון שאין לנו מקום בפקודה גם להגיד לאן אנחנו קופצים וגם לבצע חישוב, אנחנו נשתמש בתוכן של רגיסטר A בתור הכתובת של הקפיצה. שים לב שרגיסטר A בדרך כלל משמש אותנו ככתובת ב-RAM אבל אנחנו גם יכולים להשתמש בו ככתובת בזיכרון התוכנה. זה מה שנעשה כאן."
+        "read": "מכיוון שאין לנו מקום בפקודה גם להגיד לאן אנחנו קופצים וגם לבצע חישוב, אנחנו נשתמש בתוכן של רגיסטר A בתור הכתובת של הקפיצה. שים לב שרגיסטר A בדרך כלל משמש אותנו ככתובת ב-RAM אבל אנחנו גם יכולים להשתמש בו ככתובת בזיכרון התוכנה. זה מה שנעשה כאן.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "The two spare bits of the instruction become the jump conditions.",
         "image": "assets/panels/256_4.4_jump-bits.svg",
         "year": "1944",
-        "read": "אנחנו נשתמש בשני הביטים של הפקודה כדי להגיד למחשב האם לקפוץ: הביט הראשון מביניהם יגיד האם לקפוץ כשהחישוב יצא 0. הביט השני יגיד האם לקפוץ כשהחישוב יצא מספר שלילי."
+        "read": "אנחנו נשתמש בשני הביטים של הפקודה כדי להגיד למחשב האם לקפוץ: הביט הראשון מביניהם יגיד האם לקפוץ כשהחישוב יצא 0. הביט השני יגיד האם לקפוץ כשהחישוב יצא מספר שלילי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "And the ALU4 already hands out exactly those two wires: ng and zr.",
         "image": "assets/panels/257_4.4_ng-and-zr.svg",
         "year": "1944",
-        "read": "אתה זוכר, שמבחינתנו, מספר הוא שלילי אם הביט הראשון שלו הוא 1. אתה גם בטח זוכר שה-ALU4 בדיוק מוציא 2 כבלים שאומרים לנו האם החישוב יצא 0 והאם הוא יצא שלילי, כך שאתה יכול להשתמש בו."
+        "read": "אתה זוכר, שמבחינתנו, מספר הוא שלילי אם הביט הראשון שלו הוא 1. אתה גם בטח זוכר שה-ALU4 בדיוק מוציא 2 כבלים שאומרים לנו האם החישוב יצא 0 והאם הוא יצא שלילי, כך שאתה יכול להשתמש בו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "What actually has to change in the machine: the PC and the control unit.",
         "image": "assets/panels/258_4.4_pc-and-control.svg",
         "year": "1944",
-        "read": "האפשרות של קפיצה מותנת תהפוך את המכונה שלנו להרבה יותר חזקה, אבל לא קשה להוסיף אותה: עיקר ההבדל הוא ב-PC וביחידת הבקרה. צריך להוסיף כניסה ל-PC שתאפשר לכתוב לתוכו, במקום שהוא יגדל סתם ב-1. זה יאפשר לנו לקפוץ. צריך גם להרחיב את יחידת הבקרה כדי שהיא תוכל לפתוח את ה-PC לכתיבה מתי שצריך."
+        "read": "האפשרות של קפיצה מותנת תהפוך את המכונה שלנו להרבה יותר חזקה, אבל לא קשה להוסיף אותה: עיקר ההבדל הוא ב-PC וביחידת הבקרה. צריך להוסיף כניסה ל-PC שתאפשר לכתוב לתוכו, במקום שהוא יגדל סתם ב-1. זה יאפשר לנו לקפוץ. צריך גם להרחיב את יחידת הבקרה כדי שהיא תוכל לפתוח את ה-PC לכתיבה מתי שצריך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "Why the jump is so cheap to add: the program memory was built with direct access, reached through a register — and that was done for the conditional jump in the first place.",
         "image": "assets/panels/259_4.4_why-direct-access.svg",
         "year": "1944",
-        "read": "הסיבה שזה כל-כך פשוט היא זה שמראש דאגנו שזיכרון התוכנה היה בעל גישה ישירה ושנגש אליו באמצעות רגיסטר. למעשה, הסיבה המרכזית שעשינו את זה הייתה לאפשר קפיצה מותנת. אחרת היה אפשר להשתמש בסרט מנוקב עם הפקודות ולבצע אותם אחת-אחת."
+        "read": "הסיבה שזה כל-כך פשוט היא זה שמראש דאגנו שזיכרון התוכנה היה בעל גישה ישירה ושנגש אליו באמצעות רגיסטר. למעשה, הסיבה המרכזית שעשינו את זה הייתה לאפשר קפיצה מותנת. אחרת היה אפשר להשתמש בסרט מנוקב עם הפקודות ולבצע אותם אחת-אחת.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "Wordless: he lays the note of tasks on the worktable.",
         "image": "assets/panels/260_4.4_note-placed.svg",
         "year": "1944",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 30.8, "top": 29.2, "width": 21.7, "height": 52.8 }
+        ]
       },
       {
         "comment": "The tasks are on the table, and the end is in sight.",
         "image": "assets/panels/261_4.4_here-are-the-tasks.svg",
         "year": "1944",
-        "read": "זהו. אלה המשימות שלך. נראה שאנחנו קרובים לסיום."
+        "read": "זהו. אלה המשימות שלך. נראה שאנחנו קרובים לסיום.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
+        ]
       },
       {
         "comment": "Wordless: the 4.4 room, the note of jump tasks on the worktable. Same camera and zones as 4.3's room.",
@@ -2819,19 +3499,28 @@ const SCENES = {
         "comment": "The machine runs. Von Neumann stands in the finished hangar — one machine for every calculation.",
         "image": "assets/panels/263_4.4_we-did-it.svg",
         "year": "1944",
-        "read": "עשינו זאת! יש לנו מכונה שיכולה לעשות כל חישוב. למעשה היא יכולה לבצע כל רצף של הוראות ובלבד שהוא יהיה מדויק ושהוא יעסוק רק במידע."
+        "read": "עשינו זאת! יש לנו מכונה שיכולה לעשות כל חישוב. למעשה היא יכולה לבצע כל רצף של הוראות ובלבד שהוא יהיה מדויק ושהוא יעסוק רק במידע.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "What they built matters beyond the bomb they were called here for.",
         "image": "assets/panels/264_4.4_world-changing.svg",
         "year": "1944",
-        "read": "המכונה הזאת תשנה את העולם. אולי היא אפילו יותר חשובה מהפרויקט שאנחנו עובדים עליו עכשיו."
+        "read": "המכונה הזאת תשנה את העולם. אולי היא אפילו יותר חשובה מהפרויקט שאנחנו עובדים עליו עכשיו.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "The ask: convince Oppenheimer, then more memory, cooling, and above all people to program it.",
         "image": "assets/panels/265_4.4_more-resources.svg",
         "year": "1944",
-        "read": "אני ואתה מבינים את זה. אבל אנחנו צריכים לשכנע את שאר העולם. או לפחות את רוברט. אנחנו צריכים עוד משאבים. עוד ידיים עובדות כדי להרחיב את הזיכרון, מערכת קירור כדי שיהיה אפשר להעלות את המהירות של המכונה בלי שהיא תהרוס את עצמה מחום, והדבר הכי חשוב, עוד אנשים כדי שיתכנתו אותה. לכתוב הוראות עם אפסים ואחדים זה הרבה יותר קל מלבנות מכונות כל פעם מחדש, אבל זה עדיין לא קל, בטח אם אנחנו רוצים שהמכונה תוכל לעשות חישובים מסובכים."
+        "read": "אני ואתה מבינים את זה. אבל אנחנו צריכים לשכנע את שאר העולם. או לפחות את רוברט. אנחנו צריכים עוד משאבים. עוד ידיים עובדות כדי להרחיב את הזיכרון, מערכת קירור כדי שיהיה אפשר להעלות את המהירות של המכונה בלי שהיא תהרוס את עצמה מחום, והדבר הכי חשוב, עוד אנשים כדי שיתכנתו אותה. לכתוב הוראות עם אפסים ואחדים זה הרבה יותר קל מלבנות מכונות כל פעם מחדש, אבל זה עדיין לא קל, בטח אם אנחנו רוצים שהמכונה תוכל לעשות חישובים מסובכים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       }
     ]
   },
@@ -2843,37 +3532,55 @@ const SCENES = {
         "comment": "Part 5 opens: the machine works, and now it has to be shown what it can do.",
         "image": "assets/panels/266_5.1_we-will-demonstrate.svg",
         "year": "1944",
-        "read": "אנחנו נצטרך להדגים את היכולת של המכונה שלנו. אתה תתכנת אותה. זאת אומרת שאתה תכתוב רצף של פקודות שיאפשר למכונה הזאת לעשות כל מיני דברים."
+        "read": "אנחנו נצטרך להדגים את היכולת של המכונה שלנו. אתה תתכנת אותה. זאת אומרת שאתה תכתוב רצף של פקודות שיאפשר למכונה הזאת לעשות כל מיני דברים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "The bar to clear: the IBM calculating machines already on the base.",
         "image": "assets/panels/267_5.1_ibm-machines.svg",
         "year": "1944",
-        "read": "לפני כמה חודשים הגיעו לכאן מכונות חישוב של IBM. אנחנו נראה שהמכונה שלנו יכולה לעשות את אותם הדברים, ועוד."
+        "read": "לפני כמה חודשים הגיעו לכאן מכונות חישוב של IBM. אנחנו נראה שהמכונה שלנו יכולה לעשות את אותם הדברים, ועוד.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "A hundred years before them, Babbage and Lovelace had already seen the point of a machine that never tires.",
         "image": "assets/panels/268_5.1_babbage-lovelace.svg",
         "year": "1944",
-        "read": "לפני יותר ממאה שנה צ'ארלס בבג' ועדה לאבלייס דמיינו מכונה כמו שלנו. הם לא יכלו לבנות אותה אז, אבל הם יכלו לכתוב עבורה תוכנות ולדמיין איך הן יעבדו. הם הבינו שאחד היתרונות הגדולים של מכונה על אדם היא שהמכונה יכולה לעשות שוב ושוב את אותה פעולה בלי להתעייף ובלי לטעות."
+        "read": "לפני יותר ממאה שנה צ'ארלס בבג' ועדה לאבלייס דמיינו מכונה כמו שלנו. הם לא יכלו לבנות אותה אז, אבל הם יכלו לכתוב עבורה תוכנות ולדמיין איך הן יעבדו. הם הבינו שאחד היתרונות הגדולים של מכונה על אדם היא שהמכונה יכולה לעשות שוב ושוב את אותה פעולה בלי להתעייף ובלי לטעות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "What a loop IS on this machine: a jump at the end of the sequence back to its start.",
         "image": "assets/panels/269_5.1_jump-back-loop.svg",
         "year": "1944",
-        "read": "אצלנו הדרך לגרום למכונה לעשות את אותו הרצף של פקודות שוב ושוב היא לבצע קפיצה בסוף הרצף לתחילת הרצף. אז המכונה תחזור שוב ושוב על אותם הפקודות עד אינסוף. עדה לאבלייס קראה לזה מחזור. אנחנו נקרא לזה לולאה."
+        "read": "אצלנו הדרך לגרום למכונה לעשות את אותו הרצף של פקודות שוב ושוב היא לבצע קפיצה בסוף הרצף לתחילת הרצף. אז המכונה תחזור שוב ושוב על אותם הפקודות עד אינסוף. עדה לאבלייס קראה לזה מחזור. אנחנו נקרא לזה לולאה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "The instructions cannot change while it runs — but what they act on can.",
         "image": "assets/panels/270_5.1_memory-changes.svg",
         "year": "1944",
-        "read": "הרבה פעמים אנחנו לא באמת רוצים שהלולאה תעשה בדיוק אותו הדבר כל פעם, אלא פעולה דומה. זה קצת בעיה, כי אנחנו לא יכולים לשנות את הפקודות שנתנו למחשב אחרי שהרצנו אותו. אבל הפעולות של המחשב משנות את מה שיש בזיכרון שלו, ולכן, בכל פעם הפקודות פועלות על דברים אחרים ויכולות להביא לתוצאות שונות, כך שבפועל נוכל לקבל משהו חדש בכל פעם שהלולאה תעבור."
+        "read": "הרבה פעמים אנחנו לא באמת רוצים שהלולאה תעשה בדיוק אותו הדבר כל פעם, אלא פעולה דומה. זה קצת בעיה, כי אנחנו לא יכולים לשנות את הפקודות שנתנו למחשב אחרי שהרצנו אותו. אבל הפעולות של המחשב משנות את מה שיש בזיכרון שלו, ולכן, בכל פעם הפקודות פועלות על דברים אחרים ויכולות להביא לתוצאות שונות, כך שבפועל נוכל לקבל משהו חדש בכל פעם שהלולאה תעבור.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "The conditional jump: what makes a loop end.",
         "image": "assets/panels/271_5.1_conditional-jump.svg",
         "year": "1944",
-        "read": "הרבה פעמים אנחנו לא באמת רוצים שהלולאה תימשך עד אינסוף. לכן במקום לבצע קפיצה בסוף לולאה לתחילתה, אנחנו נוכל לבצע קפיצה מותנית. נבדוק תנאי מסוים ונקפוץ לתחילת הלולאה רק אם הוא מתקיים. אם לא נמשיך הלאה ובכך נסיים את הלולאה. זה אומר שהלולאה בפועל תתקיים מספר מסוים של פעמים, ואז התוכנה תמשיך."
+        "read": "הרבה פעמים אנחנו לא באמת רוצים שהלולאה תימשך עד אינסוף. לכן במקום לבצע קפיצה בסוף לולאה לתחילתה, אנחנו נוכל לבצע קפיצה מותנית. נבדוק תנאי מסוים ונקפוץ לתחילת הלולאה רק אם הוא מתקיים. אם לא נמשיך הלאה ובכך נסיים את הלולאה. זה אומר שהלולאה בפועל תתקיים מספר מסוים של פעמים, ואז התוכנה תמשיך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "Why it is worth the trouble: multiply by 8 was eight lines; multiply by 1017 had better not be 1017.",
@@ -2881,25 +3588,37 @@ const SCENES = {
         "year": "1944",
         "read": "אתה תראה שעם לולאות אפשר לעשות לא מעט חישובים שאחרת היה הרבה יותר קשה לעשות. למשל, אתה כבר כתבת תוכנה שמכפילה מספר פי 8. בשביל זה היית צריך לחזור על אותה הפקודה 8 פעמים. אבל מה אם היית צריך להכפיל במספר גדול יותר, למשל 1017? היית צריך לכתוב תוכנה עם 1017 שורות זהות? מה אם לא היית יודע מראש במה אתה נדרש להכפיל, אלא זה היה עוד נתון שמישהו מכניס למחשב? אתה הרי לא רוצה לשנות את התוכנה כל פעם שמשנים את הנתונים. כאן בדיוק הלולאות יכולות לעזור לך.",
         "unlocksExplanation": "loops",
-        "cornerLink": { "text": "ג'ון לא יודע את כל האמת. רוצה לדעת איך עובדות לולאות בעולם המודרני, לחץ כאן", "action": "open-modern-loops", "side": "left" }
+        "cornerLink": { "text": "ג'ון לא יודע את כל האמת. רוצה לדעת איך עובדות לולאות בעולם המודרני, לחץ כאן", "action": "open-modern-loops", "side": "left" },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "The last warning before the tasks: reset does not wipe the machine, so nothing may be assumed to start at 0.",
         "image": "assets/panels/273_5.1_reset-keeps-memory.svg",
         "year": "1944",
-        "read": "דבר אחרון. שים לב שכשאנחנו מחברים את הריסט אז הזיכרון והרגיסטרים לא נמחקים. מכיוון שאנחנו מפעילים על המחשב כל מיני תוכנות, אנחנו לא יכולים לדעת מה עשו הקודמות, ולכן אנחנו כבר לא יכולים להניח שהכל היה במצב 0 לפני שהתוכנה התחילה לרוץ."
+        "read": "דבר אחרון. שים לב שכשאנחנו מחברים את הריסט אז הזיכרון והרגיסטרים לא נמחקים. מכיוון שאנחנו מפעילים על המחשב כל מיני תוכנות, אנחנו לא יכולים לדעת מה עשו הקודמות, ולכן אנחנו כבר לא יכולים להניח שהכל היה במצב 0 לפני שהתוכנה התחילה לרוץ.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "Wordless: he lays the demonstration tasks on the worktable.",
         "image": "assets/panels/274_5.1_note-placed.svg",
         "year": "1944",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 31.7, "top": 37.5, "width": 20.0, "height": 44.5 }
+        ]
       },
       {
         "comment": "The note is on the table — the tasks are the learner's now.",
         "image": "assets/panels/275_5.1_here-are-the-tasks.svg",
         "year": "1944",
-        "read": "הנה המשימות שלך."
+        "read": "הנה המשימות שלך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 34.8, "top": 20.8, "width": 11.5, "height": 51.4 }
+        ]
       },
       {
         "comment": "Wordless: 4.4's room again with the demonstration note on the worktable. Same camera and the same click-zones, the note being the one thing that differs — it opens the 5.1 tasks.",
@@ -3233,7 +3952,10 @@ const SCENES = {
         "comment": "5.2 opens in the room the machine now fills: what is still missing is a way to CHOOSE what it does.",
         "image": "assets/panels/278_5.2_choose-operation.svg",
         "year": "1944",
-        "read": "מצויין. נראה שהכל עובד. עכשיו אנחנו רוצים להדגים שהמכונה שלנו יכולה לעשות הרבה דברים שונים. אנחנו רוצים לאפשר לבחור איזה פעולה עושים. נחבר עוד פורט בו נכניס את הפעולה למכונה. זה יהיה משהו כמו ה-ALU שלנו אבל עם פעולות מתקדמות יותר, כמו כפל וחילוק."
+        "read": "מצויין. נראה שהכל עובד. עכשיו אנחנו רוצים להדגים שהמכונה שלנו יכולה לעשות הרבה דברים שונים. אנחנו רוצים לאפשר לבחור איזה פעולה עושים. נחבר עוד פורט בו נכניס את הפעולה למכונה. זה יהיה משהו כמו ה-ALU שלנו אבל עם פעולות מתקדמות יותר, כמו כפל וחילוק.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 41.2, "top": 25.0, "width": 14.6, "height": 61.0 }
+        ]
       },
       {
         "comment": "…and doing different things in different cases is the conditional jump again. The red teaser closes the dialogue, as 5.1's does.",
@@ -3244,19 +3966,28 @@ const SCENES = {
           "text": "ג'ון לא ידע את כל האמת, אם אתה רוצה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחץ כאן.",
           "action": "open-modern-conditions",
           "side": "left"
-        }
+        },
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 41.2, "top": 25.0, "width": 14.6, "height": 61.0 }
+        ]
       },
       {
         "comment": "Wordless: the next note goes onto the table, the way each chapter's tasks are handed over.",
         "image": "assets/panels/280_5.2_note-placed.svg",
         "year": "1944",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.0, "top": 25.0, "width": 25.0, "height": 72.2 }
+        ]
       },
       {
         "comment": "One word before the work: the room and the pose of the two slides above it.",
         "image": "assets/panels/281_5.2_good-luck.svg",
         "year": "1944",
-        "read": "בהצלחה"
+        "read": "בהצלחה",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 41.2, "top": 25.0, "width": 14.6, "height": 61.0 }
+        ]
       },
       {
         "comment": "5.2's room: 5.1's second click-slide again — the same camera, the same zones — with 5.2's note on the table.",
@@ -3414,7 +4145,10 @@ const SCENES = {
         "comment": "5.2's last task is done: the machine ran the five operations, and von Neumann sets the demonstration for the morning. Its own art — the finished room, CPU0 and RAM racks wired to the ports, with him standing in it.",
         "image": "assets/panels/283_5.2_all-works.svg",
         "year": "1944",
-        "read": "מצוין! הכל עובד. מחר בבוקר נציג הכל לרוברט. תבוא בשמונה לוודא שהכול מוכן. אני אגיע עם רוברט בסביבות שמונה וחצי."
+        "read": "מצוין! הכל עובד. מחר בבוקר נציג הכל לרוברט. תבוא בשמונה לוודא שהכול מוכן. אני אגיע עם רוברט בסביבות שמונה וחצי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 40.0, "top": 22.2, "width": 14.6, "height": 62.5 }
+        ]
       },
       {
         "comment": "Night over Los Alamos again, before the morning of the demonstration.",
@@ -3583,172 +4317,376 @@ const SCENES = {
         "comment": "Oppenheimer's visit. Left to right: Oppenheimer, von Neumann, Feynman, Livesay. The four stand close together, so each bubble sits ABOVE the group and its short tail drops to the speaker's head. Art: drafts/ending-scene/280_5.2_full-room-group-neutral.png; where von Neumann shows a part of the machine, the matching points-to-* draft, with the part ringed in a Highlight layer (the device at the end of the cable, not the tag).",
         "image": "assets/panels/286_5.3_who-is-he.svg",
         "year": "08:30",
-        "read": "אופנהיימר: ג'ון, מי זה הבחור הזה, ולמה אני לא רואה עליו אישור כניסה?"
+        "read": "אופנהיימר: ג'ון, מי זה הבחור הזה, ולמה אני לא רואה עליו אישור כניסה?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/287_5.3_recruited.svg",
         "year": "08:30",
-        "read": "פון נוימן: הוא הסתובב כאן באזור, אז גייסתי אותו לבנות את המכונה הזאת."
+        "read": "פון נוימן: הוא הסתובב כאן באזור, אז גייסתי אותו לבנות את המכונה הזאת.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/288_5.3_no-clearance.svg",
         "year": "08:30",
-        "read": "אופנהיימר: הבאת לכאן אזרח בלי שום סיווג!? ועוד לחדר רדיואקטיבי!? אתה יודע מה הגנרל גרובס יעשה לנו אם הוא יגלה!?"
+        "read": "אופנהיימר: הבאת לכאן אזרח בלי שום סיווג!? ועוד לחדר רדיואקטיבי!? אתה יודע מה הגנרל גרובס יעשה לנו אם הוא יגלה!?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/289_5.3_keep-quiet.svg",
         "year": "08:30",
-        "read": "פון נוימן: אז אולי עדיף שלא יגלה בינתיים?"
+        "read": "פון נוימן: אז אולי עדיף שלא יגלה בינתיים?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/290_5.3_groves-security.svg",
         "year": "08:30",
-        "read": "פון נוימן: בכל מקרה, הביטחון הוא באחריותו, אז אם הבחור הזה הגיע לכאן בלי סיווג אז זה אחריות של גרובס, ואם יש לו סיווג אז אין בעיה. זה לא אחריות שלי לעשות בדיקה ביטחונית."
+        "read": "פון נוימן: בכל מקרה, הביטחון הוא באחריותו, אז אם הבחור הזה הגיע לכאן בלי סיווג אז זה אחריות של גרובס, ואם יש לו סיווג אז אין בעיה. זה לא אחריות שלי לעשות בדיקה ביטחונית.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/291_5.3_groves-radiation.svg",
         "year": "08:30",
-        "read": "פון נוימן: הרדיואקטיביות אגב אף פעם לא הדאיגה את גרובס. הוא תמיד אומר שזה המצאה של מדענים כדי לא לתת לאנשי צבא להסתובב להם בין הרגליים."
+        "read": "פון נוימן: הרדיואקטיביות אגב אף פעם לא הדאיגה את גרובס. הוא תמיד אומר שזה המצאה של מדענים כדי לא לתת לאנשי צבא להסתובב להם בין הרגליים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/292_5.3_not-how-it-works.svg",
         "year": "08:30",
-        "read": "אופנהיימר: ג'ון, אתה יודע שזה לא עובד כך..."
+        "read": "אופנהיימר: ג'ון, אתה יודע שזה לא עובד כך...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/293_5.3_let-me-show.svg",
         "year": "08:30",
-        "read": "פון נוימן: בסדר, אבל לפני שאתה תולה אותי, תן לי להציג לך את המכונה?"
+        "read": "פון נוימן: בסדר, אבל לפני שאתה תולה אותי, תן לי להציג לך את המכונה?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/294_5.3_well.svg",
         "year": "08:30",
-        "read": "אופנהיימר: טוב..."
+        "read": "אופנהיימר: טוב...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/295_5.3_show-instructions.svg",
         "year": "08:30",
-        "read": "פון נוימן: תראה, כאן אנחנו שמים את ההוראות שלה."
+        "read": "פון נוימן: תראה, כאן אנחנו שמים את ההוראות שלה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/296_5.3_show-operation.svg",
         "year": "08:30",
-        "read": "פון נוימן: כאן את הפעולה שאנחנו רוצים לעשות."
+        "read": "פון נוימן: כאן את הפעולה שאנחנו רוצים לעשות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/297_5.3_show-multiply.svg",
         "year": "08:30",
-        "read": "פון נוימן: עכשיו זה על כפל."
+        "read": "פון נוימן: עכשיו זה על כפל.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/298_5.3_show-numbers.svg",
         "year": "08:30",
-        "read": "פון נוימן: וכאן את המספרים שאנחנו רוצים לעשות עליהם את הפעולה."
+        "read": "פון נוימן: וכאן את המספרים שאנחנו רוצים לעשות עליהם את הפעולה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/299_5.3_show-result.svg",
         "year": "08:30",
-        "read": "פון נוימן: כאן יוצאת התוצאה."
+        "read": "פון נוימן: כאן יוצאת התוצאה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/300_5.3_ibm-multiplier.svg",
         "year": "08:30",
-        "read": "אופנהיימר: זה יפה, אבל בדיוק קנינו מכונת כפל מ-IBM, מה אנחנו צריכים עוד אחת?"
+        "read": "אופנהיימר: זה יפה, אבל בדיוק קנינו מכונת כפל מ-IBM, מה אנחנו צריכים עוד אחת?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/301_5.3_not-only-multiply.svg",
         "year": "08:30",
-        "read": "פון נוימן: זה עושה לא רק כפל."
+        "read": "פון נוימן: זה עושה לא רק כפל.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/302_5.3_show-divide.svg",
         "year": "08:30",
-        "read": "פון נוימן: תראה, כאן אנחנו יכולים לעשות גם חילוק."
+        "read": "פון נוימן: תראה, כאן אנחנו יכולים לעשות גם חילוק.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/303_5.3_interesting.svg",
         "year": "08:30",
-        "read": "אופנהיימר: מעניין..."
+        "read": "אופנהיימר: מעניין...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/304_5.3_anything-explained.svg",
         "year": "08:30",
-        "read": "פון נוימן: אבל זה לא העניין העיקרי, אנחנו יכולים לעשות כל דבר שאנחנו יכולים להסביר בצורה מסודרת. בשביל זה יש לנו את ההוראות."
+        "read": "פון נוימן: אבל זה לא העניין העיקרי, אנחנו יכולים לעשות כל דבר שאנחנו יכולים להסביר בצורה מסודרת. בשביל זה יש לנו את ההוראות.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/305_5.3_one-machine.svg",
         "year": "08:30",
-        "read": "פון נוימן: היא יכולה לעשות כל מה שנגיד לה. זאת מכונה אחת שתחליף את כל מכונות החישוב."
+        "read": "פון נוימן: היא יכולה לעשות כל מה שנגיד לה. זאת מכונה אחת שתחליף את כל מכונות החישוב.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/306_5.3_from-prison.svg",
         "year": "08:30",
-        "read": "אופנהיימר: וואו, זה באמת מכונה מדהימה. היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא..."
+        "read": "אופנהיימר: וואו, זה באמת מכונה מדהימה. היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/307_5.3_inefficient.svg",
         "year": "08:30",
-        "read": "פיינמן: מכונה פנטסטית, רק למה כתבתם הוראות כל-כך לא יעילות? בזמן שהיא מכפילה 2 מספרים תלת-ספרתיים, אני יכול לעשות את זה 3 פעמים בראש..."
+        "read": "פיינמן: מכונה פנטסטית, רק למה כתבתם הוראות כל-כך לא יעילות? בזמן שהיא מכפילה 2 מספרים תלת-ספרתיים, אני יכול לעשות את זה 3 פעמים בראש...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/308_5.3_lead-programming.svg",
         "year": "08:30",
-        "read": "פון נוימן: זה מצוין שאתה אומר את זה. מה דעתך על להוביל את צוות התכנות של המכונה? אתה תוכל לתת לה את ההוראות הכי יעילות שתרצה."
+        "read": "פון נוימן: זה מצוין שאתה אומר את זה. מה דעתך על להוביל את צוות התכנות של המכונה? אתה תוכל לתת לה את ההוראות הכי יעילות שתרצה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/309_5.3_want-livesay.svg",
         "year": "08:30",
-        "read": "פיינמן: אמ... אה... אני אשמח. אבל אני רוצה את נעמי לייבסיי איתי."
+        "read": "פיינמן: אמ... אה... אני אשמח. אבל אני רוצה את נעמי לייבסיי איתי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/310_5.3_brilliant.svg",
         "year": "08:30",
-        "read": "פיינמן: אני מזמן אמרתי לרוברט, שבחורה מבריקה כזאת לא הייתה צריכה לבזבז את הזמן על תואר במתמטיקה, היא הייתה צריכה להיות פיזיקאית."
+        "read": "פיינמן: אני מזמן אמרתי לרוברט, שבחורה מבריקה כזאת לא הייתה צריכה לבזבז את הזמן על תואר במתמטיקה, היא הייתה צריכה להיות פיזיקאית.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/311_5.3_revolution.svg",
         "year": "08:30",
-        "read": "פיינמן: אבל, עם הכישורים שלה, כאן היא תוכל לעשות מהפכה של ממש."
+        "read": "פיינמן: אבל, עם הכישורים שלה, כאן היא תוכל לעשות מהפכה של ממש.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/312_5.3_me-too-math.svg",
         "year": "08:30",
-        "read": "פון נוימן: אתה יודע שגם אני למדתי מתמטיקה?"
+        "read": "פון נוימן: אתה יודע שגם אני למדתי מתמטיקה?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/313_5.3_you-dont-count.svg",
         "year": "08:30",
-        "read": "פיינמן: אהא-אא, טוב, אתה לא נחשב..."
+        "read": "פיינמן: אהא-אא, טוב, אתה לא נחשב...",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/314_5.3_focus.svg",
         "year": "08:30",
-        "read": "אופנהיימר: חברים, להתמקד. דיק, אתה תעבוד עם לייבסיי על התוכנות למכונה המדהימה הזאת. אני מניח שג'וליוס אשקין יוכל להחליף אותך בניהול צוות 4. אבל אני צריך מישהו שיחליף את לייבסיי."
+        "read": "אופנהיימר: חברים, להתמקד. דיק, אתה תעבוד עם לייבסיי על התוכנות למכונה המדהימה הזאת. אני מניח שג'וליוס אשקין יוכל להחליף אותך בניהול צוות 4. אבל אני צריך מישהו שיחליף את לייבסיי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/315_5.3_ewing.svg",
         "year": "08:30",
-        "read": "לייבסיי: פרופסור אופנהיימר, אני חושבת שאלינור יואינג תוכל לעשות עבודה מצוינת. היא אמנם חדשה, אבל היא הבן אדם החזק ביותר בצוות שלי."
+        "read": "לייבסיי: פרופסור אופנהיימר, אני חושבת שאלינור יואינג תוכל לעשות עבודה מצוינת. היא אמנם חדשה, אבל היא הבן אדם החזק ביותר בצוות שלי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/316_5.3_approved.svg",
         "year": "08:30",
-        "read": "אופנהיימר: מצוין. אני מאשר."
+        "read": "אופנהיימר: מצוין. אני מאשר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/317_5.3_one-more-request.svg",
         "year": "08:30",
-        "read": "פיינמן: יש לי עוד בקשה אחת. אני רוצה את הבחור שבנה את המכונה לצוות החדש שלי."
+        "read": "פיינמן: יש לי עוד בקשה אחת. אני רוצה את הבחור שבנה את המכונה לצוות החדש שלי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/318_5.3_your-call.svg",
         "year": "08:30",
-        "read": "אופנהיימר: ג'ון, החלטה שלך."
+        "read": "אופנהיימר: ג'ון, החלטה שלך.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       },
       {
         "image": "assets/panels/319_5.3_deal.svg",
         "year": "08:30",
-        "read": "פון נוימן: קיבלת."
+        "read": "פון נוימן: קיבלת.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 14.0, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 19.1, "top": 21.9, "width": 5.1, "height": 33.3 },
+          { "action": "panel-object", "objectId": "feynman", "ariaLabel": "ריצ'רד פיינמן", "left": 24.3, "top": 21.9, "width": 5.0, "height": 33.3 },
+          { "action": "panel-object", "objectId": "naomiLivesay", "ariaLabel": "נעמי לייבסיי", "left": 29.4, "top": 23.0, "width": 5.0, "height": 32.2 }
+        ]
       }
     ]
   }

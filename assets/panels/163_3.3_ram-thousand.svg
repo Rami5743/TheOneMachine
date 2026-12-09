@@ -37,6 +37,20 @@
      preserveAspectRatio="none"
      href="152_3.2_more-memory.jpg"
      xlink:href="152_3.2_more-memory.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="265.00"
+     y="90.00"
+     width="254.00"
+     height="574.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"

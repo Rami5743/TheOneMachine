@@ -42,6 +42,33 @@
      preserveAspectRatio="none"
      href="037_1.2_berkeley-1942.jpg"
      xlink:href="037_1.2_berkeley-1942.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-roosevelt"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="roosevelt"
+     data-aria-label="פרנקלין דלאנו רוזוולט"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="30.00"
+     y="121.00"
+     width="513.00"
+     height="618.00" />
+  <rect
+     id="hotspot-panel-object-oppenheimer"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="oppenheimer"
+     data-aria-label="רוברט אופנהיימר"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="799.00"
+     y="256.00"
+     width="528.00"
+     height="649.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"

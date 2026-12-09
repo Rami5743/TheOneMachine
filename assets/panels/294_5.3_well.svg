@@ -8,6 +8,59 @@
   <!--  -->
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="286_5.3_who-is-he.jpg" xlink:href="286_5.3_who-is-he.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-oppenheimer"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="oppenheimer"
+     data-aria-label="רוברט אופנהיימר"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="203.00"
+     y="238.00"
+     width="73.00"
+     height="362.00" />
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="277.00"
+     y="238.00"
+     width="74.00"
+     height="362.00" />
+  <rect
+     id="hotspot-panel-object-feynman"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="feynman"
+     data-aria-label="ריצ'רד פיינמן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="352.00"
+     y="238.00"
+     width="72.00"
+     height="362.00" />
+  <rect
+     id="hotspot-panel-object-naomiLivesay"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="naomiLivesay"
+     data-aria-label="נעמי לייבסיי"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="425.00"
+     y="250.00"
+     width="72.00"
+     height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
     <path id="speech-bubble" d="M 119.51169,30 H 300.48831 C 313.49611,30 320,37.33333 320,52 V 78.0 C 320,92.66667 313.4961,100.0 300.48831,100.0 H 294.48831 L 246,253 L 250.48831,100.0 H 119.51169 C 106.50389,100.0 100,92.66667 100,78.0 V 52 C 100,37.33333 106.50389,30 119.51169,30 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />

@@ -38,4 +38,18 @@
      preserveAspectRatio="none"
      href="231_4.1_paper-placed.jpg"
      xlink:href="231_4.1_paper-placed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="398.00"
+     y="241.00"
+     width="332.00"
+     height="634.00" />
 </svg>

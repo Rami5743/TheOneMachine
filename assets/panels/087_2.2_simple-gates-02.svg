@@ -14,4 +14,18 @@
          preserveAspectRatio="none"
          href="087_2.2_simple-gates-02.jpg"
          xlink:href="087_2.2_simple-gates-02.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="181.00"
+     y="60.00"
+     width="468.00"
+     height="694.00" />
 </svg>

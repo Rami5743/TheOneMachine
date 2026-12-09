@@ -42,6 +42,20 @@
      preserveAspectRatio="none"
      href="134_2.5_doorway.jpg"
      xlink:href="134_2.5_doorway.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="217.00"
+     y="75.00"
+     width="290.00"
+     height="574.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"

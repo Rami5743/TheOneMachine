@@ -4702,6 +4702,15 @@
     return [...existing, ...implicitHotspots(panel, existing)];
   }
 
+  // A historical figure's info zone (a PANEL_OBJECTS entry marked `figure`). It
+  // is there to be read about, so a slide that has only these still walks on
+  // with a plain click anywhere else on the image.
+  function figureHotspot(h) {
+    if (!h || h.action !== "panel-object") return false;
+    const object = (typeof PANEL_OBJECTS !== "undefined" ? PANEL_OBJECTS : {})[h.objectId];
+    return Boolean(object && object.figure);
+  }
+
   function renderHotspots(panel) {
     const hotspots = panelHotspots(panel);
     if (!hotspots.length) return "";
@@ -29069,7 +29078,7 @@
         !state.bitDialog &&
         !panelGated(currentPanel()) &&
         event.target.closest(".image-shell") &&
-        !panelHotspots(currentPanel()).length
+        !panelHotspots(currentPanel()).filter((h) => !figureHotspot(h)).length
       ) {
         event.preventDefault();
         // During a story-panel explanation replay a plain click advances the

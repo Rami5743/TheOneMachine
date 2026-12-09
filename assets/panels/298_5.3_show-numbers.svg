@@ -8,6 +8,59 @@
   <!--  -->
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="298_5.3_show-numbers.jpg" xlink:href="298_5.3_show-numbers.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-oppenheimer"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="oppenheimer"
+     data-aria-label="רוברט אופנהיימר"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="203.00"
+     y="238.00"
+     width="73.00"
+     height="362.00" />
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="277.00"
+     y="238.00"
+     width="74.00"
+     height="362.00" />
+  <rect
+     id="hotspot-panel-object-feynman"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="feynman"
+     data-aria-label="ריצ'רד פיינמן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="352.00"
+     y="238.00"
+     width="72.00"
+     height="362.00" />
+  <rect
+     id="hotspot-panel-object-naomiLivesay"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="naomiLivesay"
+     data-aria-label="נעמי לייבסיי"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="425.00"
+     y="250.00"
+     width="72.00"
+     height="350.00" />
   <g id="highlight-layer" inkscape:groupmode="layer" inkscape:label="Highlight">
     <ellipse cx="991" cy="860" rx="88" ry="48" fill="none" stroke="#ffd34d" stroke-opacity="0.35" stroke-width="18" />
     <ellipse cx="991" cy="860" rx="88" ry="48" fill="none" stroke="#ffe27a" stroke-width="5" />

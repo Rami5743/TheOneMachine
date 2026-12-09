@@ -9,6 +9,20 @@
   <defs id="defs1" />
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="136_2.5_farewell.jpg" xlink:href="136_2.5_farewell.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="235.00"
+     y="75.00"
+     width="272.00"
+     height="574.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
     <path id="speech-bubble" d="m 543.21677,24.53150 h 800.52203 c 12.4792,0 22.5953,10.481415 22.5953,22.595380 V 349.05233 c 0,12.92948 -22.5953,22.5954 -22.5953,22.5954 H 543.21677 c -12.47908,0 -22.59538,-10.48142 -22.59538,-22.5954 V 203.09988 L 412.23521,166.14354 520.62139,174.5712 V 47.126884 c 0,-12.929479 22.5954,-22.595380 22.59538,-22.595380 z"
        fill="#ffffff" stroke="#000000" stroke-width="3.44993"

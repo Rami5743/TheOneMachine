@@ -7,4 +7,18 @@
     </style>
   </defs>
   <image id="raster-base" x="0" y="0" width="1448" height="1086" preserveAspectRatio="none" href="093_2.3_note-placed.jpg" xlink:href="093_2.3_note-placed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="211.00"
+     y="75.00"
+     width="438.00"
+     height="785.00" />
 </svg>

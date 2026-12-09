@@ -7,6 +7,20 @@
    xmlns="http://www.w3.org/2000/svg">
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="152_3.2_more-memory.jpg" xlink:href="152_3.2_more-memory.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="265.00"
+     y="90.00"
+     width="254.00"
+     height="574.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
     <path id="speech-bubble" d="M 490.51169,40 H 740.48831 C 753.49611,40 760,47.33333 760,62 V 88 C 760,102.66667 753.4961,110 740.48831,110 H 490.51169 C 477.50389,110 471,102.66667 471,88 V 88 L 425.47133,94.69 L 471,65.98 V 62 C 471,47.33333 477.50389,40 490.51169,40 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />

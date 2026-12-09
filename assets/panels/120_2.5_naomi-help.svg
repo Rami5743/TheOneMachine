@@ -9,6 +9,20 @@
   <!-- Von Neumann in the workshop, before the booklet (same art and bubble as 119_2.5_workshop-vn). -->
   <image id="raster-base" x="0" y="0" width="1448" height="1086"
      preserveAspectRatio="none" href="119_2.5_workshop-vn.jpg" xlink:href="119_2.5_workshop-vn.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="205.00"
+     y="75.00"
+     width="302.00"
+     height="589.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
     <path id="speech-bubble" d="M 507.71422,55 H 1218.37560 c 20.5759,0 20.5759,0 20.5759,26 V 309.10649 c 0,26 0,26 -20.5759,26 H 507.71422 c -20.5759,0 -20.5759,0 -20.5759,-26 V 181.72681 L 408.0001,175 487.13832,156.46979 V 81 c 0,-26 0,-26 20.5759,-26 z" fill="#ffffff" stroke="#000000"
        stroke-width="4.11818" stroke-linejoin="round" stroke-linecap="round" />

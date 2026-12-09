@@ -23,4 +23,18 @@
      preserveAspectRatio="none"
      href="181_3.6_dosimeter-placed.jpg"
      xlink:href="181_3.6_dosimeter-placed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="205.00"
+     y="90.00"
+     width="332.00"
+     height="604.00" />
 </svg>

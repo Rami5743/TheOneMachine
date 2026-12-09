@@ -42,6 +42,20 @@
      preserveAspectRatio="none"
      href="034_1.2_berkeley-1942.jpg"
      xlink:href="034_1.2_berkeley-1942.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-oppenheimer"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="oppenheimer"
+     data-aria-label="רוברט אופנהיימר"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="573.00"
+     y="211.00"
+     width="513.00"
+     height="694.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"
