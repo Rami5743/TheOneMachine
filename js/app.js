@@ -2071,6 +2071,15 @@
     // shrunk to a button at the bottom, and the room under it can be clicked.
     // Holds the slide's image; a reload shows the box again.
     storyPromptMinimized: null,
+    // 2.5's arithmetic tasks: the first hint sends the learner to Naomi Livesay
+    // (see renderLivesayVisit). livesayMet is kept; the rest is transient:
+    // livesayVisit = { step: 0 question | 1 corridor | 2 office, taskId },
+    // livesayBubblePending = her "next time manage alone" is due when the hint
+    // that the visit opened closes; livesayBubble = it is showing.
+    livesayMet: false,
+    livesayVisit: null,
+    livesayBubblePending: false,
+    livesayBubble: false,
     // "נקה התקדמות" on the exercise page, waiting for a yes.
     sheetClearConfirm: null,
     // The free square of the page being written in right now: { row, col }.
@@ -3339,6 +3348,9 @@
 
   function transientUiClearPatch() {
     return {
+      livesayVisit: null,
+      livesayBubblePending: false,
+      livesayBubble: false,
       dialog: null,
       taskDialog: null,
       hintDialog: null,
@@ -3648,7 +3660,7 @@
     // normalizeLoadedState). Every other transient dialog stays cleared on save.
     return { ...value, soundOn: false, dialog: null, taskDialog: null, notTest: null, hintDialog: null, hintSlides: null, bitDialog: null, paceDialog: false, infoDialog: null, explRoutingInfo: null, componentMonologue: null, converterInfo: null, converterValueEdit: null, busesNoteList: false, arithNoteList: false, aluNoteList: false, portsNoteList: false, prgNoteList: false, aluIntroDialog: null, cardCreation: null, cardDeleteConfirm: null, binClearConfirm: false, noteClearConfirm: null, panelAnswer: null, panelObjectDialog: null, wordsBytesDialog: null, sheetDialog: null, sheetClearConfirm: null, sheetScratchCell: null, programDialog: null, programTaskId: null, programClearConfirm: null, programAssembler: null, programDestMenu: null, programJumpMenu: null, programNumberEdit: null, programCalcMenu: null, programInputMenu: null, programSelection: null, programTableSelection: null, programContextMenu: null, programManualTest: null, programRunTest: null, programHintOpen: null, programSolution: null, programSaveIntro: false,
       programSaveArrow: false, programSaveDialog: null, programSaveAsk: false, programSolutionAfterSave: false, programLoadDialog: false,
-      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, storyPromptMinimized: null, workspace };
+      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, storyPromptMinimized: null, livesayVisit: null, livesayBubblePending: false, livesayBubble: false, workspace };
   }
 
   function stateForStorage() {
@@ -14664,6 +14676,84 @@
     }, true);
   }
 
+  // ---- Naomi Livesay's help (2.5's arithmetic tasks) ------------------------
+  // The first hint asked for in an arithmetic task leaves the workbench for the
+  // warehouse: "try more, or go find Livesay?". Going walks through the corridor
+  // (art not ready: the warehouse stands in) to the human computers' office,
+  // where she sends the learner back; then the hint opens as usual, with her
+  // portrait in the top-left corner, and closing it brings her one line. From
+  // then on every arithmetic hint just shows the portrait.
+  const LIVESAY_ASK_TEXT = "אתה רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?";
+  const LIVESAY_OFFICE_TEXT = "הי, אתה הבחור של פרופסור פון-נוימן. אתה יכול לחזור לעמדה שלך, אגש אליך עוד מספר דקות.";
+  const LIVESAY_ALONE_TEXT = "בפעם הבאה תנסה להסתדר לבד, אנחנו לא רוצים שאנשים יתחילו לשאול שאלות.";
+  const LIVESAY_SLIDES = ["assets/hints/livesay/warehouse.svg", "assets/hints/livesay/warehouse.svg", "assets/hints/livesay/office.svg"];
+
+  function renderLivesayVisit() {
+    const visit = state.livesayVisit || {};
+    const step = Math.min(Math.max(Number(visit.step) || 0, 0), 2);
+    const image = LIVESAY_SLIDES[step];
+    const ask = step === 0 ? `
+        <div class="dialog-overlay story-prompt-overlay" role="presentation">
+          <section class="dialog-card dialog-card-small story-prompt-card" role="dialog" aria-modal="false" aria-label="${esc(LIVESAY_ASK_TEXT)}">
+            <h2 class="dialog-title livesay-ask-title">${esc(adaptGender(LIVESAY_ASK_TEXT))}</h2>
+            <div class="dialog-actions">
+              <button class="btn" data-action="livesay-try-more" type="button">לנסות עוד</button>
+              <button class="btn btn-primary" data-action="livesay-go" type="button">ללכת לחפש את נעמי לייבסיי</button>
+            </div>
+          </section>
+        </div>` : "";
+    app.innerHTML = `
+      ${topbar()}
+      <main class="screen story-screen livesay-visit-screen">
+        <section class="image-stage image-stage-no-year">
+          <div class="image-frame">
+            <div class="image-shell">
+              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${step === 2 ? "משרד המחשבים" : "המחסן"}" role="img"></object>
+            </div>
+          </div>
+        </section>
+        <div class="panel-spinner" data-panel-spinner aria-hidden="true"><span class="panel-spinner-icon">⏳</span></div>
+        <section class="controls">
+          ${step === 0 ? "" : navButton("livesay-next", "arrow-left", "המשך", { primary: true })}
+          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+        </section>
+        ${ask}
+      </main>`;
+    setupPanelStage(image);
+  }
+
+  function livesayVisitNext() {
+    const visit = state.livesayVisit;
+    if (!visit) return;
+    if ((Number(visit.step) || 0) < 2) {
+      const step = (Number(visit.step) || 0) + 1;
+      setState({ livesayVisit: { ...visit, step }, replayNonce: state.replayNonce + 1 }, false);
+      if (step === 2) speak(LIVESAY_OFFICE_TEXT);
+      return;
+    }
+    // Back at the workbench: the hint the learner asked for opens now.
+    setState({ livesayVisit: null, livesayMet: true, livesayBubblePending: true, screen: "workspace" }, false);
+    openHintFromButton();
+    if (!state.hintDialog && state.livesayBubblePending) {
+      setState({ livesayBubblePending: false, livesayBubble: true }, false);
+    }
+  }
+
+  // Her portrait (top-left) while an arithmetic hint is open, and her line once
+  // the first one closes; a click anywhere takes both away.
+  function renderLivesayCorner() {
+    if (state.screen !== "workspace" || !state.livesayMet) return "";
+    const hintOpen = Boolean(state.hintDialog && isArithTask(state.hintDialog.taskId || workspaceTaskId()));
+    const bubble = state.livesayBubble;
+    if (!hintOpen && !bubble) return "";
+    return `
+      ${bubble ? `<button class="livesay-dismiss" data-action="livesay-dismiss" type="button" aria-label="סגור"></button>` : ""}
+      <div class="livesay-corner${bubble ? " is-speaking" : ""}" aria-hidden="${bubble ? "false" : "true"}">
+        <img class="livesay-portrait" src="assets/hints/livesay/portrait.jpg" alt="נעמי לייבסיי" />
+        ${bubble ? `<div class="livesay-bubble" role="status">${esc(adaptGender(LIVESAY_ALONE_TEXT))}</div>` : ""}
+      </div>`;
+  }
+
   function renderHintSlides() {
     if (!state.hintSlides) return;
     const slides = hintSlidesList();
@@ -15674,6 +15764,7 @@
       ${renderWorkspaceAccidentModal()}
       ${renderNotTestResultDialog()}
       ${renderHintDialog()}
+      ${renderLivesayCorner()}
       ${renderConverterValueDialog()}
       ${renderAluIntroDialog()}
       ${renderInfoDialog()}`;
@@ -18479,6 +18570,7 @@
       achievementUnlockAnimationPending = null;
       requestAnimationFrame(() => playAchievementUnlockAnimation(achId));
     }
+    if (state.livesayVisit) return renderLivesayVisit();
     if (state.hintSlides) return renderHintSlides();
     if (state.screen === "menu") return renderMenu();
     if (state.screen === "explanations") return renderExplanationsMenu();
@@ -24901,6 +24993,9 @@
   }
 
   function closeHintDialog() {
+    if (state.livesayBubblePending) {
+      return setState({ hintDialog: null, livesayBubblePending: false, livesayBubble: true }, false);
+    }
     setState({ hintDialog: null }, false);
   }
 
@@ -25478,6 +25573,10 @@
   function openHintFromButton() {
     if (!hintButtonVisible()) return;
     const taskId = workspaceTaskId();
+    // The first hint of the arithmetic tasks is a trip to Naomi Livesay instead.
+    if (isArithTask(taskId) && !state.livesayMet) {
+      return setState({ livesayVisit: { step: 0, taskId }, hintDialog: null }, false);
+    }
     const progress = hintProgress(taskId);
     const unlocked = unlockedHintCount(taskId);
     const hints = taskHints(taskId);
@@ -27984,6 +28083,18 @@
 
   // The number typed over an instruction: Enter turns it into the eleven bits
   // under it, Escape (or a number these bits cannot hold) drops it.
+  // Livesay's visit lies over the workbench: its keys are its own (the board
+  // underneath must not hear them). Captured first, before every other handler.
+  document.addEventListener("keydown", (event) => {
+    if (!state.livesayVisit) return;
+    if (event.key === "Tab" || event.metaKey || event.ctrlKey || event.altKey) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    if ((Number(state.livesayVisit.step) || 0) > 0 && (event.key === "ArrowLeft" || event.key === " " || event.key === "Enter")) {
+      livesayVisitNext();
+    }
+  }, true);
+
   document.addEventListener("keydown", (event) => {
     const box = event.target.closest && event.target.closest(".prog-number-input");
     if (!box) return;
@@ -29250,6 +29361,10 @@
     if (action === "bit-info-open") return openBitDialog(false);
     if (action === "bit-dialog-next") return advanceBitDialog();
     if (action === "bit-dialog-ok") return finishBitDialog();
+    if (action === "livesay-try-more") return setState({ livesayVisit: null, screen: "workspace" }, false);
+    if (action === "livesay-go") return setState({ livesayVisit: { ...state.livesayVisit, step: 1 }, replayNonce: state.replayNonce + 1 }, false);
+    if (action === "livesay-next") return livesayVisitNext();
+    if (action === "livesay-dismiss") return setState({ livesayBubble: false, livesayBubblePending: false }, false);
     if (action === "story-prompt-yes") return answerStoryPromptYes();
     if (action === "story-prompt-no") return setState({ storyPromptMinimized: currentPanel().image || null, panelObjectDialog: null }, false);
     if (action === "story-prompt-restore") return setState({ storyPromptMinimized: null, panelObjectDialog: null }, false);
