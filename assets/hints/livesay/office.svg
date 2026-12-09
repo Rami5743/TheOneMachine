@@ -62,10 +62,10 @@
      width="255.00"
      height="98.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 332.857,30 H 914.424 c 20.5759,0 20.5759,0 20.5759,26 V 168.000 L 968,262 L 935,206.000 c 0,26 0,26 -20.5759,26 H 332.857 c -20.5759,0 -20.5759,0 -20.5759,-26 V 56 c 0,-26 0,-26 20.5759,-26 z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 1108,14 H 1412 Q 1434,14 1434,36 V 268 Q 1434,290 1412,290 H 1142 L 1050,334 L 1110,290 H 1108 Q 1086,290 1086,268 V 36 Q 1086,14 1108,14 z" fill="#ffffff" stroke="#000000"
        stroke-width="4.11818" stroke-linejoin="round" stroke-linecap="round" />
     <text xml:space="preserve" id="bubble-text"
-       style="font-weight:400;font-size:38px;line-height:1.4737;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;direction:rtl;unicode-bidi:plaintext;text-anchor:middle;fill:#000000;stroke:none"
-       x="623.641" y="82.000"><tspan sodipodi:role="line" x="623.641" y="82.000">הי, אתה הבחור של פרופסור</tspan><tspan sodipodi:role="line" x="623.641" y="138.000">פון-נוימן. אתה יכול לחזור לעמדה</tspan><tspan sodipodi:role="line" x="623.641" y="194.000">שלך, אגש אליך עוד מספר דקות.</tspan></text>
+       style="font-weight:400;font-size:32px;line-height:1.4;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;direction:rtl;unicode-bidi:plaintext;text-anchor:middle;fill:#000000;stroke:none"
+       x="1260.0" y="72"><tspan sodipodi:role="line" x="1260.0" y="72">הי, אתה הבחור של</tspan><tspan sodipodi:role="line" x="1260.0" y="117">פרופסור פון-נוימן.</tspan><tspan sodipodi:role="line" x="1260.0" y="162">אתה יכול לחזור</tspan><tspan sodipodi:role="line" x="1260.0" y="207">לעמדה שלך, אגש</tspan><tspan sodipodi:role="line" x="1260.0" y="252">אליך עוד מספר דקות.</tspan></text>
   </g>
 </svg>
