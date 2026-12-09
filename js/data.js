@@ -1168,7 +1168,7 @@ const SCENES = {
         "comment": "Before the booklet, von Neumann points the learner to Naomi Livesay next door (same art and bubble as 119_2.5_workshop-vn).",
         "image": "assets/panels/120_2.5_naomi-help.svg",
         "year": "1943",
-        "read": "אם אתה מסתבך, אתה יכול לגשת לנעמי לייבסיי בחדר השכן. היא אחראית על הכשרת המחשבים שלנו (האנושיים). היא תוכל לעזור לך.",
+        "read": "אם אתה מסתבך, אתה יכול לגשת לנעמי לייבסיי בחדר השכן. היא אחראית על הכשרת המחשבים שלנו. היא תוכל לעזור לך.",
         "hotspots": [
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 14.2, "top": 6.9, "width": 20.9, "height": 54.2 }
         ]

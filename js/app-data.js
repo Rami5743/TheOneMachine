@@ -1691,12 +1691,12 @@ And ו־Not הם כרטיסים שמבצעים חישוב.`,
     naomiLivesay: {
       label: "נעמי לייבסיי",
       figure: true,
-      url: "https://en.wikipedia.org/wiki/Naomi_Livesay"
+      url: "https://ahf.nuclearmuseum.org/ahf/profile/naomi-livesay/"
     },
     miciTeller: {
       label: "מיצי טלר",
       figure: true,
-      url: "https://en.wikipedia.org/wiki/Augusta_H._Teller"
+      url: "https://grokipedia.com/page/Augusta_H._Teller"
     },
     slideRule: {
       label: "סרגל לוגריתמי",
