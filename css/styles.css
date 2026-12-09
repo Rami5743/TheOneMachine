@@ -1627,6 +1627,9 @@ button { font: inherit; }
   display: grid;
   place-items: center;
   padding: clamp(14px, 3vw, 36px);
+  /* Room at the bottom for the floating Google sign-in chip (it sits above
+     every overlay), so a tall card's buttons never end up underneath it. */
+  padding-bottom: max(clamp(14px, 3vw, 36px), 60px);
   background: rgba(0,0,0,0.62);
   direction: rtl;
 }
@@ -1651,10 +1654,22 @@ button { font: inherit; }
   text-align: center;
 }
 
+/* The long message (the refusal to help): as tall as its text and no taller —
+   a fixed height left a hole under the text on a wide screen and cut the last
+   paragraphs off on a phone. When the text is taller than the screen, only the
+   text scrolls; the buttons stay in view under it. */
 .dialog-card-large {
   width: min(980px, 100%);
-  min-height: min(660px, 100%, calc(100dvh - var(--app-pad) - var(--topbar-h) - var(--gap) - 28px));
-  grid-template-rows: minmax(0, 1fr) auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.dialog-card-large .dialog-body {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.dialog-card-large .dialog-actions {
+  flex: 0 0 auto;
 }
 
 .dialog-title {
@@ -1705,10 +1720,6 @@ button { font: inherit; }
   .dialog-card {
     padding: 20px;
     gap: 16px;
-  }
-
-  .dialog-card-large {
-    min-height: min(620px, 100%, calc(100dvh - var(--app-pad) - var(--topbar-h) - var(--gap) - 24px));
   }
 }
 
