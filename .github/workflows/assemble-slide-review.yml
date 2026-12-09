@@ -1,0 +1,38 @@
+name: Assemble the slide comparison PDF
+on:
+  push:
+    branches: [claude/github-project-editing-bw3mcp]
+    paths: ['.github/workflows/assemble-slide-review.yml']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Assemble and verify the review file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          python3 - <<'PYTHON'
+          import base64, hashlib, json, os, urllib.request
+          url = 'https://api.github.com/repos/' + os.environ['REPOSITORY'] + '/git/blobs'
+          headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'}
+          parts = ['7d467151c39b9ee590a57140a38713dd5a2c451b', '3d300647e286725ee4c8ef1c4f54b7e480430668', 'ca0767b77ee2e4aef0bbb7ce82c760f5d0e19ff0', 'ce28366cc424fa0f105afbfe4914fdf35f9ccdca']
+          result = bytearray()
+          for sha in parts:
+              request = urllib.request.Request(url + '/' + sha, headers=headers)
+              with urllib.request.urlopen(request) as response:
+                  item = json.load(response)
+              part = base64.b64decode(item['content'])
+              assert hashlib.sha1(b'blob ' + str(len(part)).encode() + b'\x00' + part).hexdigest() == sha
+              result.extend(part)
+          assert hashlib.sha256(result).hexdigest() == '6a36843e321236e5a2d7ab849899b78d336f7435513ab41bc07be38d5d90342f'
+          data = json.dumps({'content': base64.b64encode(result).decode(), 'encoding': 'base64'}).encode()
+          with urllib.request.urlopen(urllib.request.Request(url, headers=headers, data=data, method='POST')) as response:
+              blob = json.load(response)
+          assert blob['sha'] == 'f5873f24e9ddff26ef985097cbf91b0c0dea822b'
+          print('Verified PDF blob', blob['sha'])
+          PYTHON
