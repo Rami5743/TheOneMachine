@@ -6,7 +6,7 @@
    viewBox="0 0 1448 1086"
    preserveAspectRatio="xMidYMid meet"
    id="svg1"
-   sodipodi:docname="125_2.5_bits-5.svg"
+   sodipodi:docname="130_2.5_add-2.svg"
    inkscape:version="1.4 (86a8ad7, 2024-10-11)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -48,7 +48,7 @@
      inkscape:label="Text bubble">
     <path
        id="speech-bubble"
-       d="m 470.75,78.321 h 935.5 c 13.1168,0 23.75,10.633237 23.75,23.75 v 557.853 c 0,13.11676 -10.6332,23.75 -23.75,23.75 h -935.5 c -13.11676,0 -23.75,-10.63324 -23.75,-23.75 V 191.17901 L 388.74691,178 447,165.93827 V 102.071 c 0,-13.116763 10.63324,-23.75 23.75,-23.75 z"
+       d="m 474.75,78.321 h 937.5 c 13.1168,0 23.75,10.633237 23.75,23.75 v 151.853 c 0,13.11676 -10.6332,23.75 -23.75,23.75 h -937.5 c -13.11676,0 -23.75,-10.63324 -23.75,-23.75 V 191.17901 L 387.16049,179.11728 451,165.93827 V 102.071 c 0,-13.116763 10.63324,-23.75 23.75,-23.75 z"
        fill="#ffffff"
        stroke="#000000"
        stroke-width="4.2"
@@ -58,49 +58,21 @@
     <text
      xml:space="preserve"
      style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:rtl;unicode-bidi:plaintext;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
-     x="938.50000"
-     y="136.28400"
+     x="943.50000"
+     y="132.28400"
      id="bubble-text"
      ><tspan
        sodipodi:role="line"
        id="bubble-text-line1"
-       x="938.50000"
-       y="136.28400">כשאני מדבר על מספרים 16 ספרתיים אני כמובן כולל גם</tspan><tspan
+       x="943.50000"
+       y="132.28400">הבעיה היא שכרטיס שמחבר 2 ספרות לא מספיק לנו. כי לאחר</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line2"
-       x="938.50000"
-       y="194.28400">מספרים עם פחות ספרות, פשוט אפשר לכתוב 0 בספרות שלא</tspan><tspan
+       x="943.50000"
+       y="190.28400">שנחבר את ספרת האחדות, נצטרך גם להתמודד עם ה-carry</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line3"
-       x="938.50000"
-       y="252.28400">מופיעות. אפשר לעשות את זה גם בשיטה העשרונית. למשל,</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line4"
-       x="938.50000"
-       y="310.28400">לכתוב 032 במקום 32. ביום יום זה לא מקובל, כי ה-0 סתם</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line5"
-       x="938.50000"
-       y="368.28400">נראה מיותר, אבל בעולם של מכונות חישוב, זה מאוד נוח,</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line6"
-       x="938.50000"
-       y="426.28400">כי המכונות שלנו עובדות עם מספר קבוע של ספרות, אנחנו</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line7"
-       x="938.50000"
-       y="484.28400">הרי לא רוצים לחבר כל פעם את החוטים מחדש. לכן, אנחנו</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line8"
-       x="938.50000"
-       y="542.28400">קובעים מראש את מספר הספרות וכותבים 0 בספרות שלא</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line9"
-       x="938.50000"
-       y="600.28400">צריך. אנחנו גם מקפידים שלא לחרוג ממספר הספרות</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line10"
-       x="938.50000"
-       y="658.28400">שקבענו.</tspan></text>
+       x="943.50000"
+       y="248.28400">הקודם. לכן אנו צריכים לבנות גם כרטיס שמחבר 3 ספרות.</tspan></text>
   </g>
 </svg>

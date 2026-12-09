@@ -216,8 +216,8 @@ three and had no zones at all.
 
 Story runs chapters 1.1–2.5. Chapter 2.5 (`arithmetic` scene) currently ends
 with: library → binary explanation → workshop → the binary booklet → (after
-completing it) the "bits-range" von Neumann dialogue (121_2.5_bits-1–129_2.5_add-4) →
-task handover (130_2.5_handover wordless, 131_2.5_doorway doorway speech, 137_2.5_worktable empty
+completing it) the "bits-range" von Neumann dialogue (124_2.5_bits-1–132_2.5_add-4) →
+task handover (133_2.5_handover wordless, 134_2.5_doorway doorway speech, 137_2.5_worktable empty
 worktable). The worktable's tasks-note zone (`arith-tasks-note`) is a
 placeholder ("המשך יבוא...") — the arithmetic build tasks (2-digit adder,
 3-digit adder, multi-digit adder) are NOT yet implemented.

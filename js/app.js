@@ -2071,9 +2071,9 @@
     // shrunk to a button at the bottom, and the room under it can be clicked.
     // Holds the slide's image; a reload shows the box again.
     storyPromptMinimized: null,
-    // 2.5's arithmetic tasks: the first hint sends the learner to Naomi Livesay
-    // (see renderLivesayVisit). livesayMet is kept; the rest is transient:
-    // livesayVisit = { step: 0 question | 1 corridor | 2 office, taskId },
+    // The binary booklet's exercises (2.5): the first hint sends the learner to
+    // Naomi Livesay (see renderLivesayVisit). livesayMet is kept; the rest is transient:
+    // livesayVisit = { step: 0 question | 1 corridor | 2 office },
     // livesayBubblePending = her "next time manage alone" is due when the hint
     // that the visit opened closes; livesayBubble = it is showing.
     livesayMet: false,
@@ -14691,11 +14691,13 @@
   // in percent of the 1448x1086 slide; there is no המשך button on that slide.
   const LIVESAY_DOOR = { left: 15.9, top: 0.9, width: 21.4, height: 85.6 };
 
-  // Livesay belongs to the 2.5 warehouse arithmetic tasks only: a real build of
-  // one of them in chapter 2.5, not a solution replay or any other task.
-  function livesayTaskHere(taskId = workspaceTaskId()) {
-    return Boolean(taskId) && isArithTask(taskId) && state.screen === "workspace"
-      && state.chapterId === "chapter-8" && !state.explanationReplay && !state.solutionDialog;
+  // Livesay belongs to the arithmetic exercises of the binary booklet only, as
+  // opened in the 2.5 warehouse: not a booklet solution played from the
+  // explanations menu, and no other task.
+  function livesayHere() {
+    const nb = state.notebook;
+    return state.screen === "notebook" && nb?.variant === "binary" && !nb.fromExplanations
+      && state.chapterId === "chapter-8" && !state.explanationReplay;
   }
 
   function renderLivesayVisit() {
@@ -14743,9 +14745,9 @@
       return;
     }
     // Back at the workbench: the hint the learner asked for opens now.
-    setState({ livesayVisit: null, livesayMet: true, livesayBubblePending: true, screen: "workspace" }, false);
-    openHintFromButton();
-    if (!state.hintDialog && state.livesayBubblePending) {
+    setState({ livesayVisit: null, livesayMet: true, livesayBubblePending: true }, false);
+    binOpenHints();
+    if (state.notebook?.dialog !== "hints" && state.livesayBubblePending) {
       setState({ livesayBubblePending: false, livesayBubble: true }, false);
     }
   }
@@ -14753,8 +14755,8 @@
   // Her portrait (top-left) while an arithmetic hint is open, and her line once
   // the first one closes; a click anywhere takes both away.
   function renderLivesayCorner() {
-    if (!state.livesayMet || !livesayTaskHere()) return "";
-    const hintOpen = Boolean(state.hintDialog);
+    if (!state.livesayMet || !livesayHere()) return "";
+    const hintOpen = state.notebook?.dialog === "hints";
     const bubble = state.livesayBubble;
     if (!hintOpen && !bubble) return "";
     return `
@@ -15775,7 +15777,6 @@
       ${renderWorkspaceAccidentModal()}
       ${renderNotTestResultDialog()}
       ${renderHintDialog()}
-      ${renderLivesayCorner()}
       ${renderConverterValueDialog()}
       ${renderAluIntroDialog()}
       ${renderInfoDialog()}`;
@@ -17402,7 +17403,7 @@
   // menu). Used to resume the plot when the booklet is already finished.
   function bitsRangeEntranceIndex() {
     const scene = SCENES["arithmetic"];
-    return scene ? scene.panels.findIndex((p) => p.image && p.image.includes("121_2.5_bits-1.svg")) : -1;
+    return scene ? scene.panels.findIndex((p) => p.image && p.image.includes("124_2.5_bits-1.svg")) : -1;
   }
   function onSlideBeforeBitsRange() {
     const vn = bitsRangeEntranceIndex();
@@ -17425,7 +17426,7 @@
 
   function goToBitsRange(extra = {}) {
     const scene = SCENES["arithmetic"];
-    const vnIndex = scene ? scene.panels.findIndex((p) => p.image && p.image.includes("121_2.5_bits-1.svg")) : -1;
+    const vnIndex = scene ? scene.panels.findIndex((p) => p.image && p.image.includes("124_2.5_bits-1.svg")) : -1;
     if (vnIndex < 0) return false;
     setState({
       ...transientUiClearPatch(),
@@ -17855,6 +17856,8 @@
     const nb = state.notebook;
     const unlocked = binUnlockedHints(nb);
     if (unlocked <= 0 && !binSolutionAvailable(nb)) return;
+    // The first hint of the booklet is a trip to Naomi Livesay instead.
+    if (livesayHere() && !state.livesayMet) return setState({ livesayVisit: { step: 0 } }, false);
     const solutionSlot = binHintList(nb).length;
     const hintIndex = binSolutionAvailable(nb) ? solutionSlot : unlocked - 1;
     setState({ notebook: { ...nb, dialog: "hints", hintIndex, hintUsed: true, hintsSeen: Math.max(nb.hintsSeen || 0, unlocked) } });
@@ -17867,6 +17870,9 @@
   }
   function binCloseHints() {
     const nb = state.notebook;
+    if (state.livesayBubblePending) {
+      return setState({ notebook: { ...nb, dialog: null }, livesayBubblePending: false, livesayBubble: true });
+    }
     setState({ notebook: { ...nb, dialog: null } });
   }
 
@@ -18489,6 +18495,7 @@
         <div class="notebook-page bin-notebook-page">${rows.join("")}</div>
         <div class="notebook-footer">${footer}</div>
         ${inGrid ? "" : renderBinaryDialog(nb)}
+        ${renderLivesayCorner()}
       </main>`;
   }
 
@@ -25004,9 +25011,6 @@
   }
 
   function closeHintDialog() {
-    if (state.livesayBubblePending) {
-      return setState({ hintDialog: null, livesayBubblePending: false, livesayBubble: true }, false);
-    }
     setState({ hintDialog: null }, false);
   }
 
@@ -25584,10 +25588,6 @@
   function openHintFromButton() {
     if (!hintButtonVisible()) return;
     const taskId = workspaceTaskId();
-    // The first hint of the arithmetic tasks is a trip to Naomi Livesay instead.
-    if (livesayTaskHere(taskId) && !state.livesayMet) {
-      return setState({ livesayVisit: { step: 0, taskId }, hintDialog: null }, false);
-    }
     const progress = hintProgress(taskId);
     const unlocked = unlockedHintCount(taskId);
     const hints = taskHints(taskId);
@@ -26220,7 +26220,7 @@
     const scene = currentScene();
     if (!scene) return null;
     const afterLibrary = panelIndexByImage(scene, "115_2.5_library-vn.svg");
-    const booklet = panelIndexByImage(scene, "120_2.5_workshop.svg");
+    const booklet = panelIndexByImage(scene, "123_2.5_workshop.svg");
     const noteTasks = panelIndexByImage(scene, "137_2.5_worktable.svg");
     const p = state.panelIndex;
     if (afterLibrary >= 0 && p < afterLibrary) return afterLibrary;
@@ -29372,7 +29372,7 @@
     if (action === "bit-info-open") return openBitDialog(false);
     if (action === "bit-dialog-next") return advanceBitDialog();
     if (action === "bit-dialog-ok") return finishBitDialog();
-    if (action === "livesay-try-more") return setState({ livesayVisit: null, screen: "workspace" }, false);
+    if (action === "livesay-try-more") return setState({ livesayVisit: null }, false);
     if (action === "livesay-go") return setState({ livesayVisit: { ...state.livesayVisit, step: 1 }, replayNonce: state.replayNonce + 1 }, false);
     if (action === "livesay-next") return livesayVisitNext();
     if (action === "livesay-door") return livesayVisitNext();

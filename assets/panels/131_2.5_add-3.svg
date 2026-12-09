@@ -6,7 +6,7 @@
    viewBox="0 0 1448 1086"
    preserveAspectRatio="xMidYMid meet"
    id="svg1"
-   sodipodi:docname="124_2.5_bits-4.svg"
+   sodipodi:docname="131_2.5_add-3.svg"
    inkscape:version="1.4 (86a8ad7, 2024-10-11)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -24,13 +24,13 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="0.89502762"
      inkscape:cx="724"
-     inkscape:cy="274.29321"
-     inkscape:current-layer="text-bubble-layer"
+     inkscape:cy="275.41049"
      inkscape:window-width="1920"
      inkscape:window-height="1017"
      inkscape:window-x="1432"
      inkscape:window-y="879"
-     inkscape:window-maximized="1" />
+     inkscape:window-maximized="1"
+     inkscape:current-layer="text-bubble-layer" />
   <defs
      id="defs1" />
   <image
@@ -48,39 +48,31 @@
      inkscape:label="Text bubble">
     <path
        id="speech-bubble"
-       d="m 512.4986,86.268256 h 875.0543 c 12.4556,2.5e-5 22.5529,10.097315 22.5529,22.552944 v 254.3526 c 0,12.45563 -10.0973,22.55291 -22.5529,22.55294 H 512.4986 c -12.45564,0 -22.55294,-10.0973 -22.55294,-22.55294 V 200.86476 l -96.1317,-23.2934 96.1317,-16.58971 V 108.8212 c 0,-12.455645 10.09729,-22.552941 22.55294,-22.552944 z"
+       d="m 530.9365,78.321065 h 841.3171 c 13.1151,0 23.7468,11.359447 23.7468,25.372035 v 148.60761 c 0,14.01259 -10.6317,25.37204 -23.7468,25.37204 H 863.39246 761.62023 530.9365 c -13.11503,0 -23.74686,-11.35945 -23.74686,-25.37204 l 0,-56.14573 -112.84568,-19.27536 112.84568,-13.68894 0,-59.49758 c 0,-14.012588 10.63183,-25.372035 23.74686,-25.372035 z"
        fill="#ffffff"
        stroke="#000000"
-       stroke-width="3.98831"
+       stroke-width="3.6819"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ccssccscccsc" />
+       sodipodi:nodetypes="sssssccsscccss" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.461px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:rtl;unicode-bidi:plaintext;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
-     x="943.15399"
-     y="135.17786"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:rtl;unicode-bidi:plaintext;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     x="952.00000"
+     y="136.28395"
      id="bubble-text"
      ><tspan
        sodipodi:role="line"
        id="bubble-text-line1"
-       x="943.15399"
-       y="135.17786">נכון. עם 10 ביטים אפשר לייצג 1024 מספרים שזה בערך</tspan><tspan
+       x="952.00000"
+       y="136.28395">אחרי שהוא יהיה מוכן יהיה אפשר לבנות כרטיס שמחבר</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line2"
-       x="943.15399"
-       y="190.94632">1000. לאחר מכן כל ביט מכפיל פי-2, לכן עם 15 ביטים</tspan><tspan
+       x="952.00000"
+       y="194.28395">מספרים רב ספרתיים (במקרה שלנו 16 ספרתיים בכתיבה</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line3"
-       x="943.15399"
-       y="246.71480">אפשר לייצג בערך 32,000 מספרים, שזה עוד לא מספיק לנו.</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line4"
-       x="943.15399"
-       y="302.48328">אבל עם 16 ביטים אפשר לייצג 64,000 מספרים שזה כבר</tspan><tspan
-       sodipodi:role="line"
-       id="bubble-text-line5"
-       x="943.15399"
-       y="358.25174">סבבה בינתיים.</tspan></text>
+       x="952.00000"
+       y="252.28395">בינרית).</tspan></text>
   </g>
 </svg>

@@ -6,7 +6,7 @@
    viewBox="0 0 1448 1086"
    preserveAspectRatio="xMidYMid meet"
    id="svg1"
-   sodipodi:docname="120_2.5_workshop.svg"
+   sodipodi:docname="123_2.5_workshop.svg"
    inkscape:version="1.4 (86a8ad7, 2024-10-11)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -40,8 +40,8 @@
      width="1448"
      height="1086"
      preserveAspectRatio="none"
-     href="120_2.5_workshop.jpg"
-     xlink:href="120_2.5_workshop.jpg" />
+     href="123_2.5_workshop.jpg"
+     xlink:href="123_2.5_workshop.jpg" />
   <!-- Editable click-zones (invisible). Move / resize in Inkscape. The object
        rects (copied from panel99, the same worktable image) link to reference
        articles; the exercise booklet is an action rect wired to the app's own
@@ -191,7 +191,7 @@
      type="text/javascript"
      id="script1"><![CDATA[
 (function () {
-  var PANEL = "120_2.5_workshop";
+  var PANEL = "123_2.5_workshop";
   function collect() {
     var svg = document.querySelector("svg") || document.documentElement;
     var vb = svg.viewBox && svg.viewBox.baseVal;

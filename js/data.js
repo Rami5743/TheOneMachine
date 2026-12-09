@@ -864,10 +864,26 @@ const SCENES = {
         "read": "פון נוימן: יש כאן כמה תרגילים על השיטה הבינרית. לפני שאתה מלמד את המחשב לעבוד עם השיטה הבינרית, כדאי שתכיר אותה טוב בעצמך. אני הולך עכשיו לפגוש את נילס בוהר. הוא הגיע מאנגליה. מזל שהוא הצליח לצאת מדנמרק ברגע האחרון."
       },
       {
-        "image": "assets/panels/120_2.5_workshop.svg",
+        "comment": "Before the booklet, von Neumann points the learner to Naomi Livesay next door (same art and bubble as 119_2.5_workshop-vn).",
+        "image": "assets/panels/120_2.5_naomi-help.svg",
+        "year": "1943",
+        "read": "אם אתה מסתבך, אתה יכול לגשת לנעמי לייבסיי בחדר השכן. היא אחראית על הכשרת המחשבים שלנו (האנושיים). היא תוכל לעזור לך."
+      },
+      {
+        "image": "assets/panels/121_2.5_trust-her.svg",
+        "year": "1943",
+        "read": "אפשר לסמוך עליה. היא לא תשאל אותך מה אתה עושה כאן, ואתה אל תספר."
+      },
+      {
+        "image": "assets/panels/122_2.5_manage-alone.svg",
+        "year": "1943",
+        "read": "תנסה להסתדר בלי עזרה, שכמה שפחות אנשים יראו אותך"
+      },
+      {
+        "image": "assets/panels/123_2.5_workshop.svg",
         "year": "1943",
         "read": "",
-        "comment": "Click-zones live in 120_2.5_workshop.svg (editable in Inkscape). Object rects link to reference articles; the action rects (binary-booklet, the bus/splitter crates and the NAND) get their precise geometry from the SVG — the percentages below are fallbacks before the SVG posts. The bus/splitter/NAND zones are reused from the 2.4 worktable (same image); the table zone is injected by warehouse-hotspots.js.",
+        "comment": "Click-zones live in 123_2.5_workshop.svg (editable in Inkscape). Object rects link to reference articles; the action rects (binary-booklet, the bus/splitter crates and the NAND) get their precise geometry from the SVG — the percentages below are fallbacks before the SVG posts. The bus/splitter/NAND zones are reused from the 2.4 worktable (same image); the table zone is injected by warehouse-hotspots.js.",
         "hotspots": [
           { "ariaLabel": "חוברת התרגילים", "action": "binary-booklet", "left": 58.4, "top": 73.7, "width": 11.4, "height": 11.5 },
           { "ariaLabel": "הקש על Nand", "action": "return-to-nand-dialog", "left": 39, "top": 59, "width": 18, "height": 24 },
@@ -877,93 +893,77 @@ const SCENES = {
       },
       {
         "comment": "The bits-range dialogue, shown once right after all binary-booklet tasks are completed (see binWalkthroughFinish). Each slide is its own SVG whose speech text is baked into the art (read is the TTS narration); two of them gate advancement behind a numeric answer.",
-        "image": "assets/panels/121_2.5_bits-1.svg",
+        "image": "assets/panels/124_2.5_bits-1.svg",
         "year": "1943",
         "read": "מצוין, אני רואה שהבנת את הפרינציפ. עכשיו צריך ללמד את זה את המחשב שלנו. אנחנו יכולים לייצג מספרים באמצעות רצף של ביטים. אם אנחנו רוצים לבנות כרטיס שיבצע פעולה עם מספרים, אנחנו נכניס לתוכו בסים שייצגו מספרים. בס ברוחב 4 יכול לייצג מספר 4 ספרתי בשיטה הבינרית. אני לא בטוח שזה מספיק לנו. מה המספר הכי גדול שאפשר לייצג כך?",
         "question": { "answer": 15, "wrong": "אני לא חושב" }
       },
       {
-        "image": "assets/panels/122_2.5_bits-2.svg",
+        "image": "assets/panels/125_2.5_bits-2.svg",
         "year": "1943",
         "read": "נכון. המספר החמש ספרתי הכי קטן הוא 10000 בבינרית שזה בעצם 16. לכן המספר הארבע ספרתי הכי גדול, הוא אחד פחות מזה 1111 בבינרית שזה בעצם 15."
       },
       {
-        "image": "assets/panels/123_2.5_bits-3.svg",
+        "image": "assets/panels/126_2.5_bits-3.svg",
         "year": "1943",
         "read": "זה ממש לא מספיק לנו. אנחנו צריכים לפעמים מספרים בגודל של עשרות אלפים. אני מניח שמספרים עד 50,000 יספיקו לנו. כמה ביטים נצטרך בשביל זה?",
         "question": { "answer": 16, "wrong": "אני לא חושב" }
       },
       {
-        "image": "assets/panels/124_2.5_bits-4.svg",
+        "image": "assets/panels/127_2.5_bits-4.svg",
         "year": "1943",
         "read": "נכון. עם 10 ביטים אפשר לייצג 1024 מספרים שזה בערך 1000. לאחר מכן כל ביט מכפיל פי-2, לכן עם 15 ביטים אפשר לייצג בערך 32,000 מספרים, שזה עוד לא מספיק לנו. אבל עם 16 ביטים אפשר לייצג 64,000 מספרים שזה כבר סבבה בינתיים.",
         "unlocksExplanation": "words-bytes",
         "cornerLink": { "text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת את האמת? לחץ כאן", "action": "open-words-bytes" }
       },
       {
-        "image": "assets/panels/125_2.5_bits-5.svg",
+        "image": "assets/panels/128_2.5_bits-5.svg",
         "year": "1943",
         "read": "כשאני מדבר על מספרים 16 ספרתיים אני כמובן כולל גם מספרים עם פחות ספרות, פשוט אפשר לכתוב 0 בספרות שלא מופיעות. אפשר לעשות את זה גם בשיטה העשרונית. למשל, לכתוב 032 במקום 32. ביום יום זה לא מקובל, כי ה-0 סתם נראה מיותר, אבל בעולם של מכונות חישוב, זה מאוד נוח, כי המכונות שלנו עובדות עם מספר קבוע של ספרות, אנחנו הרי לא רוצים לחבר כל פעם את החוטים מחדש. לכן, אנחנו קובעים מראש את מספר הספרות וכותבים 0 בספרות שלא צריך. אנחנו גם מקפידים שלא לחרוג ממספר הספרות שקבענו."
       },
       {
-        "image": "assets/panels/126_2.5_add-1.svg",
+        "image": "assets/panels/129_2.5_add-1.svg",
         "year": "1943",
         "read": "פעולת החשבון הכי בסיסית היא חיבור. אנחנו רוצים לבנות כרטיס שמחבר 2 מספרים. הוא יקבל 2 בסים של 16 ביטים (שמייצגים 2 מספרים) ויוציא בס של 16 ביטים (שמייצג את הסכום שלהם). אנחנו נעשה את זה בדיוק כמו שאתה עשית כשחישבת סכום של 2 מספרים בטור. השלב הבסיסי הוא לחבר 2 ספרות. שים לב שהתוצאה יכולה להיות דו ספרתית. יש לה ספרת אחדות וספרת 2. בספרת האחדות נשתמש כמו שהיא, ואת ספרת ה-2 נעביר הלאה לספרה הבאה. קוראים לספרה שמעבירים הלאה נשיאה ובאנגלית carry."
       },
       {
-        "image": "assets/panels/127_2.5_add-2.svg",
+        "image": "assets/panels/130_2.5_add-2.svg",
         "year": "1943",
         "read": "הבעיה היא שכרטיס שמחבר 2 ספרות לא מספיק לנו. כי לאחר שנחבר את ספרת האחדות, נצטרך גם להתמודד עם ה-carry הקודם. לכן אנו צריכים לבנות גם כרטיס שמחבר 3 ספרות."
       },
       {
-        "image": "assets/panels/128_2.5_add-3.svg",
+        "image": "assets/panels/131_2.5_add-3.svg",
         "year": "1943",
         "read": "אחרי שהוא יהיה מוכן יהיה אפשר לבנות כרטיס שמחבר מספרים רב ספרתיים (במקרה שלנו 16 ספרתיים בכתיבה בינרית)."
       },
       {
-        "image": "assets/panels/129_2.5_add-4.svg",
+        "image": "assets/panels/132_2.5_add-4.svg",
         "year": "1943",
         "read": "יש רק בעיה קטנה אחת: סכום של שני מספרים 16 ספרתיים הוא לעיתים 17 ספרתי. אנחנו נתעלם מהספרה המובילה, כי במחשב כל החיבורים קבועים, ואנחנו לא יכולים להרחיב אותם עד אינסוף. כל עוד כל המספרים המעורבים (כולל התוצאה) לא יעלו על 64,000, זה יהיה בסדר. אם נעבור את הגודל המותר זה יוביל לתקלה שנקראת גלישה נומרית. ננסה להימנע מזה..."
       },
       {
         "comment": "Wordless beat: von Neumann picks up the note to hand over the tasks.",
-        "image": "assets/panels/130_2.5_handover.svg",
+        "image": "assets/panels/133_2.5_handover.svg",
         "year": "1943",
         "read": ""
       },
       {
         "comment": "Von Neumann in the doorway, handing over the tasks.",
-        "image": "assets/panels/131_2.5_doorway.svg",
+        "image": "assets/panels/134_2.5_doorway.svg",
         "year": "1943",
         "read": "טוב, הנה המשימות שלך."
       },
       {
         "comment": "Von Neumann leaves the binary→decimal converter devices for checking work.",
-        "image": "assets/panels/132_2.5_converters.svg",
+        "image": "assets/panels/135_2.5_converters.svg",
         "year": "1943",
         "read": "אני משאיר לך כאן מכשירים שממירים בסים עם מספרים בינריים למספרים עשרוניים. תוכל להשתמש בהם בשביל לבדוק מה אתה עושה."
       },
       {
         "comment": "Von Neumann's farewell before leaving for Bohr (moved out of the doorway slide).",
-        "image": "assets/panels/133_2.5_farewell.svg",
+        "image": "assets/panels/136_2.5_farewell.svg",
         "year": "1943",
         "read": "אני צריך לחזור לנילס. יש לו רעיון הזוי לחלוק עם הקומוניסטים את הפרויקט שלנו. אני צריך להוריד אותו מזה, ומהר. אומנם עכשיו יש לנו אויב משותף, אבל סטלין לא הרבה פחות גרוע מהיטלר, וזה יהיה אסון לתת לו נשק כזה, גם אם זה יקדם אותנו קצת בפרויקט. מצד שני קשה לשפוט את נילס, הוא היה בדנמרק כשהנאצים נכנסו ושמע מקרוב על הזוועות של הנאצים שעליהם אנחנו שומעים מרחוק."
-      },
-      {
-        "comment": "Before leaving, von Neumann points the learner to Naomi Livesay next door (same art as the farewell).",
-        "image": "assets/panels/134_2.5_naomi-help.svg",
-        "year": "1943",
-        "read": "אם אתה מסתבך, אתה יכול לגשת לנעמי לייבסיי בחדר השכן. היא אחראית על הכשרת המחשבים שלנו (האנושיים). היא תוכל לעזור לך."
-      },
-      {
-        "image": "assets/panels/135_2.5_trust-her.svg",
-        "year": "1943",
-        "read": "אפשר לסמוך עליה. היא לא תשאל אותך מה אתה עושה כאן, ואתה אל תספר."
-      },
-      {
-        "image": "assets/panels/136_2.5_manage-alone.svg",
-        "year": "1943",
-        "read": "תנסה להסתדר בלי עזרה, שכמה שפחות אנשים יראו אותך"
       },
       {
         "comment": "The empty arithmetic worktable. Click-zones mirror panel107, plus a (not-yet-implemented) tasks-note zone. These are fallback percentages until a hotspot-carrying SVG is authored.",

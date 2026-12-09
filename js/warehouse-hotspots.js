@@ -78,7 +78,7 @@
     // The 2.5 library / binary workshop: reference links only (no worktable /
     // free-build), driven entirely by the object rects the panel SVG posts.
     if (stem === "114_2.5_library-inside-v2") return "library";
-    if (stem === "120_2.5_workshop") return "binary-workshop";
+    if (stem === "123_2.5_workshop") return "binary-workshop";
     // The 2.5 arithmetic worktable (post-handover) is the same room: it carries
     // the free-build table and the reference-link objects too, alongside its
     // tasks note.

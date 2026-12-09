@@ -24,7 +24,7 @@ const ROOMS = [
   ['102_2.4_worktable.svg', 'chapter-7', 'buses'],
   ['109_2.4_worktable-next.svg', 'chapter-7', 'buses'],
   ['114_2.5_library-inside-v2.svg', 'chapter-8', 'arithmetic'],
-  ['120_2.5_workshop.svg', 'chapter-8', 'arithmetic'],
+  ['123_2.5_workshop.svg', 'chapter-8', 'arithmetic'],
   ['137_2.5_worktable.svg', 'chapter-8', 'arithmetic'],
   ['143_2.6_alu-worktable.svg', 'chapter-9', 'alu'],
   ['156_3.2_memory-worktable.svg', 'chapter-11', 'registers'],
