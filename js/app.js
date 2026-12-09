@@ -18713,11 +18713,9 @@
       }, true);
     }
 
-    // Past the last slide of the last chapter the story stops. Say so in a plain
-    // window rather than staging it over the night desert — the player has just
-    // watched the closing slides, and another full-frame scene would read as the
-    // story going on.
-    return setState({ infoDialog: { message: CONTINUE_SOON_TEXT, plain: true } });
+    // Past the last slide of the last chapter (5.3's "קיבלת") the game is over:
+    // המשך leads back to the main menu.
+    return setState({ ...transientUiClearPatch(), ...leaveExplanationPatch(), screen: "menu" });
   }
 
   function previousPanel() {
