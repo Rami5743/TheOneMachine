@@ -211,6 +211,7 @@ three and had no zones at all.
 - **Task notes** (build-task lists): 2.2/2.3 = `state.taskDialog` (`renderNoteTaskDialog`, `currentNoteTaskDefs()`); 2.4 = `state.busesNoteList` (`renderBusesNoteList`, bus + multibit notes). Each has a "נקה התקדמות" button (`clearNoteProgress`) that wipes that note's completed tasks + first-try/hint bookkeeping (drives the re-do achievements).
 - **Card creation** (createCardUnlocked): `enterCardCreation`/`exitCardCreation`; user cards in `state.savedCards` (type `usercard-N`); download/import as JSON; "My cards" page.
 - **Warehouse hotspots** (`js/warehouse-hotspots.js`): click-zones over story panels, incl. Wikipedia reference links on non-game objects.
+- **Info links** (PANEL_OBJECTS in app-data.js — on objects and on historical figures): link priority is (1) Hebrew Wikipedia, (2) Grokipedia, (3) when neither has the subject, find other sources and offer them to me to choose from. NEVER English Wikipedia.
 
 ## Current plot state
 
