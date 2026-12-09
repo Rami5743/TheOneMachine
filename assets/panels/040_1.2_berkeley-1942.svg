@@ -44,6 +44,32 @@
      xlink:href="040_1.2_berkeley-1942.jpg" />
   <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
   <rect
+     id="hotspot-panel-object-resoluteDesk"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="resoluteDesk"
+     data-aria-label="השולחן של רוזוולט"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="13.00"
+     y="740.00"
+     width="714.00"
+     height="330.00" />
+  <rect
+     id="hotspot-panel-object-berkeley"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="berkeley"
+     data-aria-label="אוניברסיטת קליפורניה בברקלי"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="757.00"
+     y="110.00"
+     width="103.00"
+     height="577.00" />
+  <rect
      id="hotspot-panel-object-roosevelt"
      data-hotspot="action"
      data-action="panel-object"

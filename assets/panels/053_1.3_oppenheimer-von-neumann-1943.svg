@@ -5,6 +5,19 @@
   <image id="raster-base" x="0" y="0" width="1448" height="1086" preserveAspectRatio="none" href="053_1.3_oppenheimer-von-neumann-1943-reviewed.jpg" xlink:href="053_1.3_oppenheimer-von-neumann-1943-reviewed.jpg"/>
   <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
   <rect
+     id="hotspot-panel-object-ias"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="ias"
+     data-aria-label="המכון למחקר מתקדם"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="1079.00"
+     y="62.00"
+     width="245.00"
+     height="206.00" />
+  <rect
      id="hotspot-panel-object-oppenheimer"
      data-hotspot="action"
      data-action="panel-object"

@@ -44,6 +44,19 @@
      xlink:href="055_1.3_oppenheimer-von-neumann-1943-reviewed.jpg" />
   <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
   <rect
+     id="hotspot-panel-object-ias"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="ias"
+     data-aria-label="המכון למחקר מתקדם"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="1071.00"
+     y="62.00"
+     width="245.00"
+     height="206.00" />
+  <rect
      id="hotspot-panel-object-oppenheimer"
      data-hotspot="action"
      data-action="panel-object"

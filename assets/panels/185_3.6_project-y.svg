@@ -23,4 +23,18 @@
      preserveAspectRatio="none"
      href="185_3.6_project-y-reviewed.jpg"
      xlink:href="185_3.6_project-y-reviewed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-losAlamos"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="losAlamos"
+     data-aria-label="לוס אלמוס"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="470.00"
+     y="195.00"
+     width="280.00"
+     height="125.00" />
 </svg>

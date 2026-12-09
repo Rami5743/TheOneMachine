@@ -1706,6 +1706,12 @@ And ו־Not הם כרטיסים שמבצעים חישוב.`,
       label: "סרגל לוגריתמי",
       url: "https://he.wikipedia.org/wiki/סרגל_חישוב"
     },
+    // Places on story slides. Like the figures they are marked `figure`: an info
+    // zone that a plain click on the rest of the slide walks past (it advances).
+    berkeley: { label: "אוניברסיטת קליפורניה בברקלי", url: "https://he.wikipedia.org/wiki/אוניברסיטת_קליפורניה_בברקלי", figure: true },
+    ias: { label: "המכון למחקר מתקדם", url: "https://he.wikipedia.org/wiki/המכון_למחקר_מתקדם", figure: true },
+    resoluteDesk: { label: "שולחן הרזולוט", url: "https://he.wikipedia.org/wiki/שולחן_הרזולוט", figure: true },
+    losAlamos: { label: "המעבדה הלאומית לוס אלמוס", url: "https://he.wikipedia.org/wiki/המעבדה_הלאומית_לוס_אלמוס", figure: true },
     dosimeter: {
       label: "תא עיפרון",
       url: "https://grokipedia.com/page/quartz_fiber_dosimeter",

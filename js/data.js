@@ -324,43 +324,73 @@ const SCENES = {
       },
       {
         "image": "assets/panels/019_1.2_berkeley-1942.svg",
-        "read": "גלינג גלינג."
+        "read": "גלינג גלינג.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 6.2, "top": 5.5, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/020_1.2_berkeley-1942.svg",
-        "read": "מזכירה: המחלקה לפיזיקה, אוניברסיטת ברקלי."
+        "read": "מזכירה: המחלקה לפיזיקה, אוניברסיטת ברקלי.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 6.5, "top": 4.4, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/021_1.2_berkeley-1942.svg",
-        "read": "מהצד השני: שלום, מדברים מלשכת הנשיא."
+        "read": "מהצד השני: שלום, מדברים מלשכת הנשיא.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 5.1, "top": 5.9, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/022_1.2_berkeley-1942.svg",
-        "read": "מזכירה: במה אני יכולה לעזור לפרופסור ספרול?"
+        "read": "מזכירה: במה אני יכולה לעזור לפרופסור ספרול?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 6.2, "top": 5.5, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/023_1.2_berkeley-1942.svg",
-        "read": "מהצד השני: למי?"
+        "read": "מהצד השני: למי?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 6.2, "top": 5.5, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/024_1.2_berkeley-1942.svg",
-        "read": "מזכירה: לפרופסור ספרול, נשיא האוניברסיטה."
+        "read": "מזכירה: לפרופסור ספרול, נשיא האוניברסיטה.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 5.9, "top": 6.3, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/025_1.2_berkeley-1942.svg",
-        "read": "מהצד השני: מדברים מלשכת נשיא ארצות הברית."
+        "read": "מהצד השני: מדברים מלשכת נשיא ארצות הברית.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 5.7, "top": 5.5, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/026_1.2_berkeley-1942.svg",
-        "read": "מזכירה: אהה- אה – סליחה. במה אני יכולה לעזור?"
+        "read": "מזכירה: אהה- אה – סליחה. במה אני יכולה לעזור?",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 6.2, "top": 5.5, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/027_1.2_berkeley-1942.svg",
-        "read": "מהצד השני: הנשיא רוצה לדבר עם פרופסור אופנהיימר."
+        "read": "מהצד השני: הנשיא רוצה לדבר עם פרופסור אופנהיימר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 6.2, "top": 5.5, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/028_1.2_berkeley-1942.svg",
-        "read": "מזכירה: כבר."
+        "read": "מזכירה: כבר.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 5.9, "top": 5.9, "width": 24.2, "height": 64.5 }
+        ]
       },
       {
         "image": "assets/panels/029_1.2_berkeley-1942.svg",
@@ -394,21 +424,24 @@ const SCENES = {
         "image": "assets/panels/033_1.2_berkeley-1942.svg",
         "read": "אופנהיימר: הלו?",
         "hotspots": [
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 5.7, "top": 4.4, "width": 24.2, "height": 64.5 }
         ]
       },
       {
         "image": "assets/panels/034_1.2_berkeley-1942.svg",
         "read": "מהצד השני: מדברים מהבית הלבן. האם אתה יכול לדבר עם הנשיא?",
         "hotspots": [
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 5.7, "top": 4.4, "width": 24.2, "height": 64.5 }
         ]
       },
       {
         "image": "assets/panels/035_1.2_berkeley-1942.svg",
         "read": "אופנהיימר: כן.",
         "hotspots": [
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 39.6, "top": 19.4, "width": 35.4, "height": 63.9 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 5.7, "top": 4.4, "width": 24.2, "height": 64.5 }
         ]
       },
       {
@@ -416,7 +449,9 @@ const SCENES = {
         "read": "רוזוולט: שלום פרופסור אופנהיימר, מדבר הנשיא רוזוולט.",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -424,7 +459,9 @@ const SCENES = {
         "read": "אופנהיימר: כן, אדוני הנשיא.",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -432,7 +469,9 @@ const SCENES = {
         "read": "רוזוולט: המולדת צריכה שתנהל עבורה פרויקט לאומי בעל חשיבות עליונה.",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -440,7 +479,9 @@ const SCENES = {
         "read": "אופנהיימר: במה מדובר, אדוני הנשיא?",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -448,7 +489,9 @@ const SCENES = {
         "read": "רוזוולט: אני לא יכול להגיד את זה בטלפון, אתה תקבל את כל הפרטים עם שליח, אבל אתה צריך להתחייב לשמור על סודיות מוחלטת.",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -456,7 +499,9 @@ const SCENES = {
         "read": "אופנהיימר: אמ..",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -464,7 +509,9 @@ const SCENES = {
         "read": "רוזוולט: אתה תוכל כמובן לסרב, אבל לא תוכל לדבר על זה עם איש.",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -472,7 +519,9 @@ const SCENES = {
         "read": "אופנהיימר: בסדר.",
         "hotspots": [
           { "action": "panel-object", "objectId": "roosevelt", "ariaLabel": "פרנקלין דלאנו רוזוולט", "left": 2.1, "top": 11.1, "width": 35.4, "height": 56.9 },
-          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 }
+          { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 55.2, "top": 23.6, "width": 36.5, "height": 59.8 },
+          { "action": "panel-object", "objectId": "berkeley", "ariaLabel": "אוניברסיטת קליפורניה בברקלי", "left": 52.3, "top": 10.1, "width": 7.1, "height": 53.1 },
+          { "action": "panel-object", "objectId": "resoluteDesk", "ariaLabel": "השולחן של רוזוולט", "left": 0.9, "top": 68.1, "width": 49.3, "height": 30.4 }
         ]
       },
       {
@@ -550,7 +599,8 @@ const SCENES = {
         "read": "אופנהיימר: שלום ג'ון, מדבר רוברט, רוברט אופנהיימר.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -558,7 +608,8 @@ const SCENES = {
         "read": "פון נוימן: שלום רוברט, שנים שלא דיברנו. מה שלומך?",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -566,7 +617,8 @@ const SCENES = {
         "read": "אופנהיימר: יכול היה להיות יותר טוב. אני קורס בעבודה.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.0, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -574,7 +626,8 @@ const SCENES = {
         "read": "פון נוימן: על מה אתה עובד?",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -582,7 +635,8 @@ const SCENES = {
         "read": "אופנהיימר: אז זהו, על זה רציתי לדבר איתך. אני צריך את עזרתך בפרויקט לאומי בעל חשיבות עליונה. אני לא יכול להגיד לך בשלב זה במה מדובר, אבל...",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -591,7 +645,8 @@ const SCENES = {
         "read": "פון נוימן: תפסיק עם הפורמליות. אני יודע בדיוק על מה מדובר. מי אתה חושב שכנע את סילארד לדבר עם איינשטיין? אתה יודע כמה הייתי צריך לחפור לו? אתם והגישה הפציפיסטית שלכם הביאו אותנו לברוך הזה. אני שמח שסוף סוף התעשתם. בטח שאשמח לעזור. זה או אנחנו או היטלר או סטלין. אני מעדיף שזה יהיה אנחנו. זה לא ממש התחום שלי, אבל אני יכול לנסות.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -599,7 +654,8 @@ const SCENES = {
         "read": "אופנהיימר: מתי אתה יכול להגיע ללוס אלמוס, ניו-מקסיקו?",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -607,7 +663,8 @@ const SCENES = {
         "read": "פון נוימן: ניו-מקסיקו!? מכל המקומות בעולם בחרת דווקא את ניו-מקסיקו? טוב, שיהיה. לכמה זמן?",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -615,7 +672,8 @@ const SCENES = {
         "read": "אופנהיימר: עד סוף המלחמה, או עד סוף הפרויקט, המוקדם מביניהם.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -623,7 +681,8 @@ const SCENES = {
         "read": "פון נוימן: אממ... תן לי שבועיים, אני צריך לסגור את זה עם המכון. קלרה והילדה יבואו תוך חודש, אני צריך שתסדר לנו דירה.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
@@ -631,12 +690,16 @@ const SCENES = {
         "read": "אופנהיימר: מה שתגיד.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
-          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 }
+          { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
+          { "action": "panel-object", "objectId": "ias", "ariaLabel": "המכון למחקר מתקדם", "left": 74.5, "top": 5.7, "width": 16.9, "height": 19.0 }
         ]
       },
       {
         "image": "assets/panels/064_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "לאחר מספר חודשים."
+        "read": "לאחר מספר חודשים.",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "losAlamos", "ariaLabel": "לוס אלמוס", "left": 41.4, "top": 64.5, "width": 48.3, "height": 12.0 }
+        ]
       },
       {
         "image": "assets/panels/065_1.3_oppenheimer-von-neumann-1943.svg",
@@ -1114,7 +1177,10 @@ const SCENES = {
     "panels": [
       {
         "image": "assets/panels/113_2.5_library.svg",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "losAlamos", "ariaLabel": "לוס אלמוס", "left": 39.2, "top": 22.7, "width": 21.1, "height": 10.4 }
+        ]
       },
       {
         "image": "assets/panels/114_2.5_library-inside-v2.svg",
@@ -1847,7 +1913,10 @@ const SCENES = {
         "comment": "Wordless: where they were going — Project Y, Bldg. 1, behind the radiation-hazard signs.",
         "image": "assets/panels/185_3.6_project-y.svg",
         "year": "1943",
-        "read": ""
+        "read": "",
+        "hotspots": [
+          { "action": "panel-object", "objectId": "losAlamos", "ariaLabel": "לוס אלמוס", "left": 32.5, "top": 18.0, "width": 19.3, "height": 11.5 }
+        ]
       },
       {
         "comment": "Inside the hangar: room to build in, and the order of work — ports and frame first, then registers from address 0 up.",

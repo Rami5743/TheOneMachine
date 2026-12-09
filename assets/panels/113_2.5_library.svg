@@ -4,4 +4,18 @@
    xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
   <image id="raster-base" x="0" y="0" width="1448" height="1086" preserveAspectRatio="none"
      href="113_2.5_library.jpg" xlink:href="113_2.5_library.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-losAlamos"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="losAlamos"
+     data-aria-label="לוס אלמוס"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="567.00"
+     y="247.00"
+     width="306.00"
+     height="113.00" />
 </svg>
