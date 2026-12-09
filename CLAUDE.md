@@ -206,6 +206,20 @@ three and had no zones at all.
 
 ## Feature areas (where things live)
 
+- **Girl players (בת)** — `state.settings.gender === "בת"`, `isFemalePlayer()`. Every text a
+  girl sees must address her in the feminine. Three layers:
+  - **Story slides**: a slide whose bubble speaks to the player has a `_female.svg` twin
+    (same bubble, feminine text) and `femaleImage` / `femaleRead` in `data.js`. Slides where
+    characters talk to each other, or quote an instruction, stay as they are.
+  - **App texts**: `genderText(m, f)` for inline pairs; `adaptGender(text)` = the hand-made
+    `feminineTextMap()` entry, else `window.feminizeHebrew(text)` (`js/feminine-text.js`, a
+    rule-based converter: participles after את/אתה, future verbs, imperatives, set phrases).
+  - **Everything else**: `installFeminineObserver()` runs the converter over every text node
+    and `aria-label`/`title`/`placeholder` added to the page while the player is a girl.
+    `[data-gender-keep]` (and inputs, code, `<object>` SVGs) are skipped — put it on any
+    text that must stay as written, e.g. a quoted register signal.
+  A new slide that addresses the player needs its `_female.svg` twin; a new UI string is
+  usually covered by the observer, but check it as a girl.
 - **Achievements** (`ACHIEVEMENTS` in app-data.js; page = `renderAchievements`): two columns (progress/special), "X מתוך Y" counts, earned-first then greyed locked ones (in see-everything). `renderAchievementIcon(id)` returns a unique colourful trophy SVG per achievement. Most unlocks are DERIVED in `syncAchievements()` from persistent state; one-shot ones are unlocked at their event site (`unlockAchievement(id)`), which arms a "new achievement" fly-to-topbar animation. Sibling modules earn achievements via the `APP.unlockAchievement` bridge.
 - **Explanations menu** (`EXPLANATION_SECTIONS`, `EXPLANATION_ITEMS`, `renderExplanationsMenu`, `startExplanation`): sections with in-game vs enrichment columns. Items are story replays, gate solutions, a routing-info dialog, or a paged text dialog ("מילים ובתים" → `renderWordsBytesDialog`, `state.wordsBytesDialog = {page}`). `unlockExplanation(id)` + fly animation.
 - **Binary booklet** (החוברת, chapter 2.5 / `chapter-8`, scene `arithmetic`): stages `["bin2dec","dec2bin","binadd"]` (`BIN_STAGES`). `state.binBookletDone`, `binFirstTryClean`, `binMenuResolved`. `binWalkthroughFinish` handles completion; when all three are first done it calls `goToBitsRange()` (the post-booklet plot dialogue), gated by `state.bitsRangeSeen` (also fired from `openBinaryBooklet` for players who finished earlier). Dev solve: Ctrl+Shift+9.

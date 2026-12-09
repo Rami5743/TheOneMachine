@@ -862,6 +862,8 @@ const SCENES = {
       {
         "image": "assets/panels/086_2.2_simple-gates-01.svg",
         "read": "",
+        "femaleImage": "assets/panels/086_2.2_simple-gates-01_female.svg",
+        "femaleRead": "",
         "hotspots": [
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 15.0, "top": 5.5, "width": 20.0, "height": 54.2 }
         ]
@@ -876,6 +878,8 @@ const SCENES = {
       {
         "image": "assets/panels/088_2.2_simple-gates-03.svg",
         "read": "",
+        "femaleImage": "assets/panels/088_2.2_simple-gates-03_female.svg",
+        "femaleRead": "",
         "hotspots": [
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 12.5, "top": 4.1, "width": 32.3, "height": 65.3 }
         ]
@@ -883,6 +887,8 @@ const SCENES = {
       {
         "image": "assets/panels/089_2.2_simple-gates-04.svg",
         "read": "",
+        "femaleImage": "assets/panels/089_2.2_simple-gates-04_female.svg",
+        "femaleRead": "",
         "hotspots": [
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 11.5, "top": 5.5, "width": 34.4, "height": 72.3 }
         ]
