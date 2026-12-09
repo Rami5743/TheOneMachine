@@ -42,6 +42,20 @@
      preserveAspectRatio="none"
      href="072_1.3_oppenheimer-von-neumann-1943-reviewed.jpg"
      xlink:href="072_1.3_oppenheimer-von-neumann-1943-reviewed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="30.00"
+     y="45.00"
+     width="966.00"
+     height="981.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"

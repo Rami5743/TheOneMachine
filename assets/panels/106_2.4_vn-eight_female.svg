@@ -66,4 +66,18 @@
        id="bubble-text-line2"
        x="744.00000"
        y="228.80055">כדי לבחור בין 8 אפשרויות...</tspan></text>
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="205.00"
+     y="75.00"
+     width="284.00"
+     height="589.00" />
 </svg>

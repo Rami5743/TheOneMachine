@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg version="1.1" width="1448" height="1086" viewBox="0 0 1448 1086"
+   preserveAspectRatio="xMidYMid meet" id="svg1" sodipodi:docname="121_2.5_trust-her_female.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <!-- Von Neumann in the workshop, before the booklet (same art and bubble as 119_2.5_workshop-vn). -->
+  <image id="raster-base" x="0" y="0" width="1448" height="1086"
+     preserveAspectRatio="none" href="119_2.5_workshop-vn.jpg" xlink:href="119_2.5_workshop-vn.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="205.00"
+     y="75.00"
+     width="302.00"
+     height="589.00" />
+  <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
+    <path id="speech-bubble" d="M 507.71422,55 H 1218.37560 c 20.5759,0 20.5759,0 20.5759,26 V 189.10649 c 0,26 0,26 -20.5759,26 H 507.71422 c -20.5759,0 -20.5759,0 -20.5759,-26 V 181.72681 L 408.0001,175 487.13832,156.46979 V 81 c 0,-26 0,-26 20.5759,-26 z" fill="#ffffff" stroke="#000000"
+       stroke-width="4.11818" stroke-linejoin="round" stroke-linecap="round" />
+    <text xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.5000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:rtl;unicode-bidi:plaintext;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       x="865.33191" y="114.10649" id="bubble-text"><tspan sodipodi:role="line" id="bubble-text-line1" x="865.33191" y="114.10649">אפשר לסמוך עליה. היא לא תשאל אותך מה</tspan><tspan sodipodi:role="line" id="bubble-text-line2" x="865.33191" y="174.10649">את עושה כאן, ואת אל תספרי.</tspan></text>
+  </g>
+</svg>
