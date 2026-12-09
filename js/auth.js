@@ -153,7 +153,7 @@
     if (chip) return chip;
     var style = document.createElement("style");
     style.textContent =
-      ".auth-chip{position:fixed;inset-inline-start:12px;bottom:12px;z-index:2000;direction:rtl;font-family:inherit}" +
+      ".auth-chip{position:fixed;inset-inline-start:12px;bottom:12px;z-index:2000;direction:var(--dir,rtl);font-family:inherit}" +
       ".auth-chip button{display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:1px solid rgba(255,255,255,.25);" +
       "background:rgba(20,20,20,.92);color:#fff;font:inherit;font-weight:700;font-size:.85rem;padding:8px 12px;border-radius:999px;" +
       "box-shadow:0 6px 18px rgba(0,0,0,.4)}" +

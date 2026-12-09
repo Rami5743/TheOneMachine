@@ -242,7 +242,7 @@
         background: rgba(249,244,232,.98);
         color: #1e1b16;
         box-shadow: 0 12px 30px rgba(0,0,0,.35);
-        direction: rtl;
+        direction: var(--dir, rtl);
         font-size: .95rem;
         line-height: 1.35;
         text-align: center;

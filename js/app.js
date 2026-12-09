@@ -2222,7 +2222,7 @@
   function normalizedSettings(raw) {
     const s = raw && typeof raw === "object" ? raw : {};
     return {
-      language: "he",
+      language: s.language === "en" ? "en" : "he",
       gender: s.gender === "בת" ? "בת" : (s.gender === "בן" ? "בן" : ""),
       age: typeof s.age === "string" ? s.age : (Number.isInteger(s.age) ? String(s.age) : ""),
       // How the player takes the lomda: "step" (step by step) or "all" (see
@@ -2273,12 +2273,18 @@
 
   function displayPanelImage(panel) {
     const v = panelVariant(panel);
-    return v && v.image ? v.image : (panel ? panel.image : "");
+    const image = v && v.image ? v.image : (panel ? panel.image : "");
+    return window.I18N ? window.I18N.asset(image) : image;
   }
 
   function panelReadText(panel) {
     const v = panelVariant(panel);
-    return v && v.read != null ? v.read : (panel ? panel.read : "");
+    const read = v && v.read != null ? v.read : (panel ? panel.read : "");
+    if (window.I18N && window.I18N.isEn()) {
+      const en = window.I18N.read(displayPanelImage(panel));
+      return en != null ? en : window.I18N.tr(read);
+    }
+    return read;
   }
 
   // Feminine variants for player-addressed strings that live in shared data
@@ -2405,6 +2411,7 @@
   // Resolve a shared-data string to its feminine form for a girl player.
   function adaptGender(text) {
     if (!isFemalePlayer() || typeof text !== "string") return text;
+    if (window.I18N && window.I18N.isEn()) return text;
     const hit = feminineTextMap().get(text);
     if (hit) return hit;
     return typeof window.feminizeHebrew === "function" ? window.feminizeHebrew(text) : text;
@@ -2451,7 +2458,7 @@
   function installFeminineObserver() {
     if (typeof MutationObserver !== "function" || !document.body) return;
     const obs = new MutationObserver((muts) => {
-      if (!isFemalePlayer()) return;
+      if (!isFemalePlayer() || (window.I18N && window.I18N.isEn())) return;
       for (const m of muts) {
         if (m.type === "childList") m.addedNodes.forEach(feminizeTree);
         else if (m.type === "characterData") feminizeTree(m.target);
@@ -2462,7 +2469,80 @@
       }
     });
     obs.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: GENDER_ATTRS });
-    if (isFemalePlayer()) feminizeTree(document.body);
+    if (isFemalePlayer() && !(window.I18N && window.I18N.isEn())) feminizeTree(document.body);
+  }
+
+  // English (js/i18n.js): the game writes its interface in Hebrew; this observer
+  // runs I18N.tr over every text node and label that lands in the page, and swaps
+  // outside links for their English pages. data-i18n-keep opts an element out.
+  const I18N_ATTRS = ["aria-label", "title", "placeholder", "alt", "href"];
+  const I18N_SKIP_TAGS = new Set(["SCRIPT", "STYLE", "TEXTAREA", "INPUT", "OBJECT", "IFRAME", "CODE", "PRE"]);
+  function i18nFixAttr(el, a) {
+    const v = el.getAttribute && el.getAttribute(a);
+    if (!v) return;
+    if (a === "href") {
+      if (el.tagName === "A" && /^https?:/.test(v)) { const u = window.I18N.url(v); if (u !== v) el.setAttribute("href", u); }
+      return;
+    }
+    if (window.I18N.HEB.test(v)) {
+      const t = window.I18N.tr(v);
+      if (t !== v) { (el.__heAttrs || (el.__heAttrs = {}))[a] = v; el.setAttribute(a, t); }
+    }
+  }
+  // Back to Hebrew: whatever was translated in place (things outside #app, which
+  // the render does not rebuild) gets its Hebrew back.
+  function restoreTree(root) {
+    if (!root) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
+    let n = root;
+    while (n) {
+      if (n.nodeType === 3 && n.__heText != null) { n.nodeValue = n.__heText; n.__heText = null; }
+      if (n.nodeType === 1 && n.__heAttrs) { Object.entries(n.__heAttrs).forEach(([a, v]) => n.setAttribute(a, v)); n.__heAttrs = null; }
+      n = walker.nextNode();
+    }
+  }
+  function translateTree(root) {
+    if (!root || !window.I18N || !window.I18N.isEn()) return;
+    const fixText = (node) => {
+      const v = node.nodeValue;
+      if (v && window.I18N.HEB.test(v)) { const t = window.I18N.tr(v); if (t !== v) { node.__heText = v; node.nodeValue = t; } }
+    };
+    if (root.nodeType === 3) {
+      const p = root.parentElement;
+      if (p && !I18N_SKIP_TAGS.has(p.tagName) && !p.isContentEditable && !p.closest("[data-i18n-keep]")) fixText(root);
+      return;
+    }
+    if (root.nodeType !== 1 || root.closest("[data-i18n-keep]")) return;
+    if (I18N_SKIP_TAGS.has(root.tagName) && root.tagName !== "INPUT") { I18N_ATTRS.forEach((a) => i18nFixAttr(root, a)); return; }
+    I18N_ATTRS.forEach((a) => i18nFixAttr(root, a));
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        if (n.nodeType === 1) {
+          if (n.hasAttribute("data-i18n-keep")) return NodeFilter.FILTER_REJECT;
+          // An input's own placeholder/label still needs English; its text does not exist.
+          // An input's or an <object>'s own labels still need English; their text does not exist.
+          if (n.tagName === "OBJECT" || n.tagName === "IFRAME") { I18N_ATTRS.forEach((a) => i18nFixAttr(n, a)); return NodeFilter.FILTER_REJECT; }
+          if (I18N_SKIP_TAGS.has(n.tagName)) return n.tagName === "INPUT" ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+          return n.isContentEditable ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    let n;
+    while ((n = walker.nextNode())) { if (n.nodeType === 3) fixText(n); else I18N_ATTRS.forEach((a) => i18nFixAttr(n, a)); }
+  }
+  function installTranslationObserver() {
+    if (typeof MutationObserver !== "function" || !document.body || !window.I18N) return;
+    const obs = new MutationObserver((muts) => {
+      if (!window.I18N.isEn()) return;
+      for (const m of muts) {
+        if (m.type === "childList") m.addedNodes.forEach(translateTree);
+        else if (m.type === "characterData") translateTree(m.target);
+        else if (m.type === "attributes" && m.target.nodeType === 1 && !m.target.closest("[data-i18n-keep]")) i18nFixAttr(m.target, m.attributeName);
+      }
+    });
+    obs.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: I18N_ATTRS });
+    translateTree(document.body);
   }
 
   // Component & terminal structure model lives in js/component-model.js. Created
@@ -2591,6 +2671,11 @@
     if (rawSaved) (JSON.parse(rawSaved).savedCards || []).forEach(registerSavedCard);
   } catch {}
   let state = loadState();
+  // The language: the address (?lang=en) or, without one, the saved choice —
+  // js/i18n.js has already decided it; the settings follow.
+  if (window.I18N && state.settings && state.settings.language !== window.I18N.lang) {
+    state.settings = { ...state.settings, language: window.I18N.lang };
+  }
   // Seed the resume target from the loaded screen (covers states saved before
   // this field existed, and a page reload while on the workbench), so "continue"
   // returns to the workbench rather than the warehouse.
@@ -3769,8 +3854,10 @@
   function speak(text) {
     if (!state.soundOn || !("speechSynthesis" in window) || !text) return;
     stopSpeech();
-    const u = new SpeechSynthesisUtterance(narrationText(text));
-    u.lang = "he-IL";
+    const english = Boolean(window.I18N && window.I18N.isEn());
+    const said = english ? narrationText(window.I18N.tr(text)) : narrationText(text);
+    const u = new SpeechSynthesisUtterance(said);
+    u.lang = english ? "en-US" : "he-IL";
     u.rate = 0.9;
     u.pitch = 1;
     window.speechSynthesis.speak(u);
@@ -3880,7 +3967,9 @@
   }
 
   function navIcon(name) {
-    const common = `class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"`;
+    // Icons that point "forward" or "back" mirror in English (left to right).
+    const directional = ["arrow-left", "arrow-right", "skip-rtl", "play-rtl", "resume-rtl"].includes(name);
+    const common = `class="nav-icon${directional ? " is-directional" : ""}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"`;
     if (name === "arrow-left") {
       return `<svg ${common}><path d="M14.5 5.5 L8 12 L14.5 18.5" /><path d="M9 12 H20" /></svg>`;
     }
@@ -4034,6 +4123,20 @@
     return labeledButton("auth-signin", "account", "התחבר עם Google");
   }
 
+  // The language switch (bilingual-page skill): two flags, each beside its
+  // language's own name, on every screen. Each is also a plain link to that
+  // language's address.
+  const FLAG_HE = `<svg viewBox="0 0 33 24" aria-hidden="true"><rect width="33" height="24" fill="#fff"/><rect y="2.5" width="33" height="3" fill="#0038b8"/><rect y="18.5" width="33" height="3" fill="#0038b8"/><g fill="none" stroke="#0038b8" stroke-width="1.1"><path d="M16.5 7.6l3.4 5.9h-6.8z"/><path d="M16.5 16.4l-3.4-5.9h6.8z"/></g></svg>`;
+  const FLAG_US = `<svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#b22234"/><rect y="2.308" width="60" height="2.308" fill="#fff"/><rect y="6.923" width="60" height="2.308" fill="#fff"/><rect y="11.538" width="60" height="2.308" fill="#fff"/><rect y="16.154" width="60" height="2.308" fill="#fff"/><rect y="20.769" width="60" height="2.308" fill="#fff"/><rect y="25.385" width="60" height="2.308" fill="#fff"/><rect width="24" height="16.154" fill="#3c3b6e"/><g fill="#fff"><circle cx="3.43" cy="1.62" r="0.62"/><circle cx="6.86" cy="1.62" r="0.62"/><circle cx="10.29" cy="1.62" r="0.62"/><circle cx="13.71" cy="1.62" r="0.62"/><circle cx="17.14" cy="1.62" r="0.62"/><circle cx="20.57" cy="1.62" r="0.62"/><circle cx="4.0" cy="3.23" r="0.62"/><circle cx="8.0" cy="3.23" r="0.62"/><circle cx="12.0" cy="3.23" r="0.62"/><circle cx="16.0" cy="3.23" r="0.62"/><circle cx="20.0" cy="3.23" r="0.62"/><circle cx="3.43" cy="4.85" r="0.62"/><circle cx="6.86" cy="4.85" r="0.62"/><circle cx="10.29" cy="4.85" r="0.62"/><circle cx="13.71" cy="4.85" r="0.62"/><circle cx="17.14" cy="4.85" r="0.62"/><circle cx="20.57" cy="4.85" r="0.62"/><circle cx="4.0" cy="6.46" r="0.62"/><circle cx="8.0" cy="6.46" r="0.62"/><circle cx="12.0" cy="6.46" r="0.62"/><circle cx="16.0" cy="6.46" r="0.62"/><circle cx="20.0" cy="6.46" r="0.62"/><circle cx="3.43" cy="8.08" r="0.62"/><circle cx="6.86" cy="8.08" r="0.62"/><circle cx="10.29" cy="8.08" r="0.62"/><circle cx="13.71" cy="8.08" r="0.62"/><circle cx="17.14" cy="8.08" r="0.62"/><circle cx="20.57" cy="8.08" r="0.62"/><circle cx="4.0" cy="9.69" r="0.62"/><circle cx="8.0" cy="9.69" r="0.62"/><circle cx="12.0" cy="9.69" r="0.62"/><circle cx="16.0" cy="9.69" r="0.62"/><circle cx="20.0" cy="9.69" r="0.62"/><circle cx="3.43" cy="11.31" r="0.62"/><circle cx="6.86" cy="11.31" r="0.62"/><circle cx="10.29" cy="11.31" r="0.62"/><circle cx="13.71" cy="11.31" r="0.62"/><circle cx="17.14" cy="11.31" r="0.62"/><circle cx="20.57" cy="11.31" r="0.62"/><circle cx="4.0" cy="12.92" r="0.62"/><circle cx="8.0" cy="12.92" r="0.62"/><circle cx="12.0" cy="12.92" r="0.62"/><circle cx="16.0" cy="12.92" r="0.62"/><circle cx="20.0" cy="12.92" r="0.62"/><circle cx="3.43" cy="14.54" r="0.62"/><circle cx="6.86" cy="14.54" r="0.62"/><circle cx="10.29" cy="14.54" r="0.62"/><circle cx="13.71" cy="14.54" r="0.62"/><circle cx="17.14" cy="14.54" r="0.62"/><circle cx="20.57" cy="14.54" r="0.62"/></g></svg>`;
+  function langSwitch() {
+    const lang = window.I18N ? window.I18N.lang : "he";
+    return `
+      <nav class="lang-switch" aria-label="שפה · Language" data-i18n-keep>
+        <a href="?lang=he" data-set-lang="he" hreflang="he" lang="he" dir="rtl" aria-pressed="${lang === "he"}">${FLAG_HE}<span>עברית</span></a>
+        <a href="?lang=en" data-set-lang="en" hreflang="en-US" lang="en-US" dir="ltr" aria-pressed="${lang === "en"}">${FLAG_US}<span>English</span></a>
+      </nav>`;
+  }
+
   function topbar() {
     const contentScreens = ["story", "workspace", "nandBuildHelp", "notebook"];
     const showChapter = Boolean(state.started) && (Boolean(state.hintSlides) || contentScreens.includes(state.screen));
@@ -4057,6 +4160,7 @@
           ${labeledButton("about", "info", "אודות")}
           ${labeledButton("settings", "gear", "הגדרות")}
         </nav>
+        ${langSwitch()}
       </header>`;
   }
 
@@ -6287,7 +6391,8 @@
             <label class="settings-field">
               <span class="settings-label">שפה</span>
               <select class="settings-input" data-setting="language">
-                <option value="he"${settings.language === "he" ? " selected" : ""}>עברית</option>
+                <option value="he" lang="he" data-i18n-keep${settings.language === "he" ? " selected" : ""}>עברית</option>
+                <option value="en" lang="en-US" data-i18n-keep${settings.language === "en" ? " selected" : ""}>English</option>
               </select>
             </label>
             <label class="settings-field">
@@ -11283,7 +11388,7 @@
         <div class="pace-dialog-overlay info-night-overlay" role="presentation">
           <section class="image-stage image-stage-no-year info-night-stage" aria-hidden="true">
             <div class="image-frame"><div class="image-shell">
-              <object class="panel-image" data="assets/panels/112_2.4_night.svg" type="image/svg+xml" width="1448" height="1086" role="img"></object>
+              <object class="panel-image" data="${window.I18N ? window.I18N.asset("assets/panels/112_2.4_night.svg") : "assets/panels/112_2.4_night.svg"}" type="image/svg+xml" width="1448" height="1086" role="img"></object>
             </div></div>
           </section>
           <section class="pace-dialog-card info-night-card" role="dialog" aria-modal="false" aria-label="הודעה">
@@ -14818,7 +14923,8 @@
     const visit = state.livesayVisit || {};
     const step = Math.min(Math.max(Number(visit.step) || 0, 0), 2);
     // The office slide has a girl version ("הי, את הבחורה של פרופסור פון-נוימן").
-    const image = step === 2 && isFemalePlayer() ? "assets/hints/livesay/office_female.svg" : LIVESAY_SLIDES[step];
+    const rawImage = step === 2 && isFemalePlayer() ? "assets/hints/livesay/office_female.svg" : LIVESAY_SLIDES[step];
+    const image = window.I18N ? window.I18N.asset(rawImage) : rawImage;
     const ask = step === 0 ? `
         <div class="dialog-overlay story-prompt-overlay" role="presentation">
           <section class="dialog-card dialog-card-small story-prompt-card" role="dialog" aria-modal="false" aria-label="${esc(LIVESAY_ASK_TEXT)}">
@@ -14889,7 +14995,7 @@
     if (!slides.length) return;
     preloadHintSlides(slides);
     const index = Math.min(Math.max(Number(state.hintSlides.index) || 0, 0), slides.length - 1);
-    const imageSrc = `${slides[index]}?r=${state.replayNonce}`;
+    const imageSrc = `${window.I18N ? window.I18N.asset(slides[index]) : slides[index]}?r=${state.replayNonce}`;
     const inlineChapterHint = postTasksXorHintSlidesActive();
 
     app.innerHTML = `
@@ -18674,6 +18780,12 @@
   }
 
   function render() {
+    // The settings menu changed the language: switch before anything is drawn.
+    if (window.I18N && state.settings && state.settings.language && state.settings.language !== window.I18N.lang) {
+      window.I18N.set(state.settings.language);
+      // Whatever this render does not rebuild (the sign-in chip, dialogs outside #app).
+      setTimeout(() => (window.I18N.isEn() ? translateTree(document.body) : restoreTree(document.body)), 0);
+    }
     // A full render rebuilds the board from scratch, so last tick's per-component
     // markup no longer describes what is on screen.
     clockComponentHtml = null;
@@ -26515,7 +26627,7 @@
   // browser tab, without handing the opened page a reference back to us.
   function openExternalUrl(url) {
     if (!url) return;
-    window.open(url, "_blank", "noopener,noreferrer");
+    window.open(window.I18N ? window.I18N.url(url) : url, "_blank", "noopener,noreferrer");
   }
 
   // A converter that is wired to nothing loses its fixed width, so it is free to
@@ -28220,6 +28332,28 @@
   // under it, Escape (or a number these bits cannot hold) drops it.
   // Livesay's visit lies over the workbench: its keys are its own (the board
   // underneath must not hear them). Captured first, before every other handler.
+  // English reads left to right: → is "next" and ← is "back", the mirror of the
+  // Hebrew keys every handler below is written for. Swap the two before they see
+  // them — except in typing fields and in the notebook's grid of cells, where the
+  // arrows move spatially.
+  window.addEventListener("keydown", (event) => {
+    if (!(window.I18N && window.I18N.isEn()) || event.__i18nSwapped) return;
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    const t = event.target;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    const nb = state.notebook;
+    if (nb && nb.active && nb.dialog !== "walkthrough") return;
+    event.stopImmediatePropagation();
+    event.preventDefault();
+    const key = event.key === "ArrowLeft" ? "ArrowRight" : "ArrowLeft";
+    const swapped = new KeyboardEvent("keydown", {
+      key, code: key, bubbles: true, cancelable: true,
+      shiftKey: event.shiftKey, ctrlKey: event.ctrlKey, altKey: event.altKey, metaKey: event.metaKey, repeat: event.repeat
+    });
+    swapped.__i18nSwapped = true;
+    (t && t.dispatchEvent ? t : document).dispatchEvent(swapped);
+  }, true);
+
   document.addEventListener("keydown", (event) => {
     if (!state.gameEndDialog || state.screen !== "menu") return;
     if (event.key === "Escape" || event.key === "Enter") {
@@ -28942,6 +29076,14 @@
   let pendingConverterDigit = null;
 
   document.addEventListener("click", (event) => {
+    // A language flag: switch in place (the address is rewritten, nothing reloads).
+    const flag = event.target.closest && event.target.closest("[data-set-lang]");
+    if (flag && event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      const language = flag.getAttribute("data-set-lang");
+      if (state.settings.language !== language) setState({ settings: { ...state.settings, language } });
+      return;
+    }
     if (suppressNextClick) {
       suppressNextClick = false;
       event.preventDefault();
@@ -30539,6 +30681,7 @@
   });
 
   installFeminineObserver();
+  installTranslationObserver();
   render();
   loadMuxSolutionLayouts();
   loadSvgPinDefinitions().then((changed) => {

@@ -144,8 +144,8 @@ button { font: inherit; }
   border-radius: 16px;
   background: #141414;
   color: var(--text);
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
 }
 
 .my-cards-card h1 {
@@ -290,8 +290,8 @@ button { font: inherit; }
   border-radius: 16px;
   background: #141414;
   color: var(--text);
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
 }
 
 /* The explanations menu, laid out as a borderless table: a topic label per
@@ -336,8 +336,8 @@ button { font: inherit; }
   gap: clamp(22px, 4.2vh, 48px) clamp(18px, 3vw, 42px);
   align-items: start;
   justify-content: center;
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
 }
 .expl-col-head {
   font-weight: 800;
@@ -367,7 +367,7 @@ button { font: inherit; }
 .expl-gate-btn { padding: 0.3em 0.9em; min-width: 0; }
 
 /* The routing card (Mux/DMux) requirements dialog: description + truth table. */
-.expl-routing-card { max-width: min(94vw, 620px); max-height: 90vh; overflow-y: auto; text-align: right; direction: rtl; }
+.expl-routing-card { max-width: min(94vw, 620px); max-height: 90vh; overflow-y: auto; text-align: var(--start-side, right); direction: var(--dir, rtl); }
 .expl-routing-title { margin: 0 0 0.4rem; font-size: clamp(1.3rem, 3vw, 1.9rem); }
 .expl-routing-desc { margin: 0 0 1rem; line-height: 1.55; }
 .expl-truth-table {
@@ -403,8 +403,8 @@ button { font: inherit; }
   grid-template-columns: 1fr 1fr;
   gap: clamp(16px, 3vw, 44px);
   width: 100%;
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
   align-items: start;
 }
 .achv-column { display: flex; flex-direction: column; gap: 10px; }
@@ -458,8 +458,8 @@ button { font: inherit; }
   /* Keep the teaser on a single line so it stays in the thin strip above the
      panel's speech bubble instead of growing down over it. */
   white-space: nowrap;
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
   background: rgba(28, 8, 6, 0.82);
   color: #ff6a5a;
   border: 1px solid rgba(255, 106, 90, 0.7);
@@ -499,8 +499,8 @@ button { font: inherit; }
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
   line-height: 1.6;
   padding-left: 0.3rem;
 }
@@ -645,8 +645,8 @@ button { font: inherit; }
   border-radius: 16px;
   background: #141414;
   color: var(--text);
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
 }
 
 .settings-card h1 {
@@ -680,7 +680,7 @@ button { font: inherit; }
   background: #1e1e1e;
   border: 1px solid var(--line);
   border-radius: 10px;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .settings-input:focus {
@@ -719,8 +719,8 @@ button { font: inherit; }
   border-radius: 16px;
   background: #161616;
   color: var(--text);
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
 }
 
@@ -771,7 +771,7 @@ button { font: inherit; }
   background: rgba(249, 244, 232, 0.98);
   color: #1e1b16;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-  direction: rtl;
+  direction: var(--dir, rtl);
   font-size: 0.95rem;
   line-height: 1.35;
   text-align: center;
@@ -812,7 +812,7 @@ button { font: inherit; }
   margin: 0;
   font-size: 0.88rem;
   line-height: 1.4;
-  text-align: right;
+  text-align: var(--start-side, right);
 }
 
 .panel-object-popover .panel-object-take {
@@ -1154,7 +1154,7 @@ button { font: inherit; }
   align-content: start;
   width: 100%;
   min-height: 100%;
-  direction: rtl;
+  direction: var(--dir, rtl);
   background-color: #fdfaf0;
   background-image:
     linear-gradient(to right, rgba(90, 130, 170, 0.3) 1px, transparent 1px),
@@ -1292,7 +1292,7 @@ button { font: inherit; }
   border-radius: 10px;
   background: #fbf6e6;
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
-  direction: rtl;
+  direction: var(--dir, rtl);
   overflow: hidden;
 }
 
@@ -1631,7 +1631,7 @@ button { font: inherit; }
      every overlay), so a tall card's buttons never end up underneath it. */
   padding-bottom: max(clamp(14px, 3vw, 36px), 60px);
   background: rgba(0,0,0,0.62);
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .dialog-card {
@@ -1752,7 +1752,7 @@ button { font: inherit; }
 .workspace-toolbox {
   min-height: 0;
   padding: 8px;
-  direction: rtl;
+  direction: var(--dir, rtl);
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -1898,8 +1898,8 @@ button { font: inherit; }
   background: #f7f7f2;
   color: #111;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
   cursor: pointer;
 }
 
@@ -1955,7 +1955,7 @@ button { font: inherit; }
   border-radius: 10px;
   padding: 6px 16px;
   min-width: 200px;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .card-creation-io {
@@ -1967,7 +1967,7 @@ button { font: inherit; }
   justify-items: center;
   gap: 4px;
   color: var(--text);
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .card-creation-io-left { left: 44px; }
@@ -2002,7 +2002,7 @@ button { font: inherit; }
   background: #f7f7f2;
   color: #111;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
-  direction: rtl;
+  direction: var(--dir, rtl);
   text-align: center;
 }
 
@@ -2134,7 +2134,7 @@ button { font: inherit; }
   display: grid;
   grid-template-rows: minmax(0, 1fr);
   padding: 10px;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .workspace-board {
@@ -2207,8 +2207,8 @@ g.component-ffCard.ff-materialize .ff-card {
   background: #f7f7f2;
   color: #111;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
 }
 .clocked-intro-bubble p {
   margin: 0;
@@ -2391,7 +2391,7 @@ g.component-ffCard.ff-materialize .ff-card {
   background: rgba(24, 19, 12, 0.92);
   color: #f2e8d4;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-  direction: rtl;
+  direction: var(--dir, rtl);
   /* Draggable from anywhere on it that is not its text or its button, so it takes
      pointer events across its body (it used to be click-through, grabbable only
      by the grip). Drag it aside to reach the board beneath. */
@@ -2556,7 +2556,7 @@ g.component-ffCard.ff-materialize .ff-card {
   border-radius: 10px;
   padding: 5px 8px;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .splitter-count-box label {
@@ -2658,7 +2658,7 @@ g.component-ffCard.ff-materialize .ff-card {
   font-size: 16px;
   font-weight: 700;
   font-family: Arial, sans-serif;
-  direction: rtl;
+  direction: var(--dir, rtl);
   unicode-bidi: plaintext;
 }
 
@@ -2827,7 +2827,7 @@ g.component-ffCard.ff-materialize .ff-card {
   padding: clamp(10px, 2vw, 22px);
   background: transparent;
   pointer-events: auto;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .workspace-accident-card {
@@ -2918,7 +2918,7 @@ g.component-ffCard.ff-materialize .ff-card {
   background: var(--panel);
   color: var(--text);
   box-shadow: 0 16px 46px rgba(0,0,0,0.55);
-  direction: rtl;
+  direction: var(--dir, rtl);
   text-align: center;
 }
 
@@ -2987,7 +2987,7 @@ g.component-ffCard.ff-materialize .ff-card {
   background: #141414;
   color: var(--text);
   text-align: center;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .nand-build-help-card p {
@@ -3016,7 +3016,7 @@ g.component-ffCard.ff-materialize .ff-card {
   padding: clamp(12px, 3vw, 30px) clamp(14px, 3vw, 36px) clamp(46px, 10vh, 120px);
   background: transparent;
   pointer-events: auto;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .workspace-understood-card {
@@ -3055,7 +3055,7 @@ g.component-ffCard.ff-materialize .ff-card {
   inset: 0;
   z-index: 18;
   pointer-events: none;
-  direction: rtl;
+  direction: var(--dir, rtl);
   overflow: visible;
 }
 
@@ -3080,8 +3080,8 @@ g.component-ffCard.ff-materialize .ff-card {
   font-weight: 700;
   cursor: pointer;
   pointer-events: auto;
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
 }
 .subtraction-demo-teaser span { unicode-bidi: plaintext; }
 .subtraction-demo-teaser:hover,
@@ -3106,15 +3106,15 @@ g.component-ffCard.ff-materialize .ff-card {
   background: #f7f7f2;
   color: #111;
   box-shadow: 0 12px 30px rgba(0,0,0,0.4);
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
   pointer-events: auto;
   cursor: grab;
   animation: subtraction-demo-pop 0.32s ease-out both;
 }
 .subtraction-demo-speech:active { cursor: grabbing; }
 /* Roughly double the reading size of the narration text (bubble grows with it). */
-.subtraction-demo-speech p { margin: 0; font-size: 2rem; line-height: 1.4; direction: rtl; unicode-bidi: plaintext; }
+.subtraction-demo-speech p { margin: 0; font-size: 2rem; line-height: 1.4; direction: var(--dir, rtl); unicode-bidi: plaintext; }
 /* Little drag grip in the (LTR-left) corner of the bubble. */
 .subtraction-demo-grip {
   position: absolute;
@@ -3190,7 +3190,7 @@ g.component-ffCard.ff-materialize .ff-card {
   background: #f7f7f2;
   color: #111;
   box-shadow: 0 10px 24px rgba(0,0,0,0.32);
-  text-align: right;
+  text-align: var(--start-side, right);
   pointer-events: auto;
   touch-action: pan-y;
 }
@@ -3250,7 +3250,7 @@ g.component-ffCard.ff-materialize .ff-card {
 .nand-truth-table table {
   width: 100%;
   border-collapse: collapse;
-  direction: rtl;
+  direction: var(--dir, rtl);
   text-align: center;
   font-size: clamp(0.95rem, 1.5vw, 1.12rem);
 }
@@ -3313,7 +3313,7 @@ g.component-ffCard.ff-materialize .ff-card {
   place-items: center;
   padding: clamp(14px, 3vw, 36px);
   background: transparent;
-  direction: rtl;
+  direction: var(--dir, rtl);
   pointer-events: auto;
 }
 
@@ -3356,7 +3356,7 @@ g.component-ffCard.ff-materialize .ff-card {
   place-items: center;
   padding: clamp(14px, 3vw, 36px);
   background: transparent;
-  direction: rtl;
+  direction: var(--dir, rtl);
   pointer-events: auto;
 }
 
@@ -3743,7 +3743,7 @@ g.component-ffCard.ff-materialize .ff-card {
   color: #1e1b16;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
   z-index: 8;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .workspace-task-hint p {
@@ -4291,7 +4291,7 @@ g.component-ffCard.ff-materialize .ff-card {
   padding: clamp(14px, 3vw, 36px);
   background: transparent;
   pointer-events: auto;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .hint-card {
@@ -4382,7 +4382,7 @@ g.component-ffCard.ff-materialize .ff-card {
   padding: clamp(10px, 1.8vw, 22px);
   background: transparent;
   pointer-events: none;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .solution-card {
@@ -4397,7 +4397,7 @@ g.component-ffCard.ff-materialize .ff-card {
   background: rgba(20, 20, 20, 0.94);
   color: var(--text);
   box-shadow: 0 18px 55px rgba(0,0,0,0.65);
-  text-align: right;
+  text-align: var(--start-side, right);
   pointer-events: auto;
 }
 
@@ -4479,7 +4479,7 @@ g.component-ffCard.ff-materialize .ff-card {
   padding: 0;
   background: transparent;
   pointer-events: none;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .workspace-board .solution-card {
@@ -4538,7 +4538,7 @@ g.component-ffCard.ff-materialize .ff-card {
   padding: clamp(14px, 3vw, 36px);
   background: rgba(0,0,0,0.5);
   pointer-events: auto;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .bit-card {
@@ -4553,7 +4553,7 @@ g.component-ffCard.ff-materialize .ff-card {
   background: rgba(20, 20, 20, 0.96);
   color: var(--text);
   box-shadow: 0 18px 55px rgba(0,0,0,0.65);
-  text-align: right;
+  text-align: var(--start-side, right);
   cursor: grab;
 }
 
@@ -4635,7 +4635,7 @@ g.component-ffCard.ff-materialize .ff-card {
   display: flex;
   flex-direction: column;
   gap: 14px;
-  text-align: right;
+  text-align: var(--start-side, right);
 }
 
 .component-monologue-body p {
@@ -4727,7 +4727,7 @@ g.component-ffCard.ff-materialize .ff-card {
   padding: clamp(12px, 2.5vw, 32px);
   background: rgba(0,0,0,0.64);
   pointer-events: auto;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .hint-slides-card {
@@ -4794,7 +4794,7 @@ g.component-ffCard.ff-materialize .ff-card {
   background: rgba(20, 20, 20, 0.9);
   color: var(--text);
   box-shadow: 0 10px 26px rgba(0,0,0,0.45);
-  direction: rtl;
+  direction: var(--dir, rtl);
   z-index: 3;
 }
 
@@ -4905,7 +4905,7 @@ g.component-ffCard.ff-materialize .ff-card {
   color: #1e1b16;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
   z-index: 8;
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .xor-hint-truth-table.workspace-task-hint .workspace-task-hint-table {
@@ -5212,8 +5212,8 @@ object.panel-image.is-pending {
   gap: clamp(6px, 1.6vh, 16px);
   padding: clamp(14px, 3.2vh, 36px) clamp(20px, 3.4vw, 46px);
   box-sizing: border-box;
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
 }
 /* The task choices read as bold handwriting on the page, not buttons — no box,
    just clickable text. */
@@ -5242,7 +5242,7 @@ object.panel-image.is-pending {
 }
 
 .bin-prompt {
-  direction: rtl;
+  direction: var(--dir, rtl);
   text-align: center;
   color: #f4ead2;
   font-size: clamp(1rem, 2.4vw, 1.35rem);
@@ -5273,7 +5273,7 @@ object.panel-image.is-pending {
 
 /* The solution walkthrough's step caption, shown under the grid. */
 .bin-solution-caption {
-  direction: rtl;
+  direction: var(--dir, rtl);
   background: #fbf5e2;
   border: 1px solid #cbb888;
   border-radius: 8px;
@@ -5304,7 +5304,7 @@ object.panel-image.is-pending {
 .bin-chain strong { color: #b3560b; }
 
 .bin-walkthrough {
-  direction: rtl;
+  direction: var(--dir, rtl);
   max-height: 46vh;
   overflow-y: auto;
   line-height: 1.5;
@@ -5326,7 +5326,7 @@ object.panel-image.is-pending {
 }
 
 .notebook-dialog {
-  direction: rtl;
+  direction: var(--dir, rtl);
   max-width: 460px;
   width: min(92vw, 460px);
   background: #fbf5e2;
@@ -5371,7 +5371,7 @@ object.panel-image.is-pending {
   background: var(--panel);
   color: var(--text);
   box-shadow: 0 18px 55px rgba(0, 0, 0, 0.6);
-  direction: rtl;
+  direction: var(--dir, rtl);
   overflow: hidden;
 }
 
@@ -5448,7 +5448,7 @@ object.panel-image.is-pending {
 .rankings-table {
   width: 100%;
   border-collapse: collapse;
-  direction: rtl;
+  direction: var(--dir, rtl);
   font-size: 0.98rem;
 }
 .rankings-table th,
@@ -5728,7 +5728,7 @@ object.panel-image.is-pending {
   border-radius: 14px;
   background: #fbf6e6;
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
-  direction: rtl;
+  direction: var(--dir, rtl);
   color: #241d12;
   font-size: 0.97rem;
   line-height: 1.5;
@@ -5797,7 +5797,7 @@ object.panel-image.is-pending {
   max-width: min(30rem, 34vw);
   white-space: normal;
   align-items: flex-start;
-  text-align: right;
+  text-align: var(--start-side, right);
   z-index: 8;
 }
 
@@ -6064,7 +6064,7 @@ body.prog-marking .prog-label-input {
   border-radius: 8px;
   background: #fbf6e6;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .prog-context-option {
@@ -6078,7 +6078,7 @@ body.prog-marking .prog-label-input {
   font-size: 0.98rem;
   font-weight: 700;
   color: #241d12;
-  text-align: right;
+  text-align: var(--start-side, right);
 }
 
 .prog-context-option:hover:not(:disabled) { background: #efe4c8; }
@@ -6240,7 +6240,7 @@ body.prog-marking .prog-label-input {
      everything on it is drawn the way it is drawn there. */
   background: #735c3b;
   box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
-  direction: rtl;
+  direction: var(--dir, rtl);
 }
 
 .prog-test-stage {
@@ -6386,7 +6386,7 @@ body.prog-marking .prog-label-input {
   color: #241d12;
   font: inherit;
   font-size: 1.05rem;
-  text-align: right;
+  text-align: var(--start-side, right);
 }
 
 .prog-save-note {
@@ -6416,7 +6416,7 @@ body.prog-marking .prog-label-input {
 .prog-load-name {
   flex: 1;
   justify-content: flex-start;
-  text-align: right;
+  text-align: var(--start-side, right);
 }
 
 /* The hint that offers the helper task answers with buttons rather than words. */
@@ -6626,8 +6626,8 @@ body.prog-marking .prog-label-input {
   color: #000;
   font-size: 1.1rem;
   line-height: 1.4;
-  direction: rtl;
-  text-align: right;
+  direction: var(--dir, rtl);
+  text-align: var(--start-side, right);
   box-shadow: 0 6px 18px rgba(0,0,0,0.45);
 }
 .livesay-bubble::before {
@@ -6680,3 +6680,32 @@ body.prog-marking .prog-label-input {
   gap: 14px;
 }
 .game-end-body a { color: #8cc8ff; }
+
+/* ---- Language switch (bilingual-page skill) ------------------------------- */
+[translate="no"] { unicode-bidi: isolate; }
+.lang-switch { display: flex; gap: 6px; flex: none; }
+.lang-switch a {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding-block: 3px; padding-inline: 4px 9px;
+  border: 1px solid var(--line, #d9d6cd); border-radius: 7px;
+  color: inherit; text-decoration: none; font-size: 0.85rem; line-height: 1.4;
+  opacity: 0.55; transition: opacity .15s ease, border-color .15s ease;
+}
+.lang-switch a:hover { opacity: 0.85; }
+.lang-switch a:focus-visible { outline: 2px solid var(--accent, #333); outline-offset: 2px; }
+html[lang="he"] .lang-switch [data-set-lang="he"],
+html[lang|="en"] .lang-switch [data-set-lang="en"] { opacity: 1; border-color: var(--accent, #333); }
+.lang-switch svg { width: 24px; height: 17px; display: block; flex: none; border-radius: 2px; }
+
+/* Direction of the page's language: the Hebrew layout used "rtl" and "right"
+   literally; they follow the language now (html dir is set by js/i18n.js). */
+html[dir="rtl"] { --dir: rtl; --start-side: right; --end-side: left; }
+html[dir="ltr"] { --dir: ltr; --start-side: left; --end-side: right; }
+/* English labels are longer: keep the top bar on one row. */
+html[lang|="en"] .top-buttons { flex-wrap: nowrap; gap: 4px; }
+html[lang|="en"] .top-buttons .labeled-btn { padding-inline: 7px; font-size: 0.8rem; white-space: nowrap; }
+html[dir="ltr"] .nav-icon.is-directional { transform: scaleX(-1); }
+/* In the top bar the two flags stand one above the other, so the bar keeps one row. */
+.topbar .lang-switch { flex-direction: column; gap: 2px; }
+.topbar .lang-switch a { padding-block: 0; padding-inline: 3px 6px; font-size: 0.68rem; line-height: 1.25; gap: 4px; }
+.topbar .lang-switch svg { width: 17px; height: 12px; }

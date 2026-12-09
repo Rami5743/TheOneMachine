@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- What each of A, D and PC is for. -->
+<svg
+   version="1.1"
+   width="1448"
+   height="1086"
+   viewBox="0 0 1448 1086"
+   preserveAspectRatio="xMidYMid meet"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1"
+     inkscape:cx="798.5"
+     inkscape:cy="287.5"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="text-bubble-layer" />
+  <image
+     id="raster-base"
+     x="0"
+     y="0"
+     width="1448"
+     height="1086"
+     preserveAspectRatio="none"
+     href="190_4.1_memory-works.jpg"
+     xlink:href="190_4.1_memory-works.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="398.00"
+     y="60.00"
+     width="332.00"
+     height="739.00" />
+  <g
+     id="text-bubble-layer"
+     inkscape:groupmode="layer"
+     inkscape:label="Text bubble">
+    <path
+       id="speech-bubble"
+       d="M 739.51169,36 H 1404.48831 C 1417.49611,36 1424,43.33333 1424,58 V 587 C 1424,601.66667 1417.49610,609 1404.48831,609 H 739.51169 C 726.50389,609 720,601.66667 720,587 V 314.25090 L 600,374 L 720,280.25090 V 58 C 720,43.33333 726.50389,36 739.51169,36 Z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-width="3.44993"
+       stroke-linejoin="round"
+       stroke-linecap="round" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       x="1394"
+       y="78"
+       id="bubble-text"><tspan x="1072.6" y="148.4" sodipodi:role="line">Each processor register has a fairly set role:</tspan><tspan x="1072.6" y="198.9" sodipodi:role="line">• register A holds a data-memory address to</tspan><tspan x="1072.6" y="249.4" sodipodi:role="line">write to and read from. We'll also use it for</tspan><tspan x="1072.6" y="299.9" sodipodi:role="line">other things • register D holds data the</tspan><tspan x="1072.6" y="350.4" sodipodi:role="line">processor works on directly • the PC register</tspan><tspan x="1072.6" y="400.9" sodipodi:role="line">(Program Counter) holds the</tspan><tspan x="1072.6" y="451.4" sodipodi:role="line">program-memory address of the instruction</tspan><tspan x="1072.6" y="501.9" sodipodi:role="line">to execute</tspan></text>
+  </g>
+</svg>
