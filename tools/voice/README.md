@@ -47,7 +47,16 @@ digits are spelled out in Hebrew; no hyphen after a prefix letter (the voice pau
 ## Stress and intonation: put it in the text
 
 Where a word must be stressed or a sentence must rise, the fix is punctuation in the BUBBLE
-(and so in the narration, which is the bubble): "עכשיו?!" / "Now?!" on slide 007, not SSML.
+(and so in the narration, which is the bubble): "עכשיו?!" / "Now?!" on slide 007.
+
+The HD voices are NOT deterministic: the same request gives a different reading each time, and
+inside a long line a "?!" may rise or fall at random. What works:
+- `synth_segments.py`: a `|` in a job's body splits the line into pieces, each its own request,
+  joined by silence (`|450` = 450 ms). A word that must stand out gets its own piece; a phrase
+  that must start fresh ("יהיה אפשר לדבר על זה" on 007) starts a piece.
+- several takes of a short piece, and `pitch_check.py` to keep the one whose last word really
+  rises. A chosen take is copied into the cache under its piece's request, so the line rebuilds
+  from it. On 007, "עכשיו?!" alone rose by 60–95% in most takes; inside the line it often fell.
 
 ## Making the files
 
