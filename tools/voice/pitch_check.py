@@ -1,5 +1,5 @@
 """Pitch of the last word of a recording (after the last pause): its start, end and rise.
-Used to pick, among several takes of an HD voice, the one where a "?!" really rises.
+Used to pick, among several takes of an HD voice, the one where a question really rises.
     python3 pitch_check.py take1.wav take2.wav ..."""
 import numpy as np, wave, sys
 def load(p):
