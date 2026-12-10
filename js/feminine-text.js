@@ -192,7 +192,7 @@
     return out.replace(/[^.;:!?\n]+/g, (clause) => hasAt.test(clause) ? clause.replace(joined, (a, p1, w) => p1 + "ו" + PART[w]) : clause);
   }
 
-  const quick = new RegExp(B + "(?:אתה|שים לב|" + futAlt + "|" + IMP.map((i) => esc(i[0])).join("|") + "|מוכן|ברוך הבא|הבחור)" + E);
+  const quick = new RegExp(B + "(?:אתה|שים לב|" + futAlt + "|" + IMP.map((i) => esc(i[0])).join("|") + "|מוכן|ברוך הבא|הבחור)" + E + "|" + PHRASES.map((ph) => esc(ph[0])).join("|"));
   const cache = new Map();
 
   function feminizeHebrew(text) {
