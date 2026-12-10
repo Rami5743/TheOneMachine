@@ -68,13 +68,13 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssccccss" transform="translate(399.0,160.6) scale(1.104) translate(-399.0,-160.6)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="ssssssccccss" transform="translate(399.0,160.6) scale(1.139) translate(-399.0,-160.6)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:27.5px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="782.00000"
      y="86.00000"
      id="bubble-text"
-      transform="translate(399.0,160.6) scale(1.104) translate(-399.0,-160.6)"><tspan x="782" y="94.1" sodipodi:role="line">The way to do it is to connect outputs back to</tspan><tspan x="782" y="136.1" sodipodi:role="line">inputs, so that a kind of loop is formed. Note, the</tspan><tspan x="782" y="178.2" sodipodi:role="line">NANDs in the various components don't react</tspan><tspan x="782" y="220.3" sodipodi:role="line">immediately. If you change the input, it takes a</tspan><tspan x="782" y="262.3" sodipodi:role="line">little while until the output changes accordingly.</tspan></text>
+      transform="translate(399.0,160.6) scale(1.139) translate(-399.0,-160.6)"><tspan x="782" y="96.5" sodipodi:role="line">The way to do it is to connect outputs back to</tspan><tspan x="782" y="137.3" sodipodi:role="line">inputs, so that a kind of loop is formed. Note, the</tspan><tspan x="782" y="178.1" sodipodi:role="line">NANDs in the various components don't react</tspan><tspan x="782" y="218.9" sodipodi:role="line">immediately. If you change the input, it takes a</tspan><tspan x="782" y="259.7" sodipodi:role="line">little while until the output changes accordingly.</tspan></text>
   </g>
 </svg>

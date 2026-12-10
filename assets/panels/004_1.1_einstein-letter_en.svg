@@ -82,13 +82,13 @@
        stroke-width="4.8"
        stroke-linejoin="miter"
        stroke-linecap="butt"
-       stroke-miterlimit="10" />
+       stroke-miterlimit="10" transform="translate(208,0) scale(1.05,1) translate(-208,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
      style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:27.4px;line-height:1.2200;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="205.00000"
      y="113.67402"
      id="bubble-text"
-     ><tspan x="209" y="122.6" sodipodi:role="line">Do you</tspan><tspan x="208" y="156.1" sodipodi:role="line">remember telling me</tspan><tspan x="208" y="189.6" sodipodi:role="line">not to write, not to talk,</tspan><tspan x="206" y="223.1" sodipodi:role="line">and not even to think</tspan><tspan x="208" y="256.5" sodipodi:role="line">about that matter?</tspan></text>
+     ><tspan x="209" y="122.6" sodipodi:role="line">Do you remember</tspan><tspan x="208" y="156.1" sodipodi:role="line">telling me not to write,</tspan><tspan x="208" y="189.6" sodipodi:role="line">not to talk, and not</tspan><tspan x="206" y="223.1" sodipodi:role="line">even to think about</tspan><tspan x="208" y="256.5" sodipodi:role="line">that matter?</tspan></text>
   </g>
 </svg>

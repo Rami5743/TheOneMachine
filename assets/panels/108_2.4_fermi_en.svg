@@ -64,12 +64,12 @@
      stroke-width="4.1"
      stroke-linejoin="round"
      stroke-linecap="round"
-     sodipodi:nodetypes="ssssssscccss" />
+     sodipodi:nodetypes="ssssssscccss" transform="translate(422.8,0) scale(1.05,1) translate(-422.8,0)" vector-effect="non-scaling-stroke"/>
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.4px;line-height:1.3500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.5px;line-height:1.3500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="774.00000"
      y="166.72777"
      id="bubble-text"
-     ><tspan x="774" y="170.8" sodipodi:role="line">Here are your tasks. I need to</tspan><tspan x="774" y="218.6" sodipodi:role="line">meet Enrico Fermi; he just got</tspan><tspan x="774" y="266.4" sodipodi:role="line">here from Chicago. Now they need</tspan><tspan x="774" y="314.2" sodipodi:role="line">to copy the reactor he built there</tspan><tspan x="774" y="362" sodipodi:role="line">over here, and on a bigger scale.</tspan></text>
+     ><tspan x="790" y="168" sodipodi:role="line">Here are your tasks. I need to</tspan><tspan x="791" y="217.2" sodipodi:role="line">meet Enrico Fermi; he just got</tspan><tspan x="791" y="266.5" sodipodi:role="line">here from Chicago. Now they need</tspan><tspan x="791" y="315.8" sodipodi:role="line">to copy the reactor he built there</tspan><tspan x="791" y="365.1" sodipodi:role="line">over here, and on a bigger scale.</tspan></text>
 </svg>

@@ -68,13 +68,13 @@
        stroke-width="3.18452"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" transform="translate(450.1,173.9) scale(1.21) translate(-450.1,-173.9)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="ssssssscccss" transform="translate(450.1,173.9) scale(1.248) translate(-450.1,-173.9)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.4px;line-height:1.6500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:29.5px;line-height:1.6500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="796.00000"
      y="131.72777"
      id="bubble-text"
-      transform="translate(450.1,173.9) scale(1.21) translate(-450.1,-173.9)"><tspan x="800" y="127" sodipodi:role="line">Here's some equipment</tspan><tspan x="800" y="177.2" sodipodi:role="line">that will help you with that</tspan></text>
+      transform="translate(450.1,173.9) scale(1.248) translate(-450.1,-173.9)"><tspan x="800" y="127.7" sodipodi:role="line">Here's some equipment</tspan><tspan x="800" y="176.4" sodipodi:role="line">that will help you with that</tspan></text>
   </g>
 </svg>

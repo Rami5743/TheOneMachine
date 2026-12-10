@@ -69,13 +69,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaacaacccaaaaaaccaaaaaa" transform="translate(424.2,328) scale(1.174) translate(-424.2,-328)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="aaaaaaaaaacaacccaaaaaaccaaaaaa" transform="translate(424.2,328) scale(1.286) translate(-424.2,-328)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:49.6px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:45.3px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="507.08347"
      y="248.75203"
      id="bubble-text"
-      transform="translate(424.2,328) scale(1.174) translate(-424.2,-328)"><tspan x="512.1" y="239.7" sodipodi:role="line">What?!</tspan></text>
+      transform="translate(424.2,328) scale(1.286) translate(-424.2,-328)"><tspan x="512.1" y="238.7" sodipodi:role="line">What?!</tspan></text>
   </g>
 </svg>

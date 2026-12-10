@@ -82,13 +82,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaacccaaaaaaaaaaaaaaaaaaaa" />
+       sodipodi:nodetypes="aaaaaacccaaaaaaaaaaaaaaaaaaaa" transform="translate(42.0,0) scale(1.05,1) translate(-42.0,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.6px;line-height:1.1842;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34.7px;line-height:1.1842;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="460.00000"
      y="628.19138"
      id="bubble-text"
-     ><tspan x="468" y="607.1" sodipodi:role="line">This is the White</tspan><tspan x="471" y="646.9" sodipodi:role="line">House calling. Are you</tspan><tspan x="473" y="686.8" sodipodi:role="line">able to speak with the</tspan><tspan x="474" y="726.6" sodipodi:role="line">President?</tspan></text>
+     ><tspan x="488" y="605.5" sodipodi:role="line">This is the White</tspan><tspan x="492" y="646.6" sodipodi:role="line">House calling. Are</tspan><tspan x="494" y="687.6" sodipodi:role="line">you able to speak with</tspan><tspan x="496" y="728.7" sodipodi:role="line">the President?</tspan></text>
   </g>
 </svg>

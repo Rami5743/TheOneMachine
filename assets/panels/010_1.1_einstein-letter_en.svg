@@ -82,13 +82,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaaaaaaacacacaaaaaaa" />
+       sodipodi:nodetypes="aaaaaaaaaaaaaaaacacacaaaaaaa" transform="translate(413.7,0) scale(1.05,1) translate(-413.7,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:23.5px;line-height:1.1923;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:24.2px;line-height:1.1923;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="196.70480"
      y="147.82308"
      id="bubble-text"
-     ><tspan x="197.7" y="145.8" sodipodi:role="line">You know about</tspan><tspan x="197.7" y="173.8" sodipodi:role="line">what! People are reading</tspan><tspan x="197.7" y="201.8" sodipodi:role="line">the paper I wrote 5 years</tspan><tspan x="197.7" y="229.7" sodipodi:role="line">ago. Hahn and Strassmann</tspan><tspan x="196.7" y="257.7" sodipodi:role="line">did experiments with uranium</tspan><tspan x="203.7" y="285.6" sodipodi:role="line">that proved it splits.</tspan><tspan x="195.7" y="313.6" sodipodi:role="line">Heisenberg is thinking about</tspan><tspan x="196.7" y="341.6" sodipodi:role="line">it. Niels Bohr wrote me that</tspan><tspan x="196.7" y="369.5" sodipodi:role="line">Heisenberg met with him and</tspan><tspan x="197.7" y="397.5" sodipodi:role="line">asked questions. Niels</tspan><tspan x="197.7" y="425.5" sodipodi:role="line">brushed him off, of course,</tspan><tspan x="196.7" y="453.4" sodipodi:role="line">but you know Heisenberg</tspan><tspan x="200.7" y="481.4" sodipodi:role="line">is no fool.</tspan></text>
+     ><tspan x="186.7" y="140.8" sodipodi:role="line">You know about</tspan><tspan x="185.7" y="169.6" sodipodi:role="line">what! People are</tspan><tspan x="186.7" y="198.5" sodipodi:role="line">reading the paper I wrote 5</tspan><tspan x="186.7" y="227.3" sodipodi:role="line">years ago. Hahn and</tspan><tspan x="185.7" y="256.1" sodipodi:role="line">Strassmann did experiments</tspan><tspan x="192.7" y="284.9" sodipodi:role="line">with uranium that proved it</tspan><tspan x="184.7" y="313.8" sodipodi:role="line">splits. Heisenberg is thinking</tspan><tspan x="185.7" y="342.6" sodipodi:role="line">about it. Niels Bohr wrote me</tspan><tspan x="186.7" y="371.4" sodipodi:role="line">that Heisenberg met with him</tspan><tspan x="186.7" y="400.2" sodipodi:role="line">and asked questions. Niels</tspan><tspan x="186.7" y="429.1" sodipodi:role="line">brushed him off, of course,</tspan><tspan x="186.7" y="457.9" sodipodi:role="line">but you know Heisenberg</tspan><tspan x="191.7" y="486.7" sodipodi:role="line">is no fool.</tspan></text>
   </g>
 </svg>

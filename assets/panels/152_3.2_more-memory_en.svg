@@ -26,10 +26,10 @@
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="774.00000"
      y="80.00000"
      id="bubble-text"
-     ><tspan x="773" y="80.5" sodipodi:role="line">Okay, we have a ton of work. Making a</tspan><tspan x="774" y="128" sodipodi:role="line">memory of one bit won't be enough for</tspan><tspan x="774" y="175.5" sodipodi:role="line">us. We need a lot more memory.</tspan></text>
+     ><tspan x="773" y="81.8" sodipodi:role="line">Okay, we have a ton of work. Making a</tspan><tspan x="774" y="127.9" sodipodi:role="line">memory of one bit won't be enough for us.</tspan><tspan x="774" y="174" sodipodi:role="line">We need a lot more memory.</tspan></text>
   </g>
 </svg>

@@ -74,6 +74,6 @@
        style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="786"
        y="80"
-       id="bubble-text"><tspan x="784" y="82.9" sodipodi:role="line">Start with this. It's a card that knows how to</tspan><tspan x="784" y="129" sodipodi:role="line">store 16 bits. A card like this is called a</tspan><tspan x="784" y="175.1" sodipodi:role="line">"register." As we said before, we'll use 16 bits to</tspan><tspan x="784" y="221.2" sodipodi:role="line">store numbers. And in general, this will be the</tspan><tspan x="784" y="267.3" sodipodi:role="line">basic unit of information our computer works</tspan><tspan x="784" y="313.4" sodipodi:role="line">with.</tspan></text>
+       id="bubble-text"><tspan x="784" y="82.9" sodipodi:role="line">Start with this. It's a card that knows how to</tspan><tspan x="784" y="129" sodipodi:role="line">store 16 bits. A card like this is called a</tspan><tspan x="784" y="175.1" sodipodi:role="line">"register." As we said before, we'll use 16 bits</tspan><tspan x="784" y="221.2" sodipodi:role="line">to store numbers. And in general, this will be</tspan><tspan x="784" y="267.3" sodipodi:role="line">the basic unit of information our computer</tspan><tspan x="784" y="313.4" sodipodi:role="line">works with.</tspan></text>
   </g>
 </svg>

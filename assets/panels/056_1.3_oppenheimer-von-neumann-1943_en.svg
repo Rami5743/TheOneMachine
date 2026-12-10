@@ -98,10 +98,10 @@
        sodipodi:nodetypes="aaaaaaaaaaaaaaaaacaacaaacaaaaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.9px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="933.00000"
      y="223.19138"
      id="bubble-text"
-     ><tspan x="944" y="201.3" sodipodi:role="line">What are you</tspan><tspan x="939" y="246.9" sodipodi:role="line">working on?</tspan></text>
+     ><tspan x="944" y="201.7" sodipodi:role="line">What are you</tspan><tspan x="938" y="245.9" sodipodi:role="line">working on?</tspan></text>
   </g>
 </svg>

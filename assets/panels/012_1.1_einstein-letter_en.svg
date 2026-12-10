@@ -85,10 +85,10 @@
        sodipodi:nodetypes="aaaaaaaaccaccacaaaaaaaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.8px;line-height:1.1791;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.0px;line-height:1.1791;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="163.24313"
      y="106.48302"
      id="bubble-text"
-     ><tspan x="167.3" y="92.3" sodipodi:role="line">They're</tspan><tspan x="165.3" y="124" sodipodi:role="line">working on it. We</tspan><tspan x="163.3" y="155.6" sodipodi:role="line">need to do it</tspan><tspan x="166.3" y="187.2" sodipodi:role="line">before them.</tspan></text>
+     ><tspan x="167.3" y="93.6" sodipodi:role="line">They're</tspan><tspan x="165.3" y="124.3" sodipodi:role="line">working on it. We</tspan><tspan x="164.3" y="154.9" sodipodi:role="line">need to do it</tspan><tspan x="165.3" y="185.6" sodipodi:role="line">before them.</tspan></text>
   </g>
 </svg>

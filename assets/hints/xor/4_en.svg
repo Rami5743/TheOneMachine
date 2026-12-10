@@ -64,11 +64,11 @@
        dominant-baseline="middle"
        direction="ltr"
        font-family="'Noto Sans Hebrew', Arial, sans-serif"
-       font-size="32px"
+       font-size="31.0px"
        font-weight="400"
        fill="#000000"
        stroke="none"
-       xml:space="preserve"><tspan x="750.5" y="76.2" sodipodi:role="line">Here, for example: this row</tspan><tspan x="750.5" y="111.4" sodipodi:role="line">says we need to output 1 when</tspan><tspan x="750.5" y="146.6" sodipodi:role="line">the first input is 0 and the second</tspan><tspan x="751.5" y="181.8" sodipodi:role="line">is 1. It's very easy to build a card</tspan><tspan x="751.5" y="217" sodipodi:role="line">that does that by combining NOT</tspan><tspan x="751.5" y="252.2" sodipodi:role="line">and AND. You do the same thing</tspan><tspan x="750.5" y="287.4" sodipodi:role="line">for the rest of the rows too, and</tspan><tspan x="750.5" y="322.6" sodipodi:role="line">in the end, since it's enough for</tspan><tspan x="750.5" y="357.8" sodipodi:role="line">us that one of the rows holds,</tspan><tspan x="751.5" y="393" sodipodi:role="line">you feed it all into an OR.</tspan></text>
+       xml:space="preserve"><tspan x="750.5" y="80.7" sodipodi:role="line">Here, for example: this row</tspan><tspan x="750.5" y="114.8" sodipodi:role="line">says we need to output 1 when</tspan><tspan x="750.5" y="149" sodipodi:role="line">the first input is 0 and the second</tspan><tspan x="751.5" y="183.1" sodipodi:role="line">is 1. It's very easy to build a card</tspan><tspan x="751.5" y="217.3" sodipodi:role="line">that does that by combining NOT</tspan><tspan x="751.5" y="251.4" sodipodi:role="line">and AND. You do the same thing</tspan><tspan x="750.5" y="285.5" sodipodi:role="line">for the rest of the rows too, and in</tspan><tspan x="750.5" y="319.7" sodipodi:role="line">the end, since it's enough for us</tspan><tspan x="750.5" y="353.8" sodipodi:role="line">that one of the rows holds, you</tspan><tspan x="751.5" y="388" sodipodi:role="line">feed it all into an OR.</tspan></text>
     <text
        id="text22"
        x="731.5"
@@ -77,10 +77,10 @@
        dominant-baseline="middle"
        direction="ltr"
        font-family="'Noto Sans Hebrew', Arial, sans-serif"
-       font-size="32px"
+       font-size="31.0px"
        font-weight="400"
        fill="#000000"
        stroke="none"
-       xml:space="preserve"><tspan x="750.5" y="76.2" sodipodi:role="line">Here, for example: this row</tspan><tspan x="750.5" y="111.4" sodipodi:role="line">says we need to output 1 when</tspan><tspan x="750.5" y="146.6" sodipodi:role="line">the first input is 0 and the second</tspan><tspan x="751.5" y="181.8" sodipodi:role="line">is 1. It's very easy to build a card</tspan><tspan x="751.5" y="217" sodipodi:role="line">that does that by combining NOT</tspan><tspan x="751.5" y="252.2" sodipodi:role="line">and AND. You do the same thing</tspan><tspan x="750.5" y="287.4" sodipodi:role="line">for the rest of the rows too, and</tspan><tspan x="750.5" y="322.6" sodipodi:role="line">in the end, since it's enough for</tspan><tspan x="750.5" y="357.8" sodipodi:role="line">us that one of the rows holds,</tspan><tspan x="751.5" y="393" sodipodi:role="line">you feed it all into an OR.</tspan></text>
+       xml:space="preserve"><tspan x="750.5" y="80.7" sodipodi:role="line">Here, for example: this row</tspan><tspan x="750.5" y="114.8" sodipodi:role="line">says we need to output 1 when</tspan><tspan x="750.5" y="149" sodipodi:role="line">the first input is 0 and the second</tspan><tspan x="751.5" y="183.1" sodipodi:role="line">is 1. It's very easy to build a card</tspan><tspan x="751.5" y="217.3" sodipodi:role="line">that does that by combining NOT</tspan><tspan x="751.5" y="251.4" sodipodi:role="line">and AND. You do the same thing</tspan><tspan x="750.5" y="285.5" sodipodi:role="line">for the rest of the rows too, and in</tspan><tspan x="750.5" y="319.7" sodipodi:role="line">the end, since it's enough for us</tspan><tspan x="750.5" y="353.8" sodipodi:role="line">that one of the rows holds, you</tspan><tspan x="751.5" y="388" sodipodi:role="line">feed it all into an OR.</tspan></text>
   </g>
 </svg>

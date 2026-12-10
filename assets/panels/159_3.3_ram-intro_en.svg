@@ -26,10 +26,10 @@
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.1px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="773.58585"
      y="80.00000"
      id="bubble-text"
-     ><tspan x="773.6" y="79.6" sodipodi:role="line">I hope you slept well. We have a ton of</tspan><tspan x="773.6" y="125.7" sodipodi:role="line">work.</tspan></text>
+     ><tspan x="773.6" y="80.2" sodipodi:role="line">I hope you slept well. We have a ton of</tspan><tspan x="773.6" y="124.9" sodipodi:role="line">work.</tspan></text>
   </g>
 </svg>

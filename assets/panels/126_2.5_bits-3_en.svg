@@ -65,10 +65,10 @@
        stroke-linecap="round" transform="translate(903.5,178.3) scale(1.055) translate(-903.5,-178.3)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="954.50000"
      y="136.28400"
      id="bubble-text"
-      transform="translate(903.5,178.3) scale(1.055) translate(-903.5,-178.3)"><tspan x="954.5" y="134.5" sodipodi:role="line">That's really not enough for us. Sometimes we need numbers</tspan><tspan x="951.5" y="181.4" sodipodi:role="line">in the tens of thousands. I suppose numbers up to 50,000 will</tspan><tspan x="954.5" y="228.2" sodipodi:role="line">be enough for us. How many bits will we need for that?</tspan></text>
+      transform="translate(903.5,178.3) scale(1.055) translate(-903.5,-178.3)"><tspan x="954.5" y="135.8" sodipodi:role="line">That's really not enough for us. Sometimes we need numbers</tspan><tspan x="950.5" y="181.3" sodipodi:role="line">in the tens of thousands. I suppose numbers up to 50,000 will</tspan><tspan x="954.5" y="226.7" sodipodi:role="line">be enough for us. How many bits will we need for that?</tspan></text>
   </g>
 </svg>

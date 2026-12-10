@@ -108,13 +108,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="ccaaaaaaaccacacaaaaaaaaaaaaaaaaaccc" transform="translate(428.6,0) scale(1.05,1) translate(-428.6,0)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="ccaaaaaaaccacacaaaaaaaaaaaaaaaaaccc" transform="translate(428.6,324.7) scale(1.174) translate(-428.6,-324.7)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.6px;line-height:1.2105;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:29.8px;line-height:1.2105;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="584.00000"
      y="164.19138"
      id="bubble-text"
-     ><tspan x="608.1" y="143.8" sodipodi:role="line">Hello, Professor</tspan><tspan x="607.1" y="184.6" sodipodi:role="line">Oppenheimer, this is</tspan><tspan x="609.1" y="225.3" sodipodi:role="line">President Roosevelt</tspan><tspan x="605.1" y="266" sodipodi:role="line">speaking.</tspan></text>
+      transform="translate(428.6,324.7) scale(1.174) translate(-428.6,-324.7)"><tspan x="600.1" y="150" sodipodi:role="line">Hello, Professor</tspan><tspan x="599.1" y="186.1" sodipodi:role="line">Oppenheimer, this is</tspan><tspan x="600.1" y="222.1" sodipodi:role="line">President Roosevelt</tspan><tspan x="602.1" y="258.2" sodipodi:role="line">speaking.</tspan></text>
   </g>
 </svg>

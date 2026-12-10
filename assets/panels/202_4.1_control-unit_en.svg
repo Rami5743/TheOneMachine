@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1071.4" y="77" sodipodi:role="line">The control unit is the one that will supervise</tspan><tspan x="1072.4" y="124.5" sodipodi:role="line">the processor's operation. It will "know" where</tspan><tspan x="1072.4" y="172" sodipodi:role="line">to write the result of the ALU's operation and</tspan><tspan x="1072.4" y="219.5" sodipodi:role="line">what the next instruction to carry out is.</tspan></text>
+       id="bubble-text"><tspan x="1072.4" y="79" sodipodi:role="line">The control unit is the one that will supervise the</tspan><tspan x="1072.4" y="125.1" sodipodi:role="line">processor's operation. It will "know" where to</tspan><tspan x="1072.4" y="171.2" sodipodi:role="line">write the result of the ALU's operation and what</tspan><tspan x="1072.4" y="217.3" sodipodi:role="line">the next instruction to carry out is.</tspan></text>
   </g>
 </svg>

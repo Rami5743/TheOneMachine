@@ -74,10 +74,10 @@
        sodipodi:nodetypes="ssssssscccss" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.5000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.8px;line-height:1.5000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="826.00000"
      y="140.72777"
      id="bubble-text"
-     ><tspan x="826" y="125.5" sodipodi:role="line">To show that we're writing a number in</tspan><tspan x="826" y="185.5" sodipodi:role="line">binary, we add a small 2 at the bottom of</tspan><tspan x="826" y="245.5" sodipodi:role="line">the number. For example, 110₂=6.</tspan></text>
+     ><tspan x="826" y="127.2" sodipodi:role="line">To show that we're writing a number in</tspan><tspan x="826" y="185.4" sodipodi:role="line">binary, we add a small 2 at the bottom of</tspan><tspan x="826" y="243.6" sodipodi:role="line">the number. For example, 110₂=6.</tspan></text>
   </g>
 </svg>

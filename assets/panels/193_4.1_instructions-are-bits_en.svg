@@ -70,6 +70,6 @@
        style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.2" y="78.4" sodipodi:role="line">Note. The instructions we're talking about are</tspan><tspan x="1071.2" y="126" sodipodi:role="line">actually sequences of bits. Our machines don't</tspan><tspan x="1071.2" y="173.5" sodipodi:role="line">understand anything else. Since we decided</tspan><tspan x="1071.2" y="221" sodipodi:role="line">that the basic unit of our computer would be 16</tspan><tspan x="1071.2" y="268.5" sodipodi:role="line">bits, our instructions will also be 16 bits.</tspan></text>
+       id="bubble-text"><tspan x="1072.2" y="78.4" sodipodi:role="line">Note. The instructions we're talking about are</tspan><tspan x="1071.2" y="126" sodipodi:role="line">actually sequences of bits. Our machines don't</tspan><tspan x="1071.2" y="173.5" sodipodi:role="line">understand anything else. Since we decided</tspan><tspan x="1071.2" y="221" sodipodi:role="line">that the basic unit of our computer would be</tspan><tspan x="1071.2" y="268.5" sodipodi:role="line">16 bits, our instructions will also be 16 bits.</tspan></text>
   </g>
 </svg>

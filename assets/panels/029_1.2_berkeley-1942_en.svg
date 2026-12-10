@@ -69,13 +69,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaccacaccaaaaaaaaaaaaaaa" transform="translate(789.9,188.8) scale(1.174) translate(-789.9,-188.8)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="aaaaaaaaaaccacaccaaaaaaaaaaaaaaa" transform="translate(789.9,188.8) scale(1.21) translate(-789.9,-188.8)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:27.7px;line-height:1.1751;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.9px;line-height:1.1751;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="785.85999"
      y="155.20409"
      id="bubble-text"
-      transform="translate(789.9,188.8) scale(1.174) translate(-789.9,-188.8)"><tspan x="789.9" y="162.6" sodipodi:role="line">Professor Oppenheimer,</tspan><tspan x="790.9" y="195.2" sodipodi:role="line">the President of the U.S.</tspan><tspan x="789.9" y="227.9" sodipodi:role="line">wants to speak with you.</tspan></text>
+      transform="translate(789.9,188.8) scale(1.21) translate(-789.9,-188.8)"><tspan x="789.9" y="163.4" sodipodi:role="line">Professor Oppenheimer,</tspan><tspan x="790.9" y="195.1" sodipodi:role="line">the President of the U.S.</tspan><tspan x="790.9" y="226.7" sodipodi:role="line">wants to speak with you.</tspan></text>
   </g>
 </svg>

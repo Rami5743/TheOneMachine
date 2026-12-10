@@ -108,13 +108,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaaaaaacaaccaccaaaaaaaaaa" />
+       sodipodi:nodetypes="aaaaaaaaaaaaaaacaaccaccaaaaaaaaaa" transform="translate(1002.8,370.8) scale(1.104) translate(-1002.8,-370.8)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:59.6px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:54.4px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="899.14093"
      y="286.75186"
      id="bubble-text"
-     ><tspan x="905.1" y="286.9" sodipodi:role="line">Um...</tspan></text>
+      transform="translate(1002.8,370.8) scale(1.104) translate(-1002.8,-370.8)"><tspan x="905.1" y="285.7" sodipodi:role="line">Um...</tspan></text>
   </g>
 </svg>

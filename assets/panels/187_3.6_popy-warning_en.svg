@@ -64,12 +64,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(524.4,0) scale(1.05,1) translate(-524.4,0)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.1px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:29.2px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="912.833"
        y="278"
-       id="bubble-text"><tspan x="912.8" y="276.1" sodipodi:role="line">One last thing. If you hear loud noises from the</tspan><tspan x="912.8" y="320.8" sodipodi:role="line">Popy, stop what you're doing and come to me</tspan><tspan x="912.8" y="365.5" sodipodi:role="line">immediately.</tspan></text>
+       id="bubble-text"><tspan x="931.8" y="277.4" sodipodi:role="line">One last thing. If you hear loud noises from the</tspan><tspan x="932.8" y="320.8" sodipodi:role="line">Popy, stop what you're doing and come to me</tspan><tspan x="932.8" y="364.1" sodipodi:role="line">immediately.</tspan></text>
   </g>
 </svg>

@@ -71,12 +71,12 @@
      stroke-linejoin="round"
      stroke-linecap="round"
      id="speech-bubble"
-     sodipodi:nodetypes="ssssssscccss" transform="translate(377.2,0) scale(1.05,1) translate(-377.2,0)" vector-effect="non-scaling-stroke"/>
+     sodipodi:nodetypes="ssssssscccss" transform="translate(377.2,0) scale(1.1,1) translate(-377.2,0)" vector-effect="non-scaling-stroke"/>
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:25.3px;line-height:1.4583;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.0px;line-height:1.4583;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="756.12732"
      y="63.35361"
      id="bubble-text"
-     ><tspan x="786.1" y="61.5" sodipodi:role="line">I have to go to a meeting with a young fellow, his</tspan><tspan x="786.1" y="98.3" sodipodi:role="line">name is Dick Feynman. He's an unbearable</tspan><tspan x="786.1" y="135.1" sodipodi:role="line">character, behaves like a 5-year-old and is</tspan><tspan x="786.1" y="171.9" sodipodi:role="line">convinced he's the smartest man in the world; the</tspan><tspan x="780.1" y="208.8" sodipodi:role="line">problem is, he's probably right... Maybe I should</tspan><tspan x="786.1" y="245.6" sodipodi:role="line">introduce you two sometime. Now he's got it into his</tspan><tspan x="786.1" y="282.4" sodipodi:role="line">head that we ought to tell the students who help with</tspan><tspan x="786.1" y="319.2" sodipodi:role="line">the calculations here what we're really doing here,</tspan><tspan x="786.1" y="356.1" sodipodi:role="line">so they'll stop goofing off and start working like</tspan><tspan x="787.1" y="392.9" sodipodi:role="line">human beings. He's probably right about that too...</tspan></text>
+     ><tspan x="805.1" y="56.4" sodipodi:role="line">I have to go to a meeting with a young fellow, his</tspan><tspan x="805.1" y="94.4" sodipodi:role="line">name is Dick Feynman. He's an unbearable</tspan><tspan x="805.1" y="132.3" sodipodi:role="line">character, behaves like a 5-year-old and is</tspan><tspan x="805.1" y="170.3" sodipodi:role="line">convinced he's the smartest man in the world; the</tspan><tspan x="798.1" y="208.3" sodipodi:role="line">problem is, he's probably right... Maybe I should</tspan><tspan x="805.1" y="246.2" sodipodi:role="line">introduce you two sometime. Now he's got it into his</tspan><tspan x="805.1" y="284.2" sodipodi:role="line">head that we ought to tell the students who help with</tspan><tspan x="805.1" y="322.2" sodipodi:role="line">the calculations here what we're really doing here,</tspan><tspan x="805.1" y="360.1" sodipodi:role="line">so they'll stop goofing off and start working like</tspan><tspan x="806.1" y="398.1" sodipodi:role="line">human beings. He's probably right about that too...</tspan></text>
 </svg>

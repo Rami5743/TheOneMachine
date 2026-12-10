@@ -71,10 +71,10 @@
        sodipodi:nodetypes="ssssssscccss" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.6500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.8px;line-height:1.6500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="870.00000"
      y="128.72777"
      id="bubble-text"
-     ><tspan x="864" y="118" sodipodi:role="line">Excellent work. All the cards</tspan><tspan x="864" y="184" sodipodi:role="line">you've built are very good, but</tspan><tspan x="864" y="250" sodipodi:role="line">they work with single bits. We</tspan><tspan x="864" y="316" sodipodi:role="line">need to be able to work with</tspan><tspan x="864" y="382" sodipodi:role="line">lots of bits at the same time.</tspan></text>
+     ><tspan x="864" y="122" sodipodi:role="line">Excellent work. All the cards</tspan><tspan x="864" y="186" sodipodi:role="line">you've built are very good, but</tspan><tspan x="864" y="250" sodipodi:role="line">they work with single bits. We</tspan><tspan x="864" y="314.1" sodipodi:role="line">need to be able to work with</tspan><tspan x="864" y="378.1" sodipodi:role="line">lots of bits at the same time.</tspan></text>
   </g>
 </svg>

@@ -68,13 +68,13 @@
        stroke-width="2.75493"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" transform="translate(470.8,144.9) scale(1.409) translate(-470.8,-144.9)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="ssssssscccss" transform="translate(470.8,144.9) scale(1.453) translate(-470.8,-144.9)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.1px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:25.3px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="838.00000"
      y="138.72777"
      id="bubble-text"
-      transform="translate(470.8,144.9) scale(1.409) translate(-470.8,-144.9)"><tspan x="839" y="131" sodipodi:role="line">And here are a few more tasks</tspan></text>
+      transform="translate(470.8,144.9) scale(1.453) translate(-470.8,-144.9)"><tspan x="839" y="130.8" sodipodi:role="line">And here are a few more tasks</tspan></text>
   </g>
 </svg>

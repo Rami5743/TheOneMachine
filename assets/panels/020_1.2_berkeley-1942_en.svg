@@ -69,13 +69,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaacacacaaaaaaaaaaaaaaaaa" transform="translate(679.2,388.1) scale(1.21) translate(-679.2,-388.1)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="aaaaaaaaacacacaaaaaaaaaaaaaaaaa" transform="translate(679.2,388.1) scale(1.248) translate(-679.2,-388.1)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.1px;line-height:1.2380;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34.0px;line-height:1.2380;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="671.18677"
      y="365.57925"
      id="bubble-text"
-      transform="translate(679.2,388.1) scale(1.21) translate(-679.2,-388.1)"><tspan x="679.2" y="351.8" sodipodi:role="line">Physics Department,</tspan><tspan x="679.2" y="395.2" sodipodi:role="line">University of California,</tspan><tspan x="683.2" y="438.6" sodipodi:role="line">Berkeley.</tspan></text>
+      transform="translate(679.2,388.1) scale(1.248) translate(-679.2,-388.1)"><tspan x="679.2" y="352.9" sodipodi:role="line">Physics Department,</tspan><tspan x="679.2" y="395" sodipodi:role="line">University of California,</tspan><tspan x="682.2" y="437.1" sodipodi:role="line">Berkeley.</tspan></text>
   </g>
 </svg>

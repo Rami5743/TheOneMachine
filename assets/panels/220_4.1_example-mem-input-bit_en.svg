@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.1px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.4" y="76.8" sodipodi:role="line">This bit says that we're working on the ALU's first</tspan><tspan x="1071.4" y="122.9" sodipodi:role="line">and third inputs, which are none other than D</tspan><tspan x="1071.4" y="169" sodipodi:role="line">and *A.</tspan></text>
+       id="bubble-text"><tspan x="1071.4" y="78.1" sodipodi:role="line">This bit says that we're working on the ALU's first</tspan><tspan x="1071.4" y="122.8" sodipodi:role="line">and third inputs, which are none other than D and</tspan><tspan x="1071.4" y="167.5" sodipodi:role="line">*A.</tspan></text>
   </g>
 </svg>

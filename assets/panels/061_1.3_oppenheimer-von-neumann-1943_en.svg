@@ -95,13 +95,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaaaacaaacaaaaaaaaaaaaaaaaaaaa" transform="translate(375.5,0) scale(1.05,1) translate(-375.5,0)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="aaaaaaaaaaaaacaaacaaaaaaaaaaaaaaaaaaaa" transform="translate(509.5,200.9) scale(1.104) translate(-509.5,-200.9)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.8px;line-height:1.1351;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.8px;line-height:1.1351;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="493.50000"
      y="168.92319"
      id="bubble-text"
-     ><tspan x="516.5" y="151.4" sodipodi:role="line">Until the end of</tspan><tspan x="515.5" y="189.8" sodipodi:role="line">the war, or the end of</tspan><tspan x="516.5" y="228.1" sodipodi:role="line">the project, whichever</tspan><tspan x="515.5" y="266.4" sodipodi:role="line">comes first.</tspan></text>
+      transform="translate(509.5,200.9) scale(1.104) translate(-509.5,-200.9)"><tspan x="510.5" y="156.2" sodipodi:role="line">Until the end of</tspan><tspan x="509.5" y="191.2" sodipodi:role="line">the war, or the end of</tspan><tspan x="509.5" y="226.2" sodipodi:role="line">the project, whichever</tspan><tspan x="509.5" y="261.2" sodipodi:role="line">comes first.</tspan></text>
   </g>
 </svg>

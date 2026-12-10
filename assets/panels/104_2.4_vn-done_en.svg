@@ -64,12 +64,12 @@
      stroke-width="4.14433"
      stroke-linejoin="round"
      stroke-linecap="round"
-     sodipodi:nodetypes="ssssssscccsss" transform="translate(405.8,176.4) scale(1.498) translate(-405.8,-176.4)" vector-effect="non-scaling-stroke"/>
+     sodipodi:nodetypes="ssssssscccsss" transform="translate(405.8,176.4) scale(1.544) translate(-405.8,-176.4)" vector-effect="non-scaling-stroke"/>
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.3px;line-height:1.3478;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:27.4px;line-height:1.3478;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="670.00000"
      y="167.33694"
      id="bubble-text"
-      transform="translate(405.8,176.4) scale(1.498) translate(-405.8,-176.4)"><tspan x="674.1" y="153.4" sodipodi:role="line">Ahh, you finished</tspan><tspan x="674.1" y="191.5" sodipodi:role="line">everything... Well, good</tspan><tspan x="674.1" y="229.5" sodipodi:role="line">work.</tspan></text>
+      transform="translate(405.8,176.4) scale(1.544) translate(-405.8,-176.4)"><tspan x="674.1" y="154.4" sodipodi:role="line">Ahh, you finished</tspan><tspan x="674.1" y="191.3" sodipodi:role="line">everything... Well, good</tspan><tspan x="674.1" y="228.3" sodipodi:role="line">work.</tspan></text>
 </svg>

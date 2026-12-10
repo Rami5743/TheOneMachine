@@ -82,13 +82,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaaaaaaaaaaaaacaaacacaaaaaa" />
+       sodipodi:nodetypes="aaaaaaaaaaaaaaaaaaaaaacaaacacaaaaaa" transform="translate(694.4,575.1) scale(1.139) translate(-694.4,-575.1)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:57.5px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:52.5px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="515.46582"
      y="639.56631"
      id="bubble-text"
-     ><tspan x="515.5" y="630.7" sodipodi:role="line">Hello?</tspan></text>
+      transform="translate(694.4,575.1) scale(1.139) translate(-694.4,-575.1)"><tspan x="514.5" y="629.6" sodipodi:role="line">Hello?</tspan></text>
   </g>
 </svg>

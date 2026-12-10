@@ -68,9 +68,9 @@
        sodipodi:nodetypes="ssssssscccss" transform="translate(422.6,131.1) scale(1.136) translate(-422.6,-131.1)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:25.8px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text" transform="translate(422.6,131.1) scale(1.136) translate(-422.6,-131.1)"><tspan x="894.6" y="83" sodipodi:role="line">There's one more matter we need to take care of. We want to be able</tspan><tspan x="894.6" y="122.6" sodipodi:role="line">to connect devices to our computer to get information from it and</tspan><tspan x="894.6" y="162.1" sodipodi:role="line">pass information to it. Otherwise, we won't really be able to use it.</tspan></text>
+       id="bubble-text" transform="translate(422.6,131.1) scale(1.136) translate(-422.6,-131.1)"><tspan x="894.6" y="84.1" sodipodi:role="line">There's one more matter we need to take care of. We want to be able</tspan><tspan x="894.6" y="122.5" sodipodi:role="line">to connect devices to our computer to get information from it and pass</tspan><tspan x="894.6" y="160.9" sodipodi:role="line">information to it. Otherwise, we won't really be able to use it.</tspan></text>
   </g>
 </svg>

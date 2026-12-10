@@ -82,13 +82,13 @@
        stroke-width="4.8"
        stroke-linejoin="miter"
        stroke-linecap="butt"
-       stroke-miterlimit="10" transform="translate(1057.8,0) scale(1.05,1) translate(-1057.8,0)" vector-effect="non-scaling-stroke"/>
+       stroke-miterlimit="10" transform="translate(1057.8,337.4) scale(1.104) translate(-1057.8,-337.4)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:700;font-stretch:normal;font-size:33.6px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:700;font-stretch:normal;font-size:31.7px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="994.00000"
      y="244.19138"
      id="bubble-text"
-     ><tspan x="999" y="223.9" sodipodi:role="line">Then about</tspan><tspan x="997" y="264.3" sodipodi:role="line">what?!</tspan></text>
+      transform="translate(1057.8,337.4) scale(1.104) translate(-1057.8,-337.4)"><tspan x="1002" y="205.7" sodipodi:role="line">Then</tspan><tspan x="1001" y="243.7" sodipodi:role="line">about</tspan><tspan x="999" y="281.6" sodipodi:role="line">what?!</tspan></text>
   </g>
 </svg>

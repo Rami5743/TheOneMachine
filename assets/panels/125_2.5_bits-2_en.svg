@@ -71,10 +71,10 @@
        sodipodi:nodetypes="ssssssscccss" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:37.6px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.5px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="946.50000"
      y="136.28400"
      id="bubble-text"
-     ><tspan x="946.5" y="127.3" sodipodi:role="line">Right. The smallest 5-digit number is 10000₂, which</tspan><tspan x="946.5" y="181.9" sodipodi:role="line">is actually 16. So the largest 4-digit number is one</tspan><tspan x="946.5" y="236.4" sodipodi:role="line">less than that: 1111₂, which is actually 15.</tspan></text>
+     ><tspan x="946.5" y="128.8" sodipodi:role="line">Right. The smallest 5-digit number is 10000₂, which is</tspan><tspan x="946.5" y="181.8" sodipodi:role="line">actually 16. So the largest 4-digit number is one less</tspan><tspan x="946.5" y="234.7" sodipodi:role="line">than that: 1111₂, which is actually 15.</tspan></text>
   </g>
 </svg>

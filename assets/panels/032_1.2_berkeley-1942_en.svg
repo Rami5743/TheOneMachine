@@ -69,13 +69,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaaaacaaaaccaacaaaaaaaaaaaaaa" transform="translate(435.5,362.0) scale(1.248) translate(-435.5,-362.0)" vector-effect="non-scaling-stroke"/>
+       sodipodi:nodetypes="aaaaaaaaaaaaacaaaaccaacaaaaaaaaaaaaaa" transform="translate(492.1,248.7) scale(1.367) translate(-492.1,-248.7)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:44.7px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40.8px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="494.13550"
      y="259.20975"
      id="bubble-text"
-      transform="translate(435.5,362.0) scale(1.248) translate(-435.5,-362.0)"><tspan x="491.1" y="258.5" sodipodi:role="line">Yes...</tspan></text>
+      transform="translate(492.1,248.7) scale(1.367) translate(-492.1,-248.7)"><tspan x="492.1" y="257.7" sodipodi:role="line">Yes...</tspan></text>
   </g>
 </svg>

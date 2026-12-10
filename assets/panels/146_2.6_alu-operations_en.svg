@@ -68,9 +68,9 @@
        stroke-linecap="round" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.1px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.1px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="915.37071"
        y="111.98769"
-       id="bubble-text"><tspan x="915.4" y="105" sodipodi:role="line">Some of these 64 operations are identical to each</tspan><tspan x="915.4" y="153.1" sodipodi:role="line">other, some are strange and probably not useful, but</tspan><tspan x="915.4" y="201.1" sodipodi:role="line">after all that, we're still left with quite a few useful</tspan><tspan x="915.4" y="249.1" sodipodi:role="line">operations that will let us do complicated calculations.</tspan></text>
+       id="bubble-text"><tspan x="915.4" y="107.1" sodipodi:role="line">Some of these 64 operations are identical to each</tspan><tspan x="915.4" y="153.7" sodipodi:role="line">other, some are strange and probably not useful, but</tspan><tspan x="915.4" y="200.3" sodipodi:role="line">after all that, we're still left with quite a few useful</tspan><tspan x="915.4" y="246.9" sodipodi:role="line">operations that will let us do complicated calculations.</tspan></text>
   </g>
 </svg>

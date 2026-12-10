@@ -111,10 +111,10 @@
        sodipodi:nodetypes="aaaaaaaaaaaacacacaaaaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36px;line-height:1.3333;font-family:Noto Sans Hebrew, Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.9px;line-height:1.3333;font-family:Noto Sans Hebrew, Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="1228.50000"
      y="191.65500"
      id="bubble-text"
-     ><tspan x="1228.5" y="187.2" sodipodi:role="line">What is</tspan><tspan x="1227.5" y="235.2" sodipodi:role="line">this about, Mr.</tspan><tspan x="1228.5" y="283.2" sodipodi:role="line">President?</tspan></text>
+     ><tspan x="1228.5" y="189.7" sodipodi:role="line">What is</tspan><tspan x="1228.5" y="234.8" sodipodi:role="line">this about, Mr.</tspan><tspan x="1228.5" y="280" sodipodi:role="line">President?</tspan></text>
   </g>
 </svg>

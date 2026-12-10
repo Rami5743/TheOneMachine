@@ -95,13 +95,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaaaaacacacaaaaaaaaaaa" />
+       sodipodi:nodetypes="aaaaaaaaaaaaaacacacaaaaaaaaaaa" transform="translate(966.5,188.7) scale(1.139) translate(-966.5,-188.7)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.6px;line-height:1.1053;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.7px;line-height:1.1053;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="957.50000"
      y="156.19138"
      id="bubble-text"
-     ><tspan x="965.5" y="141.9" sodipodi:role="line">Hello Robert,</tspan><tspan x="965.5" y="179.1" sodipodi:role="line">we haven't talked</tspan><tspan x="965.5" y="216.3" sodipodi:role="line">in years. How are</tspan><tspan x="965.5" y="253.5" sodipodi:role="line">you?</tspan></text>
+      transform="translate(966.5,188.7) scale(1.139) translate(-966.5,-188.7)"><tspan x="965.5" y="146" sodipodi:role="line">Hello Robert,</tspan><tspan x="966.5" y="179.9" sodipodi:role="line">we haven't talked</tspan><tspan x="965.5" y="213.9" sodipodi:role="line">in years. How</tspan><tspan x="965.5" y="247.8" sodipodi:role="line">are you?</tspan></text>
   </g>
 </svg>

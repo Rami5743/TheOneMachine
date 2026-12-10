@@ -68,13 +68,13 @@
        stroke-width="4.2"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(390.6,177.6) scale(1.027) translate(-390.6,-177.6)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="948.50000"
      y="136.28400"
      id="bubble-text"
-     ><tspan x="948.5" y="123.2" sodipodi:role="line">Excellent, I see you've understood the principle. Now we</tspan><tspan x="948.5" y="173" sodipodi:role="line">need to teach it to our computer. We can represent</tspan><tspan x="948.5" y="222.8" sodipodi:role="line">numbers using a sequence of bits. If we want to build a</tspan><tspan x="948.5" y="272.6" sodipodi:role="line">card that performs an operation on numbers, we'll feed it</tspan><tspan x="948.5" y="322.5" sodipodi:role="line">buses that represent numbers. A bus 4 bits wide can</tspan><tspan x="948.5" y="372.3" sodipodi:role="line">represent a 4-digit number in binary. I'm not sure that's</tspan><tspan x="948.5" y="422.1" sodipodi:role="line">enough for us. What's the largest number that can be</tspan><tspan x="948.5" y="471.9" sodipodi:role="line">represented this way?</tspan></text>
+      transform="translate(390.6,177.6) scale(1.027) translate(-390.6,-177.6)"><tspan x="948.5" y="128.4" sodipodi:role="line">Excellent, I see you've understood the principle. Now we</tspan><tspan x="948.5" y="176.7" sodipodi:role="line">need to teach it to our computer. We can represent</tspan><tspan x="948.5" y="225" sodipodi:role="line">numbers using a sequence of bits. If we want to build a</tspan><tspan x="948.5" y="273.3" sodipodi:role="line">card that performs an operation on numbers, we'll feed it</tspan><tspan x="948.5" y="321.6" sodipodi:role="line">buses that represent numbers. A bus 4 bits wide can</tspan><tspan x="948.5" y="369.9" sodipodi:role="line">represent a 4-digit number in binary. I'm not sure that's</tspan><tspan x="948.5" y="418.2" sodipodi:role="line">enough for us. What's the largest number that can be</tspan><tspan x="948.5" y="466.5" sodipodi:role="line">represented this way?</tspan></text>
   </g>
 </svg>

@@ -38,14 +38,13 @@
           stroke-linejoin="miter"
           stroke-linecap="butt"
           stroke-miterlimit="10"
-          sodipodi:nodetypes="aaaaaaaaaaaaaaaacacaccaaaaaaaa"
-          />
+          sodipodi:nodetypes="aaaaaaaaaaaaaaaacacaccaaaaaaaa" transform="translate(31.2,323.7) scale(1.139) translate(-31.2,-323.7)" vector-effect="non-scaling-stroke"/>
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:42.5px;line-height:1.2292;font-family:Noto Sans Hebrew, Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.8px;line-height:1.2292;font-family:Noto Sans Hebrew, Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="276.56000"
      y="208.67333"
      id="bubble-text"
-     ><tspan x="280.6" y="167.2" sodipodi:role="line">Hello, this is</tspan><tspan x="280.6" y="219.4" sodipodi:role="line">the President's office</tspan><tspan x="277.6" y="271.6" sodipodi:role="line">calling.</tspan></text>
+      transform="translate(31.2,323.7) scale(1.139) translate(-31.2,-323.7)"><tspan x="280.6" y="171" sodipodi:role="line">Hello, this is the</tspan><tspan x="280.6" y="218.6" sodipodi:role="line">President's office</tspan><tspan x="282.6" y="266.3" sodipodi:role="line">calling.</tspan></text>
   </g>
 </svg>
