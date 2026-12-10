@@ -71,7 +71,7 @@
   };
   // Words after which a future verb is second person (or that open a sentence).
   // ("לא", "גם", "רק" … are left out: "המכונה לא תוכל" is third person.)
-  const FUT_LEAD = ["אם", "ואם", "אולי", "פשוט", "עכשיו", "אז", "ואז", "אל", "בבקשה", "ככה", "כך", "וכך",
+  const FUT_LEAD = ["אם", "ואם", "אולי", "פשוט", "עכשיו", "אז", "ואז", "אל", "בבקשה", "ככה", "כך", "וכך", "בשביל זה", "לשם כך",
     "כדי ש", "לפני ש", "אחרי ש", "עד ש", "כש", "ש"];
 
   // Imperatives, each with the words that may follow it (so a noun or a past
