@@ -40,8 +40,8 @@
      width="1448"
      height="1086"
      preserveAspectRatio="none"
-     href="106_2.4_vn-eight.jpg"
-     xlink:href="106_2.4_vn-eight.jpg" />
+     href="106_2.4_vn-eight-reviewed.jpg"
+     xlink:href="106_2.4_vn-eight-reviewed.jpg" />
   <path
      id="speech-bubble"
      d="m 498.35525,126.42456 h 493.91263 c 13.30402,0 19.95612,6.27237 19.95612,18.81711 v 87.36517 c 0,12.54474 -6.6521,18.81711 -19.95612,18.81711 H 498.35525 c -13.30404,0 -19.95606,-6.27237 -19.95606,-18.81711 v -40.6381 l -78.39884,-20.91094 78.39884,4.38505 v -30.20118 c 0,-12.54474 6.65202,-18.81711 19.95606,-18.81711 z"
@@ -66,4 +66,18 @@
        id="bubble-text-line2"
        x="744.00000"
        y="228.80055">כדי לבחור בין 8 אפשרויות...</tspan></text>
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="205.00"
+     y="75.00"
+     width="284.00"
+     height="589.00" />
 </svg>

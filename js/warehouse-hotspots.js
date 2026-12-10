@@ -47,7 +47,9 @@
       .split("#")[0]
       .split("/")
       .pop()
-      .replace(/\.(png|svg)$/i, "");
+      .replace(/\.(png|svg)$/i, "")
+      // The English twin (<name>_en.svg) is the same slide and the same room.
+      .replace(/_en$/i, "");
   }
 
   function panelObject() {
@@ -78,28 +80,28 @@
     // The 2.5 library / binary workshop: reference links only (no worktable /
     // free-build), driven entirely by the object rects the panel SVG posts.
     if (stem === "114_2.5_library-inside-v2") return "library";
-    if (stem === "120_2.5_workshop") return "binary-workshop";
+    if (stem === "123_2.5_workshop") return "binary-workshop";
     // The 2.5 arithmetic worktable (post-handover) is the same room: it carries
     // the free-build table and the reference-link objects too, alongside its
     // tasks note.
-    if (stem === "134_2.5_worktable") return "binary-workshop";
+    if (stem === "137_2.5_worktable") return "binary-workshop";
     // The 2.6 ALU worktable — same room and click-zones as panel119, but its own
     // kind so the free-build table returns to the ALU worktable (not the 2.5 one).
-    if (stem === "140_2.6_alu-worktable") return "alu-worktable";
+    if (stem === "143_2.6_alu-worktable") return "alu-worktable";
     // The 3.2 memory worktable — same room and click-zones as panel125, with its
     // own kind so the free-build table returns here (and its note is the memory one).
-    if (stem === "153_3.2_memory-worktable") return "memory-worktable";
+    if (stem === "156_3.2_memory-worktable") return "memory-worktable";
     // The 3.3 RAM worktable — the same room again, its own kind so the free-build
     // table returns here and its note is the RAM one.
-    if (stem === "159_3.3_ram-worktable") return "ram-worktable";
+    if (stem === "162_3.3_ram-worktable") return "ram-worktable";
     // The 3.4 ports worktable — same room again, its own kind so the free-build
     // table comes back here and the note it opens is the ports one.
-    if (stem === "170_3.4_ports-worktable") return "ports-worktable";
+    if (stem === "173_3.4_ports-worktable") return "ports-worktable";
     // The 3.5 program-memory worktable — the same room once more, its own kind so
     // the free-build table comes back here and its note is the Prg one. It was
     // missing entirely: the chapter was added after this list was written, so its
     // worktable had no room and therefore none of the click-zones its SVG draws.
-    if (stem === "175_3.5_program-memory-worktable") return "prg-worktable";
+    if (stem === "178_3.5_program-memory-worktable") return "prg-worktable";
     return null;
   }
 
@@ -242,7 +244,7 @@
         background: rgba(249,244,232,.98);
         color: #1e1b16;
         box-shadow: 0 12px 30px rgba(0,0,0,.35);
-        direction: rtl;
+        direction: var(--dir, rtl);
         font-size: .95rem;
         line-height: 1.35;
         text-align: center;
@@ -378,7 +380,7 @@
   function arithWorktableIndex() {
     try {
       if (typeof APP !== "undefined" && APP.panelIndexByImage) {
-        const i = APP.panelIndexByImage("arithmetic", "134_2.5_worktable.svg");
+        const i = APP.panelIndexByImage("arithmetic", "137_2.5_worktable.svg");
         if (Number.isInteger(i) && i >= 0) return i;
       }
     } catch (e) {}

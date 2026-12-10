@@ -50,12 +50,18 @@ function createNandMonologueView({ getState, esc, workspaceNandMonologueActive, 
     // Bold "טבלת אמת" the first time the Nand names it (step 0). The phrase has no
     // HTML-special characters, so it survives esc() unchanged and we can wrap the
     // first occurrence afterwards.
-    let body = esc(NAND_MONOLOGUE_TEXTS[step]).replace("טבלת אמת", "<strong>טבלת אמת</strong>");
+    // English: translate the bubble whole here, before the bold words split it.
+    const en = Boolean(window.I18N && window.I18N.isEn());
+    const raw = en ? window.I18N.tr(NAND_MONOLOGUE_TEXTS[step]) : NAND_MONOLOGUE_TEXTS[step];
+    const tableWord = en ? "truth table" : "טבלת אמת";
+    let body = esc(raw).replace(tableWord, `<strong>${tableWord}</strong>`);
     // In the name bubble, bold the SECOND "לא" — the logical one in "And לא היה",
     // NOT the quoted dictionary gloss "לא". Matching it as a space-bounded word
     // hits exactly that occurrence (the quoted one is wrapped in “ ”, and "אלא"
     // in an earlier bubble is excluded both by the boundary and by isNameStep).
-    if (isNameStep) body = body.replace(/(?<=\s)לא(?=\s)/gu, "<strong>לא</strong>");
+    if (isNameStep) body = en
+      ? body.replace(/\bwould not\b/, "would <strong>not</strong>")
+      : body.replace(/(?<=\s)לא(?=\s)/gu, "<strong>לא</strong>");
     return `
       <div class="workspace-nand-monologue-layer monologue-step-${step}" data-nand-monologue-layer role="presentation">
         <div class="workspace-nand-speech monologue-step-${step}" data-nand-speech>

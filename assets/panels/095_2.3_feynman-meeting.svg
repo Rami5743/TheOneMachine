@@ -47,8 +47,22 @@
      width="1448"
      height="1086"
      preserveAspectRatio="none"
-     href="095_2.3_feynman-meeting.jpg"
-     xlink:href="095_2.3_feynman-meeting.jpg" />
+     href="095_2.3_feynman-meeting-reviewed.jpg"
+     xlink:href="095_2.3_feynman-meeting-reviewed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="181.00"
+     y="75.00"
+     width="302.00"
+     height="625.00" />
   <path
      d="m 513.3957,15 h 506.911 c 24.1386,0 36.2079,15 36.2079,45 v 330 c 0,30 -12.0693,45 -36.2079,45 h -506.911 c -24.13862,0 -36.20793,-15 -36.20793,-45 l -1,-170.6 L 375,165 l 101.18777,20.4 1,-125.4 C 477.427,30.000954 489.25708,15 513.3957,15 Z"
      fill="#ffffff"

@@ -2067,6 +2067,21 @@
     demoNoteList: false,
     // 5.2's note, the same shape as 5.1's.
     casesNoteList: false,
+    // A slide's yes/no box (panel.prompt) that the learner answered "לא" to: it is
+    // shrunk to a button at the bottom, and the room under it can be clicked.
+    // Holds the slide's image; a reload shows the box again.
+    storyPromptMinimized: null,
+    // The binary booklet's exercises (2.5): the first hint sends the learner to
+    // Naomi Livesay (see renderLivesayVisit). livesayMet is kept; the rest is transient:
+    // livesayVisit = { step: 0 question | 1 corridor | 2 office },
+    // livesayBubblePending = her "next time manage alone" is due when the hint
+    // that the visit opened closes; livesayBubble = it is showing.
+    livesayMet: false,
+    livesayVisit: null,
+    // The closing letter shown over the main menu once the story's last slide is passed.
+    gameEndDialog: false,
+    livesayBubblePending: false,
+    livesayBubble: false,
     // "נקה התקדמות" on the exercise page, waiting for a yes.
     sheetClearConfirm: null,
     // The free square of the page being written in right now: { row, col }.
@@ -2207,7 +2222,7 @@
   function normalizedSettings(raw) {
     const s = raw && typeof raw === "object" ? raw : {};
     return {
-      language: "he",
+      language: s.language === "en" ? "en" : "he",
       gender: s.gender === "בת" ? "בת" : (s.gender === "בן" ? "בן" : ""),
       age: typeof s.age === "string" ? s.age : (Number.isInteger(s.age) ? String(s.age) : ""),
       // How the player takes the lomda: "step" (step by step) or "all" (see
@@ -2258,12 +2273,18 @@
 
   function displayPanelImage(panel) {
     const v = panelVariant(panel);
-    return v && v.image ? v.image : (panel ? panel.image : "");
+    const image = v && v.image ? v.image : (panel ? panel.image : "");
+    return window.I18N ? window.I18N.asset(image) : image;
   }
 
   function panelReadText(panel) {
     const v = panelVariant(panel);
-    return v && v.read != null ? v.read : (panel ? panel.read : "");
+    const read = v && v.read != null ? v.read : (panel ? panel.read : "");
+    if (window.I18N && window.I18N.isEn()) {
+      const en = window.I18N.read(displayPanelImage(panel));
+      return en != null ? en : window.I18N.tr(read);
+    }
+    return read;
   }
 
   // Feminine variants for player-addressed strings that live in shared data
@@ -2390,7 +2411,138 @@
   // Resolve a shared-data string to its feminine form for a girl player.
   function adaptGender(text) {
     if (!isFemalePlayer() || typeof text !== "string") return text;
-    return feminineTextMap().get(text) || text;
+    if (window.I18N && window.I18N.isEn()) return text;
+    const hit = feminineTextMap().get(text);
+    if (hit) return hit;
+    return typeof window.feminizeHebrew === "function" ? window.feminizeHebrew(text) : text;
+  }
+
+  // Girl players: every interface text the game renders — hints, notes, dialogs,
+  // buttons, in app.js and in every view module — is written in the masculine.
+  // This observer runs js/feminine-text.js over whatever lands in the page.
+  // The story slides are <object> documents of their own and are not touched:
+  // they carry hand-made girl versions (femaleImage). An element can opt out
+  // with data-gender-keep.
+  const GENDER_ATTRS = ["aria-label", "title", "placeholder"];
+  const GENDER_SKIP_TAGS = new Set(["SCRIPT", "STYLE", "TEXTAREA", "INPUT", "OBJECT", "IFRAME", "CODE", "PRE"]);
+  function feminizeTree(root) {
+    const f = window.feminizeHebrew;
+    if (!root || typeof f !== "function") return;
+    const fixText = (node) => {
+      const v = node.nodeValue;
+      if (v && /[\u05D0-\u05EA]/.test(v)) { const g = f(v); if (g !== v) node.nodeValue = g; }
+    };
+    const fixAttrs = (el) => {
+      for (const a of GENDER_ATTRS) {
+        const v = el.getAttribute && el.getAttribute(a);
+        if (v && /[\u05D0-\u05EA]/.test(v)) { const g = f(v); if (g !== v) el.setAttribute(a, g); }
+      }
+    };
+    if (root.nodeType === 3) {
+      const p = root.parentElement;
+      if (p && !GENDER_SKIP_TAGS.has(p.tagName) && !p.isContentEditable && !p.closest("[data-gender-keep]")) fixText(root);
+      return;
+    }
+    if (root.nodeType !== 1 || GENDER_SKIP_TAGS.has(root.tagName) || root.closest("[data-gender-keep]")) return;
+    fixAttrs(root);
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        if (n.nodeType === 1) return GENDER_SKIP_TAGS.has(n.tagName) || n.isContentEditable || n.hasAttribute("data-gender-keep")
+          ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    let n;
+    while ((n = walker.nextNode())) { if (n.nodeType === 3) fixText(n); else fixAttrs(n); }
+  }
+  function installFeminineObserver() {
+    if (typeof MutationObserver !== "function" || !document.body) return;
+    const obs = new MutationObserver((muts) => {
+      if (!isFemalePlayer() || (window.I18N && window.I18N.isEn())) return;
+      for (const m of muts) {
+        if (m.type === "childList") m.addedNodes.forEach(feminizeTree);
+        else if (m.type === "characterData") feminizeTree(m.target);
+        else if (m.type === "attributes" && m.target.nodeType === 1 && !m.target.closest("[data-gender-keep]")) {
+          const v = m.target.getAttribute(m.attributeName);
+          if (v && typeof window.feminizeHebrew === "function") { const g = window.feminizeHebrew(v); if (g !== v) m.target.setAttribute(m.attributeName, g); }
+        }
+      }
+    });
+    obs.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: GENDER_ATTRS });
+    if (isFemalePlayer() && !(window.I18N && window.I18N.isEn())) feminizeTree(document.body);
+  }
+
+  // English (js/i18n.js): the game writes its interface in Hebrew; this observer
+  // runs I18N.tr over every text node and label that lands in the page, and swaps
+  // outside links for their English pages. data-i18n-keep opts an element out.
+  const I18N_ATTRS = ["aria-label", "title", "placeholder", "alt", "href", "data-tooltip"];
+  const I18N_SKIP_TAGS = new Set(["SCRIPT", "STYLE", "TEXTAREA", "INPUT", "OBJECT", "IFRAME", "CODE", "PRE"]);
+  function i18nFixAttr(el, a) {
+    const v = el.getAttribute && el.getAttribute(a);
+    if (!v) return;
+    if (a === "href") {
+      if (el.tagName === "A" && /^https?:/.test(v)) { const u = window.I18N.url(v); if (u !== v) el.setAttribute("href", u); }
+      return;
+    }
+    if (window.I18N.HEB.test(v)) {
+      const t = window.I18N.tr(v);
+      if (t !== v) { (el.__heAttrs || (el.__heAttrs = {}))[a] = v; el.setAttribute(a, t); }
+    }
+  }
+  // Back to Hebrew: whatever was translated in place (things outside #app, which
+  // the render does not rebuild) gets its Hebrew back.
+  function restoreTree(root) {
+    if (!root) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
+    let n = root;
+    while (n) {
+      if (n.nodeType === 3 && n.__heText != null) { n.nodeValue = n.__heText; n.__heText = null; }
+      if (n.nodeType === 1 && n.__heAttrs) { Object.entries(n.__heAttrs).forEach(([a, v]) => n.setAttribute(a, v)); n.__heAttrs = null; }
+      n = walker.nextNode();
+    }
+  }
+  function translateTree(root) {
+    if (!root || !window.I18N || !window.I18N.isEn()) return;
+    const fixText = (node) => {
+      const v = node.nodeValue;
+      if (v && window.I18N.HEB.test(v)) { const t = window.I18N.tr(v); if (t !== v) { node.__heText = v; node.nodeValue = t; } }
+    };
+    if (root.nodeType === 3) {
+      const p = root.parentElement;
+      if (p && !I18N_SKIP_TAGS.has(p.tagName) && !p.isContentEditable && !p.closest("[data-i18n-keep]")) fixText(root);
+      return;
+    }
+    if (root.nodeType !== 1 || root.closest("[data-i18n-keep]")) return;
+    if (I18N_SKIP_TAGS.has(root.tagName) && root.tagName !== "INPUT") { I18N_ATTRS.forEach((a) => i18nFixAttr(root, a)); return; }
+    I18N_ATTRS.forEach((a) => i18nFixAttr(root, a));
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        if (n.nodeType === 1) {
+          if (n.hasAttribute("data-i18n-keep")) return NodeFilter.FILTER_REJECT;
+          // An input's own placeholder/label still needs English; its text does not exist.
+          // An input's or an <object>'s own labels still need English; their text does not exist.
+          if (n.tagName === "OBJECT" || n.tagName === "IFRAME") { I18N_ATTRS.forEach((a) => i18nFixAttr(n, a)); return NodeFilter.FILTER_REJECT; }
+          if (I18N_SKIP_TAGS.has(n.tagName)) return n.tagName === "INPUT" ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+          return n.isContentEditable ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    let n;
+    while ((n = walker.nextNode())) { if (n.nodeType === 3) fixText(n); else I18N_ATTRS.forEach((a) => i18nFixAttr(n, a)); }
+  }
+  function installTranslationObserver() {
+    if (typeof MutationObserver !== "function" || !document.body || !window.I18N) return;
+    const obs = new MutationObserver((muts) => {
+      if (!window.I18N.isEn()) return;
+      for (const m of muts) {
+        if (m.type === "childList") m.addedNodes.forEach(translateTree);
+        else if (m.type === "characterData") translateTree(m.target);
+        else if (m.type === "attributes" && m.target.nodeType === 1 && !m.target.closest("[data-i18n-keep]")) i18nFixAttr(m.target, m.attributeName);
+      }
+    });
+    obs.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: I18N_ATTRS });
+    translateTree(document.body);
   }
 
   // Component & terminal structure model lives in js/component-model.js. Created
@@ -2519,6 +2671,11 @@
     if (rawSaved) (JSON.parse(rawSaved).savedCards || []).forEach(registerSavedCard);
   } catch {}
   let state = loadState();
+  // The language: the address (?lang=en) or, without one, the saved choice —
+  // js/i18n.js has already decided it; the settings follow.
+  if (window.I18N && state.settings && state.settings.language !== window.I18N.lang) {
+    state.settings = { ...state.settings, language: window.I18N.lang };
+  }
   // Seed the resume target from the loaded screen (covers states saved before
   // this field existed, and a page reload while on the workbench), so "continue"
   // returns to the workbench rather than the warehouse.
@@ -3335,6 +3492,10 @@
 
   function transientUiClearPatch() {
     return {
+      gameEndDialog: false,
+      livesayVisit: null,
+      livesayBubblePending: false,
+      livesayBubble: false,
       dialog: null,
       taskDialog: null,
       hintDialog: null,
@@ -3644,7 +3805,7 @@
     // normalizeLoadedState). Every other transient dialog stays cleared on save.
     return { ...value, soundOn: false, dialog: null, taskDialog: null, notTest: null, hintDialog: null, hintSlides: null, bitDialog: null, paceDialog: false, infoDialog: null, explRoutingInfo: null, componentMonologue: null, converterInfo: null, converterValueEdit: null, busesNoteList: false, arithNoteList: false, aluNoteList: false, portsNoteList: false, prgNoteList: false, aluIntroDialog: null, cardCreation: null, cardDeleteConfirm: null, binClearConfirm: false, noteClearConfirm: null, panelAnswer: null, panelObjectDialog: null, wordsBytesDialog: null, sheetDialog: null, sheetClearConfirm: null, sheetScratchCell: null, programDialog: null, programTaskId: null, programClearConfirm: null, programAssembler: null, programDestMenu: null, programJumpMenu: null, programNumberEdit: null, programCalcMenu: null, programInputMenu: null, programSelection: null, programTableSelection: null, programContextMenu: null, programManualTest: null, programRunTest: null, programHintOpen: null, programSolution: null, programSaveIntro: false,
       programSaveArrow: false, programSaveDialog: null, programSaveAsk: false, programSolutionAfterSave: false, programLoadDialog: false,
-      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, workspace };
+      programSavedDialog: false, programEditId: null, programDeleteConfirm: null, programLeaveConfirm: false, programTaskArrow: false, programView: null, programViewSelection: null, assemblerHint: false, assemblerInfo: false, buildNoteList: false, jumpNoteList: false, demoNoteList: false, casesNoteList: false, storyPromptMinimized: null, livesayVisit: null, livesayBubblePending: false, livesayBubble: false, gameEndDialog: false, workspace };
   }
 
   function stateForStorage() {
@@ -3693,8 +3854,10 @@
   function speak(text) {
     if (!state.soundOn || !("speechSynthesis" in window) || !text) return;
     stopSpeech();
-    const u = new SpeechSynthesisUtterance(narrationText(text));
-    u.lang = "he-IL";
+    const english = Boolean(window.I18N && window.I18N.isEn());
+    const said = english ? narrationText(window.I18N.tr(text)) : narrationText(text);
+    const u = new SpeechSynthesisUtterance(said);
+    u.lang = english ? "en-US" : "he-IL";
     u.rate = 0.9;
     u.pitch = 1;
     window.speechSynthesis.speak(u);
@@ -3798,13 +3961,15 @@
   }
 
   function speakCurrent() {
-    if (state.hintSlides) return speak(currentHintSlideReadText());
+    if (state.hintSlides) return speak(adaptGender(currentHintSlideReadText()));
     if (state.screen !== "story" || state.dialog) return;
     speak(panelReadText(currentPanel()));
   }
 
   function navIcon(name) {
-    const common = `class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"`;
+    // Icons that point "forward" or "back" mirror in English (left to right).
+    const directional = ["arrow-left", "arrow-right", "skip-rtl", "play-rtl", "resume-rtl"].includes(name);
+    const common = `class="nav-icon${directional ? " is-directional" : ""}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"`;
     if (name === "arrow-left") {
       return `<svg ${common}><path d="M14.5 5.5 L8 12 L14.5 18.5" /><path d="M9 12 H20" /></svg>`;
     }
@@ -3917,7 +4082,7 @@
   function labeledButton(action, iconName, label, options = {}) {
     const classes = `btn labeled-btn${options.primary ? " btn-primary" : ""}`;
     const attrs = options.attrs ? ` ${options.attrs}` : "";
-    return `<button class="${classes}" data-action="${esc(action)}"${attrs}>${navIcon(iconName)}<span class="btn-label">${esc(label)}</span></button>`;
+    return `<button class="${classes}" data-action="${esc(action)}"${attrs}>${navIcon(iconName)}<span class="btn-label">${esc(label).replace(/\bGoogle\b/, '<span translate="no">Google</span>')}</span></button>`;
   }
 
   // "My cards" is a permanent menu entry, but in step-by-step mode it stays
@@ -3958,6 +4123,20 @@
     return labeledButton("auth-signin", "account", "התחבר עם Google");
   }
 
+  // The language switch (bilingual-page skill): two flags, each beside its
+  // language's own name, on every screen. Each is also a plain link to that
+  // language's address.
+  const FLAG_HE = `<svg viewBox="0 0 33 24" aria-hidden="true"><rect width="33" height="24" fill="#fff"/><rect y="2.5" width="33" height="3" fill="#0038b8"/><rect y="18.5" width="33" height="3" fill="#0038b8"/><g fill="none" stroke="#0038b8" stroke-width="1.1"><path d="M16.5 7.6l3.4 5.9h-6.8z"/><path d="M16.5 16.4l-3.4-5.9h6.8z"/></g></svg>`;
+  const FLAG_US = `<svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#b22234"/><rect y="2.308" width="60" height="2.308" fill="#fff"/><rect y="6.923" width="60" height="2.308" fill="#fff"/><rect y="11.538" width="60" height="2.308" fill="#fff"/><rect y="16.154" width="60" height="2.308" fill="#fff"/><rect y="20.769" width="60" height="2.308" fill="#fff"/><rect y="25.385" width="60" height="2.308" fill="#fff"/><rect width="24" height="16.154" fill="#3c3b6e"/><g fill="#fff"><circle cx="3.43" cy="1.62" r="0.62"/><circle cx="6.86" cy="1.62" r="0.62"/><circle cx="10.29" cy="1.62" r="0.62"/><circle cx="13.71" cy="1.62" r="0.62"/><circle cx="17.14" cy="1.62" r="0.62"/><circle cx="20.57" cy="1.62" r="0.62"/><circle cx="4.0" cy="3.23" r="0.62"/><circle cx="8.0" cy="3.23" r="0.62"/><circle cx="12.0" cy="3.23" r="0.62"/><circle cx="16.0" cy="3.23" r="0.62"/><circle cx="20.0" cy="3.23" r="0.62"/><circle cx="3.43" cy="4.85" r="0.62"/><circle cx="6.86" cy="4.85" r="0.62"/><circle cx="10.29" cy="4.85" r="0.62"/><circle cx="13.71" cy="4.85" r="0.62"/><circle cx="17.14" cy="4.85" r="0.62"/><circle cx="20.57" cy="4.85" r="0.62"/><circle cx="4.0" cy="6.46" r="0.62"/><circle cx="8.0" cy="6.46" r="0.62"/><circle cx="12.0" cy="6.46" r="0.62"/><circle cx="16.0" cy="6.46" r="0.62"/><circle cx="20.0" cy="6.46" r="0.62"/><circle cx="3.43" cy="8.08" r="0.62"/><circle cx="6.86" cy="8.08" r="0.62"/><circle cx="10.29" cy="8.08" r="0.62"/><circle cx="13.71" cy="8.08" r="0.62"/><circle cx="17.14" cy="8.08" r="0.62"/><circle cx="20.57" cy="8.08" r="0.62"/><circle cx="4.0" cy="9.69" r="0.62"/><circle cx="8.0" cy="9.69" r="0.62"/><circle cx="12.0" cy="9.69" r="0.62"/><circle cx="16.0" cy="9.69" r="0.62"/><circle cx="20.0" cy="9.69" r="0.62"/><circle cx="3.43" cy="11.31" r="0.62"/><circle cx="6.86" cy="11.31" r="0.62"/><circle cx="10.29" cy="11.31" r="0.62"/><circle cx="13.71" cy="11.31" r="0.62"/><circle cx="17.14" cy="11.31" r="0.62"/><circle cx="20.57" cy="11.31" r="0.62"/><circle cx="4.0" cy="12.92" r="0.62"/><circle cx="8.0" cy="12.92" r="0.62"/><circle cx="12.0" cy="12.92" r="0.62"/><circle cx="16.0" cy="12.92" r="0.62"/><circle cx="20.0" cy="12.92" r="0.62"/><circle cx="3.43" cy="14.54" r="0.62"/><circle cx="6.86" cy="14.54" r="0.62"/><circle cx="10.29" cy="14.54" r="0.62"/><circle cx="13.71" cy="14.54" r="0.62"/><circle cx="17.14" cy="14.54" r="0.62"/><circle cx="20.57" cy="14.54" r="0.62"/></g></svg>`;
+  function langSwitch() {
+    const lang = window.I18N ? window.I18N.lang : "he";
+    return `
+      <nav class="lang-switch" aria-label="שפה · Language" data-i18n-keep>
+        <a href="?lang=he" data-set-lang="he" hreflang="he" lang="he" dir="rtl" aria-pressed="${lang === "he"}">${FLAG_HE}<span>עברית</span></a>
+        <a href="?lang=en" data-set-lang="en" hreflang="en-US" lang="en-US" dir="ltr" aria-pressed="${lang === "en"}">${FLAG_US}<span>English</span></a>
+      </nav>`;
+  }
+
   function topbar() {
     const contentScreens = ["story", "workspace", "nandBuildHelp", "notebook"];
     const showChapter = Boolean(state.started) && (Boolean(state.hintSlides) || contentScreens.includes(state.screen));
@@ -3981,6 +4160,7 @@
           ${labeledButton("about", "info", "אודות")}
           ${labeledButton("settings", "gear", "הגדרות")}
         </nav>
+        ${langSwitch()}
       </header>`;
   }
 
@@ -4238,7 +4418,7 @@
   // to the worktable note.
   function aluDoneMonologueTarget() {
     const chapter = chapterById("chapter-9");
-    const index = panelIndexByImage(sceneByChapter(chapter), "141_2.6_alu-done-1.svg");
+    const index = panelIndexByImage(sceneByChapter(chapter), "144_2.6_alu-done-1.svg");
     return storyTarget(chapter, index >= 0 ? index : 0);
   }
 
@@ -4526,7 +4706,7 @@
     const scene = SCENES["simple-computer"] || { panels: [] };
     // It opens on "what is left to build" — the slide before it is the closing
     // word of chapter 4.0's work, not part of this.
-    const index = panelIndexByImage(scene, "188_4.1_alu-to-cpu.svg");
+    const index = panelIndexByImage(scene, "191_4.1_alu-to-cpu.svg");
     return Number.isInteger(index) && index >= 0 ? index : 1;
   }
 
@@ -4534,7 +4714,7 @@
     const scene = SCENES["simple-computer"] || { panels: [] };
     // It ends on the control unit — what the computer is MADE of. What follows
     // (the instruction's layout and the worked examples) is another subject.
-    const index = panelIndexByImage(scene, "199_4.1_control-unit.svg");
+    const index = panelIndexByImage(scene, "202_4.1_control-unit.svg");
     return Number.isInteger(index) && index >= 0 ? index : Math.max(scene.panels.length - 1, 0);
   }
 
@@ -4543,13 +4723,13 @@
   // warning that a reset keeps the memory) belongs to the tasks, not to this.
   function loopsStoryStartIndex() {
     const scene = SCENES["demonstrations"] || { panels: [] };
-    const index = panelIndexByImage(scene, "265_5.1_babbage-lovelace.svg");
+    const index = panelIndexByImage(scene, "268_5.1_babbage-lovelace.svg");
     return Number.isInteger(index) && index >= 0 ? index : 0;
   }
 
   function loopsStoryEndIndex() {
     const scene = SCENES["demonstrations"] || { panels: [] };
-    const index = panelIndexByImage(scene, "269_5.1_why-loops.svg");
+    const index = panelIndexByImage(scene, "272_5.1_why-loops.svg");
     return Number.isInteger(index) && index >= 0 ? index : Math.max(scene.panels.length - 1, 0);
   }
 
@@ -4588,6 +4768,7 @@
     if (busesClosingMonologue()) return false;
     if (aluAtWorktable()) return true;          // 2.6 ALU tasks note: no skip here
     if (aluSkipToNextChapter()) return false;   // 2.6 after the worktable: jumps to 3.1
+    if (currentPanel()?.epilogue) return true;  // 5.3's epilogue: nothing to skip to
     return skipTargetPanelIndex() === state.panelIndex;
   }
 
@@ -4684,6 +4865,15 @@
     const plural = Array.isArray(panel.hotspots) ? panel.hotspots : [];
     const existing = [...explicit, ...plural];
     return [...existing, ...implicitHotspots(panel, existing)];
+  }
+
+  // A historical figure's info zone (a PANEL_OBJECTS entry marked `figure`). It
+  // is there to be read about, so a slide that has only these still walks on
+  // with a plain click anywhere else on the image.
+  function figureHotspot(h) {
+    if (!h || h.action !== "panel-object") return false;
+    const object = (typeof PANEL_OBJECTS !== "undefined" ? PANEL_OBJECTS : {})[h.objectId];
+    return Boolean(object && object.figure);
   }
 
   function renderHotspots(panel) {
@@ -5745,7 +5935,7 @@
           <h1>${esc(APP.title)}</h1>
           <p class="menu-subtitle">
             לומדה על פי הקורס
-            <a href="https://www.nand2tetris.org/" target="_blank" rel="noopener noreferrer">nand2tetris</a>
+            <a href="https://www.nand2tetris.org/" target="_blank" rel="noopener noreferrer" translate="no">nand2tetris</a>
             של נועם ניסן ושמעון שוקן
           </p>
           <div class="menu-buttons">
@@ -5768,7 +5958,50 @@
           <input type="file" data-progress-file-input accept="application/json,.json" hidden />
         </section>
       </main>
-      ${renderDialog()}`;
+      ${renderDialog()}
+      ${renderGameEndDialog()}`;
+  }
+
+  // The closing letter, shown over the main menu once the last slide of the
+  // story ("קיבלת") is passed. Rami's own words; the links are the only markup.
+  function renderGameEndDialog() {
+    if (!state.gameEndDialog) return "";
+    const g = genderText;
+    const ext = (href, text) => `<a href="${href}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`;
+    const course = ext("https://campus.gov.il/course/huji-acd-huji-nand2tetris/", "קמפוס.il");
+    const site = ext("https://www.nand2tetris.org/course", "אתר הקורס");
+    const youtube = ext("https://www.youtube.com/results?search_query=nand2tetris+part+2", "ביוטיוב");
+    const mail = `<a href="mailto:aizenr@gmail.com" dir="ltr">aizenr@gmail.com</a>`;
+    // Each paragraph is a sentence with slots: the links and the gendered words.
+    // In English the whole sentence is translated first, then the slots filled —
+    // translated piece by piece around the links it would not read as one text.
+    const en = Boolean(window.I18N && window.I18N.isEn());
+    const fill = (tpl, vals) => {
+      const t = en ? window.I18N.tr(tpl) : tpl;
+      return t.replace(/\{(\d+)\}/g, (_, n) => {
+        const v = vals[Number(n)];
+        return v.html ? v.html : (en ? window.I18N.tr(v) : v);
+      });
+    };
+    const link = (html) => ({ html });
+    const paragraphs = [
+      fill("ברכותי! גמרת את כל המשחק!!! אילו היית בזמן הנכון במקום הנכון היית {0} לשנות את ההיסטוריה.", [g("יכול", "יכולה")]),
+      fill("{0} לחזור אל המשחק, לשפר את הביצועים שלך ולהשיג עוד שיאים והישגים. {1} גם ללמוד את הקורס המקורי. המשחק הוא לפי החלק הראשון של הקורס, אבל הוא קצת פשוט יותר. הקורס זמין ב{2}. ההבדל המרכזי הוא שהקורס מכיל גם משימת כתיבת אסמבלר (בחיים האמתיים לא מדובר בגמד אלא בתוכנת מחשב שעושה את העבודה שלו). הקורס עושה את זה בפרק 6. {3} לקפוץ ישר לפרק הזה, אבל מומלץ לעבור גם על הפרקים האחרים. יש עוד כמה הבדלים קטנים, למשל, המעבד במשחק קצת יותר פשוט מאשר בקורס.",
+        [g("אתה יכול", "את יכולה"), g("אתה יכול", "את יכולה"), link(course), g("אתה יכול", "את יכולה")]),
+      fill("החלק השני של הקורס לא פחות מעניין, אם כי יותר מאתגר. הוא זמין ב{0} והווידאואים זמינים {1}. כרגע אין לי תוכנית לעשות משחק גם בשבילו. עיקר העבודה שם זה לכתוב קוד אמתי בשפות תכנות אמיתיות, כך שזה פחות מתאים למשחק. אשמח לשמוע את המחשבות שלך בנושא. אשמח גם לשמוע כל משוב אחר שיש לך.",
+        [link(site), link(youtube)]),
+      fill("{0} לכתוב לי ב־{1}.", [g("אתה מוזמן", "את מוזמנת"), link(mail)]),
+      `להתראות,<br>רמי`
+    ];
+    return `
+      <div class="pace-dialog-overlay" role="presentation">
+        <section class="pace-dialog-card game-end-card" role="dialog" aria-modal="true" aria-label="סיום המשחק">
+          <div class="game-end-body">${paragraphs.map((p) => `<p>${p}</p>`).join("")}</div>
+          <div class="pace-dialog-actions">
+            <button class="btn btn-primary" data-action="game-end-close" type="button">לתפריט הראשי</button>
+          </div>
+        </section>
+      </div>`;
   }
 
   function renderAbout() {
@@ -5778,7 +6011,7 @@
       <main class="screen about-screen">
         <section class="about-card">
           <h1>אודות</h1>
-          <p>זהו פיילוט ראשוני של לומדה לפי הקורס <a href="https://www.nand2tetris.org/" ${linkAttrs}>nand2tetris</a>.</p>
+          <p>זהו פיילוט ראשוני של לומדה לפי הקורס <a href="https://www.nand2tetris.org/" ${linkAttrs} translate="no">nand2tetris</a>.</p>
           <p>מטרת הלומדה היא להנגיש באופן פשוט וחווייתי את התשובה לשאלה "איך בונים מחשב?". הלומדה מיועדת לקהל רחב עם התמקדות בילדים ובני נוער. מתחת לגיל 10 מומלץ ליווי מבוגר. הלומדה מתאימה גם לבוגרים, אבל אם יש לכם את הבגרות והקשב ללמוד קורס ברמה אוניברסיטאית, עדיף ללמוד את <a href="https://campus.gov.il/course/huji-acd-huji-nand2tetris/" ${linkAttrs}>הקורס המקורי באתר קמפוס.il</a> ולבוא לבקר כאן, בשביל החוויה.</p>
           <p>יצירת הלומדה היא באישור יוצרי הקורס המקורי <a href="https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A9%D7%95%D7%A7%D7%9F" ${linkAttrs}>שמעון שוקן</a> ו<a href="https://he.wikipedia.org/wiki/%D7%A0%D7%A2%D7%9D_%D7%A0%D7%99%D7%A1%D7%9F" ${linkAttrs}>נעם ניסן</a>, אך הם אינם נושאים בכל אחריות לתוכן הלומדה.</p>
           <p>העלילה בלומדה שואבת השראה מאירועים היסטוריים, אך היא בדיונית לחלוטין. אל תשתמשו בה כדי ללמוד היסטוריה.</p>
@@ -6172,7 +6405,8 @@
             <label class="settings-field">
               <span class="settings-label">שפה</span>
               <select class="settings-input" data-setting="language">
-                <option value="he"${settings.language === "he" ? " selected" : ""}>עברית</option>
+                <option value="he" lang="he" data-i18n-keep${settings.language === "he" ? " selected" : ""}>עברית</option>
+                <option value="en" lang="en-US" data-i18n-keep${settings.language === "en" ? " selected" : ""}>English</option>
               </select>
             </label>
             <label class="settings-field">
@@ -7904,7 +8138,7 @@
     const chapter = chapterById("chapter-18");
     const scene = chapter ? sceneByChapter(chapter) : null;
     if (!scene) return {};
-    const idx = panelIndexByImage(scene, "245_4.3_groves-message.svg");
+    const idx = panelIndexByImage(scene, "248_4.3_groves-message.svg");
     if (idx < 0) return {};
     return { ...storyTarget(chapter, idx), replayNonce: state.replayNonce + 1 };
   }
@@ -10634,7 +10868,7 @@
     const chapter = chapterById("chapter-16");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return { screen: "story" };
-    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("235_4.2_build-room.svg"));
+    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("238_4.2_build-room.svg"));
     return {
       screen: "story",
       chapterId: chapter.id,
@@ -10783,7 +11017,7 @@
     const chapter = chapterById("chapter-19");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return { screen: "story" };
-    const idx = panelIndexByImage(scene, "259_4.4_build-room.svg");
+    const idx = panelIndexByImage(scene, "262_4.4_build-room.svg");
     return {
       screen: "story",
       chapterId: chapter.id,
@@ -10805,7 +11039,7 @@
     if (!allDone) return { ...jumpReturnTarget(), jumpNoteList: true, infoDialog: null };
     const chapter = chapterById("chapter-19");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
-    const idx = scene ? panelIndexByImage(scene, "260_4.4_we-did-it.svg") : -1;
+    const idx = scene ? panelIndexByImage(scene, "263_4.4_we-did-it.svg") : -1;
     if (idx < 0) return { ...jumpReturnTarget(), jumpNoteList: false, infoDialog: "המשך יבוא..." };
     return {
       ...transientUiClearPatch(),
@@ -10869,8 +11103,8 @@
   // the learner is concerned.
   function demoRoomImage() {
     return taskCompleted("demo-infinite-loop")
-      ? "274_5.1_demo-room-done.svg"
-      : "273_5.1_demo-room.svg";
+      ? "277_5.1_demo-room-done.svg"
+      : "276_5.1_demo-room.svg";
   }
 
   // …which is why the arrows step straight over whichever of the pair is not the
@@ -10879,7 +11113,10 @@
   function panelHiddenAtIndex(scene, index) {
     const panel = scene && scene.panels ? scene.panels[index] : null;
     if (!panel) return false;
-    if (!panelImageIs(panel, "273_5.1_demo-room.svg") && !panelImageIs(panel, "274_5.1_demo-room-done.svg")) return false;
+    // A slide for older players only (the 5.3 epilogue: minAge 14) is stepped
+    // over by anyone younger — for them the scene ends on the slide before it.
+    if (panel.minAge && effectiveAge() < panel.minAge) return true;
+    if (!panelImageIs(panel, "276_5.1_demo-room.svg") && !panelImageIs(panel, "277_5.1_demo-room-done.svg")) return false;
     return !panelImageIs(panel, demoRoomImage());
   }
 
@@ -11002,7 +11239,7 @@
     const chapter = chapterById("chapter-21");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return { screen: "story" };
-    const idx = panelIndexByImage(scene, "279_5.2_room.svg");
+    const idx = panelIndexByImage(scene, "282_5.2_room.svg");
     return {
       screen: "story",
       chapterId: chapter.id,
@@ -11018,7 +11255,7 @@
     const chapter = chapterById("chapter-21");
     const scene = chapter ? SCENES[chapter.sceneId] : null;
     if (!chapter || !scene) return null;
-    const idx = panelIndexByImage(scene, "280_5.2_all-works.svg");
+    const idx = panelIndexByImage(scene, "283_5.2_all-works.svg");
     if (idx < 0) return null;
     return { screen: "story", chapterId: chapter.id, sceneId: chapter.sceneId,
              panelIndex: idx, started: true };
@@ -11165,7 +11402,7 @@
         <div class="pace-dialog-overlay info-night-overlay" role="presentation">
           <section class="image-stage image-stage-no-year info-night-stage" aria-hidden="true">
             <div class="image-frame"><div class="image-shell">
-              <object class="panel-image" data="assets/panels/112_2.4_night.svg" type="image/svg+xml" width="1448" height="1086" role="img"></object>
+              <object class="panel-image" data="${window.I18N ? window.I18N.asset("assets/panels/112_2.4_night.svg") : "assets/panels/112_2.4_night.svg"}" type="image/svg+xml" width="1448" height="1086" role="img"></object>
             </div></div>
           </section>
           <section class="pace-dialog-card info-night-card" role="dialog" aria-modal="false" aria-label="הודעה">
@@ -11392,7 +11629,7 @@
     const blockingHotspots = blockingPanelHotspots(panel);
     // A panel with a numeric question is the way forward: המשך (and דלג) are
     // blocked until the learner types the right answer (see checkPanelAnswer).
-    const questionGate = Boolean(panel.question);
+    const questionGate = panelGated(panel);
     const nextDisabled = (blockingHotspots.length || questionGate || !globalHasNext()) ? "disabled" : "";
     const skipDisabled = (isSkipDisabled() || questionGate) ? "disabled" : "";
 
@@ -11404,7 +11641,7 @@
           <div class="image-frame">
             <div class="image-shell">
               <object class="panel-image" data="${esc(imageSrc)}" type="image/svg+xml" width="1448" height="1086" aria-label="קומיקס" role="img"></object>
-              ${renderHotspots(panel)}
+              ${storyPromptOpen(panel) ? "" : renderHotspots(panel)}
               ${renderNandClickHint(panel)}
               ${renderPanelObjectPopover(panel)}
               ${renderInstructionBits(panel)}
@@ -11413,6 +11650,7 @@
           </div>
         </section>
         ${panel.question ? renderPanelQuestion(panel) : ""}
+        ${renderStoryPrompt(panel)}
         ${renderWordsBytesDialog()}
         <div class="panel-spinner" data-panel-spinner aria-hidden="true"><span class="panel-spinner-icon">⏳</span></div>
         ${(explanationReplayActive("nand-intro") || explanationReplayActive("why-route") || explanationReplayActive("ram-story") || explanationReplayActive("computer-structure") || explanationReplayActive("loops")) ? renderNandIntroExplanationControls() : `
@@ -11427,6 +11665,7 @@
           ${renderBitInfoButton()}
           ${renderXorTableHelpButton()}
           ${renderRoutingCardsButton()}
+          ${storyPromptMinimizedNow(panel) ? `<button class="btn btn-primary story-prompt-restore" data-action="story-prompt-restore" type="button">${esc(panel.prompt.text)}</button>` : ""}
           ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
         </section>`}
       </main>
@@ -11478,6 +11717,45 @@
     // Starts pending, like the slide itself: setupPanelStage reveals both at the
     // same moment, once the slide's box is final.
     return `<div class="panel-bits is-pending" aria-hidden="true">${cells.join("")}</div>`;
+  }
+
+  // A slide that cannot be walked on from with המשך / the arrow keys: one with a
+  // numeric question, or one with a yes/no box (panel.prompt) whose כן is the way on.
+  function panelGated(panel) {
+    return Boolean(panel && (panel.question || panel.prompt));
+  }
+
+  // panel.prompt = { text, yes, no }: a yes/no box over the slide. כן walks on to
+  // the next slide; לא shrinks it to a button among the story controls (which
+  // opens it again) and hands the slide's click-zones back to the learner. While
+  // the box is open the zones are not drawn, so the room cannot be clicked.
+  function storyPromptMinimizedNow(panel) {
+    return Boolean(panel && panel.prompt && state.storyPromptMinimized === panel.image);
+  }
+
+  function storyPromptOpen(panel) {
+    return Boolean(panel && panel.prompt && !storyPromptMinimizedNow(panel));
+  }
+
+  function renderStoryPrompt(panel) {
+    if (!storyPromptOpen(panel)) return "";
+    const prompt = panel.prompt;
+    return `
+      <div class="dialog-overlay story-prompt-overlay" role="presentation">
+        <section class="dialog-card dialog-card-small story-prompt-card" role="dialog" aria-modal="false" aria-label="${esc(prompt.text)}">
+          <h2 class="dialog-title">${esc(prompt.text)}</h2>
+          <div class="dialog-actions">
+            <button class="btn btn-primary" data-action="story-prompt-yes" type="button">${esc(prompt.yes || "כן")}</button>
+            <button class="btn" data-action="story-prompt-no" type="button">${esc(prompt.no || "לא")}</button>
+          </div>
+        </section>
+      </div>`;
+  }
+
+  function answerStoryPromptYes() {
+    if (!currentPanel().prompt) return;
+    state.storyPromptMinimized = null;
+    nextPanel();
   }
 
   // The numeric-answer box for a gating story panel. The value is kept live in
@@ -14619,13 +14897,119 @@
     }, true);
   }
 
+  // ---- Naomi Livesay's help (2.5's arithmetic tasks) ------------------------
+  // The first hint asked for in an arithmetic task leaves the workbench for the
+  // warehouse: "try more, or go find Livesay?". Going walks through the corridor
+  // (art not ready: the warehouse stands in) to the human computers' office,
+  // where she sends the learner back; then the hint opens as usual, with her
+  // portrait in the top-left corner, and closing it brings her one line. From
+  // then on every arithmetic hint just shows the portrait.
+  const LIVESAY_ASK_TEXT = "אתה רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?";
+  const LIVESAY_OFFICE_TEXT = "הי, אתה הבחור של פרופסור פון-נוימן. אתה יכול לחזור לעמדה שלך, אגש אליך עוד מספר דקות.";
+  const LIVESAY_ALONE_TEXT = "בפעם הבאה תנסה להסתדר לבד, אנחנו לא רוצים שאנשים יתחילו לשאול שאלות.";
+  const LIVESAY_SLIDES = ["assets/hints/livesay/warehouse.svg", "assets/hints/livesay/corridor.svg", "assets/hints/livesay/office.svg"];
+  // The corridor's way on is its entrance door (the "computers" door on the left),
+  // in percent of the 1448x1086 slide; there is no המשך button on that slide.
+  const LIVESAY_DOOR = { left: 15.9, top: 0.9, width: 21.4, height: 85.6 };
+  // The office slide's info zones (Livesay, Mici Teller, the slide rules): the
+  // same "panel-object" windows as on the story slides. The rects in office.svg
+  // place them; these percentages are the fallback.
+  const LIVESAY_OFFICE_PANEL = {
+    image: "assets/hints/livesay/office.svg",
+    hotspots: [
+      { action: "panel-object", objectId: "naomiLivesay", ariaLabel: "נעמי לייבסיי", left: 65.3, top: 20.3, width: 22.1, height: 34.1 },
+      { action: "panel-object", objectId: "miciTeller", ariaLabel: "מיצי טלר", left: 13.8, top: 37.8, width: 30.4, height: 62.2 },
+      { action: "panel-object", objectId: "slideRule", ariaLabel: "סרגל לוגריתמי", left: 51.8, top: 79.2, width: 37.3, height: 18.9 },
+      { action: "panel-object", objectId: "slideRuleHeld", ariaLabel: "סרגל לוגריתמי", left: 72.2, top: 54.5, width: 17.6, height: 9.0 }
+    ]
+  };
+
+  // Livesay belongs to the arithmetic exercises of the binary booklet only, as
+  // opened in the 2.5 warehouse: not a booklet solution played from the
+  // explanations menu, and no other task.
+  function livesayHere() {
+    const nb = state.notebook;
+    return state.screen === "notebook" && nb?.variant === "binary" && !nb.fromExplanations
+      && state.chapterId === "chapter-8" && !state.explanationReplay;
+  }
+
+  function renderLivesayVisit() {
+    const visit = state.livesayVisit || {};
+    const step = Math.min(Math.max(Number(visit.step) || 0, 0), 2);
+    // The office slide has a girl version ("הי, את הבחורה של פרופסור פון-נוימן").
+    const rawImage = step === 2 && isFemalePlayer() ? "assets/hints/livesay/office_female.svg" : LIVESAY_SLIDES[step];
+    const image = window.I18N ? window.I18N.asset(rawImage) : rawImage;
+    const ask = step === 0 ? `
+        <div class="dialog-overlay story-prompt-overlay" role="presentation">
+          <section class="dialog-card dialog-card-small story-prompt-card" role="dialog" aria-modal="false" aria-label="${esc(LIVESAY_ASK_TEXT)}">
+            <h2 class="dialog-title livesay-ask-title">${esc(adaptGender(LIVESAY_ASK_TEXT))}</h2>
+            <div class="dialog-actions">
+              <button class="btn" data-action="livesay-try-more" type="button">לנסות עוד</button>
+              <button class="btn btn-primary" data-action="livesay-go" type="button">ללכת לחפש את נעמי לייבסיי</button>
+            </div>
+          </section>
+        </div>` : "";
+    app.innerHTML = `
+      ${topbar()}
+      <main class="screen story-screen livesay-visit-screen">
+        <section class="image-stage image-stage-no-year">
+          <div class="image-frame">
+            <div class="image-shell">
+              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${["המחסן", "המסדרון", "משרד המחשבים"][step]}" role="img"></object>
+              ${step === 2 ? renderHotspots(LIVESAY_OFFICE_PANEL) + renderPanelObjectPopover(LIVESAY_OFFICE_PANEL) : ""}
+              ${step === 1 ? `<button class="panel-hotspot livesay-door" data-action="livesay-door" type="button" aria-label="הדלת לחדר המחשבים" style="left:${LIVESAY_DOOR.left}%;top:${LIVESAY_DOOR.top}%;width:${LIVESAY_DOOR.width}%;height:${LIVESAY_DOOR.height}%"></button>` : ""}
+            </div>
+          </div>
+        </section>
+        <div class="panel-spinner" data-panel-spinner aria-hidden="true"><span class="panel-spinner-icon">⏳</span></div>
+        <section class="controls">
+          ${step === 2 ? navButton("livesay-next", "arrow-left", "המשך", { primary: true }) : ""}
+          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+        </section>
+        ${ask}
+      </main>`;
+    setupPanelStage(image);
+  }
+
+  function livesayVisitNext() {
+    const visit = state.livesayVisit;
+    if (!visit) return;
+    if ((Number(visit.step) || 0) < 2) {
+      const step = (Number(visit.step) || 0) + 1;
+      setState({ livesayVisit: { ...visit, step }, replayNonce: state.replayNonce + 1 }, false);
+      if (step === 2) speak(adaptGender(LIVESAY_OFFICE_TEXT));
+      return;
+    }
+    // Back at the workbench: the hint the learner asked for opens now.
+    setState({ livesayVisit: null, livesayMet: true, livesayBubblePending: true, panelObjectDialog: null }, false);
+    binOpenHints();
+    if (state.notebook?.dialog !== "hints" && state.livesayBubblePending) {
+      setState({ livesayBubblePending: false, livesayBubble: true }, false);
+    }
+  }
+
+  // Her portrait (top-left) while an arithmetic hint is open, and her line once
+  // the first one closes; a click anywhere takes both away.
+  function renderLivesayCorner() {
+    if (!state.livesayMet || !livesayHere()) return "";
+    const hintOpen = state.notebook?.dialog === "hints";
+    const bubble = state.livesayBubble;
+    if (!hintOpen && !bubble) return "";
+    return `
+      ${bubble ? `<button class="livesay-dismiss" data-action="livesay-dismiss" type="button" aria-label="סגור"></button>` : ""}
+      <div class="livesay-corner${bubble ? " is-speaking" : ""}" aria-hidden="${bubble ? "false" : "true"}">
+        <img class="livesay-portrait" src="assets/hints/livesay/portrait.png" alt="נעמי לייבסיי" />
+        ${bubble ? `<div class="livesay-bubble" role="status">${esc(adaptGender(LIVESAY_ALONE_TEXT))}</div>` : ""}
+      </div>`;
+  }
+
   function renderHintSlides() {
     if (!state.hintSlides) return;
     const slides = hintSlidesList();
     if (!slides.length) return;
     preloadHintSlides(slides);
     const index = Math.min(Math.max(Number(state.hintSlides.index) || 0, 0), slides.length - 1);
-    const imageSrc = `${slides[index]}?r=${state.replayNonce}`;
+    const imageSrc = `${window.I18N ? window.I18N.asset(slides[index]) : slides[index]}?r=${state.replayNonce}`;
     const inlineChapterHint = postTasksXorHintSlidesActive();
 
     app.innerHTML = `
@@ -15182,7 +15566,7 @@
   function exitSubtractionDemoToStory() {
     const chapter = chapterById("chapter-9");
     const scene = sceneByChapter(chapter);
-    const idx = panelIndexByImage(scene, "145_2.6_alu-done-2.svg");
+    const idx = panelIndexByImage(scene, "148_2.6_alu-done-2.svg");
     setState({
       ...transientUiClearPatch(),
       screen: "story",
@@ -17255,7 +17639,7 @@
   // menu). Used to resume the plot when the booklet is already finished.
   function bitsRangeEntranceIndex() {
     const scene = SCENES["arithmetic"];
-    return scene ? scene.panels.findIndex((p) => p.image && p.image.includes("121_2.5_bits-1.svg")) : -1;
+    return scene ? scene.panels.findIndex((p) => p.image && p.image.includes("124_2.5_bits-1.svg")) : -1;
   }
   function onSlideBeforeBitsRange() {
     const vn = bitsRangeEntranceIndex();
@@ -17278,7 +17662,7 @@
 
   function goToBitsRange(extra = {}) {
     const scene = SCENES["arithmetic"];
-    const vnIndex = scene ? scene.panels.findIndex((p) => p.image && p.image.includes("121_2.5_bits-1.svg")) : -1;
+    const vnIndex = scene ? scene.panels.findIndex((p) => p.image && p.image.includes("124_2.5_bits-1.svg")) : -1;
     if (vnIndex < 0) return false;
     setState({
       ...transientUiClearPatch(),
@@ -17495,8 +17879,12 @@
   // isolate a left-to-right math run so digits/operators keep their order
   // inside the surrounding right-to-left Hebrew.
   function binParagraphsHtml(text) {
-    return String(text).split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
-      const safe = esc(p)
+    // English: translate the whole marked-up sentence here, before the @[...] runs
+    // split it into pieces the page observer could only translate one by one.
+    const en = Boolean(window.I18N && window.I18N.isEn());
+    const whole = en ? window.I18N.tr(String(text)) : String(text);
+    return whole.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
+      const safe = esc(en ? window.I18N.tr(p) : p)
         .replace(/@\[([^\]]+)\]/g, '<span class="bin-ltr" dir="ltr">$1</span>')
         .replace(/\*([^*]+)\*/g, "<strong>$1</strong>");
       return `<p>${safe}</p>`;
@@ -17708,6 +18096,8 @@
     const nb = state.notebook;
     const unlocked = binUnlockedHints(nb);
     if (unlocked <= 0 && !binSolutionAvailable(nb)) return;
+    // The first hint of the booklet is a trip to Naomi Livesay instead.
+    if (livesayHere() && !state.livesayMet) return setState({ livesayVisit: { step: 0 } }, false);
     const solutionSlot = binHintList(nb).length;
     const hintIndex = binSolutionAvailable(nb) ? solutionSlot : unlocked - 1;
     setState({ notebook: { ...nb, dialog: "hints", hintIndex, hintUsed: true, hintsSeen: Math.max(nb.hintsSeen || 0, unlocked) } });
@@ -17720,6 +18110,9 @@
   }
   function binCloseHints() {
     const nb = state.notebook;
+    if (state.livesayBubblePending) {
+      return setState({ notebook: { ...nb, dialog: null }, livesayBubblePending: false, livesayBubble: true });
+    }
     setState({ notebook: { ...nb, dialog: null } });
   }
 
@@ -18342,6 +18735,7 @@
         <div class="notebook-page bin-notebook-page">${rows.join("")}</div>
         <div class="notebook-footer">${footer}</div>
         ${inGrid ? "" : renderBinaryDialog(nb)}
+        ${renderLivesayCorner()}
       </main>`;
   }
 
@@ -18404,6 +18798,12 @@
   }
 
   function render() {
+    // The settings menu changed the language: switch before anything is drawn.
+    if (window.I18N && state.settings && state.settings.language && state.settings.language !== window.I18N.lang) {
+      window.I18N.set(state.settings.language);
+      // Whatever this render does not rebuild (the sign-in chip, dialogs outside #app).
+      setTimeout(() => (window.I18N.isEn() ? translateTree(document.body) : restoreTree(document.body)), 0);
+    }
     // A full render rebuilds the board from scratch, so last tick's per-component
     // markup no longer describes what is on screen.
     clockComponentHtml = null;
@@ -18434,6 +18834,7 @@
       achievementUnlockAnimationPending = null;
       requestAnimationFrame(() => playAchievementUnlockAnimation(achId));
     }
+    if (state.livesayVisit) return renderLivesayVisit();
     if (state.hintSlides) return renderHintSlides();
     if (state.screen === "menu") return renderMenu();
     if (state.screen === "explanations") return renderExplanationsMenu();
@@ -18626,14 +19027,14 @@
 
     // The 2.6 closing monologue's teaser slide ("הנה תראה משהו מגניב:") leads into
     // the scripted subtraction demo on the workbench (not another story panel).
-    if (state.screen === "story" && String(currentPanel()?.image || "").includes("145_2.6_alu-done-2.svg")) {
+    if (state.screen === "story" && String(currentPanel()?.image || "").includes("148_2.6_alu-done-2.svg")) {
       return openSubtractionDemo();
     }
     // Chapter 3.1 (flip-flop): panel130's "המשך" ("הנה, תנסה לחבר את ה-NOT
     // במעגל") hands the player straight into the clocked (sequential) table. Keyed
     // to panel130 specifically — the warehouse "more memory" panels (131–134) come
     // AFTER the table (reached from finishMuxDemo) and must NOT re-enter it.
-    if (state.screen === "story" && state.chapterId === "chapter-10" && String(currentPanel()?.image || "").includes("148_3.1_try-not-loop.svg")) {
+    if (state.screen === "story" && state.chapterId === "chapter-10" && String(currentPanel()?.image || "").includes("151_3.1_try-not-loop.svg")) {
       return enterClockedTable();
     }
 
@@ -18641,14 +19042,19 @@
     // closing message (what replaced the punched tape, and where RAM sits beside
     // long-term storage), and dismissing THAT is what walks on into 3.4.
     if (state.screen === "story"
-        && String(currentPanel()?.image || "").includes("163_3.3_ram-volatile.svg")) {
+        && String(currentPanel()?.image || "").includes("166_3.3_ram-volatile.svg")) {
       return setState({ aluIntroDialog: { page: 0, taskId: RAM_OUTRO_KEY }, infoDialog: null });
     }
 
     if (shouldShowPostTasksXorHint()) return openPostTasksXorHintSlides();
 
     if (state.panelIndex < scene.panels.length - 1) {
-      return setState({ panelIndex: stepOverHiddenPanels(state.panelIndex + 1, 1), started: true, replayNonce: state.replayNonce + 1, dialog: null, panelAnswer: null }, true);
+      const to = stepOverHiddenPanels(state.panelIndex + 1, 1);
+      // Everything left in the scene is hidden (the epilogue for a younger
+      // player): the scene is over, as if this were its last slide.
+      if (!panelHiddenAtIndex(scene, to)) {
+        return setState({ panelIndex: to, started: true, replayNonce: state.replayNonce + 1, dialog: null, panelAnswer: null }, true);
+      }
     }
 
     if (isHelpDecisionPoint()) return setState({ dialog: "helpPrompt" });
@@ -18668,11 +19074,9 @@
       }, true);
     }
 
-    // Past the last slide of the last chapter the story stops. Say so in a plain
-    // window rather than staging it over the night desert — the player has just
-    // watched the closing slides, and another full-frame scene would read as the
-    // story going on.
-    return setState({ infoDialog: { message: CONTINUE_SOON_TEXT, plain: true } });
+    // Past the last slide of the last chapter (5.3's "קיבלת") the game is over:
+    // המשך leads back to the main menu, with the closing letter over it.
+    return setState({ ...transientUiClearPatch(), ...leaveExplanationPatch(), screen: "menu", gameEndDialog: true });
   }
 
   function previousPanel() {
@@ -19283,7 +19687,7 @@
     // The FF explanation ends chapter 3.1 and opens chapter 3.2 (רגיסטרים),
     // whose first slide is panel131 ("we need much more memory").
     const scene = SCENES["registers"];
-    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("149_3.2_more-memory.svg"));
+    const idx = scene.panels.findIndex((p) => String(p.image || "").includes("152_3.2_more-memory.svg"));
     setState({
       ...transientUiClearPatch(),
       screen: "story",
@@ -22748,7 +23152,7 @@
         const allMemoryDone = (typeof MEMORY_TASKS !== "undefined" ? MEMORY_TASKS : []).every((t) => completedTasks.includes(t.id));
         if (allMemoryDone) {
           const scene = SCENES["registers"];
-          const idx = scene.panels.findIndex((p) => String(p.image || "").includes("154_3.2_good-work.svg"));
+          const idx = scene.panels.findIndex((p) => String(p.image || "").includes("157_3.2_good-work.svg"));
           return setState({
             screen: "story", chapterId: "chapter-11", sceneId: "registers",
             panelIndex: idx >= 0 ? idx : scene.panels.length - 1,
@@ -22844,18 +23248,18 @@
   // slide that opens once the last RAM card is built, to the last slide of the
   // chapter — whose "המשך" opens the closing message rather than walking on.
   function ramStoryStartIndex() {
-    const index = panelIndexByImage(SCENES["ram"], "160_3.3_ram-thousand.svg");
+    const index = panelIndexByImage(SCENES["ram"], "163_3.3_ram-thousand.svg");
     return Number.isInteger(index) && index >= 0 ? index : 0;
   }
 
   function ramStoryEndIndex() {
-    const index = panelIndexByImage(SCENES["ram"], "163_3.3_ram-volatile.svg");
+    const index = panelIndexByImage(SCENES["ram"], "166_3.3_ram-volatile.svg");
     return Number.isInteger(index) && index >= 0 ? index : SCENES["ram"].panels.length - 1;
   }
 
   function ramEpilogueTarget() {
     const chapter = chapterById("chapter-12");
-    const index = panelIndexByImage(SCENES["ram"], "160_3.3_ram-thousand.svg");
+    const index = panelIndexByImage(SCENES["ram"], "163_3.3_ram-thousand.svg");
     return Number.isInteger(index) && index >= 0 ? storyTarget(chapter, index) : null;
   }
 
@@ -24570,7 +24974,7 @@
       };
       if (allMemoryDone) {
         const scene = SCENES["registers"];
-        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("154_3.2_good-work.svg"));
+        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("157_3.2_good-work.svg"));
         return setState({
           screen: "story", chapterId: "chapter-11", sceneId: "registers",
           panelIndex: idx >= 0 ? idx : scene.panels.length - 1, started: true,
@@ -24799,7 +25203,7 @@
       const allMemoryDone = (typeof MEMORY_TASKS !== "undefined" ? MEMORY_TASKS : []).every((t) => completedTasks.includes(t.id));
       if (allMemoryDone) {
         const scene = SCENES["registers"];
-        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("154_3.2_good-work.svg"));
+        const idx = scene.panels.findIndex((p) => String(p.image || "").includes("157_3.2_good-work.svg"));
         return setState({
           screen: "story", chapterId: "chapter-11", sceneId: "registers",
           panelIndex: idx >= 0 ? idx : scene.panels.length - 1,
@@ -25730,9 +26134,9 @@
     // learner is standing in is the one that only exists BECAUSE it was written.
     // Step back to the room as it was, so the counters are on the floor again.
     const backToRoom = state.screen === "story"
-      && panelImageIs(currentPanel(), "274_5.1_demo-room-done.svg")
+      && panelImageIs(currentPanel(), "277_5.1_demo-room-done.svg")
       && idSet.has("demo-infinite-loop")
-      ? { panelIndex: Math.max(panelIndexByImage(currentScene(), "273_5.1_demo-room.svg"), 0),
+      ? { panelIndex: Math.max(panelIndexByImage(currentScene(), "276_5.1_demo-room.svg"), 0),
           replayNonce: state.replayNonce + 1 }
       : {};
     setState({
@@ -26067,8 +26471,8 @@
     const scene = currentScene();
     if (!scene) return null;
     const afterLibrary = panelIndexByImage(scene, "115_2.5_library-vn.svg");
-    const booklet = panelIndexByImage(scene, "120_2.5_workshop.svg");
-    const noteTasks = panelIndexByImage(scene, "134_2.5_worktable.svg");
+    const booklet = panelIndexByImage(scene, "123_2.5_workshop.svg");
+    const noteTasks = panelIndexByImage(scene, "137_2.5_worktable.svg");
     const p = state.panelIndex;
     if (afterLibrary >= 0 && p < afterLibrary) return afterLibrary;
     if (booklet >= 0 && p < booklet) return booklet;
@@ -26082,7 +26486,7 @@
   // the closing monologue and the subtraction demo — "דלג" jumps to chapter 3.1.
   function aluWorktablePanelIndex() {
     const scene = currentScene();
-    return scene ? panelIndexByImage(scene, "140_2.6_alu-worktable.svg") : -1;
+    return scene ? panelIndexByImage(scene, "143_2.6_alu-worktable.svg") : -1;
   }
   function aluAtWorktable() {
     if (currentChapter()?.id !== "chapter-9") return false;
@@ -26136,7 +26540,10 @@
     }
     const worktableIndex = panelIndexByImage(scene, "102_2.4_worktable.svg");
     const nextWorktableIndex = panelIndexByImage(scene, "109_2.4_worktable-next.svg");
-    const lastIndex = Math.max(scene.panels.length - 1, 0);
+    // The scene's last slide — not counting an epilogue (5.3's Berlin slides),
+    // which דלג never jumps into: it stops on the last slide of the story itself.
+    let lastIndex = Math.max(scene.panels.length - 1, 0);
+    while (lastIndex > 0 && scene.panels[lastIndex]?.epilogue) lastIndex -= 1;
     // Past the next-tasks worktable (the closing "go to sleep" monologue) → skip
     // to the end of the scene.
     if (nextWorktableIndex >= 0 && state.panelIndex > nextWorktableIndex) return lastIndex;
@@ -26238,7 +26645,7 @@
   // browser tab, without handing the opened page a reference back to us.
   function openExternalUrl(url) {
     if (!url) return;
-    window.open(url, "_blank", "noopener,noreferrer");
+    window.open(window.I18N ? window.I18N.url(url) : url, "_blank", "noopener,noreferrer");
   }
 
   // A converter that is wired to nothing loses its fixed width, so it is free to
@@ -27941,6 +28348,49 @@
 
   // The number typed over an instruction: Enter turns it into the eleven bits
   // under it, Escape (or a number these bits cannot hold) drops it.
+  // Livesay's visit lies over the workbench: its keys are its own (the board
+  // underneath must not hear them). Captured first, before every other handler.
+  // English reads left to right: → is "next" and ← is "back", the mirror of the
+  // Hebrew keys every handler below is written for. Swap the two before they see
+  // them — except in typing fields and in the notebook's grid of cells, where the
+  // arrows move spatially.
+  window.addEventListener("keydown", (event) => {
+    if (!(window.I18N && window.I18N.isEn()) || event.__i18nSwapped) return;
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    const t = event.target;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    const nb = state.notebook;
+    if (nb && nb.active && nb.dialog !== "walkthrough") return;
+    event.stopImmediatePropagation();
+    event.preventDefault();
+    const key = event.key === "ArrowLeft" ? "ArrowRight" : "ArrowLeft";
+    const swapped = new KeyboardEvent("keydown", {
+      key, code: key, bubbles: true, cancelable: true,
+      shiftKey: event.shiftKey, ctrlKey: event.ctrlKey, altKey: event.altKey, metaKey: event.metaKey, repeat: event.repeat
+    });
+    swapped.__i18nSwapped = true;
+    (t && t.dispatchEvent ? t : document).dispatchEvent(swapped);
+  }, true);
+
+  document.addEventListener("keydown", (event) => {
+    if (!state.gameEndDialog || state.screen !== "menu") return;
+    if (event.key === "Escape" || event.key === "Enter") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      setState({ gameEndDialog: false });
+    }
+  }, true);
+
+  document.addEventListener("keydown", (event) => {
+    if (!state.livesayVisit) return;
+    if (event.key === "Tab" || event.metaKey || event.ctrlKey || event.altKey) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    if ((Number(state.livesayVisit.step) || 0) === 2 && (event.key === "ArrowLeft" || event.key === " " || event.key === "Enter")) {
+      livesayVisitNext();
+    }
+  }, true);
+
   document.addEventListener("keydown", (event) => {
     const box = event.target.closest && event.target.closest(".prog-number-input");
     if (!box) return;
@@ -28644,6 +29094,16 @@
   let pendingConverterDigit = null;
 
   document.addEventListener("click", (event) => {
+    // A language flag: switch in place (the address is rewritten, nothing reloads).
+    const flag = event.target.closest && event.target.closest("[data-set-lang]");
+    if (flag && event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      const language = flag.getAttribute("data-set-lang");
+      if (state.settings.language !== language) setState({ settings: { ...state.settings, language } });
+      // Already in that language: still put it in the address, so it can be sent.
+      else if (window.I18N) window.I18N.set(language);
+      return;
+    }
     if (suppressNextClick) {
       suppressNextClick = false;
       event.preventDefault();
@@ -28889,9 +29349,9 @@
         !state.dialog &&
         !state.taskDialog &&
         !state.bitDialog &&
-        !currentPanel().question &&
+        !panelGated(currentPanel()) &&
         event.target.closest(".image-shell") &&
-        !panelHotspots(currentPanel()).length
+        !panelHotspots(currentPanel()).filter((h) => !figureHotspot(h)).length
       ) {
         event.preventDefault();
         // During a story-panel explanation replay a plain click advances the
@@ -28951,7 +29411,7 @@
     // click anywhere outside it just closes it (and a click on another object's
     // zone opens that one instead). Its own two actions pass through.
     if (state.panelObjectDialog && !isGlobalNavigationAction(action)
-        && !["panel-object", "panel-object-link", "panel-object-take"].includes(action)) {
+        && !["panel-object", "panel-object-link", "panel-object-take", "story-prompt-restore"].includes(action)) {
       event.preventDefault();
       return setState({ panelObjectDialog: null }, false);
     }
@@ -29045,6 +29505,7 @@
     }
     if (action === "pace-dialog-ok") return setState({ paceDialog: false });
     if (action === "info-dialog-ok") return setState({ infoDialog: null });
+    if (action === "game-end-close") return setState({ gameEndDialog: false });
     if (action === "buses-note") return openBusesNote();
     if (action === "buses-note-close") return setState({ busesNoteList: false });
     if (action === "bus-note-task") return handleBusNoteTask(Number(button.dataset.taskIndex));
@@ -29207,6 +29668,14 @@
     if (action === "bit-info-open") return openBitDialog(false);
     if (action === "bit-dialog-next") return advanceBitDialog();
     if (action === "bit-dialog-ok") return finishBitDialog();
+    if (action === "livesay-try-more") return setState({ livesayVisit: null }, false);
+    if (action === "livesay-go") return setState({ livesayVisit: { ...state.livesayVisit, step: 1 }, replayNonce: state.replayNonce + 1 }, false);
+    if (action === "livesay-next") return livesayVisitNext();
+    if (action === "livesay-door") return livesayVisitNext();
+    if (action === "livesay-dismiss") return setState({ livesayBubble: false, livesayBubblePending: false }, false);
+    if (action === "story-prompt-yes") return answerStoryPromptYes();
+    if (action === "story-prompt-no") return setState({ storyPromptMinimized: currentPanel().image || null, panelObjectDialog: null }, false);
+    if (action === "story-prompt-restore") return setState({ storyPromptMinimized: null, panelObjectDialog: null }, false);
     if (action === "dialog-yes") return continueInteractiveDialog();
     if (action === "dialog-no") return rejectInteractiveDialog();
     if (action === "panel-hotspot") return activatePanelHotspot();
@@ -30186,6 +30655,14 @@
     // A gating question panel: Enter submits the answer; the "next" keys are
     // blocked until it is right. Typing/arrows inside the answer box are left to
     // the input itself.
+    // A yes/no box: Enter answers כן while it is open; the "next" keys stay blocked
+    // (כן is the way on), the back key still goes back.
+    if (currentPanel().prompt) {
+      if (event.key === "Enter" && storyPromptOpen(currentPanel())) { event.preventDefault(); return answerStoryPromptYes(); }
+      if (event.key === "ArrowRight") { event.preventDefault(); return previousPanel(); }
+      if (event.key === "ArrowLeft" || event.key === " ") { event.preventDefault(); return; }
+      return;
+    }
     if (currentPanel().question) {
       if (event.key === "Enter") { event.preventDefault(); return checkPanelAnswer(); }
       if (event.target && event.target.closest && event.target.closest(".panel-question-input")) return;
@@ -30223,6 +30700,8 @@
     if (workspaceNandMonologueActive()) requestAnimationFrame(positionWorkspaceNandMonologue);
   });
 
+  installFeminineObserver();
+  installTranslationObserver();
   render();
   loadMuxSolutionLayouts();
   loadSvgPinDefinitions().then((changed) => {

@@ -14,4 +14,18 @@
          preserveAspectRatio="none"
          href="064_1.3_oppenheimer-von-neumann-1943.jpg"
          xlink:href="064_1.3_oppenheimer-von-neumann-1943.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-losAlamos"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="losAlamos"
+     data-aria-label="לוס אלמוס"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="600.00"
+     y="700.00"
+     width="700.00"
+     height="130.00" />
 </svg>

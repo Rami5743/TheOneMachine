@@ -42,6 +42,20 @@
      preserveAspectRatio="none"
      href="075_2.1_ch4-intro.jpg"
      xlink:href="075_2.1_ch4-intro.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="217.00"
+     y="45.00"
+     width="296.00"
+     height="604.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"

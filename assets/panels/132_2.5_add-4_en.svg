@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="1448"
+   height="1086"
+   viewBox="0 0 1448 1086"
+   preserveAspectRatio="xMidYMid meet"
+   id="svg1"
+   sodipodi:docname="132_2.5_add-4_en.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.89502762"
+     inkscape:cx="1027.9012"
+     inkscape:cy="275.4105"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="1432"
+     inkscape:window-y="879"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="text-bubble-layer" />
+  <defs
+     id="defs1" />
+  <image
+     id="raster-base"
+     x="0"
+     y="0"
+     width="1448"
+     height="1086"
+     preserveAspectRatio="none"
+     href="119_2.5_workshop-vn-reviewed.jpg"
+     xlink:href="119_2.5_workshop-vn-reviewed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="205.00"
+     y="75.00"
+     width="302.00"
+     height="589.00" />
+  <g
+     id="text-bubble-layer"
+     inkscape:groupmode="layer"
+     inkscape:label="Text bubble">
+    <path
+       id="speech-bubble"
+       d="m 484.23165,45.006193 h 858.27325 c 13.3793,0 24.2254,12.442721 24.2254,27.791596 V 465.85036 c 0,15.34887 -10.8461,27.7916 -24.2254,27.7916 H 823.38798 719.56462 484.23165 c -13.37935,0 -24.22546,-12.44273 -24.22546,-27.7916 V 196.64198 l -67.03704,-17.87654 67.03704,-12.29013 V 72.797789 c 0,-15.348875 10.84611,-27.791596 24.22546,-27.791596 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-width="3.89211"
+       stroke-linejoin="round"
+       stroke-linecap="round"
+       sodipodi:nodetypes="sssssccsscccss" />
+    <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.1px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     x="906.09186"
+     y="103.86530"
+     id="bubble-text"
+     ><tspan x="913.1" y="94.9" sodipodi:role="line">There's just one small problem: the sum of two 16-digit</tspan><tspan x="913.1" y="145.7" sodipodi:role="line">numbers is sometimes 17 digits long. We'll ignore the</tspan><tspan x="913.1" y="196.6" sodipodi:role="line">leading digit, because in a computer all the connections</tspan><tspan x="913.1" y="247.4" sodipodi:role="line">are fixed, and we can't extend them forever. As long as</tspan><tspan x="913.1" y="298.3" sodipodi:role="line">all the numbers involved (including the result) don't go</tspan><tspan x="913.1" y="349.1" sodipodi:role="line">over 64,000, it'll be fine. If we go past the allowed size,</tspan><tspan x="913.1" y="399.9" sodipodi:role="line">it will lead to an error called integer overflow. Let's try to</tspan><tspan x="913.1" y="450.8" sodipodi:role="line">avoid that...</tspan></text>
+  </g>
+</svg>

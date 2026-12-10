@@ -5,7 +5,7 @@
 //   node tools/make-slide.js <outSvgPath> <jpgBasename> "<line1>|<line2>|..."
 //
 // The geometry below is taken VERBATIM from the hand-corrected reference slide
-// (154_3.2_good-work.svg): a 621-wide bubble centred at x=774, with
+// (157_3.2_good-work.svg): a 621-wide bubble centred at x=774, with
 // soft cubic corners and a SLIM tail on the left edge pointing left toward the
 // speaker. Do not "improve" these numbers — the earlier generated bubbles were
 // rejected precisely because their tail was oversized and mis-shaped.
@@ -59,7 +59,7 @@ function build(jpg, lines, LEFT = DEF_LEFT, RIGHT = DEF_RIGHT, tip = null, baseW
     // The base defaults to the reference slide's (TAIL_LOWER - TAIL_UPPER ≈ 22),
     // which is right for a SHORT tail. A tail that has to cross the frame to
     // reach the speaker needs a wider base or it reads as a spike rather than
-    // speech — the hand-made 236_4.3_fantastic, whose tip is ~90px out, uses 52.
+    // speech — the hand-made 239_4.3_fantastic, whose tip is ~90px out, uses 52.
     // Pass baseWidth for those; a wider one than the reach warrants is a wedge
     // of white, not a tail.
     const base = baseWidth ? Number(baseWidth) : (TAIL_LOWER - TAIL_UPPER);

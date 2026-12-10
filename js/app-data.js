@@ -1677,6 +1677,41 @@ And ו־Not הם כרטיסים שמבצעים חישוב.`,
   };
 
   const PANEL_OBJECTS = {
+    // The human computers' office in Livesay's visit (2.5). Neither woman has a
+    // Hebrew Wikipedia or a Grokipedia page, so they link to English Wikipedia.
+    // The historical figures on the story slides: their Hebrew Wikipedia articles.
+    // `figure` marks a person's info zone: a slide that has only these still
+    // walks on with a plain click (see figureHotspot in app.js).
+    einstein: { label: "אלברט איינשטיין", url: "https://he.wikipedia.org/wiki/אלברט_איינשטיין", figure: true },
+    szilard: { label: "לאו סילארד", url: "https://he.wikipedia.org/wiki/לאו_סילארד", figure: true },
+    oppenheimer: { label: "רוברט אופנהיימר", url: "https://he.wikipedia.org/wiki/רוברט_אופנהיימר", figure: true },
+    roosevelt: { label: "פרנקלין דלאנו רוזוולט", url: "https://he.wikipedia.org/wiki/פרנקלין_דלאנו_רוזוולט", figure: true },
+    vonNeumann: { label: "ג'ון פון נוימן", url: "https://he.wikipedia.org/wiki/ג'ון_פון_נוימן", figure: true },
+    feynman: { label: "ריצ'רד פיינמן", url: "https://he.wikipedia.org/wiki/ריצ'רד_פיינמן", figure: true },
+    naomiLivesay: {
+      label: "נעמי לייבסיי",
+      figure: true,
+      url: "https://ahf.nuclearmuseum.org/ahf/profile/naomi-livesay/"
+    },
+    miciTeller: {
+      label: "מיצי טלר",
+      figure: true,
+      url: "https://grokipedia.com/page/Augusta_H._Teller"
+    },
+    slideRule: {
+      label: "סרגל לוגריתמי",
+      url: "https://he.wikipedia.org/wiki/סרגל_חישוב"
+    },
+    slideRuleHeld: {
+      label: "סרגל לוגריתמי",
+      url: "https://he.wikipedia.org/wiki/סרגל_חישוב"
+    },
+    // Places on story slides. Like the figures they are marked `figure`: an info
+    // zone that a plain click on the rest of the slide walks past (it advances).
+    berkeley: { label: "אוניברסיטת קליפורניה בברקלי", url: "https://he.wikipedia.org/wiki/אוניברסיטת_קליפורניה_בברקלי", figure: true },
+    ias: { label: "המכון למחקר מתקדם", url: "https://he.wikipedia.org/wiki/המכון_למחקר_מתקדם", figure: true },
+    resoluteDesk: { label: "שולחן הרזולוט", url: "https://he.wikipedia.org/wiki/שולחן_הרזולוט", figure: true },
+    losAlamos: { label: "המעבדה הלאומית לוס אלמוס", url: "https://he.wikipedia.org/wiki/המעבדה_הלאומית_לוס_אלמוס", figure: true },
     dosimeter: {
       label: "תא עיפרון",
       url: "https://grokipedia.com/page/quartz_fiber_dosimeter",

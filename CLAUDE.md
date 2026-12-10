@@ -127,7 +127,7 @@ We do NOT push to main casually — but when I explicitly ask to push to main / 
 ## Panel / SVG convention (IMPORTANT)
 
 **File names are the running order.** A panel is named
-`NNN_<chapter>_<slug>.svg` — `001_1.1_einstein-letter.svg`, `235_4.2_build-room.svg`
+`NNN_<chapter>_<slug>.svg` — `001_1.1_einstein-letter.svg`, `238_4.2_build-room.svg`
 — where NNN is the slide's position in the WHOLE game, counted through CHAPTERS
 in order and each scene's panels in order. So sorting the folder by name is
 reading the game front to back, and the chapter is on the file. Its raster carries
@@ -147,17 +147,18 @@ In `js/data.js` a panel is `{ image, read, ... }`:
 - optional `hotspots: [{ariaLabel, action, left, top, width, height}]` (percent).
 - interactive extras that CANNOT be baked into art are HTML rendered by `renderStory`: `cornerLink` (a red teaser link → an action) and `question` (`{answer, wrong}`, a numeric-answer gate that blocks המשך / plain-click / arrow-nav until correct; state in `state.panelAnswer`).
 - `unlocksExplanation: "<id>"` unlocks an explanation just by reaching the slide.
+- `minAge: N` hides the slide from players younger than N (stepped over like any hidden panel; if nothing visible is left the scene ends there). `epilogue: true` keeps דלג from landing on it or skipping back from it. Used by 5.3's Berlin epilogue (321–322, age 14+).
 - The renderer uses `<object type="image/svg+xml">`; `panelHeavyUrl()` guesses the `.jpg` for preloading (a wrong guess 404s harmlessly).
 - There is a helper generator approach for making many slide SVGs (wrap Hebrew text, size a rounded bubble+tail, embed the jpg). PIL is available for PNG→JPG.
 
 ### Renaming a panel breaks behaviour SILENTLY — run the audit
 
 Code keys behaviour to panel **file stems**, in two places:
-- `js/app.js` — `panelIndexByImage(scene, "170_3.4_ports-worktable.svg")`,
+- `js/app.js` — `panelIndexByImage(scene, "173_3.4_ports-worktable.svg")`,
   `panelImageIs(panel, …)`, `String(panel.image).includes(…)`: "go back to the
   build room", "is this the worktable slide", "which slide opens the booklet".
 - `js/warehouse-hotspots.js` — `warehouseKind()` maps a slide's stem to a ROOM
-  (`stem === "170_3.4_ports-worktable"`). No match = the slide has **no
+  (`stem === "173_3.4_ports-worktable"`). No match = the slide has **no
   click-zones at all**, so the table/note/converters simply cannot be clicked.
   This is what "I can't click on the table in 3.4" was, twice.
 
@@ -205,19 +206,57 @@ three and had no zones at all.
 
 ## Feature areas (where things live)
 
+- **Girl players (בת)** — `state.settings.gender === "בת"`, `isFemalePlayer()`. Every text a
+  girl sees must address her in the feminine. Three layers:
+  - **Story slides**: a slide whose bubble speaks to the player has a `_female.svg` twin
+    (same bubble, feminine text) and `femaleImage` / `femaleRead` in `data.js`. Slides where
+    characters talk to each other, or quote an instruction, stay as they are.
+  - **App texts**: `genderText(m, f)` for inline pairs; `adaptGender(text)` = the hand-made
+    `feminineTextMap()` entry, else `window.feminizeHebrew(text)` (`js/feminine-text.js`, a
+    rule-based converter: participles after את/אתה, future verbs, imperatives, set phrases).
+  - **Everything else**: `installFeminineObserver()` runs the converter over every text node
+    and `aria-label`/`title`/`placeholder` added to the page while the player is a girl.
+    `[data-gender-keep]` (and inputs, code, `<object>` SVGs) are skipped — put it on any
+    text that must stay as written, e.g. a quoted register signal.
+  A new slide that addresses the player needs its `_female.svg` twin; a new UI string is
+  usually covered by the observer, but check it as a girl.
+- **English version** — Hebrew stays the source; English is a layer over it.
+  - **Choosing it**: the flags at the top right (`langSwitch()`, `[data-set-lang]`) and the
+    language select in Settings set `state.settings.language` ("he" | "en"). An address with
+    `?lang=en` / `?lang=he` wins over the saved setting. `js/i18n.js` (loaded first, sync)
+    sets `<html lang dir>` and exposes `window.I18N` (`isEn()`, `tr()`, `asset()`, `read()`, `url()`).
+  - **Texts**: `js/i18n-en.js` holds the English (`exact`, `patterns` with `{n}` slots, slide
+    `reads`, `assets`, `urls`) — edit it directly. `installTranslationObserver()` translates
+    every text node and `aria-label`/`title`/`placeholder`/`alt`/`data-tooltip` in English, and
+    maps `<a href>` and `window.open` links through `urls`. `[data-i18n-keep]` is left as written.
+    A sentence the page splits into pieces (a link, a bold word or an `@[…]` run inside it) must
+    be translated WHOLE where it is built — see `binParagraphsHtml`, `renderGameEndDialog`,
+    the Nand monologue. Gender does not apply in English.
+  - **Slides**: an English slide is a twin `<name>_en.svg` (same art, English bubble), listed in
+    `assets`; its narration is `reads[<stem>]`. A slide with no twin shows the Hebrew file.
+    Other art with Hebrew words gets a twin too (`assets/components/source_en.svg`).
+    **Never shorten a translation to fit a bubble.** Translate in full; if it does not fit,
+    enlarge the bubble (grow it about its tail tip, or widen it), shrink the font a little
+    (not below ~85%), and only as a last resort split the slide in two.
+  - **Direction**: CSS uses `var(--dir)` / `var(--start-side)`; truth tables mirror in English
+    (inputs first, output last); directional nav icons flip; the arrow keys swap.
+  - **Links in English**: never Hebrew Wikipedia — Grokipedia, else an English alternative.
+  - **A new Hebrew string, slide or link needs its English.** Run `node tools/i18n-coverage.js`
+    after any text change; it fails on every string, slide or Hebrew-Wikipedia link without one.
 - **Achievements** (`ACHIEVEMENTS` in app-data.js; page = `renderAchievements`): two columns (progress/special), "X מתוך Y" counts, earned-first then greyed locked ones (in see-everything). `renderAchievementIcon(id)` returns a unique colourful trophy SVG per achievement. Most unlocks are DERIVED in `syncAchievements()` from persistent state; one-shot ones are unlocked at their event site (`unlockAchievement(id)`), which arms a "new achievement" fly-to-topbar animation. Sibling modules earn achievements via the `APP.unlockAchievement` bridge.
 - **Explanations menu** (`EXPLANATION_SECTIONS`, `EXPLANATION_ITEMS`, `renderExplanationsMenu`, `startExplanation`): sections with in-game vs enrichment columns. Items are story replays, gate solutions, a routing-info dialog, or a paged text dialog ("מילים ובתים" → `renderWordsBytesDialog`, `state.wordsBytesDialog = {page}`). `unlockExplanation(id)` + fly animation.
 - **Binary booklet** (החוברת, chapter 2.5 / `chapter-8`, scene `arithmetic`): stages `["bin2dec","dec2bin","binadd"]` (`BIN_STAGES`). `state.binBookletDone`, `binFirstTryClean`, `binMenuResolved`. `binWalkthroughFinish` handles completion; when all three are first done it calls `goToBitsRange()` (the post-booklet plot dialogue), gated by `state.bitsRangeSeen` (also fired from `openBinaryBooklet` for players who finished earlier). Dev solve: Ctrl+Shift+9.
 - **Task notes** (build-task lists): 2.2/2.3 = `state.taskDialog` (`renderNoteTaskDialog`, `currentNoteTaskDefs()`); 2.4 = `state.busesNoteList` (`renderBusesNoteList`, bus + multibit notes). Each has a "נקה התקדמות" button (`clearNoteProgress`) that wipes that note's completed tasks + first-try/hint bookkeeping (drives the re-do achievements).
 - **Card creation** (createCardUnlocked): `enterCardCreation`/`exitCardCreation`; user cards in `state.savedCards` (type `usercard-N`); download/import as JSON; "My cards" page.
 - **Warehouse hotspots** (`js/warehouse-hotspots.js`): click-zones over story panels, incl. Wikipedia reference links on non-game objects.
+- **Info links** (PANEL_OBJECTS in app-data.js — on objects and on historical figures): link priority is (1) Hebrew Wikipedia, (2) Grokipedia, (3) when neither has the subject, find other sources and offer them to me to choose from. NEVER English Wikipedia.
 
 ## Current plot state
 
 Story runs chapters 1.1–2.5. Chapter 2.5 (`arithmetic` scene) currently ends
 with: library → binary explanation → workshop → the binary booklet → (after
-completing it) the "bits-range" von Neumann dialogue (121_2.5_bits-1–129_2.5_add-4) →
-task handover (130_2.5_handover wordless, 131_2.5_doorway doorway speech, 134_2.5_worktable empty
+completing it) the "bits-range" von Neumann dialogue (124_2.5_bits-1–132_2.5_add-4) →
+task handover (133_2.5_handover wordless, 134_2.5_doorway doorway speech, 137_2.5_worktable empty
 worktable). The worktable's tasks-note zone (`arith-tasks-note`) is a
 placeholder ("המשך יבוא...") — the arithmetic build tasks (2-digit adder,
 3-digit adder, multi-digit adder) are NOT yet implemented.

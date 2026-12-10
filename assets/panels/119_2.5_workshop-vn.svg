@@ -40,8 +40,22 @@
      width="1448"
      height="1086"
      preserveAspectRatio="none"
-     href="119_2.5_workshop-vn.jpg"
-     xlink:href="119_2.5_workshop-vn.jpg" />
+     href="119_2.5_workshop-vn-reviewed.jpg"
+     xlink:href="119_2.5_workshop-vn-reviewed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="205.00"
+     y="75.00"
+     width="302.00"
+     height="589.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"
@@ -65,26 +79,26 @@
        sodipodi:role="line"
        id="bubble-text-line1"
        x="865.33191"
-       y="114.10649">יש כאן כמה תרגילים על השיטה הבינרית. לפני</tspan><tspan
+       y="114.10649">יש כאן כמה תרגילים על השיטה הבינרית.</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line2"
        x="865.33191"
-       y="174.10649">שאתה מלמד את המחשב לעבוד עם השיטה</tspan><tspan
+       y="174.10649">לפני שאתה מלמד את המחשב לעבוד עם</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line3"
        x="865.33191"
-       y="234.10649">הבינרית, כדאי שתכיר אותה טוב בעצמך.</tspan><tspan
+       y="234.10649">השיטה הבינרית, כדאי שתכיר אותה טוב</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line4"
        x="865.33191"
-       y="294.10649">אני הולך עכשיו לפגוש את נילס בוהר. הוא</tspan><tspan
+       y="294.10649">בעצמך. אני הולך עכשיו לפגוש את נילס</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line5"
        x="865.33191"
-       y="354.10649">הגיע מאנגליה. מזל שהוא הצליח לצאת</tspan><tspan
+       y="354.10649">בוהר. הוא הגיע מאנגליה. מזל שהוא הצליח</tspan><tspan
        sodipodi:role="line"
        id="bubble-text-line6"
        x="865.33191"
-       y="414.10649">מדנמרק ברגע האחרון.</tspan></text>
+       y="414.10649">לצאת מדנמרק ברגע האחרון.</tspan></text>
   </g>
 </svg>

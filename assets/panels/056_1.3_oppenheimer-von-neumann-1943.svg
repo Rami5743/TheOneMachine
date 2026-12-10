@@ -40,8 +40,48 @@
      width="1448"
      height="1086"
      preserveAspectRatio="none"
-     href="056_1.3_oppenheimer-von-neumann-1943.jpg"
-     xlink:href="056_1.3_oppenheimer-von-neumann-1943.jpg" />
+     href="056_1.3_oppenheimer-von-neumann-1943-reviewed.jpg"
+     xlink:href="056_1.3_oppenheimer-von-neumann-1943-reviewed.jpg" />
+  <!-- Info click-zones on the people and objects (invisible; editable in Inkscape). -->
+  <rect
+     id="hotspot-panel-object-ias"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="ias"
+     data-aria-label="המכון למחקר מתקדם"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="1079.00"
+     y="62.00"
+     width="245.00"
+     height="206.00" />
+  <rect
+     id="hotspot-panel-object-oppenheimer"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="oppenheimer"
+     data-aria-label="רוברט אופנהיימר"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="45.00"
+     y="302.00"
+     width="619.00"
+     height="603.00" />
+  <rect
+     id="hotspot-panel-object-vonNeumann"
+     data-hotspot="action"
+     data-action="panel-object"
+     data-object-id="vonNeumann"
+     data-aria-label="ג'ון פון נוימן"
+     class="hotspot hotspot-action"
+     pointer-events="none"
+     style="opacity:0;fill:#ffd400"
+     x="799.00"
+     y="256.00"
+     width="604.00"
+     height="649.00" />
   <g
      id="text-bubble-layer"
      inkscape:groupmode="layer"

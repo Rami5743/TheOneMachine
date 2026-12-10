@@ -1,17 +1,45 @@
 <!doctype html>
-<html lang="he" dir="rtl">
+<html lang="he" dir="rtl" data-title-he="המכונה האחת" data-title-en="The One Machine">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>המכונה האחת</title>
+  <script src="js/i18n.js?v=v2-english-3"></script>
+  <link rel="alternate" hreflang="he" href="https://rami5743.github.io/TheOneMachine-dev/" />
+  <link rel="alternate" hreflang="en-US" href="https://rami5743.github.io/TheOneMachine-dev/?lang=en" />
+  <link rel="alternate" hreflang="x-default" href="https://rami5743.github.io/TheOneMachine-dev/" />
   <link rel="icon" type="image/svg" href="assets/icon.svg" />
   <link rel="apple-touch-icon" href="assets/icon.svg" />
-  <link rel="stylesheet" href="css/styles.css?v=v289-tag-drag-1" />
+  <link rel="stylesheet" href="css/styles.css?v=v300-lang-names-5" />
+  <script>
+    // A host such as GitHub Pages lets the browser keep this page for minutes, so a
+    // returning visitor can run an old build. Fetch the page fresh; if its ?v=
+    // versions differ from the ones this copy loaded, reload once (the fetch has
+    // already refreshed the browser's copy).
+    (function () {
+      if (location.protocol === "file:" || !window.fetch) return;
+      var pattern = /(?:src|href)="([^"]*\?v=[^"]*)"/g;
+      var versions = function (html) { var out = [], m; while ((m = pattern.exec(html))) out.push(m[1]); return out.join(" "); };
+      var fresh = fetch(location.pathname, { cache: "reload" }).then(function (r) { return r.ok ? r.text() : ""; });
+      document.addEventListener("DOMContentLoaded", function () {
+        var here = Array.prototype.map.call(document.querySelectorAll('link[href*="?v="], script[src*="?v="]'), function (el) {
+          return el.getAttribute("href") || el.getAttribute("src");
+        }).join(" ");
+        fresh.then(function (html) {
+          var there = versions(html);
+          if (!there || there === here) return;
+          var key = "fresh-reload:" + there;
+          try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) { return; }
+          location.reload();
+        }).catch(function () {});
+      });
+    })();
+  </script>
 </head>
 <body>
   <div id="app" class="app"></div>
-  <script src="js/data.js?v=v155-all-works-art-1" defer></script>
-  <script src="js/app-data.js?v=v664-loop-tag-names-1" defer></script>
+  <script src="js/data.js?v=v171-girl-slides-2" defer></script>
+  <script src="js/app-data.js?v=v668-places-1" defer></script>
   <script src="js/achievements-data.js?v=v14-loop-programmer-1" defer></script>
   <script src="js/achievement-icons.js?v=v11-loop-programmer-1" defer></script>
   <script src="js/medal-achievements.js?v=v1-medalist-1" defer></script>
@@ -20,11 +48,11 @@
   <script src="js/circuit-engine.js?v=v49-cpujump-1" defer></script>
   <script src="js/workbench-model.js?v=v76-nail-fanout-1" defer></script>
   <script src="js/workspace-state.js?v=v58-free-empty-1" defer></script>
-  <script src="js/component-visuals.js?v=v68-pc-bus-reach-1" defer></script>
+  <script src="js/component-visuals.js?v=v69-english-1" defer></script>
   <script src="js/toolbar-view.js?v=v82-computer-group-1" defer></script>
   <script src="js/workspace-chrome-view.js?v=v21-hangar-exit-1" defer></script>
-  <script src="js/nand-monologue-view.js?v=v19-bold-lo2-1" defer></script>
-  <script src="js/task-mode-view.js?v=v89-jmpcnt-bus-table-2" defer></script>
+  <script src="js/nand-monologue-view.js?v=v20-english-1" defer></script>
+  <script src="js/task-mode-view.js?v=v90-english-1" defer></script>
   <script src="js/board-render.js?v=v56-bus-thickness-1" defer></script>
   <script src="js/wire-ops.js?v=v42-splitter-wiring-1" defer></script>
   <script src="js/accident-observation.js?v=modularize-step11-1" defer></script>
@@ -33,10 +61,12 @@
   <script src="js/splitter-resize.js?v=v1-splitter-drag-1" defer></script>
   <script src="js/rankings.js?v=v18-calculator-1" defer></script>
   <script src="assets/solutions/solutions.js?v=v37-jump-source-left-1" defer></script>
-  <script src="js/app.js?v=v801-release-step-pace-1" defer></script>
-  <script src="js/warehouse-hotspots.js?v=v61-object-zones-1" defer></script>
+  <script src="js/feminine-text.js?v=v2-girls-2" defer></script>
+  <script src="js/i18n-en.js?v=v6-full-slides-2" defer></script>
+  <script src="js/app.js?v=v819-release-step-1" defer></script>
+  <script src="js/warehouse-hotspots.js?v=v65-en-stem-1" defer></script>
   <script src="js/auth-config.js?v=v2-keys-1" defer></script>
-  <script src="js/auth.js?v=v10-loop-rankings-1" defer></script>
+  <script src="js/auth.js?v=v12-english-2" defer></script>
   <script src="js/analytics-config.js?v=v2-code-1" defer></script>
   <script src="js/analytics.js?v=v1-goatcounter-1" defer></script>
   <script src="js/analytics-events.js?v=v1-game-events-1" defer></script>
