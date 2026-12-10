@@ -6705,15 +6705,10 @@ html[dir="ltr"] { --dir: ltr; --start-side: left; --end-side: right; }
 html[lang|="en"] .top-buttons { flex-wrap: nowrap; gap: 4px; }
 html[lang|="en"] .top-buttons .labeled-btn { padding-inline: 7px; font-size: 0.8rem; white-space: nowrap; }
 html[dir="ltr"] .nav-icon.is-directional { transform: scaleX(-1); }
-/* In the top bar the two flags stand side by side, large, without their names
-   (the names stay for screen readers). */
-.topbar .lang-switch { flex-direction: row; gap: 8px; align-items: center; }
-.topbar .lang-switch a { padding: 3px; gap: 0; line-height: 0; }
-.topbar .lang-switch svg { width: 45px; height: 30px; }
-.topbar .lang-switch span {
-  position: absolute; width: 1px; height: 1px; overflow: hidden;
-  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
-}
+/* In the top bar the two flags stand side by side, large, each with its language name. */
+.topbar .lang-switch { flex-direction: row; gap: 6px; align-items: center; }
+.topbar .lang-switch a { padding: 3px 9px 3px 4px; gap: 7px; font-size: 1rem; line-height: 1.2; }
+.topbar .lang-switch svg { width: 42px; height: 28px; }
 /* Truth tables are written output-first for a right-to-left reader. In English
    they mirror, so the inputs come first and the output last. The bit-per-cell
    bus table builds its English order itself (bits stay most-significant first). */
@@ -6746,4 +6741,17 @@ html[lang|="en"] .expl-truth-table td.expl-tt-sep {
     position: absolute; width: 1px; height: 1px; overflow: hidden;
     clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
   }
+}
+/* Mid-size screens: the flags with their names take room, so the top-bar buttons
+   tighten (same labels, smaller type) instead of wrapping onto a second row. */
+@media (min-width: 901px) and (max-width: 1420px) {
+  html .topbar .top-buttons { flex-wrap: nowrap; gap: 4px; min-width: 0; }
+  html .topbar .top-buttons .labeled-btn { min-width: 0; flex: none; padding-inline: 8px; gap: 4px; font-size: clamp(0.7rem, 0.92vw, 0.95rem); white-space: nowrap; }
+  .topbar .brand { flex: none; }
+  .topbar .lang-switch a { font-size: 0.9rem; }
+}
+/* Narrower still: the top-bar buttons keep their labels and drop their icons. */
+@media (min-width: 901px) and (max-width: 1200px) {
+  html .topbar .top-buttons .labeled-btn .nav-icon { display: none; }
+  html .topbar .top-buttons .labeled-btn { padding-inline: 7px; }
 }
