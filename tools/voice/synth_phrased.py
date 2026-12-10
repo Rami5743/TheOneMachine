@@ -5,7 +5,8 @@ falling, like a full stop; spoken as its own piece it usually rises.
 - pieces: the body is cut after . ? ! … (and their combinations) that end a sentence;
 - a piece that ends in "?!", "!?", or "?" in a yes/no question (no question word) gets up to
   TAKES takes; the first whose last word rises by RISE or more is kept (else the best rise);
-  if none does, up to TAKES more with a rising pitch contour on the last word;
+  only for short pieces (up to 3 words); if no take rises, the first plain take is kept
+  (a pitch contour in SSML and picking the "most rising" take of a long phrase made it worse);
 - one request per piece; cached by its SSML (and take number).
     python3 synth_phrased.py jobs.json [k n]      (writes j['out']; logs one line per job)"""
 import json, os, re, subprocess, sys, hashlib
@@ -37,6 +38,7 @@ def pieces(body):
     return merged, mg[:-1]
 def must_rise(p):
     t = STRIP.sub('', p).strip()
+    if len(t.split()) > 3: return False   # the pitch of a long phrase cannot be judged this way
     if t.endswith(('?!', '!?')): return True
     if not t.endswith('?'): return False
     words = [w.strip('?!.,"״׳-') for w in t.split()]
@@ -77,12 +79,8 @@ for j in jobs:
                 f = take(j['voice'], j['lang'], p, n); r = rise(f)
                 if best is None or r > best[1]: best = (f, r)
                 if r >= RISE: break
-            if best[1] < RISE:   # still flat: ask for a rising contour on the last word
-                w = p.rsplit(' ', 1); q = (w[0] + ' ' if len(w) > 1 else '') + CONTOUR.format(w[-1])
-                for n in range(TAKES):
-                    f = take(j['voice'], j['lang'], q, n); r = rise(f); n += TAKES
-                    if r > best[1]: best = (f, r)
-                    if r >= RISE: break
+            if best[1] < RISE:   # no take rises: keep the first, plain one, not an odd outlier
+                best = (take(j['voice'], j['lang'], p, 0), best[1])
             files.append(best[0]); notes.append(f'{STRIP.sub("", p)[-12:]}:{best[1]:+.0%}/{n + 1}')
         else:
             files.append(take(j['voice'], j['lang'], p, 0))
