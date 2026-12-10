@@ -2708,7 +2708,7 @@ window.I18N_EN = {
 "004_1.1_einstein-letter": "Szilard: Do you remember telling me not to write, not to talk, and not even to think about that matter?",
 "005_1.1_einstein-letter": "Einstein: I remember...",
 "006_1.1_einstein-letter": "Szilard: So we need to talk about it.",
-"007_1.1_einstein-letter": "Einstein: Are you out of your mind? Now, with all the tension in Europe, to bring up the subject of electricity from nuclear fission? It's deadly dangerous. We've talked about this: you can make a lot more than just electricity with it. Only when there's a strong world government, led by scientists, will it be possible to talk about it.",
+"007_1.1_einstein-letter": "Einstein: Are you out of your mind? Now?! With all the tension in Europe, to bring up the subject of electricity from nuclear fission? It's deadly dangerous. We've talked about this: you can make a lot more than just electricity with it. Only when there's a strong world government, led by scientists, will it be possible to talk about it.",
 "008_1.1_einstein-letter": "Szilard: Well, that's just it: I didn't come to talk about generating electricity.",
 "009_1.1_einstein-letter": "Einstein: Then about what?!",
 "010_1.1_einstein-letter": "Szilard: You know about what! People are reading the paper I wrote 5 years ago. Hahn and Strassmann did experiments with uranium that proved it splits. Heisenberg is thinking about it. Niels Bohr wrote me that Heisenberg met with him and asked questions. Niels brushed him off, of course, but you know Heisenberg is no fool.",
