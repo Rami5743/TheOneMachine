@@ -235,6 +235,9 @@ three and had no zones at all.
   - **Slides**: an English slide is a twin `<name>_en.svg` (same art, English bubble), listed in
     `assets`; its narration is `reads[<stem>]`. A slide with no twin shows the Hebrew file.
     Other art with Hebrew words gets a twin too (`assets/components/source_en.svg`).
+    **Never shorten a translation to fit a bubble.** Translate in full; if it does not fit,
+    enlarge the bubble (grow it about its tail tip, or widen it), shrink the font a little
+    (not below ~85%), and only as a last resort split the slide in two.
   - **Direction**: CSS uses `var(--dir)` / `var(--start-side)`; truth tables mirror in English
     (inputs first, output last); directional nav icons flip; the arrow keys swap.
   - **Links in English**: never Hebrew Wikipedia — Grokipedia, else an English alternative.
