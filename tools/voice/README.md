@@ -35,7 +35,8 @@ used for a character. Einstein was Davis; the user rejected him by ear and chose
 The Hebrew is sent as text with niqqud — only the marks a modern speaker hears:
 - no dagesh hazak (a dagesh stays only on ב כ ך פ, and the shuruk וּ);
 - no meteg;
-- a heard reduced "e" (shva na) is written as a shva, under a guttural as a hataf.
+- a heard reduced "e" (shva na) is written as a shva at the start of a word, as a segol inside
+  a word (a medial shva is read silent: הַמְתִיחוּת came out "hamtichut"), under a guttural as a hataf.
 
 Rejected by ear: IPA `<phoneme>` for every word (the skill's method), full grammatical niqqud,
 B plus a meteg on the stress, and plain unpointed text.

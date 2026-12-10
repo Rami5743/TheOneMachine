@@ -15,7 +15,12 @@ def method_b(t):
         if ch == 'ֱ':
             j = i - 1
             while j >= 0 and '֑' <= t[j] <= 'ׇ': j -= 1
-            out.append(ch if j >= 0 and t[j] in GUTT else 'ְ')
+            # the letter under the mark is t[j]; is it the first letter of its word?
+            k = j - 1
+            while k >= 0 and '֑' <= t[k] <= 'ׇ': k -= 1
+            first = k < 0 or not ('א' <= t[k] <= 'ת')
+            if j >= 0 and t[j] in GUTT: out.append(ch)
+            else: out.append('ְ' if first else 'ֶ')   # inside a word a shva reads silent: write the heard e
         else: out.append(ch)
     t = ''.join(out).replace('\u05bd', '')
     # a dagesh only where it changes the sound: ב כ ך פ, and the shuruk in ו
