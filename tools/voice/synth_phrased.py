@@ -5,6 +5,7 @@ falling, like a full stop; spoken as its own piece it usually rises.
 - pieces: the body is cut after . ? ! … (and their combinations) that end a sentence;
 - a piece that ends in "?!", "!?", or "?" in a yes/no question (no question word) gets up to
   TAKES takes; the first whose last word rises by RISE or more is kept (else the best rise);
+  if none does, up to TAKES more with a rising pitch contour on the last word;
 - one request per piece; cached by its SSML (and take number).
     python3 synth_phrased.py jobs.json [k n]      (writes j['out']; logs one line per job)"""
 import json, os, re, subprocess, sys, hashlib
@@ -15,6 +16,7 @@ from azure import speak
 exec(open(os.path.join(here, 'synth_jobs.py')).read().split('jobs = json.load')[0])
 from pitch_check import load, f0_track, last_word
 TAKES, RISE = 4, 0.20
+CONTOUR = '<prosody contour="(0%,+0%) (60%,+15%) (100%,+45%)">{}</prosody>'
 GAP = {'?': 450, '!': 400, '.': 380, '…': 480}
 WH = set('מה מי איך למה מדוע מתי איפה היכן כמה איזה איזו אילו לאן מאיפה מאין מהו מהי מיהו'.split())
 STRIP = re.compile('[֑-ׇ]')
@@ -75,6 +77,12 @@ for j in jobs:
                 f = take(j['voice'], j['lang'], p, n); r = rise(f)
                 if best is None or r > best[1]: best = (f, r)
                 if r >= RISE: break
+            if best[1] < RISE:   # still flat: ask for a rising contour on the last word
+                w = p.rsplit(' ', 1); q = (w[0] + ' ' if len(w) > 1 else '') + CONTOUR.format(w[-1])
+                for n in range(TAKES):
+                    f = take(j['voice'], j['lang'], q, n); r = rise(f); n += TAKES
+                    if r > best[1]: best = (f, r)
+                    if r >= RISE: break
             files.append(best[0]); notes.append(f'{STRIP.sub("", p)[-12:]}:{best[1]:+.0%}/{n + 1}')
         else:
             files.append(take(j['voice'], j['lang'], p, 0))
