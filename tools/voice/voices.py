@@ -4,7 +4,7 @@ EN_NARRATOR = "en-US-Ava:DragonHDLatestNeural"
 CHAR = {
     "vonneumann": "en-US-Andrew:DragonHDLatestNeural",
     "oppenheimer": "en-US-Brian:DragonHDLatestNeural",
-    "einstein": "en-US-Davis:DragonHDLatestNeural",
+    "einstein": "en-GB-Ryan:DragonHDLatestNeural",
     "szilard": "en-US-Steffan:DragonHDLatestNeural",
     "roosevelt": "en-US-Alloy:DragonHDLatestNeural",
     "feynman": "en-US-Adam:DragonHDLatestNeural",
