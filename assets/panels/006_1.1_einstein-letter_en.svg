@@ -85,10 +85,10 @@
        stroke-miterlimit="10" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.6px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="167.00000"
      y="137.63680"
      id="bubble-text"
-     ><tspan x="174" y="155.2" sodipodi:role="line">So we must</tspan><tspan x="173" y="203.9" sodipodi:role="line">talk about it.</tspan></text>
+     ><tspan x="174" y="134.4" sodipodi:role="line">So we</tspan><tspan x="173" y="179.3" sodipodi:role="line">need to talk</tspan><tspan x="178" y="224.3" sodipodi:role="line">about it.</tspan></text>
   </g>
 </svg>

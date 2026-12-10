@@ -108,13 +108,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="ccaaaaaaaccacacaaaaaaaaaaaaaaaaaccc" />
+       sodipodi:nodetypes="ccaaaaaaaccacacaaaaaaaaaaaaaaaaaccc" transform="translate(428.6,0) scale(1.05,1) translate(-428.6,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
      style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.6px;line-height:1.2105;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="584.00000"
      y="164.19138"
      id="bubble-text"
-     ><tspan x="599.1" y="143.9" sodipodi:role="line">Professor</tspan><tspan x="599.1" y="184.6" sodipodi:role="line">Oppenheimer?</tspan><tspan x="600.1" y="225.3" sodipodi:role="line">President Roosevelt</tspan><tspan x="596.1" y="266" sodipodi:role="line">here.</tspan></text>
+     ><tspan x="608.1" y="143.8" sodipodi:role="line">Hello, Professor</tspan><tspan x="607.1" y="184.6" sodipodi:role="line">Oppenheimer, this is</tspan><tspan x="609.1" y="225.3" sodipodi:role="line">President Roosevelt</tspan><tspan x="605.1" y="266" sodipodi:role="line">speaking.</tspan></text>
   </g>
 </svg>

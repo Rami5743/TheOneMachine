@@ -85,10 +85,10 @@
        sodipodi:nodetypes="aaaaaacccaaaaaaaaaaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.5px;line-height:1.1842;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.6px;line-height:1.1842;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="460.00000"
      y="628.19138"
      id="bubble-text"
-     ><tspan x="469" y="624.3" sodipodi:role="line">The White House.</tspan><tspan x="471" y="667.5" sodipodi:role="line">Can you speak to the</tspan><tspan x="473" y="710.7" sodipodi:role="line">President?</tspan></text>
+     ><tspan x="468" y="607.1" sodipodi:role="line">This is the White</tspan><tspan x="471" y="646.9" sodipodi:role="line">House calling. Are you</tspan><tspan x="473" y="686.8" sodipodi:role="line">able to speak with the</tspan><tspan x="474" y="726.6" sodipodi:role="line">President?</tspan></text>
   </g>
 </svg>

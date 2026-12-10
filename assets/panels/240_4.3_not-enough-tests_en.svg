@@ -25,7 +25,7 @@
     <path id="speech-bubble" d="M 719.51169,40 H 1388.48831 C 1401.49611,40 1408,47.33333 1408,62 V 290 C 1408,304.66667 1401.4961,312 1388.48831,312 H 719.51169 C 706.50389,312 700,304.66667 700,290 V 278 L 612,302 L 700,226 V 62 C 700,47.33333 706.50389,40 719.51169,40 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="1054" y="102.9" sodipodi:role="line">We must test it thoroughly before moving on.</tspan><tspan x="1054" y="153.4" sodipodi:role="line">Your earlier tests are good but not enough.</tspan><tspan x="1054" y="203.9" sodipodi:role="line">We want a program that also tests input and</tspan><tspan x="1052" y="254.4" sodipodi:role="line">output: the whole process, start to finish.</tspan></text>
+       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="30.1px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="1054" y="88.9" sodipodi:role="line">We need to test it really thoroughly before we</tspan><tspan x="1054" y="133.6" sodipodi:role="line">move on. The tests you wrote earlier are good, but</tspan><tspan x="1054" y="178.3" sodipodi:role="line">they're not enough. We want to write a program</tspan><tspan x="1054" y="223" sodipodi:role="line">that will also test the input and the output, and in</tspan><tspan x="1043" y="267.7" sodipodi:role="line">general the whole process from start to finish.</tspan></text>
   </g>
 </svg>

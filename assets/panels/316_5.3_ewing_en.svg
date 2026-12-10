@@ -62,10 +62,10 @@
      width="72.00"
      height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 337.51169,30 H 1286.64456 C 1299.65236,30 1306.15625,37.33333 1306.15625,52 V 179.0 C 1306.15625,193.66667 1299.65235,201.0 1286.64456,201.0 H 514.0 L 464,271 L 470.0,201.0 H 337.51169 C 324.50389,201.0 318,193.66667 318,179.0 V 52 C 318,37.33333 324.50389,30 337.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 51.661,30.0 H 1246.497 C 1259.505,30.0 1266.009,37.333 1266.009,52.0 V 128.5 C 1266.009,143.167 1259.505,150.5 1246.497,150.5 H 514.0 L 464.0,271.0 L 470.0,150.5 H 51.661 C 38.653,150.5 32.149,143.167 32.149,128.5 V 52.0 C 32.149,37.333 38.653,30.0 51.661,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="31.3px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="811.8" y="94.7" sodipodi:role="line">Professor Oppenheimer, I think Eleanor Ewing could do an excellent</tspan><tspan x="811.8" y="141.2" sodipodi:role="line">job. She's new, but she's the strongest person on my team.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="649.079" y="70.0" id="tspan1">Professor Oppenheimer, I think Eleanor Ewing could do an excellent</tspan><tspan x="649.079" y="120.5" id="tspan2">job. She's new, it's true, but she's the strongest person on my team.</tspan></text>
   </g>
 </svg>

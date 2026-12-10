@@ -68,13 +68,13 @@
        stroke-width="3.69446"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(441.7,177.6) scale(1.21) translate(-441.7,-177.6)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.9px;line-height:1.6500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.4px;line-height:1.6500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="832.00000"
      y="143.72777"
      id="bubble-text"
-     ><tspan x="834" y="147.3" sodipodi:role="line">OK, I need a break. Talking to</tspan><tspan x="834" y="208.1" sodipodi:role="line">Dick wore me out. He really is</tspan><tspan x="834" y="269" sodipodi:role="line">unbearable. Brilliant, but</tspan><tspan x="834" y="329.8" sodipodi:role="line">unbearable. You keep working.</tspan></text>
+      transform="translate(441.7,177.6) scale(1.21) translate(-441.7,-177.6)"><tspan x="834" y="163.3" sodipodi:role="line">Okay, I need a break. That conversation</tspan><tspan x="834" y="213.5" sodipodi:role="line">with Dick killed me. He really is an</tspan><tspan x="834" y="263.7" sodipodi:role="line">unbearable character. Really talented,</tspan><tspan x="834" y="313.8" sodipodi:role="line">but unbearable. You keep working.</tspan></text>
   </g>
 </svg>

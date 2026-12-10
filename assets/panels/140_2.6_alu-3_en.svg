@@ -71,10 +71,10 @@
        sodipodi:nodetypes="cssscsccccssc" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34.1px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="945.19293"
      y="63.94368"
      id="bubble-text"
-     ><tspan x="943.3" y="69.9" sodipodi:role="line">We'll call it the ALU: "Arithmetic Logic Unit." It can</tspan><tspan x="943.3" y="122.5" sodipodi:role="line">do arithmetic operations like addition and logical</tspan><tspan x="943.3" y="175.1" sodipodi:role="line">ones like AND.</tspan></text>
+     ><tspan x="943.3" y="72.8" sodipodi:role="line">We'll call it the ALU, which stands for "Arithmetic</tspan><tspan x="943.3" y="122.3" sodipodi:role="line">Logic Unit." It will be able to do arithmetic operations</tspan><tspan x="943.3" y="171.8" sodipodi:role="line">like addition, and logical operations like AND.</tspan></text>
   </g>
 </svg>

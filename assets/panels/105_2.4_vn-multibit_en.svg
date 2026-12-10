@@ -67,9 +67,9 @@
      sodipodi:nodetypes="ssssssscccss" />
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38px;line-height:1.3421;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.8px;line-height:1.3421;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="820.00000"
      y="140.19138"
      id="bubble-text"
-     ><tspan x="818" y="159.9" sodipodi:role="line">Now we need cards that can choose</tspan><tspan x="818" y="210.9" sodipodi:role="line">between more than 2 options. For that</tspan><tspan x="818" y="261.9" sodipodi:role="line">they'll need more than one control bit.</tspan><tspan x="818" y="312.9" sodipodi:role="line">For example, to choose among 4</tspan><tspan x="818" y="363.9" sodipodi:role="line">options we need 2 bits. The first picks</tspan><tspan x="818" y="414.9" sodipodi:role="line">one of the first two options or one of</tspan><tspan x="818" y="465.9" sodipodi:role="line">the last two, and the second picks one</tspan><tspan x="818" y="516.9" sodipodi:role="line">of the two the first bit chose.</tspan></text>
+     ><tspan x="818" y="146.1" sodipodi:role="line">Now we need to build cards that know</tspan><tspan x="818" y="194.1" sodipodi:role="line">how to choose between more than 2</tspan><tspan x="818" y="242" sodipodi:role="line">options. For that they'll need more than</tspan><tspan x="818" y="290" sodipodi:role="line">one control bit. For example, to choose</tspan><tspan x="818" y="338" sodipodi:role="line">between 4 options we need 2 bits. The</tspan><tspan x="818" y="386" sodipodi:role="line">first one chooses whether we want one</tspan><tspan x="818" y="434" sodipodi:role="line">of the first two options or one of the last</tspan><tspan x="818" y="482" sodipodi:role="line">two, and the second one chooses one of</tspan><tspan x="818" y="530" sodipodi:role="line">the two that the first bit chose.</tspan></text>
 </svg>

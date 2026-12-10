@@ -29,10 +29,10 @@
        stroke-linejoin="round" stroke-linecap="round" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.2px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="945.19293"
      y="63.94368"
      id="bubble-text"
-     ><tspan x="943.3" y="69.9" sodipodi:role="line">Excellent. Good work. Now we have a machine</tspan><tspan x="944.3" y="122.5" sodipodi:role="line">that adds numbers. We'll need machines for other</tspan><tspan x="944.3" y="175.1" sodipodi:role="line">calculations too. We want one machine that does</tspan><tspan x="944.3" y="227.8" sodipodi:role="line">every calculation we need. It takes the numbers to</tspan><tspan x="944.3" y="280.4" sodipodi:role="line">compute on, plus another bus telling it which</tspan><tspan x="944.3" y="333" sodipodi:role="line">calculation to do.</tspan></text>
+     ><tspan x="944.3" y="73.7" sodipodi:role="line">Excellent. Good work. Now we have a machine that</tspan><tspan x="944.3" y="124.8" sodipodi:role="line">adds numbers. We'll need more machines that do</tspan><tspan x="944.3" y="175.8" sodipodi:role="line">other calculations. We want to build one machine</tspan><tspan x="944.3" y="226.9" sodipodi:role="line">that will do all the calculations we'll need. It will take</tspan><tspan x="944.3" y="277.9" sodipodi:role="line">the numbers we want to do the calculation on, plus</tspan><tspan x="944.3" y="328.9" sodipodi:role="line">another bus that tells it which calculation to do.</tspan></text>
   </g>
 </svg>

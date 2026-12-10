@@ -66,10 +66,10 @@
     <ellipse cx="876" cy="681" rx="110" ry="122" fill="none" stroke="#ffe27a" stroke-width="5" />
   </g>
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 191.51169,30 H 834.20706 C 847.21486,30 853.71875,37.33333 853.71875,52 V 78.0 C 853.71875,92.66667 847.21485,100.0 834.20706,100.0 H 368.0 L 318,261 L 324.0,100.0 H 191.51169 C 178.50389,100.0 172,92.66667 172,78.0 V 52 C 172,37.33333 178.50389,30 191.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 63.325,30.0 H 807.692 C 820.7,30.0 827.204,37.333 827.204,52.0 V 78.0 C 827.204,92.667 820.7,100.0 807.692,100.0 H 368.0 L 318.0,261.0 L 324.0,100.0 H 63.325 C 50.317,100.0 43.813,92.667 43.813,78.0 V 52.0 C 43.813,37.333 50.317,30.0 63.325,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="513.3" y="69.9" sodipodi:role="line">Look, here we put its instructions.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="435.509" y="70.0" id="tspan1">Look, this is where we put its instructions.</tspan></text>
   </g>
 </svg>

@@ -25,7 +25,7 @@
     <path id="speech-bubble" d="M 679.51169,40 H 1400.48831 C 1413.49611,40 1420,47.33333 1420,62 V 340.5 C 1420,355.16667 1413.4961,362.5 1400.48831,362.5 H 679.51169 C 666.50389,362.5 660,355.16667 660,340.5 V 212.26 L 614,300 L 660,190.24 V 62 C 660,47.33333 666.50389,40 679.51169,40 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="1040.3" y="128.1" sodipodi:role="line">We'll use two bits of the instruction to say</tspan><tspan x="1040.3" y="178.6" sodipodi:role="line">whether to jump: • The first: jump when the</tspan><tspan x="1040.3" y="229.1" sodipodi:role="line">result is 0 • The second: jump when the result is</tspan><tspan x="1040.3" y="279.6" sodipodi:role="line">negative</tspan></text>
+       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="33.0px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="1040.3" y="105.8" sodipodi:role="line">We'll use two of the instruction's bits to tell the</tspan><tspan x="1040.3" y="154.8" sodipodi:role="line">computer whether to jump: • The first of them will</tspan><tspan x="1040.3" y="203.8" sodipodi:role="line">say whether to jump when the calculation comes</tspan><tspan x="1040.3" y="252.8" sodipodi:role="line">out 0 • The second will say whether to jump when</tspan><tspan x="1040.3" y="301.8" sodipodi:role="line">the calculation comes out a negative number</tspan></text>
   </g>
 </svg>

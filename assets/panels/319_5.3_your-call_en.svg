@@ -62,10 +62,10 @@
      width="72.00"
      height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 119.51169,30 H 397.34769 C 410.35548,30 416.85938,37.33333 416.85938,52 V 78.0 C 416.85938,92.66667 410.35548,100.0 397.34769,100.0 H 296.0 L 246,253 L 252.0,100.0 H 119.51169 C 106.50389,100.0 100,92.66667 100,78.0 V 52 C 100,37.33333 106.50389,30 119.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 103.659,30.0 H 527.073 C 540.08,30.0 546.584,37.333 546.584,52.0 V 78.0 C 546.584,92.667 540.08,100.0 527.073,100.0 H 296.0 L 246.0,253.0 L 252.0,100.0 H 103.659 C 90.651,100.0 84.147,92.667 84.147,78.0 V 52.0 C 84.147,37.333 90.651,30.0 103.659,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="257.7" y="69.9" sodipodi:role="line">John, your call.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="315.366" y="70.0" id="tspan1">John, it's your decision.</tspan></text>
   </g>
 </svg>

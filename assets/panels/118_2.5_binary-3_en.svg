@@ -78,6 +78,6 @@
      x="826.00000"
      y="140.72777"
      id="bubble-text"
-     ><tspan x="826" y="125.5" sodipodi:role="line">To show a number is written in binary, we</tspan><tspan x="826" y="185.5" sodipodi:role="line">add a small 2 at its bottom. For example,</tspan><tspan x="826" y="245.5" sodipodi:role="line">110₂=6.</tspan></text>
+     ><tspan x="826" y="125.5" sodipodi:role="line">To show that we're writing a number in</tspan><tspan x="826" y="185.5" sodipodi:role="line">binary, we add a small 2 at the bottom of</tspan><tspan x="826" y="245.5" sodipodi:role="line">the number. For example, 110₂=6.</tspan></text>
   </g>
 </svg>

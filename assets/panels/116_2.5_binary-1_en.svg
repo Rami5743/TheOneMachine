@@ -74,10 +74,10 @@
        sodipodi:nodetypes="ssssssscccss" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:37.6px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="836.00000"
      y="107.72777"
      id="bubble-text"
-     ><tspan x="844" y="103.5" sodipodi:role="line">I need to tell you how calculating</tspan><tspan x="844" y="161.5" sodipodi:role="line">machines work with numbers. Digits</tspan><tspan x="844" y="219.5" sodipodi:role="line">aren't handy for them; we prefer bits. A bit</tspan><tspan x="844" y="277.5" sodipodi:role="line">has only two options: 0 and 1, so one bit</tspan><tspan x="844" y="335.5" sodipodi:role="line">can write only those numbers. To write 2</tspan><tspan x="844" y="393.5" sodipodi:role="line">we'll need another bit, just as with digits</tspan><tspan x="844" y="451.5" sodipodi:role="line">we need another digit for numbers above</tspan><tspan x="844" y="509.5" sodipodi:role="line">9.</tspan></text>
+     ><tspan x="844" y="115.3" sodipodi:role="line">I need to tell you how calculating machines</tspan><tspan x="844" y="169.9" sodipodi:role="line">work with numbers. It's not convenient to</tspan><tspan x="844" y="224.4" sodipodi:role="line">work with digits. We prefer to work with bits.</tspan><tspan x="844" y="279" sodipodi:role="line">A bit has only two options: 0 and 1. So with</tspan><tspan x="844" y="333.6" sodipodi:role="line">one bit you can only write those numbers. If</tspan><tspan x="844" y="388.2" sodipodi:role="line">we want to write 2, we'll need another bit.</tspan><tspan x="844" y="442.7" sodipodi:role="line">Just like when we use digits, we need</tspan><tspan x="844" y="497.3" sodipodi:role="line">another digit for numbers bigger than 9.</tspan></text>
   </g>
 </svg>

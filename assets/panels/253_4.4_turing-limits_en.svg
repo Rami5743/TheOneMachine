@@ -74,10 +74,10 @@
        text-anchor="middle"
        direction="ltr"
        font-family="'Noto Sans Hebrew', Arial, sans-serif"
-       font-size="34px"
+       font-size="31.0px"
        font-weight="400"
        fill="#000000"
        stroke="none"
-       xml:space="preserve"><tspan x="1034.6" y="102.9" sodipodi:role="line">When Turing analyzed what a computing</tspan><tspan x="1034.6" y="153.4" sodipodi:role="line">machine can do, he realized that for one</tspan><tspan x="1034.6" y="203.9" sodipodi:role="line">machine to do every computation, it needs a few</tspan><tspan x="1034.6" y="254.4" sodipodi:role="line">basic abilities. Our computer lacks some of</tspan><tspan x="1034.6" y="304.9" sodipodi:role="line">them. The ALU's basic operations suffice for any</tspan><tspan x="1034.6" y="355.4" sodipodi:role="line">computation, but the fact that its instructions are</tspan><tspan x="1034.6" y="405.9" sodipodi:role="line">fixed in advance and can't depend on</tspan><tspan x="1034.6" y="456.4" sodipodi:role="line">intermediate results limits us too much</tspan></text>
+       xml:space="preserve"><tspan x="1034.6" y="95" sodipodi:role="line">When Turing analyzed what a computing machine</tspan><tspan x="1034.6" y="141.1" sodipodi:role="line">can do, he realized that for one machine to be able to</tspan><tspan x="1034.6" y="187.2" sodipodi:role="line">carry out every computation, it needs to have a</tspan><tspan x="1034.6" y="233.3" sodipodi:role="line">number of basic abilities. The computer we built</tspan><tspan x="1034.6" y="279.4" sodipodi:role="line">doesn't have all of those abilities. The ALU's basic</tspan><tspan x="1034.6" y="325.5" sodipodi:role="line">operations are enough to carry out any computation,</tspan><tspan x="1034.6" y="371.6" sodipodi:role="line">but the fact that the instructions it receives are fixed in</tspan><tspan x="1034.6" y="417.7" sodipodi:role="line">advance and can't depend on intermediate results of</tspan><tspan x="1034.6" y="463.8" sodipodi:role="line">the computation limits us too much</tspan></text>
   </g>
 </svg>

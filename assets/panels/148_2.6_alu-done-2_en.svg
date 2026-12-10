@@ -68,12 +68,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(403.0,165.0) scale(1.21) translate(-403.0,-165.0)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.1px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:27.6px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="848"
        y="128"
-       id="bubble-text"><tspan x="849.1" y="124.1" sodipodi:role="line">Maybe you wondered how to subtract; it's as</tspan><tspan x="849.1" y="170.7" sodipodi:role="line">important as adding. Here, look at something</tspan><tspan x="849.1" y="217.2" sodipodi:role="line">cool:</tspan></text>
+       id="bubble-text" transform="translate(403.0,165.0) scale(1.21) translate(-403.0,-165.0)"><tspan x="849.1" y="130.2" sodipodi:role="line">You may have asked yourself how we do subtraction;</tspan><tspan x="849.1" y="170.2" sodipodi:role="line">after all, it's an operation no less important than</tspan><tspan x="849.1" y="210.2" sodipodi:role="line">addition. Here, look at something cool:</tspan></text>
   </g>
 </svg>

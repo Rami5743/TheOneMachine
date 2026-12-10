@@ -66,9 +66,9 @@
        sodipodi:nodetypes="ssssssscccss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text"><tspan x="894.6" y="105.1" sodipodi:role="line">This memory has a special property: you can quickly reach</tspan><tspan x="894.6" y="151.6" sodipodi:role="line">any register in it to change it or read from it. Such memory</tspan><tspan x="894.6" y="198.2" sodipodi:role="line">is called RAM, short for Random Access Memory. It's a</tspan><tspan x="894.6" y="244.7" sodipodi:role="line">rather silly name; nothing here is random. "Direct Access</tspan><tspan x="894.6" y="291.3" sodipodi:role="line">Memory" would fit better, but we're stuck with this name.</tspan></text>
+       id="bubble-text"><tspan x="894.6" y="82.9" sodipodi:role="line">This memory has a special property: you can quickly get to</tspan><tspan x="894.6" y="129" sodipodi:role="line">any register in the memory and change it or read from it.</tspan><tspan x="894.6" y="175.1" sodipodi:role="line">Memory like this is called RAM, which is short for Random</tspan><tspan x="894.6" y="221.2" sodipodi:role="line">Access Memory. It's a pretty silly name; there's nothing</tspan><tspan x="894.6" y="267.3" sodipodi:role="line">random here. A more fitting name might have been "Direct</tspan><tspan x="894.6" y="313.4" sodipodi:role="line">Access Memory," but we're stuck with this name.</tspan></text>
   </g>
 </svg>

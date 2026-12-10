@@ -42,10 +42,10 @@
           />
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:48px;line-height:1.2292;font-family:Noto Sans Hebrew, Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:42.5px;line-height:1.2292;font-family:Noto Sans Hebrew, Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="276.56000"
      y="208.67333"
      id="bubble-text"
-     ><tspan x="281.6" y="191" sodipodi:role="line">Hi, President's</tspan><tspan x="281.6" y="250" sodipodi:role="line">office here.</tspan></text>
+     ><tspan x="280.6" y="167.2" sodipodi:role="line">Hello, this is</tspan><tspan x="280.6" y="219.4" sodipodi:role="line">the President's office</tspan><tspan x="277.6" y="271.6" sodipodi:role="line">calling.</tspan></text>
   </g>
 </svg>

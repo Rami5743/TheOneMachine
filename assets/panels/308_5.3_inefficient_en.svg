@@ -62,10 +62,10 @@
      width="72.00"
      height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 269.51169,30 H 1232.75393 C 1245.76174,30 1252.26562,37.33333 1252.26562,52 V 179.0 C 1252.26562,193.66667 1245.76173,201.0 1232.75393,201.0 H 446.0 L 396,258 L 402.0,201.0 H 269.51169 C 256.50389,201.0 250,193.66667 250,179.0 V 52 C 250,37.33333 256.50389,30 269.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 65.025,30.0 H 1027.392 C 1040.4,30.0 1046.904,37.333 1046.904,52.0 V 179.0 C 1046.904,193.667 1040.4,201.0 1027.392,201.0 H 446.0 L 396.0,258.0 L 402.0,201.0 H 65.025 C 52.017,201.0 45.513,193.667 45.513,179.0 V 52.0 C 45.513,37.333 52.017,30.0 65.025,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="751.3" y="92.9" sodipodi:role="line">Fantastic machine, but why such inefficient instructions? While it</tspan><tspan x="751.3" y="143.4" sodipodi:role="line">multiplies 2 three-digit numbers, I can do it 3 times in my head...</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="546.209" y="70.0" id="tspan1">A fantastic machine, but why did you write such</tspan><tspan x="546.209" y="120.5" id="tspan2">inefficient instructions? In the time it takes to multiply</tspan><tspan x="546.209" y="171.0" id="tspan3">2 three-digit numbers, I can do it 3 times in my head...</tspan></text>
   </g>
 </svg>

@@ -70,12 +70,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssccssss" />
+       sodipodi:nodetypes="ssssssccssss" transform="translate(601.2,361.7) scale(1.017) translate(-601.2,-361.7)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:25.8px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.5" y="77.4" sodipodi:role="line">Very good. We'll use this to test the computer. I</tspan><tspan x="1072.5" y="123.9" sodipodi:role="line">hope you checked it with eagle eyes. One</tspan><tspan x="1072.5" y="170.4" sodipodi:role="line">mistake and we won't know what's up with the</tspan><tspan x="1072.5" y="217" sodipodi:role="line">computer. I'll check it myself too.</tspan></text>
+       id="bubble-text" transform="translate(601.2,361.7) scale(1.017) translate(-601.2,-361.7)"><tspan x="1072.5" y="89.2" sodipodi:role="line">Very good. We'll use this to test the computer. I really hope</tspan><tspan x="1072.5" y="127.6" sodipodi:role="line">you checked it with eagle eyes. If we have a mistake, we</tspan><tspan x="1072.5" y="165.9" sodipodi:role="line">won't be able to tell what's going on with the computer. I'll</tspan><tspan x="1072.5" y="204.3" sodipodi:role="line">check it myself too, just to be on the safe side.</tspan></text>
   </g>
 </svg>

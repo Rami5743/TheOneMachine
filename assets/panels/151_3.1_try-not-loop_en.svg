@@ -68,13 +68,13 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssccccss" />
+       sodipodi:nodetypes="ssssssccccss" transform="translate(392.6,0) scale(1.05,1) translate(-392.6,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.1px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="714.00000"
      y="158.00000"
      id="bubble-text"
-     ><tspan x="720" y="154.8" sodipodi:role="line">Here, wire the NOT in a loop.</tspan></text>
+     ><tspan x="736" y="154.1" sodipodi:role="line">Here, try connecting the NOT in a loop.</tspan></text>
   </g>
 </svg>

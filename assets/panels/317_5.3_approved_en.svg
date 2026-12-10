@@ -62,10 +62,10 @@
      width="72.00"
      height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 119.51169,30 H 388.20706 C 401.21486,30 407.71875,37.33333 407.71875,52 V 78.0 C 407.71875,92.66667 401.21485,100.0 388.20706,100.0 H 296.0 L 246,253 L 252.0,100.0 H 119.51169 C 106.50389,100.0 100,92.66667 100,78.0 V 52 C 100,37.33333 106.50389,30 119.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 120.027,30.0 H 496.675 C 509.683,30.0 516.187,37.333 516.187,52.0 V 78.0 C 516.187,92.667 509.683,100.0 496.675,100.0 H 296.0 L 246.0,253.0 L 252.0,100.0 H 120.027 C 107.019,100.0 100.515,92.667 100.515,78.0 V 52.0 C 100.515,37.333 107.019,30.0 120.027,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="30.1px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="253.4" y="69.4" sodipodi:role="line">Excellent. Approved.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="308.351" y="70.0" id="tspan1">Excellent. I approve.</tspan></text>
   </g>
 </svg>

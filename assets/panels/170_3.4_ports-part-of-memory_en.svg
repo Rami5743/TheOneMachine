@@ -68,9 +68,9 @@
        sodipodi:nodetypes="ssssssscccss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text"><tspan x="894.6" y="97.4" sodipodi:role="line">To our computer they'll be an integral part of the</tspan><tspan x="894.6" y="147.9" sodipodi:role="line">memory, and it can address them like the other</tspan><tspan x="894.6" y="198.4" sodipodi:role="line">registers, but they'll let it talk to the outside world,</tspan><tspan x="894.6" y="248.9" sodipodi:role="line">because other devices can read and write there too.</tspan></text>
+       id="bubble-text"><tspan x="893.6" y="80.7" sodipodi:role="line">As far as our computer is concerned, they'll be an</tspan><tspan x="894.6" y="126.8" sodipodi:role="line">inseparable part of the memory, and it will be able to reach</tspan><tspan x="894.6" y="172.9" sodipodi:role="line">them with addresses, just as it reaches the other registers,</tspan><tspan x="894.6" y="219" sodipodi:role="line">but they'll let it communicate with the outside world,</tspan><tspan x="894.6" y="265.1" sodipodi:role="line">because other devices can also read and write there.</tspan></text>
   </g>
 </svg>

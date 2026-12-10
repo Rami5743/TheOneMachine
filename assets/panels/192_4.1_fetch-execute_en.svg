@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1071.7" y="97.9" sodipodi:role="line">The processor and memory will be linked for</tspan><tspan x="1071.7" y="148.4" sodipodi:role="line">good and feed each other; together they're</tspan><tspan x="1071.7" y="198.9" sodipodi:role="line">our computer. They work in a cycle: • the</tspan><tspan x="1071.7" y="249.4" sodipodi:role="line">processor reads an instruction from memory</tspan><tspan x="1071.7" y="299.9" sodipodi:role="line">• the processor executes it and repeat. This</tspan><tspan x="1071.7" y="350.4" sodipodi:role="line">lets us run long, complex programs from</tspan><tspan x="1071.7" y="400.9" sodipodi:role="line">memory.</tspan></text>
+       id="bubble-text"><tspan x="1071.7" y="87.8" sodipodi:role="line">The processor and the memory will be</tspan><tspan x="1071.7" y="133.9" sodipodi:role="line">permanently connected and will feed each other.</tspan><tspan x="1071.7" y="180" sodipodi:role="line">Together they'll make up our computer. They'll</tspan><tspan x="1071.7" y="226.1" sodipodi:role="line">work in an operating cycle: • the processor reads</tspan><tspan x="1071.7" y="272.2" sodipodi:role="line">an instruction from memory • the processor</tspan><tspan x="1071.7" y="318.3" sodipodi:role="line">carries out the instruction, and so on, over and</tspan><tspan x="1071.7" y="364.4" sodipodi:role="line">over. This will let us run long, complicated</tspan><tspan x="1071.7" y="410.5" sodipodi:role="line">programs that will be in the computer's memory.</tspan></text>
   </g>
 </svg>

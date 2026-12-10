@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.2" y="97.9" sodipodi:role="line">These six bits mean subtraction, the very</tspan><tspan x="1072.2" y="148.4" sodipodi:role="line">110010 we put on the ALU's control input</tspan><tspan x="1072.2" y="198.9" sodipodi:role="line">when I showed you subtraction. Order</tspan><tspan x="1072.2" y="249.4" sodipodi:role="line">matters: they subtract input 2 from input 1,</tspan><tspan x="1072.2" y="299.9" sodipodi:role="line">i.e. A from D.</tspan></text>
+       id="bubble-text"><tspan x="1072.2" y="100.8" sodipodi:role="line">These six bits mean subtraction. These are</tspan><tspan x="1072.2" y="149.8" sodipodi:role="line">exactly the bits 110010 that we put into the</tspan><tspan x="1072.2" y="198.8" sodipodi:role="line">ALU's control input when I showed you how to</tspan><tspan x="1072.2" y="247.8" sodipodi:role="line">subtract. The order matters: they subtract the</tspan><tspan x="1072.2" y="296.8" sodipodi:role="line">second input from the first, that is, A from D.</tspan></text>
   </g>
 </svg>

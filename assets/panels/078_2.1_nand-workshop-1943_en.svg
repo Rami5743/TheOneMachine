@@ -58,10 +58,10 @@
        sodipodi:nodetypes="aaaaaaaacacacaaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26px;line-height:1.2308;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:24.5px;line-height:1.2308;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="927.00000"
      y="472.97305"
      id="bubble-text"
-     ><tspan x="933" y="475.8" sodipodi:role="line">Hi, I'm NAND, one of the</tspan><tspan x="932" y="507.8" sodipodi:role="line">simplest circuits there is: two</tspan><tspan x="933" y="539.8" sodipodi:role="line">triodes and a resistor. Yet any</tspan><tspan x="933" y="571.8" sodipodi:role="line">computing machine can be made</tspan><tspan x="933" y="603.8" sodipodi:role="line">of me, even the one you and</tspan><tspan x="934" y="635.8" sodipodi:role="line">John are building.</tspan></text>
+     ><tspan x="932" y="480.2" sodipodi:role="line">Hi, I'm NAND. I'm one of the</tspan><tspan x="932" y="510.3" sodipodi:role="line">simplest circuits there is. I'm made</tspan><tspan x="933" y="540.4" sodipodi:role="line">of just two triodes and a resistor.</tspan><tspan x="933" y="570.5" sodipodi:role="line">But any computing machine can be</tspan><tspan x="933" y="600.6" sodipodi:role="line">built out of me, even the computer</tspan><tspan x="933" y="630.8" sodipodi:role="line">you and John are trying to build.</tspan></text>
   </g>
 </svg>

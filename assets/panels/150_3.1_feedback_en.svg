@@ -68,13 +68,13 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssccccss" />
+       sodipodi:nodetypes="ssssssccccss" transform="translate(399.0,160.6) scale(1.104) translate(-399.0,-160.6)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="782.00000"
      y="86.00000"
      id="bubble-text"
-     ><tspan x="782" y="81.6" sodipodi:role="line">The way is to connect outputs back to</tspan><tspan x="782" y="130" sodipodi:role="line">inputs, forming a kind of loop. Note: the</tspan><tspan x="782" y="178.5" sodipodi:role="line">NANDs in the parts don't react instantly. If</tspan><tspan x="782" y="227" sodipodi:role="line">you change an input, the output takes a</tspan><tspan x="782" y="275.5" sodipodi:role="line">moment to follow.</tspan></text>
+      transform="translate(399.0,160.6) scale(1.104) translate(-399.0,-160.6)"><tspan x="782" y="94.1" sodipodi:role="line">The way to do it is to connect outputs back to</tspan><tspan x="782" y="136.1" sodipodi:role="line">inputs, so that a kind of loop is formed. Note, the</tspan><tspan x="782" y="178.2" sodipodi:role="line">NANDs in the various components don't react</tspan><tspan x="782" y="220.3" sodipodi:role="line">immediately. If you change the input, it takes a</tspan><tspan x="782" y="262.3" sodipodi:role="line">little while until the output changes accordingly.</tspan></text>
   </g>
 </svg>

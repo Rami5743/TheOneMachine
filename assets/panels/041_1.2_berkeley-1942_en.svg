@@ -111,10 +111,10 @@
        sodipodi:nodetypes="aaaaaaaaaaaaaaacaaccaccaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:60.2px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:59.6px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="899.14093"
      y="286.75186"
      id="bubble-text"
-     ><tspan x="905.1" y="287" sodipodi:role="line">Um...</tspan></text>
+     ><tspan x="905.1" y="286.9" sodipodi:role="line">Um...</tspan></text>
   </g>
 </svg>

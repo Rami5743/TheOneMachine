@@ -64,10 +64,10 @@
        dominant-baseline="middle"
        direction="ltr"
        font-family="'Noto Sans Hebrew', Arial, sans-serif"
-       font-size="38px"
+       font-size="35.8px"
        font-weight="400"
        fill="#000000"
        stroke="none"
-       xml:space="preserve"><tspan x="748.9" y="85.7" sodipodi:role="line">I forgot to tell you a way</tspan><tspan x="748.9" y="131.3" sodipodi:role="line">to build a card for any</tspan><tspan x="749.9" y="176.9" sodipodi:role="line">specific computation. Take</tspan><tspan x="748.9" y="222.5" sodipodi:role="line">XOR. Look at the card's</tspan><tspan x="748.9" y="268.1" sodipodi:role="line">truth table.</tspan></text>
+       xml:space="preserve"><tspan x="748.9" y="69.2" sodipodi:role="line">I forgot to tell you about a</tspan><tspan x="748.9" y="112.1" sodipodi:role="line">method that lets you build a</tspan><tspan x="748.9" y="155" sodipodi:role="line">card for any specific</tspan><tspan x="748.9" y="197.9" sodipodi:role="line">computation. Let's take XOR</tspan><tspan x="748.9" y="240.8" sodipodi:role="line">as an example. You look at</tspan><tspan x="748.9" y="283.7" sodipodi:role="line">the card's truth table.</tspan></text>
   </g>
 </svg>

@@ -82,13 +82,13 @@
        stroke-width="4.8"
        stroke-linejoin="miter"
        stroke-linecap="butt"
-       stroke-miterlimit="10" />
+       stroke-miterlimit="10" transform="translate(235,149.6) scale(1.326) translate(-235,-149.6)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.1px;line-height:1.2400;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:23.6px;line-height:1.2400;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="237.00000"
      y="91.87861"
      id="bubble-text"
-     ><tspan x="236" y="118.3" sodipodi:role="line">But I'm not</tspan><tspan x="235" y="155.6" sodipodi:role="line">here about</tspan><tspan x="233" y="192.9" sodipodi:role="line">electricity.</tspan></text>
+      transform="translate(235,149.6) scale(1.326) translate(-235,-149.6)"><tspan x="234" y="95.8" sodipodi:role="line">Well, that's</tspan><tspan x="237" y="125.1" sodipodi:role="line">just it: I didn't</tspan><tspan x="235" y="154.3" sodipodi:role="line">come to talk</tspan><tspan x="234" y="183.6" sodipodi:role="line">about generating</tspan><tspan x="232" y="212.8" sodipodi:role="line">electricity.</tspan></text>
   </g>
 </svg>

@@ -64,12 +64,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(422.4,131.5) scale(1.104) translate(-422.4,-131.5)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="893.90884"
        y="82"
-       id="bubble-text"><tspan x="893.9" y="81.8" sodipodi:role="line">No choice, you'll have to do it yourself. You can't keep</tspan><tspan x="893.9" y="128.4" sodipodi:role="line">working here; there's no room. I found you a big, roomy</tspan><tspan x="893.9" y="174.9" sodipodi:role="line">place. Hardly anyone goes there, so you can work in</tspan><tspan x="893.9" y="221.4" sodipodi:role="line">peace, no needless questions. One problem: there's a</tspan><tspan x="893.9" y="268" sodipodi:role="line">good reason hardly anyone goes there, so we must be</tspan><tspan x="893.9" y="314.5" sodipodi:role="line">careful.</tspan></text>
+       id="bubble-text" transform="translate(422.4,131.5) scale(1.104) translate(-422.4,-131.5)"><tspan x="893.9" y="92.8" sodipodi:role="line">There's no choice; you'll have to do it yourself. You won't be able</tspan><tspan x="893.9" y="134.8" sodipodi:role="line">to keep working here. There isn't enough room here. I found a</tspan><tspan x="893.9" y="176.9" sodipodi:role="line">big, spacious place for you. Hardly anyone goes there, so you</tspan><tspan x="893.9" y="219" sodipodi:role="line">can work in peace without anyone asking you unnecessary</tspan><tspan x="893.9" y="261" sodipodi:role="line">questions. There's just one problem. There's a good reason why</tspan><tspan x="893.9" y="303.1" sodipodi:role="line">hardly anyone goes there, so we'll need to be careful.</tspan></text>
   </g>
 </svg>

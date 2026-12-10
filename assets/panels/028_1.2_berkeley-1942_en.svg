@@ -69,13 +69,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaccacaacaaaaaaaaaaaaaa" />
+       sodipodi:nodetypes="aaaaaaaaccacaacaaaaaaaaaaaaaa" transform="translate(876.4,0) scale(1.05,1) translate(-876.4,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:42px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.1px;line-height:1.2000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="735.62000"
      y="462.46417"
      id="bubble-text"
-     ><tspan x="737.6" y="457.2" sodipodi:role="line">On it.</tspan></text>
+     ><tspan x="730.6" y="434.3" sodipodi:role="line">Right</tspan><tspan x="737.6" y="477.5" sodipodi:role="line">away.</tspan></text>
   </g>
 </svg>

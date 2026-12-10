@@ -64,12 +64,12 @@
      stroke-width="4.1"
      stroke-linejoin="round"
      stroke-linecap="round"
-     sodipodi:nodetypes="ssssssscccss" />
+     sodipodi:nodetypes="ssssssscccss" transform="translate(414.5,180.9) scale(1.21) translate(-414.5,-180.9)" vector-effect="non-scaling-stroke"/>
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:39.1px;line-height:1.3571;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.9px;line-height:1.3571;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="788.00000"
      y="193.26416"
      id="bubble-text"
-     ><tspan x="786" y="186.2" sodipodi:role="line">Tomorrow at 7 a.m., study the</tspan><tspan x="786" y="240.9" sodipodi:role="line">Stone-Millis arithmetic at the</tspan><tspan x="786" y="295.7" sodipodi:role="line">library. Be ready.</tspan></text>
+      transform="translate(414.5,180.9) scale(1.21) translate(-414.5,-180.9)"><tspan x="786" y="196.6" sodipodi:role="line">Tomorrow at 7 in the morning, go to</tspan><tspan x="786" y="240" sodipodi:role="line">the library and go over the Stone-Millis</tspan><tspan x="786" y="283.3" sodipodi:role="line">arithmetic book so you'll be ready.</tspan></text>
 </svg>

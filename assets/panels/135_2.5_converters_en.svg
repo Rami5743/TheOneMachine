@@ -68,13 +68,13 @@
        stroke-width="2.93871"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(399.5,0) scale(1.05,1) translate(-399.5,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.8px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.2px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="945.19293"
      y="99.94368"
      id="bubble-text"
-     ><tspan x="943.2" y="105.3" sodipodi:role="line">I'm leaving you devices that convert buses of binary</tspan><tspan x="942.2" y="150" sodipodi:role="line">numbers to decimal. You can use them to check your</tspan><tspan x="943.2" y="194.7" sodipodi:role="line">work.</tspan></text>
+     ><tspan x="970.2" y="104.8" sodipodi:role="line">I'm leaving you some devices here that convert buses with</tspan><tspan x="969.2" y="150" sodipodi:role="line">binary numbers into decimal numbers. You can use them</tspan><tspan x="970.2" y="195.2" sodipodi:role="line">to check what you're doing.</tspan></text>
   </g>
 </svg>

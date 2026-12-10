@@ -98,10 +98,10 @@
        sodipodi:nodetypes="aaaaaaaaaaaaaacacacaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.0px;line-height:1.1053;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.6px;line-height:1.1053;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="957.50000"
      y="156.19138"
      id="bubble-text"
-     ><tspan x="966.5" y="159.3" sodipodi:role="line">Hello Robert,</tspan><tspan x="965.5" y="198.1" sodipodi:role="line">it's been years.</tspan><tspan x="965.5" y="236.8" sodipodi:role="line">How are you?</tspan></text>
+     ><tspan x="965.5" y="141.9" sodipodi:role="line">Hello Robert,</tspan><tspan x="965.5" y="179.1" sodipodi:role="line">we haven't talked</tspan><tspan x="965.5" y="216.3" sodipodi:role="line">in years. How are</tspan><tspan x="965.5" y="253.5" sodipodi:role="line">you?</tspan></text>
   </g>
 </svg>

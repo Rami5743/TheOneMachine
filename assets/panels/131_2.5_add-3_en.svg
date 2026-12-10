@@ -71,10 +71,10 @@
        sodipodi:nodetypes="sssssccsscccss" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.4px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:37.6px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="952.00000"
      y="136.28395"
      id="bubble-text"
-     ><tspan x="952" y="125.8" sodipodi:role="line">Once it's ready, we can build a card that adds</tspan><tspan x="952" y="181.4" sodipodi:role="line">multi-digit numbers (in our case, 16 digits in</tspan><tspan x="952" y="237.1" sodipodi:role="line">binary).</tspan></text>
+     ><tspan x="952" y="126.8" sodipodi:role="line">Once it's ready, we'll be able to build a card that</tspan><tspan x="952" y="181.4" sodipodi:role="line">adds multi-digit numbers (in our case, 16-digit</tspan><tspan x="952" y="235.9" sodipodi:role="line">numbers written in binary).</tspan></text>
   </g>
 </svg>

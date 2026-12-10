@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.8" y="97.9" sodipodi:role="line">We also have an ALU for many calculations.</tspan><tspan x="1072.8" y="148.4" sodipodi:role="line">Now we must turn the ALU into a processor.</tspan><tspan x="1072.8" y="198.9" sodipodi:role="line">The processor won't just calculate; it'll also</tspan><tspan x="1072.8" y="249.4" sodipodi:role="line">write the result to memory and read the next</tspan><tspan x="1072.8" y="299.9" sodipodi:role="line">instruction from it.</tspan></text>
+       id="bubble-text"><tspan x="1071.8" y="79.9" sodipodi:role="line">We also have an ALU that can do many</tspan><tspan x="1072.8" y="127.5" sodipodi:role="line">calculations. What's left now is to turn the ALU</tspan><tspan x="1072.8" y="175" sodipodi:role="line">into a processor. The processor will be able not</tspan><tspan x="1072.8" y="222.5" sodipodi:role="line">only to do calculations, but also to write the</tspan><tspan x="1072.8" y="270" sodipodi:role="line">result to memory and to read from it the next</tspan><tspan x="1072.8" y="317.5" sodipodi:role="line">instruction it needs to carry out.</tspan></text>
   </g>
 </svg>

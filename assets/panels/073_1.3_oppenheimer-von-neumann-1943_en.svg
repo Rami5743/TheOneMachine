@@ -72,10 +72,10 @@
        sodipodi:nodetypes="aaaaacccaaaaaaaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:47.5px;line-height:1.1750;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:42.0px;line-height:1.1750;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="1085.27640"
      y="204.13593"
      id="bubble-text"
-     ><tspan x="1100.3" y="173.8" sodipodi:role="line">Don't worry, that's</tspan><tspan x="1099.3" y="229.6" sodipodi:role="line">surely years away, so</tspan><tspan x="1100.3" y="285.4" sodipodi:role="line">they won't be fired so</tspan><tspan x="1100.3" y="341.2" sodipodi:role="line">soon.</tspan></text>
+     ><tspan x="1099.3" y="182.1" sodipodi:role="line">Don't worry, that's</tspan><tspan x="1100.3" y="231.5" sodipodi:role="line">surely still many, many</tspan><tspan x="1100.3" y="280.9" sodipodi:role="line">years away, so they won't</tspan><tspan x="1100.3" y="330.3" sodipodi:role="line">be fired all that soon.</tspan></text>
   </g>
 </svg>

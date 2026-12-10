@@ -85,10 +85,10 @@
        sodipodi:nodetypes="aaaaaaaaaaaaacaccacaaaaaaaaaaaaaa" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.9px;line-height:1.1763;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:27.2px;line-height:1.1763;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="1021.63000"
      y="228.11092"
      id="bubble-text"
-     ><tspan x="1024.6" y="249.3" sodipodi:role="line">Yes. A Nazi,</tspan><tspan x="1024.6" y="283.2" sodipodi:role="line">yes. A fool, no.</tspan></text>
+     ><tspan x="1025.6" y="217.9" sodipodi:role="line">Yes. A</tspan><tspan x="1025.6" y="249.9" sodipodi:role="line">Nazi, yes. A</tspan><tspan x="1024.6" y="281.8" sodipodi:role="line">fool, absolutely</tspan><tspan x="1024.6" y="313.8" sodipodi:role="line">not.</tspan></text>
   </g>
 </svg>

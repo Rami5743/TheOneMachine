@@ -65,12 +65,12 @@
        stroke="#000000"
        stroke-width="3.44993"
        stroke-linejoin="round"
-       stroke-linecap="round" />
+       stroke-linecap="round" transform="translate(404.2,0) scale(1.05,1) translate(-404.2,0)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.3px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.1px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="919.65196"
        y="111.98769"
-       id="bubble-text"><tspan x="919.7" y="124.7" sodipodi:role="line">The ALU's control bus is called "instructions,"</tspan><tspan x="919.7" y="177.4" sodipodi:role="line">since it tells it what to calculate. Our ALU's</tspan><tspan x="919.7" y="230" sodipodi:role="line">instructions are 12 bits. They pick which 2 of the</tspan><tspan x="919.7" y="282.6" sodipodi:role="line">ALU's three inputs to use. They can also pick no</tspan><tspan x="919.7" y="335.2" sodipodi:role="line">operation, so the ALU outputs the instructions</tspan><tspan x="919.7" y="387.9" sodipodi:role="line">themselves. But above all, they choose among 64</tspan><tspan x="919.7" y="440.5" sodipodi:role="line">operations on two 16-bit buses.</tspan></text>
+       id="bubble-text"><tspan x="945.7" y="119.2" sodipodi:role="line">The ALU's control bus is called "instructions," because it</tspan><tspan x="929.7" y="165.8" sodipodi:role="line">instructs it which calculation to do. Our ALU's instructions are</tspan><tspan x="945.7" y="212.3" sodipodi:role="line">made up of 12 bits. They can choose which 2 of the ALU's</tspan><tspan x="945.7" y="258.9" sodipodi:role="line">three inputs the operation will be performed on. They can</tspan><tspan x="945.7" y="305.5" sodipodi:role="line">also choose that no operation is performed at all, and</tspan><tspan x="945.7" y="352.1" sodipodi:role="line">instead the ALU will output the instructions themselves, but</tspan><tspan x="945.7" y="398.7" sodipodi:role="line">most importantly, they let you choose between 64</tspan><tspan x="945.7" y="445.3" sodipodi:role="line">operations and perform them on two buses of 16 bits each.</tspan></text>
   </g>
 </svg>

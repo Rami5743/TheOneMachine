@@ -36,6 +36,6 @@
         font-weight="400"
         fill="#000000"
         stroke="none"
-        xml:space="preserve"><tspan x="748.5" y="106.3" sodipodi:role="line">Look at the rows</tspan><tspan x="746.5" y="160.3" sodipodi:role="line">where the card should</tspan><tspan x="744.5" y="214.3" sodipodi:role="line">output 1.</tspan></text>
+        xml:space="preserve"><tspan x="748.5" y="106.3" sodipodi:role="line">You look at the rows</tspan><tspan x="746.5" y="160.3" sodipodi:role="line">where the card is</tspan><tspan x="744.5" y="214.3" sodipodi:role="line">supposed to output 1.</tspan></text>
   </g>
 </svg>

@@ -68,13 +68,13 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssccccss" />
+       sodipodi:nodetypes="ssssssccccss" transform="translate(760,125.5) scale(1.174) translate(-760,-125.5)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="774.00000"
      y="80.00000"
      id="bubble-text"
-     ><tspan x="773" y="81.4" sodipodi:role="line">Good work with the registers. We did a lot</tspan><tspan x="774" y="127.9" sodipodi:role="line">today. Past midnight again. Go to bed. We</tspan><tspan x="774" y="174.5" sodipodi:role="line">start at 7:30 tomorrow.</tspan></text>
+      transform="translate(760,125.5) scale(1.174) translate(-760,-125.5)"><tspan x="774" y="88" sodipodi:role="line">I see you managed with the registers. Good work.</tspan><tspan x="774" y="127.6" sodipodi:role="line">We got a lot done today. After midnight again. Go</tspan><tspan x="774" y="167.1" sodipodi:role="line">to sleep. Tomorrow we start work at 7:30.</tspan></text>
   </g>
 </svg>

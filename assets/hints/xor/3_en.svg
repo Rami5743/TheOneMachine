@@ -64,10 +64,10 @@
        dominant-baseline="middle"
        direction="ltr"
        font-family="'Noto Sans Hebrew', Arial, sans-serif"
-       font-size="43px"
+       font-size="41.7px"
        font-weight="400"
        fill="#000000"
        stroke="none"
-       xml:space="preserve"><tspan x="742.5" y="106.7" sodipodi:role="line">For each, build a card</tspan><tspan x="742.5" y="158.3" sodipodi:role="line">that outputs 1 only for</tspan><tspan x="741.5" y="209.9" sodipodi:role="line">it.</tspan></text>
+       xml:space="preserve"><tspan x="744.5" y="83" sodipodi:role="line">And for each one of</tspan><tspan x="742.5" y="133" sodipodi:role="line">them, you build a card</tspan><tspan x="741.5" y="183.1" sodipodi:role="line">that outputs 1 only in its</tspan><tspan x="741.5" y="233.1" sodipodi:role="line">own case.</tspan></text>
   </g>
 </svg>

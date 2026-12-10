@@ -62,10 +62,10 @@
      width="72.00"
      height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 191.51169,30 H 372.48831 C 385.49611,30 392,37.33333 392,52 V 78.0 C 392,92.66667 385.4961,100.0 372.48831,100.0 H 366.48831 L 318,261 L 322.48831,100.0 H 191.51169 C 178.50389,100.0 172,92.66667 172,78.0 V 52 C 172,37.33333 178.50389,30 191.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 254.381,30.0 H 452.873 C 465.881,30.0 472.385,37.333 472.385,52.0 V 78.0 C 472.385,92.667 465.881,100.0 452.873,100.0 H 368.0 L 318.0,261.0 L 324.0,100.0 H 254.381 C 241.373,100.0 234.87,92.667 234.87,78.0 V 52.0 C 234.87,37.333 241.373,30.0 254.381,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="281.9" y="69.9" sodipodi:role="line">Deal.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="353.627" y="70.0" id="tspan1">You got it.</tspan></text>
   </g>
 </svg>

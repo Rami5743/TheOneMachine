@@ -62,10 +62,10 @@
      width="72.00"
      height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 269.51169,30 H 1223.01956 C 1236.02736,30 1242.53125,37.33333 1242.53125,52 V 78.0 C 1242.53125,92.66667 1236.02735,100.0 1223.01956,100.0 H 446.0 L 396,258 L 402.0,100.0 H 269.51169 C 256.50389,100.0 250,92.66667 250,78.0 V 52 C 250,37.33333 256.50389,30 269.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 43.512,30.0 H 1144.27 C 1157.277,30.0 1163.781,37.333 1163.781,52.0 V 78.0 C 1163.781,92.667 1157.277,100.0 1144.27,100.0 H 446.0 L 396.0,258.0 L 402.0,100.0 H 43.512 C 30.504,100.0 24,92.667 24,78.0 V 52.0 C 24,37.333 30.504,30.0 43.512,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="746.2" y="69.9" sodipodi:role="line">But with her skills, she can start a real revolution here.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="593.891" y="70.0" id="tspan1">But with her skills, here she'll be able to start a real revolution.</tspan></text>
   </g>
 </svg>

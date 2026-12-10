@@ -62,10 +62,10 @@
      width="72.00"
      height="350.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 119.51169,30 H 1043.31643 C 1056.32424,30 1062.82812,37.33333 1062.82812,52 V 179.0 C 1062.82812,193.66667 1056.32423,201.0 1043.31643,201.0 H 296.0 L 246,253 L 252.0,201.0 H 119.51169 C 106.50389,201.0 100,193.66667 100,179.0 V 52 C 100,37.33333 106.50389,30 119.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 43.512,30.0 H 1226.348 C 1239.355,30.0 1245.859,37.333 1245.859,52.0 V 179.0 C 1245.859,193.667 1239.355,201.0 1226.348,201.0 H 296.0 L 246.0,253.0 L 252.0,201.0 H 43.512 C 30.504,201.0 24,193.667 24,179.0 V 52.0 C 24,37.333 30.504,30.0 43.512,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="31.3px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="581.4" y="71.4" sodipodi:role="line">Guys, focus. Dick, you'll work with Livesay on programs for this</tspan><tspan x="581.4" y="117.9" sodipodi:role="line">amazing machine. I suppose Julius Ashkin can replace you as</tspan><tspan x="581.4" y="164.5" sodipodi:role="line">head of team 4. But I need someone to replace Livesay.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="634.93" y="70.0" id="tspan1">Folks, let's focus. Dick, you'll work with Livesay on the programs for</tspan><tspan x="634.93" y="120.5" id="tspan2">this amazing machine. I assume Julius Ashkin can take over from</tspan><tspan x="634.93" y="171.0" id="tspan3">you as head of team 4. But I need someone to replace Livesay.</tspan></text>
   </g>
 </svg>

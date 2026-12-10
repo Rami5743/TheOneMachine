@@ -27,7 +27,7 @@
     <path id="speech-bubble" d="M 507.71422,55 H 1218.37560 c 20.5759,0 20.5759,0 20.5759,26 V 189.10649 c 0,26 0,26 -20.5759,26 H 507.71422 c -20.5759,0 -20.5759,0 -20.5759,-26 V 181.72681 L 408.0001,175 487.13832,156.46979 V 81 c 0,-26 0,-26 20.5759,-26 z" fill="#ffffff" stroke="#000000"
        stroke-width="4.11818" stroke-linejoin="round" stroke-linecap="round" />
     <text xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.5000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
-       x="865.33191" y="114.10649" id="bubble-text"><tspan x="863.3" y="107.9" sodipodi:role="line">You can trust her. She won't ask what</tspan><tspan x="863.3" y="167.9" sodipodi:role="line">you do here, and don't tell.</tspan></text>
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:37.6px;line-height:1.5000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       x="865.33191" y="114.10649" id="bubble-text"><tspan x="863.3" y="109.5" sodipodi:role="line">You can trust her. She won't ask you what</tspan><tspan x="863.3" y="166" sodipodi:role="line">you're doing here, and don't you tell her.</tspan></text>
   </g>
 </svg>

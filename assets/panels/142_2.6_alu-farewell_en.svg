@@ -29,10 +29,10 @@
        stroke-linejoin="round" stroke-linecap="round" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.2px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="945.19293"
      y="63.94368"
      id="bubble-text"
-     ><tspan x="944.2" y="96.2" sodipodi:role="line">Here are your tasks. I must get back to work. The</tspan><tspan x="944.2" y="148.8" sodipodi:role="line">results I asked for are finally back, so I can go on</tspan><tspan x="944.2" y="201.4" sodipodi:role="line">analyzing the gas flow in the explosion. It's an</tspan><tspan x="944.2" y="254.1" sodipodi:role="line">ordinary explosion, but we must aim it precisely to</tspan><tspan x="944.2" y="306.7" sodipodi:role="line">cause.... well, never mind....</tspan></text>
+     ><tspan x="944.2" y="73.7" sodipodi:role="line">Here are your tasks. I need to get back to work. The</tspan><tspan x="944.2" y="124.8" sodipodi:role="line">results of the calculation I asked for have finally</tspan><tspan x="944.2" y="175.8" sodipodi:role="line">come back, and I can keep working on analyzing</tspan><tspan x="944.2" y="226.9" sodipodi:role="line">the movement of the gases in the explosion. It's an</tspan><tspan x="944.2" y="277.9" sodipodi:role="line">ordinary explosion, but we need to know how to aim</tspan><tspan x="944.2" y="328.9" sodipodi:role="line">it precisely to cause.... well, never mind....</tspan></text>
   </g>
 </svg>

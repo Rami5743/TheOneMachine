@@ -65,12 +65,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(423.7,130.7) scale(1.104) translate(-423.7,-130.7)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text"><tspan x="894.6" y="97.2" sodipodi:role="line">There are many ways to do it; we'll use its memory for that.</tspan></text>
+       id="bubble-text" transform="translate(423.7,130.7) scale(1.104) translate(-423.7,-130.7)"><tspan x="893.6" y="75.9" sodipodi:role="line">There are all kinds of ways to do that; we'll use its memory for</tspan><tspan x="894.6" y="118" sodipodi:role="line">this purpose.</tspan></text>
   </g>
 </svg>

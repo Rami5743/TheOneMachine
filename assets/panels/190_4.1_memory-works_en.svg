@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.1px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1071.9" y="101.6" sodipodi:role="line">Great! We have a working memory. It's fine you</tspan><tspan x="1071.9" y="148.2" sodipodi:role="line">didn't build every register; it's enough for a</tspan><tspan x="1071.9" y="194.7" sodipodi:role="line">demo. Later it'll be much easier to finish the job.</tspan></text>
+       id="bubble-text"><tspan x="1071.9" y="81" sodipodi:role="line">Wonderful! We have a working memory. It's fine</tspan><tspan x="1071.9" y="125.7" sodipodi:role="line">that you didn't build all the registers; this will be</tspan><tspan x="1071.9" y="170.4" sodipodi:role="line">enough for us to demonstrate what it can do. After</tspan><tspan x="1071.9" y="215.1" sodipodi:role="line">that, it will be much easier for us to finish the job.</tspan></text>
   </g>
 </svg>

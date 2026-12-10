@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.9" y="97.9" sodipodi:role="line">Before we start building the simple</tspan><tspan x="1072.9" y="148.4" sodipodi:role="line">computer, we must be able to test it. We'll do</tspan><tspan x="1072.9" y="198.9" sodipodi:role="line">that by feeding it a few instructions and</tspan><tspan x="1072.9" y="249.4" sodipodi:role="line">checking that the result is what it should be.</tspan><tspan x="1072.9" y="299.9" sodipodi:role="line">For that, we need to know what it should be.</tspan></text>
+       id="bubble-text"><tspan x="1072.9" y="100.8" sodipodi:role="line">Before we start building the simple computer,</tspan><tspan x="1072.9" y="149.8" sodipodi:role="line">we need to be able to test it. The way to do</tspan><tspan x="1072.9" y="198.8" sodipodi:role="line">that will be to feed it a few instructions and</tspan><tspan x="1072.9" y="247.8" sodipodi:role="line">make sure the result is what it should be. For</tspan><tspan x="1072.9" y="296.8" sodipodi:role="line">that, we need to know what it should be.</tspan></text>
   </g>
 </svg>

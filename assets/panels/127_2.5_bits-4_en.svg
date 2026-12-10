@@ -71,10 +71,10 @@
        sodipodi:nodetypes="ccssccscccsc" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.9px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34.0px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="943.15399"
      y="135.17786"
      id="bubble-text"
-     ><tspan x="949.2" y="159.4" sodipodi:role="line">Right. With 10 bits you can represent 1024 numbers,</tspan><tspan x="949.2" y="213" sodipodi:role="line">about 1000. After that each bit doubles it, so 15 bits</tspan><tspan x="949.2" y="266.5" sodipodi:role="line">give about 32,000 numbers, still not enough. But 16</tspan><tspan x="949.2" y="320" sodipodi:role="line">bits give 64,000 numbers, which is fine for now.</tspan></text>
+     ><tspan x="949.2" y="140.7" sodipodi:role="line">Right. With 10 bits you can represent 1024 numbers,</tspan><tspan x="940.2" y="190.1" sodipodi:role="line">which is about 1000. After that, each bit doubles it, so with</tspan><tspan x="949.2" y="239.4" sodipodi:role="line">15 bits you can represent about 32,000 numbers, which</tspan><tspan x="949.2" y="288.8" sodipodi:role="line">still isn't enough for us. But with 16 bits you can represent</tspan><tspan x="949.2" y="338.2" sodipodi:role="line">64,000 numbers, which will do just fine for now.</tspan></text>
   </g>
 </svg>

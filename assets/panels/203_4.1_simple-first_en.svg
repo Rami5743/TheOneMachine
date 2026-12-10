@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.4" y="97.9" sodipodi:role="line">Building the computer is complex. So first</tspan><tspan x="1072.4" y="148.4" sodipodi:role="line">we'll start with a simpler version of it. It can't</tspan><tspan x="1072.4" y="198.9" sodipodi:role="line">do every calculation, but it's a good start.</tspan><tspan x="1072.4" y="249.4" sodipodi:role="line">We won't use it as a part of our computer,</tspan><tspan x="1072.4" y="299.9" sodipodi:role="line">only as a base to change.</tspan></text>
+       id="bubble-text"><tspan x="1072.4" y="79.9" sodipodi:role="line">Building the computer is a complex task. So in</tspan><tspan x="1072.4" y="127.5" sodipodi:role="line">the first stage we'll start with a simpler version</tspan><tspan x="1072.4" y="175" sodipodi:role="line">of the computer. It won't be able to do every</tspan><tspan x="1072.4" y="222.5" sodipodi:role="line">calculation, but it will be good as a start. We</tspan><tspan x="1072.4" y="270" sodipodi:role="line">won't use it as a component of our computer,</tspan><tspan x="1072.4" y="317.5" sodipodi:role="line">but as a base for changes.</tspan></text>
   </g>
 </svg>

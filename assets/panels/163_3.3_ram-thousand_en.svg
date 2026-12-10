@@ -66,9 +66,9 @@
        sodipodi:nodetypes="ssssssscccss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text"><tspan x="894.6" y="99.8" sodipodi:role="line">Excellent. You built a fairly big memory that holds 1000</tspan><tspan x="894.6" y="148.3" sodipodi:role="line">registers. It may not store all the data we need, but it's</tspan><tspan x="894.6" y="196.8" sodipodi:role="line">surely enough for fairly complex multi-step calculations.</tspan></text>
+       id="bubble-text"><tspan x="893.6" y="79" sodipodi:role="line">Excellent. You built a fairly large memory that can store</tspan><tspan x="894.6" y="125.1" sodipodi:role="line">1000 registers. It may not be enough to store all the</tspan><tspan x="894.6" y="171.2" sodipodi:role="line">information we need to store, but it's definitely enough to</tspan><tspan x="894.6" y="217.3" sodipodi:role="line">do fairly complex multi-step calculations.</tspan></text>
   </g>
 </svg>

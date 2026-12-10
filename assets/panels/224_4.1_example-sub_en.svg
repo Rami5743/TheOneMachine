@@ -70,6 +70,6 @@
        style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1071.7" y="97.9" sodipodi:role="line">Last example: this instruction says: subtract</tspan><tspan x="1071.7" y="148.4" sodipodi:role="line">A from D, write it to D</tspan></text>
+       id="bubble-text"><tspan x="1071.7" y="97.9" sodipodi:role="line">One last example: this instruction says:</tspan><tspan x="1071.7" y="148.4" sodipodi:role="line">subtract A from D and write the result to D</tspan></text>
   </g>
 </svg>

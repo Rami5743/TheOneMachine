@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.5" y="97.9" sodipodi:role="line">They let us store data without also storing</tspan><tspan x="1072.5" y="148.4" sodipodi:role="line">where it is. To a degree this is a must, since</tspan><tspan x="1072.5" y="198.9" sodipodi:role="line">"where is the data?" is data too, which must</tspan><tspan x="1072.5" y="249.4" sodipodi:role="line">be stored somewhere, and storing where</tspan><tspan x="1072.5" y="299.9" sodipodi:role="line">that is would never end.</tspan></text>
+       id="bubble-text"><tspan x="1072.5" y="79.9" sodipodi:role="line">They let us store data without also storing</tspan><tspan x="1072.5" y="127.5" sodipodi:role="line">where it is. To a certain extent this is a must,</tspan><tspan x="1072.5" y="175" sodipodi:role="line">because "where is the data?" is also data,</tspan><tspan x="1072.5" y="222.5" sodipodi:role="line">which also has to be stored somewhere, and if</tspan><tspan x="1072.5" y="270" sodipodi:role="line">we had to store where that data is, there'd be</tspan><tspan x="1072.5" y="317.5" sodipodi:role="line">no end to it.</tspan></text>
   </g>
 </svg>

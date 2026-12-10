@@ -57,12 +57,12 @@
      stroke-linejoin="round"
      stroke-linecap="round"
      id="speech-bubble"
-     sodipodi:nodetypes="ssssssscccss" />
+     sodipodi:nodetypes="ssssssscccss" transform="translate(377.2,0) scale(1.05,1) translate(-377.2,0)" vector-effect="non-scaling-stroke"/>
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.2px;line-height:1.4583;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:25.3px;line-height:1.4583;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="756.12732"
      y="63.35361"
      id="bubble-text"
-     ><tspan x="766.1" y="62.8" sodipodi:role="line">I have to meet a young fellow, Dick</tspan><tspan x="766.1" y="103.9" sodipodi:role="line">Feynman. He's unbearable, acts like a</tspan><tspan x="766.1" y="145.1" sodipodi:role="line">15-year-old and is sure he's the smartest</tspan><tspan x="766.1" y="186.3" sodipodi:role="line">man alive. Problem is, he's probably right...</tspan><tspan x="766.1" y="227.4" sodipodi:role="line">Maybe I'll introduce you sometime. Now he</tspan><tspan x="766.1" y="268.6" sodipodi:role="line">wants to tell the students helping with the</tspan><tspan x="766.1" y="309.8" sodipodi:role="line">calculations what we're really doing here, so</tspan><tspan x="766.1" y="350.9" sodipodi:role="line">they'll stop slacking and work like human</tspan><tspan x="767.1" y="392.1" sodipodi:role="line">beings. He's probably right about that too...</tspan></text>
+     ><tspan x="786.1" y="61.5" sodipodi:role="line">I have to go to a meeting with a young fellow, his</tspan><tspan x="786.1" y="98.3" sodipodi:role="line">name is Dick Feynman. He's an unbearable</tspan><tspan x="786.1" y="135.1" sodipodi:role="line">character, behaves like a 15-year-old and is</tspan><tspan x="786.1" y="171.9" sodipodi:role="line">convinced he's the smartest man in the world; the</tspan><tspan x="780.1" y="208.8" sodipodi:role="line">problem is, he's probably right... Maybe I should</tspan><tspan x="786.1" y="245.6" sodipodi:role="line">introduce you two sometime. Now he's got it into his</tspan><tspan x="786.1" y="282.4" sodipodi:role="line">head that we ought to tell the students who help with</tspan><tspan x="786.1" y="319.2" sodipodi:role="line">the calculations here what we're really doing here,</tspan><tspan x="786.1" y="356.1" sodipodi:role="line">so they'll stop goofing off and start working like</tspan><tspan x="787.1" y="392.9" sodipodi:role="line">human beings. He's probably right about that too...</tspan></text>
 </svg>

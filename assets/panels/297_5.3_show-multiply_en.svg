@@ -66,10 +66,10 @@
     <ellipse cx="1098" cy="860" rx="48" ry="46" fill="none" stroke="#ffe27a" stroke-width="5" />
   </g>
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
-    <path id="speech-bubble" d="M 191.51169,30 H 471.11331 C 484.12111,30 490.625,37.33333 490.625,52 V 78.0 C 490.625,92.66667 484.1211,100.0 471.11331,100.0 H 368.0 L 318,261 L 324.0,100.0 H 191.51169 C 178.50389,100.0 172,92.66667 172,78.0 V 52 C 172,37.33333 178.50389,30 191.51169,30 Z" fill="#ffffff" stroke="#000000"
+    <path id="speech-bubble" d="M 106.326,30.0 H 727.834 C 740.841,30.0 747.345,37.333 747.345,52.0 V 78.0 C 747.345,92.667 740.841,100.0 727.834,100.0 H 368.0 L 318.0,261.0 L 324.0,100.0 H 106.326 C 93.318,100.0 86.814,92.667 86.814,78.0 V 52.0 C 86.814,37.333 93.318,30.0 106.326,30.0 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="34px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="330.9" y="69.9" sodipodi:role="line">Set to multiply.</tspan></text>
+       font-family="Arial, 'Liberation Sans', sans-serif" font-size="34px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="417.08" y="70.0" id="tspan1">Right now it's set to multiplication.</tspan></text>
   </g>
 </svg>

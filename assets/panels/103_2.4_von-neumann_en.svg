@@ -64,12 +64,12 @@
      stroke-width="4.1"
      stroke-linejoin="round"
      stroke-linecap="round"
-     sodipodi:nodetypes="ssssssscccss" />
+     sodipodi:nodetypes="ssssssscccss" transform="translate(404.4,177.7) scale(1.21) translate(-404.4,-177.7)" vector-effect="non-scaling-stroke"/>
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.0px;line-height:1.3043;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.0px;line-height:1.3043;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="660.00000"
      y="146.33694"
      id="bubble-text"
-     ><tspan x="669" y="142.4" sodipodi:role="line">Playing again, not</tspan><tspan x="669" y="189.4" sodipodi:role="line">working?</tspan></text>
+      transform="translate(404.4,177.7) scale(1.21) translate(-404.4,-177.7)"><tspan x="669" y="142.9" sodipodi:role="line">Playing again</tspan><tspan x="669" y="188.5" sodipodi:role="line">instead of working?</tspan></text>
 </svg>

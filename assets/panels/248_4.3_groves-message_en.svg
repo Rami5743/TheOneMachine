@@ -23,9 +23,9 @@
      height="648.00" />
   <g id="text-bubble-layer" inkscape:groupmode="layer" inkscape:label="Text bubble">
     <path id="speech-bubble" d="M 689.51169,40 H 1380.48831 C 1393.49611,40 1400,47.33333 1400,62 V 290 C 1400,304.66667 1393.4961,312 1380.48831,312 H 689.51169 C 676.50389,312 670,304.66667 670,290 V 187.01 L 614,300 L 670,164.99 V 62 C 670,47.33333 676.50389,40 689.51169,40 Z" fill="#ffffff" stroke="#000000"
-       stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
+       stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" transform="translate(614.3,299.5) scale(1.048) translate(-614.3,-299.5)" vector-effect="non-scaling-stroke"/>
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="32.6px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="1035" y="81.6" sodipodi:role="line">Great! It all worked. More tomorrow. It's only 11</tspan><tspan x="1035" y="130" sodipodi:role="line">p.m., but General Groves has urgent news.</tspan><tspan x="1035" y="178.5" sodipodi:role="line">Lucky you, you're spared such time-wasters; I'm</tspan><tspan x="1035" y="227" sodipodi:role="line">not. Still, he hardly gets in the way, and he</tspan><tspan x="1035" y="275.5" sodipodi:role="line">keeps this base running like clockwork.</tspan></text>
+       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="27.5px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve" transform="translate(614.3,299.5) scale(1.048) translate(-614.3,-299.5)"><tspan x="1035" y="76.1" sodipodi:role="line">Great! It all worked. We'll continue tomorrow. It's only 11</tspan><tspan x="1035" y="116.9" sodipodi:role="line">p.m. now, but General Groves wants to tell us something</tspan><tspan x="1035" y="157.7" sodipodi:role="line">urgent. Lucky for you, you're spared these time-wasters;</tspan><tspan x="1035" y="198.5" sodipodi:role="line">I'm not. Well, I have nothing to complain about: he hardly</tspan><tspan x="1035" y="239.3" sodipodi:role="line">gets in the way of the work, and thanks to him this whole</tspan><tspan x="1035" y="280.1" sodipodi:role="line">base runs like clockwork.</tspan></text>
   </g>
 </svg>

@@ -67,9 +67,9 @@
        sodipodi:nodetypes="ssssssccssss" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:30.1px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1071.2" y="75.2" sodipodi:role="line">Here are the simple computer's tasks. Back to</tspan><tspan x="1072.2" y="119.9" sodipodi:role="line">work.</tspan></text>
+       id="bubble-text"><tspan x="1072.2" y="74.6" sodipodi:role="line">Here are the tasks for building the simple</tspan><tspan x="1072.2" y="120.7" sodipodi:role="line">computer. I'm going back to work.</tspan></text>
   </g>
 </svg>

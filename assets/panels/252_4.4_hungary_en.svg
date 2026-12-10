@@ -25,7 +25,7 @@
     <path id="speech-bubble" d="M 684.51169,40 H 1400.48831 C 1413.49611,40 1420,47.33333 1420,62 V 340.5 C 1420,355.16667 1413.4961,362.5 1400.48831,362.5 H 684.51169 C 671.50389,362.5 665,355.16667 665,340.5 V 212.26 L 614,300 L 665,190.24 V 62 C 665,47.33333 671.50389,40 684.51169,40 Z" fill="#ffffff" stroke="#000000"
        stroke-width="3.44993" stroke-linejoin="round" stroke-linecap="round" />
     <text id="bubble-text" text-anchor="middle" direction="ltr"
-       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="32.6px" font-weight="400" fill="#000000"
-       stroke="none" xml:space="preserve"><tspan x="1042.6" y="106.8" sodipodi:role="line">A few months ago the Nazis occupied Hungary.</tspan><tspan x="1042.6" y="155.3" sodipodi:role="line">I've lost touch with my family there. I don't know</tspan><tspan x="1042.6" y="203.8" sodipodi:role="line">how many survived, but if we don't hurry, the</tspan><tspan x="1042.6" y="252.3" sodipodi:role="line">Nazis will murder them all. Talking won't help. All</tspan><tspan x="1042.6" y="300.7" sodipodi:role="line">we can do for them now is work with all our might.</tspan></text>
+       font-family="'Noto Sans Hebrew', Arial, sans-serif" font-size="31.0px" font-weight="400" fill="#000000"
+       stroke="none" xml:space="preserve"><tspan x="1042.6" y="88.4" sodipodi:role="line">A few months ago the Nazis occupied Hungary. I've</tspan><tspan x="1042.6" y="134.5" sodipodi:role="line">lost contact with my family there. I don't know how</tspan><tspan x="1042.6" y="180.6" sodipodi:role="line">many of them survived, but I do know that if we don't</tspan><tspan x="1042.6" y="226.7" sodipodi:role="line">hurry, the Nazis will murder them all. Talking about it</tspan><tspan x="1042.6" y="272.8" sodipodi:role="line">won't help. The only thing we can do for them now is</tspan><tspan x="1042.6" y="318.9" sodipodi:role="line">to keep working with all our might.</tspan></text>
   </g>
 </svg>

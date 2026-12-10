@@ -65,7 +65,7 @@
     <path id="speech-bubble" d="M 1108,14 H 1412 Q 1434,14 1434,36 V 268 Q 1434,290 1412,290 H 1142 L 1050,334 L 1110,290 H 1108 Q 1086,290 1086,268 V 36 Q 1086,14 1108,14 z" fill="#ffffff" stroke="#000000"
        stroke-width="4.11818" stroke-linejoin="round" stroke-linecap="round" />
     <text xml:space="preserve" id="bubble-text"
-       style="font-weight:400;font-size:32px;line-height:1.4;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;direction:ltr;text-anchor:middle;fill:#000000;stroke:none"
-       x="1260.0" y="72"><tspan x="1260" y="88.2" sodipodi:role="line">Hi, you're Professor</tspan><tspan x="1260" y="133.2" sodipodi:role="line">von Neumann's guy.</tspan><tspan x="1260" y="178.2" sodipodi:role="line">Go back to your post;</tspan><tspan x="1260" y="223.2" sodipodi:role="line">I'll come by soon.</tspan></text>
+       style="font-weight:400;font-size:29.2px;line-height:1.4;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;direction:ltr;text-anchor:middle;fill:#000000;stroke:none"
+       x="1260.0" y="72"><tspan x="1260" y="73.3" sodipodi:role="line">Hi, you're Professor von</tspan><tspan x="1260" y="114.3" sodipodi:role="line">Neumann's guy. You can</tspan><tspan x="1260" y="155.4" sodipodi:role="line">go back to your post; I'll</tspan><tspan x="1260" y="196.5" sodipodi:role="line">come over to you in a</tspan><tspan x="1260" y="237.6" sodipodi:role="line">few more minutes.</tspan></text>
   </g>
 </svg>

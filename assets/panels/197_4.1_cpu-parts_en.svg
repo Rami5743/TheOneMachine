@@ -70,6 +70,6 @@
        style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:34px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1071.7" y="123.1" sodipodi:role="line">The processor has 3 parts: • the ALU •</tspan><tspan x="1071.7" y="173.6" sodipodi:role="line">registers • control unit</tspan></text>
+       id="bubble-text"><tspan x="1071.7" y="123.1" sodipodi:role="line">The processor will be made up of 3 parts: •</tspan><tspan x="1071.7" y="173.6" sodipodi:role="line">the ALU • registers • a control unit</tspan></text>
   </g>
 </svg>

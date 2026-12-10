@@ -65,12 +65,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(422.2,131.5) scale(1.136) translate(-422.2,-131.5)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:26.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text"><tspan x="893.6" y="79.8" sodipodi:role="line">We'll add 8 registers to the memory that outside devices</tspan><tspan x="894.6" y="126.4" sodipodi:role="line">can connect to, to read and write data. They're like regular</tspan><tspan x="894.6" y="172.9" sodipodi:role="line">memory cards, but besides the usual inputs and outputs</tspan><tspan x="894.6" y="219.5" sodipodi:role="line">they have extra ones for direct access to the registers, with</tspan><tspan x="894.6" y="266" sodipodi:role="line">no addresses: each register has its own bus.</tspan></text>
+       id="bubble-text" transform="translate(422.2,131.5) scale(1.136) translate(-422.2,-131.5)"><tspan x="893.6" y="73.6" sodipodi:role="line">We'll add 8 more registers to the memory, which we can connect</tspan><tspan x="894.6" y="113.2" sodipodi:role="line">devices outside the computer to, so they can write information to</tspan><tspan x="894.6" y="152.8" sodipodi:role="line">them and read it from them. They'll be similar to regular memory</tspan><tspan x="894.6" y="192.4" sodipodi:role="line">cards, except that in addition to the regular inputs and outputs, they'll</tspan><tspan x="894.6" y="231.9" sodipodi:role="line">have more inputs and outputs that allow direct access to the</tspan><tspan x="894.6" y="271.5" sodipodi:role="line">registers, without addresses - each register has its own bus.</tspan></text>
   </g>
 </svg>

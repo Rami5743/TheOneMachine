@@ -69,13 +69,13 @@
        stroke-linejoin="miter"
        stroke-linecap="butt"
        stroke-miterlimit="10"
-       sodipodi:nodetypes="aaaaaaaaaaaaacaccccaaaa" />
+       sodipodi:nodetypes="aaaaaaaaaaaaacaccccaaaa" transform="translate(27.0,642.3) scale(1.248) translate(-27.0,-642.3)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:37.2px;line-height:1.2143;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.0px;line-height:1.2143;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="518.00000"
      y="587.76416"
      id="bubble-text"
-     ><tspan x="523" y="561.6" sodipodi:role="line">The U.S.</tspan><tspan x="523" y="606.7" sodipodi:role="line">President's</tspan><tspan x="524" y="651.8" sodipodi:role="line">office.</tspan></text>
+      transform="translate(27.0,642.3) scale(1.248) translate(-27.0,-642.3)"><tspan x="523" y="567.7" sodipodi:role="line">This is the office</tspan><tspan x="523" y="605.4" sodipodi:role="line">of the President of</tspan><tspan x="523" y="643" sodipodi:role="line">the U.S. calling.</tspan></text>
   </g>
 </svg>

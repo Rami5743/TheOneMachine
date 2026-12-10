@@ -68,9 +68,9 @@
        stroke-linecap="round" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.4px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:33.1px;line-height:1.45;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="880.94103"
        y="111.98769"
-       id="bubble-text"><tspan x="880.9" y="102.3" sodipodi:role="line">Excellent, you built an ALU! Not a</tspan><tspan x="880.9" y="150.8" sodipodi:role="line">one-calculation machine, but one you can tell</tspan><tspan x="880.9" y="199.3" sodipodi:role="line">which calculation to do.</tspan></text>
+       id="bubble-text"><tspan x="880.9" y="102.7" sodipodi:role="line">Excellent, you built an ALU. This isn't just a</tspan><tspan x="880.9" y="150.8" sodipodi:role="line">machine that does one calculation, it's a real</tspan><tspan x="880.9" y="198.8" sodipodi:role="line">machine you can tell which calculation to do.</tspan></text>
   </g>
 </svg>

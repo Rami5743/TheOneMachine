@@ -64,12 +64,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssccssss" />
+       sodipodi:nodetypes="ssssssccssss" transform="translate(601.9,371.9) scale(1.017) translate(-601.9,-371.9)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:28.3px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="1394"
        y="78"
-       id="bubble-text"><tspan x="1072.4" y="78.6" sodipodi:role="line">You probably wonder why we need more</tspan><tspan x="1072.4" y="127.1" sodipodi:role="line">registers when memory already has over</tspan><tspan x="1072.4" y="175.5" sodipodi:role="line">1000. The thing is, to reach a register in</tspan><tspan x="1072.4" y="224" sodipodi:role="line">memory we need an address, which</tspan><tspan x="1072.4" y="272.5" sodipodi:role="line">complicates access. The processor's registers</tspan><tspan x="1072.4" y="321" sodipodi:role="line">are wired straight to where they're needed, so</tspan><tspan x="1072.4" y="369.5" sodipodi:role="line">they're much easier to handle.</tspan></text>
+       id="bubble-text" transform="translate(601.9,371.9) scale(1.017) translate(-601.9,-371.9)"><tspan x="1072.4" y="97.5" sodipodi:role="line">You probably want to ask why we need more registers</tspan><tspan x="1072.4" y="139.6" sodipodi:role="line">when we already have more than 1000 registers in</tspan><tspan x="1072.4" y="181.6" sodipodi:role="line">memory. The thing is, to reach a register in memory</tspan><tspan x="1072.4" y="223.7" sodipodi:role="line">we need an address, which makes reaching it more</tspan><tspan x="1072.4" y="265.8" sodipodi:role="line">complicated. The processor's registers are connected</tspan><tspan x="1072.4" y="307.8" sodipodi:role="line">directly to wherever they need to be connected, so</tspan><tspan x="1072.4" y="349.9" sodipodi:role="line">they're much easier to handle.</tspan></text>
   </g>
 </svg>

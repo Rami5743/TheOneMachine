@@ -68,13 +68,13 @@
        stroke-width="4.11818"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(409.0,0) scale(1.05,1) translate(-409.0,0)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:40px;line-height:1.5000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:35.4px;line-height:1.5000;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="865.33191"
      y="114.10649"
      id="bubble-text"
-     ><tspan x="863.3" y="107.4" sodipodi:role="line">Here are some exercises on binary.</tspan><tspan x="863.3" y="167.4" sodipodi:role="line">Before you teach it to the computer,</tspan><tspan x="863.3" y="227.4" sodipodi:role="line">you'd better know it well yourself. I'm off</tspan><tspan x="863.3" y="287.4" sodipodi:role="line">to meet Niels Bohr. He came from</tspan><tspan x="863.3" y="347.4" sodipodi:role="line">England. Lucky he got out of Denmark</tspan><tspan x="863.3" y="407.4" sodipodi:role="line">at the last minute.</tspan></text>
+     ><tspan x="885.3" y="124.3" sodipodi:role="line">Here are some exercises on the binary system.</tspan><tspan x="885.3" y="177.4" sodipodi:role="line">Before you teach the computer to work with the</tspan><tspan x="885.3" y="230.5" sodipodi:role="line">binary system, you'd better get to know it well</tspan><tspan x="885.3" y="283.6" sodipodi:role="line">yourself. I'm going to meet Niels Bohr now. He</tspan><tspan x="885.3" y="336.8" sodipodi:role="line">came from England. Lucky he managed to get</tspan><tspan x="885.3" y="389.9" sodipodi:role="line">out of Denmark at the last minute.</tspan></text>
   </g>
 </svg>

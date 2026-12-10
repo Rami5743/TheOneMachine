@@ -66,13 +66,13 @@
        stroke-width="4.1"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(406.7,178.9) scale(1.248) translate(-406.7,-178.9)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.9px;line-height:1.3409;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.4px;line-height:1.3409;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="764.00000"
      y="165.80055"
      id="bubble-text"
-     ><tspan x="766" y="162.5" sodipodi:role="line">Think: how many bits to</tspan><tspan x="766" y="214.7" sodipodi:role="line">choose among 8 options...</tspan></text>
+      transform="translate(406.7,178.9) scale(1.248) translate(-406.7,-178.9)"><tspan x="766" y="165.9" sodipodi:role="line">Try to think how many bits you need</tspan><tspan x="766" y="209.4" sodipodi:role="line">to choose between 8 options...</tspan></text>
   </g>
 </svg>

@@ -68,12 +68,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(423.3,0) scale(1.05,1) translate(-423.3,0)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:29.2px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text"><tspan x="894.6" y="104.3" sodipodi:role="line">RAM has another plus: you can easily write into it, not</tspan><tspan x="894.6" y="152.8" sodipodi:role="line">just read. Its main drawback is that it's costly and hard</tspan><tspan x="894.6" y="201.3" sodipodi:role="line">to make, so we settle for 1000 registers. Another</tspan><tspan x="894.6" y="249.8" sodipodi:role="line">drawback: cut its power and everything turns to 0, since</tspan><tspan x="894.6" y="298.3" sodipodi:role="line">there's no voltage anywhere. So it's called volatile</tspan><tspan x="894.6" y="346.7" sodipodi:role="line">memory: the data evaporates. That hardly matters,</tspan><tspan x="894.6" y="395.2" sodipodi:role="line">since our RAM is too small to keep important things</tspan><tspan x="894.6" y="443.7" sodipodi:role="line">long-term anyway. We use it only for calculations.</tspan></text>
+       id="bubble-text"><tspan x="916.6" y="100.3" sodipodi:role="line">RAM has another advantage: you can easily write into it, and not</tspan><tspan x="916.6" y="143.7" sodipodi:role="line">just read from it. The main disadvantage of RAM is that it's</tspan><tspan x="916.6" y="187" sodipodi:role="line">expensive and hard to make, so we have to make do with 1000</tspan><tspan x="916.6" y="230.4" sodipodi:role="line">registers. RAM has one more disadvantage - if you disconnect it</tspan><tspan x="916.6" y="273.8" sodipodi:role="line">from the power, everything turns to 0, because there's no voltage</tspan><tspan x="916.6" y="317.1" sodipodi:role="line">anywhere. That's why it's called volatile memory - the information</tspan><tspan x="916.6" y="360.5" sodipodi:role="line">evaporates from it. That doesn't bother us much, because our</tspan><tspan x="916.6" y="403.9" sodipodi:role="line">RAM is too small to store important things for a long time anyway.</tspan><tspan x="916.6" y="447.2" sodipodi:role="line">We'll use it only so that the computer can do calculations.</tspan></text>
   </g>
 </svg>

@@ -68,13 +68,13 @@
        stroke-width="4.2"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(918.5,178.3) scale(1.004) translate(-918.5,-178.3)" vector-effect="non-scaling-stroke"/>
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.4px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:31.3px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="943.50000"
      y="132.28400"
      id="bubble-text"
-     ><tspan x="943.5" y="126.3" sodipodi:role="line">But a card that adds 2 digits isn't enough: after the ones</tspan><tspan x="943.5" y="181.9" sodipodi:role="line">digits, we also have to handle the previous carry. So we</tspan><tspan x="943.5" y="237.6" sodipodi:role="line">also need a card that adds 3 digits.</tspan></text>
+      transform="translate(918.5,178.3) scale(1.004) translate(-918.5,-178.3)"><tspan x="943.5" y="135.8" sodipodi:role="line">The problem is that a card that adds 2 digits isn't enough for us.</tspan><tspan x="943.5" y="181.3" sodipodi:role="line">Because after we add the ones digits, we'll also have to deal with the</tspan><tspan x="943.5" y="226.7" sodipodi:role="line">previous carry. So we also need to build a card that adds 3 digits.</tspan></text>
   </g>
 </svg>

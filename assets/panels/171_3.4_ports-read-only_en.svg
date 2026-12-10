@@ -65,12 +65,12 @@
        stroke-width="3.44993"
        stroke-linejoin="round"
        stroke-linecap="round"
-       sodipodi:nodetypes="ssssssscccss" />
+       sodipodi:nodetypes="ssssssscccss" transform="translate(422.4,131.5) scale(1.136) translate(-422.4,-131.5)" vector-effect="non-scaling-stroke"/>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:32.6px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:27.5px;line-height:1.4853;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
        x="894.58099"
        y="82"
-       id="bubble-text"><tspan x="894.6" y="101.3" sodipodi:role="line">Actually, for our computer there's a small difference too.</tspan><tspan x="894.6" y="149.8" sodipodi:role="line">Some of these registers it can only read, not write, since</tspan><tspan x="894.6" y="198.3" sodipodi:role="line">we don't want two parties writing one register at once.</tspan><tspan x="894.6" y="246.8" sodipodi:role="line">That'd be a mess. But don't worry: if the computer writes</tspan><tspan x="894.6" y="295.2" sodipodi:role="line">to an address it's not allowed to, nothing happens.</tspan></text>
+       id="bubble-text" transform="translate(422.4,131.5) scale(1.136) translate(-422.4,-131.5)"><tspan x="894.6" y="95.9" sodipodi:role="line">Actually, even from our computer's point of view there will be a</tspan><tspan x="894.6" y="136.7" sodipodi:role="line">small difference. Some of these registers we won't be able to write</tspan><tspan x="894.6" y="177.5" sodipodi:role="line">to, only read from, because we don't want to allow two parties to</tspan><tspan x="894.6" y="218.3" sodipodi:role="line">write to the same register at the same time. That would make a</tspan><tspan x="894.6" y="259.1" sodipodi:role="line">mess. But that shouldn't worry you: if the computer tries to write to</tspan><tspan x="894.6" y="299.9" sodipodi:role="line">an address it's not allowed to, then simply nothing will happen.</tspan></text>
   </g>
 </svg>

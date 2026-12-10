@@ -71,10 +71,10 @@
        sodipodi:nodetypes="sssssccsscccss" />
     <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:38.4px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-stretch:normal;font-size:36.2px;line-height:1.4500;font-family:'Noto Sans Hebrew', Arial, sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
      x="906.09186"
      y="103.86530"
      id="bubble-text"
-     ><tspan x="913.1" y="106" sodipodi:role="line">Just one small problem: the sum of two 16-digit</tspan><tspan x="913.1" y="161.7" sodipodi:role="line">numbers is sometimes 17 digits. We'll ignore the</tspan><tspan x="913.1" y="217.4" sodipodi:role="line">leading digit, since a computer's wiring is fixed and</tspan><tspan x="913.1" y="273.1" sodipodi:role="line">can't grow forever. As long as all the numbers</tspan><tspan x="913.1" y="328.9" sodipodi:role="line">involved (result included) stay under 64,000, we're</tspan><tspan x="913.1" y="384.6" sodipodi:role="line">fine. Going past that causes an error called integer</tspan><tspan x="913.1" y="440.3" sodipodi:role="line">overflow. Let's avoid that...</tspan></text>
+     ><tspan x="914.1" y="89.5" sodipodi:role="line">There's just one small problem: the sum of two</tspan><tspan x="913.1" y="141.9" sodipodi:role="line">16-digit numbers is sometimes 17 digits long. We'll</tspan><tspan x="913.1" y="194.3" sodipodi:role="line">ignore the leading digit, because in a computer all the</tspan><tspan x="913.1" y="246.7" sodipodi:role="line">connections are fixed, and we can't extend them</tspan><tspan x="913.1" y="299.1" sodipodi:role="line">forever. As long as all the numbers involved (including</tspan><tspan x="913.1" y="351.6" sodipodi:role="line">the result) don't go over 64,000, it'll be fine. If we go</tspan><tspan x="913.1" y="404" sodipodi:role="line">past the allowed size, it will lead to an error called</tspan><tspan x="913.1" y="456.4" sodipodi:role="line">integer overflow. Let's try to avoid that...</tspan></text>
   </g>
 </svg>
