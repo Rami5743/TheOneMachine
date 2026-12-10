@@ -47,7 +47,9 @@
       .split("#")[0]
       .split("/")
       .pop()
-      .replace(/\.(png|svg)$/i, "");
+      .replace(/\.(png|svg)$/i, "")
+      // The English twin (<name>_en.svg) is the same slide and the same room.
+      .replace(/_en$/i, "");
   }
 
   function panelObject() {
