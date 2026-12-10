@@ -3,3 +3,4 @@ package.json
 package-lock.json
 scratch_*
 scratchpad_*
+__pycache__/
