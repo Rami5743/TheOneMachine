@@ -3,10 +3,10 @@
 import json, os, subprocess, sys, hashlib
 sys.path.insert(0, '/home/user/ai_tools/skills/hebrew-tts/scripts')
 from azure import speak
-CACHE = '/tmp/claude-0/s/096303998897/scratchpad/voice/cache'
+CACHE = os.environ.get('TTS_CACHE', os.path.join(os.path.dirname(os.path.abspath(__file__)), '.cache'))
 os.makedirs(CACHE, exist_ok=True)
 def doc(voice, lang, body):
-    if lang == 'he' and voice.startswith('en-US'):
+    if lang == 'he' and not voice.startswith('he-IL'):
         inner = f'<lang xml:lang="he-IL">{body}</lang>'
         return f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="he-IL"><voice name="{voice}">{inner}</voice></speak>'
     xl = 'he-IL' if lang == 'he' else 'en-US'
@@ -23,6 +23,8 @@ for j in jobs:
     wav = os.path.join(CACHE, h + '.wav')
     if not os.path.exists(wav):
         data = speak(d)
+        if len(data) < 2000:
+            print('EMPTY', j.get('id'), j['voice'], flush=True); continue
         open(wav + '.tmp', 'wb').write(data); os.replace(wav + '.tmp', wav)
     os.makedirs(os.path.dirname(j['out']), exist_ok=True)
     tmp = j['out'] + '.tmp.mp3'

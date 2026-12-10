@@ -13,7 +13,7 @@ identical to `norm()` in `js/voice-audio.js`) to its file. `js/voice-audio.js` p
 | text no character says (captions, notes, hints, dialogs) | Hebrew: `he-IL-Hila:DragonLatestNeural` (Hila HD) — English: `en-US-Ava:DragonHDLatestNeural` |
 | פון נוימן | `en-US-Andrew:DragonHDLatestNeural` |
 | אופנהיימר | `en-US-Brian:DragonHDLatestNeural` |
-| איינשטיין | `en-US-Davis:DragonHDLatestNeural` |
+| איינשטיין | `en-GB-Ryan:DragonHDLatestNeural` |
 | סילארד | `en-US-Steffan:DragonHDLatestNeural` |
 | רוזוולט | `en-US-Alloy:DragonHDLatestNeural` |
 | פיינמן | `en-US-Adam:DragonHDLatestNeural` |
@@ -26,26 +26,43 @@ identical to `norm()` in `js/voice-audio.js`) to its file. `js/voice-audio.js` p
 | נעצים | `en-US-Juno:DragonHDLatestNeural` |
 | הגמד | `en-GB-Ollie:DragonHDLatestNeural` |
 
-The table is `voices.py`. The `en-US` voices are multilingual: in Hebrew they are sent inside
-`<lang xml:lang="he-IL">`. Hila HD is never used for a character.
+The table is `voices.py`. Every voice other than a `he-IL` one is multilingual: in Hebrew it is
+sent inside `<lang xml:lang="he-IL">` (without it the answer is an EMPTY file). Hila HD is never
+used for a character. Einstein was Davis; the user rejected him by ear and chose Ryan.
 
-## Hebrew: how the text is given to the voice — not settled yet
+## Hebrew: niqqud, method "B" (chosen by ear)
 
-The skill's method (every word as `<phoneme alphabet="ipa">`) was tried on the character voices and
-rejected by ear: plain text sounded less bad than IPA. Variants with niqqud (only the marks a
-modern speaker hears, no dagesh hazak; with and without a meteg on the stress) are waiting for a
-choice. Until then `manifest-he.json` is empty and Hebrew falls back to the browser's speech.
-A multilingual voice answers an empty file to Hebrew that is not wrapped in `<lang>`.
+The Hebrew is sent as text with niqqud — only the marks a modern speaker hears:
+- no dagesh hazak (a dagesh stays only on ב כ ך פ, and the shuruk וּ);
+- no meteg;
+- a heard reduced "e" (shva na) is written as a shva, under a guttural as a hataf.
+
+Rejected by ear: IPA `<phoneme>` for every word (the skill's method), full grammatical niqqud,
+B plus a meteg on the stress, and plain unpointed text.
+The pointing is made by agents following `NIQQUD_BRIEF.md` (the agents write a heard "e" as a
+hataf segol; `build_he_niq.py`'s `method_b()` turns that into the final form). Latin letters and
+digits are spelled out in Hebrew; no hyphen after a prefix letter (the voice pauses on it).
+
+## Stress and intonation: put it in the text
+
+Where a word must be stressed or a sentence must rise, the fix is punctuation in the BUBBLE
+(and so in the narration, which is the bubble): "עכשיו?!" / "Now?!" on slide 007, not SSML.
 
 ## Making the files
 
 1. `inventory.js` — the texts: every slide's narration (and its girl / age variants, and the
    English), with its speaker. `ui.js`, `ui_owner.js`, `tr_extra.js` and `ui_units.py` — the
    texts of the dialogs, hints and notes, and who says each.
-2. `build_he.py` — Hebrew SSML from the IPA; English needs only `<sub alias>` for formulas.
-3. `synth_jobs.py jobs.json [k n]` — one request per text, cached by its SSML; loudness
+2. `build_he_niq.py units.json niq.json… -o jobs.json` — Hebrew jobs from the niqqud (method B).
+   English needs only `<sub alias>` for formulas.
+3. `synth_jobs.py jobs.json [k n]` — one request per text, cached by its SSML (in `TTS_CACHE`,
+   default `tools/voice/.cache`); a job whose answer is empty is reported (`EMPTY`) and skipped; loudness
    -16 LUFS; mp3 24 kHz mono 40 kb/s. The key goes through the session's proxy (host
    `westeurope.tts.speech.microsoft.com`, header `Ocp-Apim-Subscription-Key`), or
    `AZURE_SPEECH_KEY`. The free tier answers 429 to bursts; the script waits and retries.
-4. `build_manifest.py jobs.json… --root assets/audio` — the manifests.
+4. `build_manifest.py jobs.json… --root assets/audio` — the manifests. Check that every manifest
+   entry has its file and every file is in the manifest.
 5. Bump `MANIFEST_VERSION` in `js/voice-audio.js` and its `?v=` in `index.html`.
+
+The free tier (F0) gives about half a million characters a month, and niqqud counts. The
+English texts that no character says are not made yet; they wait for the quota.
