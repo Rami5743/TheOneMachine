@@ -92,11 +92,11 @@ bell, synthesised by `sfx_phone_ring.py` (two gongs struck by a 20 Hz clapper, t
 `assets/audio/<lang>/ring-<hash>.mp3`, mapped to that text in both manifests. The bubble is unchanged.
 
 ### Chapters 1.2–1.3 by Gemini
-Chapter 1.2 (020–051) is recorded and CATALOGUED, not in the game: `recordings/gemini/1.2/`
-(lossless FLAC of Gemini's original WAVs, `CATALOG.md`, Gemini's `README.txt`). Gemini's voices:
-Berkeley secretary = Leda, White House secretary = Kore, Roosevelt = Charon, Oppenheimer = Orus
-(and von Neumann = Puck in its 1.3 take, which was set aside). Ask for these voices by name in
-later Gemini prompts. Chapter 1.3 is still pending.
+All of 1.2 (020–051) and 1.3 (053–074) is recorded and CATALOGUED, not in the game:
+`recordings/gemini/1.2/` and `recordings/gemini/1.3/` (lossless FLAC of Gemini's original WAVs,
+`CATALOG.md`, Gemini's `README.txt`). Gemini's voices: Berkeley secretary = Leda, White House
+secretary = Kore, Roosevelt = Charon, Oppenheimer = Orus, von Neumann = Puck. Ask for these voices
+by name in later Gemini prompts.
 
 #### The prompt
 `docs/voice/gemini-prompt-1.2-1.3.md` asks Gemini for slides 020–074 (54 files, including the
