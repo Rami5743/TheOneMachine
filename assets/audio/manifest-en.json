@@ -189,7 +189,7 @@
 "Right now it's set to multiplication.": "02c3bebc58a53ea5.mp3",
 "Right. The smallest five-digit number is one zero zero zero zero in binary, which is actually 16. So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.": "43c6bfb280114bc0.mp3",
 "Right. With 10 bits you can represent 1024 numbers, which is about 1000. After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us. But with 16 bits you can represent 64,000 numbers, which will do just fine for now.": "1cdaf530a0425384.mp3",
-"Ring ring.": "7572dec52398670d.mp3",
+"Ring ring.": "ring-efd828d63c271514.mp3",
 "Robert won't approve taking people for this. He doesn't like taking risks. I need to come to him with something that works before I ask for anything. But I can't deal with it myself. Robert has dumped too many projects on me. I need to find one smart person who can do it without Robert knowing. But where will I find someone like that?": "a60d2b589be0f38c.mp3",
 "She was wandering around here, so I recruited her to build this machine.": "e4644c314382c384.mp3",
 "Since we don't have room in the instruction both to say where we're jumping to and to carry out a calculation, we'll use the contents of register A as the jump address. Notice that register A usually serves us as an address in RAM, but we can also use it as an address in program memory. That's what we'll do here.": "fca3ceb9469f0a56.mp3",
