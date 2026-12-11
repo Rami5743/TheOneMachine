@@ -2531,6 +2531,64 @@
     let n;
     while ((n = walker.nextNode())) { if (n.nodeType === 3) fixText(n); else I18N_ATTRS.forEach((a) => i18nFixAttr(n, a)); }
   }
+  // Dialogs, hints and the characters' bubbles in the workbench read themselves
+  // aloud (js/voice-audio.js) when they appear or their text changes, if the
+  // sound is on. The topmost of these on the page is read; its buttons, lists of
+  // hints, tables and links are not. A text with no recorded file is skipped
+  // (no browser speech here: a dialog would otherwise switch voices midway).
+  const VOICED_SELECTOR = [
+    ".dialog-card", ".pace-dialog-card:not(.chapters-card)", ".hint-content", ".nb-window-body",
+    ".component-monologue-body", ".workspace-nand-speech", ".clocked-intro-bubble",
+    ".subtraction-demo-speech", ".assembler-bubble-body", ".livesay-bubble", ".solution-card",
+    ".bit-card", ".panel-object-popover", ".note-task-message", ".words-bytes-body",
+    ".workspace-why-note:not(.workspace-why-note-collapsed) .why-note-body",
+    ".workspace-task-hint:not(.workspace-task-hint-collapsed)"
+  ].join(",");
+  const VOICE_SKIP = "button, .btn, input, textarea, select, nav, table, svg, a, script, style, .hint-list, [data-voice-skip]";
+  let autoVoiceSig = "";
+  let autoVoiceTimer = 0;
+  function voicedTexts(el) {
+    const out = [];
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    let n = walker.nextNode();
+    while (n) {
+      const host = n.parentElement;
+      if (host && !host.closest(VOICE_SKIP) && host.closest(VOICED_SELECTOR) === el) {
+        const t = window.VoiceAudio.norm(n.nodeValue);
+        if (t && /[A-Za-zא-ת]/.test(t)) out.push(t);
+      }
+      n = walker.nextNode();
+    }
+    return out;
+  }
+  function autoVoice() {
+    if (!window.VoiceAudio) return;
+    if (!state.soundOn) { if (autoVoiceSig) { autoVoiceSig = ""; window.VoiceAudio.stopAuto(); } return; }
+    const all = document.querySelectorAll(VOICED_SELECTOR);
+    const el = all.length ? all[all.length - 1] : null;
+    if (!el) {
+      if (autoVoiceSig) { autoVoiceSig = ""; window.VoiceAudio.stopAuto(); }
+      return;
+    }
+    const texts = voicedTexts(el);
+    const sig = texts.join("\u0001");
+    if (sig === autoVoiceSig) return;
+    autoVoiceSig = sig;
+    if (!texts.length) return;
+    const lang = window.I18N && window.I18N.isEn() ? "en" : "he";
+    window.VoiceAudio.whenReady(lang, () => {
+      if (autoVoiceSig === sig) window.VoiceAudio.playSequence(lang, texts);
+    });
+  }
+  function installAutoVoice() {
+    if (typeof MutationObserver !== "function" || !document.body) return;
+    const obs = new MutationObserver(() => {
+      window.clearTimeout(autoVoiceTimer);
+      autoVoiceTimer = window.setTimeout(autoVoice, 120);
+    });
+    obs.observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+
   function installTranslationObserver() {
     if (typeof MutationObserver !== "function" || !document.body || !window.I18N) return;
     const obs = new MutationObserver((muts) => {
@@ -3844,23 +3902,35 @@
   }
 
   function stopSpeech() {
+    if (window.VoiceAudio) window.VoiceAudio.stop();
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   }
 
+  // A slide's narration opens with its speaker ("פון נוימן: …"); the name is not
+  // read aloud. Only a speaker's name is cut: a sentence of its own may have a
+  // colon early on ("יש רק בעיה קטנה אחת: …").
+  const SPEAKER_PREFIX = /^(?:איינשטיין|סילארד|מזכירה|מהצד השני|אופנהיימר|רוזוולט|פון נוימן|נאנד|פיינמן|לייבסיי|Von Neumann|Oppenheimer|Einstein|Szilard|Secretary|Nand|Feynman|Caller|Roosevelt|Livesay)\s*[:：]\s*/;
   function narrationText(text) {
-    return String(text).replace(/^[^:：]{1,40}[:：]\s*/, "");
+    return String(text).replace(SPEAKER_PREFIX, "");
   }
 
+  // The recorded narration (js/voice-audio.js, one Azure voice per character)
+  // when a file was made for this text; the browser's own speech otherwise.
   function speak(text) {
-    if (!state.soundOn || !("speechSynthesis" in window) || !text) return;
+    if (!state.soundOn || !text) return;
     stopSpeech();
     const english = Boolean(window.I18N && window.I18N.isEn());
     const said = english ? narrationText(window.I18N.tr(text)) : narrationText(text);
-    const u = new SpeechSynthesisUtterance(said);
-    u.lang = english ? "en-US" : "he-IL";
-    u.rate = 0.9;
-    u.pitch = 1;
-    window.speechSynthesis.speak(u);
+    const browserSpeech = () => {
+      if (!("speechSynthesis" in window)) return;
+      const u = new SpeechSynthesisUtterance(said);
+      u.lang = english ? "en-US" : "he-IL";
+      u.rate = 0.9;
+      u.pitch = 1;
+      window.speechSynthesis.speak(u);
+    };
+    if (window.VoiceAudio) window.VoiceAudio.speak(english ? "en" : "he", said, browserSpeech);
+    else browserSpeech();
   }
 
   function setState(patch, shouldSpeak = false) {
@@ -30702,6 +30772,7 @@
 
   installFeminineObserver();
   installTranslationObserver();
+  installAutoVoice();
   render();
   loadMuxSolutionLayouts();
   loadSvgPinDefinitions().then((changed) => {

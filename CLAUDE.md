@@ -143,7 +143,11 @@ Each story slide is its OWN `.svg` file in `assets/panels/`. The SVG:
 - bakes any **speech text as SVG `<text>` inside a `<g inkscape:label="Text bubble">` layer** (a `<path>` bubble + `<tspan>` lines). Do NOT render dialogue as an HTML overlay.
 
 In `js/data.js` a panel is `{ image, read, ... }`:
-- `read` = TTS narration only (the visible text is baked in the SVG).
+- `read` = TTS narration only (the visible text is baked in the SVG). **The bubble is the
+  source of truth: `read` says exactly what the bubble says** (after an optional speaker prefix
+  `Name: `), changed only so it can be read aloud — `ארה״ב` → `ארצות הברית`, `1111₂` → `1111
+  בבינרית`. Never different wording. The same holds for `femaleRead` vs the `_female.svg` bubble
+  and for `reads[<stem>]` in `js/i18n-en.js` vs the `_en.svg` bubble.
 - optional `hotspots: [{ariaLabel, action, left, top, width, height}]` (percent).
 - interactive extras that CANNOT be baked into art are HTML rendered by `renderStory`: `cornerLink` (a red teaser link → an action) and `question` (`{answer, wrong}`, a numeric-answer gate that blocks המשך / plain-click / arrow-nav until correct; state in `state.panelAnswer`).
 - `unlocksExplanation: "<id>"` unlocks an explanation just by reaching the slide.

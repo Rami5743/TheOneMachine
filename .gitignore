@@ -3,3 +3,6 @@ package.json
 package-lock.json
 scratch_*
 scratchpad_*
+__pycache__/
+*.tmp.mp3
+tools/voice/.cache/

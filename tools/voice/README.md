@@ -1,0 +1,86 @@
+# The game's recorded narration
+
+Every text the game reads aloud is a file in `assets/audio/<lang>/`, made with Azure text to
+speech, following the `hebrew-tts` skill (Rami5743/ai_tools, `skills/hebrew-tts`).
+`assets/audio/manifest-<lang>.json` maps the text (normalised by `norm()` in `keys.py`,
+identical to `norm()` in `js/voice-audio.js`) to its file. `js/voice-audio.js` plays the file;
+`speak()` in `js/app.js` falls back to the browser's own speech only for a text that has none.
+
+## Voices — one per character, the same in both languages
+
+| who | voice |
+|---|---|
+| text no character says (captions, notes, hints, dialogs) | Hebrew: `he-IL-Hila:DragonLatestNeural` (Hila HD) — English: `en-US-Ava:DragonHDLatestNeural` |
+| פון נוימן | `en-US-Andrew:DragonHDLatestNeural` |
+| אופנהיימר | `en-US-Brian:DragonHDLatestNeural` |
+| איינשטיין | `en-GB-Ryan:DragonHDLatestNeural` |
+| סילארד | `en-US-Steffan:DragonHDLatestNeural` |
+| רוזוולט | `en-US-Alloy:DragonHDLatestNeural` |
+| פיינמן | `en-US-Adam:DragonHDLatestNeural` |
+| נאנד | `en-US-Tyler:DragonHDLatestNeural` |
+| מזכירה | `en-US-Aria:DragonHDLatestNeural` |
+| מהצד השני (the White House line) | `en-US-Nova:DragonHDLatestNeural` |
+| נעמי לייבסיי (and the booklet's hints) | `en-US-Emma:DragonHDLatestNeural` |
+| בס | `en-US-Vance:DragonHDLatestNeural` |
+| מפצל | `en-US-Jimmie:DragonHDLatestNeural` |
+| נעצים | `en-US-Juno:DragonHDLatestNeural` |
+| הגמד | `en-GB-Ollie:DragonHDLatestNeural` |
+
+The table is `voices.py`. Every voice other than a `he-IL` one is multilingual: in Hebrew it is
+sent inside `<lang xml:lang="he-IL">` (without it the answer is an EMPTY file). Hila HD is never
+used for a character. Einstein was Davis; the user rejected him by ear and chose Ryan.
+
+## Hebrew: niqqud, method "B" (chosen by ear)
+
+The Hebrew is sent as text with niqqud — only the marks a modern speaker hears:
+- no dagesh hazak (a dagesh stays only on ב כ ך פ, and the shuruk וּ);
+- no meteg;
+- a heard reduced "e" (shva na) is written as a shva at the start of a word, as a segol inside
+  a word (a medial shva is read silent: הַמְתִיחוּת came out "hamtichut"), under a guttural as a hataf.
+
+Rejected by ear: IPA `<phoneme>` for every word (the skill's method), full grammatical niqqud,
+B plus a meteg on the stress, and plain unpointed text.
+The pointing is made by agents following `NIQQUD_BRIEF.md` (the agents write a heard "e" as a
+hataf segol; `build_he_niq.py`'s `method_b()` turns that into the final form). Latin letters and
+digits are spelled out in Hebrew; no hyphen after a prefix letter (the voice pauses on it).
+
+## Stress and intonation: put it in the text
+
+Where a word must be stressed or a sentence must rise, the fix is punctuation in the BUBBLE
+(and so in the narration, which is the bubble): "עכשיו?!" / "Now?!" on slide 007.
+
+The HD voices are NOT deterministic: the same request gives a different reading each time, and
+inside a long line a "?!" may rise or fall at random. What works:
+- `synth_segments.py`: a `|` in a job's body splits the line into pieces, each its own request,
+  joined by silence (`|450` = 450 ms). A word that must stand out gets its own piece; a phrase
+  that must start fresh ("יהיה אפשר לדבר על זה" on 007) starts a piece.
+- several takes of a short piece, and `pitch_check.py` to keep the one whose last word really
+  rises. A chosen take is copied into the cache under its piece's request, so the line rebuilds
+  from it. On 007, "עכשיו?!" alone rose by 60–95% in most takes; inside the line it often fell.
+
+## Making the files
+
+1. `inventory.js` — the texts: every slide's narration (and its girl / age variants, and the
+   English), with its speaker. `ui.js`, `ui_owner.js`, `tr_extra.js` and `ui_units.py` — the
+   texts of the dialogs, hints and notes, and who says each.
+2. `build_he_niq.py units.json niq.json… -o jobs.json` — Hebrew jobs from the niqqud (method B).
+   English needs only `<sub alias>` for formulas.
+3. `synth_jobs.py jobs.json [k n]` — one request per text, cached by its SSML (in `TTS_CACHE`,
+   default `tools/voice/.cache`); a job whose answer is empty is reported (`EMPTY`) and skipped; loudness
+   -16 LUFS; mp3 24 kHz mono 40 kb/s. The key goes through the session's proxy (host
+   `westeurope.tts.speech.microsoft.com`, header `Ocp-Apim-Subscription-Key`), or
+   `AZURE_SPEECH_KEY`. The free tier answers 429 to bursts; the script waits and retries.
+4. `build_manifest.py jobs.json… --root assets/audio` — the manifests. Check that every manifest
+   entry has its file and every file is in the manifest.
+5. Bump `MANIFEST_VERSION` in `js/voice-audio.js` and its `?v=` in `index.html`.
+
+The free tier (F0) gives about half a million characters a month, and niqqud counts. The
+English texts that no character says are not made yet; they wait for the quota.
+
+## Slides 001–017 (Einstein and Szilard): recorded by Gemini
+
+The opening dialogue was recorded outside, by Gemini, from the prompt in
+`docs/voice/gemini-prompt-1.1-dialogue.md` (the text, detailed reading directions per line, and
+the stressed syllable of the hard words). Its WAVs were trimmed, normalised to -16 LUFS and
+mapped to the slides' narration in `manifest-he.json`; they replace the Azure takes there.
+Einstein and Szilard therefore have Gemini's voices in this dialogue only.

@@ -71,13 +71,15 @@
   };
   // Words after which a future verb is second person (or that open a sentence).
   // ("לא", "גם", "רק" … are left out: "המכונה לא תוכל" is third person.)
-  const FUT_LEAD = ["אם", "ואם", "אולי", "פשוט", "עכשיו", "אז", "ואז", "אל", "בבקשה", "ככה", "כך", "וכך",
+  const FUT_LEAD = ["אם", "ואם", "אולי", "פשוט", "עכשיו", "אז", "ואז", "אל", "בבקשה", "ככה", "כך", "וכך", "בשביל זה", "לשם כך",
     "כדי ש", "לפני ש", "אחרי ש", "עד ש", "כש", "ש"];
 
   // Imperatives, each with the words that may follow it (so a noun or a past
   // tense spelled the same is left alone).
   const IMP = [
     ["שים לב", "שימי לב", ""],
+    ["פצל", "פצלי", "את|אותו|אותה|אותם"],
+    ["קרא", "קראי", "לה|לו|לזה"],
     ["שים", "שימי", "את|אותו|אותה|אותם|כאן|שם|ב"],
     ["לחץ", "לחצי", "על|כאן|שוב|פעמיים|עליו|עליה|עליהם|עם|כדי|ותראה|ותגלה|והחזק"],
     ["נסה", "נסי", "ל[א-ת]+|שוב|את|לבד|עכשיו"],
@@ -122,6 +124,9 @@
 
   // Whole phrases that are unambiguous wherever they stand.
   const PHRASES = [
+    ["טעות תצטרך", "טעות תצטרכי"],
+    ["ותוסיף לו", "ותוסיפי לו"], ["ותרכיב ממנה", "ותרכיבי ממנה"], ["ותצטרך לבנות", "ותצטרכי לבנות"],
+    ["שתשתמש בו", "שתשתמשי בו"], ["שתשתמש בה", "שתשתמשי בה"], ["שתשתמש בהם", "שתשתמשי בהם"],
     ["רוצה רמז?", "רוצה רמז?"],
     ["האם אתה בטוח", "האם את בטוחה"],
     ["מוכן להציג", "מוכנה להציג"],
@@ -188,7 +193,7 @@
     return out.replace(/[^.;:!?\n]+/g, (clause) => hasAt.test(clause) ? clause.replace(joined, (a, p1, w) => p1 + "ו" + PART[w]) : clause);
   }
 
-  const quick = new RegExp(B + "(?:אתה|שים לב|" + futAlt + "|" + IMP.map((i) => esc(i[0])).join("|") + "|מוכן|ברוך הבא|הבחור)" + E);
+  const quick = new RegExp(B + "(?:אתה|שים לב|" + futAlt + "|" + IMP.map((i) => esc(i[0])).join("|") + "|מוכן|ברוך הבא|הבחור)" + E + "|" + PHRASES.map((ph) => esc(ph[0])).join("|"));
   const cache = new Map();
 
   function feminizeHebrew(text) {
