@@ -103,3 +103,20 @@ by name in later Gemini prompts.
 `_female` lines of 071–074 and the `_young` line of 051) and a `README.txt` in the zip naming the
 voice it chose for every character, so the same voices can be asked for later (the two secretaries
 in particular). The captions 018/052/064 (narrator) and the ring 019 are not in it.
+
+### Chapters 2.1–5.3 by Gemini (prompts ready, recordings pending)
+Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
+slides from 075 on plus their on-screen lines (Livesay's notebook hints, the subtraction, clocked-NOT
+and Flip-Flop demos) — is split into eight prompts: `docs/voice/gemini-prompt-<batch>.md`, batches
+2.1-2.4, 2.5, 2.5-livesay, 2.6-3.3, 3.4-3.6, 4.1, 4.2-4.4, 5.1-5.3. Voices: von Neumann = Puck,
+Oppenheimer = Orus, Feynman = Sadachbia, Livesay = Sulafat.
+- `docs/voice/gemini-batches/<batch>.json` — the lines (id → exact game text; `_female` = the girl's
+  version). On-screen lines have ids `ui_<chapter>_<what>_NN`; this file is the only map from those
+  ids back to their text, so keep it for the integration.
+- `docs/voice/gemini-batches/<batch>.dir.json` — the reading directions; `GLOSSARY.txt` — shared
+  pronunciation (acronyms, bit strings, numbers, names).
+- `tools/voice/gp_build.py` builds the batches from the story inventory and the UI jobs;
+  `tools/voice/gp_assemble.py` writes the prompt files (both were run from the session scratchpad;
+  adjust their paths to re-run).
+- Left out on purpose: the red teaser "ג'ון לא אמר לך את כל האמת..." (not von Neumann's line) and
+  the hint note "(לחיצה על "הפעל רמז" תמחק את מה שעשית)" (an interface note).
