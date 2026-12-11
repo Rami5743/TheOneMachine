@@ -2305,13 +2305,6 @@
     const m = new Map();
     const add = (masc, ...pairs) => { if (typeof masc === "string") m.set(masc, femOf(masc, ...pairs)); };
 
-    // ---- Lines the rule-based converter misses (Livesay's notebook hints, the subtraction demo) ----
-    add("בפעם הבאה תנסה להסתדר לבד, אנחנו לא רוצים שאנשים יתחילו לשאול שאלות.", ["תנסה", "תנסי"]);
-    add("התחל מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.", ["התחל מלחשב", "התחילי מלחשב"]);
-    add("צריך עזרה עם הרמז הראשון?", ["צריך עזרה", "צריכה עזרה"]);
-    for (const name of ["עשרות", "מאות", "אלפים"]) add(`צריך עזרה עם חישוב ספרת ה${name}?`, ["צריך עזרה", "צריכה עזרה"]);
-    add("אבל שים לב שהביט המוביל הוא 1.", ["שים לב", "שימי לב"]);
-
     // ---- Task hints (js/app-data.js TASK_HINTS) ----
     if (typeof TASK_HINTS === "object" && TASK_HINTS) {
       add(TASK_HINTS.Not?.[0]?.text, ["נסה להשתמש", "נסי להשתמש"]);
