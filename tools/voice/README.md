@@ -84,3 +84,9 @@ The opening dialogue was recorded outside, by Gemini, from the prompt in
 the stressed syllable of the hard words). Its WAVs were trimmed, normalised to -16 LUFS and
 mapped to the slides' narration in `manifest-he.json`; they replace the Azure takes there.
 Einstein and Szilard therefore have Gemini's voices in this dialogue only.
+
+## Sound effects
+
+Slide 019's "גלינג גלינג." / "Ring ring." is not read aloud: its narration plays a 1940s telephone
+bell, synthesised by `sfx_phone_ring.py` (two gongs struck by a 20 Hz clapper, two rings), as
+`assets/audio/<lang>/ring-<hash>.mp3`, mapped to that text in both manifests. The bubble is unchanged.
