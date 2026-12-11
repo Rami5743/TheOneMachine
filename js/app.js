@@ -2305,6 +2305,13 @@
     const m = new Map();
     const add = (masc, ...pairs) => { if (typeof masc === "string") m.set(masc, femOf(masc, ...pairs)); };
 
+    // ---- Lines the rule-based converter misses (Livesay's notebook hints, the subtraction demo) ----
+    add("בפעם הבאה תנסה להסתדר לבד, אנחנו לא רוצים שאנשים יתחילו לשאול שאלות.", ["תנסה", "תנסי"]);
+    add("התחל מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.", ["התחל מלחשב", "התחילי מלחשב"]);
+    add("צריך עזרה עם הרמז הראשון?", ["צריך עזרה", "צריכה עזרה"]);
+    for (const name of ["עשרות", "מאות", "אלפים"]) add(`צריך עזרה עם חישוב ספרת ה${name}?`, ["צריך עזרה", "צריכה עזרה"]);
+    add("אבל שים לב שהביט המוביל הוא 1.", ["שים לב", "שימי לב"]);
+
     // ---- Task hints (js/app-data.js TASK_HINTS) ----
     if (typeof TASK_HINTS === "object" && TASK_HINTS) {
       add(TASK_HINTS.Not?.[0]?.text, ["נסה להשתמש", "נסי להשתמש"]);
@@ -15945,7 +15952,7 @@
   function renderSubtractionDemo() {
     if (!subtractionDemoActive()) return "";
     const step = Math.min(Math.max(state.subtractionDemo.step, 0), SUBTRACTION_DEMO_LAST);
-    const text = (typeof SUBTRACTION_DEMO_TEXTS !== "undefined" && SUBTRACTION_DEMO_TEXTS[step]) || "";
+    const text = adaptGender((typeof SUBTRACTION_DEMO_TEXTS !== "undefined" && SUBTRACTION_DEMO_TEXTS[step]) || "");
     const teaser = (typeof SUBTRACTION_DEMO_TEASER !== "undefined") ? SUBTRACTION_DEMO_TEASER : "";
     // The teaser sits on the final step only (where the plot hands off to the
     // "under construction" enrichment window).
@@ -17020,14 +17027,14 @@
   }
 
   function notebookColumnTextHint(i) {
-    if (i === 0) return "התחל מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.";
+    if (i === 0) return adaptGender("התחל מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.");
     const name = NB_COLUMN_NAMES[i];
     const base = `המשך לספרת ה${name}: חבר את ספרת ה${name} של המספר הראשון עם ספרת ה${name} של המספר השני`;
     return (notebookColumns()[i]?.carryIn > 0) ? `${base}, ואל תשכח להוסיף את הספרה שנשאת מהשלב הקודם.` : `${base}.`;
   }
 
   function notebookColumnPrompt(i) {
-    return i === 0 ? "צריך עזרה עם הרמז הראשון?" : `צריך עזרה עם חישוב ספרת ה${NB_COLUMN_NAMES[i]}?`;
+    return adaptGender(i === 0 ? "צריך עזרה עם הרמז הראשון?" : `צריך עזרה עם חישוב ספרת ה${NB_COLUMN_NAMES[i]}?`);
   }
 
   // The explanation shown when a column's step is filled in (interactive hint or
