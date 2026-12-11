@@ -91,7 +91,14 @@ Slide 019's "גלינג גלינג." / "Ring ring." is not read aloud: its narra
 bell, synthesised by `sfx_phone_ring.py` (two gongs struck by a 20 Hz clapper, two rings), as
 `assets/audio/<lang>/ring-<hash>.mp3`, mapped to that text in both manifests. The bubble is unchanged.
 
-### Chapters 1.2–1.3 by Gemini (prompt ready, recordings pending)
+### Chapters 1.2–1.3 by Gemini
+Chapter 1.2 (020–051) is recorded and CATALOGUED, not in the game: `recordings/gemini/1.2/`
+(lossless FLAC of Gemini's original WAVs, `CATALOG.md`, Gemini's `README.txt`). Gemini's voices:
+Berkeley secretary = Leda, White House secretary = Kore, Roosevelt = Charon, Oppenheimer = Orus
+(and von Neumann = Puck in its 1.3 take, which was set aside). Ask for these voices by name in
+later Gemini prompts. Chapter 1.3 is still pending.
+
+#### The prompt
 `docs/voice/gemini-prompt-1.2-1.3.md` asks Gemini for slides 020–074 (54 files, including the
 `_female` lines of 071–074 and the `_young` line of 051) and a `README.txt` in the zip naming the
 voice it chose for every character, so the same voices can be asked for later (the two secretaries
