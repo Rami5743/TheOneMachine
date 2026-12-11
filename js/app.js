@@ -19521,7 +19521,8 @@
     { text: "גם אם אנחנו מחברים את הכניסה השנייה — זה לא משנה כלום.", control: false, data: true, out: false, hl: HL_DATA },
     { text: null, control: false, data: false, out: false, hl: HL_DATA },
     { text: null, control: false, data: true, out: false, hl: HL_DATA },
-    { text: "אם אנחנו מחברים את כניסת הבקרה, אז חשוב מה יש בכניסה השנייה.", control: true, data: false, out: false, hl: HL_CONTROL },
+    // keep: "חשוב" here is חָשׁוּב ("it matters"), not the imperative — the girls' converter must not touch it.
+    { text: "אם אנחנו מחברים את כניסת הבקרה, אז חשוב מה יש בכניסה השנייה.", keep: true, control: true, data: false, out: false, hl: HL_CONTROL },
     { text: null, control: true, data: true, out: true, hl: HL_DATA_OUT },
     { text: null, control: true, data: false, out: false, hl: HL_DATA_OUT },
     { text: null, control: true, data: true, out: true, hl: HL_DATA_OUT },
@@ -19655,7 +19656,7 @@
     if (!muxDemoActiveNow()) return "";
     return `
       <div class="clocked-intro-bubble clocked-script-bubble" role="dialog" aria-label="דברי פון-נוימן">
-        <p>${esc(muxDemoText())}</p>
+        <p${MUX_DEMO.some((d) => d.keep && d.text === muxDemoText()) ? " data-gender-keep" : ""}>${esc(muxDemoText())}</p>
         <div class="clocked-script-nav">
           ${navButton("mux-demo-prev", "arrow-right", "הקודם", { disabled: muxDemoStep <= 0 && !explanationReplayActive("flipflop-how") })}
           ${navButton("mux-demo-next", "arrow-left", "הבא", { primary: true })}
