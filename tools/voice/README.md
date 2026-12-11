@@ -90,3 +90,9 @@ Einstein and Szilard therefore have Gemini's voices in this dialogue only.
 Slide 019's "גלינג גלינג." / "Ring ring." is not read aloud: its narration plays a 1940s telephone
 bell, synthesised by `sfx_phone_ring.py` (two gongs struck by a 20 Hz clapper, two rings), as
 `assets/audio/<lang>/ring-<hash>.mp3`, mapped to that text in both manifests. The bubble is unchanged.
+
+### Chapters 1.2–1.3 by Gemini (prompt ready, recordings pending)
+`docs/voice/gemini-prompt-1.2-1.3.md` asks Gemini for slides 020–074 (54 files, including the
+`_female` lines of 071–074 and the `_young` line of 051) and a `README.txt` in the zip naming the
+voice it chose for every character, so the same voices can be asked for later (the two secretaries
+in particular). The captions 018/052/064 (narrator) and the ring 019 are not in it.
