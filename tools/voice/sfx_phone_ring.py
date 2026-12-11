@@ -4,11 +4,11 @@
 The bell of the period (e.g. the Western Electric 302, 1937): a 20 Hz ringing current swings a
 clapper between two steel gongs, so each gong is struck 20 times a second, the two alternating.
 A struck gong is a sum of damped, inharmonic partials; the two gongs are tuned slightly apart.
-Two rings ("ring ring") of RING s with a GAP between them.
+Two short rings ("ring ring") of RING s, the second starting GAP s after the first ends.
     python3 sfx_phone_ring.py out.wav"""
 import sys, wave
 import numpy as np
-SR, RING, GAP, RATE = 48000, 1.15, 0.9, 20.0
+SR, RING, GAP, TAIL, RATE = 48000, 0.55, 0.4, 0.25, 20.0
 rng = np.random.default_rng(1942)
 def gong(f0, dur):
     t = np.arange(int(dur * SR)) / SR
@@ -30,7 +30,7 @@ def ring(dur):
     rattle = np.sin(2 * np.pi * RATE * np.arange(len(out)) / SR) ** 8 * rng.normal(0, 0.03, len(out))
     env = np.ones(len(out)); fade = int(0.01 * SR); env[:fade] = np.linspace(0, 1, fade)
     out = (out + rattle) * env
-    return out[:n + int(0.5 * SR)]                                         # let the last strikes ring out
+    return out[:n + int(TAIL * SR)]                                        # let the last strikes ring out
 def room(x):
     ir = np.zeros(int(0.35 * SR)); ir[0] = 1.0
     for d, a in ((0.013, 0.35), (0.021, 0.28), (0.034, 0.2), (0.052, 0.14), (0.081, 0.09)):
@@ -38,7 +38,7 @@ def room(x):
     tail = rng.normal(0, 1, len(ir)) * np.exp(-np.arange(len(ir)) / (0.08 * SR)) * 0.05
     return np.convolve(x, ir + tail)[:len(x) + len(ir) // 2]
 a, b = ring(RING), ring(RING)
-x = np.concatenate([a, np.zeros(int(max(0.0, GAP - 0.5) * SR)), b])
+x = np.concatenate([a, np.zeros(int(max(0.0, GAP - TAIL) * SR)), b])
 x = room(x)
 # soften the highest overtones a little, as a gong heard across a room
 k = np.exp(-np.arange(24) / 6.0); k /= k.sum()
