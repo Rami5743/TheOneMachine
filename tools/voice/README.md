@@ -76,3 +76,11 @@ inside a long line a "?!" may rise or fall at random. What works:
 
 The free tier (F0) gives about half a million characters a month, and niqqud counts. The
 English texts that no character says are not made yet; they wait for the quota.
+
+## Slides 001–017 (Einstein and Szilard): recorded by Gemini
+
+The opening dialogue was recorded outside, by Gemini, from the prompt in
+`docs/voice/gemini-prompt-1.1-dialogue.md` (the text, detailed reading directions per line, and
+the stressed syllable of the hard words). Its WAVs were trimmed, normalised to -16 LUFS and
+mapped to the slides' narration in `manifest-he.json`; they replace the Azure takes there.
+Einstein and Szilard therefore have Gemini's voices in this dialogue only.
