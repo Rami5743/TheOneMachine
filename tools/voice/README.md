@@ -107,13 +107,13 @@ in particular). The captions 018/052/064 (narrator) and the ring 019 are not in 
 ### Chapters 2.1–5.3 by Gemini (prompts ready, recordings pending)
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
 slides from 075 on plus their on-screen lines (Livesay's notebook hints, the subtraction, clocked-NOT
-and Flip-Flop demos) — is split into eight prompts: `docs/voice/gemini-prompt-<batch>.md`, batches
+and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
 2.1-2.4, 2.5, 2.5-livesay, 2.6-3.3, 3.4-3.6, 4.1, 4.2-4.4, 5.1-5.3. Voices: von Neumann = Puck,
 Oppenheimer = Orus, Feynman = Sadachbia, Livesay = Sulafat.
-- `docs/voice/gemini-batches/<batch>.json` — the lines (id → exact game text; `_female` = the girl's
+- `instructions for completion of human audio/gemini-batches/<batch>.json` — the lines (id → exact game text; `_female` = the girl's
   version). On-screen lines have ids `ui_<chapter>_<what>_NN`; this file is the only map from those
   ids back to their text, so keep it for the integration.
-- `docs/voice/gemini-batches/<batch>.dir.json` — the reading directions; `GLOSSARY.txt` — shared
+- `instructions for completion of human audio/gemini-batches/<batch>.dir.json` — the reading directions; `GLOSSARY.txt` — shared
   pronunciation (acronyms, bit strings, numbers, names).
 - `tools/voice/gp_build.py` builds the batches from the story inventory and the UI jobs;
   `tools/voice/gp_assemble.py` writes the prompt files (both were run from the session scratchpad;

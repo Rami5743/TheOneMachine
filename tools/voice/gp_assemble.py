@@ -1,6 +1,6 @@
 import json, os, sys
 G = '/tmp/claude-0/s/096303998897/scratchpad/voice/gp'
-OUT = '/home/user/TheOneMachine/docs/voice'
+OUT = '/home/user/TheOneMachine/instructions for completion of human audio'
 ORDER = ['2.1-2.4', '2.5', '2.5-livesay', '2.6-3.3', '3.4-3.6', '4.1', '4.2-4.4', '5.1-5.3']
 TITLE = {'2.1-2.4': 'פרקים 2.1–2.4', '2.5': 'פרק 2.5', '2.5-livesay': 'הרמזים של נעמי לייבסיי (פרק 2.5)',
          '2.6-3.3': 'פרקים 2.6–3.3, עם ההדגמות על שולחן העבודה', '3.4-3.6': 'פרקים 3.4–3.6', '4.1': 'פרק 4.1',
