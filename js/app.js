@@ -3726,7 +3726,9 @@
   function loadState() {
     try {
       const raw = localStorage.getItem(APP.storageKey);
-      const loaded = raw ? { ...defaultState, ...JSON.parse(raw), soundOn: false } : { ...defaultState };
+      const stored = raw ? JSON.parse(raw) : null;
+      const loaded = stored ? { ...defaultState, ...stored, soundOn: false } : { ...defaultState };
+      if (stored) shiftArithmeticSlidesInOldSave(stored, loaded);
       const normalized = normalizeLoadedState(loaded);
       localStorage.setItem(APP.storageKey, JSON.stringify(stateForStorageValue(normalized)));
       return normalized;
@@ -3736,6 +3738,36 @@
         localStorage.setItem(APP.storageKey, JSON.stringify(fallback));
       } catch {}
       return fallback;
+    }
+  }
+
+  // ---- old saves: three slides were inserted into chapter 2.5 ----------------
+  // On 2026-12-09 the three Livesay slides (120–122) were inserted into the
+  // `arithmetic` scene at index 7, so every slide from the 8th on moved up by
+  // three. A save written before that still holds the old numbers and reopens
+  // on the wrong slide (the workshop came back as Naomi's help). Such a save is
+  // recognised by what it LACKS: every version since then writes the keys
+  // `livesayVisit` / `livesayMet` into the save, and no version before did. A save
+  // that has them already uses the new numbers and is left alone. Once shifted,
+  // the save is written back with those keys, so this runs only once.
+  function shiftArithmeticSlidesInOldSave(stored, loaded) {
+    if ("livesayVisit" in stored || "livesayMet" in stored) return;
+    const FROM = 7, BY = 3;
+    const shift = (n) => (Number.isInteger(n) && n >= FROM ? n + BY : n);
+    if (loaded.sceneId === "arithmetic") loaded.panelIndex = shift(loaded.panelIndex);
+    if (loaded.maxPanelReached && typeof loaded.maxPanelReached === "object"
+        && Number.isInteger(loaded.maxPanelReached.arithmetic)) {
+      loaded.maxPanelReached = { ...loaded.maxPanelReached, arithmetic: shift(loaded.maxPanelReached.arithmetic) };
+    }
+    const ws = loaded.workspace;
+    if (ws && typeof ws === "object" && loaded.chapterId === "chapter-8") {
+      loaded.workspace = {
+        ...ws,
+        workspaceLaunchPanelIndex: shift(ws.workspaceLaunchPanelIndex),
+        exitTargetPanelIndex: shift(ws.exitTargetPanelIndex),
+        sessionReturnPanelIndex: (ws.sessionReturnChapterId === "chapter-8" || ws.sessionReturnChapterId == null)
+          ? shift(ws.sessionReturnPanelIndex) : ws.sessionReturnPanelIndex
+      };
     }
   }
 
