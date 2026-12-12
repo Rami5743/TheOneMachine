@@ -687,7 +687,7 @@ const SCENES = {
       },
       {
         "image": "assets/panels/063_1.3_oppenheimer-von-neumann-1943.svg",
-        "read": "אופנהיימר: מה שתגיד.",
+        "read": "אופנהיימר: מה שתבקש.",
         "hotspots": [
           { "action": "panel-object", "objectId": "oppenheimer", "ariaLabel": "רוברט אופנהיימר", "left": 3.1, "top": 27.8, "width": 42.7, "height": 55.5 },
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 55.2, "top": 23.6, "width": 41.7, "height": 59.8 },
