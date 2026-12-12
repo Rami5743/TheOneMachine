@@ -1,0 +1,499 @@
+[
+ {
+  "id": "messages-3_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "saveCurrentProgram",
+  "text": "הדף שלך ריק — אין מה לשמור. (מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שלך.)"
+ },
+ {
+  "id": "messages-3_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "לנקות את מה שכתבת בדף?"
+ },
+ {
+  "id": "messages-3_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "הפעולה תמחק את כל התוכנה שכתבת ותשאיר דף ריק."
+ },
+ {
+  "id": "messages-3_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "programManualStep",
+  "text": "אין עוד פקודות"
+ },
+ {
+  "id": "messages-3_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "שולחן העבודה עם המכונה"
+ },
+ {
+  "id": "messages-3_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderProgramSheet",
+  "text": "חזרה לתוכנות שלי"
+ },
+ {
+  "id": "messages-3_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderInfoDialog",
+  "text": "השלך את הכרטיס"
+ },
+ {
+  "id": "messages-3_008",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "renderCreateCardBubble",
+  "text": "הי, אתה יכול ללחוץ עליי כדי ליצור כרטיס חדש, שתוכל להשתמש בו בכרטיסים האחרים שאתה בונה."
+ },
+ {
+  "id": "messages-3_008_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "renderCreateCardBubble",
+  "text": "הי, את יכולה ללחוץ עליי כדי ליצור כרטיס חדש, שתוכלי להשתמש בו בכרטיסים האחרים שאת בונה."
+ },
+ {
+  "id": "messages-3_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderConverterInfoDialog",
+  "text": "אני ממיר מבינרי לעשרוני. חבר אותי לבס, אני אציג לך את הכתוב העשרוני של המספר שמקודד בבס. בשולחן העבודה אני נראה כך:"
+ },
+ {
+  "id": "messages-3_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderConverterInfoDialog",
+  "text": "אני ממיר מעשרוני לבינרי. התאם את הספרות שעליי למספר שאתה רוצה, ואני אוציא בס עם הביטים שמתאימים למספר. בשולחן העבודה אני נראה כך:"
+ },
+ {
+  "id": "messages-3_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderConverterValueDialog",
+  "text": "איזה מספר עשרוני להתאים על הגלגלים?"
+ },
+ {
+  "id": "messages-3_012",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "?",
+  "text": "מומלץ לעשות את הלומדה במצב \"שלב אחר שלב\". אולם אם אתה כבר יודע את החומר, או שאתה מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לך, אתה מוזמן לעבור מצב."
+ },
+ {
+  "id": "messages-3_012_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "?",
+  "text": "מומלץ לעשות את הלומדה במצב \"שלב אחר שלב\". אולם אם את כבר יודעת את החומר, או שאת מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לך, את מוזמנת לעבור מצב."
+ },
+ {
+  "id": "messages-3_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "chapterButtonHtml",
+  "text": "הפרק יינעל עד שתגיע אליו"
+ },
+ {
+  "id": "messages-3_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "דלג על המבוא"
+ },
+ {
+  "id": "messages-3_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderStory",
+  "text": "דלג על קטע מעבר"
+ },
+ {
+  "id": "messages-3_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "דלג על הדוגמאות"
+ },
+ {
+  "id": "messages-3_017",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "checkPanelAnswer",
+  "text": "אני לא חושב"
+ },
+ {
+  "id": "messages-3_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderSolutionDialog",
+  "text": "אם בכניסה של ה־Not יש מתח, הוא מגיע לשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand אין מתח. אם אין מתח בכניסה של ה־Not, אין גם מתח בשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand יש מתח."
+ },
+ {
+  "id": "messages-3_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderBitInfoButton",
+  "text": "מה זה ביט?"
+ },
+ {
+  "id": "messages-3_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderXorTableHelpButton",
+  "text": "יצירת כרטיסים לפי טבלת אמת"
+ },
+ {
+  "id": "messages-3_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "טבלת אמת של Xor"
+ },
+ {
+  "id": "messages-3_022",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "LIVESAY_ASK_TEXT",
+  "text": "אתה רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?"
+ },
+ {
+  "id": "messages-3_022_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "LIVESAY_ASK_TEXT",
+  "text": "את רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?"
+ },
+ {
+  "id": "messages-3_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "LIVESAY_ASK_TEXT",
+  "text": "ללכת לחפש את נעמי לייבסיי"
+ },
+ {
+  "id": "messages-3_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderLivesayVisit",
+  "text": "הדלת לחדר המחשבים"
+ },
+ {
+  "id": "messages-3_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderNandBuildHelpScreen",
+  "text": "חזרה לשולחן העבודה"
+ },
+ {
+  "id": "messages-3_026",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "renderNandBuildHelpScreen",
+  "text": "חלק זה של המשחק עדיין בבנייה. אתה יכול בינתיים לשמוע על זה"
+ },
+ {
+  "id": "messages-3_026_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "renderNandBuildHelpScreen",
+  "text": "חלק זה של המשחק עדיין בבנייה. את יכולה בינתיים לשמוע על זה"
+ },
+ {
+  "id": "messages-3_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "שקף את המפצל"
+ },
+ {
+  "id": "messages-3_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "למה צריך את זה לעזאזל?"
+ },
+ {
+  "id": "messages-3_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderWorkspace",
+  "text": "הצג שוב את השקף"
+ },
+ {
+  "id": "messages-3_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderWorkspace",
+  "text": "דלג לפרק הבא"
+ },
+ {
+  "id": "messages-3_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "שולחן עבודה אלקטרוני"
+ },
+ {
+  "id": "messages-3_032",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "cardSavePatch",
+  "text": "מעכשיו אתה יכול להשתמש בכרטיס הזה. תוכל גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\". שם גם תוכל לשמור אותו במקום בטוח"
+ },
+ {
+  "id": "messages-3_032_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "cardSavePatch",
+  "text": "מעכשיו את יכולה להשתמש בכרטיס הזה. תוכלי גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\". שם גם תוכלי לשמור אותו במקום בטוח"
+ },
+ {
+  "id": "messages-3_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "הסבר יצירת כרטיס"
+ },
+ {
+  "id": "messages-3_034",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "?",
+  "text": "אתה יכול להוסיף כניסות ויציאות. לחיצה כפולה על כל אחת מהן מאפשרת לך להפוך אותן לבס ברוחב שאתה רוצה."
+ },
+ {
+  "id": "messages-3_034_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "?",
+  "text": "את יכולה להוסיף כניסות ויציאות. לחיצה כפולה על כל אחת מהן מאפשרת לך להפוך אותן לבס ברוחב שאת רוצה."
+ },
+ {
+  "id": "messages-3_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "(לחיצה על \"הפעל רמז\" תמחק את מה שעשית)"
+ },
+ {
+  "id": "messages-3_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "notebookColumnMessage",
+  "text": "לא קטנה מ-10"
+ },
+ {
+  "id": "messages-3_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderNotebook",
+  "text": "רוצה עוד רמז?"
+ },
+ {
+  "id": "messages-3_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderNotebookDialog",
+  "text": "כל הכבוד! פתרת נכון. עכשיו נעבור על הפתרון."
+ },
+ {
+  "id": "messages-3_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderNotebookDialog",
+  "text": "הפתרון עדיין שגוי."
+ },
+ {
+  "id": "messages-3_040",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderNotebookDialog",
+  "text": "שקף העלילה הבא יגיע בהמשך…"
+ },
+ {
+  "id": "messages-3_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderNotebookHints",
+  "text": "אפשר לראות את הפתרון המלא של התרגיל."
+ },
+ {
+  "id": "messages-3_042",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderBinaryMenu",
+  "text": "חזרה על חיבור מספרים עשרוניים"
+ },
+ {
+  "id": "messages-3_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderBinaryDialog",
+  "text": "אפשר לעשות חשבון עם מספרים הכתובים בשיטה הבינרית בדיוק כמו שעושים חשבון עם מספרים הכתובים בשיטה העשרונית. זה אפילו יותר פשוט כי יש פחות ספרות. בוא תנסה."
+ },
+ {
+  "id": "messages-3_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderBinaryDialog",
+  "text": "כל הכבוד! פתרת נכון. עכשיו נעבור על ההסבר."
+ },
+ {
+  "id": "messages-3_045",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "?",
+  "text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחץ כאן."
+ },
+ {
+  "id": "messages-3_045_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "?",
+  "text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחצי כאן."
+ },
+ {
+  "id": "messages-3_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "busTaskLockedMessage",
+  "text": "צריך קודם לבנות את שאר הכרטיסים."
+ },
+ {
+  "id": "messages-3_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "openBusesNote",
+  "text": "קודם תבדוק את כל הציוד."
+ },
+ {
+  "id": "messages-3_048",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "openArithNote",
+  "text": "קודם כל תבדוק את כל הציוד החדש."
+ },
+ {
+  "id": "messages-3_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "לנקות את ההתקדמות בפתק המשימות הזה?"
+ },
+ {
+  "id": "messages-3_050",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "?",
+  "text": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרך לבנות אותן מחדש."
+ },
+ {
+  "id": "messages-3_050_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "?",
+  "text": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרכי לבנות אותן מחדש."
+ },
+ {
+  "id": "messages-3_051",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "handleNoteTask",
+  "text": "כרגע המשחק נעצר כאן. המשך יבוא..."
+ },
+ {
+  "id": "messages-3_052",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "incrementConverterDigit",
+  "text": "המספר גדול מדי לרוחב הבס."
+ },
+ {
+  "id": "messages-3_053",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "commitConverterValue",
+  "text": "צריך להקליד מספר שלם."
+ },
+ {
+  "id": "messages-3_054",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "לא הצלחתי לקרוא את הקובץ."
+ },
+ {
+  "id": "messages-3_055",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "הכינוי הזה כבר תפוס. בחר כינוי אחר."
+ },
+ {
+  "id": "messages-3_056",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "האם אתה מסכים לעזור"
+ },
+ {
+  "id": "messages-3_056_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "האם את מסכימה לעזור"
+ },
+ {
+  "id": "messages-3_057",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "חבל מאוד. פון-נוימן לא יצליח לבנות את המחשב לבד בזמן הפרויקט. את הפצצה הגרעינית הם יצליחו לבנות, אבל מאוחר מדי. גרמניה הנאצית תיכנע כמה חודשים קודם לכן, אבל לא לפני שהיא תהרוס את אירופה ותרצח כמעט את כל היהודים בה. חלק גדול מהיהודים נרצחו ממש בחודשים האחרונים של המלחמה. אם הפצצה הייתה מוכנה שנה קודם לכן, מותם היה נמנע."
+ },
+ {
+  "id": "messages-3_058",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "בסופו של דבר הצליח פון-נוימן לממש את החזון של בבג', טיורינג ושלו, ובנה מחשב אלקטרוני. אבל זה לקח עוד 10 שנים. המחשבים האלקטרוניים לא רק החליפו את המחשבים האנושיים, הם הפכו לאחד הכלים המרכזיים בעולם המודרני. מלבד המחשבים האישיים המקיפים אותנו, היום יש מחשבים כמעט בכל מכשיר אלקטרוני. אפשר רק לדמיין איפה היינו היום אם המהפכה הזאת הייתה קורה 10 שנים קודם."
+ },
+ {
+  "id": "messages-3_059",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "אבל הי, כנראה שיש לך דברים יותר חשובים לעשות..."
+ },
+ {
+  "id": "messages-3_060",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "או שאולי לא..., האם תרצה לשנות את דעתך?"
+ },
+ {
+  "id": "messages-3_061",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "היי, אתה כבר מכיר אותי. רוצה לשמוע עליי שוב?"
+ },
+ {
+  "id": "messages-3_061_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "היי, את כבר מכירה אותי. רוצה לשמוע עליי שוב?"
+ }
+]

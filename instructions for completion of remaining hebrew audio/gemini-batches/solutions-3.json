@@ -1,0 +1,499 @@
+[
+ {
+  "id": "solutions-3_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כדי להוסיף 1 צריך בס ברוחב 16 שמייצג את המספר 1. מוסיפים מקור מתח משלנו (מלבד מקור המתח החיצוני שמשמש לבדיקות) ומפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב ביט אחד ומחוברת למקור המתח, והרגל העליונה ברוחב 15 ביט ונשארת לא מחוברת (0). כך הצד המאוחד הוא בס ברוחב 16 שמייצג בדיוק 0001 — המספר 1."
+ },
+ {
+  "id": "solutions-3_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עכשיו מחברים את הכניסה של הכרטיס ואת בס ה-1 לשתי הכניסות של Add16. הסכום — הכניסה ועוד 1 — הוא התוצאה, ואותה מוציאים מיציאת הכרטיס."
+ },
+ {
+  "id": "solutions-3_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "הכרטיס צריך לבצע אחת משתי פעולות לפי הבקרה. הרעיון: מבצעים את שתי הפעולות במקביל, ואז \"בוחרים\" ביניהן לפי ביט הבקרה."
+ },
+ {
+  "id": "solutions-3_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "קודם מבצעים את הפעולה הראשונה — AND על שתי הכניסות בעזרת AND16."
+ },
+ {
+  "id": "solutions-3_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "במקביל מחברים את אותן שתי הכניסות בעזרת Add16."
+ },
+ {
+  "id": "solutions-3_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עכשיו יש שתי תוצאות. בעזרת MUX16 בוחרים ביניהן לפי ביט הבקרה: כשהבקרה 0 יוצאת תוצאת ה-AND, וכשהיא 1 יוצאת תוצאת החיבור. היציאה של ה-MUX16 היא היציאה של הכרטיס."
+ },
+ {
+  "id": "solutions-3_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כניסת הבקרה היא בס ברוחב 2. קודם מפצלים אותה לשני הביטים שלה — הביט הראשון (למעלה) והביט השני (למטה)."
+ },
+ {
+  "id": "solutions-3_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "שלב 1 — לאפס אם ביט הבקרה השני הוא 1: בעזרת MUX16 בוחרים בין הכניסה (כשהביט 0) לבין בס של אפסים (כשהביט 1). את בס האפסים לא צריך לבנות — כניסה לא מחוברת של ה-MUX16 היא ממילא 0. הבחירה נעשית לפי הביט השני (למטה)."
+ },
+ {
+  "id": "solutions-3_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "שלב 2 — לבצע NOT אם ביט הבקרה הראשון הוא 1: קודם מכינים את ה-NOT של תוצאת שלב 1 בעזרת Not16."
+ },
+ {
+  "id": "solutions-3_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ואז בעזרת MUX16 נוסף בוחרים בין תוצאת שלב 1 (כשהביט 0) לבין ה-NOT שלה (כשהביט 1), לפי ביט הבקרה הראשון (למעלה). התוצאה יוצאת מהכרטיס."
+ },
+ {
+  "id": "solutions-3_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לפנינו מימוש של ALU1 בעזרת הכרטיסים שכבר בנינו — PreperNum ו-ALU0. קודם מפצלים את כניסת הבקרה לארבעה חלקים: החלק התחתון (שני הביטים האחרונים) עבור הכנת הכניסה הראשונה, החלק שמעליו (שני ביטים) עבור הכנת הכניסה השנייה, ומעליהם שני ביטים בודדים — ביט הפעולה (השני) וביט ה-NOT (הראשון, העליון)."
+ },
+ {
+  "id": "solutions-3_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה מכין את הכניסה הראשונה — PreperNum על הכניסה הראשונה, עם החלק המתאים של הבקרה (שני הביטים האחרונים)."
+ },
+ {
+  "id": "solutions-3_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה מכין את הכניסה השנייה — PreperNum על הכניסה השנייה, עם שני הביטים הבאים של הבקרה."
+ },
+ {
+  "id": "solutions-3_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה מבצע את הפעולה על שתי ההכנות — ALU0 שמקבל את תוצאות שתי ההכנות ואת הביט השני של הבקרה (שקובע אם AND או חיבור)."
+ },
+ {
+  "id": "solutions-3_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה עושה NOT לפי הצורך, בעזרת PreperNum נוסף על תוצאת ה-ALU0. כניסת הבקרה שלו היא בס של 2 ביטים, ולנו יש רק ביט אחד — ביט ה-NOT — לכן מאחדים אותו בחזרה לבס של 2 ביטים במאחד. הרגל התחתונה של המאחד לא מחוברת, וביט לא מחובר הוא 0 — לכן שלב האיפוס אף פעם לא קורה, ורק ה-NOT מתבצע לפי הביט הראשון."
+ },
+ {
+  "id": "solutions-3_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "פתרון נוסף: במקום ה-PreperNum האחרון אפשר פשוט לעשות MUX16 שבוחר בין תוצאת ה-ALU0 (כשהביט הראשון 0) לבין ה-NOT שלה (כשהוא 1). זה פתרון חסכוני יותר, אבל לפעמים קל יותר להשתמש ב-PreperNum מוכן."
+ },
+ {
+  "id": "solutions-3_017",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ה-ALU2 מבצע את הפעולה של ALU1 על הכניסה הראשונה ועל אחת משתי הכניסות האחרות. מפצלים את כניסת הבקרה (7 ביטים) לשתי רגליים לא־שוות: הרגל התחתונה ברוחב 6 ביט — היא בדיוק כניסת הבקרה של ה-ALU1, והרגל העליונה ברוחב ביט אחד — היא בוחרת על איזו כניסה עובדים."
+ },
+ {
+  "id": "solutions-3_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "בוחרים את הכניסה השנייה של ה-ALU1: בעזרת MUX16 בוחרים בין הכניסה השנייה (כשביט הבחירה 0) לבין הכניסה השלישית (כשהוא 1), לפי הרגל העליונה (ביט אחד) של הבקרה."
+ },
+ {
+  "id": "solutions-3_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לבסוף מכניסים ל-ALU1 את הכניסה הראשונה, את הכניסה שבחרנו (השנייה או השלישית), ואת ששת ביטי הבקרה (הרגל התחתונה) ישירות ככניסת הבקרה שלו. היציאה של ה-ALU1 היא היציאה של הכרטיס."
+ },
+ {
+  "id": "solutions-3_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ל-ALU3 יש שתי אפשרויות ליציאה, לפי הביט העליון של הבקרה. נכין את שתיהן ונבחר ביניהן בעזרת MUX16. מפצלים את כניסת הבקרה (12 ביטים) לשלוש רגליים לא־שוות: הרגל התחתונה ברוחב 7 ביט (בקרת ה-ALU2), הרגל האמצעית ברוחב 4 ביט (אינה בשימוש), והרגל העליונה ברוחב ביט אחד (ביט הבחירה)."
+ },
+ {
+  "id": "solutions-3_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "האפשרות הראשונה (כשביט הבחירה 0): היציאה זהה לכניסת הבקרה עם 4 אפסים לפניה. מרכיבים בס ברוחב 16 בעזרת מפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב 12 ביט ומחוברת ישירות לכניסת הבקרה, והרגל העליונה ברוחב 4 ביט ונשארת לא מחוברת (0)."
+ },
+ {
+  "id": "solutions-3_022",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "האפשרות השנייה (כשביט הבחירה 1): הפעולה של ALU2 על שלוש הכניסות, לפי 7 ביטי הבקרה התחתונים — הרגל התחתונה של המפצל. מזינים אותה ואת שלוש הכניסות ל-ALU2."
+ },
+ {
+  "id": "solutions-3_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לבסוף, בעזרת MUX16 בוחרים בין שתי האפשרויות לפי הביט העליון של הבקרה (הרגל העליונה): כשהוא 0 יוצאת האפשרות הראשונה, וכשהוא 1 יוצאת תוצאת ה-ALU2. היציאה של ה-MUX16 היא היציאה של הכרטיס."
+ },
+ {
+  "id": "solutions-3_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מכניסים את שלושת המספרים ואת כניסת הבקרה ל-ALU3. היציאה שלו היא בדיוק היציאה הראשית של הכרטיס."
+ },
+ {
+  "id": "solutions-3_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה ng היא הביט הראשון (העליון) של בס היציאה. מפצלים את בס היציאה לשתי רגליים לא־שוות — 15 ביט למטה וביט אחד למעלה — והרגל העליונה (ביט אחד) היא ng."
+ },
+ {
+  "id": "solutions-3_026",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה zr היא 1 אם בס היציאה הוא 0. מכניסים את בס היציאה ל-≠0_16 — היציאה שלו היא 1 כשהבס שונה מ-0 — ומעבירים אותה דרך Not, וזה zr."
+ },
+ {
+  "id": "solutions-3_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפצלים את בס הכניסה ל-4 כבלים בודדים בעזרת מפצל."
+ },
+ {
+  "id": "solutions-3_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים את כל 4 הכבלים ל-Or4way. הפלט שלו הוא 1 בדיוק כאשר לפחות ביט אחד דלוק — כלומר כשהבס שונה מ-0. זו יציאת הכרטיס."
+ },
+ {
+  "id": "solutions-3_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפצלים את בס הכניסה (רוחב 16) ל-4 בסים ברוחב 4 בעזרת מפצל."
+ },
+ {
+  "id": "solutions-3_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "בודקים כל אחד מ-4 הבסים שהתקבלו בעזרת ≠0_4 שכבר בנית — כל אחד מוציא 1 אם הבס שלו שונה מ-0."
+ },
+ {
+  "id": "solutions-3_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים את 4 התוצאות ל-Or4way. היציאה היא 1 אם לפחות בס אחד שונה מ-0 — כלומר הבס כולו שונה מ-0."
+ },
+ {
+  "id": "solutions-3_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפצלים את בס הכניסה ל-4 כבלים נפרדים בעזרת מפצל."
+ },
+ {
+  "id": "solutions-3_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפעילים Not על כל אחד מ-4 הכבלים בנפרד."
+ },
+ {
+  "id": "solutions-3_034",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מצרפים את 4 הכבלים חזרה לבס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס."
+ },
+ {
+  "id": "solutions-3_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפעילים Not4 על כל אחד מ-4 הבסים."
+ },
+ {
+  "id": "solutions-3_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מצרפים את 4 הבסים חזרה לבס אחד ברוחב 16 בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס."
+ },
+ {
+  "id": "solutions-3_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "אפשר כמובן גם לעשות את זה ישירות עם Not. זה גם דומה ל-Not4, רק צריך לפצל ל-16 חלקים במקום ל-4. זה הרבה יותר מסורבל."
+ },
+ {
+  "id": "solutions-3_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפצלים כל אחת משתי כניסות הבס ל-4 כבלים נפרדים בעזרת שני מפצלים."
+ },
+ {
+  "id": "solutions-3_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים כל שני כבלים מתאימים (אחד מכל כניסה) ל-And."
+ },
+ {
+  "id": "solutions-3_040",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מצרפים את 4 התוצאות חזרה לבס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס."
+ },
+ {
+  "id": "solutions-3_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים כל שני כבלים מתאימים (אחד מכל כניסה) ל-Or."
+ },
+ {
+  "id": "solutions-3_042",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "אפשר גם לממש את Or4 בדיוק כמו שמימשנו את Or הרגיל. נזכיר: Or שקול ל-Not של And על שתי הכניסות ההפוכות. קודם מבצעים Not4 לכל אחת משתי הכניסות."
+ },
+ {
+  "id": "solutions-3_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מכניסים את שתי התוצאות ל-And4."
+ },
+ {
+  "id": "solutions-3_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ומבצעים Not4 על התוצאה. זה בדיוק אותו רעיון כמו במימוש המקורי של Or, רק שהפעם הכול קורה על בסים ברוחב 4."
+ },
+ {
+  "id": "solutions-3_045",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפצלים כל אחת משתי כניסות הבס (רוחב 16) ל-4 בסים ברוחב 4 בעזרת שני מפצלים."
+ },
+ {
+  "id": "solutions-3_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים כל שני בסים מתאימים (אחד מכל כניסה) ל-And4."
+ },
+ {
+  "id": "solutions-3_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "אפשר כמובן גם לעשות את זה ישירות עם And. זה גם דומה ל-And4, רק צריך לפצל ל-16 חלקים במקום ל-4. זה הרבה יותר מסורבל."
+ },
+ {
+  "id": "solutions-3_048",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפצלים כל אחת משתי כניסות הבס ל-4 כבלים נפרדים בעזרת שני מפצלים. את כניסת הבקרה משאירים כמו שהיא."
+ },
+ {
+  "id": "solutions-3_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים כל שני כבלים מתאימים (אחד מכל כניסה) ל-Mux, ומחברים את כניסת הבקרה לכל אחד מה-Mux-ים כדי שכולם יבחרו לפי אותו ביט בקרה."
+ },
+ {
+  "id": "solutions-3_050",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "אפשר גם לעשות את זה כמו שבונים מוקס רגיל, רק להשתמש ב-And4, Or4, Not4 במקום ב-And, Or, Not."
+ },
+ {
+  "id": "solutions-3_051",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מתחילים מלשכפל את כניסת הבקרה ולארוז את כל העותקים שלה יחד."
+ },
+ {
+  "id": "solutions-3_052",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "זה יאפשר לנו להשתמש בה בכרטיסים And4, Or4, Not4 כך שהיא תשפיע על כל ביט בנפרד."
+ },
+ {
+  "id": "solutions-3_053",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מבצעים Not4 על בס הבקרה כדי לקבל את ההפך שלו."
+ },
+ {
+  "id": "solutions-3_054",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עושים And4 בין הכניסה הראשונה לבס הבקרה ההפוך. כך הכניסה הראשונה עוברת רק כשהבקרה היא 0."
+ },
+ {
+  "id": "solutions-3_055",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ו-And4 בין הכניסה השנייה לבס הבקרה עצמו. כך הכניסה השנייה עוברת רק כשהבקרה היא 1."
+ },
+ {
+  "id": "solutions-3_056",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מאחדים את שתי התוצאות ב-Or4 ומוציאים אותן מהכרטיס."
+ },
+ {
+  "id": "solutions-3_057",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מפצלים כל אחת משתי כניסות הבס (רוחב 16) ל-4 בסים ברוחב 4 בעזרת שני מפצלים. את כניסת הבקרה משאירים כמו שהיא."
+ },
+ {
+  "id": "solutions-3_058",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים כל שני בסים מתאימים (אחד מכל כניסה) ל-Mux4, ומחברים את כניסת הבקרה לכל אחד מה-Mux4-ים כדי שכולם יבחרו לפי אותו ביט בקרה."
+ },
+ {
+  "id": "solutions-3_059",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "גם כאן אפשר לחזור על המימוש המקורי של Mux, אבל הפעם עם And16, Not16, OR16 במקום ב-And, Not, Or. בשביל זה יהיה צורך לבנות את OR16, שהוא לא אחת מהמשימות."
+ },
+ {
+  "id": "solutions-3_060",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "אנחנו מחברים את שתי הכניסות ל־Nand."
+ },
+ {
+  "id": "solutions-3_061",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה שלו היא 0 (בלי מתח) רק אם 2 הכניסות הן 1 (עם מתח). זה בדיוק המקרה היחיד שבו הכרטיס And צריך להוציא 1."
+ },
+ {
+  "id": "solutions-3_062",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לכן אנחנו מחברים את היציאה של ה־Nand ל־Not."
+ },
+ {
+  "id": "solutions-3_063",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה שלו היא בדיוק מה שאנחנו צריכים. לכן אנחנו מוציאים אותה החוצה מכל הכרטיס And."
+ },
+ {
+  "id": "solutions-3_064",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "אנחנו צריכים לבדוק האם שתי הכניסות הן 0 ורק במקרה הזה להוציא 0. And עושה בדיוק את ההפך: הוא בודק אם שתי הכניסות הן 1 ורק במקרה הזה מוציא 1."
+ },
+ {
+  "id": "solutions-3_065",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לכן אנחנו הופכים את שתי הכניסות על ידי Not-ים."
+ },
+ {
+  "id": "solutions-3_066",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ואז אנחנו מכניסים אותם ל־And."
+ },
+ {
+  "id": "solutions-3_067",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כרגע אנחנו מכבלים 1 בדיוק במקרה שבו אנחנו צריכים לקבל 0."
+ },
+ {
+  "id": "solutions-3_068",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לכן אנחנו מבצעים Not נוסף."
+ },
+ {
+  "id": "solutions-3_069",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ומוציאים את התוצאה."
+ },
+ {
+  "id": "solutions-3_070",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "שים לב, שהשילוב בין ה־And ל־Not הוא בעצם Nand."
+ },
+ {
+  "id": "solutions-3_070_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "שימי לב, שהשילוב בין ה־And ל־Not הוא בעצם Nand."
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "explain-3_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "הוראת ה-ALU2 (כשהוא מופעל)"
+ },
+ {
+  "id": "explain-3_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "מבנה הוראת ה-ALU2"
+ },
+ {
+  "id": "explain-3_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "על אילו כניסות לעבוד:"
+ },
+ {
+  "id": "explain-3_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "0 - הראשונה והשנייה (D ו-A)"
+ },
+ {
+  "id": "explain-3_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "1 - הראשונה והשלישית (D ו-*A)"
+ },
+ {
+  "id": "explain-3_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "הוראת ה-ALU1 — הפעולה עצמה"
+ },
+ {
+  "id": "explain-3_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "מבנה הוראת ה-ALU1"
+ },
+ {
+  "id": "explain-3_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "האם לבצע Not על התוצאה בסוף:"
+ },
+ {
+  "id": "explain-3_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "1 - כן"
+ },
+ {
+  "id": "explain-3_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "הפעולה על שתי הכניסות המוכנות:"
+ },
+ {
+  "id": "explain-3_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "1 - חיבור"
+ },
+ {
+  "id": "explain-3_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "ההכנה של הכניסה השנייה:"
+ },
+ {
+  "id": "explain-3_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "הביט הראשון - Not"
+ },
+ {
+  "id": "explain-3_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "הביט השני - איפוס (מתבצע לפני ה-Not)"
+ },
+ {
+  "id": "explain-3_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "ההכנה של הכניסה הראשונה:"
+ },
+ {
+  "id": "explain-3_016",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "ASSEMBLER_TEASER",
+  "text": "במציאות אין גמדים שעושים בשבילך את העבודה, אבל יש דבר כזה אסמבלר. לחץ כאן אם אתה רוצה לדעת מה זה"
+ },
+ {
+  "id": "explain-3_016_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "ASSEMBLER_TEASER",
+  "text": "במציאות אין גמדים שעושים בשבילך את העבודה, אבל יש דבר כזה אסמבלר. לחצי כאן אם את רוצה לדעת מה זה"
+ },
+ {
+  "id": "explain-3_017",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "ASSEMBLER_TEASER",
+  "text": "חלק זה של המשחק עדיין לא קיים, אתה יכול בינתיים ללמוד על זה כאן"
+ },
+ {
+  "id": "explain-3_017_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "ASSEMBLER_TEASER",
+  "text": "חלק זה של המשחק עדיין לא קיים, את יכולה בינתיים ללמוד על זה כאן"
+ },
+ {
+  "id": "explain-3_018",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "ASSEMBLER_TEASER",
+  "text": "חלק זה של המשחק עדיין לא קיים, אתה יכול בינתיים ללמוד על זה"
+ },
+ {
+  "id": "explain-3_018_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "ASSEMBLER_TEASER",
+  "text": "חלק זה של המשחק עדיין לא קיים, את יכולה בינתיים ללמוד על זה"
+ },
+ {
+  "id": "explain-3_019",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "BIT_EXPLANATION_STEPS",
+  "text": "שים לב, כל הכניסות, היציאות והכבלים שלנו יכולים להיות בשני מצבים: בלי מתח ועם מתח. דבר שיכול להיות בשני מצבים נקרא ביט. ביט הוא היחידה הבסיסית של מידע, וכל הטיפול במידע בעולם המחשבים עובד על ביטים. באופן עקרוני אפשר לבנות מכונות חישוב שלא מבוססות על חשמל אלא על תופעה אחרת, זרם מים למשל. במחשבים כאלה הביטים ייוצגו על ידי משהו שאינו מתח חשמלי, גובה או לחץ המים למשל. הבחירה במתח חשמלי התבררה כהכי יעילה והכי קלה לבנייה מעשית. פעם אפילו ניסו לבנות מחשבים שלא מבוססים על ביטים אלא על דברים שיכולים להיות ביותר מצבים; ספרה למשל יכולה להיות בעשרה מצבים. זה התברר כמסרבל ולא נוח. ביטים הרבה יותר פשוטים לתפעול, ובסופו של דבר, אם יש מספיק ביטים, אפשר לעבד כל מידע."
+ },
+ {
+  "id": "explain-3_019_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "BIT_EXPLANATION_STEPS",
+  "text": "שימי לב, כל הכניסות, היציאות והכבלים שלנו יכולים להיות בשני מצבים: בלי מתח ועם מתח. דבר שיכול להיות בשני מצבים נקרא ביט. ביט הוא היחידה הבסיסית של מידע, וכל הטיפול במידע בעולם המחשבים עובד על ביטים. באופן עקרוני אפשר לבנות מכונות חישוב שלא מבוססות על חשמל אלא על תופעה אחרת, זרם מים למשל. במחשבים כאלה הביטים ייוצגו על ידי משהו שאינו מתח חשמלי, גובה או לחץ המים למשל. הבחירה במתח חשמלי התבררה כהכי יעילה והכי קלה לבנייה מעשית. פעם אפילו ניסו לבנות מחשבים שלא מבוססים על ביטים אלא על דברים שיכולים להיות ביותר מצבים; ספרה למשל יכולה להיות בעשרה מצבים. זה התברר כמסרבל ולא נוח. ביטים הרבה יותר פשוטים לתפעול, ובסופו של דבר, אם יש מספיק ביטים, אפשר לעבד כל מידע."
+ }
+]

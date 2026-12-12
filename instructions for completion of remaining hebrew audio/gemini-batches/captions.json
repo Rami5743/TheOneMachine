@@ -1,0 +1,30 @@
+[
+ {
+  "id": "captions_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "018_1.2_berkeley-1942",
+  "text": "לאחר 3 שנים"
+ },
+ {
+  "id": "captions_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "052_1.3_oppenheimer-von-neumann-1943",
+  "text": "לאחר מספר חודשים."
+ },
+ {
+  "id": "captions_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "321_5.3_months-later",
+  "text": "כעבור מספר חודשים"
+ },
+ {
+  "id": "captions_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "322_5.3_berlin-1945",
+  "text": "ברלין 1945"
+ }
+]

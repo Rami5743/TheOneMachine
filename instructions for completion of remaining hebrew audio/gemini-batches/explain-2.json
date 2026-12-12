@@ -1,0 +1,492 @@
+[
+ {
+  "id": "explain-2_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "WORDS_BYTES_PARAGRAPHS",
+  "text": "לכן, היחידה הבסיסית למדידת נפח אחסון מידע היא בייט. זאת יחידה מאוד קטנה. 1024 בייט נקראים קילו-בייט, 1024 קילו-בייט נקראים מגה-בייט (בערך מיליון בייט), 1024 מגה-בייט נקראים גיגה-בייט (או ג'יגה-בייט; בערך מיליארד בייט), 1024 גיגה-בייט נקראים טרה-בייט (בערך טריליון בייט; זה בערך נפח האחסון של מחשב מודרני), 1024 טרה-בייט נקראים פטה-בייט (בערך קוודריליון בייט), וכן הלאה. מחוץ לעולם המחשבים המילים קילו, מגה, גיגה, וכו' בעלות משמעות מעט שונה. הן אומרות אלף, מיליון, מיליארד וכו'. יצרני הרד-דיסקים (הרכיב במחשב ששומר מידע לטווח ארוך) לעיתים משתמשים במילים האלה כמו שמקובל מחוץ לעולם המחשבים כשהם מתארים את נפח ההרד-דיסק שלהם, כדי להציג אותו יותר גדול ממה שהוא באמת. בשנות ה-90 כאשר היצרנים התחרו מי יהיה הראשון שייצר הרד-דיסק ביתי בנפח גיגה-בייט, הם הכריזו שהרד-דיסק שלהם הוא כזה כשלמעשה היו בו רק מיליארד בייט (שזה בערך 7% פחות). גם היום לפעמים אומרים על הרד-דיסק שיש בו טרה-בייט כשלמעשה יש בו רק טריליון בייט (שזה בערך 9% פחות)."
+ },
+ {
+  "id": "explain-2_002",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "BIT_EXPLANATION_STEPS",
+  "text": "שים לב, כל הכניסות, היציאות והכבלים שלנו יכולים להיות בשני מצבים: בלי מתח ועם מתח. דבר שיכול להיות בשני מצבים נקרא ביט. ביט הוא היחידה הבסיסית של מידע, וכל הטיפול במידע בעולם המחשבים עובד על ביטים. באופן עקרוני אפשר לבנות מכונות חישוב שלא מבוססות על חשמל אלא על תופעה אחרת, זרם מים למשל. במחשבים כאלה הביטים ייוצגו על ידי משהו שאינו מתח חשמלי, גובה או לחץ המים למשל. הבחירה במתח חשמלי התבררה כהכי יעילה והכי קלה לבנייה מעשית. פעם אפילו ניסו לבנות מחשבים שלא מבוססים על ביטים אלא על דברים שיכולים להיות ביותר מצבים; ספרה למשל יכולה להיות בעשרה מצבים. זה התברר כמסרבל ולא נוח. ביטים הרבה יותר פשוטים לתפעול, ובסופו של דבר, אם יש מספיק ביטים, אפשר לעבד כל מידע. And ו־Not הם כרטיסים שמבצעים חישוב."
+ },
+ {
+  "id": "explain-2_002_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "BIT_EXPLANATION_STEPS",
+  "text": "שימי לב, כל הכניסות, היציאות והכבלים שלנו יכולים להיות בשני מצבים: בלי מתח ועם מתח. דבר שיכול להיות בשני מצבים נקרא ביט. ביט הוא היחידה הבסיסית של מידע, וכל הטיפול במידע בעולם המחשבים עובד על ביטים. באופן עקרוני אפשר לבנות מכונות חישוב שלא מבוססות על חשמל אלא על תופעה אחרת, זרם מים למשל. במחשבים כאלה הביטים ייוצגו על ידי משהו שאינו מתח חשמלי, גובה או לחץ המים למשל. הבחירה במתח חשמלי התבררה כהכי יעילה והכי קלה לבנייה מעשית. פעם אפילו ניסו לבנות מחשבים שלא מבוססים על ביטים אלא על דברים שיכולים להיות ביותר מצבים; ספרה למשל יכולה להיות בעשרה מצבים. זה התברר כמסרבל ולא נוח. ביטים הרבה יותר פשוטים לתפעול, ובסופו של דבר, אם יש מספיק ביטים, אפשר לעבד כל מידע. And ו־Not הם כרטיסים שמבצעים חישוב."
+ },
+ {
+  "id": "explain-2_003",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "BIT_EXPLANATION_STEPS",
+  "text": "כל הכרטיסים שנבנה בזמן הקרוב יבצעו חישוב כלשהו. יהיה להם מספר כניסות ומספר יציאות, וגם אלה וגם אלה הן ביטים. היציאות תלויות בכניסות לפי חוקיות מסוימת. את החוקיות אפשר לתאר בטבלת אמת או במילים. אתה תראה שכל חישוב אפשר לבצע עם שילוב מתאים של Nand-ים. המשימה שלך תהיה למצוא את השילובים המתאימים. תוכל להשתמש לא רק ב־Nand-ים אלא גם בכרטיסים קודמים, אבל גם אלה עשויים בסופו של דבר מ־Nand-ים."
+ },
+ {
+  "id": "explain-2_003_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "BIT_EXPLANATION_STEPS",
+  "text": "כל הכרטיסים שנבנה בזמן הקרוב יבצעו חישוב כלשהו. יהיה להם מספר כניסות ומספר יציאות, וגם אלה וגם אלה הן ביטים. היציאות תלויות בכניסות לפי חוקיות מסוימת. את החוקיות אפשר לתאר בטבלת אמת או במילים. את תראי שכל חישוב אפשר לבצע עם שילוב מתאים של Nand-ים. המשימה שלך תהיה למצוא את השילובים המתאימים. תוכלי להשתמש לא רק ב־Nand-ים אלא גם בכרטיסים קודמים, אבל גם אלה עשויים בסופו של דבר מ־Nand-ים."
+ },
+ {
+  "id": "explain-2_004",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "SUBTRACTION_DEMO_TEASER",
+  "text": "ג'ון לא אומר לך את כל האמת. רוצה לדעת למה השיטה הזאת לחיסור עובדת, ואיך מטפלים במספרים שליליים במחשב? לחץ כאן."
+ },
+ {
+  "id": "explain-2_004_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "SUBTRACTION_DEMO_TEASER",
+  "text": "ג'ון לא אומר לך את כל האמת. רוצה לדעת למה השיטה הזאת לחיסור עובדת, ואיך מטפלים במספרים שליליים במחשב? לחצי כאן."
+ },
+ {
+  "id": "explain-2_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פרנקלין דלאנו רוזוולט"
+ },
+ {
+  "id": "explain-2_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "ג'ון פון נוימן"
+ },
+ {
+  "id": "explain-2_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "אוניברסיטת קליפורניה בברקלי"
+ },
+ {
+  "id": "explain-2_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "המכון למחקר מתקדם"
+ },
+ {
+  "id": "explain-2_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "המעבדה הלאומית לוס אלמוס"
+ },
+ {
+  "id": "explain-2_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "הכניסה הראשונה של ה-ALU. בס ברוחב 16."
+ },
+ {
+  "id": "explain-2_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "הכניסה השנייה של ה-ALU. בס ברוחב 16."
+ },
+ {
+  "id": "explain-2_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "הכניסה השלישית של ה-ALU. בס ברוחב 16."
+ },
+ {
+  "id": "explain-2_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "היציאה של ה-ALU. בס ברוחב 16 עם תוצאת החישוב."
+ },
+ {
+  "id": "explain-2_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "כניסת הבקרה של ה-ALU. בס ברוחב 12 שאומר לו איזה חישוב לבצע."
+ },
+ {
+  "id": "explain-2_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "שתי היציאות הנוספות של ה-ALU, כבלים בודדים ולא בסים: ng הוא הביט המוביל של התוצאה, ו-zr הוא 1 אם כל התוצאה היא 0 ו-0 אחרת."
+ },
+ {
+  "id": "explain-2_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "הבס שנכנס לזיכרון — המידע שרוצים לכתוב בו."
+ },
+ {
+  "id": "explain-2_017",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "הכתובת בזיכרון — היא קובעת לאיזה רגיסטר קוראים או כותבים."
+ },
+ {
+  "id": "explain-2_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "הבס שיוצא מהזיכרון — התוכן של הרגיסטר שכתובתו מופיעה ב-ADR."
+ },
+ {
+  "id": "explain-2_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "כבל בודד ולא בס: הוא קובע אם כותבים לזיכרון או רק קוראים ממנו."
+ },
+ {
+  "id": "explain-2_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט כניסה 0. בס ברוחב 16 שמגיע מבחוץ, ממכשיר שמזין את המחשב."
+ },
+ {
+  "id": "explain-2_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט כניסה 1. בס ברוחב 16 שמגיע מבחוץ, ממכשיר שמזין את המחשב."
+ },
+ {
+  "id": "explain-2_022",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט כניסה 2. בס ברוחב 16 שמגיע מבחוץ, ממכשיר שמזין את המחשב."
+ },
+ {
+  "id": "explain-2_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט כניסה 3. בס ברוחב 16 שמגיע מבחוץ, ממכשיר שמזין את המחשב."
+ },
+ {
+  "id": "explain-2_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט יציאה 0. בס ברוחב 16 שיוצא החוצה, למכשיר שהמחשב מפעיל."
+ },
+ {
+  "id": "explain-2_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט יציאה 1. בס ברוחב 16 שיוצא החוצה, למכשיר שהמחשב מפעיל."
+ },
+ {
+  "id": "explain-2_026",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט יציאה 2. בס ברוחב 16 שיוצא החוצה, למכשיר שהמחשב מפעיל."
+ },
+ {
+  "id": "explain-2_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "פורט יציאה 3. בס ברוחב 16 שיוצא החוצה, למכשיר שהמחשב מפעיל."
+ },
+ {
+  "id": "explain-2_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "בס ברוחב 16 שמחזיק את הפקודה שרוצים לכתוב לזיכרון התוכנה. המחשב מתעלם ממנו כל עוד הריסט לא לחוץ."
+ },
+ {
+  "id": "explain-2_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "בס ברוחב 16 שאומר לאיזו כתובת בזיכרון התוכנה נכתבת הפקודה."
+ },
+ {
+  "id": "explain-2_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "המפסק של הריסט"
+ },
+ {
+  "id": "explain-2_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "כשהוא לחוץ אפשר לכתוב לזיכרון התוכנה והמחשב לא מריץ; כשמשחררים אותו המחשב מתחיל לבצע את הפקודות מההתחלה."
+ },
+ {
+  "id": "explain-2_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "ממיר מעשרוני לבינרי"
+ },
+ {
+  "id": "explain-2_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "התאם את הספרות שעליו למספר שאתה רוצה, והוא יוציא בס עם הביטים שמתאימים למספר."
+ },
+ {
+  "id": "explain-2_034",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "ממיר מבינרי לעשרוני"
+ },
+ {
+  "id": "explain-2_035",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "PANEL_OBJECTS",
+  "text": "חבר אותו לבס, והוא יציג את הכתיב העשרוני של המספר שמקודד בבס."
+ },
+ {
+  "id": "explain-2_035_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "PANEL_OBJECTS",
+  "text": "חברי אותו לבס, והוא יציג את הכתיב העשרוני של המספר שמקודד בבס."
+ },
+ {
+  "id": "explain-2_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PANEL_OBJECTS",
+  "text": "קורא סרטים מנוקבים"
+ },
+ {
+  "id": "explain-2_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביט הזה אומר שה-ALU לא מחשב אלא מוציא את ההוראה שלו."
+ },
+ {
+  "id": "explain-2_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביטים האלה הם המספר 1."
+ },
+ {
+  "id": "explain-2_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "לכתוב לך מה משמעות ההוראה של ה-ALU מעל הביטים של ההוראה שלו?"
+ },
+ {
+  "id": "explain-2_040",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "כן, כתוב לי"
+ },
+ {
+  "id": "explain-2_040_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "כן, כתבי לי"
+ },
+ {
+  "id": "explain-2_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביטים האלה אומרים שהיציאה של ה-ALU נרשמת ל-A."
+ },
+ {
+  "id": "explain-2_042",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "אל תשכח שבהתחלה כל הרגיסטרים הם 0."
+ },
+ {
+  "id": "explain-2_042_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "אל תשכחי שבהתחלה כל הרגיסטרים הם 0."
+ },
+ {
+  "id": "explain-2_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "למלא לך את הרגיסטרים שלא השתנו ב-0?"
+ },
+ {
+  "id": "explain-2_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביטים האלה הם המספר 17."
+ },
+ {
+  "id": "explain-2_045",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביטים האלה אומרים שהיציאה של ה-ALU נרשמת ל-*A — הרגיסטר בזיכרון שכתובתו היא התוכן של A."
+ },
+ {
+  "id": "explain-2_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "חוץ מהרגיסטר *A שאר הרגיסטרים הם באותו המצב בדיוק."
+ },
+ {
+  "id": "explain-2_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "רוצה שאעתיק את המצב של הרגיסטרים שלא השתנו?"
+ },
+ {
+  "id": "explain-2_048",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביטים האלה הם המספר 5."
+ },
+ {
+  "id": "explain-2_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביטים האלה אומרים שהיציאה של ה-ALU נרשמת ל-D."
+ },
+ {
+  "id": "explain-2_050",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "רוצה שאעתיק לך את המצב של כל הרגיסטרים שלא השתנו?"
+ },
+ {
+  "id": "explain-2_051",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביט הזה אומר שה-ALU כן מבצע חישוב."
+ },
+ {
+  "id": "explain-2_052",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביט הזה אומר שהחישוב נעשה על הכניסה הראשונה והשלישית של ה-ALU אלו הם D ו-*A."
+ },
+ {
+  "id": "explain-2_053",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "רוצה לבדוק על שולחן העבודה מה עושים ששת הביטים האלה? אתה יכול לבדוק את זה עם ALU1"
+ },
+ {
+  "id": "explain-2_053_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "רוצה לבדוק על שולחן העבודה מה עושים ששת הביטים האלה? את יכולה לבדוק את זה עם ALU1"
+ },
+ {
+  "id": "explain-2_054",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "ששת הביטים האלה מסמנים חיסור, ובסדר הזה: הכניסה השלישית פחות הראשונה, כלומר *A פחות D."
+ },
+ {
+  "id": "explain-2_055",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביטים האלה הם המספר 2."
+ },
+ {
+  "id": "explain-2_056",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "הביט הזה אומר שהחישוב נעשה על הכניסה הראשונה והשנייה של ה-ALU אלו הם D ו-A."
+ },
+ {
+  "id": "explain-2_057",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "ששת הביטים האלה אומרים ל-ALU להוציא את הכניסה הראשונה שלו כמו שהיא, כלומר את D."
+ },
+ {
+  "id": "explain-2_058",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "0 - אין"
+ },
+ {
+  "id": "explain-2_059",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "מבנה הוראת ה-ALU3/4"
+ },
+ {
+  "id": "explain-2_060",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "האם לבצע חישוב:"
+ },
+ {
+  "id": "explain-2_061",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "0 - לא לבצע, להוציא את ההוראה עצמה"
+ },
+ {
+  "id": "explain-2_062",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "1 - לבצע לפי הוראת ה-ALU2"
+ },
+ {
+  "id": "explain-2_063",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "INSTRUCTION_GUIDE",
+  "text": "כשלא מבצעים חישוב אלה חלק מהמספר שיוצא; כשמבצעים חישוב הם לא בשימוש"
+ }
+]

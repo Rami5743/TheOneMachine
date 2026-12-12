@@ -1,0 +1,492 @@
+[
+ {
+  "id": "hints-1_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "הקבוצה הבאה: Add4 שמחבר את שתי הקבוצות הבאות יחד עם הנשיאה שקיבלנו מקבוצת האחדות (דרך כניסת הנשיאה שלו). הסכום שלו הוא הקבוצה הבאה של התוצאה, והנשיאה שלו ממשיכה כלפי מעלה."
+ },
+ {
+  "id": "hints-1_002",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "נסה להשתמש ב־Nand."
+ },
+ {
+  "id": "hints-1_002_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "נסי להשתמש ב־Nand."
+ },
+ {
+  "id": "hints-1_003",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול לחבר את הכניסה של ה־Not לשתי רגלי ה־Nand."
+ },
+ {
+  "id": "hints-1_003_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה לחבר את הכניסה של ה־Not לשתי רגלי ה־Nand."
+ },
+ {
+  "id": "hints-1_004",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "חשוב על הקשר בין And ל־Nand."
+ },
+ {
+  "id": "hints-1_004_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "חשבי על הקשר בין And ל־Nand."
+ },
+ {
+  "id": "hints-1_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "אם Nand נותן תשובה הפוכה מ־And, אז גם And נותן תשובה הפוכה מ־Nand."
+ },
+ {
+  "id": "hints-1_006",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול קודם לבצע Nand על שתי הכניסות ואז לראות איך אתה מטפל בתוצאה."
+ },
+ {
+  "id": "hints-1_006_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה קודם לבצע Nand על שתי הכניסות ואז לראות איך את מטפלת בתוצאה."
+ },
+ {
+  "id": "hints-1_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "זה נותן תוצאה הפוכה ממה שאתה צריך, עכשיו נותר רק להפוך אותה."
+ },
+ {
+  "id": "hints-1_008",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד. גם Nand מוציא 0 רק במקרה אחד. אולי תשתמש ב־Nand כדי לבנות את Or. כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה."
+ },
+ {
+  "id": "hints-1_008_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד. גם Nand מוציא 0 רק במקרה אחד. אולי תשתמשי ב־Nand כדי לבנות את Or. כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה."
+ },
+ {
+  "id": "hints-1_009",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "כיוון מחשבה 1: חשוב מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0. מה הקשר בין המקרים?"
+ },
+ {
+  "id": "hints-1_009_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "כיוון מחשבה 1: חשבי מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0. מה הקשר בין המקרים?"
+ },
+ {
+  "id": "hints-1_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "כיוון מחשבה 1: מה צריך להכניס ל־Nand כדי שהוא ייתן את התוצאה שה־Or צריך לתת?"
+ },
+ {
+  "id": "hints-1_011",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אולי יהיה לך יותר נוח אם תבצע Not לכל אחת מהכניסות. ככה תוכל לבדוק מתי שתיהן 0."
+ },
+ {
+  "id": "hints-1_011_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "אולי יהיה לך יותר נוח אם תבצעי Not לכל אחת מהכניסות. ככה תוכלי לבדוק מתי שתיהן 0."
+ },
+ {
+  "id": "hints-1_012",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "כיוון מחשבה 1: אתה כבר יודע לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1. ואתה יודע איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1. נסה לשלב את הדברים. כיוון מחשבה 2: נסה להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד. בסוף אתה צריך להוציא 1 כאשר אחד מהמקרים מתקיים."
+ },
+ {
+  "id": "hints-1_012_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "כיוון מחשבה 1: את כבר יודעת לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1. ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1. נסי לשלב את הדברים. כיוון מחשבה 2: נסי להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד. בסוף את צריכה להוציא 1 כאשר אחד מהמקרים מתקיים."
+ },
+ {
+  "id": "hints-1_013",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "נסה להשתמש ב־And."
+ },
+ {
+  "id": "hints-1_013_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "נסי להשתמש ב־And."
+ },
+ {
+  "id": "hints-1_014",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And."
+ },
+ {
+  "id": "hints-1_014_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And."
+ },
+ {
+  "id": "hints-1_015",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה צריך ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1."
+ },
+ {
+  "id": "hints-1_015_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את צריכה ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1."
+ },
+ {
+  "id": "hints-1_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "עשית כבר את And3Way. זה ממש דומה, רק עם Or במקום And ו־4 במקום 3."
+ },
+ {
+  "id": "hints-1_017",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא ראית קודם. אבל למעשה אתה יכול לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים."
+ },
+ {
+  "id": "hints-1_017_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא ראית קודם. אבל למעשה את יכולה לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים."
+ },
+ {
+  "id": "hints-1_018",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "רוצה להכין לכרטיס טבלת אמת? שים לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה. אבל עדיין יש רק 4 שורות, כי יש 4 אפשרויות בכניסה."
+ },
+ {
+  "id": "hints-1_018_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "רוצה להכין לכרטיס טבלת אמת? שימי לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה. אבל עדיין יש רק 4 שורות, כי יש 4 אפשרויות בכניסה."
+ },
+ {
+  "id": "hints-1_019",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה צריך עזרה בהכנת טבלת האמת? (אם תלחץ על כן זה ימחק את כל מה שכתבת בטבלה)."
+ },
+ {
+  "id": "hints-1_019_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את צריכה עזרה בהכנת טבלת האמת? (אם תלחצי על כן זה ימחק את כל מה שכתבת בטבלה)."
+ },
+ {
+  "id": "hints-1_020",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה צריך עוד עזרה עם טבלת האמת?"
+ },
+ {
+  "id": "hints-1_020_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את צריכה עוד עזרה עם טבלת האמת?"
+ },
+ {
+  "id": "hints-1_021",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "תפצל את הכניסה ל-4 כבלים נפרדים, תפעיל את ה-Notים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף."
+ },
+ {
+  "id": "hints-1_021_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "תפצלי את הכניסה ל-4 כבלים נפרדים, תפעילי את ה-Notים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף."
+ },
+ {
+  "id": "hints-1_022",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול להשתמש ב-Not4."
+ },
+ {
+  "id": "hints-1_022_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה להשתמש ב-Not4."
+ },
+ {
+  "id": "hints-1_023",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול לפצל את הכניסה ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-Not4 רק שאתה משתמש ב-Not4 במקום ב-Not."
+ },
+ {
+  "id": "hints-1_023_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה לפצל את הכניסה ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-Not4 רק שאת משתמשת ב-Not4 במקום ב-Not."
+ },
+ {
+  "id": "hints-1_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "זה דומה ל-Not4 רק שצריך להשתמש ב-And במקום ב-Not."
+ },
+ {
+  "id": "hints-1_025",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "שים לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים."
+ },
+ {
+  "id": "hints-1_025_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "שימי לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים."
+ },
+ {
+  "id": "hints-1_026",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "תפצל את הכניסות ל-4 כבלים נפרדים, תפעיל את ה-Andים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף."
+ },
+ {
+  "id": "hints-1_026_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "תפצלי את הכניסות ל-4 כבלים נפרדים, תפעילי את ה-Andים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף."
+ },
+ {
+  "id": "hints-1_027",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול להשתמש ב-And4."
+ },
+ {
+  "id": "hints-1_027_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה להשתמש ב-And4."
+ },
+ {
+  "id": "hints-1_028",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול לפצל כל אחת מהכניסות ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-And4 רק שאתה משתמש ב-And4 במקום ב-And."
+ },
+ {
+  "id": "hints-1_028_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה לפצל כל אחת מהכניסות ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-And4 רק שאת משתמשת ב-And4 במקום ב-And."
+ },
+ {
+  "id": "hints-1_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "זה דומה ל-And4 רק שצריך להשתמש ב-Or במקום ב-And."
+ },
+ {
+  "id": "hints-1_030",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "שים לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים."
+ },
+ {
+  "id": "hints-1_030_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "שימי לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים."
+ },
+ {
+  "id": "hints-1_031",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "תפצל את הכניסות ל-4 כבלים נפרדים, תפעיל את ה-Orים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף."
+ },
+ {
+  "id": "hints-1_031_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "תפצלי את הכניסות ל-4 כבלים נפרדים, תפעילי את ה-Orים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף."
+ },
+ {
+  "id": "hints-1_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "היציאה צריכה להיות 1 אם לפחות ביט אחד דלוק. האם בנית כרטיס שעושה משהו דומה בעבר?"
+ },
+ {
+  "id": "hints-1_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "אם עושים OR לכל הביטים, מקבלים 1 בדיוק כשלפחות אחד מהם דלוק — כלומר בדיוק כשהבס שונה מ-0."
+ },
+ {
+  "id": "hints-1_034",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "פצל את הבס ל-4 כבלים בודדים. זה יכול לעזור לך להשתמש ב-OR"
+ },
+ {
+  "id": "hints-1_034_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "פצלי את הבס ל-4 כבלים בודדים. זה יכול לעזור לך להשתמש ב-OR"
+ },
+ {
+  "id": "hints-1_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "לפצל את הבס ל-4 כבלים בודדים."
+ },
+ {
+  "id": "hints-1_036",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול להשתמש ב-Or4way"
+ },
+ {
+  "id": "hints-1_036_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה להשתמש ב-Or4way"
+ },
+ {
+  "id": "hints-1_037",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול להשתמש ב-≠0_4 שכבר בנית."
+ },
+ {
+  "id": "hints-1_037_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה להשתמש ב-≠0_4 שכבר בנית."
+ },
+ {
+  "id": "hints-1_038",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "פצל את הכניסה ל-4 בסים ברוחב 4, כך תוכל להשתמש ב-≠0_4"
+ },
+ {
+  "id": "hints-1_038_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "פצלי את הכניסה ל-4 בסים ברוחב 4, כך תוכלי להשתמש ב-≠0_4"
+ },
+ {
+  "id": "hints-1_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "לפצל את הכניסה ל-4 בסים ברוחב 4"
+ },
+ {
+  "id": "hints-1_040",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_HINTS",
+  "text": "אתה יכול להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל."
+ },
+ {
+  "id": "hints-1_040_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_HINTS",
+  "text": "את יכולה להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל."
+ },
+ {
+  "id": "hints-1_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_HINTS",
+  "text": "הפעל ≠0_4 על כל אחת מהיציאות של המפצל"
+ }
+]

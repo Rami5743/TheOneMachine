@@ -1,0 +1,359 @@
+[
+ {
+  "id": "solutions-5_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "מוצאים את ביט האחדות."
+ },
+ {
+  "id": "solutions-5_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "מפחיתים במידת הצורך."
+ },
+ {
+  "id": "solutions-5_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "המספר זוגי, לכן אין צורך להפחית."
+ },
+ {
+  "id": "solutions-5_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "וממשיכים עד שהמספר נגמר. מקבלים שוב את אותה התשובה."
+ },
+ {
+  "id": "solutions-5_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "מוצאים את ספרת האחדות."
+ },
+ {
+  "id": "solutions-5_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "מוצאים את הספרה הבאה."
+ },
+ {
+  "id": "solutions-5_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binBinaddSolutionSteps",
+  "text": "נחבר עמודה־עמודה, מימין לשמאל — בדיוק כמו בחיבור עשרוני, רק שנושאים כשמגיעים ל-2."
+ },
+ {
+  "id": "solutions-5_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binBinaddSolutionSteps",
+  "text": "וקיבלנו את הסכום בכתיב בינרי."
+ },
+ {
+  "id": "solutions-5_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "אין דרך להעביר מספר מרגיסטר אחד בזיכרון לאחר בפקודה אחת — בכל רגע קוראים רק כתובת אחת. לכן עוברים דרך D."
+ },
+ {
+  "id": "solutions-5_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "כתובת הקלט In0 היא 1028. נכניס אותה ל-A, וכך *A הוא הקלט."
+ },
+ {
+  "id": "solutions-5_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "הביט הראשון הוא 0, ולכן ה-ALU לא מחשב כלום אלא פשוט מוציא את המספר שכתוב בפקודה עצמה."
+ },
+ {
+  "id": "solutions-5_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "אחד עשר הביטים האלה הם המספר עצמו — 1028 בבינארית. את זה האסמבלר מילא במקומנו."
+ },
+ {
+  "id": "solutions-5_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "שני הביטים האלה אומרים לאן הולכת התוצאה. כאן 10, כלומר לרגיסטר A."
+ },
+ {
+  "id": "solutions-5_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "לוקחים את הקלט אל רגיסטר D. עכשיו המספר נמצא במעבד, לא בזיכרון."
+ },
+ {
+  "id": "solutions-5_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "הפעם הביט הראשון הוא 1: ה-ALU מחשב."
+ },
+ {
+  "id": "solutions-5_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "הביט הזה בוחר על מי ה-ALU עובד חוץ מ-D. הוא 1, כלומר X הוא *A — מה שנמצא בכתובת שב-A."
+ },
+ {
+  "id": "solutions-5_017",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "ששת הביטים האלה הם ההוראה ל-ALU. זאת ההוראה שאומרת לו להוציא את X כמו שהוא."
+ },
+ {
+  "id": "solutions-5_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "01 — התוצאה נכתבת לרגיסטר D."
+ },
+ {
+  "id": "solutions-5_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "עכשיו משנים את A לכתובת הפלט, 1024. הקלט כבר לא נחוץ לנו — הוא שמור ב-D."
+ },
+ {
+  "id": "solutions-5_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "שוב 0: הפקודה מוציאה מספר, לא מחשבת."
+ },
+ {
+  "id": "solutions-5_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "המספר הפעם הוא 1024 — הכתובת של Out0."
+ },
+ {
+  "id": "solutions-5_022",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "10, כלומר שוב לרגיסטר A."
+ },
+ {
+  "id": "solutions-5_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "כותבים את מה שב-D לכתובת שב-A, כלומר ל-Out0."
+ },
+ {
+  "id": "solutions-5_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "ההוראה שאומרת ל-ALU להוציא את D כמו שהוא."
+ },
+ {
+  "id": "solutions-5_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "11 — וזה החלק החשוב: התוצאה נכתבת ל-*A, כלומר לכתובת שנמצאת ב-A."
+ },
+ {
+  "id": "solutions-5_026",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_HELPER_SOLUTIONS",
+  "text": "ארבע פקודות: שתיים כדי לקרוא, שתיים כדי לכתוב. רגיסטר D הוא תחנת הביניים."
+ },
+ {
+  "id": "solutions-5_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "להכפיל ב-8 זה לחבר את המספר ל-0 שמונה פעמים. נעשה בדיוק את זה."
+ },
+ {
+  "id": "solutions-5_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "כתובת הקלט In0 היא 1028. קודם כל נכניס אותה ל-A, כדי שנוכל לקרוא את הקלט עם *A."
+ },
+ {
+  "id": "solutions-5_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "מתחילים מאפס. אין כאן שום חישוב — הפקודה פשוט מוציאה את המספר 0 וכותבת אותו ל-D. זה המספר שאליו נחבר את הקלט שוב ושוב."
+ },
+ {
+  "id": "solutions-5_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור הראשון. עכשיו ב-D יש את הקלט פעם אחת."
+ },
+ {
+  "id": "solutions-5_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור השני. ב-D יש פי 2."
+ },
+ {
+  "id": "solutions-5_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור השלישי. ב-D יש פי 3."
+ },
+ {
+  "id": "solutions-5_033",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור הרביעי. ב-D יש פי 4. שים לב שכל השורות האלה זהות — אפשר לסמן אחת ולהדביק אותה שוב ושוב במקום לכתוב אותה מחדש."
+ },
+ {
+  "id": "solutions-5_033_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור הרביעי. ב-D יש פי 4. שימי לב שכל השורות האלה זהות — אפשר לסמן אחת ולהדביק אותה שוב ושוב במקום לכתוב אותה מחדש."
+ },
+ {
+  "id": "solutions-5_034",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור החמישי. ב-D יש פי 5."
+ },
+ {
+  "id": "solutions-5_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור השישי. ב-D יש פי 6."
+ },
+ {
+  "id": "solutions-5_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור השביעי. ב-D יש פי 7."
+ },
+ {
+  "id": "solutions-5_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "החיבור השמיני. ב-D יש פי 8 — זאת התשובה."
+ },
+ {
+  "id": "solutions-5_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "סיימנו לחשב. כתובת הפלט Out0 היא 1024, ולכן נכניס אותה ל-A."
+ },
+ {
+  "id": "solutions-5_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "כותבים את מה שב-D לכתובת שנמצאת ב-A, כלומר ל-Out0. זהו."
+ },
+ {
+  "id": "solutions-5_040",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "שתים עשרה פקודות, שמונה מהן אותה פקודה בדיוק."
+ },
+ {
+  "id": "solutions-5_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "אפשר להגיע לאותה תשובה מהר יותר: במקום לחבר שמונה פעמים, נכפיל פי 2 שלוש פעמים."
+ },
+ {
+  "id": "solutions-5_042",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "שוב מתחילים מכתובת הקלט."
+ },
+ {
+  "id": "solutions-5_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "הפעם פשוט לוקחים את הקלט אל D."
+ },
+ {
+  "id": "solutions-5_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "וזה הטריק: מעתיקים את D גם ל-A. עכשיו אותו מספר נמצא בשני הרגיסטרים."
+ },
+ {
+  "id": "solutions-5_045",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "מחברים את D לעצמו, ובזה הכפלנו אותו. ב-D יש פי 2."
+ },
+ {
+  "id": "solutions-5_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "שוב מעתיקים את D ל-A..."
+ },
+ {
+  "id": "solutions-5_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "...ומכפילים שוב. ב-D יש פי 4."
+ },
+ {
+  "id": "solutions-5_048",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "ב-D יש פי 8 — אחרי שלוש הכפלות בלבד."
+ },
+ {
+  "id": "solutions-5_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "וכותבים אותה החוצה."
+ },
+ {
+  "id": "solutions-5_050",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_SOLUTIONS",
+  "text": "8 = 2 בחזקת 3, ולכן שלוש הכפלות הספיקו. אילו היינו צריכים להכפיל ב-1024 היינו צריכים עשר הכפלות — במקום 1024 חיבורים."
+ }
+]

@@ -120,3 +120,13 @@ Oppenheimer = Orus, Feynman = Sadachbia, Livesay = Sulafat.
   adjust their paths to re-run).
 - Left out on purpose: the red teaser "ג'ון לא אמר לך את כל האמת..." (not von Neumann's line) and
   the hint note "(לחיצה על "הפעל רמז" תמחק את מה שעשית)" (an interface note).
+
+### Everything else in Hebrew by Gemini (prompts ready, recordings pending)
+The narrator and the non-human characters — every text the game now plays with an Azure recording
+that no earlier Gemini prompt covers (1,635 lines) — are in 31 prompts in the folder
+`instructions for completion of remaining hebrew audio/` (README.md there lists them). Voices:
+narrator = Erinome, Nand = Achird, the assembler gnome = Algenib, bus = Alnilam,
+splitter = Zubenelgenubi, pins = Umbriel. The narrator's lines are grouped by kind (task
+requirements, hints, solution steps, explanations, program tests, messages), one reading direction
+per group; the characters' lines have one direction each. `gemini-batches/<batch>.json` maps every
+file id to its exact game text. Built by `tools/voice/gr_assemble.py items.json <folder>`.
