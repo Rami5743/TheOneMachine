@@ -298,7 +298,7 @@
 "What is this about, Mr. President?": "03add2ef85b753a3.mp3",
 "What the hell?!": "b863117f07e752d9.mp3",
 "What?!": "8950dd82600fa1ae.mp3",
-"Whatever you say.": "fe605fa4650d9dbe.mp3",
+"Whatever you ask.": "ec7fc1dec1e38c56.mp3",
 "When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear. You can do this in decimal too. For example, writing zero thirty-two instead of thirty-two. In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time. So we set the number of digits in advance and write 0 in the digits we don't need. We're also careful never to go beyond the number of digits we set.": "e6172ca8e2b40b69.mp3",
 "When Turing analyzed what a computing machine can do, he realized that for one machine to be able to carry out every computation, it needs to have a number of basic abilities. The computer we built doesn't have all of those abilities. The ALU's basic operations are enough to carry out any computation, but the fact that the instructions it receives are fixed in advance and can't depend on intermediate results of the computation limits us too much": "491a7b85ec595ec2.mp3",
 "When can you come to Los Alamos, New Mexico?": "4c74b4a4dd1766a8.mp3",
