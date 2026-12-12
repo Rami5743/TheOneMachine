@@ -2761,7 +2761,7 @@ window.I18N_EN = {
 "060_1.3_oppenheimer-von-neumann-1943": "Von Neumann: New Mexico?! Of all the places in the world, you had to pick New Mexico? Well, so be it. For how long?",
 "061_1.3_oppenheimer-von-neumann-1943": "Oppenheimer: Until the end of the war, or the end of the project, whichever comes first.",
 "062_1.3_oppenheimer-von-neumann-1943": "Von Neumann: Umm... give me two weeks; I need to settle things with the Institute. Klara and the girl will come within a month; I need you to arrange an apartment for us.",
-"063_1.3_oppenheimer-von-neumann-1943": "Oppenheimer: Whatever you ask.",
+"063_1.3_oppenheimer-von-neumann-1943": "Oppenheimer: Whatever you say.",
 "064_1.3_oppenheimer-von-neumann-1943": "A few months later.",
 "065_1.3_oppenheimer-von-neumann-1943": "Von Neumann: What about the calculation I asked for?",
 "066_1.3_oppenheimer-von-neumann-1943": "Von Neumann: How much time do you need?",
