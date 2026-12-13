@@ -18909,6 +18909,7 @@
     // A full render rebuilds the board from scratch, so last tick's per-component
     // markup no longer describes what is on screen.
     clockComponentHtml = null;
+    if (window.VoiceAudio && window.VoiceAudio.setFemale) window.VoiceAudio.setFemale(isFemalePlayer());
     syncExplanationUnlocks();
     syncCreateCardUnlock();
     syncAchievements();
