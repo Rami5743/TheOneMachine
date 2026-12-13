@@ -10,3 +10,7 @@
 ### דרישות המשימות, חלק 1
 
 32 הקראות במקבץ: [1](remaining_tasks-1-part-01.zip) · [2](remaining_tasks-1-part-02.zip) · [3](remaining_tasks-1-part-03.zip) · [4](remaining_tasks-1-part-04.zip) · [5](remaining_tasks-1-part-05.zip) · [6](remaining_tasks-1-part-06.zip) · [7](remaining_tasks-1-part-07.zip) · [8](remaining_tasks-1-part-08.zip). [הקראה משלימה לנקבה](remaining_tasks-1-female-addendum.zip) בשביל ״בנית״ בקטע 020. חמש הקלטות חלופיות נבחרו לאחר השוואת תמלול. נבדקו תקינות הקבצים והקריאה של רצפי הביטים; עדיין צריך לבדוק בהאזנה את ההיגוי של כמה שמות כרטיסים ואת שתי צורות ״בנית״. טרם התקבל אישור סופי; ההקלטות אינן משולבות במשחק.
+
+### דרישות המשימות, חלק 3
+
+36 הקראות במקבץ: [1](remaining_tasks-3-part-01.zip) · [2](remaining_tasks-3-part-02.zip) · [3](remaining_tasks-3-part-03.zip) · [4](remaining_tasks-3-part-04.zip) · [5](remaining_tasks-3-part-05.zip) · [6](remaining_tasks-3-part-06.zip) · [7](remaining_tasks-3-part-07.zip) · [8](remaining_tasks-3-part-08.zip) · [9](remaining_tasks-3-part-09.zip). [שתי הקראות משלימות לנקבה](remaining_tasks-3-female-addendum.zip) לקטעים 014 ו־016. הקבצים נבדקו טכנית ובתמלול מול התסריט, כולל טווחי הכתובות הבינריות. הבדיקה לא מאשרת את הטון או את הניקוד הנשמע של הגרסאות המשלימות. טרם התקבל אישור סופי והקבצים לא שולבו במשחק.
