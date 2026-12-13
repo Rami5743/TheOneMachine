@@ -26,3 +26,11 @@
 ### דרישות המשימות, חלק 5
 
 70 הקראות: [1](remaining_tasks-5-part-01.zip) · [2](remaining_tasks-5-part-02.zip) · [3](remaining_tasks-5-part-03.zip) · [4](remaining_tasks-5-part-04.zip) · [5](remaining_tasks-5-part-05.zip) · [6](remaining_tasks-5-part-06.zip) · [7](remaining_tasks-5-part-07.zip) · [8](remaining_tasks-5-part-08.zip). הקבצים משני המשלוחים צורפו בלי להחליף או לשכפל הקלטות. כולם נבדקו לפורמט ולתמלול. ההגייה המדויקת של שם היציאה בשני קטעים קצרים (044, 051) טעונה האזנה. לא התקבל אישור סופי והקבצים לא שולבו במשחק.
+
+### דרישות המשימות, חלק 6
+
+70 הקראות: [1](remaining_tasks-6-part-01.zip) · [2](remaining_tasks-6-part-02.zip) · [3](remaining_tasks-6-part-03.zip) · [4](remaining_tasks-6-part-04.zip) · [5](remaining_tasks-6-part-05.zip) · [6](remaining_tasks-6-part-06.zip) · [7](remaining_tasks-6-part-07.zip) · [8](remaining_tasks-6-part-08.zip). כל הקבצים נבדקו טכנית ובתמלול. בשתי הגרסאות של 004 בדיקה נפרדת של הביטוי החזירה ״להכפיל באלף״, אף שהתמלול של הקטע המלא זיהה בטעות 1. נשמרו ההקראות המקוריות. טרם התקבל אישור סופי ואין שינוי במשחק.
+
+### דרישות המשימות, חלק 7
+
+66 הקראות: [1](remaining_tasks-7-part-01.zip) · [2](remaining_tasks-7-part-02.zip) · [3](remaining_tasks-7-part-03.zip) · [4](remaining_tasks-7-part-04.zip) · [5](remaining_tasks-7-part-05.zip) · [6](remaining_tasks-7-part-06.zip) · [7](remaining_tasks-7-part-07.zip) · [8](remaining_tasks-7-part-08.zip). [שלוש הקראות משלימות לנקבה](remaining_tasks-7-female-addendum.zip) לקטעים 046, 048, 049. בדקתי תקינות ותמלול; תמלול ממוקד של 046 אינו חוזר על הטקסט הזר שזוהה בתמלול המלא. הטון והניקוד הנשמע טרם אושרו בהאזנה. הקבצים אינם משולבים במשחק.
