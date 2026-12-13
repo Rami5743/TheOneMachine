@@ -34,3 +34,11 @@
 ### דרישות המשימות, חלק 7
 
 66 הקראות: [1](remaining_tasks-7-part-01.zip) · [2](remaining_tasks-7-part-02.zip) · [3](remaining_tasks-7-part-03.zip) · [4](remaining_tasks-7-part-04.zip) · [5](remaining_tasks-7-part-05.zip) · [6](remaining_tasks-7-part-06.zip) · [7](remaining_tasks-7-part-07.zip) · [8](remaining_tasks-7-part-08.zip). [שלוש הקראות משלימות לנקבה](remaining_tasks-7-female-addendum.zip) לקטעים 046, 048, 049. בדקתי תקינות ותמלול; תמלול ממוקד של 046 אינו חוזר על הטקסט הזר שזוהה בתמלול המלא. הטון והניקוד הנשמע טרם אושרו בהאזנה. הקבצים אינם משולבים במשחק.
+
+### דרישות המשימות, חלק 8
+
+45 הקראות בסיס: [1](remaining_tasks-8-part-01.zip) · [2](remaining_tasks-8-part-02.zip) · [3](remaining_tasks-8-part-03.zip) · [4](remaining_tasks-8-part-04.zip) · [5](remaining_tasks-8-part-05.zip) · [6](remaining_tasks-8-part-06.zip) · [7](remaining_tasks-8-part-07.zip) · [8](remaining_tasks-8-part-08.zip) · [9](remaining_tasks-8-part-09.zip). בדקתי תקינות ותמלול, ובדיקה ממוקדת של 001 לנקבה זיהתה את שם הרגיסטר. הגרסה הנוספת לנקבה של קטע 020 עדיין חסרה. טרם התקבל אישור סופי ולא שולב במשחק.
+
+### דרישות המשימות, חלק 9
+
+70 הקראות: [1](remaining_tasks-9-part-01.zip) · [2](remaining_tasks-9-part-02.zip) · [3](remaining_tasks-9-part-03.zip) · [4](remaining_tasks-9-part-04.zip) · [5](remaining_tasks-9-part-05.zip) · [6](remaining_tasks-9-part-06.zip) · [7](remaining_tasks-9-part-07.zip). איחדתי שני משלוחים בני 35 קבצים ללא חוסרים או כפילויות, ובדקתי פורמט ותמלול. הטון וההגייה לא אושרו סופית וההקראות לא שולבו במשחק.
