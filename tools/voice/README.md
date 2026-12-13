@@ -105,6 +105,13 @@ voice it chose for every character, so the same voices can be asked for later (t
 in particular). The captions 018/052/064 (narrator) and the ring 019 are not in it.
 
 ### Chapters 2.1–5.3 by Gemini (prompts ready, recordings pending)
+
+**2.1–2.4 is IN THE GAME** (approved by the user on 13 Dec 2026; job list `jobs_he_gemini_21_24.json`
+in the session scratchpad). Files taken from `gemini narration archives/`, later ones overriding:
+`dialogue_2.1-2.4-revised-part-1/2.zip` → `dialogue_2.1-2.4-corrections-only.zip` →
+`dialogue_2.1-2.4-075-male-fix.zip`; slide 101 comes from `dialogue_2.1-2.4-101-matched-statements.zip`.
+The five girl pronunciations of one shared text (092 בנית, 097 שבנית, 098 לך, 104 גמרת, 108 שלך)
+are under `♀<text>` keys (see "One text, two readings").
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
 slides from 075 on plus their on-screen lines (Livesay's notebook hints, the subtraction, clocked-NOT
 and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
