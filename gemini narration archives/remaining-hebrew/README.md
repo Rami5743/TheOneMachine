@@ -22,3 +22,7 @@
 ### דרישות המשימות, חלק 4
 
 48 הקראות: [1](remaining_tasks-4-part-01.zip) · [2](remaining_tasks-4-part-02.zip) · [3](remaining_tasks-4-part-03.zip) · [4](remaining_tasks-4-part-04.zip) · [5](remaining_tasks-4-part-05.zip) · [6](remaining_tasks-4-part-06.zip) · [7](remaining_tasks-4-part-07.zip) · [8](remaining_tasks-4-part-08.zip). ארבע הקראות הוחלפו בעקבות בדיקת תמלול: 001 לנקבה, 019 בשתי הגרסאות ו־025. טווחי הכתובות נבדקו בתמלול. הקריאה של הפקודה ב־019 עדיין ראויה להאזנה. הקבצים נבדקו טכנית; לא אושרו סופית ולא שולבו במשחק.
+
+### דרישות המשימות, חלק 5
+
+70 הקראות: [1](remaining_tasks-5-part-01.zip) · [2](remaining_tasks-5-part-02.zip) · [3](remaining_tasks-5-part-03.zip) · [4](remaining_tasks-5-part-04.zip) · [5](remaining_tasks-5-part-05.zip) · [6](remaining_tasks-5-part-06.zip) · [7](remaining_tasks-5-part-07.zip) · [8](remaining_tasks-5-part-08.zip). הקבצים משני המשלוחים צורפו בלי להחליף או לשכפל הקלטות. כולם נבדקו לפורמט ולתמלול. ההגייה המדויקת של שם היציאה בשני קטעים קצרים (044, 051) טעונה האזנה. לא התקבל אישור סופי והקבצים לא שולבו במשחק.
