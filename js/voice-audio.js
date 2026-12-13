@@ -9,7 +9,7 @@
 // change a text, run the generator, and bump MANIFEST_VERSION here and this
 // file's ?v= in index.html.
 (function () {
-  const MANIFEST_VERSION = "v30";
+  const MANIFEST_VERSION = "v31";
   const manifests = {};
   const loading = {};
   let current = null;
@@ -33,11 +33,18 @@
       .catch(() => { manifests[lang] = {}; });
   }
 
+  // A text that is spelled the same for a boy and a girl but SAID differently
+  // (בנית: banita / banit) has a second recording for the girl, under the key
+  // "♀" + the text. app.js tells this module who is playing (setFemale).
+  let female = false;
+  function setFemale(on) { female = Boolean(on); }
+
   function lookup(lang, text) {
     load(lang);
     const m = manifests[lang];
     if (!m) return null;
-    return m[norm(text)] || null;
+    const key = norm(text);
+    return (female && lang === "he" && m["\u2640" + key]) || m[key] || null;
   }
 
   let token = 0;
@@ -116,5 +123,5 @@
   }
 
   load(window.I18N && window.I18N.isEn() ? "en" : "he");
-  window.VoiceAudio = { speak, play, playSequence, whenReady, stop, stopAuto, lookup, load, norm, isPlaying };
+  window.VoiceAudio = { speak, play, playSequence, whenReady, stop, stopAuto, lookup, load, norm, isPlaying, setFemale };
 })();
