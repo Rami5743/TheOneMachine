@@ -130,3 +130,10 @@ splitter = Zubenelgenubi, pins = Umbriel. The narrator's lines are grouped by ki
 requirements, hints, solution steps, explanations, program tests, messages), one reading direction
 per group; the characters' lines have one direction each. `gemini-batches/<batch>.json` maps every
 file id to its exact game text. Built by `tools/voice/gr_assemble.py items.json <folder>`.
+
+## One text, two readings (boy / girl)
+
+Some Hebrew texts are spelled the same for a boy and a girl but said differently (בנית: banita /
+banit). The manifest holds the boy's take under the text and the girl's under "♀" + the text;
+`js/voice-audio.js` plays the "♀" take when the player is a girl (app.js calls
+`VoiceAudio.setFemale()` on every render) and falls back to the plain key otherwise.
