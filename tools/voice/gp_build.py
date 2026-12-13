@@ -35,7 +35,7 @@ def ui(prefix, keys, speaker, where):
 B = {}
 B['2.1-2.4'] = story({'chapter-4','chapter-5','chapter-6','chapter-7'})
 B['2.5'] = story({'chapter-8'})
-B['2.5-livesay'] = ui('ui_2.5_livesay', group(425,427)+group(445,461)+group(1746,1760), 'נעמי לייבסיי', 'רמזים בחוברת האריתמטיקה ובחדר המחשבים')
+B['2.5-livesay'] = ui('ui_2.5_livesay', group(425,427)+group(445,461)+group(1746,1760), 'נעמי לייבסיי', 'רמזים בחוברת האריתמטיקה ובחדר הַמֶחַשְּׁבִים')
 B['2.6-3.3'] = story({'chapter-9'}) + ui('ui_2.6_subtraction', group(830,843), 'פון נוימן', 'הדגמת החיסור ב־ALU על שולחן העבודה, צעד אחר צעד') \
     + story({'chapter-10'}) + ui('ui_3.1_clocked', group(130,137)+group(438,438), 'פון נוימן', 'שולחן עם שעון: מעגל של NOT שמחובר לעצמו') \
     + ui('ui_3.1_flipflop', group(498,510), 'פון נוימן', 'הסבר ה־Flip-Flop על שולחן העבודה') \

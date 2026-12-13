@@ -15057,9 +15057,9 @@
         <section class="image-stage image-stage-no-year">
           <div class="image-frame">
             <div class="image-shell">
-              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${["המחסן", "המסדרון", "משרד המחשבים"][step]}" role="img"></object>
+              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${["המחסן", "המסדרון", "משרד הַמֶחַשְּׁבִים"][step]}" role="img"></object>
               ${step === 2 ? renderHotspots(LIVESAY_OFFICE_PANEL) + renderPanelObjectPopover(LIVESAY_OFFICE_PANEL) : ""}
-              ${step === 1 ? `<button class="panel-hotspot livesay-door" data-action="livesay-door" type="button" aria-label="הדלת לחדר המחשבים" style="left:${LIVESAY_DOOR.left}%;top:${LIVESAY_DOOR.top}%;width:${LIVESAY_DOOR.width}%;height:${LIVESAY_DOOR.height}%"></button>` : ""}
+              ${step === 1 ? `<button class="panel-hotspot livesay-door" data-action="livesay-door" type="button" aria-label="הדלת לחדר הַמֶחַשְּׁבִים" style="left:${LIVESAY_DOOR.left}%;top:${LIVESAY_DOOR.top}%;width:${LIVESAY_DOOR.width}%;height:${LIVESAY_DOOR.height}%"></button>` : ""}
             </div>
           </div>
         </section>
