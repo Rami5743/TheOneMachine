@@ -18,3 +18,7 @@
 ### דרישות המשימות, חלק 2
 
 36 הקראות במקבץ: [1](remaining_tasks-2-part-01.zip) · [2](remaining_tasks-2-part-02.zip) · [3](remaining_tasks-2-part-03.zip) · [4](remaining_tasks-2-part-04.zip) · [5](remaining_tasks-2-part-05.zip) · [6](remaining_tasks-2-part-06.zip) · [7](remaining_tasks-2-part-07.zip) · [8](remaining_tasks-2-part-08.zip). [גרסת נקבה משלימה](remaining_tasks-2-female-addendum.zip) לקטע 009, ״נראה לך״. שילבתי שלוש הקראות חוזרות (001, 012 לנקבה ו־020 לזכר). נבדקו תקינות ותמלול; עדיין נדרשת האזנה ממוקדת ל־012 בפתיחה ול־020 בהגיית המשפט הראשון. טרם התקבל אישור סופי והקבצים לא שולבו במשחק.
+
+### דרישות המשימות, חלק 4
+
+48 הקראות: [1](remaining_tasks-4-part-01.zip) · [2](remaining_tasks-4-part-02.zip) · [3](remaining_tasks-4-part-03.zip) · [4](remaining_tasks-4-part-04.zip) · [5](remaining_tasks-4-part-05.zip) · [6](remaining_tasks-4-part-06.zip) · [7](remaining_tasks-4-part-07.zip) · [8](remaining_tasks-4-part-08.zip). ארבע הקראות הוחלפו בעקבות בדיקת תמלול: 001 לנקבה, 019 בשתי הגרסאות ו־025. טווחי הכתובות נבדקו בתמלול. הקריאה של הפקודה ב־019 עדיין ראויה להאזנה. הקבצים נבדקו טכנית; לא אושרו סופית ולא שולבו במשחק.
