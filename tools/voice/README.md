@@ -112,6 +112,10 @@ in the session scratchpad). Files taken from `gemini narration archives/`, later
 `dialogue_2.1-2.4-075-male-fix.zip`; slide 101 comes from `dialogue_2.1-2.4-101-matched-statements.zip`.
 The five girl pronunciations of one shared text (092 בנית, 097 שבנית, 098 לך, 104 גמרת, 108 שלך)
 are under `♀<text>` keys (see "One text, two readings").
+
+**2.5 part 1 (115–124, without Livesay) is IN THE GAME** (job list `jobs_he_gemini_25a.json`):
+`dialogue_2.5-revised-part-1.zip`, plus the girl takes of 116 (לך) and 124 (שהבנת) from
+`dialogue_2.5-gender.zip` under `♀` keys. Part 2 (125–134) is not in yet.
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
 slides from 075 on plus their on-screen lines (Livesay's notebook hints, the subtraction, clocked-NOT
 and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
