@@ -122,7 +122,11 @@ The female takes of 116 (לך) and 124 (שהבנת) use `♀` keys.
 **2.5 part 2 (125–136) is IN THE GAME** (job list `jobs_he_gemini_25b.json`):
 `dialogue_2.5-revised-part-2.zip`, plus the girl take of 134 (שלך) from `dialogue_2.5-gender.zip`.
 The [part 2 corrections ZIP](../../gemini%20narration%20archives/dialogue_2.5-revised-part-2-corrections.zip)
-overrides both versions of 135 and slide 136. The new Livesay batch is not installed.
+overrides both versions of 135 and slide 136.
+**2.5 part 3, Naomi Livesay (57 lines) is IN THE GAME** (job list `jobs_he_gemini_25c.json`), from the six
+zips in `gemini narration archives/dialogue_2.5-livesay-approved/` (checksums in its SHA256SUMS.txt), file
+ids = the `livesay_*` ids of `gemini-batches/2.5-livesay.json`; the girl lines all differ in text, so no ♀ keys.
+The overlay commit now deletes only the files it replaced, never other unreferenced files.
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
 slides from 075 on plus their on-screen lines (Livesay's binary-booklet hints, the subtraction, clocked-NOT
 and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
