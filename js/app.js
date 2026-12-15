@@ -5366,6 +5366,7 @@
     return `
         <section class="controls">
           ${navButton("explanation-prev", "arrow-right", "הקודם")}
+          ${navButton("restart", "restart", "חזור")}
           <button class="btn" data-action="explanations-return-to-menu" type="button">חזרה לתפריט ההסברים</button>
           ${navButton("explanation-next", "arrow-left", "המשך", { primary: true })}
           ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
@@ -15065,12 +15066,22 @@
         </section>
         <div class="panel-spinner" data-panel-spinner aria-hidden="true"><span class="panel-spinner-icon">⏳</span></div>
         <section class="controls">
+          ${step > 0 ? navButton("livesay-replay", "restart", "חזור") : ""}
           ${step === 2 ? navButton("livesay-next", "arrow-left", "המשך", { primary: true }) : ""}
           ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
         </section>
         ${ask}
       </main>`;
     setupPanelStage(image);
+  }
+
+  // חזור on a visit slide: show it afresh and say its line again.
+  function livesayVisitReplay() {
+    const visit = state.livesayVisit;
+    if (!visit) return;
+    stopSpeech();
+    setState({ replayNonce: state.replayNonce + 1 }, false);
+    if ((Number(visit.step) || 0) === 2) speak(adaptGender(LIVESAY_OFFICE_TEXT));
   }
 
   function livesayVisitNext() {
@@ -29775,6 +29786,7 @@
     if (action === "livesay-try-more") return setState({ livesayVisit: null }, false);
     if (action === "livesay-go") return setState({ livesayVisit: { ...state.livesayVisit, step: 1 }, replayNonce: state.replayNonce + 1 }, false);
     if (action === "livesay-next") return livesayVisitNext();
+    if (action === "livesay-replay") return livesayVisitReplay();
     if (action === "livesay-door") return livesayVisitNext();
     if (action === "livesay-dismiss") return setState({ livesayBubble: false, livesayBubblePending: false }, false);
     if (action === "story-prompt-yes") return answerStoryPromptYes();
