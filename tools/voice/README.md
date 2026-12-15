@@ -124,7 +124,7 @@ The female takes of 116 (לך) and 124 (שהבנת) use `♀` keys.
 The [part 2 corrections ZIP](../../gemini%20narration%20archives/dialogue_2.5-revised-part-2-corrections.zip)
 overrides both versions of 135 and slide 136. The new Livesay batch is not installed.
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
-slides from 075 on plus their on-screen lines (Livesay's notebook hints, the subtraction, clocked-NOT
+slides from 075 on plus their on-screen lines (Livesay's binary-booklet hints, the subtraction, clocked-NOT
 and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
 2.1-2.4, 2.5, 2.5-livesay, 2.6-3.3, 3.4-3.6, 4.1, 4.2-4.4, 5.1-5.3. Voices: von Neumann = Puck,
 Oppenheimer = Orus, Feynman = Sadachbia, Livesay = Sulafat.
@@ -136,6 +136,13 @@ Oppenheimer = Orus, Feynman = Sadachbia, Livesay = Sulafat.
 - `tools/voice/gp_build.py` builds the batches from the story inventory and the UI jobs;
   `tools/voice/gp_assemble.py` writes the prompt files (both were run from the session scratchpad;
   adjust their paths to re-run).
+- **Livesay's batch (`2.5-livesay`) is built by `tools/voice/gp_livesay.js`, NOT by `gp_build.py`.** The first
+  version (from `gp_build.py`) wrongly held the decimal-addition hints of the LIBRARY notebook (the
+  Stone-Millis book, `notebookHints`), which Livesay never says, and missed the bin→dec hint. Her lines are
+  exactly: the office line, the "next time" bubble, and `binHintList` of the binary booklet (where
+  `livesayHere()` shows her portrait) — binadd 1–3, dec2bin 1–3, and the bin→dec hint for every value
+  `nthBinValue` can give (41–63 with ≥3 one-bits, plus `BIN2DEC_HARDCODED`), each with the girl text the page
+  shows. Zip: `dialogue_2.5-livesay-v2.zip`; ids `livesay_*`.
 - Left out on purpose: the red teaser "ג'ון לא אמר לך את כל האמת..." (not von Neumann's line) and
   the hint note "(לחיצה על "הפעל רמז" תמחק את מה שעשית)" (an interface note).
 

@@ -6,6 +6,12 @@ When a question comes up during a task, do not stop and wait for an answer. Inst
 3. Always collect all questions in one clear, separated block at the top of your response, under the heading "Questions", so I can spot them immediately.
 4. **A question must never block work you can already do.** Even when you do ask, in the SAME turn finish and commit every part of the task that must be done regardless of how the question is answered — that part is not conditional on my answer, so do it now. When one interpretation is clearly the likelier, you may also speculatively start it (after the guaranteed part is committed) and drop it only if my answer turns out different. Ask *in parallel with* doing, never *instead of* it.
 
+**Check the context of everything you generate before you commit it.** For every line in a
+prompt, batch, list or document you create from the game (recording prompts above all), find in the
+code WHERE it is shown and WHO says it, and confirm it belongs there — open it in the browser when you
+can. A note or label in an old file is not proof. (Naomi Livesay's first recording prompt held the
+library notebook's hints instead of her binary-booklet hints; a whole recording round was wasted.)
+
 After each logical step check, commit and push your work and then continue to the next one, without waiting for my response.
 
 **Never stop to report and wait.** When I give you a list of things — or send another
