@@ -131,6 +131,12 @@ The overlay commit now deletes only the files it replaced, never other unreferen
 `gemini narration archives/dialogue_2.6-3.3-approved/README.md` says (base parts 1–4, then qa-fixes, then
 fixes-part-01..03, later names overwriting earlier) and checked against its SHA256SUMS.txt. The three
 `_female` files with no batch line (142, 144, 159) are girl-only keys (♀ + the shared text).
+**3.4–3.6: 18 of 20 versions are IN THE GAME** (job list `jobs_he_gemini_3436.json`). This batch comes as
+SENTENCES: `dialogue_3.4-3.6-approved/sentence-map.json` lists, per version, its sentence files in order
+(a `shared` sentence serves both genders). Each sentence is trimmed of edge silence and joined with a
+0.35 s pause, then loudness-normalised (scratchpad `join_map.py`). Before joining, the sentences of each
+version are checked to spell the game's text: 175 differs only in commas; **179 (both versions) is held
+back** — its sentence 5 says "קודם הייתי יכול" where the bubble says "היית יכול" / "היית יכולה".
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
 slides from 075 on plus their on-screen lines (Livesay's binary-booklet hints, the subtraction, clocked-NOT
 and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
