@@ -127,6 +127,10 @@ overrides both versions of 135 and slide 136.
 zips in `gemini narration archives/dialogue_2.5-livesay-approved/` (checksums in its SHA256SUMS.txt), file
 ids = the `livesay_*` ids of `gemini-batches/2.5-livesay.json`; the girl lines all differ in text, so no ♀ keys.
 The overlay commit now deletes only the files it replaced, never other unreferenced files.
+**2.6–3.3 (68 files) is IN THE GAME** (job list `jobs_he_gemini_2633.json`), assembled exactly as
+`gemini narration archives/dialogue_2.6-3.3-approved/README.md` says (base parts 1–4, then qa-fixes, then
+fixes-part-01..03, later names overwriting earlier) and checked against its SHA256SUMS.txt. The three
+`_female` files with no batch line (142, 144, 159) are girl-only keys (♀ + the shared text).
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
 slides from 075 on plus their on-screen lines (Livesay's binary-booklet hints, the subtraction, clocked-NOT
 and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
