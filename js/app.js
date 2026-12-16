@@ -16005,6 +16005,7 @@
       <div class="subtraction-demo-layer" data-subtraction-demo role="presentation">
         <div class="subtraction-demo-speech" data-subtraction-bubble${style}>
           <span class="subtraction-demo-grip" data-subtraction-bubble-grip aria-hidden="true">⠿</span>
+          ${vnFace()}
           <p>${esc(text)}</p>
         </div>
       </div>`;
@@ -16489,10 +16490,18 @@
   // palette (adjacent to it) points at the נעץ tool; that arrow is positioned in
   // JS (positionClockedNailArrow) against the live tool button. The whole intro
   // is dismissed by any click, or ArrowLeft.
+  // Von Neumann's face beside his speech bubble on the worktable, at the tip of
+  // the bubble's tail (the bubbles all point right, to where he stands).
+  const VN_FACE_SRC = "assets/characters/von-neumann-face.png";
+  function vnFace() {
+    return `<img class="vn-face" src="${VN_FACE_SRC}" alt="" aria-hidden="true" draggable="false" />`;
+  }
+
   function renderClockedIntro() {
     if (!clockedIntroActive()) return "";
     return `
       <div class="clocked-intro-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>שמתי לך כאן נעצים כדי שיהיה לך נוח לפרוס את הכבלים.</p>
       </div>
       <div class="clocked-nail-arrow" data-clocked-nail-arrow aria-hidden="true">
@@ -19512,6 +19521,7 @@
     if (!muxIntroActive()) return "";
     return `
       <div class="clocked-intro-bubble clocked-script-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>${esc(MUX_GOAL_LINES[muxIntroStep])}</p>
         <div class="clocked-script-nav">
           ${navButton("mux-intro-prev", "arrow-right", "הקודם", { disabled: muxIntroStep <= 0 && !explanationReplayActive("flipflop-what") })}
@@ -19700,6 +19710,7 @@
     if (!muxDemoActiveNow()) return "";
     return `
       <div class="clocked-intro-bubble clocked-script-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p${MUX_DEMO.some((d) => d.keep && d.text === muxDemoText()) ? " data-gender-keep" : ""}>${esc(muxDemoText())}</p>
         <div class="clocked-script-nav">
           ${navButton("mux-demo-prev", "arrow-right", "הקודם", { disabled: muxDemoStep <= 0 && !explanationReplayActive("flipflop-how") })}
@@ -19736,6 +19747,7 @@
     return `
       ${teaserHtml}
       <div class="clocked-intro-bubble clocked-script-bubble ff-explain-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>${esc(line.text)}</p>
         <div class="clocked-script-nav">
           ${navButton("ff-explain-prev", "arrow-right", "הקודם", { disabled: ffExplainStep <= 0 })}
@@ -19837,6 +19849,7 @@
     const line = CLOCKED_SCRIPT[Math.min(clockedScriptStep, CLOCKED_SCRIPT.length - 1)];
     return `
       <div class="clocked-intro-bubble clocked-script-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>${esc(line.text)}</p>
         <div class="clocked-script-nav">
           ${navButton("clocked-script-prev", "arrow-right", "הקודם", { disabled: clockedScriptStep <= 0 })}
