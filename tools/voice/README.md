@@ -137,6 +137,10 @@ SENTENCES: `dialogue_3.4-3.6-approved/sentence-map.json` lists, per version, its
 0.35 s pause, then loudness-normalised (scratchpad `join_map.py`). Before joining, the sentences of each
 version are checked to spell the game's text: 175 differs only in commas; **179 (both versions) is held
 back** — its sentence 5 says "קודם הייתי יכול" where the bubble says "היית יכול" / "היית יכולה".
+**4.1 (53 versions, 106 sentence files) is IN THE GAME** (job list `jobs_he_gemini_41.json`), from
+`gemini narration archives/dialogue_4.1-approved/` the same way as 3.4–3.6; every version spells the game's text
+exactly. Four versions are `<id>_female` with no batch line (194, 208, 226, 233): girl-only keys (♀ + shared
+text). 190 has no girl version yet (sentence 3, "בנית") — prompt `gemini-prompt-4.1-190-female.md`.
 Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
 slides from 075 on plus their on-screen lines (Livesay's binary-booklet hints, the subtraction, clocked-NOT
 and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
