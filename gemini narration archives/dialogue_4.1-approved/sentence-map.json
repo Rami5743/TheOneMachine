@@ -1,0 +1,727 @@
+{
+  "chapter_batch": "4.1",
+  "sample_rate_hz": 24000,
+  "clips": {
+    "190_4.1_memory-works": [
+      {
+        "file": "190_4.1_memory-works__01-single.wav",
+        "text": "נהדר!",
+        "role": "single"
+      },
+      {
+        "file": "190_4.1_memory-works__02-single.wav",
+        "text": "יש לנו זיכרון מתפקד.",
+        "role": "single"
+      },
+      {
+        "file": "190_4.1_memory-works__03-single.wav",
+        "text": "זה בסדר שלא בנית את כל הרגיסטרים, זה יספיק לנו כדי להדגים יכולת.",
+        "role": "single"
+      },
+      {
+        "file": "190_4.1_memory-works__04-single.wav",
+        "text": "אחר כך יהיה לנו הרבה יותר קל להשלים את העבודה.",
+        "role": "single"
+      }
+    ],
+    "191_4.1_alu-to-cpu": [
+      {
+        "file": "191_4.1_alu-to-cpu__01-single.wav",
+        "text": "יש לנו גם ALU שיכול לעשות חישובים רבים.",
+        "role": "single"
+      },
+      {
+        "file": "191_4.1_alu-to-cpu__02-single.wav",
+        "text": "מה שנשאר עכשיו זה להפוך את ה-ALU למעבד.",
+        "role": "single"
+      },
+      {
+        "file": "191_4.1_alu-to-cpu__03-single.wav",
+        "text": "המעבד יוכל לא רק לעשות חישובים אלא גם לכתוב בזיכרון את התוצאה וגם לקרוא ממנו את הפקודה הבאה שהוא צריך לעשות.",
+        "role": "single"
+      }
+    ],
+    "192_4.1_fetch-execute": [
+      {
+        "file": "192_4.1_fetch-execute__01-single.wav",
+        "text": "המעבד והזיכרון יהיו מחוברים באופן קבוע ויזינו אחד את השני.",
+        "role": "single"
+      },
+      {
+        "file": "192_4.1_fetch-execute__02-single.wav",
+        "text": "יחד הם יהוו את המחשב שלנו.",
+        "role": "single"
+      },
+      {
+        "file": "192_4.1_fetch-execute__03-single.wav",
+        "text": "הם יפעלו במחזור פעולה: המעבד קורא מהזיכרון פקודה המעבד מבצע את הפקודה וחוזר חלילה.",
+        "role": "single"
+      },
+      {
+        "file": "192_4.1_fetch-execute__04-single.wav",
+        "text": "זה יאפשר לנו לבצע תוכנות ארוכות ומסובכות שיהיו בזיכרון המחשב.",
+        "role": "single"
+      }
+    ],
+    "193_4.1_instructions-are-bits": [
+      {
+        "file": "193_4.1_instructions-are-bits__01-male.wav",
+        "text": "שים לב.",
+        "role": "male"
+      },
+      {
+        "file": "193_4.1_instructions-are-bits__02-shared.wav",
+        "text": "הפקודות שאנחנו מדברים עליהן הן למעשה רצפי ביטים.",
+        "role": "shared"
+      },
+      {
+        "file": "193_4.1_instructions-are-bits__03-shared.wav",
+        "text": "המכונות שלנו לא מבינות שום דבר אחר.",
+        "role": "shared"
+      },
+      {
+        "file": "193_4.1_instructions-are-bits__04-shared.wav",
+        "text": "מכיוון שקבענו שהיחידה הבסיסית של המחשב שלנו תהיה 16 ביטים, גם הפקודות שלנו יהיו 16 ביטים.",
+        "role": "shared"
+      }
+    ],
+    "193_4.1_instructions-are-bits_female": [
+      {
+        "file": "193_4.1_instructions-are-bits__01-female.wav",
+        "text": "שימי לב.",
+        "role": "female"
+      },
+      {
+        "file": "193_4.1_instructions-are-bits__02-shared.wav",
+        "text": "הפקודות שאנחנו מדברים עליהן הן למעשה רצפי ביטים.",
+        "role": "shared"
+      },
+      {
+        "file": "193_4.1_instructions-are-bits__03-shared.wav",
+        "text": "המכונות שלנו לא מבינות שום דבר אחר.",
+        "role": "shared"
+      },
+      {
+        "file": "193_4.1_instructions-are-bits__04-shared.wav",
+        "text": "מכיוון שקבענו שהיחידה הבסיסית של המחשב שלנו תהיה 16 ביטים, גם הפקודות שלנו יהיו 16 ביטים.",
+        "role": "shared"
+      }
+    ],
+    "194_4.1_two-memories": [
+      {
+        "file": "194_4.1_two-memories__01-single.wav",
+        "text": "הפקודות יהיו רשומות בזיכרון.",
+        "role": "shared"
+      },
+      {
+        "file": "194_4.1_two-memories__02-single.wav",
+        "text": "כדי להקל על העבודה, הזיכרון שלנו יהיה מחולק ל-2 חלקים: זיכרון דאטה (בקיצור \"הזיכרון\") — זה כרטיס ה-RAM שבנית — הוא יכיל את המידע שעליו אנחנו רוצים לבצע את החישובים זיכרון תוכנה — זה כרטיס ה-Prg שבנית — עליו תישמר רשימת הפקודות",
+        "role": "male"
+      }
+    ],
+    "195_4.1_program-memory-readonly": [
+      {
+        "file": "195_4.1_program-memory-readonly__01-single.wav",
+        "text": "המחשב שלנו לא יוכל לכתוב לזיכרון התוכנה, אלא רק לקרוא ממנו.",
+        "role": "single"
+      },
+      {
+        "file": "195_4.1_program-memory-readonly__02-single.wav",
+        "text": "אנחנו נוכל לכתוב לזיכרון התוכנה מבחוץ וכך נוכל לתכנת את המחשב שלנו לעשות מה שנרצה.",
+        "role": "single"
+      },
+      {
+        "file": "195_4.1_program-memory-readonly__03-single.wav",
+        "text": "אולי בעתיד נאפשר למחשב לכתוב לזיכרון התוכנה וכך נוכל לתכנת אותו מתוך המחשב עצמו.",
+        "role": "single"
+      }
+    ],
+    "196_4.1_cpu-name": [
+      {
+        "file": "196_4.1_cpu-name__01-single.wav",
+        "text": "למעבד קוראים באנגלית processor.",
+        "role": "single"
+      },
+      {
+        "file": "196_4.1_cpu-name__02-single.wav",
+        "text": "לפעמים גם קוראים לו CPU שהם ראשי תיבות של central processing unit — יחידת עיבוד מרכזית.",
+        "role": "single"
+      },
+      {
+        "file": "196_4.1_cpu-name__03-single.wav",
+        "text": "זה שם לא ממש רלוונטי בשבילנו, כי זה לא שיש לנו עוד יחידות עיבוד, אבל נשתמש בו מדי פעם כי הוא קצר.",
+        "role": "single"
+      }
+    ],
+    "197_4.1_cpu-parts": [
+      {
+        "file": "197_4.1_cpu-parts__01-single.wav",
+        "text": "המעבד יהיה מורכב מ-3 חלקים: ה-ALU רגיסטרים יחידת בקרה",
+        "role": "single"
+      }
+    ],
+    "198_4.1_cpu-registers": [
+      {
+        "file": "198_4.1_cpu-registers__01-single.wav",
+        "text": "המעבד יכיל 3 רגיסטרים: A D PC",
+        "role": "single"
+      }
+    ],
+    "199_4.1_why-registers": [
+      {
+        "file": "199_4.1_why-registers__01-male.wav",
+        "text": "אתה בטח רוצה לשאול למה אנחנו צריכים עוד רגיסטרים כשיש לנו כבר יותר מ-1000 רגיסטרים בזיכרון.",
+        "role": "male"
+      },
+      {
+        "file": "199_4.1_why-registers__02-shared.wav",
+        "text": "העניין הוא שכדי לפנות לרגיסטר בזיכרון אנחנו צריכים כתובת, מה שמסבך את הפנייה.",
+        "role": "shared"
+      },
+      {
+        "file": "199_4.1_why-registers__03-shared.wav",
+        "text": "הרגיסטרים של המעבד מחוברים באופן ישיר לאן שהם צריכים להיות מחוברים ולכן קל בהרבה לטפל בהם.",
+        "role": "shared"
+      }
+    ],
+    "199_4.1_why-registers_female": [
+      {
+        "file": "199_4.1_why-registers__01-female.wav",
+        "text": "את בטח רוצה לשאול למה אנחנו צריכים עוד רגיסטרים כשיש לנו כבר יותר מ-1000 רגיסטרים בזיכרון.",
+        "role": "female"
+      },
+      {
+        "file": "199_4.1_why-registers__02-shared.wav",
+        "text": "העניין הוא שכדי לפנות לרגיסטר בזיכרון אנחנו צריכים כתובת, מה שמסבך את הפנייה.",
+        "role": "shared"
+      },
+      {
+        "file": "199_4.1_why-registers__03-shared.wav",
+        "text": "הרגיסטרים של המעבד מחוברים באופן ישיר לאן שהם צריכים להיות מחוברים ולכן קל בהרבה לטפל בהם.",
+        "role": "shared"
+      }
+    ],
+    "200_4.1_where-is-the-data": [
+      {
+        "file": "200_4.1_where-is-the-data__01-single.wav",
+        "text": "הם מאפשרים לנו לשמור מידע בלי לשמור גם איפה הוא נמצא.",
+        "role": "single"
+      },
+      {
+        "file": "200_4.1_where-is-the-data__02-single.wav",
+        "text": "במידה מסוימת זה הכרחי, כי \"איפה המידע נמצא?\" זה גם מידע שגם אותו צריך לשמור איפשהו, ואם נצטרך לשמור איפה המידע הזה נמצא אז לא יהיה לדבר סוף.",
+        "role": "single"
+      }
+    ],
+    "201_4.1_register-roles": [
+      {
+        "file": "201_4.1_register-roles__01-single.wav",
+        "text": "לכל רגיסטר של המעבד יהיה תפקיד מוגדר למדי: רגיסטר A יכיל כתובת בזיכרון הדאטה שאליה נרצה לכתוב וממנה נרצה לקרוא.",
+        "role": "single"
+      },
+      {
+        "file": "201_4.1_register-roles__02-single.wav",
+        "text": "אנחנו גם נשתמש בו לעוד דברים",
+        "role": "single"
+      },
+      {
+        "file": "201_4.1_register-roles__03-single.wav",
+        "text": "רגיסטר D יכיל מידע שהמעבד יוכל לעבוד עליו באופן ישיר",
+        "role": "single"
+      },
+      {
+        "file": "201_4.1_register-roles__04-single.wav",
+        "text": "הרגיסטר PC (קיצור של Program counter; בעברית: מונה תוכנה) יכיל את הכתובת בזיכרון התוכנה של הפקודה אותה המעבד צריך לבצע",
+        "role": "single"
+      }
+    ],
+    "202_4.1_control-unit": [
+      {
+        "file": "202_4.1_control-unit__01-single.wav",
+        "text": "יחידת הבקרה היא זאת שתפקח על פעולת המעבד.",
+        "role": "single"
+      },
+      {
+        "file": "202_4.1_control-unit__02-single.wav",
+        "text": "היא \"תדע\" לאן לרשום את תוצאת הפעולה של ה-ALU ומה הפקודה הבאה שצריך לבצע.",
+        "role": "single"
+      }
+    ],
+    "203_4.1_simple-first": [
+      {
+        "file": "203_4.1_simple-first__01-single.wav",
+        "text": "לבנות את המחשב זו משימה מורכבת.",
+        "role": "single"
+      },
+      {
+        "file": "203_4.1_simple-first__02-single.wav",
+        "text": "לכן בשלב הראשון נתחיל מגרסה פשוטה יותר של המחשב.",
+        "role": "single"
+      },
+      {
+        "file": "203_4.1_simple-first__03-single.wav",
+        "text": "היא לא תוכל לבצע כל חישוב אבל היא תהיה טובה בתור התחלה.",
+        "role": "single"
+      },
+      {
+        "file": "203_4.1_simple-first__04-single.wav",
+        "text": "אנחנו לא נשתמש בה בתור רכיב של המחשב שלנו אלא בתור בסיס לשינויים.",
+        "role": "single"
+      }
+    ],
+    "204_4.1_instruction-layout": [
+      {
+        "file": "204_4.1_instruction-layout__01-single.wav",
+        "text": "הנה מבנה הפקודה של המחשב הפשוט:",
+        "role": "single"
+      }
+    ],
+    "205_4.1_alu-field": [
+      {
+        "file": "205_4.1_alu-field__01-shared.wav",
+        "text": "12 הביטים הראשונים הם ההוראה ל-ALU.",
+        "role": "shared"
+      },
+      {
+        "file": "205_4.1_alu-field__02-male.wav",
+        "text": "אתה זוכר של-ALU שלנו יש 3 כניסות (לא כולל את ההוראות).",
+        "role": "male"
+      },
+      {
+        "file": "205_4.1_alu-field__03-shared.wav",
+        "text": "אנחנו נחבר את הכניסות האלה באופן קבוע לשלושת הבסים שמכילים את הדברים הבאים: התוכן של רגיסטר D (נסמן אותו ב-D) התוכן של רגיסטר A (נסמן אותו ב-A) התוכן של הרגיסטר בזיכרון שכתובתו היא התוכן של A (נסמן אותו ב-*A)",
+        "role": "shared"
+      }
+    ],
+    "205_4.1_alu-field_female": [
+      {
+        "file": "205_4.1_alu-field__01-shared.wav",
+        "text": "12 הביטים הראשונים הם ההוראה ל-ALU.",
+        "role": "shared"
+      },
+      {
+        "file": "205_4.1_alu-field__02-female.wav",
+        "text": "את זוכרת של-ALU שלנו יש 3 כניסות (לא כולל את ההוראות).",
+        "role": "female"
+      },
+      {
+        "file": "205_4.1_alu-field__03-shared.wav",
+        "text": "אנחנו נחבר את הכניסות האלה באופן קבוע לשלושת הבסים שמכילים את הדברים הבאים: התוכן של רגיסטר D (נסמן אותו ב-D) התוכן של רגיסטר A (נסמן אותו ב-A) התוכן של הרגיסטר בזיכרון שכתובתו היא התוכן של A (נסמן אותו ב-*A)",
+        "role": "shared"
+      }
+    ],
+    "206_4.1_dest-field": [
+      {
+        "file": "206_4.1_dest-field__01-single.wav",
+        "text": "2 הביטים הבאים אומרים לאן אנחנו רושמים את התוצאה של חישוב ה-ALU.",
+        "role": "single"
+      },
+      {
+        "file": "206_4.1_dest-field__02-single.wav",
+        "text": "הם מייצגים מספר בינרי בין 0 ל-3 שלפיו מחליטים: 0.",
+        "role": "single"
+      },
+      {
+        "file": "206_4.1_dest-field__03-single.wav",
+        "text": "לא רושמים כלל.",
+        "role": "single"
+      },
+      {
+        "file": "206_4.1_dest-field__04-single.wav",
+        "text": "סתם מחשבים ומתעלמים מהתוצאה.",
+        "role": "single"
+      },
+      {
+        "file": "206_4.1_dest-field__05-single.wav",
+        "text": "פקודה מיותרת אבל אפשרית",
+        "role": "single"
+      },
+      {
+        "file": "206_4.1_dest-field__06-single.wav",
+        "text": "1. D 2. A 3. *A",
+        "role": "single"
+      }
+    ],
+    "207_4.1_unused-field": [
+      {
+        "file": "207_4.1_unused-field__01-single.wav",
+        "text": "משני הביטים האחרונים נתעלם.",
+        "role": "single"
+      },
+      {
+        "file": "207_4.1_unused-field__02-single.wav",
+        "text": "אנחנו לא צריכים אותם במחשב הפשוט.",
+        "role": "single"
+      }
+    ],
+    "208_4.1_example-add": [
+      {
+        "file": "208_4.1_example-add__01-male.wav",
+        "text": "אתן לך כמה דוגמאות: הפקודה הזאת אומרת: חבר את D עם A וכתוב את התוצאה ל-A",
+        "role": "male"
+      }
+    ],
+    "209_4.1_example-add-compute-bit": [
+      {
+        "file": "209_4.1_example-add-compute-bit__01-single.wav",
+        "text": "הביט הזה אומר שה-ALU צריך לבצע חישוב.",
+        "role": "single"
+      }
+    ],
+    "210_4.1_example-add-op-bits": [
+      {
+        "file": "210_4.1_example-add-op-bits__01-single.wav",
+        "text": "ששת הביטים האלה מסמנים חיבור.",
+        "role": "single"
+      }
+    ],
+    "211_4.1_example-add-input-bit": [
+      {
+        "file": "211_4.1_example-add-input-bit__01-single.wav",
+        "text": "הביט הזה אומר שאנחנו פועלים על שתי הכניסות הראשונות של ה-ALU, הלא הן D ו-A.",
+        "role": "single"
+      }
+    ],
+    "212_4.1_example-add-alu": [
+      {
+        "file": "212_4.1_example-add-alu__01-single.wav",
+        "text": "יחד 12 הביטים האלה הם ההוראה של ה-ALU: \"חבר את D ו-A\".",
+        "role": "single"
+      }
+    ],
+    "213_4.1_example-add-dest": [
+      {
+        "file": "213_4.1_example-add-dest__01-single.wav",
+        "text": "2 הביטים האלה אומרים שאנחנו רושמים את התשובה ל-A.",
+        "role": "single"
+      }
+    ],
+    "214_4.1_example-num": [
+      {
+        "file": "214_4.1_example-num__01-single.wav",
+        "text": "עוד דוגמה: הפקודה הזאת אומרת: שים את המספר 1025 ב-D",
+        "role": "single"
+      }
+    ],
+    "215_4.1_example-num-literal-bit": [
+      {
+        "file": "215_4.1_example-num-literal-bit__01-single.wav",
+        "text": "הביט הזה אומר שה-ALU לא מחשב כלום אלא מוציא את ההוראות שלו כפלט.",
+        "role": "single"
+      }
+    ],
+    "216_4.1_example-num-value-bits": [
+      {
+        "file": "216_4.1_example-num-value-bits__01-single.wav",
+        "text": "הביטים האלה הם המספר 1025.",
+        "role": "single"
+      }
+    ],
+    "217_4.1_example-num-alu": [
+      {
+        "file": "217_4.1_example-num-alu__01-single.wav",
+        "text": "יחד 12 הביטים האלה הם ההוראה של ה-ALU: \"הוצא את המספר 1025\".",
+        "role": "single"
+      }
+    ],
+    "218_4.1_example-num-dest": [
+      {
+        "file": "218_4.1_example-num-dest__01-single.wav",
+        "text": "2 הביטים האלה אומרים שאנחנו רושמים את התשובה ל-D.",
+        "role": "single"
+      }
+    ],
+    "219_4.1_example-mem": [
+      {
+        "file": "219_4.1_example-mem__01-single.wav",
+        "text": "עוד דוגמה: הפקודה הזאת אומרת: חבר את D עם *A וכתוב את התוצאה ל-*A",
+        "role": "single"
+      }
+    ],
+    "220_4.1_example-mem-input-bit": [
+      {
+        "file": "220_4.1_example-mem-input-bit__01-single.wav",
+        "text": "הביט הזה אומר שאנחנו פועלים על הכניסה הראשונה והשלישית של ה-ALU, הלא הן D ו-*A.",
+        "role": "single"
+      }
+    ],
+    "221_4.1_example-mem-op-bits": [
+      {
+        "file": "221_4.1_example-mem-op-bits__01-single.wav",
+        "text": "ששת הביטים האלה מסמנים חיבור, בדיוק כמו בדוגמה הראשונה.",
+        "role": "single"
+      }
+    ],
+    "222_4.1_example-mem-alu": [
+      {
+        "file": "222_4.1_example-mem-alu__01-single.wav",
+        "text": "יחד 12 הביטים האלה הם ההוראה של ה-ALU: \"חבר את D ו-*A\".",
+        "role": "single"
+      }
+    ],
+    "223_4.1_example-mem-dest": [
+      {
+        "file": "223_4.1_example-mem-dest__01-shared.wav",
+        "text": "שני הביטים האלה הם המספר 3, ולכן התשובה נרשמת ל-*A.",
+        "role": "shared"
+      },
+      {
+        "file": "223_4.1_example-mem-dest__02-male.wav",
+        "text": "שים לב ש-*A הוא גם אחת מהכניסות של החישוב וגם המקום שאליו נכתבת התוצאה.",
+        "role": "male"
+      }
+    ],
+    "223_4.1_example-mem-dest_female": [
+      {
+        "file": "223_4.1_example-mem-dest__01-shared.wav",
+        "text": "שני הביטים האלה הם המספר 3, ולכן התשובה נרשמת ל-*A.",
+        "role": "shared"
+      },
+      {
+        "file": "223_4.1_example-mem-dest__02-female.wav",
+        "text": "שימי לב ש-*A הוא גם אחת מהכניסות של החישוב וגם המקום שאליו נכתבת התוצאה.",
+        "role": "female"
+      }
+    ],
+    "224_4.1_example-sub": [
+      {
+        "file": "224_4.1_example-sub__01-single.wav",
+        "text": "דוגמה אחרונה: הפקודה הזאת אומרת: חסר את A מ-D וכתוב את התוצאה ל-D",
+        "role": "single"
+      }
+    ],
+    "225_4.1_example-sub-input-bit": [
+      {
+        "file": "225_4.1_example-sub-input-bit__01-single.wav",
+        "text": "הביט הזה אומר שאנחנו פועלים שוב על שתי הכניסות הראשונות, D ו-A.",
+        "role": "single"
+      }
+    ],
+    "226_4.1_example-sub-op-bits": [
+      {
+        "file": "226_4.1_example-sub-op-bits__01-single.wav",
+        "text": "ששת הביטים האלה מסמנים חיסור.",
+        "role": "shared"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__02-male.wav",
+        "text": "אלה בדיוק הביטים 110010 שהכנסנו לכניסת הבקרה של ה-ALU כשהראיתי לך איך מחסרים.",
+        "role": "male"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__03-single.wav",
+        "text": "הסדר חשוב: הם מחסרים את הכניסה השנייה מהראשונה, כלומר את A מ-D.",
+        "role": "shared"
+      }
+    ],
+    "227_4.1_example-sub-alu": [
+      {
+        "file": "227_4.1_example-sub-alu__01-single.wav",
+        "text": "יחד 12 הביטים האלה הם ההוראה של ה-ALU: \"חסר את A מ-D\".",
+        "role": "single"
+      }
+    ],
+    "228_4.1_example-sub-dest": [
+      {
+        "file": "228_4.1_example-sub-dest__01-single.wav",
+        "text": "שני הביטים האלה אומרים שאנחנו רושמים את התשובה ל-D.",
+        "role": "single"
+      }
+    ],
+    "229_4.1_dont-worry": [
+      {
+        "file": "229_4.1_dont-worry__01-shared.wav",
+        "text": "טוב, נפסיק לחפור.",
+        "role": "shared"
+      },
+      {
+        "file": "229_4.1_dont-worry__02-male.wav",
+        "text": "אני לא מצפה שתבין את זה מיד.",
+        "role": "male"
+      },
+      {
+        "file": "229_4.1_dont-worry__03-male.wav",
+        "text": "זה מסובך, אבל אם תשבור את הראש על זה מספיק אז תבין.",
+        "role": "male"
+      }
+    ],
+    "229_4.1_dont-worry_female": [
+      {
+        "file": "229_4.1_dont-worry__01-shared.wav",
+        "text": "טוב, נפסיק לחפור.",
+        "role": "shared"
+      },
+      {
+        "file": "229_4.1_dont-worry__02-female.wav",
+        "text": "אני לא מצפה שתביני את זה מיד.",
+        "role": "female"
+      },
+      {
+        "file": "229_4.1_dont-worry__03-female.wav",
+        "text": "זה מסובך, אבל אם תשברי את הראש על זה מספיק אז תביני.",
+        "role": "female"
+      }
+    ],
+    "230_4.1_need-a-test": [
+      {
+        "file": "230_4.1_need-a-test__01-single.wav",
+        "text": "לפני שאנחנו מתחילים לבנות את המחשב הפשוט אנחנו צריכים להיות מסוגלים לבדוק אותו.",
+        "role": "single"
+      },
+      {
+        "file": "230_4.1_need-a-test__02-single.wav",
+        "text": "הדרך לעשות את זה תהיה להכניס לו כמה פקודות ולוודא שהתוצאה היא מה שהיא צריכה להיות.",
+        "role": "single"
+      },
+      {
+        "file": "230_4.1_need-a-test__03-single.wav",
+        "text": "בשביל זה אנחנו צריכים לדעת מה היא צריכה להיות.",
+        "role": "single"
+      }
+    ],
+    "232_4.1_the-exercise": [
+      {
+        "file": "232_4.1_the-exercise__01-male.wav",
+        "text": "יש לך כאן מספר פקודות, אתה צריך לכתוב לי ליד כל אחת מה היה רשום ברגיסטרים של המעבד וב-3 הרגיסטרים הראשונים של הזיכרון לאחר הפעלתה.",
+        "role": "male"
+      },
+      {
+        "file": "232_4.1_the-exercise__02-male.wav",
+        "text": "זכור שהמצב ההתחלתי של כל הרגיסטרים הוא 0, ושהפקודות מבוצעות בזו אחר זו, כך שהן משפיעות אחת על השנייה.",
+        "role": "male"
+      },
+      {
+        "file": "232_4.1_the-exercise__03-male.wav",
+        "text": "אל תטרח לכתוב מספרים בכתיב בינרי.",
+        "role": "male"
+      },
+      {
+        "file": "232_4.1_the-exercise__04-male.wav",
+        "text": "אנחנו חושבים על כל רגיסטר כעל מספר, מספיק שתכתוב לי את הצורה העשרונית שלו.",
+        "role": "male"
+      }
+    ],
+    "232_4.1_the-exercise_female": [
+      {
+        "file": "232_4.1_the-exercise__01-female.wav",
+        "text": "יש לך כאן מספר פקודות, את צריכה לכתוב לי ליד כל אחת מה היה רשום ברגיסטרים של המעבד וב-3 הרגיסטרים הראשונים של הזיכרון לאחר הפעלתה.",
+        "role": "female"
+      },
+      {
+        "file": "232_4.1_the-exercise__02-female.wav",
+        "text": "זכרי שהמצב ההתחלתי של כל הרגיסטרים הוא 0, ושהפקודות מבוצעות בזו אחר זו, כך שהן משפיעות אחת על השנייה.",
+        "role": "female"
+      },
+      {
+        "file": "232_4.1_the-exercise__03-female.wav",
+        "text": "אל תטרחי לכתוב מספרים בכתיב בינרי.",
+        "role": "female"
+      },
+      {
+        "file": "232_4.1_the-exercise__04-female.wav",
+        "text": "אנחנו חושבים על כל רגיסטר כעל מספר, מספיק שתכתבי לי את הצורה העשרונית שלו.",
+        "role": "female"
+      }
+    ],
+    "233_4.1_back-to-work": [
+      {
+        "file": "233_4.1_back-to-work__01-single.wav",
+        "text": "טוב.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__02-single.wav",
+        "text": "אני חוזר לעבודה.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__03-single.wav",
+        "text": "החבר'ה שעובדים על המנגנון השני עוקפים אותנו.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__04-single.wav",
+        "text": "אם יהיה לנו מחשב אלקטרוני, אנחנו נעקוף אותם.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__05-single.wav",
+        "text": "הם לא צריכים חישובים, רק המון צנטריפוגות.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__06-single.wav",
+        "text": "טוב, לא משנה, אני לא אמור לדבר איתך על זה...",
+        "role": "male"
+      }
+    ],
+    "194_4.1_two-memories_female": [
+      {
+        "file": "194_4.1_two-memories__01-single.wav",
+        "text": "הפקודות יהיו רשומות בזיכרון.",
+        "role": "shared"
+      },
+      {
+        "file": "194_4.1_two-memories__02-female.wav",
+        "text": "כדי להקל על העבודה, הזיכרון שלנו יהיה מחולק ל-2 חלקים: זיכרון דאטה (בקיצור \"הזיכרון\") — זה כרטיס ה-RAM שבנית — הוא יכיל את המידע שעליו אנחנו רוצים לבצע את החישובים זיכרון תוכנה — זה כרטיס ה-Prg שבנית — עליו תישמר רשימת הפקודות",
+        "role": "female"
+      }
+    ],
+    "208_4.1_example-add_female": [
+      {
+        "file": "208_4.1_example-add__01-single.wav",
+        "text": "אתן לך כמה דוגמאות: הפקודה הזאת אומרת: חבר את D עם A וכתוב את התוצאה ל-A",
+        "role": "female"
+      }
+    ],
+    "226_4.1_example-sub-op-bits_female": [
+      {
+        "file": "226_4.1_example-sub-op-bits__01-single.wav",
+        "text": "ששת הביטים האלה מסמנים חיסור.",
+        "role": "shared"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__02-single.wav",
+        "text": "אלה בדיוק הביטים 110010 שהכנסנו לכניסת הבקרה של ה-ALU כשהראיתי לך איך מחסרים.",
+        "role": "female"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__03-single.wav",
+        "text": "הסדר חשוב: הם מחסרים את הכניסה השנייה מהראשונה, כלומר את A מ-D.",
+        "role": "shared"
+      }
+    ],
+    "233_4.1_back-to-work_female": [
+      {
+        "file": "233_4.1_back-to-work__01-single.wav",
+        "text": "טוב.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__02-single.wav",
+        "text": "אני חוזר לעבודה.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__03-single.wav",
+        "text": "החבר'ה שעובדים על המנגנון השני עוקפים אותנו.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__04-single.wav",
+        "text": "אם יהיה לנו מחשב אלקטרוני, אנחנו נעקוף אותם.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__05-single.wav",
+        "text": "הם לא צריכים חישובים, רק המון צנטריפוגות.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__06-female.wav",
+        "text": "טוב, לא משנה, אני לא אמור לדבר איתך על זה...",
+        "role": "female"
+      }
+    ]
+  }
+}
