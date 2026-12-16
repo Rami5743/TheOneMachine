@@ -12,6 +12,7 @@
 | `gemini-prompt-2.6-3.3.md` | פרקים 2.6–3.3 |
 | `gemini-prompt-3.4-3.6.md` | פרקים 3.4–3.6 |
 | `gemini-prompt-4.1.md` | פרק 4.1 |
+| `gemini-prompt-4.1-194-female.md` | פרק 4.1, קטע 194: משפט 2 בהגייה לבת ("שֶׁבָּנִיתְ" פעמיים) |
 | `gemini-prompt-4.2-4.4.md` | פרקים 4.2–4.4 |
 | `gemini-prompt-5.1-5.3.md` | פרקים 5.1–5.3 |
 
