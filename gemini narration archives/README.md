@@ -42,7 +42,8 @@
 
 - מקבץ 4.1, גרסה קודמת להאזנה: [חלק 1](dialogue_4.1-revised-part-1.zip), [חלק 2](dialogue_4.1-revised-part-2.zip), [חלק 3](dialogue_4.1-revised-part-3.zip). [חמישה זוגות הגייה](dialogue_4.1-gender.zip).
 
-- מקבץ 4.2–4.4 להאזנה: [חלק 1](dialogue_4.2-4.4-part-1.zip), [חלק 2](dialogue_4.2-4.4-part-2.zip). [חמישה זוגות הגייה](dialogue_4.2-4.4-gender.zip).
+- מקבץ 4.2–4.4: [קובצי השמע ומפת המשפטים לבדיקה](dialogue_4.2-4.4-for-review), טרם אושר.
+- מקבץ 4.2–4.4, גרסה קודמת להאזנה: [חלק 1](dialogue_4.2-4.4-part-1.zip), [חלק 2](dialogue_4.2-4.4-part-2.zip). [חמישה זוגות הגייה](dialogue_4.2-4.4-gender.zip).
 
 - מקבץ 5.1–5.3 להאזנה: [חלק 1](dialogue_5.1-5.3-revised-part-1.zip), [חלק 2](dialogue_5.1-5.3-revised-part-2.zip). [שתי ההגיות של קטע 275](dialogue_5.1-5.3-gender.zip).
 
