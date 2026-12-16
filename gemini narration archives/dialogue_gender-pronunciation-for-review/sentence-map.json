@@ -1,0 +1,912 @@
+{
+  "chapter_batch": "gender-pronunciation",
+  "sample_rate_hz": 24000,
+  "clips": {
+    "092_2.3_routing-concept": [
+      {
+        "file": "092_2.3_routing-concept__01-shared.wav",
+        "text": "אנחנו רוצים שהמחשב שלנו יוכל לעשות פעולות שונות.",
+        "role": "shared"
+      },
+      {
+        "file": "092_2.3_routing-concept__02-shared.wav",
+        "text": "לכן אנחנו רוצים להיות מסוגלים להגיד לו לבחור בין אפשרויות.",
+        "role": "shared"
+      },
+      {
+        "file": "092_2.3_routing-concept__03-shared.wav",
+        "text": "בשביל זה נבנה שני כרטיסים מיוחדים.",
+        "role": "shared"
+      },
+      {
+        "file": "092_2.3_routing-concept__04-male.wav",
+        "text": "בסופו של דבר מדובר בכרטיסים שעושים חישוב רגיל, כמו אלה שכבר בנית.",
+        "role": "male"
+      },
+      {
+        "file": "092_2.3_routing-concept__05-shared.wav",
+        "text": "אפשר אפילו לכתוב להם טבלת אמת, אבל הם יאפשרו לנו לבחור בין תוצאות חישוב שונות, או להפעיל כרטיסים שונים, כאילו יש שם איש קטן שמחבר כבלים שונים לפי מה שאומרים לו.",
+        "role": "shared"
+      }
+    ],
+    "092_2.3_routing-concept_female": [
+      {
+        "file": "092_2.3_routing-concept__01-shared.wav",
+        "text": "אנחנו רוצים שהמחשב שלנו יוכל לעשות פעולות שונות.",
+        "role": "shared"
+      },
+      {
+        "file": "092_2.3_routing-concept__02-shared.wav",
+        "text": "לכן אנחנו רוצים להיות מסוגלים להגיד לו לבחור בין אפשרויות.",
+        "role": "shared"
+      },
+      {
+        "file": "092_2.3_routing-concept__03-shared.wav",
+        "text": "בשביל זה נבנה שני כרטיסים מיוחדים.",
+        "role": "shared"
+      },
+      {
+        "file": "092_2.3_routing-concept__04-female.wav",
+        "text": "בסופו של דבר מדובר בכרטיסים שעושים חישוב רגיל, כמו אלה שכבר בנית.",
+        "role": "female"
+      },
+      {
+        "file": "092_2.3_routing-concept__05-shared.wav",
+        "text": "אפשר אפילו לכתוב להם טבלת אמת, אבל הם יאפשרו לנו לבחור בין תוצאות חישוב שונות, או להפעיל כרטיסים שונים, כאילו יש שם איש קטן שמחבר כבלים שונים לפי מה שאומרים לו.",
+        "role": "shared"
+      }
+    ],
+    "097_2.4_intro": [
+      {
+        "file": "097_2.4_intro__01-shared.wav",
+        "text": "עבודה מצוינת.",
+        "role": "shared"
+      },
+      {
+        "file": "097_2.4_intro__02-male.wav",
+        "text": "כל הכרטיסים שבנית טובים מאוד, אבל הם עובדים עם ביטים בודדים.",
+        "role": "male"
+      },
+      {
+        "file": "097_2.4_intro__03-shared.wav",
+        "text": "אנחנו צריכים להיות מסוגלים לעבוד עם הרבה ביטים בו זמנית.",
+        "role": "shared"
+      }
+    ],
+    "097_2.4_intro_female": [
+      {
+        "file": "097_2.4_intro__01-shared.wav",
+        "text": "עבודה מצוינת.",
+        "role": "shared"
+      },
+      {
+        "file": "097_2.4_intro__02-female.wav",
+        "text": "כל הכרטיסים שבנית טובים מאוד, אבל הם עובדים עם ביטים בודדים.",
+        "role": "female"
+      },
+      {
+        "file": "097_2.4_intro__03-shared.wav",
+        "text": "אנחנו צריכים להיות מסוגלים לעבוד עם הרבה ביטים בו זמנית.",
+        "role": "shared"
+      }
+    ],
+    "098_2.4_equipment": [
+      {
+        "file": "098_2.4_equipment__01-male.wav",
+        "text": "יש לך כאן ציוד שיעזור לך עם זה.",
+        "role": "male"
+      }
+    ],
+    "098_2.4_equipment_female": [
+      {
+        "file": "098_2.4_equipment__01-female.wav",
+        "text": "יש לך כאן ציוד שיעזור לך עם זה.",
+        "role": "female"
+      }
+    ],
+    "104_2.4_vn-done": [
+      {
+        "file": "104_2.4_vn-done__01-male.wav",
+        "text": "אהה, גמרת הכול.",
+        "role": "male"
+      },
+      {
+        "file": "104_2.4_vn-done__02-shared.wav",
+        "text": "טוב, עבודה טובה.",
+        "role": "shared"
+      }
+    ],
+    "104_2.4_vn-done_female": [
+      {
+        "file": "104_2.4_vn-done__01-female.wav",
+        "text": "אהה, גמרת הכול.",
+        "role": "female"
+      },
+      {
+        "file": "104_2.4_vn-done__02-shared.wav",
+        "text": "טוב, עבודה טובה.",
+        "role": "shared"
+      }
+    ],
+    "108_2.4_fermi": [
+      {
+        "file": "108_2.4_fermi__01-male.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "male"
+      },
+      {
+        "file": "108_2.4_fermi__02-shared.wav",
+        "text": "אני צריך לפגוש את אנריקו פרמי, הוא בדיוק הגיע משיקגו.",
+        "role": "shared"
+      },
+      {
+        "file": "108_2.4_fermi__03-shared.wav",
+        "text": "עכשיו הם צריכים להעתיק את הכור שהוא בנה שם לכאן, ובקנה מידה גדול יותר.",
+        "role": "shared"
+      }
+    ],
+    "108_2.4_fermi_female": [
+      {
+        "file": "108_2.4_fermi__01-female.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "female"
+      },
+      {
+        "file": "108_2.4_fermi__02-shared.wav",
+        "text": "אני צריך לפגוש את אנריקו פרמי, הוא בדיוק הגיע משיקגו.",
+        "role": "shared"
+      },
+      {
+        "file": "108_2.4_fermi__03-shared.wav",
+        "text": "עכשיו הם צריכים להעתיק את הכור שהוא בנה שם לכאן, ובקנה מידה גדול יותר.",
+        "role": "shared"
+      }
+    ],
+    "116_2.5_binary-1": [
+      {
+        "file": "116_2.5_binary-1__01-male.wav",
+        "text": "אני צריך לספר לך איך מכונות חישוב עובדות עם מספרים.",
+        "role": "male"
+      },
+      {
+        "file": "116_2.5_binary-1__02-shared.wav",
+        "text": "זה לא נוח לעבוד עם ספרות.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__03-shared.wav",
+        "text": "אנחנו מעדיפים לעבוד עם ביטים.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__04-shared.wav",
+        "text": "לביט יש רק שתי אפשרויות: 0 ו-1.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__05-shared.wav",
+        "text": "כך שעם ביט אחד אפשר לכתוב רק את המספרים האלה.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__06-shared.wav",
+        "text": "אם אנחנו רוצים לכתוב את 2 אנחנו נצטרך ביט נוסף.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__07-shared.wav",
+        "text": "בדיוק כמו שכשמשתמשים בספרות אנחנו צריכים ספרה נוספת למספרים שגדולים מ-9.",
+        "role": "shared"
+      }
+    ],
+    "116_2.5_binary-1_female": [
+      {
+        "file": "116_2.5_binary-1__01-female.wav",
+        "text": "אני צריך לספר לך איך מכונות חישוב עובדות עם מספרים.",
+        "role": "female"
+      },
+      {
+        "file": "116_2.5_binary-1__02-shared.wav",
+        "text": "זה לא נוח לעבוד עם ספרות.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__03-shared.wav",
+        "text": "אנחנו מעדיפים לעבוד עם ביטים.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__04-shared.wav",
+        "text": "לביט יש רק שתי אפשרויות: 0 ו-1.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__05-shared.wav",
+        "text": "כך שעם ביט אחד אפשר לכתוב רק את המספרים האלה.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__06-shared.wav",
+        "text": "אם אנחנו רוצים לכתוב את 2 אנחנו נצטרך ביט נוסף.",
+        "role": "shared"
+      },
+      {
+        "file": "116_2.5_binary-1__07-shared.wav",
+        "text": "בדיוק כמו שכשמשתמשים בספרות אנחנו צריכים ספרה נוספת למספרים שגדולים מ-9.",
+        "role": "shared"
+      }
+    ],
+    "124_2.5_bits-1": [
+      {
+        "file": "124_2.5_bits-1__01-male.wav",
+        "text": "מצוין, אני רואה שהבנת את הפרינציפ.",
+        "role": "male"
+      },
+      {
+        "file": "124_2.5_bits-1__02-shared.wav",
+        "text": "עכשיו צריך ללמד את זה את המחשב שלנו.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__03-shared.wav",
+        "text": "אנחנו יכולים לייצג מספרים באמצעות רצף של ביטים.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__04-shared.wav",
+        "text": "אם אנחנו רוצים לבנות כרטיס שיבצע פעולה עם מספרים, אנחנו נכניס לתוכו בסים שייצגו מספרים.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__05-shared.wav",
+        "text": "בס ברוחב 4 יכול לייצג מספר 4 ספרתי בשיטה הבינרית.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__06-shared.wav",
+        "text": "אני לא בטוח שזה מספיק לנו.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__07-shared.wav",
+        "text": "מה המספר הכי גדול שאפשר לייצג כך?",
+        "role": "shared"
+      }
+    ],
+    "124_2.5_bits-1_female": [
+      {
+        "file": "124_2.5_bits-1__01-female.wav",
+        "text": "מצוין, אני רואה שהבנת את הפרינציפ.",
+        "role": "female"
+      },
+      {
+        "file": "124_2.5_bits-1__02-shared.wav",
+        "text": "עכשיו צריך ללמד את זה את המחשב שלנו.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__03-shared.wav",
+        "text": "אנחנו יכולים לייצג מספרים באמצעות רצף של ביטים.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__04-shared.wav",
+        "text": "אם אנחנו רוצים לבנות כרטיס שיבצע פעולה עם מספרים, אנחנו נכניס לתוכו בסים שייצגו מספרים.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__05-shared.wav",
+        "text": "בס ברוחב 4 יכול לייצג מספר 4 ספרתי בשיטה הבינרית.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__06-shared.wav",
+        "text": "אני לא בטוח שזה מספיק לנו.",
+        "role": "shared"
+      },
+      {
+        "file": "124_2.5_bits-1__07-shared.wav",
+        "text": "מה המספר הכי גדול שאפשר לייצג כך?",
+        "role": "shared"
+      }
+    ],
+    "134_2.5_doorway": [
+      {
+        "file": "134_2.5_doorway__01-male.wav",
+        "text": "טוב, הנה המשימות שלך.",
+        "role": "male"
+      }
+    ],
+    "134_2.5_doorway_female": [
+      {
+        "file": "134_2.5_doorway__01-female.wav",
+        "text": "טוב, הנה המשימות שלך.",
+        "role": "female"
+      }
+    ],
+    "142_2.6_alu-farewell": [
+      {
+        "file": "142_2.6_alu-farewell__01-male.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "male"
+      },
+      {
+        "file": "142_2.6_alu-farewell__02-shared.wav",
+        "text": "אני צריך לחזור לעבודה.",
+        "role": "shared"
+      },
+      {
+        "file": "142_2.6_alu-farewell__03-shared.wav",
+        "text": "סוף-סוף חזרו התוצאות של החישוב שביקשתי, ואני יכול להמשיך לעבוד על ניתוח של תנועת הגזים בפיצוץ.",
+        "role": "shared"
+      },
+      {
+        "file": "142_2.6_alu-farewell__04-shared.wav",
+        "text": "זה פיצוץ רגיל, אבל אנחנו צריכים לדעת לכוון אותו במדויק כדי לגרום ל....",
+        "role": "shared"
+      },
+      {
+        "file": "142_2.6_alu-farewell__05-shared.wav",
+        "text": "טוב לא משנה....",
+        "role": "shared"
+      }
+    ],
+    "142_2.6_alu-farewell_female": [
+      {
+        "file": "142_2.6_alu-farewell__01-female.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "female"
+      },
+      {
+        "file": "142_2.6_alu-farewell__02-shared.wav",
+        "text": "אני צריך לחזור לעבודה.",
+        "role": "shared"
+      },
+      {
+        "file": "142_2.6_alu-farewell__03-shared.wav",
+        "text": "סוף-סוף חזרו התוצאות של החישוב שביקשתי, ואני יכול להמשיך לעבוד על ניתוח של תנועת הגזים בפיצוץ.",
+        "role": "shared"
+      },
+      {
+        "file": "142_2.6_alu-farewell__04-shared.wav",
+        "text": "זה פיצוץ רגיל, אבל אנחנו צריכים לדעת לכוון אותו במדויק כדי לגרום ל....",
+        "role": "shared"
+      },
+      {
+        "file": "142_2.6_alu-farewell__05-shared.wav",
+        "text": "טוב לא משנה....",
+        "role": "shared"
+      }
+    ],
+    "144_2.6_alu-done-1": [
+      {
+        "file": "144_2.6_alu-done-1__01-male.wav",
+        "text": "מצוין, בנית ALU, זאת לא סתם מכונה שעושה חישוב אחד, אלא ממש מכונה שאפשר להגיד לה איזה חישוב היא תעשה.",
+        "role": "male"
+      }
+    ],
+    "144_2.6_alu-done-1_female": [
+      {
+        "file": "144_2.6_alu-done-1__01-female.wav",
+        "text": "מצוין, בנית ALU, זאת לא סתם מכונה שעושה חישוב אחד, אלא ממש מכונה שאפשר להגיד לה איזה חישוב היא תעשה.",
+        "role": "female"
+      }
+    ],
+    "163_3.3_ram-thousand": [
+      {
+        "file": "163_3.3_ram-thousand__01-shared.wav",
+        "text": "מצוין.",
+        "role": "shared"
+      },
+      {
+        "file": "163_3.3_ram-thousand__02-male.wav",
+        "text": "בנית זיכרון גדול למדי שיכול לשמור 1000 רגיסטרים.",
+        "role": "male"
+      },
+      {
+        "file": "163_3.3_ram-thousand__03-shared.wav",
+        "text": "זה אולי לא מספיק בשביל לשמור את כל המידע שצריך לשמור, אך בהחלט מספיק כדי לבצע חישובים רב שלביים מורכבים למדי.",
+        "role": "shared"
+      }
+    ],
+    "163_3.3_ram-thousand_female": [
+      {
+        "file": "163_3.3_ram-thousand__01-shared.wav",
+        "text": "מצוין.",
+        "role": "shared"
+      },
+      {
+        "file": "163_3.3_ram-thousand__02-female.wav",
+        "text": "בנית זיכרון גדול למדי שיכול לשמור 1000 רגיסטרים.",
+        "role": "female"
+      },
+      {
+        "file": "163_3.3_ram-thousand__03-shared.wav",
+        "text": "זה אולי לא מספיק בשביל לשמור את כל המידע שצריך לשמור, אך בהחלט מספיק כדי לבצע חישובים רב שלביים מורכבים למדי.",
+        "role": "shared"
+      }
+    ],
+    "ui_3.1_clocked_08": [
+      {
+        "file": "ui_3.1_clocked_08__01-male.wav",
+        "text": "שמתי לך כאן נעצים כדי שיהיה לך נוח לפרוס את הכבלים.",
+        "role": "male"
+      }
+    ],
+    "ui_3.1_clocked_08_female": [
+      {
+        "file": "ui_3.1_clocked_08__01-female.wav",
+        "text": "שמתי לך כאן נעצים כדי שיהיה לך נוח לפרוס את הכבלים.",
+        "role": "female"
+      }
+    ],
+    "171_3.4_ports-read-only": [
+      {
+        "file": "171_3.4_ports-read-only__01-shared.wav",
+        "text": "למעשה גם מבחינת המחשב שלנו יהיה הבדל קטן.",
+        "role": "shared"
+      },
+      {
+        "file": "171_3.4_ports-read-only__02-shared.wav",
+        "text": "לחלק מהרגיסטרים האלה לא נוכל לכתוב, אלא רק לקרוא, זאת מכיוון שאנחנו לא רוצים לאפשר לשני גורמים לכתוב בו זמנית לאותו רגיסטר.",
+        "role": "shared"
+      },
+      {
+        "file": "171_3.4_ports-read-only__03-shared.wav",
+        "text": "זה ייצר בלגן.",
+        "role": "shared"
+      },
+      {
+        "file": "171_3.4_ports-read-only__04-male.wav",
+        "text": "אבל זה לא אמור להדאיג אותך, אם המחשב ינסה לכתוב לכתובת שאסור לו, אז פשוט לא יקרה כלום.",
+        "role": "male"
+      }
+    ],
+    "171_3.4_ports-read-only_female": [
+      {
+        "file": "171_3.4_ports-read-only__01-shared.wav",
+        "text": "למעשה גם מבחינת המחשב שלנו יהיה הבדל קטן.",
+        "role": "shared"
+      },
+      {
+        "file": "171_3.4_ports-read-only__02-shared.wav",
+        "text": "לחלק מהרגיסטרים האלה לא נוכל לכתוב, אלא רק לקרוא, זאת מכיוון שאנחנו לא רוצים לאפשר לשני גורמים לכתוב בו זמנית לאותו רגיסטר.",
+        "role": "shared"
+      },
+      {
+        "file": "171_3.4_ports-read-only__03-shared.wav",
+        "text": "זה ייצר בלגן.",
+        "role": "shared"
+      },
+      {
+        "file": "171_3.4_ports-read-only__04-female.wav",
+        "text": "אבל זה לא אמור להדאיג אותך, אם המחשב ינסה לכתוב לכתובת שאסור לו, אז פשוט לא יקרה כלום.",
+        "role": "female"
+      }
+    ],
+    "190_4.1_memory-works": [
+      {
+        "file": "190_4.1_memory-works__01-shared.wav",
+        "text": "נהדר!",
+        "role": "shared"
+      },
+      {
+        "file": "190_4.1_memory-works__02-shared.wav",
+        "text": "יש לנו זיכרון מתפקד.",
+        "role": "shared"
+      },
+      {
+        "file": "190_4.1_memory-works__03-male.wav",
+        "text": "זה בסדר שלא בנית את כל הרגיסטרים, זה יספיק לנו כדי להדגים יכולת.",
+        "role": "male"
+      },
+      {
+        "file": "190_4.1_memory-works__04-shared.wav",
+        "text": "אחר כך יהיה לנו הרבה יותר קל להשלים את העבודה.",
+        "role": "shared"
+      }
+    ],
+    "190_4.1_memory-works_female": [
+      {
+        "file": "190_4.1_memory-works__01-shared.wav",
+        "text": "נהדר!",
+        "role": "shared"
+      },
+      {
+        "file": "190_4.1_memory-works__02-shared.wav",
+        "text": "יש לנו זיכרון מתפקד.",
+        "role": "shared"
+      },
+      {
+        "file": "190_4.1_memory-works__03-female.wav",
+        "text": "זה בסדר שלא בנית את כל הרגיסטרים, זה יספיק לנו כדי להדגים יכולת.",
+        "role": "female"
+      },
+      {
+        "file": "190_4.1_memory-works__04-shared.wav",
+        "text": "אחר כך יהיה לנו הרבה יותר קל להשלים את העבודה.",
+        "role": "shared"
+      }
+    ],
+    "194_4.1_two-memories": [
+      {
+        "file": "194_4.1_two-memories__01-shared.wav",
+        "text": "הפקודות יהיו רשומות בזיכרון.",
+        "role": "shared"
+      },
+      {
+        "file": "194_4.1_two-memories__02-male.wav",
+        "text": "כדי להקל על העבודה, הזיכרון שלנו יהיה מחולק ל-2 חלקים: זיכרון דאטה (בקיצור \"הזיכרון\") — זה כרטיס ה-RAM שבנית — הוא יכיל את המידע שעליו אנחנו רוצים לבצע את החישובים זיכרון תוכנה — זה כרטיס ה-Prg שבנית — עליו תישמר רשימת הפקודות",
+        "role": "male"
+      }
+    ],
+    "194_4.1_two-memories_female": [
+      {
+        "file": "194_4.1_two-memories__01-shared.wav",
+        "text": "הפקודות יהיו רשומות בזיכרון.",
+        "role": "shared"
+      },
+      {
+        "file": "194_4.1_two-memories__02-female.wav",
+        "text": "כדי להקל על העבודה, הזיכרון שלנו יהיה מחולק ל-2 חלקים: זיכרון דאטה (בקיצור \"הזיכרון\") — זה כרטיס ה-RAM שבנית — הוא יכיל את המידע שעליו אנחנו רוצים לבצע את החישובים זיכרון תוכנה — זה כרטיס ה-Prg שבנית — עליו תישמר רשימת הפקודות",
+        "role": "female"
+      }
+    ],
+    "208_4.1_example-add": [
+      {
+        "file": "208_4.1_example-add__01-male.wav",
+        "text": "אתן לך כמה דוגמאות: הפקודה הזאת אומרת: חבר את D עם A וכתוב את התוצאה ל-A",
+        "role": "male"
+      }
+    ],
+    "208_4.1_example-add_female": [
+      {
+        "file": "208_4.1_example-add__01-female.wav",
+        "text": "אתן לך כמה דוגמאות: הפקודה הזאת אומרת: חבר את D עם A וכתוב את התוצאה ל-A",
+        "role": "female"
+      }
+    ],
+    "226_4.1_example-sub-op-bits": [
+      {
+        "file": "226_4.1_example-sub-op-bits__01-shared.wav",
+        "text": "ששת הביטים האלה מסמנים חיסור.",
+        "role": "shared"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__02-male.wav",
+        "text": "אלה בדיוק הביטים 110010 שהכנסנו לכניסת הבקרה של ה-ALU כשהראיתי לך איך מחסרים.",
+        "role": "male"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__03-shared.wav",
+        "text": "הסדר חשוב: הם מחסרים את הכניסה השנייה מהראשונה, כלומר את A מ-D.",
+        "role": "shared"
+      }
+    ],
+    "226_4.1_example-sub-op-bits_female": [
+      {
+        "file": "226_4.1_example-sub-op-bits__01-shared.wav",
+        "text": "ששת הביטים האלה מסמנים חיסור.",
+        "role": "shared"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__02-female.wav",
+        "text": "אלה בדיוק הביטים 110010 שהכנסנו לכניסת הבקרה של ה-ALU כשהראיתי לך איך מחסרים.",
+        "role": "female"
+      },
+      {
+        "file": "226_4.1_example-sub-op-bits__03-shared.wav",
+        "text": "הסדר חשוב: הם מחסרים את הכניסה השנייה מהראשונה, כלומר את A מ-D.",
+        "role": "shared"
+      }
+    ],
+    "233_4.1_back-to-work": [
+      {
+        "file": "233_4.1_back-to-work__01-shared.wav",
+        "text": "טוב.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__02-shared.wav",
+        "text": "אני חוזר לעבודה.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__03-shared.wav",
+        "text": "החבר'ה שעובדים על המנגנון השני עוקפים אותנו.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__04-shared.wav",
+        "text": "אם יהיה לנו מחשב אלקטרוני, אנחנו נעקוף אותם.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__05-shared.wav",
+        "text": "הם לא צריכים חישובים, רק המון צנטריפוגות.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__06-male.wav",
+        "text": "טוב, לא משנה, אני לא אמור לדבר איתך על זה...",
+        "role": "male"
+      }
+    ],
+    "233_4.1_back-to-work_female": [
+      {
+        "file": "233_4.1_back-to-work__01-shared.wav",
+        "text": "טוב.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__02-shared.wav",
+        "text": "אני חוזר לעבודה.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__03-shared.wav",
+        "text": "החבר'ה שעובדים על המנגנון השני עוקפים אותנו.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__04-shared.wav",
+        "text": "אם יהיה לנו מחשב אלקטרוני, אנחנו נעקוף אותם.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__05-shared.wav",
+        "text": "הם לא צריכים חישובים, רק המון צנטריפוגות.",
+        "role": "shared"
+      },
+      {
+        "file": "233_4.1_back-to-work__06-female.wav",
+        "text": "טוב, לא משנה, אני לא אמור לדבר איתך על זה...",
+        "role": "female"
+      }
+    ],
+    "235_4.2_checked-it": [
+      {
+        "file": "235_4.2_checked-it__01-shared.wav",
+        "text": "טוב מאוד.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__02-shared.wav",
+        "text": "אנחנו נשתמש בזה כדי לבדוק את המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__03-male.wav",
+        "text": "אני מקווה מאוד שבדקת בשבע עיניים.",
+        "role": "male"
+      },
+      {
+        "file": "235_4.2_checked-it__04-shared.wav",
+        "text": "אם יש לנו טעות לא נוכל לדעת מה קורה עם המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__05-shared.wav",
+        "text": "אבדוק גם בעצמי ליתר ביטחון.",
+        "role": "shared"
+      }
+    ],
+    "235_4.2_checked-it_female": [
+      {
+        "file": "235_4.2_checked-it__01-shared.wav",
+        "text": "טוב מאוד.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__02-shared.wav",
+        "text": "אנחנו נשתמש בזה כדי לבדוק את המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__03-female.wav",
+        "text": "אני מקווה מאוד שבדקת בשבע עיניים.",
+        "role": "female"
+      },
+      {
+        "file": "235_4.2_checked-it__04-shared.wav",
+        "text": "אם יש לנו טעות לא נוכל לדעת מה קורה עם המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__05-shared.wav",
+        "text": "אבדוק גם בעצמי ליתר ביטחון.",
+        "role": "shared"
+      }
+    ],
+    "240_4.3_not-enough-tests": [
+      {
+        "file": "240_4.3_not-enough-tests__01-shared.wav",
+        "text": "אנחנו צריכים לבדוק אותו טוב טוב לפני שאנחנו מתקדמים.",
+        "role": "shared"
+      },
+      {
+        "file": "240_4.3_not-enough-tests__02-male.wav",
+        "text": "הבדיקות שכתבת קודם הן טובות אבל לא מספיקות.",
+        "role": "male"
+      },
+      {
+        "file": "240_4.3_not-enough-tests__03-shared.wav",
+        "text": "אנחנו רוצים לכתוב תוכנה שתבדוק גם את הקלט והפלט ובכלל את כל התהליך מהתחלה ועד הסוף.",
+        "role": "shared"
+      }
+    ],
+    "240_4.3_not-enough-tests_female": [
+      {
+        "file": "240_4.3_not-enough-tests__01-shared.wav",
+        "text": "אנחנו צריכים לבדוק אותו טוב טוב לפני שאנחנו מתקדמים.",
+        "role": "shared"
+      },
+      {
+        "file": "240_4.3_not-enough-tests__02-female.wav",
+        "text": "הבדיקות שכתבת קודם הן טובות אבל לא מספיקות.",
+        "role": "female"
+      },
+      {
+        "file": "240_4.3_not-enough-tests__03-shared.wav",
+        "text": "אנחנו רוצים לכתוב תוכנה שתבדוק גם את הקלט והפלט ובכלל את כל התהליך מהתחלה ועד הסוף.",
+        "role": "shared"
+      }
+    ],
+    "242_4.3_punch-and-reader": [
+      {
+        "file": "242_4.3_punch-and-reader__01-male.wav",
+        "text": "אני אתן לך מכשיר שמנקב סרטי נייר בשורות נקבים באורך 16 כל אחת.",
+        "role": "male"
+      },
+      {
+        "file": "242_4.3_punch-and-reader__02-male.wav",
+        "text": "אני גם אתן לך מכשיר שקורא כאלה סרטים ומוציא את התוכן שלהם לשני בסים.",
+        "role": "male"
+      }
+    ],
+    "242_4.3_punch-and-reader_female": [
+      {
+        "file": "242_4.3_punch-and-reader__01-female.wav",
+        "text": "אני אתן לך מכשיר שמנקב סרטי נייר בשורות נקבים באורך 16 כל אחת.",
+        "role": "female"
+      },
+      {
+        "file": "242_4.3_punch-and-reader__02-female.wav",
+        "text": "אני גם אתן לך מכשיר שקורא כאלה סרטים ומוציא את התוכן שלהם לשני בסים.",
+        "role": "female"
+      }
+    ],
+    "251_4.4_normandy": [
+      {
+        "file": "251_4.4_normandy__01-male.wav",
+        "text": "בוקר טוב, שמעת את החדשות?",
+        "role": "male"
+      },
+      {
+        "file": "251_4.4_normandy__02-shared.wav",
+        "text": "הכוחות שלנו נחתו בנורמנדי.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__03-shared.wav",
+        "text": "אלה חדשות נהדרות, זו כבר לא שאלה של האם ננצח אלא מתי ננצח.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__04-shared.wav",
+        "text": "אבל זה לא הופך את הפרויקט שלנו למיותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__05-shared.wav",
+        "text": "להפך, רק לדחוף יותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__06-shared.wav",
+        "text": "בפלישה עצמה נהרגו לנו אלפי חיילים, אנחנו עוד לא יודעים בדיוק כמה.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__07-shared.wav",
+        "text": "בכל יום נהרגים הרבה אלפים של אנשים.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__08-shared.wav",
+        "text": "ככל שנגמור מוקדם יותר, נציל יותר אנשים.",
+        "role": "shared"
+      }
+    ],
+    "251_4.4_normandy_female": [
+      {
+        "file": "251_4.4_normandy__01-female.wav",
+        "text": "בוקר טוב, שמעת את החדשות?",
+        "role": "female"
+      },
+      {
+        "file": "251_4.4_normandy__02-shared.wav",
+        "text": "הכוחות שלנו נחתו בנורמנדי.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__03-shared.wav",
+        "text": "אלה חדשות נהדרות, זו כבר לא שאלה של האם ננצח אלא מתי ננצח.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__04-shared.wav",
+        "text": "אבל זה לא הופך את הפרויקט שלנו למיותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__05-shared.wav",
+        "text": "להפך, רק לדחוף יותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__06-shared.wav",
+        "text": "בפלישה עצמה נהרגו לנו אלפי חיילים, אנחנו עוד לא יודעים בדיוק כמה.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__07-shared.wav",
+        "text": "בכל יום נהרגים הרבה אלפים של אנשים.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__08-shared.wav",
+        "text": "ככל שנגמור מוקדם יותר, נציל יותר אנשים.",
+        "role": "shared"
+      }
+    ],
+    "261_4.4_here-are-the-tasks": [
+      {
+        "file": "261_4.4_here-are-the-tasks__01-shared.wav",
+        "text": "זהו.",
+        "role": "shared"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__02-male.wav",
+        "text": "אלה המשימות שלך.",
+        "role": "male"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__03-shared.wav",
+        "text": "נראה שאנחנו קרובים לסיום.",
+        "role": "shared"
+      }
+    ],
+    "261_4.4_here-are-the-tasks_female": [
+      {
+        "file": "261_4.4_here-are-the-tasks__01-shared.wav",
+        "text": "זהו.",
+        "role": "shared"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__02-female.wav",
+        "text": "אלה המשימות שלך.",
+        "role": "female"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__03-shared.wav",
+        "text": "נראה שאנחנו קרובים לסיום.",
+        "role": "shared"
+      }
+    ],
+    "275_5.1_here-are-the-tasks": [
+      {
+        "file": "275_5.1_here-are-the-tasks__01-male.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "male"
+      }
+    ],
+    "275_5.1_here-are-the-tasks_female": [
+      {
+        "file": "275_5.1_here-are-the-tasks__01-female.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "female"
+      }
+    ]
+  }
+}

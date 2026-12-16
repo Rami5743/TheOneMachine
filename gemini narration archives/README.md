@@ -45,9 +45,12 @@
 - מקבץ 4.2–4.4: [קובצי השמע ומפת המשפטים לבדיקה](dialogue_4.2-4.4-for-review), טרם אושר.
 - מקבץ 4.2–4.4, גרסה קודמת להאזנה: [חלק 1](dialogue_4.2-4.4-part-1.zip), [חלק 2](dialogue_4.2-4.4-part-2.zip). [חמישה זוגות הגייה](dialogue_4.2-4.4-gender.zip).
 
-- מקבץ 5.1–5.3 להאזנה: [חלק 1](dialogue_5.1-5.3-revised-part-1.zip), [חלק 2](dialogue_5.1-5.3-revised-part-2.zip). [שתי ההגיות של קטע 275](dialogue_5.1-5.3-gender.zip).
+- מקבץ 5.1–5.3: [קובצי השמע ומפת המשפטים לבדיקה](dialogue_5.1-5.3-for-review), טרם אושר.
+- מקבץ 5.1–5.3, גרסה קודמת להאזנה: [חלק 1](dialogue_5.1-5.3-revised-part-1.zip), [חלק 2](dialogue_5.1-5.3-revised-part-2.zip). [שתי ההגיות של קטע 275](dialogue_5.1-5.3-gender.zip).
 
 ## השלמות הגייה לפי מין
+
+[מקבץ ההגייה הנפרד לבדיקה](dialogue_gender-pronunciation-for-review), טרם אושר.
 
 [הנחיות לג׳מיני: כתיב זהה, הגייה שונה](../instructions%20for%20completion%20of%20human%20audio/gemini-prompt-gender-pronunciation.md). הארכיונים הבאים מכילים גרסאות לפנייה בלשון זכר ובלשון נקבה.
 
