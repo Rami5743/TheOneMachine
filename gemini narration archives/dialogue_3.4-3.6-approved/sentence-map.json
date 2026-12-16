@@ -1,0 +1,491 @@
+{
+  "chapter_batch": "3.4-3.6",
+  "sample_rate_hz": 24000,
+  "clips": {
+    "167_3.4_ports-intro": [
+      {
+        "file": "167_3.4_ports-intro__01-single.wav",
+        "text": "יש עוד עניין שאנחנו צריכים לטפל בו.",
+        "role": "single"
+      },
+      {
+        "file": "167_3.4_ports-intro__02-single.wav",
+        "text": "אנחנו רוצים להיות מסוגלים לחבר מכשירים למחשב שלנו כדי לקבל ממנו מידע ולהעביר לו מידע.",
+        "role": "single"
+      },
+      {
+        "file": "167_3.4_ports-intro__03-single.wav",
+        "text": "אחרת, לא באמת נוכל להשתמש בו.",
+        "role": "single"
+      }
+    ],
+    "168_3.4_ports-memory": [
+      {
+        "file": "168_3.4_ports-memory__01-single.wav",
+        "text": "יש כל מיני דרכים לעשות זאת, אנחנו נשתמש בזיכרון שלו למטרה הזאת.",
+        "role": "single"
+      }
+    ],
+    "169_3.4_ports-eight-registers": [
+      {
+        "file": "169_3.4_ports-eight-registers__01-single.wav",
+        "text": "נוסיף לזיכרון עוד 8 רגיסטרים שאליהם נוכל לחבר מכשירים מחוץ למחשב שיוכלו לכתוב ולקרוא מידע מהם.",
+        "role": "single"
+      },
+      {
+        "file": "169_3.4_ports-eight-registers__02-single.wav",
+        "text": "הם יהיו דומים לכרטיסי זיכרון רגילים, רק שבנוסף לכניסות והיציאות הרגילות יהיו להם עוד כניסות ויציאות שמאפשרות גישה ישירה לרגיסטרים, בלי כתובות - לכל רגיסטר בס משלו.",
+        "role": "single"
+      }
+    ],
+    "170_3.4_ports-part-of-memory": [
+      {
+        "file": "170_3.4_ports-part-of-memory__01-single.wav",
+        "text": "מבחינת המחשב שלנו הם יהיו חלק בלתי נפרד מהזיכרון, והוא יוכל לפנות אליהם עם כתובות כמו שהוא פונה לרגיסטרים האחרים, אבל הם יאפשרו לו לתקשר עם העולם החיצוני, בגלל שגם מכשירים אחרים יכולים לקרוא ולכתוב לשם.",
+        "role": "single"
+      }
+    ],
+    "171_3.4_ports-read-only": [
+      {
+        "file": "171_3.4_ports-read-only__01-single.wav",
+        "text": "למעשה גם מבחינת המחשב שלנו יהיה הבדל קטן.",
+        "role": "single"
+      },
+      {
+        "file": "171_3.4_ports-read-only__02-single.wav",
+        "text": "לחלק מהרגיסטרים האלה לא נוכל לכתוב, אלא רק לקרוא, זאת מכיוון שאנחנו לא רוצים לאפשר לשני גורמים לכתוב בו זמנית לאותו רגיסטר.",
+        "role": "single"
+      },
+      {
+        "file": "171_3.4_ports-read-only__03-single.wav",
+        "text": "זה ייצר בלגן.",
+        "role": "single"
+      },
+      {
+        "file": "171_3.4_ports-read-only__04-single.wav",
+        "text": "אבל זה לא אמור להדאיג אותך, אם המחשב ינסה לכתוב לכתובת שאסור לו, אז פשוט לא יקרה כלום.",
+        "role": "single"
+      }
+    ],
+    "174_3.5_program-memory-intro": [
+      {
+        "file": "174_3.5_program-memory-intro__01-single.wav",
+        "text": "מצוין, עכשיו יש לנו זיכרון שבו נוכל לשמור את כל המידע שהמחשב שלנו יצטרך בשביל החישובים (קוראים לזה זיכרון מידע או זיכרון דאטה).",
+        "role": "single"
+      },
+      {
+        "file": "174_3.5_program-memory-intro__02-single.wav",
+        "text": "אנחנו עוד צריכים זיכרון שישמור את הפקודות שאנחנו נותנים למחשב.",
+        "role": "single"
+      },
+      {
+        "file": "174_3.5_program-memory-intro__03-single.wav",
+        "text": "בסופו של דבר, כדי שהמחשב יבצע את החישובים שאנחנו רוצים הוא צריך לבצע רצף של הוראות (שנקראות פקודות) ואנחנו צריכים מקום נוח בשביל לשמור אותן כדי שהוא יוכל לקרוא אותן.",
+        "role": "single"
+      },
+      {
+        "file": "174_3.5_program-memory-intro__04-single.wav",
+        "text": "אולי פעם נלמד להשתמש ב-RAM גם למטרה הזאת.",
+        "role": "single"
+      },
+      {
+        "file": "174_3.5_program-memory-intro__05-single.wav",
+        "text": "כרגע, יותר פשוט לנו להפריד בין זיכרון התוכנה לזיכרון הדאטה.",
+        "role": "single"
+      }
+    ],
+    "175_3.5_program-memory-design": [
+      {
+        "file": "175_3.5_program-memory-design__01-single.wav",
+        "text": "הזיכרון הזה נקרא זיכרון תוכנה.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__02-single.wav",
+        "text": "הוא יהיה כמעט זהה ל-RAM.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__03-single.wav",
+        "text": "אבל עם כמה הבדלים קטנים.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__04-single.wav",
+        "text": "לא נצטרך שום פורטים ולא נצטרך לאפשר למחשב שלנו לכתוב לתוכו, רק לקרוא ממנו.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__05-single.wav",
+        "text": "אולם אנחנו כן רוצים לכתוב לתוכו ממקום אחר.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__06-single.wav",
+        "text": "כך שלא נוותר על כניסת הדאטה של הזיכרון.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__07-single.wav",
+        "text": "אנחנו לא רוצים לנתק אותו בכל פעם שאנחנו רוצים לכתוב לתוכו, לכן ניתן לו עוד כניסת כתובת ונשתמש בה בשביל לכתוב.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__08-single.wav",
+        "text": "מכיוון שהזיכרונות שלנו לא מאפשרים כתיבה וקריאה לכתובות שונות, בפועל כאשר כניסת הבקרה של הזיכרון תפתח אותו לכתיבה, נצטרך לגרום לזיכרון להתעלם מכתובת הקריאה הרגילה שלו ולהשתמש רק בכתובת הכתיבה.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__09-single.wav",
+        "text": "בדרך כלל הוא יהיה נעול לכתיבה, ואז נתעלם מכתובת הכתיבה.",
+        "role": "single"
+      },
+      {
+        "file": "175_3.5_program-memory-design__10-single.wav",
+        "text": "גם כאן נסתפק בזיכרון בגודל 1024 רגיסטרים.",
+        "role": "single"
+      }
+    ],
+    "177_3.5_program-memory-good-luck": [
+      {
+        "file": "177_3.5_program-memory-good-luck__01-single.wav",
+        "text": "בהצלחה",
+        "role": "single"
+      }
+    ],
+    "179_3.6_production-intro": [
+      {
+        "file": "179_3.6_production-intro__01-shared.wav",
+        "text": "מצוין, עכשיו יש לנו את כל הזיכרון שאנחנו צריכים ביחד עם הפורטים.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__02-shared.wav",
+        "text": "יש רק בעיה אחת, אין לנו אותו.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__03-shared.wav",
+        "text": "יש לנו רק תכנון.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__04-male.wav",
+        "text": "כל פעם שאתה משתמש בכרטיס שכבר בנית, אתה רק מסמן, ומישהו צריך להרכיב.",
+        "role": "male"
+      },
+      {
+        "file": "179_3.6_production-intro__05-shared.wav",
+        "text": "קודם הייתי יכול לדחוף את זה לאנשים שבונים מכונות חישוב בלי שהם ישימו לב.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__06-shared.wav",
+        "text": "אבל פה מדובר בכרטיס עצום.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__07-shared.wav",
+        "text": "הם ישימו לב...",
+        "role": "shared"
+      }
+    ],
+    "179_3.6_production-intro_female": [
+      {
+        "file": "179_3.6_production-intro__01-shared.wav",
+        "text": "מצוין, עכשיו יש לנו את כל הזיכרון שאנחנו צריכים ביחד עם הפורטים.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__02-shared.wav",
+        "text": "יש רק בעיה אחת, אין לנו אותו.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__03-shared.wav",
+        "text": "יש לנו רק תכנון.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__04-female.wav",
+        "text": "כל פעם שאת משתמשת בכרטיס שכבר בנית, את רק מסמנת, ומישהו צריך להרכיב.",
+        "role": "female"
+      },
+      {
+        "file": "179_3.6_production-intro__05-shared.wav",
+        "text": "קודם הייתי יכול לדחוף את זה לאנשים שבונים מכונות חישוב בלי שהם ישימו לב.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__06-shared.wav",
+        "text": "אבל פה מדובר בכרטיס עצום.",
+        "role": "shared"
+      },
+      {
+        "file": "179_3.6_production-intro__07-shared.wav",
+        "text": "הם ישימו לב...",
+        "role": "shared"
+      }
+    ],
+    "180_3.6_production-move": [
+      {
+        "file": "180_3.6_production-move__01-male.wav",
+        "text": "אין ברירה, תצטרך לעשות את זה בעצמך.",
+        "role": "male"
+      },
+      {
+        "file": "180_3.6_production-move__02-male.wav",
+        "text": "אתה לא תוכל להמשיך לעבוד כאן.",
+        "role": "male"
+      },
+      {
+        "file": "180_3.6_production-move__03-shared.wav",
+        "text": "אין כאן מספיק מקום.",
+        "role": "shared"
+      },
+      {
+        "file": "180_3.6_production-move__04-male.wav",
+        "text": "מצאתי מקום גדול ומרווח בשבילך.",
+        "role": "male"
+      },
+      {
+        "file": "180_3.6_production-move__05-male.wav",
+        "text": "בקושי מגיעים לשם, כך שתוכל לעבוד בשקט בלי שישאלו אותך שאלות מיותרות.",
+        "role": "male"
+      },
+      {
+        "file": "180_3.6_production-move__06-shared.wav",
+        "text": "יש רק בעיה אחת.",
+        "role": "shared"
+      },
+      {
+        "file": "180_3.6_production-move__07-shared.wav",
+        "text": "יש סיבה טובה למה בקושי מגיעים לשם, כך שנצטרך להיזהר.",
+        "role": "shared"
+      }
+    ],
+    "180_3.6_production-move_female": [
+      {
+        "file": "180_3.6_production-move__01-female.wav",
+        "text": "אין ברירה, תצטרכי לעשות את זה בעצמך.",
+        "role": "female"
+      },
+      {
+        "file": "180_3.6_production-move__02-female.wav",
+        "text": "את לא תוכלי להמשיך לעבוד כאן.",
+        "role": "female"
+      },
+      {
+        "file": "180_3.6_production-move__03-shared.wav",
+        "text": "אין כאן מספיק מקום.",
+        "role": "shared"
+      },
+      {
+        "file": "180_3.6_production-move__04-female.wav",
+        "text": "מצאתי מקום גדול ומרווח בשבילך.",
+        "role": "female"
+      },
+      {
+        "file": "180_3.6_production-move__05-female.wav",
+        "text": "בקושי מגיעים לשם, כך שתוכלי לעבוד בשקט בלי שישאלו אותך שאלות מיותרות.",
+        "role": "female"
+      },
+      {
+        "file": "180_3.6_production-move__06-shared.wav",
+        "text": "יש רק בעיה אחת.",
+        "role": "shared"
+      },
+      {
+        "file": "180_3.6_production-move__07-shared.wav",
+        "text": "יש סיבה טובה למה בקושי מגיעים לשם, כך שנצטרך להיזהר.",
+        "role": "shared"
+      }
+    ],
+    "182_3.6_dosimeter-brief": [
+      {
+        "file": "182_3.6_dosimeter-brief__01-male.wav",
+        "text": "קח את זה.",
+        "role": "male"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__02-male.wav",
+        "text": "כל כמה דקות תצטרך להציץ בעינית ולבדוק את המד.",
+        "role": "male"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__03-male.wav",
+        "text": "אם המספר שם מעל ל-100, תפסיק מיד הכול ולך הביתה עד למחרת.",
+        "role": "male"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__04-male.wav",
+        "text": "אם מאיזושהי סיבה הוא הגיע למקסימום (200), עזוב הכול ורוץ מיד אליי.",
+        "role": "male"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__05-male.wav",
+        "text": "אם אני לא במשרד, תבוא למגורים שלי.",
+        "role": "male"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__06-shared.wav",
+        "text": "לא חשוב מה השעה.",
+        "role": "shared"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__07-male.wav",
+        "text": "תעיר אותי אם צריך.",
+        "role": "male"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__08-male.wav",
+        "text": "בוא נקווה שזה לא יקרה.",
+        "role": "male"
+      }
+    ],
+    "182_3.6_dosimeter-brief_female": [
+      {
+        "file": "182_3.6_dosimeter-brief__01-female.wav",
+        "text": "קחי את זה.",
+        "role": "female"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__02-female.wav",
+        "text": "כל כמה דקות תצטרכי להציץ בעינית ולבדוק את המד.",
+        "role": "female"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__03-female.wav",
+        "text": "אם המספר שם מעל ל-100, תפסיקי מיד הכול ולכי הביתה עד למחרת.",
+        "role": "female"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__04-female.wav",
+        "text": "אם מאיזושהי סיבה הוא הגיע למקסימום (200), עזבי הכול ורוצי מיד אליי.",
+        "role": "female"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__05-female.wav",
+        "text": "אם אני לא במשרד, תבואי למגורים שלי.",
+        "role": "female"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__06-shared.wav",
+        "text": "לא חשוב מה השעה.",
+        "role": "shared"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__07-female.wav",
+        "text": "תעירי אותי אם צריך.",
+        "role": "female"
+      },
+      {
+        "file": "182_3.6_dosimeter-brief__08-female.wav",
+        "text": "בואי נקווה שזה לא יקרה.",
+        "role": "female"
+      }
+    ],
+    "184_3.6_lets-go": [
+      {
+        "file": "184_3.6_lets-go__01-male.wav",
+        "text": "בוא נלך.",
+        "role": "male"
+      }
+    ],
+    "184_3.6_lets-go_female": [
+      {
+        "file": "184_3.6_lets-go__01-female.wav",
+        "text": "בואי נלך.",
+        "role": "female"
+      }
+    ],
+    "186_3.6_hangar-space": [
+      {
+        "file": "186_3.6_hangar-space__01-male.wav",
+        "text": "כמו שאתה רואה, יש כאן הרבה מקום.",
+        "role": "male"
+      },
+      {
+        "file": "186_3.6_hangar-space__02-male.wav",
+        "text": "תוכל לבנות כאן את הזיכרון בנחת.",
+        "role": "male"
+      },
+      {
+        "file": "186_3.6_hangar-space__03-male.wav",
+        "text": "אנסה להביא לך רגיסטרים מוכנים מדי פעם.",
+        "role": "male"
+      },
+      {
+        "file": "186_3.6_hangar-space__04-male.wav",
+        "text": "אני אביא לך גם כונניות שתוכל לסדר עליהן את מה שאתה בונה.",
+        "role": "male"
+      },
+      {
+        "file": "186_3.6_hangar-space__05-male.wav",
+        "text": "תתחיל מלבנות את הפורטים ואת המסגרת הכללית, ואז למלא אותה ברגיסטרים.",
+        "role": "male"
+      },
+      {
+        "file": "186_3.6_hangar-space__06-male.wav",
+        "text": "תתחיל מכתובת 0 ותתקדם משם, כך שאם נראה שאנחנו לא יכולים לבנות הכול בזמן סביר, יהיה לנו זיכרון מתפקד קטן יותר, שנוכל להשתמש בו להדגמות, ובהמשך, כשנקבל עוד אנשים, נוכל להשלים אותו.",
+        "role": "male"
+      }
+    ],
+    "186_3.6_hangar-space_female": [
+      {
+        "file": "186_3.6_hangar-space__01-female.wav",
+        "text": "כמו שאת רואה, יש כאן הרבה מקום.",
+        "role": "female"
+      },
+      {
+        "file": "186_3.6_hangar-space__02-female.wav",
+        "text": "תוכלי לבנות כאן את הזיכרון בנחת.",
+        "role": "female"
+      },
+      {
+        "file": "186_3.6_hangar-space__03-female.wav",
+        "text": "אנסה להביא לך רגיסטרים מוכנים מדי פעם.",
+        "role": "female"
+      },
+      {
+        "file": "186_3.6_hangar-space__04-female.wav",
+        "text": "אני אביא לך גם כונניות שתוכלי לסדר עליהן את מה שאת בונה.",
+        "role": "female"
+      },
+      {
+        "file": "186_3.6_hangar-space__05-female.wav",
+        "text": "תתחילי מלבנות את הפורטים ואת המסגרת הכללית, ואז למלא אותה ברגיסטרים.",
+        "role": "female"
+      },
+      {
+        "file": "186_3.6_hangar-space__06-female.wav",
+        "text": "תתחילי מכתובת 0 ותתקדמי משם, כך שאם נראה שאנחנו לא יכולים לבנות הכול בזמן סביר, יהיה לנו זיכרון מתפקד קטן יותר, שנוכל להשתמש בו להדגמות, ובהמשך, כשנקבל עוד אנשים, נוכל להשלים אותו.",
+        "role": "female"
+      }
+    ],
+    "187_3.6_popy-warning": [
+      {
+        "file": "187_3.6_popy-warning__01-shared.wav",
+        "text": "דבר אחרון.",
+        "role": "shared"
+      },
+      {
+        "file": "187_3.6_popy-warning__02-male.wav",
+        "text": "אם אתה שומע קולות חזקים מהפופי, תפסיק את מה שאתה עושה ותגיע אליי מיד.",
+        "role": "male"
+      }
+    ],
+    "187_3.6_popy-warning_female": [
+      {
+        "file": "187_3.6_popy-warning__01-shared.wav",
+        "text": "דבר אחרון.",
+        "role": "shared"
+      },
+      {
+        "file": "187_3.6_popy-warning__02-female.wav",
+        "text": "אם את שומעת קולות חזקים מהפופי, תפסיקי את מה שאת עושה ותגיעי אליי מיד.",
+        "role": "female"
+      }
+    ]
+  }
+}
