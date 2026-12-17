@@ -135,8 +135,9 @@ fixes-part-01..03, later names overwriting earlier) and checked against its SHA2
 SENTENCES: `dialogue_3.4-3.6-approved/sentence-map.json` lists, per version, its sentence files in order
 (a `shared` sentence serves both genders). Each sentence is trimmed of edge silence and joined with a
 0.35 s pause, then loudness-normalised (scratchpad `join_map.py`). Before joining, the sentences of each
-version are checked to spell the game's text: 175 differs only in commas; **179 (both versions) is held
-back** — its sentence 5 says "קודם הייתי יכול" where the bubble says "היית יכול" / "היית יכולה".
+version are checked to spell the game's text: 175 differs only in commas; 179 was held back because
+its sentence 5 says "קודם הייתי יכול" where the bubble said "היית יכול" / "היית יכולה"; on 17 December the
+bubble was changed to the recording's wording and both versions went in (`jobs_he_gemini_3436_179.json`).
 **4.1 (53 versions, 106 sentence files) is IN THE GAME** (job list `jobs_he_gemini_41.json`), from
 `gemini narration archives/dialogue_4.1-approved/` the same way as 3.4–3.6; every version spells the game's text
 exactly. Four versions are `<id>_female` with no batch line (194, 208, 226, 233): girl-only keys (♀ + shared
