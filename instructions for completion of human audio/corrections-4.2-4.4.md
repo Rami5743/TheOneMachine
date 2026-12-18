@@ -27,3 +27,5 @@
 `263_4.4_we-did-it__01-single` (עשינו זאת!), `264_4.4_world-changing__01-single` (המכונה הזאת תשנה את העולם.).
 
 הכלי: `tools/voice/gemini/gemini_tts.py`, קול Puck, מודל `gemini-3.8-flash-tts`.
+
+**הוקלט ונשלח לבדיקה, 18 בדצמבר 2026:** `gemini narration archives/dialogue_4.2-4.4-calm-1.zip` — עשרת המשפטים הקצרים (תיקונים 1, 2, 4, 5 והשישה שברשימה למעלה), מודל `gemini-3.1-flash-tts-preview`, קול Puck, עם הנחיה קצרה באנגלית לפני נקודתיים. (המודל `gemini-3.8-flash-tts` קרא את ההנחיה בקול, ולכן לא משתמשים בו עם הנחיה.)
