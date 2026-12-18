@@ -1,0 +1,492 @@
+[
+ {
+  "id": "messages-4_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "לאפס את כל ההתקדמות?"
+ },
+ {
+  "id": "messages-4_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "FALLBACK_END_DIALOGS",
+  "text": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת. האם לאשר?"
+ },
+ {
+  "id": "messages-4_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SUBTRACTION_DEMO_LINKS_TITLE",
+  "text": "חלק זה של המשחק עדיין בבנייה"
+ },
+ {
+  "id": "messages-4_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SUBTRACTION_DEMO_LINKS_INTRO",
+  "text": "כאן אפשר לשמוע על זה:"
+ },
+ {
+  "id": "messages-4_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "FF_CLOCK_LINKS_INTRO",
+  "text": "כאן אפשר לשמוע איך גורמים לזה שבמחשב הכל יהיה מתוזמן:"
+ },
+ {
+  "id": "messages-4_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "לולאה: 1024 → A"
+ },
+ {
+  "id": "messages-4_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "לולאה: 1028 → A"
+ },
+ {
+  "id": "messages-4_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "לולאה: 1029 → A"
+ },
+ {
+  "id": "messages-4_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "המעבד \"יודע\" מה הכתובת של הפקודה שהוא צריך לקרוא. הוא צריך להעביר אותה לזיכרון התוכנה כדי שזה יוכל לתת לו את הפקודה הנכונה. המעבד גם \"יודע\" על איזה רגיסטר בזיכרון הדאטה הוא צריך לעבוד, הוא צריך לשלוח את המידע הזה לזיכרון, כדי לקבל ממנו את תוכן הרגיסטר. לבסוף המעבד גם צריך לכתוב משהו לזיכרון, הוא צריך להעביר לזיכרון את מה שהוא צריך לכתוב, הוא גם צריך לתת לזיכרון את כבל הבקרה שאומר האם צריך לכתוב בו."
+ },
+ {
+  "id": "messages-4_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כתובות 0-1023 -- זיכרון"
+ },
+ {
+  "id": "messages-4_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "פקודות חישוב ב-ALU1"
+ },
+ {
+  "id": "messages-4_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כניסה + 1 (16 ביט)"
+ },
+ {
+  "id": "messages-4_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "בקרה 0 → AND · 1 → חיבור"
+ },
+ {
+  "id": "messages-4_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "בקרה 2 ביט: השני מאפס, הראשון עושה NOT"
+ },
+ {
+  "id": "messages-4_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "בקרה 6 ביט: 0,1 הכנת כניסה1 · 2,3 כניסה2 · 4 פעולה · 5 NOT"
+ },
+ {
+  "id": "messages-4_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "ביט 7 בוחר אופרנד; 6 התחתונים = בקרת ALU1"
+ },
+ {
+  "id": "messages-4_017",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "ביט 12: 0 → בקרה+אפסים · 1 → ALU2 על 7 התחתונים"
+ },
+ {
+  "id": "messages-4_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "סכום שני מספרים בני 16 ביט (הנשא ה-17 מושמט)"
+ },
+ {
+  "id": "messages-4_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "סכום שני מספרים בני 4 ביט + נשא נכנס; הנשא היוצא הוא הספרה החמישית"
+ },
+ {
+  "id": "messages-4_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "שלושה halfAdder-ים. הבדיקה עצמה היא טבלת אמת (בהגדרת המשימה)."
+ },
+ {
+  "id": "messages-4_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כניסת המידע חיצונית"
+ },
+ {
+  "id": "messages-4_022",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כניסת המידע פנימית"
+ },
+ {
+  "id": "messages-4_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יציאת המידע פנימית"
+ },
+ {
+  "id": "messages-4_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יציאת המידע חיצונית"
+ },
+ {
+  "id": "messages-4_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: אין טבלת אמת. מזינים ערכים לאורך כמה פעימות שעון ובודקים שהיציאה משקפת את הערך השמור (בקרה=1 כותב, בקרה=0 שומר)."
+ },
+ {
+  "id": "messages-4_026",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: אין טבלת אמת. כותבים ערכים לכמה כתובות לאורך פעימות שעון וקוראים אותם בחזרה — הבדיקה מסתכלת רק על ההתנהגות מבחוץ."
+ },
+ {
+  "id": "messages-4_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יציאת פורט 00"
+ },
+ {
+  "id": "messages-4_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יציאת פורט 01"
+ },
+ {
+  "id": "messages-4_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יציאת פורט 10"
+ },
+ {
+  "id": "messages-4_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יציאת פורט 11"
+ },
+ {
+  "id": "messages-4_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: כותבים ערכים לכל ארבע הכתובות וקוראים בחזרה, ובכל שלב גם ארבעת בסי הפורטים חייבים להראות את הרגיסטרים שלהם."
+ },
+ {
+  "id": "messages-4_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס צירופי: מזינים ארבעה ערכים לפורטים ובוחרים כל כתובת בתורה."
+ },
+ {
+  "id": "messages-4_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: כותבים לארבע הכתובות הראשונות וקוראים בחזרה, קוראים את ארבע הכתובות האחרונות מהמכשירים, ומוודאים שכתיבה אליהן לא עושה כלום."
+ },
+ {
+  "id": "messages-4_034",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: הזיכרון הרגיל והפורטים בכתובת אחת. כותבים וקוראים בשני הטווחים, ומוודאים שהכתובות הקוראות-בלבד לא ניתנות לכתיבה."
+ },
+ {
+  "id": "messages-4_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: אין טבלת אמת. הבדיקה כותבת לכתובות בשני קצות הבנק — בכל כתיבה כתובת הקריאה מכוונת למקום אחר — קוראת הכל בחזרה, ומוודאת שבזמן כתיבה היציאה היא 0 ושכתיבה עם בקרה כבויה לא משנה כלום."
+ },
+ {
+  "id": "messages-4_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: אין טבלת אמת. מחזיקים את האיפוס פעימה אחת, ואז המספר חייב לגדול ב-1 בכל פעימה ולחזור לנקודת ההתחלה אחרי איפוס נוסף. הבדיקה לא כופה מאיזה מספר מתחילים."
+ },
+ {
+  "id": "messages-4_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כל ארבעת הערכים של בס הבקרה: 0 לא מדליק אף יציאה, 1 את D, 2 את A, 3 את *A. היציאה הראשונה של ה-DMux4Way (זו של הערך 0) לא מחוברת לשום מקום."
+ },
+ {
+  "id": "messages-4_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: אין טבלת אמת. הבדיקה מריצה תוכנית של פקודות אמיתיות ובכל פעימה משווה את ארבע היציאות למה שהפרק אומר. הרגיסטרים מראים מה שהם מחזיקים, ולכן כתיבה נראית בפעימה שאחריה. הבנייה היא ALU3 (המעבד לא צריך את ng ו-zr), שני רגיסטרים, יחידת הבקרה, המונה ומפצל אחד לפקודה — שתי הכתובות יוצאות שלמות, ולכן אין בו אף מפצל של כתובת."
+ },
+ {
+  "id": "messages-4_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כרטיס מתוזמן: הבדיקה כותבת תוכנית לזיכרון התוכנה (Prg) כשהריסט דלוק, מרפה ממנו ומריצה אותה פקודה בכל פעימה. הבנייה היא שלושה כרטיסים — CPU0, זיכרון התוכנה Prg וזיכרון הדאטה RAM — ושתי לולאות שחוזרות למעבד על נעצים: הפקודה מעל הלוח והמספר מהזיכרון מתחתיו."
+ },
+ {
+  "id": "messages-4_040",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כל 16 הצירופים של שני ביטי התנאי, zr ו-ng."
+ },
+ {
+  "id": "messages-4_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "כל 64 הצירופים של שני ביטי היעד, שני ביטי תנאי הקפיצה, zr ו-ng."
+ },
+ {
+  "id": "messages-4_042",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "תוכנית קצרה שמסתיימת בקפיצות: על 0, על שלילי, על שניהם, ואיפוס שגובר על קפיצה."
+ },
+ {
+  "id": "messages-4_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "אותן תוכניות כמו במחשב הפשוט, ועוד תוכנית שקופצת מעל שתי פקודות."
+ },
+ {
+  "id": "messages-4_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderChip",
+  "text": "התחבר עם חשבון Google"
+ },
+ {
+  "id": "messages-4_045",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderTerminals",
+  "text": "חיבור כבל לנעץ"
+ },
+ {
+  "id": "messages-4_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "טבלת אמת של Nand"
+ },
+ {
+  "id": "messages-4_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderRankingsScreen",
+  "text": "זמין למשתמשים רשומים"
+ },
+ {
+  "id": "messages-4_048",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "?",
+  "text": "גרור מעלה או מטה כדי לשנות את מספר הפינים של המפצל"
+ },
+ {
+  "id": "messages-4_048_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "?",
+  "text": "גררי מעלה או מטה כדי לשנות את מספר הפינים של המפצל"
+ },
+ {
+  "id": "messages-4_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "ADR של הזיכרון"
+ },
+ {
+  "id": "messages-4_050",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "IN של הזיכרון"
+ },
+ {
+  "id": "messages-4_051",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "OUT של הזיכרון"
+ },
+ {
+  "id": "messages-4_052",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "האגף הימני של הארגז החדש"
+ },
+ {
+  "id": "messages-4_053",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "האגף השמאלי של הארגז החדש"
+ },
+ {
+  "id": "messages-4_054",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "הממיר העליון (בינרי לעשרוני)"
+ },
+ {
+  "id": "messages-4_055",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "הממיר התחתון (עשרוני לבינרי)"
+ },
+ {
+  "id": "messages-4_056",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "השולחן של רוזוולט"
+ },
+ {
+  "id": "messages-4_057",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "כבל הבקרה של הזיכרון"
+ },
+ {
+  "id": "messages-4_058",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "SCENES",
+  "text": "לחץ על הפתק"
+ },
+ {
+  "id": "messages-4_058_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "SCENES",
+  "text": "לחצי על הפתק"
+ },
+ {
+  "id": "messages-4_059",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "SCENES",
+  "text": "לחץ על נאנד"
+ },
+ {
+  "id": "messages-4_059_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "SCENES",
+  "text": "לחצי על נאנד"
+ },
+ {
+  "id": "messages-4_060",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט יציאה OUT0"
+ },
+ {
+  "id": "messages-4_061",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט יציאה OUT1"
+ },
+ {
+  "id": "messages-4_062",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט יציאה OUT2"
+ },
+ {
+  "id": "messages-4_063",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט יציאה OUT3"
+ },
+ {
+  "id": "messages-4_064",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט כניסה IN0"
+ },
+ {
+  "id": "messages-4_065",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט כניסה IN1"
+ },
+ {
+  "id": "messages-4_066",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט כניסה IN2"
+ },
+ {
+  "id": "messages-4_067",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "SCENES",
+  "text": "פורט כניסה IN3"
+ }
+]

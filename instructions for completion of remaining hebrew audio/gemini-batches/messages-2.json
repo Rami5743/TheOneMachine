@@ -1,0 +1,492 @@
+[
+ {
+  "id": "messages-2_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In3"
+ },
+ {
+  "id": "messages-2_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In3 פנימית"
+ },
+ {
+  "id": "messages-2_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out0 פנימית"
+ },
+ {
+  "id": "messages-2_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out0"
+ },
+ {
+  "id": "messages-2_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out1 פנימית"
+ },
+ {
+  "id": "messages-2_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out1"
+ },
+ {
+  "id": "messages-2_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out2 פנימית"
+ },
+ {
+  "id": "messages-2_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out2"
+ },
+ {
+  "id": "messages-2_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out3 פנימית"
+ },
+ {
+  "id": "messages-2_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת פורט Out3"
+ },
+ {
+  "id": "messages-2_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הפקודה פנימית"
+ },
+ {
+  "id": "messages-2_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הקלט פנימית"
+ },
+ {
+  "id": "messages-2_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת A פנימית"
+ },
+ {
+  "id": "messages-2_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת PC פנימית"
+ },
+ {
+  "id": "messages-2_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת הפלט פנימית"
+ },
+ {
+  "id": "messages-2_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת הכתיבה פנימית"
+ },
+ {
+  "id": "messages-2_017",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת D פנימית"
+ },
+ {
+  "id": "messages-2_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת *A פנימית"
+ },
+ {
+  "id": "messages-2_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת כתובת הקריאה"
+ },
+ {
+  "id": "messages-2_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת כתובת הקריאה פנימית"
+ },
+ {
+  "id": "messages-2_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת כתובת הכתיבה"
+ },
+ {
+  "id": "messages-2_022",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת כתובת הכתיבה פנימית"
+ },
+ {
+  "id": "messages-2_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 1 פנימית"
+ },
+ {
+  "id": "messages-2_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 1 חיצונית"
+ },
+ {
+  "id": "messages-2_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 2 פנימית"
+ },
+ {
+  "id": "messages-2_026",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 2 חיצונית"
+ },
+ {
+  "id": "messages-2_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 3 פנימית"
+ },
+ {
+  "id": "messages-2_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 3 חיצונית"
+ },
+ {
+  "id": "messages-2_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 4 פנימית"
+ },
+ {
+  "id": "messages-2_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאה 4 חיצונית"
+ },
+ {
+  "id": "messages-2_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 1 חיצונית"
+ },
+ {
+  "id": "messages-2_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 1 פנימית"
+ },
+ {
+  "id": "messages-2_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 2 חיצונית"
+ },
+ {
+  "id": "messages-2_034",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 2 פנימית"
+ },
+ {
+  "id": "messages-2_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 3 חיצונית"
+ },
+ {
+  "id": "messages-2_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 3 פנימית"
+ },
+ {
+  "id": "messages-2_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 4 חיצונית"
+ },
+ {
+  "id": "messages-2_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסה 4 פנימית"
+ },
+ {
+  "id": "messages-2_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "חזרה לתפריט ההסברים"
+ },
+ {
+  "id": "messages-2_040",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "זהו פיילוט ראשוני של לומדה לפי הקורס"
+ },
+ {
+  "id": "messages-2_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "מטרת הלומדה היא להנגיש באופן פשוט וחווייתי את התשובה לשאלה \"איך בונים מחשב?\". הלומדה מיועדת לקהל רחב עם התמקדות בילדים ובני נוער. מתחת לגיל 10 מומלץ ליווי מבוגר. הלומדה מתאימה גם לבוגרים, אבל אם יש לכם את הבגרות והקשב ללמוד קורס ברמה אוניברסיטאית, עדיף ללמוד את"
+ },
+ {
+  "id": "messages-2_042",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "הקורס המקורי באתר קמפוס.il"
+ },
+ {
+  "id": "messages-2_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "ולבוא לבקר כאן, בשביל החוויה."
+ },
+ {
+  "id": "messages-2_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יצירת הלומדה היא באישור יוצרי הקורס המקורי"
+ },
+ {
+  "id": "messages-2_045",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": ", אך הם אינם נושאים בכל אחריות לתוכן הלומדה."
+ },
+ {
+  "id": "messages-2_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "העלילה בלומדה שואבת השראה מאירועים היסטוריים, אך היא בדיונית לחלוטין. אל תשתמשו בה כדי ללמוד היסטוריה."
+ },
+ {
+  "id": "messages-2_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "אשמח לשמוע הערות ב־"
+ },
+ {
+  "id": "messages-2_048",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "דף זה עדיין לא מוכן."
+ },
+ {
+  "id": "messages-2_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "הפעולה בלתי הפיכה."
+ },
+ {
+  "id": "messages-2_050",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "חזרה לדף הפקודות"
+ },
+ {
+  "id": "messages-2_051",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderInstructionSheet",
+  "text": "הרגיסטרים של המעבד"
+ },
+ {
+  "id": "messages-2_052",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderInstructionSheet",
+  "text": "שלושת הרגיסטרים הראשונים של הזיכרון"
+ },
+ {
+  "id": "messages-2_053",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "רוצה לבדוק כרטיסים?"
+ },
+ {
+  "id": "messages-2_054",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "לנקות את ההתקדמות בדף הפקודות?"
+ },
+ {
+  "id": "messages-2_055",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "הפעולה תמחק את כל מה שכתבת בדף ותחזיר אותו לפקודה הראשונה."
+ },
+ {
+  "id": "messages-2_056",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderInstructionSheetResult",
+  "text": "הבדיקה הצליחה. סיימת את כל הפקודות!"
+ },
+ {
+  "id": "messages-2_057",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "אפשר לראות את הפתרון המלא, פקודה אחר פקודה, על הדף עצמו."
+ },
+ {
+  "id": "messages-2_058",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderProgramSolution",
+  "text": "חזור למשימה הראשית"
+ },
+ {
+  "id": "messages-2_059",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderProgramStoreButtons",
+  "text": "שמירה בשם חדש"
+ },
+ {
+  "id": "messages-2_060",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "?",
+  "text": "אתה יכול לשמור את התוכנות שלך כדי שתוכל להשתמש אחר כך בהן או בחלקים מהן."
+ },
+ {
+  "id": "messages-2_060_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "?",
+  "text": "את יכולה לשמור את התוכנות שלך כדי שתוכלי להשתמש אחר כך בהן או בחלקים מהן."
+ },
+ {
+  "id": "messages-2_061",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "רוצה לשמור את הפתרון שלך?"
+ },
+ {
+  "id": "messages-2_062",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderProgramSaveDialog",
+  "text": ", לא הפתרון שמוצג עכשיו על הדף."
+ },
+ {
+  "id": "messages-2_063",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderProgramSaveDialog",
+  "text": "לכל תוכנה שם משלה. שם שכבר תפוס לא יתקבל."
+ },
+ {
+  "id": "messages-2_064",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "איך לקרוא לתוכנה הזאת?"
+ },
+ {
+  "id": "messages-2_065",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "?",
+  "text": "עכשיו תוכל להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאתה כותב תוכנות. תוכל לחזור ולערוך את התוכנות שלך מתפריט \"התוכנות שלי\" למעלה."
+ },
+ {
+  "id": "messages-2_065_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "?",
+  "text": "עכשיו תוכלי להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאת כותבת תוכנות. תוכלי לחזור ולערוך את התוכנות שלך מתפריט \"התוכנות שלי\" למעלה."
+ },
+ {
+  "id": "messages-2_066",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "?",
+  "text": "יציאה בלי לשמור"
+ },
+ {
+  "id": "messages-2_067",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderProgramLoadDialog",
+  "text": "עדיין לא שמרת אף תוכנה."
+ },
+ {
+  "id": "messages-2_068",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "renderProgramLoadDialog",
+  "text": "הטעינה לא מוחקת כלום מהדף: התוכנה נפתחת בחלונית לצד הדף, ואפשר לסמן בה ולהעתיק ממנה לדף."
+ }
+]

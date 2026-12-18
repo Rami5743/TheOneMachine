@@ -1,0 +1,178 @@
+[
+ {
+  "id": "ui_2.5_notebook_03",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "התחל מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_03_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "התחילי מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_04",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריך עזרה עם הרמז הראשון?",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_04_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריכה עזרה עם הרמז הראשון?",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_11",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשך לספרת העשרות: חבר את ספרת העשרות של המספר הראשון עם ספרת העשרות של המספר השני, ואל תשכח להוסיף את הספרה שנשאת מהשלב הקודם.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_11_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשיכי לספרת העשרות: חברי את ספרת העשרות של המספר הראשון עם ספרת העשרות של המספר השני, ואל תשכחי להוסיף את הספרה שנשאת מהשלב הקודם.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_12",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשך לספרת העשרות: חבר את ספרת העשרות של המספר הראשון עם ספרת העשרות של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_12_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשיכי לספרת העשרות: חברי את ספרת העשרות של המספר הראשון עם ספרת העשרות של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_13",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשך לספרת המאות: חבר את ספרת המאות של המספר הראשון עם ספרת המאות של המספר השני, ואל תשכח להוסיף את הספרה שנשאת מהשלב הקודם.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_13_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשיכי לספרת המאות: חברי את ספרת המאות של המספר הראשון עם ספרת המאות של המספר השני, ואל תשכחי להוסיף את הספרה שנשאת מהשלב הקודם.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_14",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשך לספרת המאות: חבר את ספרת המאות של המספר הראשון עם ספרת המאות של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_14_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשיכי לספרת המאות: חברי את ספרת המאות של המספר הראשון עם ספרת המאות של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_15",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשך לספרת האלפים: חבר את ספרת האלפים של המספר הראשון עם ספרת האלפים של המספר השני, ואל תשכח להוסיף את הספרה שנשאת מהשלב הקודם.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_15_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשיכי לספרת האלפים: חברי את ספרת האלפים של המספר הראשון עם ספרת האלפים של המספר השני, ואל תשכחי להוסיף את הספרה שנשאת מהשלב הקודם.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_16",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשך לספרת האלפים: חבר את ספרת האלפים של המספר הראשון עם ספרת האלפים של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_16_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "המשיכי לספרת האלפים: חברי את ספרת האלפים של המספר הראשון עם ספרת האלפים של המספר השני.",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_17",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריך עזרה עם חישוב ספרת העשרות?",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_17_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריכה עזרה עם חישוב ספרת העשרות?",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_18",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריך עזרה עם חישוב ספרת המאות?",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_18_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריכה עזרה עם חישוב ספרת המאות?",
+  "runtime": true
+ },
+ {
+  "id": "ui_2.5_notebook_19",
+  "speaker": "מספר הרמזים",
+  "to": "שחקן",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריך עזרה עם חישוב ספרת האלפים?",
+  "runtime": false
+ },
+ {
+  "id": "ui_2.5_notebook_19_female",
+  "speaker": "מספר הרמזים",
+  "to": "שחקנית",
+  "owner": "Chapter 2.5 arithmetic notebook",
+  "text": "צריכה עזרה עם חישוב ספרת האלפים?",
+  "runtime": false
+ }
+]

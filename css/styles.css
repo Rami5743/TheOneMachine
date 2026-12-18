@@ -6755,3 +6755,25 @@ html[lang|="en"] .expl-truth-table td.expl-tt-sep {
   html .topbar .top-buttons .labeled-btn .nav-icon { display: none; }
   html .topbar .top-buttons .labeled-btn { padding-inline: 7px; }
 }
+
+/* Von Neumann's face at the tip of his worktable bubble's tail. The bubbles
+   point right, so the face sits to their right and the bubble moves left to
+   make room for it. */
+.clocked-intro-bubble,
+.subtraction-demo-speech {
+  --vn-face-w: 120px;
+  right: calc(44px + var(--vn-face-w) + 14px);
+}
+.clocked-intro-bubble { width: min(520px, calc(100% - 200px - var(--vn-face-w))); }
+.subtraction-demo-speech { width: min(640px, calc(100% - 64px - var(--vn-face-w))); }
+.vn-face {
+  position: absolute;
+  left: calc(100% + 24px);
+  /* Level with the bubble's top, so a one-line bubble's head stays on the board. */
+  top: -10px;
+  width: var(--vn-face-w);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.35));
+}

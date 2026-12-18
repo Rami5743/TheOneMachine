@@ -90,3 +90,99 @@ Einstein and Szilard therefore have Gemini's voices in this dialogue only.
 Slide 019's "גלינג גלינג." / "Ring ring." is not read aloud: its narration plays a 1940s telephone
 bell, synthesised by `sfx_phone_ring.py` (two gongs struck by a 20 Hz clapper, two rings), as
 `assets/audio/<lang>/ring-<hash>.mp3`, mapped to that text in both manifests. The bubble is unchanged.
+
+### Chapters 1.2–1.3 by Gemini
+All of 1.2 (020–051) and 1.3 (053–074) is recorded by Gemini and IN THE GAME (trimmed and normalised to -16 LUFS like 1.1, replacing the Azure takes in `manifest-he.json`; job list `jobs_he_gemini_12_13.json` in the session scratchpad). The originals:
+`recordings/gemini/1.2/` and `recordings/gemini/1.3/` (lossless FLAC of Gemini's original WAVs,
+`CATALOG.md`, Gemini's `README.txt`). Gemini's voices: Berkeley secretary = Leda, White House
+secretary = Kore, Roosevelt = Charon, Oppenheimer = Orus, von Neumann = Puck. Ask for these voices
+by name in later Gemini prompts.
+
+#### The prompt
+`docs/voice/gemini-prompt-1.2-1.3.md` asks Gemini for slides 020–074 (54 files, including the
+`_female` lines of 071–074 and the `_young` line of 051) and a `README.txt` in the zip naming the
+voice it chose for every character, so the same voices can be asked for later (the two secretaries
+in particular). The captions 018/052/064 (narrator) and the ring 019 are not in it.
+
+### Chapters 2.1–5.3 by Gemini (prompts ready, recordings pending)
+
+The batch procedure, prompt to game, is in `gemini narration archives/WORKFLOW.md`; the integration
+scripts are in `tools/voice/gemini/` (`prep_batch.py`, `join_map.py`, `commit_he.sh`).
+
+
+**2.1–2.4 is IN THE GAME** (approved by the user on 13 Dec 2026; job list `jobs_he_gemini_21_24.json`
+in the session scratchpad). Files taken from `gemini narration archives/`, later ones overriding:
+`dialogue_2.1-2.4-revised-part-1/2.zip` → `dialogue_2.1-2.4-corrections-only.zip` →
+`dialogue_2.1-2.4-075-male-fix.zip`; slide 101 comes from `dialogue_2.1-2.4-101-matched-statements.zip`.
+The five girl pronunciations of one shared text (092 בנית, 097 שבנית, 098 לך, 104 גמרת, 108 שלך)
+are under `♀<text>` keys (see "One text, two readings").
+
+**2.5 part 1 (115–124, without Livesay) is IN THE GAME** (job list `jobs_he_gemini_25a.json`):
+The base is `dialogue_2.5-revised-part-1.zip`. The nine approved takes in
+[the part 1 corrections ZIP](../../gemini%20narration%20archives/dialogue_2.5-revised-part-1-corrections-v3.zip)
+override the base: 115, 116 and 124 (female), and 120–122 (both versions).
+The female takes of 116 (לך) and 124 (שהבנת) use `♀` keys.
+
+**2.5 part 2 (125–136) is IN THE GAME** (job list `jobs_he_gemini_25b.json`):
+`dialogue_2.5-revised-part-2.zip`, plus the girl take of 134 (שלך) from `dialogue_2.5-gender.zip`.
+The [part 2 corrections ZIP](../../gemini%20narration%20archives/dialogue_2.5-revised-part-2-corrections.zip)
+overrides both versions of 135 and slide 136.
+**2.5 part 3, Naomi Livesay (57 lines) is IN THE GAME** (job list `jobs_he_gemini_25c.json`), from the six
+zips in `gemini narration archives/dialogue_2.5-livesay-approved/` (checksums in its SHA256SUMS.txt), file
+ids = the `livesay_*` ids of `gemini-batches/2.5-livesay.json`; the girl lines all differ in text, so no ♀ keys.
+The overlay commit now deletes only the files it replaced, never other unreferenced files.
+**2.6–3.3 (68 files) is IN THE GAME** (job list `jobs_he_gemini_2633.json`), assembled exactly as
+`gemini narration archives/dialogue_2.6-3.3-approved/README.md` says (base parts 1–4, then qa-fixes, then
+fixes-part-01..03, later names overwriting earlier) and checked against its SHA256SUMS.txt. The three
+`_female` files with no batch line (142, 144, 159) are girl-only keys (♀ + the shared text).
+**3.4–3.6: 18 of 20 versions are IN THE GAME** (job list `jobs_he_gemini_3436.json`). This batch comes as
+SENTENCES: `dialogue_3.4-3.6-approved/sentence-map.json` lists, per version, its sentence files in order
+(a `shared` sentence serves both genders). Each sentence is trimmed of edge silence and joined with a
+0.35 s pause, then loudness-normalised (scratchpad `join_map.py`). Before joining, the sentences of each
+version are checked to spell the game's text: 175 differs only in commas; 179 was held back because
+its sentence 5 says "קודם הייתי יכול" where the bubble said "היית יכול" / "היית יכולה"; on 17 December the
+bubble was changed to the recording's wording and both versions went in (`jobs_he_gemini_3436_179.json`).
+**4.1 (53 versions, 106 sentence files) is IN THE GAME** (job list `jobs_he_gemini_41.json`), from
+`gemini narration archives/dialogue_4.1-approved/` the same way as 3.4–3.6; every version spells the game's text
+exactly. Four versions are `<id>_female` with no batch line (194, 208, 226, 233): girl-only keys (♀ + shared
+text). 190's girl version (♀ key, job list `jobs_he_gemini_41_190f.json`) joins the approved sentences 1, 2, 4 with
+the separately approved `dialogue_gender-pronunciation-for-review/190_4.1_memory-works__03-female.wav`.
+Every remaining line of a human character (von Neumann, Oppenheimer, Feynman, Naomi Livesay) — story
+slides from 075 on plus their on-screen lines (Livesay's binary-booklet hints, the subtraction, clocked-NOT
+and Flip-Flop demos) — is split into eight prompts, kept in the folder `instructions for completion of human audio/` at the root of the repo: `instructions for completion of human audio/gemini-prompt-<batch>.md`, batches
+2.1-2.4, 2.5, 2.5-livesay, 2.6-3.3, 3.4-3.6, 4.1, 4.2-4.4, 5.1-5.3. Voices: von Neumann = Puck,
+Oppenheimer = Orus, Feynman = Sadachbia, Livesay = Sulafat.
+- `instructions for completion of human audio/gemini-batches/<batch>.json` — the lines (id → exact game text; `_female` = the girl's
+  version). On-screen lines have ids `ui_<chapter>_<what>_NN`; this file is the only map from those
+  ids back to their text, so keep it for the integration.
+- `instructions for completion of human audio/gemini-batches/<batch>.dir.json` — the reading directions; `GLOSSARY.txt` — shared
+  pronunciation (acronyms, bit strings, numbers, names).
+- `tools/voice/gp_build.py` builds the batches from the story inventory and the UI jobs;
+  `tools/voice/gp_assemble.py` writes the prompt files (both were run from the session scratchpad;
+  adjust their paths to re-run).
+- **Livesay's batch (`2.5-livesay`) is built by `tools/voice/gp_livesay.js`, NOT by `gp_build.py`.** The first
+  version (from `gp_build.py`) wrongly held the decimal-addition hints of the LIBRARY notebook (the
+  Stone-Millis book, `notebookHints`), which Livesay never says, and missed the bin→dec hint. Her lines are
+  exactly: the office line, the "next time" bubble, and `binHintList` of the binary booklet (where
+  `livesayHere()` shows her portrait) — binadd 1–3, dec2bin 1–3, and the bin→dec hint for every value
+  `nthBinValue` can give (41–63 with ≥3 one-bits, plus `BIN2DEC_HARDCODED`), each with the girl text the page
+  shows. Zip: `dialogue_2.5-livesay-v2.zip`; ids `livesay_*`.
+- Left out on purpose: the red teaser "ג'ון לא אמר לך את כל האמת..." (not von Neumann's line) and
+  the hint note "(לחיצה על "הפעל רמז" תמחק את מה שעשית)" (an interface note).
+
+### Everything else in Hebrew by Gemini (prompts ready, recordings pending)
+The narrator and the non-human characters — every text the game now plays with an Azure recording
+that no earlier Gemini prompt covers (1,635 lines) — are in 31 prompts in the folder
+`instructions for completion of remaining hebrew audio/` (README.md there lists them). Voices:
+narrator = Erinome, Nand = Achird, the assembler gnome = Algenib, bus = Alnilam,
+splitter = Zubenelgenubi, pins = Umbriel. The narrator's lines are grouped by kind (task
+requirements, hints, solution steps, explanations, program tests, messages), one reading direction
+per group; the characters' lines have one direction each. `gemini-batches/<batch>.json` maps every
+file id to its exact game text. Built by `tools/voice/gr_assemble.py items.json <folder>`.
+
+## One text, two readings (boy / girl)
+
+Some Hebrew texts are spelled the same for a boy and a girl but said differently (בנית: banita /
+banit). The manifest holds the boy's take under the text and the girl's under "♀" + the text;
+`js/voice-audio.js` plays the "♀" take when the player is a girl (app.js calls
+`VoiceAudio.setFemale()` on every render) and falls back to the plain key otherwise.

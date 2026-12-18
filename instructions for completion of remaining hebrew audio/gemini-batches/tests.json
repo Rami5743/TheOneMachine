@@ -1,0 +1,114 @@
+[
+ {
+  "id": "tests_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_LOOP_TEST",
+  "text": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שכתבת. התוכנה לא נגמרת."
+ },
+ {
+  "id": "tests_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_LOOP_TEST",
+  "text": "עדיין לא כתבת אף פקודה."
+ },
+ {
+  "id": "tests_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_LOOP_TEST",
+  "text": "התוכנה נטענת לזיכרון התוכנה"
+ },
+ {
+  "id": "tests_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_LOOP_TEST",
+  "text": "בודקים אם המכונה עדיין בתוך הפקודות"
+ },
+ {
+  "id": "tests_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_COUNT_TEST",
+  "text": "המכונה איפסה את Out0 וספרה ממנו והלאה, מספר אחרי מספר, בלי לעצור."
+ },
+ {
+  "id": "tests_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_COUNT_TEST",
+  "text": "בודקים את סדרת המספרים שיצאה ב-Out0"
+ },
+ {
+  "id": "tests_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_COUNT_TO_TEST",
+  "text": "התוכנה ספרה מ-0 עד המספר שב-In0, הראתה את כל המספרים בדרך, ונעצרה עליו."
+ },
+ {
+  "id": "tests_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_COUNT_TO_TEST",
+  "text": "בודקים על מה נעצר Out0"
+ },
+ {
+  "id": "tests_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_MULTIPLY_TEST",
+  "text": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המכפלה של In0 ב-In1 ונעצרה."
+ },
+ {
+  "id": "tests_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_MULTIPLY_TEST",
+  "text": "בודקים מה יצא ב-Out0"
+ },
+ {
+  "id": "tests_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_CALC_TEST",
+  "text": "בכל חמש הפעולות שנבדקו התוכנה כתבה ב-Out0 את התשובה הנכונה ונעצרה."
+ },
+ {
+  "id": "tests_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_MULTIPLY_TEST",
+  "text": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המנה השלמה של In0 ב-In1 ונעצרה."
+ },
+ {
+  "id": "tests_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_TEST",
+  "text": "התוכנה החזירה את התוצאה הנכונה בכל הבדיקות."
+ },
+ {
+  "id": "tests_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_TEST",
+  "text": "הריסט מתנתק, והממירים מתחברים ל-In0 ול-Out0"
+ },
+ {
+  "id": "tests_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_TEST",
+  "text": "בודקים את Out0"
+ },
+ {
+  "id": "tests_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "PROGRAM_TEST",
+  "text": "הריסט מתחבר מחדש, והמספר בקלט מתחלף"
+ }
+]

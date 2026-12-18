@@ -1,0 +1,772 @@
+{
+  "chapter_batch": "5.1-5.3",
+  "sample_rate_hz": 24000,
+  "clips": {
+    "266_5.1_we-will-demonstrate": [
+      {
+        "file": "266_5.1_we-will-demonstrate__01-shared.wav",
+        "text": "אנחנו נצטרך להדגים את היכולת של המכונה שלנו.",
+        "role": "shared"
+      },
+      {
+        "file": "266_5.1_we-will-demonstrate__02-male.wav",
+        "text": "אתה תתכנת אותה.",
+        "role": "male"
+      },
+      {
+        "file": "266_5.1_we-will-demonstrate__03-male.wav",
+        "text": "זאת אומרת שאתה תכתוב רצף של פקודות שיאפשר למכונה הזאת לעשות כל מיני דברים.",
+        "role": "male"
+      }
+    ],
+    "266_5.1_we-will-demonstrate_female": [
+      {
+        "file": "266_5.1_we-will-demonstrate__01-shared.wav",
+        "text": "אנחנו נצטרך להדגים את היכולת של המכונה שלנו.",
+        "role": "shared"
+      },
+      {
+        "file": "266_5.1_we-will-demonstrate__02-female.wav",
+        "text": "את תתכנתי אותה.",
+        "role": "female"
+      },
+      {
+        "file": "266_5.1_we-will-demonstrate__03-female.wav",
+        "text": "זאת אומרת שאת תכתבי רצף של פקודות שיאפשר למכונה הזאת לעשות כל מיני דברים.",
+        "role": "female"
+      }
+    ],
+    "267_5.1_ibm-machines": [
+      {
+        "file": "267_5.1_ibm-machines__01-single.wav",
+        "text": "לפני כמה חודשים הגיעו לכאן מכונות חישוב של IBM.",
+        "role": "single"
+      },
+      {
+        "file": "267_5.1_ibm-machines__02-single.wav",
+        "text": "אנחנו נראה שהמכונה שלנו יכולה לעשות את אותם הדברים, ועוד.",
+        "role": "single"
+      }
+    ],
+    "268_5.1_babbage-lovelace": [
+      {
+        "file": "268_5.1_babbage-lovelace__01-single.wav",
+        "text": "לפני יותר ממאה שנה צ'ארלס בבג' ועדה לאבלייס דמיינו מכונה כמו שלנו.",
+        "role": "single"
+      },
+      {
+        "file": "268_5.1_babbage-lovelace__02-single.wav",
+        "text": "הם לא יכלו לבנות אותה אז, אבל הם יכלו לכתוב עבורה תוכנות ולדמיין איך הן יעבדו.",
+        "role": "single"
+      },
+      {
+        "file": "268_5.1_babbage-lovelace__03-single.wav",
+        "text": "הם הבינו שאחד היתרונות הגדולים של מכונה על אדם היא שהמכונה יכולה לעשות שוב ושוב את אותה פעולה בלי להתעייף ובלי לטעות.",
+        "role": "single"
+      }
+    ],
+    "269_5.1_jump-back-loop": [
+      {
+        "file": "269_5.1_jump-back-loop__01-single.wav",
+        "text": "אצלנו הדרך לגרום למכונה לעשות את אותו הרצף של פקודות שוב ושוב היא לבצע קפיצה בסוף הרצף לתחילת הרצף.",
+        "role": "single"
+      },
+      {
+        "file": "269_5.1_jump-back-loop__02-single.wav",
+        "text": "אז המכונה תחזור שוב ושוב על אותם הפקודות עד אינסוף.",
+        "role": "single"
+      },
+      {
+        "file": "269_5.1_jump-back-loop__03-single.wav",
+        "text": "עדה לאבלייס קראה לזה מחזור.",
+        "role": "single"
+      },
+      {
+        "file": "269_5.1_jump-back-loop__04-single.wav",
+        "text": "אנחנו נקרא לזה לולאה.",
+        "role": "single"
+      }
+    ],
+    "270_5.1_memory-changes": [
+      {
+        "file": "270_5.1_memory-changes__01-single.wav",
+        "text": "הרבה פעמים אנחנו לא באמת רוצים שהלולאה תעשה בדיוק אותו הדבר כל פעם, אלא פעולה דומה.",
+        "role": "single"
+      },
+      {
+        "file": "270_5.1_memory-changes__02-single.wav",
+        "text": "זה קצת בעיה, כי אנחנו לא יכולים לשנות את הפקודות שנתנו למחשב אחרי שהרצנו אותו.",
+        "role": "single"
+      },
+      {
+        "file": "270_5.1_memory-changes__03-single.wav",
+        "text": "אבל הפעולות של המחשב משנות את מה שיש בזיכרון שלו, ולכן, בכל פעם הפקודות פועלות על דברים אחרים ויכולות להביא לתוצאות שונות, כך שבפועל נוכל לקבל משהו חדש בכל פעם שהלולאה תעבור.",
+        "role": "single"
+      }
+    ],
+    "271_5.1_conditional-jump": [
+      {
+        "file": "271_5.1_conditional-jump__01-single.wav",
+        "text": "הרבה פעמים אנחנו לא באמת רוצים שהלולאה תימשך עד אינסוף.",
+        "role": "single"
+      },
+      {
+        "file": "271_5.1_conditional-jump__02-single.wav",
+        "text": "לכן במקום לבצע קפיצה בסוף לולאה לתחילתה, אנחנו נוכל לבצע קפיצה מותנית.",
+        "role": "single"
+      },
+      {
+        "file": "271_5.1_conditional-jump__03-single.wav",
+        "text": "נבדוק תנאי מסוים ונקפוץ לתחילת הלולאה רק אם הוא מתקיים.",
+        "role": "single"
+      },
+      {
+        "file": "271_5.1_conditional-jump__04-single.wav",
+        "text": "אם לא נמשיך הלאה ובכך נסיים את הלולאה.",
+        "role": "single"
+      },
+      {
+        "file": "271_5.1_conditional-jump__05-single.wav",
+        "text": "זה אומר שהלולאה בפועל תתקיים מספר מסוים של פעמים, ואז התוכנה תמשיך.",
+        "role": "single"
+      }
+    ],
+    "272_5.1_why-loops": [
+      {
+        "file": "272_5.1_why-loops__01-male.wav",
+        "text": "אתה תראה שעם לולאות אפשר לעשות לא מעט חישובים שאחרת היה הרבה יותר קשה לעשות.",
+        "role": "male"
+      },
+      {
+        "file": "272_5.1_why-loops__02-male.wav",
+        "text": "למשל, אתה כבר כתבת תוכנה שמכפילה מספר פי 8.",
+        "role": "male"
+      },
+      {
+        "file": "272_5.1_why-loops__03-male.wav",
+        "text": "בשביל זה היית צריך לחזור על אותה הפקודה 8 פעמים.",
+        "role": "male"
+      },
+      {
+        "file": "272_5.1_why-loops__04-male.wav",
+        "text": "אבל מה אם היית צריך להכפיל במספר גדול יותר, למשל 1017?",
+        "role": "male"
+      },
+      {
+        "file": "272_5.1_why-loops__05-male.wav",
+        "text": "היית צריך לכתוב תוכנה עם 1017 שורות זהות?",
+        "role": "male"
+      },
+      {
+        "file": "272_5.1_why-loops__06-male.wav",
+        "text": "מה אם לא היית יודע מראש במה אתה נדרש להכפיל, אלא זה היה עוד נתון שמישהו מכניס למחשב?",
+        "role": "male"
+      },
+      {
+        "file": "272_5.1_why-loops__07-male.wav",
+        "text": "אתה הרי לא רוצה לשנות את התוכנה כל פעם שמשנים את הנתונים.",
+        "role": "male"
+      },
+      {
+        "file": "272_5.1_why-loops__08-male.wav",
+        "text": "כאן בדיוק הלולאות יכולות לעזור לך.",
+        "role": "male"
+      }
+    ],
+    "272_5.1_why-loops_female": [
+      {
+        "file": "272_5.1_why-loops__01-female.wav",
+        "text": "את תראי שעם לולאות אפשר לעשות לא מעט חישובים שאחרת היה הרבה יותר קשה לעשות.",
+        "role": "female"
+      },
+      {
+        "file": "272_5.1_why-loops__02-female.wav",
+        "text": "למשל, את כבר כתבת תוכנה שמכפילה מספר פי 8.",
+        "role": "female"
+      },
+      {
+        "file": "272_5.1_why-loops__03-female.wav",
+        "text": "בשביל זה היית צריכה לחזור על אותה הפקודה 8 פעמים.",
+        "role": "female"
+      },
+      {
+        "file": "272_5.1_why-loops__04-female.wav",
+        "text": "אבל מה אם היית צריכה להכפיל במספר גדול יותר, למשל 1017?",
+        "role": "female"
+      },
+      {
+        "file": "272_5.1_why-loops__05-female.wav",
+        "text": "היית צריכה לכתוב תוכנה עם 1017 שורות זהות?",
+        "role": "female"
+      },
+      {
+        "file": "272_5.1_why-loops__06-female.wav",
+        "text": "מה אם לא היית יודעת מראש במה את נדרשת להכפיל, אלא זה היה עוד נתון שמישהו מכניס למחשב?",
+        "role": "female"
+      },
+      {
+        "file": "272_5.1_why-loops__07-female.wav",
+        "text": "את הרי לא רוצה לשנות את התוכנה כל פעם שמשנים את הנתונים.",
+        "role": "female"
+      },
+      {
+        "file": "272_5.1_why-loops__08-female.wav",
+        "text": "כאן בדיוק הלולאות יכולות לעזור לך.",
+        "role": "female"
+      }
+    ],
+    "273_5.1_reset-keeps-memory": [
+      {
+        "file": "273_5.1_reset-keeps-memory__01-shared.wav",
+        "text": "דבר אחרון.",
+        "role": "shared"
+      },
+      {
+        "file": "273_5.1_reset-keeps-memory__02-male.wav",
+        "text": "שים לב שכשאנחנו מחברים את הריסט אז הזיכרון והרגיסטרים לא נמחקים.",
+        "role": "male"
+      },
+      {
+        "file": "273_5.1_reset-keeps-memory__03-shared.wav",
+        "text": "מכיוון שאנחנו מפעילים על המחשב כל מיני תוכנות, אנחנו לא יכולים לדעת מה עשו הקודמות, ולכן אנחנו כבר לא יכולים להניח שהכל היה במצב 0 לפני שהתוכנה התחילה לרוץ.",
+        "role": "shared"
+      }
+    ],
+    "273_5.1_reset-keeps-memory_female": [
+      {
+        "file": "273_5.1_reset-keeps-memory__01-shared.wav",
+        "text": "דבר אחרון.",
+        "role": "shared"
+      },
+      {
+        "file": "273_5.1_reset-keeps-memory__02-female.wav",
+        "text": "שימי לב שכשאנחנו מחברים את הריסט אז הזיכרון והרגיסטרים לא נמחקים.",
+        "role": "female"
+      },
+      {
+        "file": "273_5.1_reset-keeps-memory__03-shared.wav",
+        "text": "מכיוון שאנחנו מפעילים על המחשב כל מיני תוכנות, אנחנו לא יכולים לדעת מה עשו הקודמות, ולכן אנחנו כבר לא יכולים להניח שהכל היה במצב 0 לפני שהתוכנה התחילה לרוץ.",
+        "role": "shared"
+      }
+    ],
+    "275_5.1_here-are-the-tasks": [
+      {
+        "file": "275_5.1_here-are-the-tasks__01-male.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "male"
+      }
+    ],
+    "278_5.2_choose-operation": [
+      {
+        "file": "278_5.2_choose-operation__01-single.wav",
+        "text": "מצויין.",
+        "role": "single"
+      },
+      {
+        "file": "278_5.2_choose-operation__02-single.wav",
+        "text": "נראה שהכל עובד.",
+        "role": "single"
+      },
+      {
+        "file": "278_5.2_choose-operation__03-single.wav",
+        "text": "עכשיו אנחנו רוצים להדגים שהמכונה שלנו יכולה לעשות הרבה דברים שונים.",
+        "role": "single"
+      },
+      {
+        "file": "278_5.2_choose-operation__04-single.wav",
+        "text": "אנחנו רוצים לאפשר לבחור איזה פעולה עושים.",
+        "role": "single"
+      },
+      {
+        "file": "278_5.2_choose-operation__05-single.wav",
+        "text": "נחבר עוד פורט בו נכניס את הפעולה למכונה.",
+        "role": "single"
+      },
+      {
+        "file": "278_5.2_choose-operation__06-single.wav",
+        "text": "זה יהיה משהו כמו ה-ALU שלנו אבל עם פעולות מתקדמות יותר, כמו כפל וחילוק.",
+        "role": "single"
+      }
+    ],
+    "279_5.2_two-cases": [
+      {
+        "file": "279_5.2_two-cases__01-single.wav",
+        "text": "בשביל זה נצטרך לגרום למכונה לעבוד באופן שונה במקרים שונים.",
+        "role": "single"
+      },
+      {
+        "file": "279_5.2_two-cases__02-single.wav",
+        "text": "זה עוד מקרה שבו נשתמש בקפיצה מותנית.",
+        "role": "single"
+      },
+      {
+        "file": "279_5.2_two-cases__03-single.wav",
+        "text": "נניח שיש לנו 2 מקרים שבכל אחד מהם אנחנו רוצים לעשות משהו אחר.",
+        "role": "single"
+      },
+      {
+        "file": "279_5.2_two-cases__04-single.wav",
+        "text": "אנחנו יכולים לעשות חישוב שבודק האם אנחנו במקרה הראשון ואם כן אז לקפוץ למקום שבו עושים את המקרה הראשון.",
+        "role": "single"
+      },
+      {
+        "file": "279_5.2_two-cases__05-single.wav",
+        "text": "אם לא, להמשיך ולעשות את השני.",
+        "role": "single"
+      },
+      {
+        "file": "279_5.2_two-cases__06-single.wav",
+        "text": "בסוף צריך לזכור לדלג מעל המקרה הראשון אם עשינו את השני כדי לא לעשות את שניהם.",
+        "role": "single"
+      }
+    ],
+    "281_5.2_good-luck": [
+      {
+        "file": "281_5.2_good-luck__01-single.wav",
+        "text": "בהצלחה",
+        "role": "single"
+      }
+    ],
+    "283_5.2_all-works": [
+      {
+        "file": "283_5.2_all-works__01-shared.wav",
+        "text": "מצוין!",
+        "role": "shared"
+      },
+      {
+        "file": "283_5.2_all-works__02-shared.wav",
+        "text": "הכל עובד.",
+        "role": "shared"
+      },
+      {
+        "file": "283_5.2_all-works__03-shared.wav",
+        "text": "מחר בבוקר נציג הכל לרוברט.",
+        "role": "shared"
+      },
+      {
+        "file": "283_5.2_all-works__04-male.wav",
+        "text": "תבוא בשמונה לוודא שהכול מוכן.",
+        "role": "male"
+      },
+      {
+        "file": "283_5.2_all-works__05-shared.wav",
+        "text": "אני אגיע עם רוברט בסביבות שמונה וחצי.",
+        "role": "shared"
+      }
+    ],
+    "283_5.2_all-works_female": [
+      {
+        "file": "283_5.2_all-works__01-shared.wav",
+        "text": "מצוין!",
+        "role": "shared"
+      },
+      {
+        "file": "283_5.2_all-works__02-shared.wav",
+        "text": "הכל עובד.",
+        "role": "shared"
+      },
+      {
+        "file": "283_5.2_all-works__03-shared.wav",
+        "text": "מחר בבוקר נציג הכל לרוברט.",
+        "role": "shared"
+      },
+      {
+        "file": "283_5.2_all-works__04-female.wav",
+        "text": "תבואי בשמונה לוודא שהכול מוכן.",
+        "role": "female"
+      },
+      {
+        "file": "283_5.2_all-works__05-shared.wav",
+        "text": "אני אגיע עם רוברט בסביבות שמונה וחצי.",
+        "role": "shared"
+      }
+    ],
+    "286_5.3_who-is-he": [
+      {
+        "file": "286_5.3_who-is-he__01-male.wav",
+        "text": "ג'ון, מי זה הבחור הזה, ולמה אני לא רואה עליו אישור כניסה?",
+        "role": "male"
+      }
+    ],
+    "286_5.3_who-is-he_female": [
+      {
+        "file": "286_5.3_who-is-he__01-female.wav",
+        "text": "ג'ון, מי זאת הבחורה הזאת, ולמה אני לא רואה עליה אישור כניסה?",
+        "role": "female"
+      }
+    ],
+    "287_5.3_recruited": [
+      {
+        "file": "287_5.3_recruited__01-male.wav",
+        "text": "הוא הסתובב כאן באזור, אז גייסתי אותו לבנות את המכונה הזאת.",
+        "role": "male"
+      }
+    ],
+    "287_5.3_recruited_female": [
+      {
+        "file": "287_5.3_recruited__01-female.wav",
+        "text": "היא הסתובבה כאן באזור, אז גייסתי אותה לבנות את המכונה הזאת.",
+        "role": "female"
+      }
+    ],
+    "288_5.3_no-clearance": [
+      {
+        "file": "288_5.3_no-clearance__01-male.wav",
+        "text": "הבאת לכאן אזרח בלי שום סיווג!?",
+        "role": "male"
+      },
+      {
+        "file": "288_5.3_no-clearance__02-shared.wav",
+        "text": "ועוד לחדר רדיואקטיבי!?",
+        "role": "shared"
+      },
+      {
+        "file": "288_5.3_no-clearance__03-shared.wav",
+        "text": "אתה יודע מה הגנרל גרובס יעשה לנו אם הוא יגלה!?",
+        "role": "shared"
+      }
+    ],
+    "288_5.3_no-clearance_female": [
+      {
+        "file": "288_5.3_no-clearance__01-female.wav",
+        "text": "הבאת לכאן אזרחית בלי שום סיווג!?",
+        "role": "female"
+      },
+      {
+        "file": "288_5.3_no-clearance__02-shared.wav",
+        "text": "ועוד לחדר רדיואקטיבי!?",
+        "role": "shared"
+      },
+      {
+        "file": "288_5.3_no-clearance__03-shared.wav",
+        "text": "אתה יודע מה הגנרל גרובס יעשה לנו אם הוא יגלה!?",
+        "role": "shared"
+      }
+    ],
+    "289_5.3_keep-quiet": [
+      {
+        "file": "289_5.3_keep-quiet__01-single.wav",
+        "text": "אז אולי עדיף שלא יגלה בינתיים?",
+        "role": "single"
+      }
+    ],
+    "290_5.3_groves-security": [
+      {
+        "file": "290_5.3_groves-security__01-male.wav",
+        "text": "בכל מקרה, הביטחון הוא באחריותו, אז אם הבחור הזה הגיע לכאן בלי סיווג אז זה אחריות של גרובס, ואם יש לו סיווג אז אין בעיה.",
+        "role": "male"
+      },
+      {
+        "file": "290_5.3_groves-security__02-shared.wav",
+        "text": "זה לא אחריות שלי לעשות בדיקה ביטחונית.",
+        "role": "shared"
+      }
+    ],
+    "290_5.3_groves-security_female": [
+      {
+        "file": "290_5.3_groves-security__01-female.wav",
+        "text": "בכל מקרה, הביטחון הוא באחריותו, אז אם הבחורה הזאת הגיעה לכאן בלי סיווג אז זה אחריות של גרובס, ואם יש לה סיווג אז אין בעיה.",
+        "role": "female"
+      },
+      {
+        "file": "290_5.3_groves-security__02-shared.wav",
+        "text": "זה לא אחריות שלי לעשות בדיקה ביטחונית.",
+        "role": "shared"
+      }
+    ],
+    "291_5.3_groves-radiation": [
+      {
+        "file": "291_5.3_groves-radiation__01-single.wav",
+        "text": "הרדיואקטיביות אגב אף פעם לא הדאיגה את גרובס.",
+        "role": "single"
+      },
+      {
+        "file": "291_5.3_groves-radiation__02-single.wav",
+        "text": "הוא תמיד אומר שזה המצאה של מדענים כדי לא לתת לאנשי צבא להסתובב להם בין הרגליים.",
+        "role": "single"
+      }
+    ],
+    "292_5.3_not-how-it-works": [
+      {
+        "file": "292_5.3_not-how-it-works__01-single.wav",
+        "text": "ג'ון, אתה יודע שזה לא עובד כך...",
+        "role": "single"
+      }
+    ],
+    "293_5.3_let-me-show": [
+      {
+        "file": "293_5.3_let-me-show__01-single.wav",
+        "text": "בסדר, אבל לפני שאתה תולה אותי, תן לי להציג לך את המכונה?",
+        "role": "single"
+      }
+    ],
+    "294_5.3_well": [
+      {
+        "file": "294_5.3_well__01-single.wav",
+        "text": "טוב...",
+        "role": "single"
+      }
+    ],
+    "295_5.3_show-instructions": [
+      {
+        "file": "295_5.3_show-instructions__01-single.wav",
+        "text": "תראה, כאן אנחנו שמים את ההוראות שלה.",
+        "role": "single"
+      }
+    ],
+    "296_5.3_show-operation": [
+      {
+        "file": "296_5.3_show-operation__01-single.wav",
+        "text": "כאן את הפעולה שאנחנו רוצים לעשות.",
+        "role": "single"
+      }
+    ],
+    "297_5.3_show-multiply": [
+      {
+        "file": "297_5.3_show-multiply__01-single.wav",
+        "text": "עכשיו זה על כפל.",
+        "role": "single"
+      }
+    ],
+    "298_5.3_show-numbers": [
+      {
+        "file": "298_5.3_show-numbers__01-single.wav",
+        "text": "וכאן את המספרים שאנחנו רוצים לעשות עליהם את הפעולה.",
+        "role": "single"
+      }
+    ],
+    "299_5.3_show-result": [
+      {
+        "file": "299_5.3_show-result__01-single.wav",
+        "text": "כאן יוצאת התוצאה.",
+        "role": "single"
+      }
+    ],
+    "300_5.3_ibm-multiplier": [
+      {
+        "file": "300_5.3_ibm-multiplier__01-single.wav",
+        "text": "זה יפה, אבל בדיוק קנינו מכונת כפל מ-IBM, מה אנחנו צריכים עוד אחת?",
+        "role": "single"
+      }
+    ],
+    "301_5.3_not-only-multiply": [
+      {
+        "file": "301_5.3_not-only-multiply__01-single.wav",
+        "text": "זה עושה לא רק כפל.",
+        "role": "single"
+      }
+    ],
+    "302_5.3_show-divide": [
+      {
+        "file": "302_5.3_show-divide__01-single.wav",
+        "text": "תראה, כאן אנחנו יכולים לעשות גם חילוק.",
+        "role": "single"
+      }
+    ],
+    "303_5.3_interesting": [
+      {
+        "file": "303_5.3_interesting__01-single.wav",
+        "text": "מעניין...",
+        "role": "single"
+      }
+    ],
+    "304_5.3_anything-explained": [
+      {
+        "file": "304_5.3_anything-explained__01-single.wav",
+        "text": "אבל זה לא העניין העיקרי, אנחנו יכולים לעשות כל דבר שאנחנו יכולים להסביר בצורה מסודרת.",
+        "role": "single"
+      }
+    ],
+    "305_5.3_instructions-for-it": [
+      {
+        "file": "305_5.3_instructions-for-it__01-single.wav",
+        "text": "בשביל זה יש לנו את ההוראות.",
+        "role": "single"
+      }
+    ],
+    "306_5.3_one-machine": [
+      {
+        "file": "306_5.3_one-machine__01-single.wav",
+        "text": "היא יכולה לעשות כל מה שנגיד לה.",
+        "role": "single"
+      },
+      {
+        "file": "306_5.3_one-machine__02-single.wav",
+        "text": "זאת מכונה אחת שתחליף את כל מכונות החישוב.",
+        "role": "single"
+      }
+    ],
+    "307_5.3_from-prison": [
+      {
+        "file": "307_5.3_from-prison__01-single.wav",
+        "text": "וואו, זו באמת מכונה מדהימה.",
+        "role": "single"
+      },
+      {
+        "file": "307_5.3_from-prison__02-single.wav",
+        "text": "היא יכולה לשנות את העולם, חבל רק שלא נוכל לראות את זה מהכלא...",
+        "role": "single"
+      }
+    ],
+    "308_5.3_inefficient": [
+      {
+        "file": "308_5.3_inefficient__01-single.wav",
+        "text": "מכונה פנטסטית, רק למה כתבתם הוראות כל-כך לא יעילות?",
+        "role": "single"
+      },
+      {
+        "file": "308_5.3_inefficient__02-single.wav",
+        "text": "בזמן שהיא מכפילה 2 מספרים תלת-ספרתיים, אני יכול לעשות את זה 3 פעמים בראש...",
+        "role": "single"
+      }
+    ],
+    "309_5.3_lead-programming": [
+      {
+        "file": "309_5.3_lead-programming__01-single.wav",
+        "text": "זה מצוין שאתה אומר את זה.",
+        "role": "single"
+      },
+      {
+        "file": "309_5.3_lead-programming__02-single.wav",
+        "text": "מה דעתך על להוביל את צוות התכנות של המכונה?",
+        "role": "single"
+      },
+      {
+        "file": "309_5.3_lead-programming__03-single.wav",
+        "text": "אתה תוכל לתת לה את ההוראות הכי יעילות שתרצה.",
+        "role": "single"
+      }
+    ],
+    "310_5.3_want-livesay": [
+      {
+        "file": "310_5.3_want-livesay__01-single.wav",
+        "text": "אמ... אה... אני אשמח.",
+        "role": "single"
+      },
+      {
+        "file": "310_5.3_want-livesay__02-single.wav",
+        "text": "אבל אני רוצה את נעמי לייבסיי איתי.",
+        "role": "single"
+      }
+    ],
+    "311_5.3_brilliant": [
+      {
+        "file": "311_5.3_brilliant__01-single.wav",
+        "text": "אני מזמן אמרתי לרוברט, שבחורה מבריקה כזאת לא הייתה צריכה לבזבז את הזמן על תואר במתמטיקה, היא הייתה צריכה להיות פיזיקאית.",
+        "role": "single"
+      }
+    ],
+    "312_5.3_revolution": [
+      {
+        "file": "312_5.3_revolution__01-single.wav",
+        "text": "אבל, עם הכישורים שלה, כאן היא תוכל לעשות מהפכה של ממש.",
+        "role": "single"
+      }
+    ],
+    "313_5.3_me-too-math": [
+      {
+        "file": "313_5.3_me-too-math__01-single.wav",
+        "text": "אתה יודע שגם אני למדתי מתמטיקה?",
+        "role": "single"
+      }
+    ],
+    "314_5.3_you-dont-count": [
+      {
+        "file": "314_5.3_you-dont-count__01-single.wav",
+        "text": "אהא-אא, טוב, אתה לא נחשב...",
+        "role": "single"
+      }
+    ],
+    "315_5.3_focus": [
+      {
+        "file": "315_5.3_focus__01-single.wav",
+        "text": "חברים, להתמקד.",
+        "role": "single"
+      },
+      {
+        "file": "315_5.3_focus__02-single.wav",
+        "text": "דיק, אתה תעבוד עם לייבסיי על התוכנות למכונה המדהימה הזאת.",
+        "role": "single"
+      },
+      {
+        "file": "315_5.3_focus__03-single.wav",
+        "text": "אני מניח שג'וליוס אשקין יוכל להחליף אותך בניהול צוות 4.",
+        "role": "single"
+      },
+      {
+        "file": "315_5.3_focus__04-single.wav",
+        "text": "אבל אני צריך מישהו שיחליף את לייבסיי.",
+        "role": "single"
+      }
+    ],
+    "316_5.3_ewing": [
+      {
+        "file": "316_5.3_ewing__01-single.wav",
+        "text": "פרופסור אופנהיימר, אני חושבת שאלינור יואינג תוכל לעשות עבודה מצוינת.",
+        "role": "single"
+      },
+      {
+        "file": "316_5.3_ewing__02-single.wav",
+        "text": "היא אמנם חדשה, אבל היא הבן אדם החזק ביותר בצוות שלי.",
+        "role": "single"
+      }
+    ],
+    "317_5.3_approved": [
+      {
+        "file": "317_5.3_approved__01-single.wav",
+        "text": "מצוין.",
+        "role": "single"
+      },
+      {
+        "file": "317_5.3_approved__02-single.wav",
+        "text": "אני מאשר.",
+        "role": "single"
+      }
+    ],
+    "318_5.3_one-more-request": [
+      {
+        "file": "318_5.3_one-more-request__01-shared.wav",
+        "text": "יש לי עוד בקשה אחת.",
+        "role": "shared"
+      },
+      {
+        "file": "318_5.3_one-more-request__02-male.wav",
+        "text": "אני רוצה את הבחור שבנה את המכונה לצוות החדש שלי.",
+        "role": "male"
+      }
+    ],
+    "318_5.3_one-more-request_female": [
+      {
+        "file": "318_5.3_one-more-request__01-shared.wav",
+        "text": "יש לי עוד בקשה אחת.",
+        "role": "shared"
+      },
+      {
+        "file": "318_5.3_one-more-request__02-female.wav",
+        "text": "אני רוצה את הבחורה שבנתה את המכונה לצוות החדש שלי.",
+        "role": "female"
+      }
+    ],
+    "319_5.3_your-call": [
+      {
+        "file": "319_5.3_your-call__01-single.wav",
+        "text": "ג'ון, החלטה שלך.",
+        "role": "single"
+      }
+    ],
+    "320_5.3_deal": [
+      {
+        "file": "320_5.3_deal__01-single.wav",
+        "text": "קיבלת.",
+        "role": "single"
+      }
+    ],
+    "275_5.1_here-are-the-tasks_female": [
+      {
+        "file": "275_5.1_here-are-the-tasks__01-female.wav",
+        "text": "הנה המשימות שלך.",
+        "role": "female"
+      }
+    ]
+  }
+}

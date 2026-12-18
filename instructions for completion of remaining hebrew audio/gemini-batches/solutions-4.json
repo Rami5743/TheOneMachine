@@ -1,0 +1,492 @@
+[
+ {
+  "id": "solutions-4_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כך שאפשר להחליף אותם ב־Nand ולחסוך."
+ },
+ {
+  "id": "solutions-4_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "קיבלנו עוד פתרון."
+ },
+ {
+  "id": "solutions-4_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עוד דרך לחשוב על הפתרון הזה היא שגם Nand וגם Or מוציאים 0 רק במקרה אחד. ההבדל ביניהם הוא שאצל Or המקרה הזה הוא כששתי הכניסות הן 0, ואצל Nand המקרה הזה הוא כששתי הכניסות הן 1. ה־Not-ים בהתחלה מחליפים בין המקרים."
+ },
+ {
+  "id": "solutions-4_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כך אנו יכולים לעשות Or באמצעות Nand."
+ },
+ {
+  "id": "solutions-4_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כדי לבדוק ששלוש הכניסות הן 1, נתחיל משתי הכניסות הראשונות. נחבר אותן ל־And."
+ },
+ {
+  "id": "solutions-4_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה של ה־And הראשון היא 1 רק אם שתי הכניסות הראשונות הן 1."
+ },
+ {
+  "id": "solutions-4_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עכשיו נשאר לבדוק שגם הכניסה השלישית היא 1. לכן נחבר את היציאה של ה־And הראשון ואת הכניסה השלישית ל־And נוסף."
+ },
+ {
+  "id": "solutions-4_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה של ה־And השני היא 1 רק אם שתי הכניסות שלו הן 1, כלומר רק אם שלוש הכניסות המקוריות הן 1. לכן נוציא אותה החוצה מהכרטיס."
+ },
+ {
+  "id": "solutions-4_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "בפתרון הראשון נתחיל משתי הכניסות הראשונות. נחבר את הכניסות 1 ו־2 ל־Or."
+ },
+ {
+  "id": "solutions-4_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה של ה־Or הראשון היא 1 אם הכניסה הראשונה היא 1 או שהכניסה השנייה היא 1."
+ },
+ {
+  "id": "solutions-4_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עכשיו נוסיף את הכניסה השלישית. נחבר את התוצאה שקיבלנו ואת הכניסה השלישית ל־Or נוסף. הוא מוציא 1 אם לפחות אחת משלוש הכניסות הראשונות היא 1."
+ },
+ {
+  "id": "solutions-4_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לבסוף נוסיף את הכניסה הרביעית באותה דרך. נחבר את התוצאה הקודמת ואת הכניסה הרביעית ל־Or אחרון, ואת היציאה שלו נוציא החוצה."
+ },
+ {
+  "id": "solutions-4_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "יש גם פתרון סימטרי יותר: נחלק את ארבע הכניסות לשני זוגות."
+ },
+ {
+  "id": "solutions-4_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ה־Or העליון בודק את שתי הכניסות הראשונות."
+ },
+ {
+  "id": "solutions-4_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ה־Or התחתון בודק את שתי הכניסות האחרונות."
+ },
+ {
+  "id": "solutions-4_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עכשיו נחבר את שתי התוצאות ל־Or אחרון. אם אחד מהזוגות הכיל 1, היציאה הסופית תהיה 1."
+ },
+ {
+  "id": "solutions-4_017",
+  "speaker": "narrator",
+  "to": "שחקן",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "שים לב, אתה יכול להשתמש בכרטיס הזה גם עם 3 כניסות. אתה לא חייב להשתמש בכל הכניסות. אם כניסה לא מחוברת היא לא מקבלת מתח, כלומר מקבלת 0, ולכן היא לא תשפיע על התנהגות הכרטיס. הוא יוציא 1 רק אם אחת משלוש הכניסות האחרות מקבלת 1."
+ },
+ {
+  "id": "solutions-4_017_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "שימי לב, את יכולה להשתמש בכרטיס הזה גם עם 3 כניסות. את לא חייבת להשתמש בכל הכניסות. אם כניסה לא מחוברת היא לא מקבלת מתח, כלומר מקבלת 0, ולכן היא לא תשפיע על התנהגות הכרטיס. הוא יוציא 1 רק אם אחת משלוש הכניסות האחרות מקבלת 1."
+ },
+ {
+  "id": "solutions-4_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה בודק האם לפחות אחת משתי הכניסות היא 1, ומוציא 1 רק אם כן."
+ },
+ {
+  "id": "solutions-4_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה בודק האם שתי הכניסות הן 1."
+ },
+ {
+  "id": "solutions-4_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "הכרטיס Xor צריך להוציא 1 רק אם החלק הראשון מוציא 1 והשני 0."
+ },
+ {
+  "id": "solutions-4_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה הופך את התוצאה של החלק השני."
+ },
+ {
+  "id": "solutions-4_022",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כך שיחד הם מוציאים 1 אלא אם כן שתי הכניסות הן 1."
+ },
+ {
+  "id": "solutions-4_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לסיכום, אנחנו צריכים להוציא 1 רק כאשר שני הכבלים האלה הם 1."
+ },
+ {
+  "id": "solutions-4_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "את זה עושה החלק האחרון."
+ },
+ {
+  "id": "solutions-4_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "שוב, השילוב בין ה־And ל־Not הוא בעצם Nand."
+ },
+ {
+  "id": "solutions-4_026",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "יש גם פתרון אחר לגמרי: כשמסתכלים על טבלת האמת רואים שיש בדיוק שני מקרים שבהם הכרטיס צריך להוציא 1."
+ },
+ {
+  "id": "solutions-4_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה מטפל במקרה הראשון."
+ },
+ {
+  "id": "solutions-4_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה מטפל במקרה השני."
+ },
+ {
+  "id": "solutions-4_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "וכאן אנחנו בודקים האם אחד מהמקרים התקיים."
+ },
+ {
+  "id": "solutions-4_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "אפשר לטפל בכל יציאה בנפרד, כאילו מדובר בשני כרטיסים. יציאה 1 צריכה לקבל את הכניסה כאשר הבקרה 0, ויציאה 2 כאשר הבקרה 1."
+ },
+ {
+  "id": "solutions-4_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "יציאה 1 היא הכניסה כאשר הבקרה 0 — כלומר הכניסה וגם (לא בקרה). הופכים את הבקרה עם Not ומבצעים And עם הכניסה."
+ },
+ {
+  "id": "solutions-4_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "יציאה 2 היא הכניסה כאשר הבקרה 1 — כלומר הכניסה וגם הבקרה. פשוט And בין הכניסה לבקרה."
+ },
+ {
+  "id": "solutions-4_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "לפי טבלת האמת יש 4 שורות שבהן הכרטיס צריך להוציא 1 (מסומנות). הרעיון הכללי — השיטה שג'ון לימד: לכל שורה כזאת בונים חלק שמוציא 1 בדיוק במקרה שלה, ובסוף מאחדים את כולם עם Or."
+ },
+ {
+  "id": "solutions-4_034",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה מוציא 1 בדיוק במקרה של השורה הראשונה שמסומנת: כניסה 1 היא 1, כניסה 2 היא 0, והבקרה 0."
+ },
+ {
+  "id": "solutions-4_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "וזה מטפל בשורה השנייה: כניסה 1 היא 1, כניסה 2 היא 1, והבקרה 0."
+ },
+ {
+  "id": "solutions-4_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "וזה בשורה השלישית: כניסה 1 היא 0, כניסה 2 היא 1, והבקרה 1."
+ },
+ {
+  "id": "solutions-4_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "וזה בשורה הרביעית: שלוש הכניסות הן 1."
+ },
+ {
+  "id": "solutions-4_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "בסוף מחברים את כל ארבעת החלקים ל־Or: אם אחד מהם מוציא 1, גם הכרטיס מוציא 1. זה פתרון שעובד תמיד, אבל אפשר לעשות אותו בצורה חסכונית יותר."
+ },
+ {
+  "id": "solutions-4_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "למעשה יש רק 2 אפשרויות שבהן מופיע 1: (1) כשהכניסה הראשונה 1 וכניסת הבקרה 0, ו־(2) כשהכניסה השנייה 1 וכניסת הבקרה 1. כל אחת מהאפשרויות מופיעה פעמיים בטבלת האמת מכיוון שהיא לא רגישה לכניסה האחרת. לכן מספיק: (כניסה 1 וגם לא בקרה) או (כניסה 2 וגם בקרה)."
+ },
+ {
+  "id": "solutions-4_040",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "החלק הזה מטפל באפשרות הראשונה,"
+ },
+ {
+  "id": "solutions-4_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "והחלק הזה בשנייה,"
+ },
+ {
+  "id": "solutions-4_042",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כרגיל בסוף עושים Or לשתיהן."
+ },
+ {
+  "id": "solutions-4_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "קודם מפצלים את בס הבקרה לשני הביטים שלו בעזרת מפצל."
+ },
+ {
+  "id": "solutions-4_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "מחברים DMux ראשון: הכניסה הרגילה נכנסת אליו, וכניסת הבקרה שלו היא הביט הראשון (זה שבוחר בין הזוגות). כך הכניסה נשלחת לזוג היציאות הנכון."
+ },
+ {
+  "id": "solutions-4_045",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "כל אחת משתי היציאות של ה-DMux הראשון מובילה לזוג יציאות אחר. מחברים לכל אחת מהן DMux נוסף שכניסת הבקרה שלו היא הביט השני, והוא בוחר בתוך הזוג."
+ },
+ {
+  "id": "solutions-4_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "ארבע היציאות של שני ה-DMux-ים האחרונים הן ארבע היציאות של הכרטיס."
+ },
+ {
+  "id": "solutions-4_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "בעזרת Mux16 בוחרים בין שתי הכניסות הראשונות לפי הביט השני של הבקרה, וכך גם בין שתי הכניסות האחרונות בעזרת Mux16 נוסף."
+ },
+ {
+  "id": "solutions-4_048",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "עכשיו יש שתי אפשרויות ליציאה. בעזרת Mux16 נוסף בוחרים ביניהן לפי הביט הראשון של הבקרה."
+ },
+ {
+  "id": "solutions-4_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "TASK_SOLUTION_STEPS",
+  "text": "היציאה של ה-Mux16 האחרון היא היציאה של הכרטיס."
+ },
+ {
+  "id": "solutions-4_050",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binWalkthrough",
+  "text": "*שיטה ב׳ (זוגיות וחלוקה):*"
+ },
+ {
+  "id": "solutions-4_051",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binWalkthrough",
+  "text": "*שיטה ראשונה — מהספרה המשמעותית ביותר:*"
+ },
+ {
+  "id": "solutions-4_052",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binWalkthrough",
+  "text": "רושמים בצד את המשמעויות של הספרות: @[1, 2, 4, 8, 16, 32, ...] (חזקות של 2), וממשיכים עד שעוברים את המספר."
+ },
+ {
+  "id": "solutions-4_053",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binWalkthrough",
+  "text": "*שיטה שנייה — מספרת האחדות:*"
+ },
+ {
+  "id": "solutions-4_054",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binWalkthrough",
+  "text": "המשמעות של כל הספרות פרט לספרת האחדות היא זוגית, לכן אם המספר זוגי ספרת האחדות היא @[0], ואם הוא אי-זוגי היא @[1]."
+ },
+ {
+  "id": "solutions-4_055",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binBin2decSolutionSteps",
+  "text": "ביט האחדות הוא @[0]. הוא לא תורם כלום."
+ },
+ {
+  "id": "solutions-4_056",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binBin2decSolutionSteps",
+  "text": "עכשיו צריך לסכם הכל."
+ },
+ {
+  "id": "solutions-4_057",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "ראשית רושמים בצד את המשמעויות של הספרות — הן חזקות של 2: @[1, 2, 4, 8, 16, ...]. ממשיכים עד שעוברים את המספר."
+ },
+ {
+  "id": "solutions-4_058",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "ממשיכים כך עד שהמספר נגמר."
+ },
+ {
+  "id": "solutions-4_059",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "כעת רואים אילו ספרות הן @[1] — אלה שהחזקה המתאימה שלהן מופיעה בפירוק — ואילו @[0] (אלה שלא מופיעות)."
+ },
+ {
+  "id": "solutions-4_060",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "נקבל את הפתרון."
+ },
+ {
+  "id": "solutions-4_061",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "אפשר לכתוב את זה גם בטור."
+ },
+ {
+  "id": "solutions-4_062",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "בודקים אילו חזקות של 2 השתתפו."
+ },
+ {
+  "id": "solutions-4_063",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "ומקבלים את התוצאה."
+ },
+ {
+  "id": "solutions-4_064",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "נעבור לשיטה השנייה."
+ },
+ {
+  "id": "solutions-4_065",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "בשיטה הבינרית (כמו גם בעשרונית) אם המספר זוגי אז ביט האחדות הוא @[0], ואם הוא אי-זוגי אז ביט האחדות הוא @[1]."
+ },
+ {
+  "id": "solutions-4_066",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "זאת מכיוון שכל הספרות חוץ מביט האחדות מסמלות מספרים זוגיים."
+ },
+ {
+  "id": "solutions-4_067",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "כך קל לזהות את ביט האחדות."
+ },
+ {
+  "id": "solutions-4_068",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "נפחית את ביט האחדות."
+ },
+ {
+  "id": "solutions-4_069",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "binDec2binSolutionSteps",
+  "text": "זהו מספר זוגי, לכן בכתב בינרי הוא מסתיים ב-@[0] — בדיוק כמו שבשיטה העשרונית מספר שמתחלק ב-10 מסתיים ב-@[0]."
+ }
+]

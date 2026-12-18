@@ -3726,7 +3726,9 @@
   function loadState() {
     try {
       const raw = localStorage.getItem(APP.storageKey);
-      const loaded = raw ? { ...defaultState, ...JSON.parse(raw), soundOn: false } : { ...defaultState };
+      const stored = raw ? JSON.parse(raw) : null;
+      const loaded = stored ? { ...defaultState, ...stored, soundOn: false } : { ...defaultState };
+      if (stored) shiftArithmeticSlidesInOldSave(stored, loaded);
       const normalized = normalizeLoadedState(loaded);
       localStorage.setItem(APP.storageKey, JSON.stringify(stateForStorageValue(normalized)));
       return normalized;
@@ -3736,6 +3738,36 @@
         localStorage.setItem(APP.storageKey, JSON.stringify(fallback));
       } catch {}
       return fallback;
+    }
+  }
+
+  // ---- old saves: three slides were inserted into chapter 2.5 ----------------
+  // On 2026-12-09 the three Livesay slides (120–122) were inserted into the
+  // `arithmetic` scene at index 7, so every slide from the 8th on moved up by
+  // three. A save written before that still holds the old numbers and reopens
+  // on the wrong slide (the workshop came back as Naomi's help). Such a save is
+  // recognised by what it LACKS: every version since then writes the keys
+  // `livesayVisit` / `livesayMet` into the save, and no version before did. A save
+  // that has them already uses the new numbers and is left alone. Once shifted,
+  // the save is written back with those keys, so this runs only once.
+  function shiftArithmeticSlidesInOldSave(stored, loaded) {
+    if ("livesayVisit" in stored || "livesayMet" in stored) return;
+    const FROM = 7, BY = 3;
+    const shift = (n) => (Number.isInteger(n) && n >= FROM ? n + BY : n);
+    if (loaded.sceneId === "arithmetic") loaded.panelIndex = shift(loaded.panelIndex);
+    if (loaded.maxPanelReached && typeof loaded.maxPanelReached === "object"
+        && Number.isInteger(loaded.maxPanelReached.arithmetic)) {
+      loaded.maxPanelReached = { ...loaded.maxPanelReached, arithmetic: shift(loaded.maxPanelReached.arithmetic) };
+    }
+    const ws = loaded.workspace;
+    if (ws && typeof ws === "object" && loaded.chapterId === "chapter-8") {
+      loaded.workspace = {
+        ...ws,
+        workspaceLaunchPanelIndex: shift(ws.workspaceLaunchPanelIndex),
+        exitTargetPanelIndex: shift(ws.exitTargetPanelIndex),
+        sessionReturnPanelIndex: (ws.sessionReturnChapterId === "chapter-8" || ws.sessionReturnChapterId == null)
+          ? shift(ws.sessionReturnPanelIndex) : ws.sessionReturnPanelIndex
+      };
     }
   }
 
@@ -5334,6 +5366,7 @@
     return `
         <section class="controls">
           ${navButton("explanation-prev", "arrow-right", "הקודם")}
+          ${navButton("restart", "restart", "חזור")}
           <button class="btn" data-action="explanations-return-to-menu" type="button">חזרה לתפריט ההסברים</button>
           ${navButton("explanation-next", "arrow-left", "המשך", { primary: true })}
           ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
@@ -15025,20 +15058,30 @@
         <section class="image-stage image-stage-no-year">
           <div class="image-frame">
             <div class="image-shell">
-              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${["המחסן", "המסדרון", "משרד המחשבים"][step]}" role="img"></object>
+              <object class="panel-image" data="${esc(`${image}?r=${state.replayNonce}`)}" type="image/svg+xml" width="1448" height="1086" aria-label="${["המחסן", "המסדרון", "משרד הַמֶחַשְּׁבִים"][step]}" role="img"></object>
               ${step === 2 ? renderHotspots(LIVESAY_OFFICE_PANEL) + renderPanelObjectPopover(LIVESAY_OFFICE_PANEL) : ""}
-              ${step === 1 ? `<button class="panel-hotspot livesay-door" data-action="livesay-door" type="button" aria-label="הדלת לחדר המחשבים" style="left:${LIVESAY_DOOR.left}%;top:${LIVESAY_DOOR.top}%;width:${LIVESAY_DOOR.width}%;height:${LIVESAY_DOOR.height}%"></button>` : ""}
+              ${step === 1 ? `<button class="panel-hotspot livesay-door" data-action="livesay-door" type="button" aria-label="הדלת לחדר הַמֶחַשְּׁבִים" style="left:${LIVESAY_DOOR.left}%;top:${LIVESAY_DOOR.top}%;width:${LIVESAY_DOOR.width}%;height:${LIVESAY_DOOR.height}%"></button>` : ""}
             </div>
           </div>
         </section>
         <div class="panel-spinner" data-panel-spinner aria-hidden="true"><span class="panel-spinner-icon">⏳</span></div>
         <section class="controls">
+          ${step > 0 ? navButton("livesay-replay", "restart", "חזור") : ""}
           ${step === 2 ? navButton("livesay-next", "arrow-left", "המשך", { primary: true }) : ""}
           ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
         </section>
         ${ask}
       </main>`;
     setupPanelStage(image);
+  }
+
+  // חזור on a visit slide: show it afresh and say its line again.
+  function livesayVisitReplay() {
+    const visit = state.livesayVisit;
+    if (!visit) return;
+    stopSpeech();
+    setState({ replayNonce: state.replayNonce + 1 }, false);
+    if ((Number(visit.step) || 0) === 2) speak(adaptGender(LIVESAY_OFFICE_TEXT));
   }
 
   function livesayVisitNext() {
@@ -15945,7 +15988,7 @@
   function renderSubtractionDemo() {
     if (!subtractionDemoActive()) return "";
     const step = Math.min(Math.max(state.subtractionDemo.step, 0), SUBTRACTION_DEMO_LAST);
-    const text = (typeof SUBTRACTION_DEMO_TEXTS !== "undefined" && SUBTRACTION_DEMO_TEXTS[step]) || "";
+    const text = adaptGender((typeof SUBTRACTION_DEMO_TEXTS !== "undefined" && SUBTRACTION_DEMO_TEXTS[step]) || "");
     const teaser = (typeof SUBTRACTION_DEMO_TEASER !== "undefined") ? SUBTRACTION_DEMO_TEASER : "";
     // The teaser sits on the final step only (where the plot hands off to the
     // "under construction" enrichment window).
@@ -15962,6 +16005,7 @@
       <div class="subtraction-demo-layer" data-subtraction-demo role="presentation">
         <div class="subtraction-demo-speech" data-subtraction-bubble${style}>
           <span class="subtraction-demo-grip" data-subtraction-bubble-grip aria-hidden="true">⠿</span>
+          ${vnFace()}
           <p>${esc(text)}</p>
         </div>
       </div>`;
@@ -16446,10 +16490,18 @@
   // palette (adjacent to it) points at the נעץ tool; that arrow is positioned in
   // JS (positionClockedNailArrow) against the live tool button. The whole intro
   // is dismissed by any click, or ArrowLeft.
+  // Von Neumann's face beside his speech bubble on the worktable, at the tip of
+  // the bubble's tail (the bubbles all point right, to where he stands).
+  const VN_FACE_SRC = "assets/characters/von-neumann-face.png";
+  function vnFace() {
+    return `<img class="vn-face" src="${VN_FACE_SRC}" alt="" aria-hidden="true" draggable="false" />`;
+  }
+
   function renderClockedIntro() {
     if (!clockedIntroActive()) return "";
     return `
       <div class="clocked-intro-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>שמתי לך כאן נעצים כדי שיהיה לך נוח לפרוס את הכבלים.</p>
       </div>
       <div class="clocked-nail-arrow" data-clocked-nail-arrow aria-hidden="true">
@@ -17020,14 +17072,14 @@
   }
 
   function notebookColumnTextHint(i) {
-    if (i === 0) return "התחל מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.";
+    if (i === 0) return adaptGender("התחל מלחשב את הסכום של ספרת האחדות של המספר הראשון עם ספרת האחדות של המספר השני.");
     const name = NB_COLUMN_NAMES[i];
     const base = `המשך לספרת ה${name}: חבר את ספרת ה${name} של המספר הראשון עם ספרת ה${name} של המספר השני`;
     return (notebookColumns()[i]?.carryIn > 0) ? `${base}, ואל תשכח להוסיף את הספרה שנשאת מהשלב הקודם.` : `${base}.`;
   }
 
   function notebookColumnPrompt(i) {
-    return i === 0 ? "צריך עזרה עם הרמז הראשון?" : `צריך עזרה עם חישוב ספרת ה${NB_COLUMN_NAMES[i]}?`;
+    return adaptGender(i === 0 ? "צריך עזרה עם הרמז הראשון?" : `צריך עזרה עם חישוב ספרת ה${NB_COLUMN_NAMES[i]}?`);
   }
 
   // The explanation shown when a column's step is filled in (interactive hint or
@@ -18877,6 +18929,7 @@
     // A full render rebuilds the board from scratch, so last tick's per-component
     // markup no longer describes what is on screen.
     clockComponentHtml = null;
+    if (window.VoiceAudio && window.VoiceAudio.setFemale) window.VoiceAudio.setFemale(isFemalePlayer());
     syncExplanationUnlocks();
     syncCreateCardUnlock();
     syncAchievements();
@@ -19468,6 +19521,7 @@
     if (!muxIntroActive()) return "";
     return `
       <div class="clocked-intro-bubble clocked-script-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>${esc(MUX_GOAL_LINES[muxIntroStep])}</p>
         <div class="clocked-script-nav">
           ${navButton("mux-intro-prev", "arrow-right", "הקודם", { disabled: muxIntroStep <= 0 && !explanationReplayActive("flipflop-what") })}
@@ -19521,7 +19575,8 @@
     { text: "גם אם אנחנו מחברים את הכניסה השנייה — זה לא משנה כלום.", control: false, data: true, out: false, hl: HL_DATA },
     { text: null, control: false, data: false, out: false, hl: HL_DATA },
     { text: null, control: false, data: true, out: false, hl: HL_DATA },
-    { text: "אם אנחנו מחברים את כניסת הבקרה, אז חשוב מה יש בכניסה השנייה.", control: true, data: false, out: false, hl: HL_CONTROL },
+    // keep: "חשוב" here is חָשׁוּב ("it matters"), not the imperative — the girls' converter must not touch it.
+    { text: "אם אנחנו מחברים את כניסת הבקרה, אז חשוב מה יש בכניסה השנייה.", keep: true, control: true, data: false, out: false, hl: HL_CONTROL },
     { text: null, control: true, data: true, out: true, hl: HL_DATA_OUT },
     { text: null, control: true, data: false, out: false, hl: HL_DATA_OUT },
     { text: null, control: true, data: true, out: true, hl: HL_DATA_OUT },
@@ -19655,7 +19710,8 @@
     if (!muxDemoActiveNow()) return "";
     return `
       <div class="clocked-intro-bubble clocked-script-bubble" role="dialog" aria-label="דברי פון-נוימן">
-        <p>${esc(muxDemoText())}</p>
+        ${vnFace()}
+        <p${MUX_DEMO.some((d) => d.keep && d.text === muxDemoText()) ? " data-gender-keep" : ""}>${esc(muxDemoText())}</p>
         <div class="clocked-script-nav">
           ${navButton("mux-demo-prev", "arrow-right", "הקודם", { disabled: muxDemoStep <= 0 && !explanationReplayActive("flipflop-how") })}
           ${navButton("mux-demo-next", "arrow-left", "הבא", { primary: true })}
@@ -19691,6 +19747,7 @@
     return `
       ${teaserHtml}
       <div class="clocked-intro-bubble clocked-script-bubble ff-explain-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>${esc(line.text)}</p>
         <div class="clocked-script-nav">
           ${navButton("ff-explain-prev", "arrow-right", "הקודם", { disabled: ffExplainStep <= 0 })}
@@ -19792,6 +19849,7 @@
     const line = CLOCKED_SCRIPT[Math.min(clockedScriptStep, CLOCKED_SCRIPT.length - 1)];
     return `
       <div class="clocked-intro-bubble clocked-script-bubble" role="dialog" aria-label="דברי פון-נוימן">
+        ${vnFace()}
         <p>${esc(line.text)}</p>
         <div class="clocked-script-nav">
           ${navButton("clocked-script-prev", "arrow-right", "הקודם", { disabled: clockedScriptStep <= 0 })}
@@ -29741,6 +29799,7 @@
     if (action === "livesay-try-more") return setState({ livesayVisit: null }, false);
     if (action === "livesay-go") return setState({ livesayVisit: { ...state.livesayVisit, step: 1 }, replayNonce: state.replayNonce + 1 }, false);
     if (action === "livesay-next") return livesayVisitNext();
+    if (action === "livesay-replay") return livesayVisitReplay();
     if (action === "livesay-door") return livesayVisitNext();
     if (action === "livesay-dismiss") return setState({ livesayBubble: false, livesayBubblePending: false }, false);
     if (action === "story-prompt-yes") return answerStoryPromptYes();

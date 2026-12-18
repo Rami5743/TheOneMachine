@@ -1,0 +1,23 @@
+[
+ {
+  "id": "tasks-11-calculator-supplement_heading",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "CASES_TASKS",
+  "text": "רשימת הפעולות:"
+ },
+ {
+  "id": "tasks-11-calculator-supplement_op1",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "CASES_TASKS",
+  "text": "1 - חיסור (In0-In1)"
+ },
+ {
+  "id": "tasks-11-calculator-supplement_op3",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "CASES_TASKS",
+  "text": "3 - חילוק (In0/In1)"
+ }
+]

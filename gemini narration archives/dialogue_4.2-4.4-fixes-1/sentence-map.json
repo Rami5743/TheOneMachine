@@ -1,0 +1,678 @@
+{
+  "chapter_batch": "4.2-4.4",
+  "sample_rate_hz": 24000,
+  "clips": {
+    "235_4.2_checked-it": [
+      {
+        "file": "235_4.2_checked-it__01-single.wav",
+        "text": "טוב מאוד.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__02-single.wav",
+        "text": "אנחנו נשתמש בזה כדי לבדוק את המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__03-male.wav",
+        "text": "אני מקווה מאוד שבדקת בשבע עיניים.",
+        "role": "male"
+      },
+      {
+        "file": "235_4.2_checked-it__04-single.wav",
+        "text": "אם יש לנו טעות לא נוכל לדעת מה קורה עם המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__05-single.wav",
+        "text": "אבדוק גם בעצמי ליתר ביטחון.",
+        "role": "shared"
+      }
+    ],
+    "237_4.2_here-are-the-tasks": [
+      {
+        "file": "237_4.2_here-are-the-tasks__01-single.wav",
+        "text": "הנה המשימות לבניית המחשב הפשוט.",
+        "role": "single"
+      },
+      {
+        "file": "237_4.2_here-are-the-tasks__02-single.wav",
+        "text": "אני חוזר לעבודה.",
+        "role": "single"
+      }
+    ],
+    "239_4.3_fantastic": [
+      {
+        "file": "239_4.3_fantastic__01-single.wav",
+        "text": "פנטסטי!",
+        "role": "single"
+      },
+      {
+        "file": "239_4.3_fantastic__02-single.wav",
+        "text": "יש לנו מחשב פשוט.",
+        "role": "single"
+      },
+      {
+        "file": "239_4.3_fantastic__03-single.wav",
+        "text": "זו עדיין לא המכונה האחת שתחליף את כולן, אבל אנחנו כבר קרובים.",
+        "role": "single"
+      }
+    ],
+    "240_4.3_not-enough-tests": [
+      {
+        "file": "240_4.3_not-enough-tests__01-single.wav",
+        "text": "אנחנו צריכים לבדוק אותו טוב טוב לפני שאנחנו מתקדמים.",
+        "role": "single"
+      },
+      {
+        "file": "240_4.3_not-enough-tests__02-single.wav",
+        "text": "הבדיקות שכתבת קודם הן טובות אבל לא מספיקות.",
+        "role": "single"
+      },
+      {
+        "file": "240_4.3_not-enough-tests__03-single.wav",
+        "text": "אנחנו רוצים לכתוב תוכנה שתבדוק גם את הקלט והפלט ובכלל את כל התהליך מהתחלה ועד הסוף.",
+        "role": "single"
+      }
+    ],
+    "241_4.3_you-will-write": [
+      {
+        "file": "241_4.3_you-will-write__01-male.wav",
+        "text": "אתה תכתוב את התוכנה הזאת.",
+        "role": "male"
+      },
+      {
+        "file": "241_4.3_you-will-write__02-male.wav",
+        "text": "זאת אומרת שאתה תכתוב על דף את רצף הפקודות של התוכנה.",
+        "role": "male"
+      }
+    ],
+    "241_4.3_you-will-write_female": [
+      {
+        "file": "241_4.3_you-will-write__01-female.wav",
+        "text": "את תכתבי את התוכנה הזאת.",
+        "role": "female"
+      },
+      {
+        "file": "241_4.3_you-will-write__02-female.wav",
+        "text": "זאת אומרת שאת תכתבי על דף את רצף הפקודות של התוכנה.",
+        "role": "female"
+      }
+    ],
+    "242_4.3_punch-and-reader": [
+      {
+        "file": "242_4.3_punch-and-reader__01-male.wav",
+        "text": "אני אתן לך מכשיר שמנקב סרטי נייר בשורות נקבים באורך 16 כל אחת.",
+        "role": "male"
+      },
+      {
+        "file": "242_4.3_punch-and-reader__02-single.wav",
+        "text": "אני גם אתן לך מכשיר שקורא כאלה סרטים ומוציא את התוכן שלהם לשני בסים.",
+        "role": "shared"
+      }
+    ],
+    "243_4.3_connect-the-buses": [
+      {
+        "file": "243_4.3_connect-the-buses__01-male.wav",
+        "text": "אתה תחבר את הבסים האלה לבסים שכותבים בזיכרון התוכנה.",
+        "role": "male"
+      },
+      {
+        "file": "243_4.3_connect-the-buses__02-male.wav",
+        "text": "אל תשכח לוודא שה-reset לחוץ בזמן שאתה מזין את המחשב בתוכנה.",
+        "role": "male"
+      }
+    ],
+    "243_4.3_connect-the-buses_female": [
+      {
+        "file": "243_4.3_connect-the-buses__01-female.wav",
+        "text": "את תחברי את הבסים האלה לבסים שכותבים בזיכרון התוכנה.",
+        "role": "female"
+      },
+      {
+        "file": "243_4.3_connect-the-buses__02-female.wav",
+        "text": "אל תשכחי לוודא שה-reset לחוץ בזמן שאת מזינה את המחשב בתוכנה.",
+        "role": "female"
+      }
+    ],
+    "244_4.3_release-the-reset": [
+      {
+        "file": "244_4.3_release-the-reset__01-male.wav",
+        "text": "לבסוף תשחרר את ה-reset ונראה שהמכונה מחשבת לפי ההוראות.",
+        "role": "male"
+      }
+    ],
+    "244_4.3_release-the-reset_female": [
+      {
+        "file": "244_4.3_release-the-reset__01-female.wav",
+        "text": "לבסוף תשחררי את ה-reset ונראה שהמכונה מחשבת לפי ההוראות.",
+        "role": "female"
+      }
+    ],
+    "246_4.3_here-is-the-description": [
+      {
+        "file": "246_4.3_here-is-the-description__01-male.wav",
+        "text": "כאן יש את התיאור של התוכנה שתצטרך לכתוב.",
+        "role": "male"
+      },
+      {
+        "file": "246_4.3_here-is-the-description__02-male.wav",
+        "text": "אני שמתי לך גם טבלה שאומרת לך איך לעשות כמה חישובים נפוצים ב-ALU.",
+        "role": "male"
+      },
+      {
+        "file": "246_4.3_here-is-the-description__03-shared.wav",
+        "text": "בהצלחה!",
+        "role": "shared"
+      }
+    ],
+    "246_4.3_here-is-the-description_female": [
+      {
+        "file": "246_4.3_here-is-the-description__01-female.wav",
+        "text": "כאן יש את התיאור של התוכנה שתצטרכי לכתוב.",
+        "role": "female"
+      },
+      {
+        "file": "246_4.3_here-is-the-description__02-female.wav",
+        "text": "אני שמתי לך גם טבלה שאומרת לך איך לעשות כמה חישובים נפוצים ב-ALU.",
+        "role": "female"
+      },
+      {
+        "file": "246_4.3_here-is-the-description__03-shared.wav",
+        "text": "בהצלחה!",
+        "role": "shared"
+      }
+    ],
+    "248_4.3_groves-message": [
+      {
+        "file": "248_4.3_groves-message__01-shared.wav",
+        "text": "נהדר!",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__02-shared.wav",
+        "text": "הכל עבד.",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__03-shared.wav",
+        "text": "נמשיך מחר.",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__04-shared.wav",
+        "text": "עכשיו רק 11 בערב, אבל הגנרל גרובס רוצה לספר לנו משהו דחוף.",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__05-male.wav",
+        "text": "למזלך אתה פטור מביזבוזי הזמן האלה, אני לא.",
+        "role": "male"
+      },
+      {
+        "file": "248_4.3_groves-message__06-shared.wav",
+        "text": "טוב, אין לי מה להתלונן, הוא כמעט ולא מפריע לעבוד ובזכותו כל הבסיס הזה מתקתק כמו שעון.",
+        "role": "shared"
+      }
+    ],
+    "248_4.3_groves-message_female": [
+      {
+        "file": "248_4.3_groves-message__01-shared.wav",
+        "text": "נהדר!",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__02-shared.wav",
+        "text": "הכל עבד.",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__03-shared.wav",
+        "text": "נמשיך מחר.",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__04-shared.wav",
+        "text": "עכשיו רק 11 בערב, אבל הגנרל גרובס רוצה לספר לנו משהו דחוף.",
+        "role": "shared"
+      },
+      {
+        "file": "248_4.3_groves-message__05-female.wav",
+        "text": "למזלך את פטורה מביזבוזי הזמן האלה, אני לא.",
+        "role": "female"
+      },
+      {
+        "file": "248_4.3_groves-message__06-shared.wav",
+        "text": "טוב, אין לי מה להתלונן, הוא כמעט ולא מפריע לעבוד ובזכותו כל הבסיס הזה מתקתק כמו שעון.",
+        "role": "shared"
+      }
+    ],
+    "249_4.3_see-you-tomorrow": [
+      {
+        "file": "249_4.3_see-you-tomorrow__01-single.wav",
+        "text": "נתראה מחר ב-07:00",
+        "role": "single"
+      }
+    ],
+    "251_4.4_normandy": [
+      {
+        "file": "251_4.4_normandy__01-male.wav",
+        "text": "בוקר טוב, שמעת את החדשות?",
+        "role": "male"
+      },
+      {
+        "file": "251_4.4_normandy__02-single.wav",
+        "text": "הכוחות שלנו נחתו בנורמנדי.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__03-single.wav",
+        "text": "אלה חדשות נהדרות, זו כבר לא שאלה של האם ננצח אלא מתי ננצח.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__04-single.wav",
+        "text": "אבל זה לא הופך את הפרויקט שלנו למיותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__05-single.wav",
+        "text": "להפך, רק לדחוף יותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__06-single.wav",
+        "text": "בפלישה עצמה נהרגו לנו אלפי חיילים, אנחנו עוד לא יודעים בדיוק כמה.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__07-single.wav",
+        "text": "בכל יום נהרגים הרבה אלפים של אנשים.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__08-single.wav",
+        "text": "ככל שנגמור מוקדם יותר, נציל יותר אנשים.",
+        "role": "shared"
+      }
+    ],
+    "251_4.4_normandy_female": [
+      {
+        "file": "251_4.4_normandy__01-female.wav",
+        "text": "בוקר טוב, שמעת את החדשות?",
+        "role": "female"
+      },
+      {
+        "file": "251_4.4_normandy__02-single.wav",
+        "text": "הכוחות שלנו נחתו בנורמנדי.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__03-single.wav",
+        "text": "אלה חדשות נהדרות, זו כבר לא שאלה של האם ננצח אלא מתי ננצח.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__04-single.wav",
+        "text": "אבל זה לא הופך את הפרויקט שלנו למיותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__05-single.wav",
+        "text": "להפך, רק לדחוף יותר.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__06-single.wav",
+        "text": "בפלישה עצמה נהרגו לנו אלפי חיילים, אנחנו עוד לא יודעים בדיוק כמה.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__07-single.wav",
+        "text": "בכל יום נהרגים הרבה אלפים של אנשים.",
+        "role": "shared"
+      },
+      {
+        "file": "251_4.4_normandy__08-single.wav",
+        "text": "ככל שנגמור מוקדם יותר, נציל יותר אנשים.",
+        "role": "shared"
+      }
+    ],
+    "252_4.4_hungary": [
+      {
+        "file": "252_4.4_hungary__01-single.wav",
+        "text": "לפני כמה חודשים הנאצים כבשו את הונגריה.",
+        "role": "single"
+      },
+      {
+        "file": "252_4.4_hungary__02-single.wav",
+        "text": "אבד לי הקשר עם המשפחה שלי שם.",
+        "role": "single"
+      },
+      {
+        "file": "252_4.4_hungary__03-single.wav",
+        "text": "לא יודע כמה מהם שרדו, אבל אני יודע שאם לא נמהר הנאצים ירצחו את כולם.",
+        "role": "single"
+      },
+      {
+        "file": "252_4.4_hungary__04-single.wav",
+        "text": "זה שנדבר על זה לא יעזור.",
+        "role": "single"
+      },
+      {
+        "file": "252_4.4_hungary__05-single.wav",
+        "text": "הדבר היחיד שאנחנו יכולים לעשות בשבילם עכשיו זה להמשיך לעבוד בכל הכוח.",
+        "role": "single"
+      }
+    ],
+    "253_4.4_turing-limits": [
+      {
+        "file": "253_4.4_turing-limits__01-single.wav",
+        "text": "כשטיורינג ניתח מה יכולה לעשות מכונת חישוב, הוא הבין שכדי שמכונה אחת תוכל לבצע את כל החישובים צריכות להיות לה מספר יכולות בסיסיות.",
+        "role": "single"
+      },
+      {
+        "file": "253_4.4_turing-limits__02-single.wav",
+        "text": "למחשב שבנינו אין את כל היכולות האלה.",
+        "role": "single"
+      },
+      {
+        "file": "253_4.4_turing-limits__03-single.wav",
+        "text": "הפעולות הבסיסיות של ה-ALU מספיקות כדי לבצע כל חישוב, אבל העובדה שההוראות שהוא מקבל קבועות מראש ולא יכולות להיות תלויות בתוצאות ביניים של החישוב מגבילה אותנו יותר מדי",
+        "role": "single"
+      }
+    ],
+    "254_4.4_conditional-jump": [
+      {
+        "file": "254_4.4_conditional-jump__01-single.wav",
+        "text": "מתברר שכל מה שצריך להוסיף למכונה שלנו כדי שתוכל לבצע כל חישוב, זה מה שנקרא יכולת קפיצה מותנית.",
+        "role": "single"
+      },
+      {
+        "file": "254_4.4_conditional-jump__02-single.wav",
+        "text": "זה אומר שצריך להוסיף פקודה שאומרת שבמקום לבצע את הפקודה הבאה המכונה תקפוץ למקום אחר בתוכנה ותמשיך משם.",
+        "role": "single"
+      },
+      {
+        "file": "254_4.4_conditional-jump__03-single.wav",
+        "text": "יתר על כן, צריך לאפשר למכונה להחליט האם היא עושה את זה, לפי תוצאת החישוב.",
+        "role": "single"
+      }
+    ],
+    "255_4.4_a-as-address": [
+      {
+        "file": "255_4.4_a-as-address__01-shared.wav",
+        "text": "מכיוון שאין לנו מקום בפקודה גם להגיד לאן אנחנו קופצים וגם לבצע חישוב, אנחנו נשתמש בתוכן של רגיסטר A בתור הכתובת של הקפיצה.",
+        "role": "shared"
+      },
+      {
+        "file": "255_4.4_a-as-address__02-male.wav",
+        "text": "שים לב שרגיסטר A בדרך כלל משמש אותנו ככתובת ב-RAM אבל אנחנו גם יכולים להשתמש בו ככתובת בזיכרון התוכנה.",
+        "role": "male"
+      },
+      {
+        "file": "255_4.4_a-as-address__03-shared.wav",
+        "text": "זה מה שנעשה כאן.",
+        "role": "shared"
+      }
+    ],
+    "255_4.4_a-as-address_female": [
+      {
+        "file": "255_4.4_a-as-address__01-shared.wav",
+        "text": "מכיוון שאין לנו מקום בפקודה גם להגיד לאן אנחנו קופצים וגם לבצע חישוב, אנחנו נשתמש בתוכן של רגיסטר A בתור הכתובת של הקפיצה.",
+        "role": "shared"
+      },
+      {
+        "file": "255_4.4_a-as-address__02-female.wav",
+        "text": "שימי לב שרגיסטר A בדרך כלל משמש אותנו ככתובת ב-RAM אבל אנחנו גם יכולים להשתמש בו ככתובת בזיכרון התוכנה.",
+        "role": "female"
+      },
+      {
+        "file": "255_4.4_a-as-address__03-shared.wav",
+        "text": "זה מה שנעשה כאן.",
+        "role": "shared"
+      }
+    ],
+    "256_4.4_jump-bits": [
+      {
+        "file": "256_4.4_jump-bits__01-single.wav",
+        "text": "אנחנו נשתמש בשני הביטים של הפקודה כדי להגיד למחשב האם לקפוץ: הביט הראשון מביניהם יגיד האם לקפוץ כשהחישוב יצא 0.",
+        "role": "single"
+      },
+      {
+        "file": "256_4.4_jump-bits__02-single.wav",
+        "text": "הביט השני יגיד האם לקפוץ כשהחישוב יצא מספר שלילי.",
+        "role": "single"
+      }
+    ],
+    "257_4.4_ng-and-zr": [
+      {
+        "file": "257_4.4_ng-and-zr__01-male.wav",
+        "text": "אתה זוכר, שמבחינתנו, מספר הוא שלילי אם הביט הראשון שלו הוא 1.",
+        "role": "male"
+      },
+      {
+        "file": "257_4.4_ng-and-zr__02-male.wav",
+        "text": "אתה גם בטח זוכר שה-ALU4 בדיוק מוציא 2 כבלים שאומרים לנו האם החישוב יצא 0 והאם הוא יצא שלילי, כך שאתה יכול להשתמש בו.",
+        "role": "male"
+      }
+    ],
+    "257_4.4_ng-and-zr_female": [
+      {
+        "file": "257_4.4_ng-and-zr__01-female.wav",
+        "text": "את זוכרת, שמבחינתנו, מספר הוא שלילי אם הביט הראשון שלו הוא 1.",
+        "role": "female"
+      },
+      {
+        "file": "257_4.4_ng-and-zr__02-female.wav",
+        "text": "את גם בטח זוכרת שה-ALU4 בדיוק מוציא 2 כבלים שאומרים לנו האם החישוב יצא 0 והאם הוא יצא שלילי, כך שאת יכולה להשתמש בו.",
+        "role": "female"
+      }
+    ],
+    "258_4.4_pc-and-control": [
+      {
+        "file": "258_4.4_pc-and-control__01-single.wav",
+        "text": "האפשרות של קפיצה מותנית תהפוך את המכונה שלנו להרבה יותר חזקה, אבל לא קשה להוסיף אותה: עיקר ההבדל הוא ב-PC וביחידת הבקרה.",
+        "role": "single"
+      },
+      {
+        "file": "258_4.4_pc-and-control__02-single.wav",
+        "text": "צריך להוסיף כניסה ל-PC שתאפשר לכתוב לתוכו, במקום שהוא יגדל סתם ב-1.",
+        "role": "single"
+      },
+      {
+        "file": "258_4.4_pc-and-control__03-single.wav",
+        "text": "זה יאפשר לנו לקפוץ.",
+        "role": "single"
+      },
+      {
+        "file": "258_4.4_pc-and-control__04-single.wav",
+        "text": "צריך גם להרחיב את יחידת הבקרה כדי שהיא תוכל לפתוח את ה-PC לכתיבה מתי שצריך.",
+        "role": "single"
+      }
+    ],
+    "259_4.4_why-direct-access": [
+      {
+        "file": "259_4.4_why-direct-access__01-single.wav",
+        "text": "הסיבה שזה כל-כך פשוט היא זה שמראש דאגנו שזיכרון התוכנה היה בעל גישה ישירה ושנגש אליו באמצעות רגיסטר.",
+        "role": "single"
+      },
+      {
+        "file": "259_4.4_why-direct-access__02-single.wav",
+        "text": "למעשה, הסיבה המרכזית שעשינו את זה הייתה לאפשר קפיצה מותנית.",
+        "role": "single"
+      },
+      {
+        "file": "259_4.4_why-direct-access__03-single.wav",
+        "text": "אחרת היה אפשר להשתמש בסרט מנוקב עם הפקודות ולבצע אותם אחת-אחת.",
+        "role": "single"
+      }
+    ],
+    "261_4.4_here-are-the-tasks": [
+      {
+        "file": "261_4.4_here-are-the-tasks__01-single.wav",
+        "text": "זהו.",
+        "role": "shared"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__02-male.wav",
+        "text": "אלה המשימות שלך.",
+        "role": "male"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__03-single.wav",
+        "text": "נראה שאנחנו קרובים לסיום.",
+        "role": "shared"
+      }
+    ],
+    "263_4.4_we-did-it": [
+      {
+        "file": "263_4.4_we-did-it__01-single.wav",
+        "text": "עשינו זאת!",
+        "role": "single"
+      },
+      {
+        "file": "263_4.4_we-did-it__02-single.wav",
+        "text": "יש לנו מכונה שיכולה לעשות כל חישוב.",
+        "role": "single"
+      },
+      {
+        "file": "263_4.4_we-did-it__03-single.wav",
+        "text": "למעשה היא יכולה לבצע כל רצף של הוראות ובלבד שהוא יהיה מדויק ושהוא יעסוק רק במידע.",
+        "role": "single"
+      }
+    ],
+    "264_4.4_world-changing": [
+      {
+        "file": "264_4.4_world-changing__01-single.wav",
+        "text": "המכונה הזאת תשנה את העולם.",
+        "role": "single"
+      },
+      {
+        "file": "264_4.4_world-changing__02-single.wav",
+        "text": "אולי היא אפילו יותר חשובה מהפרויקט שאנחנו עובדים עליו עכשיו.",
+        "role": "single"
+      }
+    ],
+    "265_4.4_more-resources": [
+      {
+        "file": "265_4.4_more-resources__01-male.wav",
+        "text": "אני ואתה מבינים את זה.",
+        "role": "male"
+      },
+      {
+        "file": "265_4.4_more-resources__02-shared.wav",
+        "text": "אבל אנחנו צריכים לשכנע את שאר העולם.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__03-shared.wav",
+        "text": "או לפחות את רוברט.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__04-shared.wav",
+        "text": "אנחנו צריכים עוד משאבים.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__05-shared.wav",
+        "text": "עוד ידיים עובדות כדי להרחיב את הזיכרון, מערכת קירור כדי שיהיה אפשר להעלות את המהירות של המכונה בלי שהיא תהרוס את עצמה מחום, והדבר הכי חשוב, עוד אנשים כדי שיתכנתו אותה.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__06-shared.wav",
+        "text": "לכתוב הוראות עם אפסים ואחדים זה הרבה יותר קל מלבנות מכונות כל פעם מחדש, אבל זה עדיין לא קל, בטח אם אנחנו רוצים שהמכונה תוכל לעשות חישובים מסובכים.",
+        "role": "shared"
+      }
+    ],
+    "265_4.4_more-resources_female": [
+      {
+        "file": "265_4.4_more-resources__01-female.wav",
+        "text": "אני ואת מבינים את זה.",
+        "role": "female"
+      },
+      {
+        "file": "265_4.4_more-resources__02-shared.wav",
+        "text": "אבל אנחנו צריכים לשכנע את שאר העולם.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__03-shared.wav",
+        "text": "או לפחות את רוברט.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__04-shared.wav",
+        "text": "אנחנו צריכים עוד משאבים.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__05-shared.wav",
+        "text": "עוד ידיים עובדות כדי להרחיב את הזיכרון, מערכת קירור כדי שיהיה אפשר להעלות את המהירות של המכונה בלי שהיא תהרוס את עצמה מחום, והדבר הכי חשוב, עוד אנשים כדי שיתכנתו אותה.",
+        "role": "shared"
+      },
+      {
+        "file": "265_4.4_more-resources__06-shared.wav",
+        "text": "לכתוב הוראות עם אפסים ואחדים זה הרבה יותר קל מלבנות מכונות כל פעם מחדש, אבל זה עדיין לא קל, בטח אם אנחנו רוצים שהמכונה תוכל לעשות חישובים מסובכים.",
+        "role": "shared"
+      }
+    ],
+    "235_4.2_checked-it_female": [
+      {
+        "file": "235_4.2_checked-it__01-single.wav",
+        "text": "טוב מאוד.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__02-single.wav",
+        "text": "אנחנו נשתמש בזה כדי לבדוק את המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__03-female.wav",
+        "text": "אני מקווה מאוד שבדקת בשבע עיניים.",
+        "role": "female"
+      },
+      {
+        "file": "235_4.2_checked-it__04-single.wav",
+        "text": "אם יש לנו טעות לא נוכל לדעת מה קורה עם המחשב.",
+        "role": "shared"
+      },
+      {
+        "file": "235_4.2_checked-it__05-single.wav",
+        "text": "אבדוק גם בעצמי ליתר ביטחון.",
+        "role": "shared"
+      }
+    ],
+    "242_4.3_punch-and-reader_female": [
+      {
+        "file": "242_4.3_punch-and-reader__01-female.wav",
+        "text": "אני אתן לך מכשיר שמנקב סרטי נייר בשורות נקבים באורך 16 כל אחת.",
+        "role": "female"
+      },
+      {
+        "file": "242_4.3_punch-and-reader__02-single.wav",
+        "text": "אני גם אתן לך מכשיר שקורא כאלה סרטים ומוציא את התוכן שלהם לשני בסים.",
+        "role": "shared"
+      }
+    ],
+    "261_4.4_here-are-the-tasks_female": [
+      {
+        "file": "261_4.4_here-are-the-tasks__01-single.wav",
+        "text": "זהו.",
+        "role": "shared"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__02-female.wav",
+        "text": "אלה המשימות שלך.",
+        "role": "female"
+      },
+      {
+        "file": "261_4.4_here-are-the-tasks__03-single.wav",
+        "text": "נראה שאנחנו קרובים לסיום.",
+        "role": "shared"
+      }
+    ]
+  }
+}

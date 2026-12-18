@@ -1,0 +1,492 @@
+[
+ {
+  "id": "messages-1_001",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת Mux 1 חיצונית"
+ },
+ {
+  "id": "messages-1_002",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת Mux 1 פנימית"
+ },
+ {
+  "id": "messages-1_003",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת Mux 2 חיצונית"
+ },
+ {
+  "id": "messages-1_004",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת Mux 2 פנימית"
+ },
+ {
+  "id": "messages-1_005",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת בקרה חיצונית"
+ },
+ {
+  "id": "messages-1_006",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת בקרה פנימית"
+ },
+ {
+  "id": "messages-1_007",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת Mux פנימית"
+ },
+ {
+  "id": "messages-1_008",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת Mux חיצונית"
+ },
+ {
+  "id": "messages-1_009",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת DMux חיצונית"
+ },
+ {
+  "id": "messages-1_010",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת DMux פנימית"
+ },
+ {
+  "id": "messages-1_011",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת DMux 1 פנימית"
+ },
+ {
+  "id": "messages-1_012",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת DMux 1 חיצונית"
+ },
+ {
+  "id": "messages-1_013",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת DMux 2 פנימית"
+ },
+ {
+  "id": "messages-1_014",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת DMux 2 חיצונית"
+ },
+ {
+  "id": "messages-1_015",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת בקרה של Mux"
+ },
+ {
+  "id": "messages-1_016",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת בקרה של DMux"
+ },
+ {
+  "id": "messages-1_017",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת carry פנימית"
+ },
+ {
+  "id": "messages-1_018",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת carry חיצונית"
+ },
+ {
+  "id": "messages-1_019",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת sum פנימית"
+ },
+ {
+  "id": "messages-1_020",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת sum חיצונית"
+ },
+ {
+  "id": "messages-1_021",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר הראשון חיצונית"
+ },
+ {
+  "id": "messages-1_022",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר הראשון פנימית"
+ },
+ {
+  "id": "messages-1_023",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר השני חיצונית"
+ },
+ {
+  "id": "messages-1_024",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר השני פנימית"
+ },
+ {
+  "id": "messages-1_025",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הנשיאה חיצונית"
+ },
+ {
+  "id": "messages-1_026",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הנשיאה פנימית"
+ },
+ {
+  "id": "messages-1_027",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת הנשיאה האחרונה פנימית"
+ },
+ {
+  "id": "messages-1_028",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת הנשיאה האחרונה חיצונית"
+ },
+ {
+  "id": "messages-1_029",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת הסכום פנימית"
+ },
+ {
+  "id": "messages-1_030",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת הסכום חיצונית"
+ },
+ {
+  "id": "messages-1_031",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר הראשון"
+ },
+ {
+  "id": "messages-1_032",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר השני"
+ },
+ {
+  "id": "messages-1_033",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר חיצונית"
+ },
+ {
+  "id": "messages-1_034",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר פנימית"
+ },
+ {
+  "id": "messages-1_035",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת התוצאה פנימית"
+ },
+ {
+  "id": "messages-1_036",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת התוצאה חיצונית"
+ },
+ {
+  "id": "messages-1_037",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הבקרה חיצונית"
+ },
+ {
+  "id": "messages-1_038",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הבקרה פנימית"
+ },
+ {
+  "id": "messages-1_039",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת המידע השמור"
+ },
+ {
+  "id": "messages-1_040",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הבקרה של Mux4Way16"
+ },
+ {
+  "id": "messages-1_041",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הכתובת פנימית"
+ },
+ {
+  "id": "messages-1_042",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הדאטה פנימית"
+ },
+ {
+  "id": "messages-1_043",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט 00"
+ },
+ {
+  "id": "messages-1_044",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט 01"
+ },
+ {
+  "id": "messages-1_045",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט 10"
+ },
+ {
+  "id": "messages-1_046",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט 11"
+ },
+ {
+  "id": "messages-1_047",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר השלישי חיצונית"
+ },
+ {
+  "id": "messages-1_048",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר השלישי פנימית"
+ },
+ {
+  "id": "messages-1_049",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת המספר השלישי"
+ },
+ {
+  "id": "messages-1_050",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת ng פנימית"
+ },
+ {
+  "id": "messages-1_051",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת ng חיצונית"
+ },
+ {
+  "id": "messages-1_052",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת zr פנימית"
+ },
+ {
+  "id": "messages-1_053",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת zr חיצונית"
+ },
+ {
+  "id": "messages-1_054",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת האיפוס פנימית"
+ },
+ {
+  "id": "messages-1_055",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת המונה פנימית"
+ },
+ {
+  "id": "messages-1_056",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת תנאי הקפיצה"
+ },
+ {
+  "id": "messages-1_057",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת תנאי הקפיצה פנימית"
+ },
+ {
+  "id": "messages-1_058",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת zr פנימית"
+ },
+ {
+  "id": "messages-1_059",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת ng פנימית"
+ },
+ {
+  "id": "messages-1_060",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "יציאת הקפיצה פנימית"
+ },
+ {
+  "id": "messages-1_061",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת כתובת התוכנה"
+ },
+ {
+  "id": "messages-1_062",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת כתובת התוכנה פנימית"
+ },
+ {
+  "id": "messages-1_063",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הפקודה לכתיבה"
+ },
+ {
+  "id": "messages-1_064",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת הפקודה לכתיבה פנימית"
+ },
+ {
+  "id": "messages-1_065",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In0"
+ },
+ {
+  "id": "messages-1_066",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In0 פנימית"
+ },
+ {
+  "id": "messages-1_067",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In1"
+ },
+ {
+  "id": "messages-1_068",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In1 פנימית"
+ },
+ {
+  "id": "messages-1_069",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In2"
+ },
+ {
+  "id": "messages-1_070",
+  "speaker": "narrator",
+  "to": "",
+  "owner": "",
+  "text": "כניסת פורט In2 פנימית"
+ }
+]
