@@ -9,7 +9,7 @@
 // change a text, run the generator, and bump MANIFEST_VERSION here and this
 // file's ?v= in index.html.
 (function () {
-  const MANIFEST_VERSION = "v51";
+  const MANIFEST_VERSION = "v52";
   const manifests = {};
   const loading = {};
   let current = null;
