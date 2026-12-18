@@ -3449,7 +3449,7 @@ const SCENES = {
         "comment": "Why the jump is so cheap to add: the program memory was built with direct access, reached through a register — and that was done for the conditional jump in the first place.",
         "image": "assets/panels/259_4.4_why-direct-access.svg",
         "year": "1944",
-        "read": "הסיבה שזה כל-כך פשוט היא זה שמראש דאגנו שזיכרון התוכנה היה בעל גישה ישירה ושנגש אליו באמצעות רגיסטר. למעשה, הסיבה המרכזית שעשינו את זה הייתה לאפשר קפיצה מותנית. אחרת היה אפשר להשתמש בסרט מנוקב עם הפקודות ולבצע אותם אחת-אחת.",
+        "read": "הסיבה שזה כל-כך פשוט היא זה שמראש דאגנו שזיכרון התוכנה יהיה בעל גישה ישירה ושנגש אליו באמצעות רגיסטר. למעשה, הסיבה המרכזית שעשינו את זה הייתה לאפשר קפיצה מותנית. אחרת היה אפשר להשתמש בסרט מנוקב עם הפקודות ולבצע אותם אחת-אחת.",
         "hotspots": [
           { "action": "panel-object", "objectId": "vonNeumann", "ariaLabel": "ג'ון פון נוימן", "left": 35.8, "top": 12.5, "width": 11.7, "height": 59.7 }
         ]
