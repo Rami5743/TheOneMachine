@@ -106,6 +106,10 @@ in particular). The captions 018/052/064 (narrator) and the ring 019 are not in 
 
 ### Chapters 2.1–5.3 by Gemini (prompts ready, recordings pending)
 
+The batch procedure, prompt to game, is in `gemini narration archives/WORKFLOW.md`; the integration
+scripts are in `tools/voice/gemini/` (`prep_batch.py`, `join_map.py`, `commit_he.sh`).
+
+
 **2.1–2.4 is IN THE GAME** (approved by the user on 13 Dec 2026; job list `jobs_he_gemini_21_24.json`
 in the session scratchpad). Files taken from `gemini narration archives/`, later ones overriding:
 `dialogue_2.1-2.4-revised-part-1/2.zip` → `dialogue_2.1-2.4-corrections-only.zip` →
