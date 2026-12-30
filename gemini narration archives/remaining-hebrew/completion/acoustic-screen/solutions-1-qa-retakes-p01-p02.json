@@ -1,0 +1,122 @@
+[
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_002__01-single.wav",
+    "duration": 2.71,
+    "active_ratio": 0.9328358208955224,
+    "rms_active": 0.15697525441646576,
+    "voiced_ratio": 0.56,
+    "median_periodicity": 0.7108892798423767,
+    "median_f0_hz": 195.1219512195122,
+    "f0_p10": 165.51724137931035,
+    "f0_p90": 292.6829268292683
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_005__02-single.wav",
+    "duration": 1.58,
+    "active_ratio": 0.9102564102564102,
+    "rms_active": 0.15308186411857605,
+    "voiced_ratio": 0.704225352112676,
+    "median_periodicity": 0.7647154331207275,
+    "median_f0_hz": 195.1219512195122,
+    "f0_p10": 148.97630549804464,
+    "f0_p90": 220.59504415673499
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_007__01-single.wav",
+    "duration": 4.286375,
+    "active_ratio": 0.8732394366197183,
+    "rms_active": 0.1559525430202484,
+    "voiced_ratio": 0.5053763440860215,
+    "median_periodicity": 0.647221565246582,
+    "median_f0_hz": 234.15191319246145,
+    "f0_p10": 189.88346456692915,
+    "f0_p90": 315.13924050632914
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_007__03-single.wav",
+    "duration": 6.23,
+    "active_ratio": 0.8290322580645161,
+    "rms_active": 0.16717612743377686,
+    "voiced_ratio": 0.4980544747081712,
+    "median_periodicity": 0.6182027459144592,
+    "median_f0_hz": 210.52631578947367,
+    "f0_p10": 159.68211920529802,
+    "f0_p90": 301.1392405063291
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_008__01-single.wav",
+    "duration": 8.69,
+    "active_ratio": 0.8683602771362586,
+    "rms_active": 0.13445326685905457,
+    "voiced_ratio": 0.4973404255319149,
+    "median_periodicity": 0.6154971122741699,
+    "median_f0_hz": 201.68067226890756,
+    "f0_p10": 151.8987341772152,
+    "f0_p90": 297.7777777777778
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_010__01-single.wav",
+    "duration": 4.643958333333333,
+    "active_ratio": 0.8095238095238095,
+    "rms_active": 0.16752943396568298,
+    "voiced_ratio": 0.6096256684491979,
+    "median_periodicity": 0.7361479997634888,
+    "median_f0_hz": 203.38983050847457,
+    "f0_p10": 161.25827814569536,
+    "f0_p90": 309.32105868814733
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_010__02-single.wav",
+    "duration": 8.98,
+    "active_ratio": 0.8549107142857143,
+    "rms_active": 0.16987676918506622,
+    "voiced_ratio": 0.5953002610966057,
+    "median_periodicity": 0.710317850112915,
+    "median_f0_hz": 206.89655172413794,
+    "f0_p10": 152.57598967991615,
+    "f0_p90": 289.1566265060241
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_013__02-single.wav",
+    "duration": 10.96,
+    "active_ratio": 0.8007312614259597,
+    "rms_active": 0.13429006934165955,
+    "voiced_ratio": 0.5525114155251142,
+    "median_periodicity": 0.6677532196044922,
+    "median_f0_hz": 213.33754740834388,
+    "f0_p10": 167.9503594996553,
+    "f0_p90": 311.68831168831167
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_015__02-single.wav",
+    "duration": 6.39,
+    "active_ratio": 0.8459119496855346,
+    "rms_active": 0.14741091430187225,
+    "voiced_ratio": 0.5836431226765799,
+    "median_periodicity": 0.6918970942497253,
+    "median_f0_hz": 201.68067226890756,
+    "f0_p10": 163.49500185116622,
+    "f0_p90": 279.06976744186045
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_021__01-single.wav",
+    "duration": 12.42,
+    "active_ratio": 0.8064516129032258,
+    "rms_active": 0.13246464729309082,
+    "voiced_ratio": 0.528,
+    "median_periodicity": 0.6520500183105469,
+    "median_f0_hz": 221.20285423037717,
+    "f0_p10": 165.86206896551724,
+    "f0_p90": 311.68831168831167
+  }
+]
