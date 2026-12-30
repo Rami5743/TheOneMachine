@@ -1,0 +1,39 @@
+{
+  "batch": "tasks-11-calculator-supplement-p01",
+  "expected": 3,
+  "available": 3,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "tasks-11-calculator-supplement_heading__01-single.wav": {
+      "sha256": "27bcf6c56175b028da77877a5374a3ffe4e5b99e859c8a70041e93ecb203d78e",
+      "bytes": 60524,
+      "duration": 1.26,
+      "peak": 0.802978515625,
+      "rms": 0.19389010965824127
+    },
+    "tasks-11-calculator-supplement_op1__01-single.wav": {
+      "sha256": "1a04709831507ae261fec2a47543b21787e0f589a60607c7397f46019d5ac33e",
+      "bytes": 189644,
+      "duration": 3.95,
+      "peak": 0.82879638671875,
+      "rms": 0.09387626498937607
+    },
+    "tasks-11-calculator-supplement_op3__01-single.wav": {
+      "sha256": "daf2d97de92ad30585c8c52baed476d7095aa5af45e6c9d387a8995b2502d94e",
+      "bytes": 236204,
+      "duration": 4.92,
+      "peak": 0.70556640625,
+      "rms": 0.10828868299722672
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "tasks-11-calculator-supplement-p01_vocalized.txt",
+    "SHA256SUMS.txt",
+    "README.txt"
+  ],
+  "checksum_count": 3,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

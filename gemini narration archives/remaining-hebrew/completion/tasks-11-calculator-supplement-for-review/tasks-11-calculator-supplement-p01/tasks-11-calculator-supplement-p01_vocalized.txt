@@ -1,0 +1,19 @@
+חבילה: remaining_tasks-11-calculator-supplement-p01
+קול: Gemini TTS Erinome
+פורמט: WAV PCM16 mono 24000Hz
+מספר קובצי שמע: 3
+
+tasks-11-calculator-supplement_heading__01-single.wav
+מקור: רשימת הפעולות:
+מנוקד: רְשִׁימַת הַפְּעוּלוֹת:
+הנחיה: אין פנייה תלוית מין
+
+tasks-11-calculator-supplement_op1__01-single.wav
+מקור: 1 - חיסור (In0-In1)
+מנוקד: אַחַת - חִיסּוּר (אִין אֶפֶס פָּחוֹת אִין אַחַת)
+הנחיה: אין פנייה תלוית מין
+
+tasks-11-calculator-supplement_op3__01-single.wav
+מקור: 3 - חילוק (In0/In1)
+מנוקד: שָׁלוֹשׁ - חִילוּק (אִין אֶפֶס חֶלְקֵי אִין אַחַת)
+הנחיה: אין פנייה תלוית מין
