@@ -1,0 +1,161 @@
+{
+  "scope": "Independent primary ASR inventory comparison, not phonetic or user approval.",
+  "expected": 822,
+  "transcribed": 822,
+  "batches": [
+    {
+      "batch": "hints-1-p01-p02",
+      "expected": 50,
+      "transcribed": 50,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-1-p03-p05",
+      "expected": 54,
+      "transcribed": 54,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-1-qa-retakes",
+      "expected": 24,
+      "transcribed": 24,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-2-p01-p02",
+      "expected": 50,
+      "transcribed": 50,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-2-p03-p04",
+      "expected": 43,
+      "transcribed": 43,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-3-p01-p02",
+      "expected": 50,
+      "transcribed": 50,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-3-p03-p04",
+      "expected": 41,
+      "transcribed": 41,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-3-qa-retakes-p03-p04",
+      "expected": 9,
+      "transcribed": 9,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "hints-4-p01-p03",
+      "expected": 53,
+      "transcribed": 53,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "solutions-1-p01-p02",
+      "expected": 50,
+      "transcribed": 50,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "expected": 68,
+      "transcribed": 68,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "solutions-1-qa-retakes-p01-p02",
+      "expected": 10,
+      "transcribed": 10,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "solutions-2-p01-p02",
+      "expected": 50,
+      "transcribed": 50,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "solutions-2-p03-p04",
+      "expected": 40,
+      "transcribed": 40,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-10-p01",
+      "expected": 25,
+      "transcribed": 25,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "expected": 50,
+      "transcribed": 50,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-10-p04-and-retakes",
+      "expected": 31,
+      "transcribed": 31,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "expected": 17,
+      "transcribed": 17,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-11-p01-p02",
+      "expected": 50,
+      "transcribed": 50,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "expected": 53,
+      "transcribed": 53,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-11-calculator-supplement-p01",
+      "expected": 3,
+      "transcribed": 3,
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "batch": "tasks-11-jmpcnt-female-p01",
+      "expected": 1,
+      "transcribed": 1,
+      "missing": [],
+      "unexpected": []
+    }
+  ]
+}
