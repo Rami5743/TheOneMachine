@@ -665,5 +665,143 @@
     "retake": "tasks-8_027__16-shared"
    }
   ]
+ },
+ {
+  "id": "tasks-8_003",
+  "source": "אתה רוצה שאשחזר לך כאן את הבנייה של ה-CPU0? זה ימחק את כל מה שעשית.",
+  "sentences": [
+   {
+    "text": "אתה רוצה שאשחזר לך כאן את הבנייה של ה-CPU0?",
+    "retake": "tasks-8_003__01-male-qa"
+   },
+   {
+    "text": "זה ימחק את כל מה שעשית.",
+    "retake": "tasks-8_003__02-male-qa"
+   }
+  ]
+ },
+ {
+  "id": "tasks-8_003_female",
+  "source": "את רוצה שאשחזר לך כאן את הבנייה של ה-CPU0? זה ימחק את כל מה שעשית.",
+  "sentences": [
+   {
+    "text": "את רוצה שאשחזר לך כאן את הבנייה של ה-CPU0?",
+    "retake": "tasks-8_003__01-female-qa"
+   },
+   {
+    "text": "זה ימחק את כל מה שעשית.",
+    "retake": "tasks-8_003__02-female-qa"
+   }
+  ]
+ },
+ {
+  "id": "tasks-8_005",
+  "source": "אתה רוצה שאחליף את PC0 ב-PC, את Cont0 ב-Cont ואת ALU3 ב-ALU4? זה ימחק את כל מה שעשית.",
+  "sentences": [
+   {
+    "text": "אתה רוצה שאחליף את PC0 ב-PC, את Cont0 ב-Cont ואת ALU3 ב-ALU4?",
+    "retake": "tasks-8_005__01-male-qa"
+   },
+   {
+    "text": "זה ימחק את כל מה שעשית.",
+    "reuse": "tasks-8_005",
+    "original_sentence": 2
+   }
+  ]
+ },
+ {
+  "id": "tasks-8_005_female",
+  "source": "את רוצה שאחליף את PC0 ב-PC, את Cont0 ב-Cont ואת ALU3 ב-ALU4? זה ימחק את כל מה שעשית.",
+  "sentences": [
+   {
+    "text": "את רוצה שאחליף את PC0 ב-PC, את Cont0 ב-Cont ואת ALU3 ב-ALU4?",
+    "retake": "tasks-8_005__01-female-qa"
+   },
+   {
+    "text": "זה ימחק את כל מה שעשית.",
+    "reuse": "tasks-8_005_female",
+    "original_sentence": 2
+   }
+  ]
+ },
+ {
+  "id": "tasks-8_007",
+  "source": "שים לב, ה-Cont צריך מידע נוסף ממה שהיה צריך ה-Cont0. הוא גם נותן לך עוד מידע. לאן צריך לחבר אותו?",
+  "sentences": [
+   {
+    "text": "שים לב, ה-Cont צריך מידע נוסף ממה שהיה צריך ה-Cont0.",
+    "reuse": "tasks-8_007",
+    "original_sentence": 1
+   },
+   {
+    "text": "הוא גם נותן לך עוד מידע.",
+    "retake": "tasks-8_007__02-male-qa"
+   },
+   {
+    "text": "לאן צריך לחבר אותו?",
+    "reuse": "tasks-8_007",
+    "original_sentence": 3
+   }
+  ]
+ },
+ {
+  "id": "tasks-8_007_female",
+  "source": "שימי לב, ה-Cont צריך מידע נוסף ממה שהיה צריך ה-Cont0. הוא גם נותן לך עוד מידע. לאן צריך לחבר אותו?",
+  "sentences": [
+   {
+    "text": "שימי לב, ה-Cont צריך מידע נוסף ממה שהיה צריך ה-Cont0.",
+    "reuse": "tasks-8_007_female",
+    "original_sentence": 1
+   },
+   {
+    "text": "הוא גם נותן לך עוד מידע.",
+    "retake": "tasks-8_007__02-female-qa"
+   },
+   {
+    "text": "לאן צריך לחבר אותו?",
+    "reuse": "tasks-8_007",
+    "original_sentence": 3
+   }
+  ]
+ },
+ {
+  "id": "tasks-8_023",
+  "source": "אתה צריך לבחור לאן להוציא את המתח. יש לך 4 אפשרויות. יש לך כרטיס שמוציא את הכניסה שלו לאחת מ-4 אפשרויות.",
+  "sentences": [
+   {
+    "text": "אתה צריך לבחור לאן להוציא את המתח.",
+    "reuse": "tasks-8_023",
+    "original_sentence": 1
+   },
+   {
+    "text": "יש לך 4 אפשרויות.",
+    "reuse": "tasks-8_023",
+    "original_sentence": 2
+   },
+   {
+    "text": "יש לך כרטיס שמוציא את הכניסה שלו לאחת מ-4 אפשרויות.",
+    "retake": "tasks-8_023__03-male-qa"
+   }
+  ]
+ },
+ {
+  "id": "tasks-8_023_female",
+  "source": "את צריכה לבחור לאן להוציא את המתח. יש לך 4 אפשרויות. יש לך כרטיס שמוציא את הכניסה שלו לאחת מ-4 אפשרויות.",
+  "sentences": [
+   {
+    "text": "את צריכה לבחור לאן להוציא את המתח.",
+    "reuse": "tasks-8_023_female",
+    "original_sentence": 1
+   },
+   {
+    "text": "יש לך 4 אפשרויות.",
+    "reuse": "tasks-8_023_female",
+    "original_sentence": 2
+   },
+   {
+    "text": "יש לך כרטיס שמוציא את הכניסה שלו לאחת מ-4 אפשרויות.",
+    "retake": "tasks-8_023__03-female-qa"
+   }
+  ]
  }
 ]
