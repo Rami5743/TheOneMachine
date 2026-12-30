@@ -1,0 +1,4 @@
+905b6994bbd4e1a975d7e63bf0b6fcc9355baa70725e3d5b162fefe52cfdfad3  tasks-9-original-sentences_part01.zip
+5b9549838c1a3584737a0675de13abb83ef5c959b451fdd5308132cd118c2e88  tasks-9-original-sentences_part02.zip
+dcb0abbf9ee27357a959f0a8049522479670fe82a2f425082f0ba007a13b1908  tasks-9-original-sentences_part03.zip
+846e4d53d75aba4503025162bc5d07bc3c88fffe07d2e3edd1b8fe8b5d1b46c9  tasks-9-original-sentences_part04.zip
