@@ -1,0 +1,9 @@
+{
+  "wav": "hints-4_007__01-male.wav",
+  "duration": 5.51,
+  "full_scale_sample_count": 1,
+  "full_scale_fraction": 0.0000075620084694494855,
+  "max_consecutive_full_scale_samples": 1,
+  "first_full_scale_time_seconds": 0.125,
+  "assessment": "Isolated full-scale sample; no sustained clipping established. Pronunciation/tone QA pending."
+}
