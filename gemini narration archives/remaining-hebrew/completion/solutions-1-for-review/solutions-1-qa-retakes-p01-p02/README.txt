@@ -1,0 +1,17 @@
+Package: remaining_solutions-1-qa-retakes-p01-p02
+Voice: Gemini TTS Erinome (he-IL)
+Format: WAV PCM16 mono 24000Hz
+File count: 10 WAV files
+Trailing/leading silence: <= 0.25s
+
+SHA256SUMS:
+fef9fdf9321fd1850f86009fa1d2c75e170345845093d5ee4d63b1722c20e53e  solutions-1_002__01-single.wav
+564dc0f224518f511067e670512fe4e5b3d132cf14ae29f4d3b55c23617ac550  solutions-1_005__02-single.wav
+d83f2e277b7d2f9dbf263caa26123b64cc25f53a9caa616ec5637367cd188c05  solutions-1_007__01-single.wav
+3ad40360068a94b2f1c74d9c33aa1d08a53df14eeca07f087ed483b54cd978dc  solutions-1_007__03-single.wav
+72f6c0fbadef1cd1f08375d40410dcb5185ed22737ded76fc0ba6bf68a106522  solutions-1_008__01-single.wav
+e191f1c0cdb4514bac9cedfd832bbb28e1cfa77db1969d3229ec56b1dcc28596  solutions-1_010__01-single.wav
+4d0e5a7d9ea82f4c908874f812c297963c082dd66b7e38f8e1c54fbb65cac826  solutions-1_010__02-single.wav
+70a912df272fb8be559107775c36a34262c7e5eee560081457775eeecda39356  solutions-1_013__02-single.wav
+cd9cf06dce03fdb822c01a65c4cebdb6ef369e98df1a61eab8b16a9a31ab022c  solutions-1_015__02-single.wav
+af5b637aeda6529eda7a3c89b90ad5e6fc32e1bfd00ddd92332b848a6d67c8a4  solutions-1_021__01-single.wav
