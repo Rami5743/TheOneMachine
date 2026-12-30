@@ -1,0 +1,40 @@
+{
+  "method": "Independent Hebrew-specific ASR plus previous generic ASR at normal, 0.8 and 1.1 speeds. Unpointed ASR does not establish nikkud, stress, gender-homograph pronunciation or auditory approval.",
+  "candidate_retakes": [
+    {
+      "wav": "solutions-1_026__01-single.wav",
+      "reason": "Inc persistently transcribed as AND"
+    },
+    {
+      "wav": "solutions-1_035__01-single.wav",
+      "reason": "with reset boundary persistently unclear"
+    },
+    {
+      "wav": "solutions-1_048__02-single.wav",
+      "reason": "AND transcribed as כן"
+    },
+    {
+      "wav": "solutions-1_049__01-single.wav",
+      "reason": "AND transcribed as N"
+    },
+    {
+      "wav": "solutions-1_051__01-single.wav",
+      "reason": "technical name DMUX4Way One repeatedly transcribed as 4.1; not proof of mispronunciation"
+    }
+  ],
+  "not_required_on_current_ASR_evidence": [
+    "solutions-1_027__01-female.wav",
+    "solutions-1_028__01-single.wav",
+    "solutions-1_033__01-single.wav",
+    "solutions-1_036__02-single.wav",
+    "solutions-1_039__02-single.wav",
+    "solutions-1_039__03-single.wav",
+    "solutions-1_041__02-single.wav",
+    "solutions-1_042__01-single.wav",
+    "solutions-1_044__01-female.wav",
+    "solutions-1_047__02-single.wav",
+    "solutions-1_050__02-single.wav",
+    "solutions-1_050__03-single.wav"
+  ],
+  "originals_retained": true
+}
