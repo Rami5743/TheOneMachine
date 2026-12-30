@@ -17,3 +17,7 @@ All recordings use Gemini TTS, with Erinome specified for the narrator throughou
 The exact WAV filename sets and archive integrity were checked. Independent Hebrew ASR, targeted transcription and acoustic measurements were used to check content, gender forms and consistency of voicing. Unpointed ASR is not authoritative for Hebrew vowelization, stress, or some technical terms; items where the intended phonemes could not be conclusively verified remain explicitly marked for listening review. Where a targeted retake exists, the manifest records the review candidate and retains its predecessor.
 
 Recording instructions and source sentence maps are in `instructions for completion of remaining hebrew audio/retakes`. No lookup keys, in-game audio files or game logic are changed by these archives.
+
+### Register first-vowel quality follow-up
+
+An additional 63 full-sentence review candidates were recorded with explicit segol (54 task sentences and 9 explanation sentences). See [register-first-vowel review notes](register-first-vowel-README.md) and [the updated manifest](final-review-manifest.json). The earlier takes remain preserved; no game integration has occurred.

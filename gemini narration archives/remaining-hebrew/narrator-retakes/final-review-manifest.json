@@ -346,11 +346,26 @@
         "duration_seconds": 8.57
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_011__01-single.wav",
+        "sha256": "be29b8903de66c4421e31f73b6ee759a36995e633cceba8e069ef57c2b246b0b",
+        "duration_seconds": 8.43,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part02.zip",
         "wav": "tasks-2_011__01-single.wav",
         "sha256": "d14881601a3fb671da09d97c4aef5be28753e7f54014be999642afe862d7574f",
         "duration_seconds": 8.57
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_011__01-single.wav",
+        "sha256": "be29b8903de66c4421e31f73b6ee759a36995e633cceba8e069ef57c2b246b0b",
+        "duration_seconds": 8.43,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_015__01-single": {
       "id": "tasks-2_015__01-single",
@@ -378,11 +393,26 @@
         "duration_seconds": 7.87
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_016__01-female.wav",
+        "sha256": "60a41fad9eebcb5ec86c4415b4a4641df29e60f6b0c21ae4db4265a7b163582f",
+        "duration_seconds": 9.36,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part02.zip",
         "wav": "tasks-2_016__01-female.wav",
         "sha256": "26b7c172b09a1337d84cc32d8ef0acff1ca6b4a9d81dd9c3d49c38c1382738ce",
         "duration_seconds": 7.87
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_016__01-female.wav",
+        "sha256": "60a41fad9eebcb5ec86c4415b4a4641df29e60f6b0c21ae4db4265a7b163582f",
+        "duration_seconds": 9.36,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_016__01-male": {
       "id": "tasks-2_016__01-male",
@@ -394,11 +424,26 @@
         "duration_seconds": 8.32
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_016__01-male.wav",
+        "sha256": "0469a87d24aa8ee636a93b942cf6b4787a13437454a1cff9b870015a8f398aa5",
+        "duration_seconds": 8.95,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part02.zip",
         "wav": "tasks-2_016__01-male.wav",
         "sha256": "da4d732c4d728d201011d1a8ddf4e187af32e9210837d3803e7720b1a22b280f",
         "duration_seconds": 8.32
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_016__01-male.wav",
+        "sha256": "0469a87d24aa8ee636a93b942cf6b4787a13437454a1cff9b870015a8f398aa5",
+        "duration_seconds": 8.95,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_018__02-shared": {
       "id": "tasks-2_018__02-shared",
@@ -410,11 +455,26 @@
         "duration_seconds": 2.61
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__02-shared.wav",
+        "sha256": "53aee44ea6fe5eb67595f19e771bf7e20863f24da06969824f557a89884ae2c4",
+        "duration_seconds": 2.93,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part02.zip",
         "wav": "tasks-2_018__02-shared.wav",
         "sha256": "a463fd1898fb4018f190b2d4383d9b2fff2512a8c9e6255afa3ff687701a43bf",
         "duration_seconds": 2.61
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__02-shared.wav",
+        "sha256": "53aee44ea6fe5eb67595f19e771bf7e20863f24da06969824f557a89884ae2c4",
+        "duration_seconds": 2.93,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-2_018__05-shared": {
       "id": "tasks-2_018__05-shared",
@@ -426,11 +486,26 @@
         "duration_seconds": 10.86
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__05-shared.wav",
+        "sha256": "e76cb3ce226fd4ba416c4c9c52c436d8163fb043e3e9403e6a6044719fd2ff17",
+        "duration_seconds": 10.26,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part02.zip",
         "wav": "tasks-2_018__05-shared.wav",
         "sha256": "ae153ac325057463045cb2c7eff303d11f457e4a1abafeaa6412e7279e96a6f0",
         "duration_seconds": 10.86
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__05-shared.wav",
+        "sha256": "e76cb3ce226fd4ba416c4c9c52c436d8163fb043e3e9403e6a6044719fd2ff17",
+        "duration_seconds": 10.26,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_018__06-shared": {
       "id": "tasks-2_018__06-shared",
@@ -442,11 +517,26 @@
         "duration_seconds": 13.65
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__06-shared.wav",
+        "sha256": "d9bba52eba83f9d66478761a8c21de20982ed2120d4ae60e8288f0a65c3b4921",
+        "duration_seconds": 13.96,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part03.zip",
         "wav": "tasks-2_018__06-shared.wav",
         "sha256": "4549c40e8ac6ee4b67ed6908d31f653582a8f2e318fbd02fc9e63e5ade809bda",
         "duration_seconds": 13.65
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__06-shared.wav",
+        "sha256": "d9bba52eba83f9d66478761a8c21de20982ed2120d4ae60e8288f0a65c3b4921",
+        "duration_seconds": 13.96,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_018__08-shared": {
       "id": "tasks-2_018__08-shared",
@@ -458,11 +548,26 @@
         "duration_seconds": 2.3
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__08-shared.wav",
+        "sha256": "2a98f59f64ceacd8459dd7908817a5f50708da12354fad773181579fcc54d242",
+        "duration_seconds": 2.67,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part03.zip",
         "wav": "tasks-2_018__08-shared.wav",
         "sha256": "5d2da20dd5d7223f0fda6310826ddd9d3710889e932e501b814a65369a9dc37d",
         "duration_seconds": 2.3
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part01.zip",
+        "wav": "tasks-2_018__08-shared.wav",
+        "sha256": "2a98f59f64ceacd8459dd7908817a5f50708da12354fad773181579fcc54d242",
+        "duration_seconds": 2.67,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-2_018__09-female": {
       "id": "tasks-2_018__09-female",
@@ -474,11 +579,26 @@
         "duration_seconds": 3.53
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_018__09-female.wav",
+        "sha256": "ef459334015d7fbb21ad528938001e3cb16afa75469aa4897ed869612fa0d29f",
+        "duration_seconds": 3.47,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part03.zip",
         "wav": "tasks-2_018__09-female.wav",
         "sha256": "b695cc8d9c3f8c6077c73aefcfe7174555a39bfd7bf8eaf503054bebf77514ba",
         "duration_seconds": 3.53
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_018__09-female.wav",
+        "sha256": "ef459334015d7fbb21ad528938001e3cb16afa75469aa4897ed869612fa0d29f",
+        "duration_seconds": 3.47,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_018__09-male": {
       "id": "tasks-2_018__09-male",
@@ -490,11 +610,26 @@
         "duration_seconds": 3.73
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_018__09-male.wav",
+        "sha256": "f054e3c6b0c91ea77fe139582a978e80ba9902160e5123cf6bff2eb7299783f8",
+        "duration_seconds": 3.79,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part03.zip",
         "wav": "tasks-2_018__09-male.wav",
         "sha256": "b385c4325c8c82bf8b146587e7b9aeccc133a83a3ae7c1d78b88fdb8ba245b05",
         "duration_seconds": 3.73
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_018__09-male.wav",
+        "sha256": "f054e3c6b0c91ea77fe139582a978e80ba9902160e5123cf6bff2eb7299783f8",
+        "duration_seconds": 3.79,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_019__01-shared": {
       "id": "tasks-2_019__01-shared",
@@ -586,11 +721,26 @@
         "duration_seconds": 5.13
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_021__01-single.wav",
+        "sha256": "5ab7c4d9e7acf0a7606f4b62e5e88d3aa45a4ec00d18a20f66fceff05c0dcec5",
+        "duration_seconds": 5.91,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part03.zip",
         "wav": "tasks-2_021__01-single.wav",
         "sha256": "3c073fd904c0e47ced6cd20d928be42b966f0036d4039c9798c048ef1d8a1a33",
         "duration_seconds": 5.13
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_021__01-single.wav",
+        "sha256": "5ab7c4d9e7acf0a7606f4b62e5e88d3aa45a4ec00d18a20f66fceff05c0dcec5",
+        "duration_seconds": 5.91,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-2_021__02-single": {
       "id": "tasks-2_021__02-single",
@@ -618,11 +768,26 @@
         "duration_seconds": 4.02
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_022__01-single.wav",
+        "sha256": "29cb2976ee3e80e5db11ba06c7b78f1ec8f0f8436ae57d41e310a06b48f05a9e",
+        "duration_seconds": 4.41,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part03.zip",
         "wav": "tasks-2_022__01-single.wav",
         "sha256": "bd8e6ff4e08b036ea96a07752118377c477edc7f6f8bbe80b8d5a3c42d0feacd",
         "duration_seconds": 4.02
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_022__01-single.wav",
+        "sha256": "29cb2976ee3e80e5db11ba06c7b78f1ec8f0f8436ae57d41e310a06b48f05a9e",
+        "duration_seconds": 4.41,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_022__02-single": {
       "id": "tasks-2_022__02-single",
@@ -634,11 +799,26 @@
         "duration_seconds": 5.65
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_022__02-single.wav",
+        "sha256": "e4e11e940a0a0b53810f7f4b3340f3095153e97c6d63189fa93b1f863c62308f",
+        "duration_seconds": 5.97,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part04.zip",
         "wav": "tasks-2_022__02-single.wav",
         "sha256": "46ac45dd29d2cb0e007b8e1b294968560417dea60cd08b0661d7b9de26205a78",
         "duration_seconds": 5.65
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_022__02-single.wav",
+        "sha256": "e4e11e940a0a0b53810f7f4b3340f3095153e97c6d63189fa93b1f863c62308f",
+        "duration_seconds": 5.97,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_023__01-female": {
       "id": "tasks-2_023__01-female",
@@ -714,11 +894,26 @@
         "duration_seconds": 4.62
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_024__02-male.wav",
+        "sha256": "2d0ad5a93db3e37fbbd851a0202089285fbd0f827ccf38f7f8a5ed8d50b1c92c",
+        "duration_seconds": 4.82,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part04.zip",
         "wav": "tasks-2_024__02-male.wav",
         "sha256": "06599336fd9960aa72ede8301b21ae8854377df2dbb756b077ec399fb5fe216d",
         "duration_seconds": 4.62
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_024__02-male.wav",
+        "sha256": "2d0ad5a93db3e37fbbd851a0202089285fbd0f827ccf38f7f8a5ed8d50b1c92c",
+        "duration_seconds": 4.82,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-2_025__05-shared": {
       "id": "tasks-2_025__05-shared",
@@ -730,11 +925,26 @@
         "duration_seconds": 10.86
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_025__05-shared.wav",
+        "sha256": "9c47b417a946bf072167e4a99f01766df262b67ec071215429e555cc232b1573",
+        "duration_seconds": 10.41,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part04.zip",
         "wav": "tasks-2_025__05-shared.wav",
         "sha256": "cc4bf7644b408afaa05561639480b7978758f0c4e5d63f30bbacfd685c064b42",
         "duration_seconds": 10.86
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_025__05-shared.wav",
+        "sha256": "9c47b417a946bf072167e4a99f01766df262b67ec071215429e555cc232b1573",
+        "duration_seconds": 10.41,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_025__06-shared": {
       "id": "tasks-2_025__06-shared",
@@ -746,11 +956,26 @@
         "duration_seconds": 13.01
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_025__06-shared.wav",
+        "sha256": "87f1b855a70ca46500ee160a9182e382480dc1564a8b43e41f70de0b0abdc4e2",
+        "duration_seconds": 13.98,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part05.zip",
         "wav": "tasks-2_025__06-shared.wav",
         "sha256": "373ccd669b7767240a53355c05acf1216cb27c6194ccbe05b538141744a61618",
         "duration_seconds": 13.01
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_025__06-shared.wav",
+        "sha256": "87f1b855a70ca46500ee160a9182e382480dc1564a8b43e41f70de0b0abdc4e2",
+        "duration_seconds": 13.98,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-2_025__08-shared": {
       "id": "tasks-2_025__08-shared",
@@ -794,11 +1019,26 @@
         "duration_seconds": 4.14
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_025__09-male.wav",
+        "sha256": "1ff7d106b78440431955c66b68ec8ac34eb8949f54367d97f5f168297d2c17c3",
+        "duration_seconds": 3.33,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-2-for-review/remaining_tasks-2-retakes_part05.zip",
         "wav": "tasks-2_025__09-male.wav",
         "sha256": "4de6c19c255e6af9b6b278261b89e4020aab51683316b1cdf5af91c87207be49",
         "duration_seconds": 4.14
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part02.zip",
+        "wav": "tasks-2_025__09-male.wav",
+        "sha256": "1ff7d106b78440431955c66b68ec8ac34eb8949f54367d97f5f168297d2c17c3",
+        "duration_seconds": 3.33,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_001__01-single": {
       "id": "tasks-3_001__01-single",
@@ -810,11 +1050,26 @@
         "duration_seconds": 8.58
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_001__01-single.wav",
+        "sha256": "c9e99a42cfb435084d65c7d4e88a7241d32d843264e0237d6feb563b070e5aa0",
+        "duration_seconds": 9.16,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part01.zip",
         "wav": "tasks-3_001__01-single.wav",
         "sha256": "0668a2fc78d130cdf0390c28884c4c7fff2b272f48ff0939999a6175db5a66af",
         "duration_seconds": 8.58
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_001__01-single.wav",
+        "sha256": "c9e99a42cfb435084d65c7d4e88a7241d32d843264e0237d6feb563b070e5aa0",
+        "duration_seconds": 9.16,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_002__01-female-qa": {
       "id": "tasks-3_002__01-female-qa",
@@ -932,11 +1187,26 @@
         "note": "Feminine verbs are present in the alternate. ASR writes אתה for two instances of unpointed את; the exact vowel remains a listening-review item."
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__03-female.wav",
+        "sha256": "cdca3e298aeb8625a51922f683b9466ac797f1a495318d42f9804d853900bf6d",
+        "duration_seconds": 7.69,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/qa-round2-for-review/narrator-retakes-qa-round2.zip",
         "wav": "tasks-3_006__03-female.wav",
         "sha256": "74b153786e89942292fc6274c75a2c49bc770442eefd461358556b6a0558edae",
         "duration_seconds": 7.23
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__03-female.wav",
+        "sha256": "cdca3e298aeb8625a51922f683b9466ac797f1a495318d42f9804d853900bf6d",
+        "duration_seconds": 7.69,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_006__03-male": {
       "id": "tasks-3_006__03-male",
@@ -948,11 +1218,26 @@
         "duration_seconds": 7.55
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__03-male.wav",
+        "sha256": "ff9716059e94bd02e4f4f241fd61d56f3de7b407b8a2122e910b74fabe60ef1a",
+        "duration_seconds": 7.92,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part01.zip",
         "wav": "tasks-3_006__03-male.wav",
         "sha256": "c81b338d7eea733e5777cfe09619c5a6085d946097f233c19a049c89b4d8ce12",
         "duration_seconds": 7.55
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__03-male.wav",
+        "sha256": "ff9716059e94bd02e4f4f241fd61d56f3de7b407b8a2122e910b74fabe60ef1a",
+        "duration_seconds": 7.92,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_006__04-female": {
       "id": "tasks-3_006__04-female",
@@ -964,11 +1249,26 @@
         "duration_seconds": 8.21
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__04-female.wav",
+        "sha256": "257b3c6a1af8d923788aca698101743786d45451e29a8d8373cf31448659ad65",
+        "duration_seconds": 7.82,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part02.zip",
         "wav": "tasks-3_006__04-female.wav",
         "sha256": "446044df779232d52d3cf24f2482e1c35a54c9031b324c1753c1d9cf85a70068",
         "duration_seconds": 8.21
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__04-female.wav",
+        "sha256": "257b3c6a1af8d923788aca698101743786d45451e29a8d8373cf31448659ad65",
+        "duration_seconds": 7.82,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_006__04-male": {
       "id": "tasks-3_006__04-male",
@@ -980,11 +1280,26 @@
         "duration_seconds": 8.17
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__04-male.wav",
+        "sha256": "065c2afb5761cf7a82028c1b84c2a7b197d72f3ae85461520e1d5acdf2424464",
+        "duration_seconds": 8.33,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part02.zip",
         "wav": "tasks-3_006__04-male.wav",
         "sha256": "32e1f11c0631360330afce21bf3342b600fede08bc093bf1d539bff0b6a0c033",
         "duration_seconds": 8.17
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_006__04-male.wav",
+        "sha256": "065c2afb5761cf7a82028c1b84c2a7b197d72f3ae85461520e1d5acdf2424464",
+        "duration_seconds": 8.33,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_006__05-female": {
       "id": "tasks-3_006__05-female",
@@ -1028,11 +1343,26 @@
         "duration_seconds": 9.82
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_007__05-shared.wav",
+        "sha256": "ff5c3a9fd07673e0bd11026ca2fc04d2f0f0ce1c2813432260041c8a07356ea8",
+        "duration_seconds": 9.98,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part02.zip",
         "wav": "tasks-3_007__05-shared.wav",
         "sha256": "84960a3e09525835f541e55c8700fceeaa09027a13c18c9fac8ea847894bdd14",
         "duration_seconds": 9.82
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_007__05-shared.wav",
+        "sha256": "ff5c3a9fd07673e0bd11026ca2fc04d2f0f0ce1c2813432260041c8a07356ea8",
+        "duration_seconds": 9.98,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_007__06-shared": {
       "id": "tasks-3_007__06-shared",
@@ -1076,11 +1406,26 @@
         "duration_seconds": 3.22
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_007__09-female.wav",
+        "sha256": "395669d75a955f435aca194ce266075f558b03f65b4c28a5a1f44c9b144889f6",
+        "duration_seconds": 3.46,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part02.zip",
         "wav": "tasks-3_007__09-female.wav",
         "sha256": "35b4b9d7bf964e573799b33b79d7769387b54eff18922ea3cbb96a567065ae21",
         "duration_seconds": 3.22
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_007__09-female.wav",
+        "sha256": "395669d75a955f435aca194ce266075f558b03f65b4c28a5a1f44c9b144889f6",
+        "duration_seconds": 3.46,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-3_007__09-male": {
       "id": "tasks-3_007__09-male",
@@ -1092,11 +1437,26 @@
         "duration_seconds": 3.24
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_007__09-male.wav",
+        "sha256": "e49ef3609dbaf9bae9bf6cd2df4344b052c0c8b57356b3f5c74ce8451c08cc18",
+        "duration_seconds": 3.59,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part03.zip",
         "wav": "tasks-3_007__09-male.wav",
         "sha256": "6d0a40b94249cc945327f646530cb90e08b7b02eb9a1e4b40b20292f8015ec2e",
         "duration_seconds": 3.24
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_007__09-male.wav",
+        "sha256": "e49ef3609dbaf9bae9bf6cd2df4344b052c0c8b57356b3f5c74ce8451c08cc18",
+        "duration_seconds": 3.59,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_009__05-shared": {
       "id": "tasks-3_009__05-shared",
@@ -1108,11 +1468,26 @@
         "duration_seconds": 10.58
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__05-shared.wav",
+        "sha256": "8ebdb14cdcc9e9694ba5ec5beca94e743635e6a1a2b38b71c6edbb089ebfb736",
+        "duration_seconds": 10.02,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part03.zip",
         "wav": "tasks-3_009__05-shared.wav",
         "sha256": "a092c32f2d074c6c0e7fbcd48182340a0003bf51cadedab59ed1f0e97adafa44",
         "duration_seconds": 10.58
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__05-shared.wav",
+        "sha256": "8ebdb14cdcc9e9694ba5ec5beca94e743635e6a1a2b38b71c6edbb089ebfb736",
+        "duration_seconds": 10.02,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_009__06-shared": {
       "id": "tasks-3_009__06-shared",
@@ -1124,11 +1499,26 @@
         "duration_seconds": 13.22
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__06-shared.wav",
+        "sha256": "57753b59e578577d9a56ded73a0a7d4f87225ecb2d375f943bdd380840ef6f77",
+        "duration_seconds": 12.74,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part03.zip",
         "wav": "tasks-3_009__06-shared.wav",
         "sha256": "0768aedbdcbfa2429271e0ebbd7b490b52385bf690441965619b1ddec8a01565",
         "duration_seconds": 13.22
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__06-shared.wav",
+        "sha256": "57753b59e578577d9a56ded73a0a7d4f87225ecb2d375f943bdd380840ef6f77",
+        "duration_seconds": 12.74,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_009__08-shared": {
       "id": "tasks-3_009__08-shared",
@@ -1140,11 +1530,26 @@
         "duration_seconds": 2.28
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__08-shared.wav",
+        "sha256": "c6043c819e0e875fae3858404159b95fcf1047887c44ce80207d4f1e390b45f8",
+        "duration_seconds": 2.5,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part03.zip",
         "wav": "tasks-3_009__08-shared.wav",
         "sha256": "4a4b42fd85c12a2a5094a3aa2cec28dd8d86b9aa977335a38b2071159d306e6b",
         "duration_seconds": 2.28
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__08-shared.wav",
+        "sha256": "c6043c819e0e875fae3858404159b95fcf1047887c44ce80207d4f1e390b45f8",
+        "duration_seconds": 2.5,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_009__09-female": {
       "id": "tasks-3_009__09-female",
@@ -1156,11 +1561,26 @@
         "duration_seconds": 3.57
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__09-female.wav",
+        "sha256": "ca7e7a1b501e3dd4df3c09d9fba80c2ff230e01de5b9153c7e4cb7783253c867",
+        "duration_seconds": 3.38,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part03.zip",
         "wav": "tasks-3_009__09-female.wav",
         "sha256": "a4f7f5565dd795a4bce14735ea60a2df729a6f58097eae69debf54572ec03289",
         "duration_seconds": 3.57
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_009__09-female.wav",
+        "sha256": "ca7e7a1b501e3dd4df3c09d9fba80c2ff230e01de5b9153c7e4cb7783253c867",
+        "duration_seconds": 3.38,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-3_009__09-male": {
       "id": "tasks-3_009__09-male",
@@ -1188,11 +1608,26 @@
         "duration_seconds": 10.61
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_010__05-shared.wav",
+        "sha256": "951168b1899fedb141a862b1c4fd95ccfe97f5da1724697ca029fc879e80430f",
+        "duration_seconds": 9.9,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part03.zip",
         "wav": "tasks-3_010__05-shared.wav",
         "sha256": "2455a5eeab18471efdae4f7d50f545c156c62f51bdbc889eb26d4c3bbf167930",
         "duration_seconds": 10.61
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part02.zip",
+        "wav": "tasks-3_010__05-shared.wav",
+        "sha256": "951168b1899fedb141a862b1c4fd95ccfe97f5da1724697ca029fc879e80430f",
+        "duration_seconds": 9.9,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_010__06-shared": {
       "id": "tasks-3_010__06-shared",
@@ -1204,11 +1639,26 @@
         "duration_seconds": 12.3
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__06-shared.wav",
+        "sha256": "fa93dd7bb0edba2b4e114e6492f998c57d005bab5aa2c4c43796b464c2b39641",
+        "duration_seconds": 12.47,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part04.zip",
         "wav": "tasks-3_010__06-shared.wav",
         "sha256": "5afd2fb4ba93a64e360f3d8992a8e90a5fc05f689f758351d257a51f4597b7c6",
         "duration_seconds": 12.3
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__06-shared.wav",
+        "sha256": "fa93dd7bb0edba2b4e114e6492f998c57d005bab5aa2c4c43796b464c2b39641",
+        "duration_seconds": 12.47,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_010__08-shared": {
       "id": "tasks-3_010__08-shared",
@@ -1220,11 +1670,26 @@
         "duration_seconds": 1.88
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__08-shared.wav",
+        "sha256": "6d3a1c5be3e6869998d4f49656620a5c9917dbaf6601192dfbbd46adcae2620a",
+        "duration_seconds": 2.18,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part04.zip",
         "wav": "tasks-3_010__08-shared.wav",
         "sha256": "514e6d9480d32f172460ac058230ab196ae141d3b5881d13607ac7033c67bfa9",
         "duration_seconds": 1.88
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__08-shared.wav",
+        "sha256": "6d3a1c5be3e6869998d4f49656620a5c9917dbaf6601192dfbbd46adcae2620a",
+        "duration_seconds": 2.18,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-3_010__09-female": {
       "id": "tasks-3_010__09-female",
@@ -1236,11 +1701,26 @@
         "duration_seconds": 3.46
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__09-female.wav",
+        "sha256": "780deb5f07f26efc3b186d09a086e76f7349a5fe8aa30fea25bea72b85ef6168",
+        "duration_seconds": 3.82,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part04.zip",
         "wav": "tasks-3_010__09-female.wav",
         "sha256": "a484ebb71aec82fd39c79a3bbbcc1e13aec59aff56c26249a936727995a52072",
         "duration_seconds": 3.46
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__09-female.wav",
+        "sha256": "780deb5f07f26efc3b186d09a086e76f7349a5fe8aa30fea25bea72b85ef6168",
+        "duration_seconds": 3.82,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_010__09-male": {
       "id": "tasks-3_010__09-male",
@@ -1252,11 +1732,26 @@
         "duration_seconds": 3.74
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__09-male.wav",
+        "sha256": "2b5bb4ad3cbae7b08dca40341b6368feef351452d79672fbc1bce7bc5c6b2227",
+        "duration_seconds": 3.29,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part04.zip",
         "wav": "tasks-3_010__09-male.wav",
         "sha256": "8315c2f5d65f71e4a0eddee01549225327ccb3135389963307fcea02021a16f4",
         "duration_seconds": 3.74
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_010__09-male.wav",
+        "sha256": "2b5bb4ad3cbae7b08dca40341b6368feef351452d79672fbc1bce7bc5c6b2227",
+        "duration_seconds": 3.29,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-3_011__01-single": {
       "id": "tasks-3_011__01-single",
@@ -1284,11 +1779,26 @@
         "duration_seconds": 7.35
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_011__02-single.wav",
+        "sha256": "50bec328db65ac9573117ee0e810d8920c06b73907e99c6fc00b63eab254eaba",
+        "duration_seconds": 8.32,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part04.zip",
         "wav": "tasks-3_011__02-single.wav",
         "sha256": "726f5c4ad138342f11525d23f701f1664de66965b567396fe8dca7f79a2c84ab",
         "duration_seconds": 7.35
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_011__02-single.wav",
+        "sha256": "50bec328db65ac9573117ee0e810d8920c06b73907e99c6fc00b63eab254eaba",
+        "duration_seconds": 8.32,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-3_014__01-female": {
       "id": "tasks-3_014__01-female",
@@ -1300,11 +1810,26 @@
         "duration_seconds": 4.72
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_014__01-female.wav",
+        "sha256": "73bae83dd0c6f4fc0fd250aea79cd47505a16b3413b5c517d32e2940cf0570d3",
+        "duration_seconds": 5.19,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part04.zip",
         "wav": "tasks-3_014__01-female.wav",
         "sha256": "63ba00ee75a7939540b4a2a8e4179f73e126c357bfa0dc15d4e1e639ed43b434",
         "duration_seconds": 4.72
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part03.zip",
+        "wav": "tasks-3_014__01-female.wav",
+        "sha256": "73bae83dd0c6f4fc0fd250aea79cd47505a16b3413b5c517d32e2940cf0570d3",
+        "duration_seconds": 5.19,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-3_014__01-male": {
       "id": "tasks-3_014__01-male",
@@ -1332,11 +1857,26 @@
         "duration_seconds": 2.35
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_015__01-single.wav",
+        "sha256": "eb92a1fc94706a1235e357faae4b3e7ec8b9a86da1bbd0b8fcb4546911592f6d",
+        "duration_seconds": 2.25,
+        "batch": "register-vowel-a"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-3-for-review/remaining_tasks-3-retakes_part04.zip",
         "wav": "tasks-3_015__01-single.wav",
         "sha256": "c68460f93741e3c1d6ba6731090d21952deec30cd8a6f16879b1adde2f819a19",
         "duration_seconds": 2.35
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-a-for-review/register-vowel-a-part01.zip",
+        "wav": "tasks-3_015__01-single.wav",
+        "sha256": "eb92a1fc94706a1235e357faae4b3e7ec8b9a86da1bbd0b8fcb4546911592f6d",
+        "duration_seconds": 2.25,
+        "batch": "register-vowel-a"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-3_016__01-female-qa": {
       "id": "tasks-3_016__01-female-qa",
@@ -1556,11 +2096,26 @@
         "duration_seconds": 6.12
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_005__06-single.wav",
+        "sha256": "3da43c8b0b7aff02a727cecd8396478067de61d0512161177c7f5bd609a0bda7",
+        "duration_seconds": 8.13,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-4-for-review/remaining_tasks-4-retakes_part02_of_05.zip",
         "wav": "tasks-4_005__06-single.wav",
         "sha256": "0573f1bd4b63c1f48d49cf54cbfebb3eafafecebc4bd4bad5c793881c8bcf893",
         "duration_seconds": 6.12
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_005__06-single.wav",
+        "sha256": "3da43c8b0b7aff02a727cecd8396478067de61d0512161177c7f5bd609a0bda7",
+        "duration_seconds": 8.13,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-4_008__01-shared-qa": {
       "id": "tasks-4_008__01-shared-qa",
@@ -1716,11 +2271,26 @@
         "duration_seconds": 6.88
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_013__02-female.wav",
+        "sha256": "a5593d7098c850d1d167cf366b5351ffe8d33e1a97db03b4f5e51eecc4568b4c",
+        "duration_seconds": 7.19,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-4-for-review/remaining_tasks-4-retakes_part03_of_05.zip",
         "wav": "tasks-4_013__02-female.wav",
         "sha256": "b9c8c6ba852424085ccca212fb42b301840a3b5feba5265a791be62e3f2ffde4",
         "duration_seconds": 6.88
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_013__02-female.wav",
+        "sha256": "a5593d7098c850d1d167cf366b5351ffe8d33e1a97db03b4f5e51eecc4568b4c",
+        "duration_seconds": 7.19,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-4_013__02-male": {
       "id": "tasks-4_013__02-male",
@@ -1796,11 +2366,26 @@
         "duration_seconds": 4.27
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_014__01-male.wav",
+        "sha256": "61ca9c44b67f67c0268e1033e848dbc2409a12e5966bc5c5c117a89215ab5b21",
+        "duration_seconds": 4.76,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-4-for-review/remaining_tasks-4-retakes_part03_of_05.zip",
         "wav": "tasks-4_014__01-male.wav",
         "sha256": "2538370f6a428bd39fb2fcd8c3cc41cb73ae3415331ab130a7ac49cc260bfd60",
         "duration_seconds": 4.27
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_014__01-male.wav",
+        "sha256": "61ca9c44b67f67c0268e1033e848dbc2409a12e5966bc5c5c117a89215ab5b21",
+        "duration_seconds": 4.76,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-4_014__02-shared": {
       "id": "tasks-4_014__02-shared",
@@ -1812,11 +2397,26 @@
         "duration_seconds": 4.01
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_014__02-shared.wav",
+        "sha256": "12d9b9604c6106c10b4e348454c5387b91159f82e46ab97d5953c2540dde8e02",
+        "duration_seconds": 4.92,
+        "batch": "register-vowel-b"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-4-for-review/remaining_tasks-4-retakes_part03_of_05.zip",
         "wav": "tasks-4_014__02-shared.wav",
         "sha256": "5673681e7b5cce311d42aefd58e17a283dc86872cbae9c8fd5570210120eb476",
         "duration_seconds": 4.01
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-b-for-review/register-vowel-b_part03.zip",
+        "wav": "tasks-4_014__02-shared.wav",
+        "sha256": "12d9b9604c6106c10b4e348454c5387b91159f82e46ab97d5953c2540dde8e02",
+        "duration_seconds": 4.92,
+        "batch": "register-vowel-b"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-4_014__05-female-qa": {
       "id": "tasks-4_014__05-female-qa",
@@ -2014,11 +2614,26 @@
         "duration_seconds": 8.25
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+        "wav": "tasks-5_001__01-female.wav",
+        "sha256": "c9b8d105dbe0eb6c6fd4a8cc1a81b5927cbce3e68b0d555dde64d9ba7d78da5e",
+        "duration_seconds": 8.63,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-5-for-review/remaining_tasks-5-retakes_part1.zip",
         "wav": "tasks-5_001__01-female.wav",
         "sha256": "1db31798a007d47fc172b26fec8315ad96753c055eb27e67efced08b6200d32a",
         "duration_seconds": 8.25
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+        "wav": "tasks-5_001__01-female.wav",
+        "sha256": "c9b8d105dbe0eb6c6fd4a8cc1a81b5927cbce3e68b0d555dde64d9ba7d78da5e",
+        "duration_seconds": 8.63,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-5_001__01-male": {
       "id": "tasks-5_001__01-male",
@@ -2440,11 +3055,26 @@
         "note": "Independent alternate transcription matches the complete expected sentence, replacing the garbled first transcript."
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-7_038__01-female.wav",
+        "sha256": "b20bf2fabb8baa475d66fae59d3fd31f0f22cd827374ffc64fedc0d90b1b4058",
+        "duration_seconds": 1.94,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/qa-round2-for-review/narrator-retakes-qa-round2.zip",
         "wav": "tasks-7_038__01-female.wav",
         "sha256": "480e43d9edecd95f5d2234d8976c96b9a7464184bf197f6b202ac021e8c32320",
         "duration_seconds": 1.87
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-7_038__01-female.wav",
+        "sha256": "b20bf2fabb8baa475d66fae59d3fd31f0f22cd827374ffc64fedc0d90b1b4058",
+        "duration_seconds": 1.94,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-7_038__01-male": {
       "id": "tasks-7_038__01-male",
@@ -2822,11 +3452,26 @@
         "duration_seconds": 8.61
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_009__07-single.wav",
+        "sha256": "3e2b05a00d76982d5d072d31dbc3634b64eb5829b64936d630f62be49e40ec9e",
+        "duration_seconds": 9.46,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-8-for-review/remaining_tasks-8-retakes_part02_of_04.zip",
         "wav": "tasks-8_009__07-single.wav",
         "sha256": "4ef75a70240355aad516af93be1c60afdc4a8b9c5b113edb15d5305e1667ce1b",
         "duration_seconds": 8.61
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_009__07-single.wav",
+        "sha256": "3e2b05a00d76982d5d072d31dbc3634b64eb5829b64936d630f62be49e40ec9e",
+        "duration_seconds": 9.46,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-8_012__01-single": {
       "id": "tasks-8_012__01-single",
@@ -2870,11 +3515,26 @@
         "duration_seconds": 4.23
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_016__02-female.wav",
+        "sha256": "474b62afdcb75fdbffd0803c9c0abc221607f0aca0942fab0a214d6f3a9fbc7b",
+        "duration_seconds": 4.54,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-8-for-review/remaining_tasks-8-retakes_part02_of_04.zip",
         "wav": "tasks-8_016__02-female.wav",
         "sha256": "fe726cae0655bcac06f498ae5360282f740a8aaf6e6339e67072adb89bcc9581",
         "duration_seconds": 4.23
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_016__02-female.wav",
+        "sha256": "474b62afdcb75fdbffd0803c9c0abc221607f0aca0942fab0a214d6f3a9fbc7b",
+        "duration_seconds": 4.54,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-8_016__02-male": {
       "id": "tasks-8_016__02-male",
@@ -2902,11 +3562,26 @@
         "duration_seconds": 5.41
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_017__01-shared.wav",
+        "sha256": "1e24bb1f8581939ad39387399d697e11f208dd40584ee28771d890ed4e35eb7e",
+        "duration_seconds": 5.8,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-8-for-review/remaining_tasks-8-retakes_part02_of_04.zip",
         "wav": "tasks-8_017__01-shared.wav",
         "sha256": "26e23d892ac285273567e5cfcfabff97c5d3caad8dd4fb8c5476014ab6780629",
         "duration_seconds": 5.41
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_017__01-shared.wav",
+        "sha256": "1e24bb1f8581939ad39387399d697e11f208dd40584ee28771d890ed4e35eb7e",
+        "duration_seconds": 5.8,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-8_018__02-female": {
       "id": "tasks-8_018__02-female",
@@ -2950,11 +3625,26 @@
         "duration_seconds": 4.34
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_020__01-female.wav",
+        "sha256": "0ab39563d36ac5f7dfb43b91de17bc29373fb8e952684eba4bc4d82f17b05beb",
+        "duration_seconds": 4.53,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-8-for-review/remaining_tasks-8-retakes_part02_of_04.zip",
         "wav": "tasks-8_020__01-female.wav",
         "sha256": "b0e1584ff6002ebb9b31691925fd63beffde2a36de63e2c72d1f7e71c3c0fe17",
         "duration_seconds": 4.34
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_020__01-female.wav",
+        "sha256": "0ab39563d36ac5f7dfb43b91de17bc29373fb8e952684eba4bc4d82f17b05beb",
+        "duration_seconds": 4.53,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-8_020__01-male": {
       "id": "tasks-8_020__01-male",
@@ -2966,11 +3656,26 @@
         "duration_seconds": 4.54
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_020__01-male.wav",
+        "sha256": "cfb44f66ed5fac5de80bd72c0f8c72361c7488230c8163c46441732e042f60ba",
+        "duration_seconds": 4.83,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-8-for-review/remaining_tasks-8-retakes_part02_of_04.zip",
         "wav": "tasks-8_020__01-male.wav",
         "sha256": "7e0a590f879c7592d67633430f1c775c77733263ef486c761cea14fa988acd71",
         "duration_seconds": 4.54
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_020__01-male.wav",
+        "sha256": "cfb44f66ed5fac5de80bd72c0f8c72361c7488230c8163c46441732e042f60ba",
+        "duration_seconds": 4.83,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-8_020__02-shared": {
       "id": "tasks-8_020__02-shared",
@@ -3200,11 +3905,26 @@
         "duration_seconds": 4.92
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_027__10-shared.wav",
+        "sha256": "78a639793df3b4498827b605587da23d959a292f04bfbe5f4ef9d739568749f6",
+        "duration_seconds": 4.77,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-8-for-review/remaining_tasks-8-retakes_part04_of_04.zip",
         "wav": "tasks-8_027__10-shared.wav",
         "sha256": "b2678b8cd6ce7e0317088dd62ecf215fa1ea7afb6dd6c76a94c45dbe975252e0",
         "duration_seconds": 4.92
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-8_027__10-shared.wav",
+        "sha256": "78a639793df3b4498827b605587da23d959a292f04bfbe5f4ef9d739568749f6",
+        "duration_seconds": 4.77,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "Independent acoustic measurements compatible with e; listening approval pending."
     },
     "tasks-8_027__12-shared": {
       "id": "tasks-8_027__12-shared",
@@ -3312,11 +4032,26 @@
         "duration_seconds": 3.64
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_002__01-male.wav",
+        "sha256": "8b5b4acd564191661022d016e2ff2aa98fa65c4a910c05379f43c8b3695bf374",
+        "duration_seconds": 4.08,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-9-for-review/remaining_tasks-9-retakes_part01.zip",
         "wav": "tasks-9_002__01-male.wav",
         "sha256": "0f4be98680832efb5d437c37bc846b19a6446bbe86798577503b67c72ec59a5e",
         "duration_seconds": 3.64
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_002__01-male.wav",
+        "sha256": "8b5b4acd564191661022d016e2ff2aa98fa65c4a910c05379f43c8b3695bf374",
+        "duration_seconds": 4.08,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-9_006__01-female-qa": {
       "id": "tasks-9_006__01-female-qa",
@@ -3422,11 +4157,26 @@
         "duration_seconds": 4.54
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_007__01-female.wav",
+        "sha256": "6607a08a77ea0bee47f348381215f8c23eef532b8c4b3a007538e877e04f62e5",
+        "duration_seconds": 3.95,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-9-for-review/remaining_tasks-9-retakes_part01.zip",
         "wav": "tasks-9_007__01-female.wav",
         "sha256": "56df086ed5d8f2a70df3c079ebcab7c9fa6d00a68880a8e6e9e5465f35bd736a",
         "duration_seconds": 4.54
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_007__01-female.wav",
+        "sha256": "6607a08a77ea0bee47f348381215f8c23eef532b8c4b3a007538e877e04f62e5",
+        "duration_seconds": 3.95,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-9_007__01-male": {
       "id": "tasks-9_007__01-male",
@@ -3438,11 +4188,26 @@
         "duration_seconds": 4.82
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_007__01-male.wav",
+        "sha256": "542d5cc96be941c8ac0a88b7b2c934fd0c5f7ced72a8b46771d5aa59588ccfa0",
+        "duration_seconds": 3.69,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-9-for-review/remaining_tasks-9-retakes_part01.zip",
         "wav": "tasks-9_007__01-male.wav",
         "sha256": "4bf51581a0996e516e524bbce11c982b50e2238577f2dc617d31aab58785ca9c",
         "duration_seconds": 4.82
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_007__01-male.wav",
+        "sha256": "542d5cc96be941c8ac0a88b7b2c934fd0c5f7ced72a8b46771d5aa59588ccfa0",
+        "duration_seconds": 3.69,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-9_011__07-female": {
       "id": "tasks-9_011__07-female",
@@ -3486,11 +4251,26 @@
         "duration_seconds": 6.27
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_015__03-single.wav",
+        "sha256": "82efeef7ad7c24952948e20303ebd2d8efdfedbd864076a456cefb5966c4a0ac",
+        "duration_seconds": 7.1,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-9-for-review/remaining_tasks-9-retakes_part01.zip",
         "wav": "tasks-9_015__03-single.wav",
         "sha256": "698cd78ad1b5d6d07847387298f5862ccb7cfa4f12814ec3a7783bd74ad113d4",
         "duration_seconds": 6.27
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part02.zip",
+        "wav": "tasks-9_015__03-single.wav",
+        "sha256": "82efeef7ad7c24952948e20303ebd2d8efdfedbd864076a456cefb5966c4a0ac",
+        "duration_seconds": 7.1,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-9_015__04-single": {
       "id": "tasks-9_015__04-single",
@@ -3502,11 +4282,26 @@
         "duration_seconds": 9.0
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part03.zip",
+        "wav": "tasks-9_015__04-single.wav",
+        "sha256": "36e638e320ec43d17be1b6937974b36cd94c1ae1829f8e449991a0887924d8db",
+        "duration_seconds": 10.12,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-9-for-review/remaining_tasks-9-retakes_part02.zip",
         "wav": "tasks-9_015__04-single.wav",
         "sha256": "25634d72f4a8e76f801f14be6c8974ca6faa39a589e5376ce5e04170dc007189",
         "duration_seconds": 9.0
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part03.zip",
+        "wav": "tasks-9_015__04-single.wav",
+        "sha256": "36e638e320ec43d17be1b6937974b36cd94c1ae1829f8e449991a0887924d8db",
+        "duration_seconds": 10.12,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-9_016__02-female": {
       "id": "tasks-9_016__02-female",
@@ -3550,11 +4345,26 @@
         "duration_seconds": 3.79
       },
       "candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part03.zip",
+        "wav": "tasks-9_019__02-single.wav",
+        "sha256": "5e372a10817d5bb6f99c9b2af613226cf5e4d11b03fe5e1381317b00fed9b395",
+        "duration_seconds": 4.11,
+        "batch": "register-vowel-c"
+      },
+      "previous_candidate": {
         "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/tasks-9-for-review/remaining_tasks-9-retakes_part02.zip",
         "wav": "tasks-9_019__02-single.wav",
         "sha256": "763fb6432d2a0144d35e4c9e3e82033cd4242e47706116bb786897467f0f70e2",
         "duration_seconds": 3.79
-      }
+      },
+      "register_first_vowel_candidate": {
+        "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part03.zip",
+        "wav": "tasks-9_019__02-single.wav",
+        "sha256": "5e372a10817d5bb6f99c9b2af613226cf5e4d11b03fe5e1381317b00fed9b395",
+        "duration_seconds": 4.11,
+        "batch": "register-vowel-c"
+      },
+      "register_first_vowel_qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
     },
     "tasks-9_021__01-female-qa": {
       "id": "tasks-9_021__01-female-qa",
@@ -10065,5 +10875,180 @@
         }
       ]
     }
-  ]
+  ],
+  "register_first_vowel_retakes": {
+    "count": 63,
+    "task_sentence_count": 54,
+    "explanation_sentence_count": 9,
+    "status": "awaiting listening review; no integration",
+    "explanation_sentence_replacements": {
+      "explain-1_009_s01": {
+        "source": "כאן אנחנו רואים את החשיבות שלרגיסטר יש כניסת בקרה שאם היא אינה מופעלת אנחנו לא יכולים לשנות אותו.",
+        "affected_rows": [
+          "explain-1_009"
+        ],
+        "sentence": 1,
+        "destinations": [
+          "explain-1_009_s01"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-1_009_s01.wav",
+          "sha256": "623a1a3b071433099f2dfb0ee41ca0b7e387502b710541ea2b72e30e0299008b",
+          "duration_seconds": 7.3,
+          "batch": "register-vowel-c"
+        },
+        "qa": "Independent acoustic measurements compatible with e; listening approval pending."
+      },
+      "explain-1_011_s03": {
+        "source": "זה מתאים ל-16 הרגיסטרים שיש ב-RAM16.",
+        "affected_rows": [
+          "explain-1_011",
+          "explain-1_011_female"
+        ],
+        "sentence": 3,
+        "destinations": [
+          "explain-1_011_s03",
+          "explain-1_011_s03"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-1_011_s03.wav",
+          "sha256": "497a60e4455a478bb20c6610209f954bce58c07c79f2aa36977e0bd3ca175a78",
+          "duration_seconds": 3.76,
+          "batch": "register-vowel-c"
+        },
+        "qa": "Independent acoustic measurements compatible with e; listening approval pending."
+      },
+      "explain-1_017_s02": {
+        "source": "בשביל שזה יקרה בפועל, הפליפ-פלופים של הרגיסטרים צריכים להיות בנויים באופן שונה ממה שבנינו אותם.",
+        "affected_rows": [
+          "explain-1_017",
+          "explain-1_017_female"
+        ],
+        "sentence": 2,
+        "destinations": [
+          "explain-1_017_s02",
+          "explain-1_017_s02"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-1_017_s02.wav",
+          "sha256": "9917b1ad18ef875b813f200b14f76440ad2277d34a5c289c06bc6192624ccf2d",
+          "duration_seconds": 7.39,
+          "batch": "register-vowel-c"
+        },
+        "qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
+      },
+      "explain-2_017": {
+        "source": "הכתובת בזיכרון — היא קובעת לאיזה רגיסטר קוראים או כותבים.",
+        "affected_rows": [
+          "explain-2_017"
+        ],
+        "sentence": 1,
+        "destinations": [
+          "explain-2_017"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-2_017.wav",
+          "sha256": "0e2acb8d885edf4e92c11d6348c5edc5625e24fcdf4465c5f4d3f7d6807d3669",
+          "duration_seconds": 4.89,
+          "batch": "register-vowel-c"
+        },
+        "qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
+      },
+      "explain-2_043_s1": {
+        "source": "למלא לך את הרגיסטרים שלא השתנו ב-0?",
+        "affected_rows": [
+          "explain-2_043"
+        ],
+        "sentence": 1,
+        "destinations": [
+          "explain-2_043_s1"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-2_043_s1.wav",
+          "sha256": "a3aa891cdb88f8282280c8744611036317487f1db12966de37dfc4052b3de9bb",
+          "duration_seconds": 3.2,
+          "batch": "register-vowel-c"
+        },
+        "qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
+      },
+      "explain-2_043_female_s1": {
+        "source": "למלא לך את הרגיסטרים שלא השתנו ב-0?",
+        "affected_rows": [
+          "explain-2_043_female"
+        ],
+        "sentence": 1,
+        "destinations": [
+          "explain-2_043_female_s1"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-2_043_female_s1.wav",
+          "sha256": "40cfbab51f7eb01e1716c9d7f7d2c15191185bda7594ffafe0e8741fab120536",
+          "duration_seconds": 2.9,
+          "batch": "register-vowel-c"
+        },
+        "qa": "Independent acoustic measurements compatible with e; listening approval pending."
+      },
+      "explain-2_045_s1": {
+        "source": "הביטים האלה אומרים שהיציאה של ה-ALU נרשמת ל-*A — הרגיסטר בזיכרון שכתובתו היא התוכן של A.",
+        "affected_rows": [
+          "explain-2_045"
+        ],
+        "sentence": 1,
+        "destinations": [
+          "explain-2_045_s1"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-2_045_s1.wav",
+          "sha256": "c68bac0d5042ebb2dff58d8c0f13047eeed2521183dbfa0a19e9ef4328b6726e",
+          "duration_seconds": 8.29,
+          "batch": "register-vowel-c"
+        },
+        "qa": "First vowel explicitly pointed and re-recorded; automated acoustic measurement inconclusive or timing-sensitive. Listening review pending."
+      },
+      "explain-2_046_s1": {
+        "source": "חוץ מהרגיסטר *A שאר הרגיסטרים הם באותו המצב בדיוק.",
+        "affected_rows": [
+          "explain-2_046"
+        ],
+        "sentence": 1,
+        "destinations": [
+          "explain-2_046_s1"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-2_046_s1.wav",
+          "sha256": "86a13f3bf1f35d17921ea108332aa6d5c40e662759dea78c3ce041dce0e65f7d",
+          "duration_seconds": 5.07,
+          "batch": "register-vowel-c"
+        },
+        "qa": "Independent acoustic measurements compatible with e; listening approval pending."
+      },
+      "explain-2_050_s1": {
+        "source": "רוצה שאעתיק לך את המצב של כל הרגיסטרים שלא השתנו?",
+        "affected_rows": [
+          "explain-2_050"
+        ],
+        "sentence": 1,
+        "destinations": [
+          "explain-2_050_s1"
+        ],
+        "candidate": {
+          "archive": "gemini narration archives/remaining-hebrew/narrator-retakes/register-vowel-c-for-review/register-vowel-c_part01.zip",
+          "wav": "explain-2_050_s1.wav",
+          "sha256": "40f967a5611894a4a491cf3ae79b143145eb2d1d58b3d88a1b3c3a5902e0d637",
+          "duration_seconds": 3.55,
+          "batch": "register-vowel-c"
+        },
+        "qa": "Independent acoustic measurements compatible with e; listening approval pending."
+      }
+    },
+    "instruction": "instructions for completion of remaining hebrew audio/retakes/register-first-vowel/"
+  }
 }
