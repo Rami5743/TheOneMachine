@@ -1,0 +1,31 @@
+{
+  "group": "tests",
+  "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
+  "expected": 19,
+  "available": 0,
+  "alternate_takes": 0,
+  "missing": [
+    "tests_001__01-male.wav",
+    "tests_001__02-shared.wav",
+    "tests_002__01-male.wav",
+    "tests_003__01-single.wav",
+    "tests_004__01-single.wav",
+    "tests_005__01-single.wav",
+    "tests_006__01-single.wav",
+    "tests_007__01-single.wav",
+    "tests_008__01-single.wav",
+    "tests_009__01-single.wav",
+    "tests_010__01-single.wav",
+    "tests_011__01-single.wav",
+    "tests_012__01-single.wav",
+    "tests_013__01-single.wav",
+    "tests_014__01-single.wav",
+    "tests_015__01-single.wav",
+    "tests_016__01-single.wav",
+    "tests_001__01-female.wav",
+    "tests_002__01-female.wav"
+  ],
+  "unexpected": [],
+  "batch_audits": [],
+  "recorded": {}
+}

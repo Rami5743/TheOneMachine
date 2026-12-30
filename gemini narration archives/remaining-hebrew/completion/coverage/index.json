@@ -1,0 +1,142 @@
+{
+  "scope": "Technical recording coverage, before user approval or integration. Source: exact filename and hash manifests. Each source group is kept separate.",
+  "expected": 1454,
+  "available": 754,
+  "alternate_takes": 68,
+  "missing": 700,
+  "groups": [
+    {
+      "group": "hints-1",
+      "expected": 104,
+      "available": 104,
+      "alternate_takes": 24,
+      "missing": 0
+    },
+    {
+      "group": "hints-2",
+      "expected": 93,
+      "available": 93,
+      "alternate_takes": 0,
+      "missing": 0
+    },
+    {
+      "group": "hints-3",
+      "expected": 91,
+      "available": 91,
+      "alternate_takes": 9,
+      "missing": 0
+    },
+    {
+      "group": "hints-4",
+      "expected": 53,
+      "available": 53,
+      "alternate_takes": 0,
+      "missing": 0
+    },
+    {
+      "group": "messages-1",
+      "expected": 70,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 70
+    },
+    {
+      "group": "messages-2",
+      "expected": 83,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 83
+    },
+    {
+      "group": "messages-3",
+      "expected": 119,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 119
+    },
+    {
+      "group": "messages-4",
+      "expected": 83,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 83
+    },
+    {
+      "group": "messages-5",
+      "expected": 44,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 44
+    },
+    {
+      "group": "solutions-1",
+      "expected": 118,
+      "available": 118,
+      "alternate_takes": 10,
+      "missing": 0
+    },
+    {
+      "group": "solutions-2",
+      "expected": 90,
+      "available": 90,
+      "alternate_takes": 0,
+      "missing": 0
+    },
+    {
+      "group": "solutions-3",
+      "expected": 109,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 109
+    },
+    {
+      "group": "solutions-4",
+      "expected": 96,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 96
+    },
+    {
+      "group": "solutions-5",
+      "expected": 77,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 77
+    },
+    {
+      "group": "tasks-10",
+      "expected": 98,
+      "available": 98,
+      "alternate_takes": 25,
+      "missing": 0
+    },
+    {
+      "group": "tasks-11-calculator-supplement",
+      "expected": 3,
+      "available": 3,
+      "alternate_takes": 0,
+      "missing": 0
+    },
+    {
+      "group": "tasks-11-jmpcnt-female",
+      "expected": 1,
+      "available": 1,
+      "alternate_takes": 0,
+      "missing": 0
+    },
+    {
+      "group": "tasks-11",
+      "expected": 103,
+      "available": 103,
+      "alternate_takes": 0,
+      "missing": 0
+    },
+    {
+      "group": "tests",
+      "expected": 19,
+      "available": 0,
+      "alternate_takes": 0,
+      "missing": 19
+    }
+  ]
+}

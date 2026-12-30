@@ -1,0 +1,1010 @@
+{
+  "group": "hints-1",
+  "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
+  "expected": 104,
+  "available": 104,
+  "alternate_takes": 24,
+  "missing": [],
+  "unexpected": [],
+  "batch_audits": [
+    {
+      "batch": "hints-1-p01-p02",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/technical-audit.json",
+      "available": 50,
+      "checksum_count": 50,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "hints-1-p03-p05",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/technical-audit.json",
+      "available": 54,
+      "checksum_count": 54,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "hints-1-qa-retakes",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes/technical-audit.json",
+      "available": 24,
+      "checksum_count": 24,
+      "checksum_mismatches": []
+    }
+  ],
+  "recorded": {
+    "hints-1_018__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "345f84a63942ec113981a66d611b73cb182b68e3fb061759ad4a722032938f49",
+        "duration": 4.556,
+        "bytes": 218742
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "3b38b54357d1ffa79aab181fa6f3b7e446d00d6df1fba000cd89caee0b5ea087",
+        "duration": 4.19,
+        "bytes": 201164
+      }
+    ],
+    "hints-1_018__03-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "8d3188e9b9b8bd5dc81933f9b8a335eefbcf351ed5f6ba3b03ab62fbb07b7eca",
+        "duration": 4.39,
+        "bytes": 210764
+      }
+    ],
+    "hints-1_013__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "bda6efa267e379268d9fe0ab94d82029bf197f43aca31244cbf1a932181b3259",
+        "duration": 1.81,
+        "bytes": 86924
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "404c14f7aa2e320b11eabc5874d27a14ff6be8f71deb503286baeae3261dfdc9",
+        "duration": 2.056,
+        "bytes": 98724
+      }
+    ],
+    "hints-1_014__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "552bfbf1777fb090d06f42de9adcfa297c3baf1b026f139fe9dc33a275b16be1",
+        "duration": 4.87,
+        "bytes": 233804
+      }
+    ],
+    "hints-1_014__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "f707aa5e2efd599e1b71ec3b17851e502d0f6d37f58b4f2ab611ea525174865f",
+        "duration": 4.88,
+        "bytes": 234284
+      }
+    ],
+    "hints-1_015__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "8961e25cb2fd2de0480073f160b3207d47e308f19e00205b0773070b0ca50b5a",
+        "duration": 5.74,
+        "bytes": 275564
+      }
+    ],
+    "hints-1_015__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "d723ce7b822ad827eada358c745bbc87b31e967c56db85bfbceccae4974cac61",
+        "duration": 6.59,
+        "bytes": 316364
+      }
+    ],
+    "hints-1_016__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "80f39892178c8b3f80c501b8ac628f12cf709c3e2ba59299d581e0f6c6603555",
+        "duration": 1.49,
+        "bytes": 71564
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "78d79e4940d65afc929b6f0beba257602222cc435d567e1abea0d61fae305f59",
+        "duration": 1.65,
+        "bytes": 79244
+      }
+    ],
+    "hints-1_016__02-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "b159297b9f9fc97c41a077d3ab266179cecc048cc90e8af84abb5f6bf3e4be9a",
+        "duration": 4.69,
+        "bytes": 225164
+      }
+    ],
+    "hints-1_017__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "cd825c297b7b251d1ff1e71797e802e5dafd2aba5d9410c272f0b6723dd1b045",
+        "duration": 3.96,
+        "bytes": 190124
+      }
+    ],
+    "hints-1_017__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "e57d2994041f929a5bb06f5067bf98effbd1ebead787f89bd06facb3e6683316",
+        "duration": 5.73,
+        "bytes": 275084
+      }
+    ],
+    "hints-1_017__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "063a6d266606a9767590e4f670e385e8ae786db5ac850c28518252917157ab8e",
+        "duration": 4.34,
+        "bytes": 208364
+      }
+    ],
+    "hints-1_017__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "72983e5651999a1f49a50cb99cdb24caa2a5c004ff6d5c0617a890b7fb73a2c9",
+        "duration": 5.96,
+        "bytes": 286124
+      }
+    ],
+    "hints-1_018__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "5fd792ecae2a453cd14573d19df9ee7986ced07a3ff013aef9e1546c15878aac",
+        "duration": 2.12,
+        "bytes": 101804
+      }
+    ],
+    "hints-1_008__01-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "d9f4570bb447fe8e220fc87febef23167148836d5ff3c618ed08b708953c2adb",
+        "duration": 4.84,
+        "bytes": 232364
+      }
+    ],
+    "hints-1_008__02-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "c71aa16854e74bd40890bae2bdd0897b562370ab8f00eeec03f2f686faf29c7a",
+        "duration": 3,
+        "bytes": 144044
+      }
+    ],
+    "hints-1_008__03-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "80dd0f3e7d83a4fcdb0678dbba9968a2975abce2d547f87c6104e9985cdb7a6e",
+        "duration": 2.65,
+        "bytes": 127244
+      }
+    ],
+    "hints-1_008__04-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "a464b953274be6990958211e758d8a59440332a603efedf11735e9f01d15cb02",
+        "duration": 7.76,
+        "bytes": 372524
+      }
+    ],
+    "hints-1_008__03-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "616e72a70468cc19b4fd3a45c2e104bd3d9ee03da1e2a23a269ae63535261294",
+        "duration": 2.84,
+        "bytes": 136364
+      }
+    ],
+    "hints-1_009__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "b9cd80625f775c90a1e82fd42a3c11aff90419f4e280cd7bd410026f3fd7cb18",
+        "duration": 5.79,
+        "bytes": 277964
+      }
+    ],
+    "hints-1_009__02-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "efef384a4b95c1272d83937036105c83d8b12c949f8a1ab6cc134b8765a15dcd",
+        "duration": 1.64,
+        "bytes": 78764
+      }
+    ],
+    "hints-1_009__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "ff1ce461798df651ed93a7aa5c14839cb880a6a8a615d7693e4b6beb2006f788",
+        "duration": 6.69,
+        "bytes": 321164
+      }
+    ],
+    "hints-1_010__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "e2ed7773e2a5ee0933521b7145ca0be4be969c3183c11647017850d31cb83d22",
+        "duration": 6.79,
+        "bytes": 325964
+      }
+    ],
+    "hints-1_011__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "fe08e7cd1eed7acac78c1691499cae690625978eceab64dd664b48ccf453c181",
+        "duration": 4.36,
+        "bytes": 209324
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "56caba8ec7bf3ddb2dc9b3af626850d186e68853e1041f840acfc8a07ecb259d",
+        "duration": 4.13,
+        "bytes": 198284
+      }
+    ],
+    "hints-1_011__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "c6dee9978daf71da9755deab16d608016d72cfa9b3ee018c0841525c12bbea74",
+        "duration": 3.04,
+        "bytes": 145964
+      }
+    ],
+    "hints-1_011__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "256ae3d06227a45052806c1db8d64e1d9f33962096daefb193d2bf4ade711cc8",
+        "duration": 4.5,
+        "bytes": 216044
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "8cecc9996bb6b4340c437b219c46f32084b6202d1ff734a9fdbf04a5f32df169",
+        "duration": 4.49,
+        "bytes": 215564
+      }
+    ],
+    "hints-1_001__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "2299cebe6980bd08951f2c782b034ae1bc1079fc595ec64bb08ac8c29a6d81f6",
+        "duration": 8.56,
+        "bytes": 410924
+      }
+    ],
+    "hints-1_001__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "5ea91468047afdaf2edca48eb897c5efed02b95ebc4e65d3cb23cefb6d653fbf",
+        "duration": 5.017,
+        "bytes": 240874
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "661c426ee6ffa0d6bb74dacf7c2c4e4806ab20108f8d07e7f1b1074e10ec8227",
+        "duration": 5.59,
+        "bytes": 268364
+      }
+    ],
+    "hints-1_002__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "6eb2e2640b96502554e14feef9f548b989f59a316813ce77e3ee0cf78875af73",
+        "duration": 1.7,
+        "bytes": 81644
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "5dee092f4433e0d76bba8616d1db1bdfe566c12808b01f205f3fff3491d9f4a3",
+        "duration": 1.8,
+        "bytes": 86444
+      }
+    ],
+    "hints-1_002__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "ef5ccf83fa519f83b8b1327043322d13176fa8e25d0a4576552f152071e4523d",
+        "duration": 1.77,
+        "bytes": 85004
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "44a5038922caf597158d6493b559a846fa67dd809f4b67adee303105dad9386b",
+        "duration": 1.57,
+        "bytes": 75404
+      }
+    ],
+    "hints-1_003__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "0c27c16d1385e13a0550d61cfebf35ac3ca0ba9a909d50aa102e33c31772d44d",
+        "duration": 3.756,
+        "bytes": 180324
+      }
+    ],
+    "hints-1_003__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "ac7df8041a933e941d3f383e9f299e419ab990420db0c310ff62592dd37ab5be",
+        "duration": 4.22,
+        "bytes": 202604
+      }
+    ],
+    "hints-1_004__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "0ba70004f8f05c6bb8387c7fc6b67f2ffafdf7067a760acd5f88a9402cfc4405",
+        "duration": 3.07,
+        "bytes": 147404
+      }
+    ],
+    "hints-1_004__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "8cb16397c406f07a865921f4c8cf3e270ea91dd982a416274deb91b796a87ee9",
+        "duration": 3.01,
+        "bytes": 144524
+      }
+    ],
+    "hints-1_005__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "65e3a1413bcad2b0cf57f94d998410e8bd78a3cebe2341e2efde907193911412",
+        "duration": 5.52,
+        "bytes": 265004
+      }
+    ],
+    "hints-1_006__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "659b4925a226ccf25fa7b4f887a9b8e4104947a659ee6c6ec195089d40a80cc3",
+        "duration": 5.61,
+        "bytes": 269324
+      }
+    ],
+    "hints-1_006__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "a0fe00f7a3814d3e2ad6e75f08c2961ecd75043c016907b00c79230c52105636",
+        "duration": 5.54,
+        "bytes": 265964
+      }
+    ],
+    "hints-1_007__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "e9ef6eb1ef701a35777b3e662daa3c8692912a6d0bc1629a42994986a3d36aab",
+        "duration": 4.05,
+        "bytes": 194444
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "425d4fdb1241e5a5aa261f37ef7d0bfe97d8326f1f65ceb77b16688cd5490ea5",
+        "duration": 4.71,
+        "bytes": 226124
+      }
+    ],
+    "hints-1_011__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "49a3d031588c6838152fce438a5dbda21d8346b9c0617ff3dce869afe7e79e73",
+        "duration": 2.42,
+        "bytes": 116204
+      }
+    ],
+    "hints-1_012__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "c2a61c3c7f6d6241065aa920ccf0532d748d4afd3ba742828351b9816c1a51c6",
+        "duration": 7.216,
+        "bytes": 346436
+      }
+    ],
+    "hints-1_012__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "f620e16ba1c9ce3902bc980137ec32e98c6ce0542f61d09f3d4f00ff25147ed7",
+        "duration": 4.18,
+        "bytes": 200684
+      }
+    ],
+    "hints-1_012__03-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "19505145b93d5995ba78a68229cdee4750216cb00f1d9acd87d002bc43680271",
+        "duration": 1.49,
+        "bytes": 71564
+      }
+    ],
+    "hints-1_012__04-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "ba9ffab76845830c79b7044d24b90106c8382164d62619c840bcd4fe55570976",
+        "duration": 9.12,
+        "bytes": 437804
+      }
+    ],
+    "hints-1_012__05-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "3518e02b2d782a92ff314bd0e659311b7faa2c2370ed62b77481397523a2ac97",
+        "duration": 4.05,
+        "bytes": 194444
+      }
+    ],
+    "hints-1_012__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "253b0a906c246ee34d7b1b133b3eec7b0d18989a5b91ea9a3f33a443d976bad5",
+        "duration": 7.43,
+        "bytes": 356684
+      }
+    ],
+    "hints-1_012__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "4066c6396c5b381f9a5f903d79d7575a1871e5c3c87d54750cb83a0cbb9c4e0a",
+        "duration": 3.3,
+        "bytes": 158444
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "ac5daf47ca2c93ff694fd9a304514d6086bf231899e04ffe869f5df79b17d6bf",
+        "duration": 4.286,
+        "bytes": 205758
+      }
+    ],
+    "hints-1_012__03-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "51812c9e3697bc5350db606fdf65323dc0d775133de49f52cc1c396c4ffcc580",
+        "duration": 1.77,
+        "bytes": 85004
+      }
+    ],
+    "hints-1_012__04-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "42b9814cec5875e4bbc7c2ed0d5e51b5b15e8ef4f48990cf7a42c018473cac65",
+        "duration": 9.11,
+        "bytes": 437324
+      }
+    ],
+    "hints-1_012__05-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "1e787858502d72106f3af8da51a7ae8b594f8dfeb5c8bc1f0eb3f7a708807465",
+        "duration": 3.53,
+        "bytes": 169484
+      }
+    ],
+    "hints-1_013__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02",
+        "sha256": "eb4b454018ad16f77c32bb1812ccc455ecdbe9dedb61df223cfffd1dac6a6980",
+        "duration": 1.94,
+        "bytes": 93164
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "f2b880fa78f489bf374e7687c50a044787caa69b78cee552bd26ef09bccac238",
+        "duration": 1.75,
+        "bytes": 84044
+      }
+    ],
+    "hints-1_037__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "15b08a440374e563f0445aab14bd02aa88a135e7542a175fe435ee0b3396cef7",
+        "duration": 4.15,
+        "bytes": 199244
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "9e2f89f328d7fb27431017aebb0916a15855b6a2abbf76966dd09b72a0d718c1",
+        "duration": 3.83,
+        "bytes": 183884
+      }
+    ],
+    "hints-1_038__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "663145976e0223668128b3f56ed9ddc7661bb062fd2d125d127e60862eed581c",
+        "duration": 6.77,
+        "bytes": 325004
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "03a96091cc4999b56ff0e81bf91af17ffe3f83ea87437a1789e9c318ae6e168a",
+        "duration": 6.5,
+        "bytes": 312044
+      }
+    ],
+    "hints-1_038__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "c6586cfb91ba6d27a91439f36b513ca195a4ccfee7e9db1d3fe3e31132791d85",
+        "duration": 6.18,
+        "bytes": 296684
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "98acb624800edeb11468853c70cc94db45b165bfa93d31c2d584c70ce9d5325e",
+        "duration": 6.47,
+        "bytes": 310604
+      }
+    ],
+    "hints-1_039__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "0da5e9d973ecb19c3c5993081681414a2e7d7cea070199d9473b957f85e7f744",
+        "duration": 3.27,
+        "bytes": 157004
+      }
+    ],
+    "hints-1_040__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "95d7c4a0791bbb66d6572f6373f0eac9ccfccb9303dc831850f7d88af43ef90f",
+        "duration": 4.96,
+        "bytes": 238124
+      }
+    ],
+    "hints-1_040__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "4930861bf35f029b909e1e8b74b2f7d1d0b6518f9db109477e555c2fbd54c5da",
+        "duration": 4.62,
+        "bytes": 221804
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "4d30c7fdd1b973deb76644aa9a564d57130f4646425db39651fae5472d4285ec",
+        "duration": 4.04,
+        "bytes": 193964
+      }
+    ],
+    "hints-1_041__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "52507b7a158f0a9cd545354f6182f6708d9cabe1213aef523e79241f22596f67",
+        "duration": 5.35,
+        "bytes": 256844
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "c63ca0428913e74d48e8f94c84afb2b92c6e5f8b1f685acff0feb7f4941c99f7",
+        "duration": 5.66,
+        "bytes": 271724
+      }
+    ],
+    "hints-1_007__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "cdfb5cae67607a374c34710c3653122b5a2a4692f92341f83938d8da35194002",
+        "duration": 4.37,
+        "bytes": 209804
+      }
+    ],
+    "hints-1_016__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "8a8545f61c4d87bf3648b960f161988d961327d8ec93a829c4a6b5afb795b9ec",
+        "duration": 1.78,
+        "bytes": 85484
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "9223d56077b005b7984351f9169887dca33f989a877acc6533d647e8504c7980",
+        "duration": 1.54,
+        "bytes": 73964
+      }
+    ],
+    "hints-1_032__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "d9b6f194d32531915b515bbb03c8920f05924297b5d60190ac3187adc49b2cb2",
+        "duration": 2.98,
+        "bytes": 143084
+      }
+    ],
+    "hints-1_041__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "5e20635b2578ad957367b96facd236595ffba5ae0b0d8fdb46e52117563ac183",
+        "duration": 4.52,
+        "bytes": 217004
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "bfa835ad7e0837199082f40f3a3fc634053363ff31c11eafabbb02074ac54f9d",
+        "duration": 5.37,
+        "bytes": 257804
+      }
+    ],
+    "hints-1_027__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "207fe3811ba2334896bd85cccad51bb03b5ad270c6ccdd2814e00bd5ebd42944",
+        "duration": 1.88,
+        "bytes": 90284
+      }
+    ],
+    "hints-1_027__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "9e26a1933e369cfee0ce83eeef9d666a570ac1944adb2d25e0aaef80b18abdf5",
+        "duration": 2.13,
+        "bytes": 102284
+      }
+    ],
+    "hints-1_028__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "02a43de4b51d1266abafe45c1a8b053087138a35ea388e315722e200db0f49fc",
+        "duration": 5.39,
+        "bytes": 258764
+      }
+    ],
+    "hints-1_028__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "d8b21d0ff8c3cf359fa05c268a543019cd71bfa9f717e2047576a86ad207b5d5",
+        "duration": 4.84,
+        "bytes": 232364
+      }
+    ],
+    "hints-1_028__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "bd839bdfc63b18280c209f37e71f6cfbb11c4cb6d4c91545358a972a2c4cdeaa",
+        "duration": 4.88,
+        "bytes": 234284
+      }
+    ],
+    "hints-1_028__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "fed99e51a7e5942529b8c1fa7ead673a865c3224aaca79b9d40c81990afb2eea",
+        "duration": 4.49,
+        "bytes": 215564
+      }
+    ],
+    "hints-1_029__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "c3737a722cebf26ab32e69156823e827ee91248933a633f4c5b7da812d277e5b",
+        "duration": 4.6,
+        "bytes": 220844
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "164db45fdf331c98026f0e75df8ee518d82a52f316417f1037837559b2225b1e",
+        "duration": 4.81,
+        "bytes": 230924
+      }
+    ],
+    "hints-1_030__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "935db3f5d1e854cc30412f73dc23c2b81db4b04ad0c39bc9dd0d8215e75db8b7",
+        "duration": 5.13,
+        "bytes": 246284
+      }
+    ],
+    "hints-1_030__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "5838dcb81b3cd57c7f9c5f281e22a04c0299cb7110c532255ad09a6c414a5059",
+        "duration": 5.71,
+        "bytes": 274124
+      }
+    ],
+    "hints-1_031__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "28ac53ba72f1fc4b601210da78133e72d6673090dd07da54ad0056a9a12a5290",
+        "duration": 8.59,
+        "bytes": 412364
+      }
+    ],
+    "hints-1_031__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "d5c9b6a514c23d0b46968871cd0ab256e0eef3ce5293e60a969b7143d340ab88",
+        "duration": 9.12,
+        "bytes": 437804
+      }
+    ],
+    "hints-1_032__01-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "9027a2b45c65f2e9006a4baa9550a3cba6c1f2ac4fe4d20d34342c680aa1ec9f",
+        "duration": 4.22,
+        "bytes": 202604
+      }
+    ],
+    "hints-1_032__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "e694ae98914916c4bedde0f23bf5fb0ca6e96f577baf2afe2c28e3e8e062fc6b",
+        "duration": 2.89,
+        "bytes": 138764
+      }
+    ],
+    "hints-1_033__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "47c19d9df2f0bbd8ed0ed4b383d54efeeb908781fe46c0170642fb0817af7135",
+        "duration": 9.17,
+        "bytes": 440204
+      }
+    ],
+    "hints-1_034__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "84b3da8e7d0777a8ddcc3fa3ec6361bd29cc8f293eb4f1333ebe0b0a1319b56d",
+        "duration": 2.49,
+        "bytes": 119564
+      }
+    ],
+    "hints-1_034__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "545876bfdc98749dddfda420782ddd0b2f7c2ba80cde61ed3128cc30ffaa72b4",
+        "duration": 2.16,
+        "bytes": 103724
+      }
+    ],
+    "hints-1_034__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "2115beb2cc05b9f07bd35728d79536a7a9e7838f0193403819ae0029d4c59cbf",
+        "duration": 2.75,
+        "bytes": 132044
+      }
+    ],
+    "hints-1_034__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "866342d9c860bef9015fa6c6cd8f1c76146e7b448a35ef1a1e83d68e030f6785",
+        "duration": 2.34,
+        "bytes": 112364
+      }
+    ],
+    "hints-1_035__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "73fe1c538d5edd62904051403da2c04d4e8c263fd8bf739a01125842ea8f404f",
+        "duration": 2.53,
+        "bytes": 121484
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "b882f9527530b488c57036bad1c68ef82e2c7d6f850a6e343ea937b82d9f9caa",
+        "duration": 3.17,
+        "bytes": 152196
+      }
+    ],
+    "hints-1_036__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "15187e8bf2ed6d39d99a4e9699811bafa15e4aaad55a7e2b8068535a52fdd7f7",
+        "duration": 2.87,
+        "bytes": 137804
+      }
+    ],
+    "hints-1_036__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "ce029e5aeb0f3fb2a6c7e51de95037a16aa9cafa427d02a3380c89312b8b04a3",
+        "duration": 2.24,
+        "bytes": 107564
+      }
+    ],
+    "hints-1_037__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "f3804a9e60ede8ddd0d21ba041643aa06d96d2f0ddf6bee015fda3e58bd7fc9f",
+        "duration": 3.98,
+        "bytes": 191084
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "dd4a7efbe93c03cdd900340830bb4d4712e6d53a5aaff4441c5c1b14112f4417",
+        "duration": 3.585,
+        "bytes": 172120
+      }
+    ],
+    "hints-1_018__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "e6b62aaf8f112d7209d483d9ec4b52de3d3dc468e2e6ffef673d31ba5a50720a",
+        "duration": 2.2,
+        "bytes": 105644
+      }
+    ],
+    "hints-1_018__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "ca3d1f8a3ff60b2e8ccb9ec902c72ff6c0f2d45ad3e529d41999ddcab6b0a307",
+        "duration": 4.7,
+        "bytes": 225644
+      }
+    ],
+    "hints-1_019__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "4e544cb9614ccd6bb1b59befc3ffc3ce72a88626c495e9b19e2068e2314d3b96",
+        "duration": 2.67,
+        "bytes": 128204
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "37cbdba546c06d90a197165d62abec24bf80f72f3f87bc300d81801c563cb78c",
+        "duration": 2.49,
+        "bytes": 119564
+      }
+    ],
+    "hints-1_019__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "5e7ab6fe27ea38871c87042b879a3604902485578d3e021bb2b89b0e49087a74",
+        "duration": 3.82,
+        "bytes": 183404
+      }
+    ],
+    "hints-1_019__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "68546e58ac5359492f6864d513c4185d6e4a62fc77fbad5efffad2edc1d1e892",
+        "duration": 2.46,
+        "bytes": 118124
+      }
+    ],
+    "hints-1_019__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "fb1f75837ee36100fde90bd3cfae4254fa8dc18957e36e1d3891d3edc383e558",
+        "duration": 3.35,
+        "bytes": 160844
+      }
+    ],
+    "hints-1_020__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "7dbef04e675739d3fed00aaba19684cb5225c2398aa7e346adb7088dee8d858c",
+        "duration": 2.36,
+        "bytes": 113324
+      }
+    ],
+    "hints-1_020__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "14083271369d4e1f71e35a1f7f08892298379a0fe9e3256a336a3173c70912aa",
+        "duration": 2.31,
+        "bytes": 110924
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "51cb2d219b47bb005ca9d332d0ac107668ce1ae351aa6bef84d6ab76068e003d",
+        "duration": 2.7,
+        "bytes": 129644
+      }
+    ],
+    "hints-1_021__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "f92252de510f82161ca1eb1f3098e70649dac11836f99905bb207f370e4d22f8",
+        "duration": 8.52,
+        "bytes": 409004
+      }
+    ],
+    "hints-1_021__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "94307bf36882b3298a6c2f416aca4bde65092acb786bc05a66326aef830149c3",
+        "duration": 8.88,
+        "bytes": 426284
+      }
+    ],
+    "hints-1_022__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "d775f8e9b5e2388b6f627d10de35251e41c92274975a9bde407a5c248a81e12b",
+        "duration": 2.11,
+        "bytes": 101324
+      }
+    ],
+    "hints-1_022__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "49796c482ef16d939e8bbbb45b3ac519822980ad9a26d1c6aec2fe4d1bfc1200",
+        "duration": 2.12,
+        "bytes": 101804
+      }
+    ],
+    "hints-1_023__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "c48bbaff74d8e344be72f9a39ff56936e31d4c8b7933ef997acb9cea213925b9",
+        "duration": 4.44,
+        "bytes": 213164
+      }
+    ],
+    "hints-1_023__02-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "dbbe115b6ec3870157ed1ed268f0d766671a71e268bf7f48837c2df959f40645",
+        "duration": 5.64,
+        "bytes": 270764
+      }
+    ],
+    "hints-1_023__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "f5274c816f69f32548c7227dfc894ced5b9f304ba6f404a30d43ac61bfd2c9f0",
+        "duration": 4.63,
+        "bytes": 222284
+      }
+    ],
+    "hints-1_023__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "f701a4292125fa777f8a166f0a167a122e84c1b9e83f9664a7caf5b3e68d58a8",
+        "duration": 5.19,
+        "bytes": 249164
+      }
+    ],
+    "hints-1_024__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "c4533683bb001370a75f0fe255d699af5bf76c49d6dff935eef232bf0ddaa63c",
+        "duration": 4.61,
+        "bytes": 221324
+      }
+    ],
+    "hints-1_025__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "90ef39302c2d3500f351dc96f1b4143027d245cbfbd4cb290a2c2529847c2cba",
+        "duration": 5.14,
+        "bytes": 246764
+      }
+    ],
+    "hints-1_025__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "34bc86cde1e78dae683484f0972522cb4b43c31db6d681b10113d194ce2e1029",
+        "duration": 5.66,
+        "bytes": 271724
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes",
+        "sha256": "95da009b5535954465ec801ef8375cd6d0a62baa4daea1df90bd8b06abc39fee",
+        "duration": 6.284,
+        "bytes": 301684
+      }
+    ],
+    "hints-1_026__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "772eac1ee2c9ba98e726f712e7c51b47a56082b25d754acf47ead512182930d6",
+        "duration": 9.96,
+        "bytes": 478124
+      }
+    ],
+    "hints-1_026__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05",
+        "sha256": "7769838423ddb36a9ad859d42b4b996eb21e64a351955a532b922f88029d310e",
+        "duration": 9.09,
+        "bytes": 436364
+      }
+    ]
+  }
+}
