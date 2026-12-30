@@ -1,0 +1,20 @@
+{
+  "scope": "Original and alternate independent ASR comparison; not ear verification or final selection. Compare using Hebrew-specific ASR next.",
+  "preferred_alternate_candidates": [
+    "hints-1_001__02-single.wav",
+    "hints-1_012__02-female.wav",
+    "hints-1_018__02-male.wav",
+    "hints-1_025__01-female.wav",
+    "hints-1_029__01-single.wav",
+    "hints-1_035__01-single.wav",
+    "hints-1_037__01-male.wav",
+    "hints-1_038__01-female.wav",
+    "hints-1_041__01-female.wav"
+  ],
+  "prefer_original_pending_recheck": [
+    "hints-1_037__01-female.wav",
+    "hints-1_038__01-male.wav",
+    "hints-1_040__01-female.wav"
+  ],
+  "reason": "Alternates recover missing word or numeral in some candidates; 037 female and 040 female alternate ASR omit comparator, and 038 male alternate appears to use wrong imperative. The original is safer pending new evidence. 002/013 NAND/AND, 011 NOT, and 016 And3Way remain ASR-ambiguous. Do not reject clipped technical names based on ASR alone."
+}
