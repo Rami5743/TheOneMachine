@@ -1,0 +1,257 @@
+[
+  {
+    "group": "tasks-11-calculator-supplement",
+    "submission": "tasks-11-calculator-supplement-p01",
+    "covers": [
+      "tasks-11-calculator-supplement-p01"
+    ],
+    "expected": 3
+  },
+  {
+    "group": "tasks-11-jmpcnt-female",
+    "submission": "tasks-11-jmpcnt-female-p01",
+    "covers": [
+      "tasks-11-jmpcnt-female-p01"
+    ],
+    "expected": 1
+  },
+  {
+    "group": "hints-1",
+    "submission": "hints-1-p01-p02",
+    "covers": [
+      "hints-1-p01",
+      "hints-1-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "hints-1",
+    "submission": "hints-1-p03-p05",
+    "covers": [
+      "hints-1-p03",
+      "hints-1-p04",
+      "hints-1-p05"
+    ],
+    "expected": 54
+  },
+  {
+    "group": "hints-2",
+    "submission": "hints-2-p01-p02",
+    "covers": [
+      "hints-2-p01",
+      "hints-2-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "hints-2",
+    "submission": "hints-2-p03-p04",
+    "covers": [
+      "hints-2-p03",
+      "hints-2-p04"
+    ],
+    "expected": 43
+  },
+  {
+    "group": "hints-3",
+    "submission": "hints-3-p01-p02",
+    "covers": [
+      "hints-3-p01",
+      "hints-3-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "hints-3",
+    "submission": "hints-3-p03-p04",
+    "covers": [
+      "hints-3-p03",
+      "hints-3-p04"
+    ],
+    "expected": 41
+  },
+  {
+    "group": "hints-4",
+    "submission": "hints-4-p01-p03",
+    "covers": [
+      "hints-4-p01",
+      "hints-4-p02",
+      "hints-4-p03"
+    ],
+    "expected": 53
+  },
+  {
+    "group": "solutions-1",
+    "submission": "solutions-1-p01-p02",
+    "covers": [
+      "solutions-1-p01",
+      "solutions-1-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "solutions-1",
+    "submission": "solutions-1-p03-p05",
+    "covers": [
+      "solutions-1-p03",
+      "solutions-1-p04",
+      "solutions-1-p05"
+    ],
+    "expected": 68
+  },
+  {
+    "group": "solutions-2",
+    "submission": "solutions-2-p01-p02",
+    "covers": [
+      "solutions-2-p01",
+      "solutions-2-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "solutions-2",
+    "submission": "solutions-2-p03-p04",
+    "covers": [
+      "solutions-2-p03",
+      "solutions-2-p04"
+    ],
+    "expected": 40
+  },
+  {
+    "group": "solutions-3",
+    "submission": "solutions-3-p01-p02",
+    "covers": [
+      "solutions-3-p01",
+      "solutions-3-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "solutions-3",
+    "submission": "solutions-3-p03-p05",
+    "covers": [
+      "solutions-3-p03",
+      "solutions-3-p04",
+      "solutions-3-p05"
+    ],
+    "expected": 59
+  },
+  {
+    "group": "solutions-4",
+    "submission": "solutions-4-p01-p02",
+    "covers": [
+      "solutions-4-p01",
+      "solutions-4-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "solutions-4",
+    "submission": "solutions-4-p03-p04",
+    "covers": [
+      "solutions-4-p03",
+      "solutions-4-p04"
+    ],
+    "expected": 46
+  },
+  {
+    "group": "solutions-5",
+    "submission": "solutions-5-p01-p02",
+    "covers": [
+      "solutions-5-p01",
+      "solutions-5-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "solutions-5",
+    "submission": "solutions-5-p03-p04",
+    "covers": [
+      "solutions-5-p03",
+      "solutions-5-p04"
+    ],
+    "expected": 27
+  },
+  {
+    "group": "tests",
+    "submission": "tests-p01",
+    "covers": [
+      "tests-p01"
+    ],
+    "expected": 19
+  },
+  {
+    "group": "messages-1",
+    "submission": "messages-1-p01-p03",
+    "covers": [
+      "messages-1-p01",
+      "messages-1-p02",
+      "messages-1-p03"
+    ],
+    "expected": 70
+  },
+  {
+    "group": "messages-2",
+    "submission": "messages-2-p01-p02",
+    "covers": [
+      "messages-2-p01",
+      "messages-2-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "messages-2",
+    "submission": "messages-2-p03-p04",
+    "covers": [
+      "messages-2-p03",
+      "messages-2-p04"
+    ],
+    "expected": 32
+  },
+  {
+    "group": "messages-3",
+    "submission": "messages-3-p01-p02",
+    "covers": [
+      "messages-3-p01",
+      "messages-3-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "messages-3",
+    "submission": "messages-3-p03-p05",
+    "covers": [
+      "messages-3-p03",
+      "messages-3-p04",
+      "messages-3-p05"
+    ],
+    "expected": 69
+  },
+  {
+    "group": "messages-4",
+    "submission": "messages-4-p01-p02",
+    "covers": [
+      "messages-4-p01",
+      "messages-4-p02"
+    ],
+    "expected": 50
+  },
+  {
+    "group": "messages-4",
+    "submission": "messages-4-p03-p04",
+    "covers": [
+      "messages-4-p03",
+      "messages-4-p04"
+    ],
+    "expected": 32
+  },
+  {
+    "group": "messages-5",
+    "submission": "messages-5-p01-p02",
+    "covers": [
+      "messages-5-p01",
+      "messages-5-p02"
+    ],
+    "expected": 43
+  }
+]
