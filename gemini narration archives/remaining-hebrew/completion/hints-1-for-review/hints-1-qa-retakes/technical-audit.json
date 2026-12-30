@@ -1,0 +1,186 @@
+{
+  "batch": "hints-1-qa-retakes",
+  "expected": 24,
+  "available": 24,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "hints-1_029__01-single.wav": {
+      "sha256": "164db45fdf331c98026f0e75df8ee518d82a52f316417f1037837559b2225b1e",
+      "bytes": 230924,
+      "duration": 4.81,
+      "peak": 0.812744140625,
+      "rms": 0.14950206875801086
+    },
+    "hints-1_035__01-single.wav": {
+      "sha256": "b882f9527530b488c57036bad1c68ef82e2c7d6f850a6e343ea937b82d9f9caa",
+      "bytes": 152196,
+      "duration": 3.17,
+      "peak": 0.85546875,
+      "rms": 0.1564294546842575
+    },
+    "hints-1_037__01-male.wav": {
+      "sha256": "dd4a7efbe93c03cdd900340830bb4d4712e6d53a5aaff4441c5c1b14112f4417",
+      "bytes": 172120,
+      "duration": 3.585,
+      "peak": 0.803619384765625,
+      "rms": 0.14010892808437347
+    },
+    "hints-1_037__01-female.wav": {
+      "sha256": "9e2f89f328d7fb27431017aebb0916a15855b6a2abbf76966dd09b72a0d718c1",
+      "bytes": 183884,
+      "duration": 3.83,
+      "peak": 0.89154052734375,
+      "rms": 0.15916474163532257
+    },
+    "hints-1_038__01-male.wav": {
+      "sha256": "03a96091cc4999b56ff0e81bf91af17ffe3f83ea87437a1789e9c318ae6e168a",
+      "bytes": 312044,
+      "duration": 6.5,
+      "peak": 0.9525146484375,
+      "rms": 0.1690831035375595
+    },
+    "hints-1_038__01-female.wav": {
+      "sha256": "98acb624800edeb11468853c70cc94db45b165bfa93d31c2d584c70ce9d5325e",
+      "bytes": 310604,
+      "duration": 6.47,
+      "peak": 0.888580322265625,
+      "rms": 0.1753661334514618
+    },
+    "hints-1_040__01-female.wav": {
+      "sha256": "4d30c7fdd1b973deb76644aa9a564d57130f4646425db39651fae5472d4285ec",
+      "bytes": 193964,
+      "duration": 4.04,
+      "peak": 0.857757568359375,
+      "rms": 0.1506098061800003
+    },
+    "hints-1_041__01-male.wav": {
+      "sha256": "c63ca0428913e74d48e8f94c84afb2b92c6e5f8b1f685acff0feb7f4941c99f7",
+      "bytes": 271724,
+      "duration": 5.66,
+      "peak": 0.863800048828125,
+      "rms": 0.19722522795200348
+    },
+    "hints-1_041__01-female.wav": {
+      "sha256": "bfa835ad7e0837199082f40f3a3fc634053363ff31c11eafabbb02074ac54f9d",
+      "bytes": 257804,
+      "duration": 5.37,
+      "peak": 0.874755859375,
+      "rms": 0.17715267837047577
+    },
+    "hints-1_001__02-single.wav": {
+      "sha256": "661c426ee6ffa0d6bb74dacf7c2c4e4806ab20108f8d07e7f1b1074e10ec8227",
+      "bytes": 268364,
+      "duration": 5.59,
+      "peak": 0.91705322265625,
+      "rms": 0.13516177237033844
+    },
+    "hints-1_002__01-male.wav": {
+      "sha256": "5dee092f4433e0d76bba8616d1db1bdfe566c12808b01f205f3fff3491d9f4a3",
+      "bytes": 86444,
+      "duration": 1.8,
+      "peak": 0.6837158203125,
+      "rms": 0.15597106516361237
+    },
+    "hints-1_002__01-female.wav": {
+      "sha256": "44a5038922caf597158d6493b559a846fa67dd809f4b67adee303105dad9386b",
+      "bytes": 75404,
+      "duration": 1.57,
+      "peak": 0.773895263671875,
+      "rms": 0.17920638620853424
+    },
+    "hints-1_007__01-male.wav": {
+      "sha256": "425d4fdb1241e5a5aa261f37ef7d0bfe97d8326f1f65ceb77b16688cd5490ea5",
+      "bytes": 226124,
+      "duration": 4.71,
+      "peak": 0.93914794921875,
+      "rms": 0.16368095576763153
+    },
+    "hints-1_011__01-female.wav": {
+      "sha256": "8cecc9996bb6b4340c437b219c46f32084b6202d1ff734a9fdbf04a5f32df169",
+      "bytes": 215564,
+      "duration": 4.49,
+      "peak": 0.841461181640625,
+      "rms": 0.14800895750522614
+    },
+    "hints-1_011__01-male.wav": {
+      "sha256": "56caba8ec7bf3ddb2dc9b3af626850d186e68853e1041f840acfc8a07ecb259d",
+      "bytes": 198284,
+      "duration": 4.13,
+      "peak": 0.760162353515625,
+      "rms": 0.1559354066848755
+    },
+    "hints-1_012__02-female.wav": {
+      "sha256": "ac5daf47ca2c93ff694fd9a304514d6086bf231899e04ffe869f5df79b17d6bf",
+      "bytes": 205758,
+      "duration": 4.286,
+      "peak": 0.79986572265625,
+      "rms": 0.13727684319019318
+    },
+    "hints-1_013__01-female.wav": {
+      "sha256": "404c14f7aa2e320b11eabc5874d27a14ff6be8f71deb503286baeae3261dfdc9",
+      "bytes": 98724,
+      "duration": 2.056,
+      "peak": 0.806549072265625,
+      "rms": 0.1867542415857315
+    },
+    "hints-1_013__01-male.wav": {
+      "sha256": "f2b880fa78f489bf374e7687c50a044787caa69b78cee552bd26ef09bccac238",
+      "bytes": 84044,
+      "duration": 1.75,
+      "peak": 0.839141845703125,
+      "rms": 0.21261876821517944
+    },
+    "hints-1_016__01-male.wav": {
+      "sha256": "78d79e4940d65afc929b6f0beba257602222cc435d567e1abea0d61fae305f59",
+      "bytes": 79244,
+      "duration": 1.65,
+      "peak": 0.748992919921875,
+      "rms": 0.1496497094631195
+    },
+    "hints-1_018__02-male.wav": {
+      "sha256": "3b38b54357d1ffa79aab181fa6f3b7e446d00d6df1fba000cd89caee0b5ea087",
+      "bytes": 201164,
+      "duration": 4.19,
+      "peak": 0.862060546875,
+      "rms": 0.16843825578689575
+    },
+    "hints-1_016__01-female.wav": {
+      "sha256": "9223d56077b005b7984351f9169887dca33f989a877acc6533d647e8504c7980",
+      "bytes": 73964,
+      "duration": 1.54,
+      "peak": 0.8419189453125,
+      "rms": 0.21235918998718262
+    },
+    "hints-1_019__01-male.wav": {
+      "sha256": "37cbdba546c06d90a197165d62abec24bf80f72f3f87bc300d81801c563cb78c",
+      "bytes": 119564,
+      "duration": 2.49,
+      "peak": 0.843597412109375,
+      "rms": 0.16584151983261108
+    },
+    "hints-1_020__01-female.wav": {
+      "sha256": "51cb2d219b47bb005ca9d332d0ac107668ce1ae351aa6bef84d6ab76068e003d",
+      "bytes": 129644,
+      "duration": 2.7,
+      "peak": 0.718170166015625,
+      "rms": 0.13936437666416168
+    },
+    "hints-1_025__01-female.wav": {
+      "sha256": "95da009b5535954465ec801ef8375cd6d0a62baa4daea1df90bd8b06abc39fee",
+      "bytes": 301684,
+      "duration": 6.284,
+      "peak": 0.883087158203125,
+      "rms": 0.16448663175106049
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "texts_niqqud.txt",
+    "README.txt"
+  ],
+  "checksum_count": 24,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
