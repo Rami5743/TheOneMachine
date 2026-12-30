@@ -1,0 +1,1038 @@
+{
+  "source_group": "tasks-10",
+  "expected_unique": 98,
+  "existing_unique": 97,
+  "status": "pending review, not integrated",
+  "files": [
+    {
+      "wav": "tasks-10_001__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part01.zip",
+        "wav": "tasks-10_001__01-single.wav",
+        "sha256": "985c3cc1857f4d45cda75e4099d3f806050d5b58e0e94831f5d06cebfdcb9716"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_001__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part01.zip",
+        "wav": "tasks-10_001__02-single.wav",
+        "sha256": "b1b934fe50d912684357c1ee5c2d84a6af91cd110d4ac9d9a2d3ba64d3635ea1"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_002__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part01.zip",
+        "wav": "tasks-10_002__01-single.wav",
+        "sha256": "eb2c337fa3bbf1c1a60da2bde20eade4dbb12da3ed902988e0fe9921f1c05ac4"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_002__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_002__02-single.wav",
+        "sha256": "a060bd5d996ffe86d312c240f8e01ebdfcab8194b69bbb835b9a9bb994b2c514"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part01.zip",
+          "wav": "tasks-10_002__02-single.wav",
+          "sha256": "0cde34179738f6cd552f71852c997d81e37b181bd90034dcd6d6a4ff0358e255"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_003__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part01.zip",
+        "wav": "tasks-10_003__01-single.wav",
+        "sha256": "73aa4898773c753e8996bd7d7c4f772044dfc5423fb4d486bdc334c80e977116"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_004__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_004__01-single.wav",
+        "sha256": "b1ac64c6b14cb23a6a1510a383ca9883eab6e397a311ad451d34e277b9109584"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part01.zip",
+          "wav": "tasks-10_004__01-single.wav",
+          "sha256": "7d75115303813d772500db1512111c2667c8dc33e9f3338172e31b56ab7f8002"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_005__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part01.zip",
+        "wav": "tasks-10_005__01-single.wav",
+        "sha256": "f9f3ae8ad82c8dadf10d24b5f1ed2f00a46548fc2b5fa98afa45dd26b5ac4fb1"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_006__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_006__01-single.wav",
+        "sha256": "97f38dbe91313674ef29555634e34cd573c8e831f4997a3d0b79b7f722cd07b7"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_007__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_007__01-male.wav",
+        "sha256": "a6164023e34e129fc1573376adbe7a11bc0b3ecbf6b869c02c289143035fe78c"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_007__02-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_007__02-shared.wav",
+        "sha256": "af5624afe34833a26e912759fd95c1834cc040c0434962195f30b6b0202ee5a5"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_007__03-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_007__03-male.wav",
+        "sha256": "c3c72d8ee3e35a8da4a155e191c0d48cfc5c5babb894878a8550799b458cba0a"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_007__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_007__01-female.wav",
+        "sha256": "e2d3ce58062d2887507ff6058b56f2592ead3bfb12cacb3b8700c5259e3ea3f7"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+          "wav": "tasks-10_007__01-female.wav",
+          "sha256": "e24bb55db8a706fa6a68da7668c11d21ed0b939deb24f4baf21819f0319bb900"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_007__03-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_007__03-female.wav",
+        "sha256": "1df20fde910dae8fcd13bdf1b51cae51e5259b02858880046ffd813b55175ca2"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+          "wav": "tasks-10_007__03-female.wav",
+          "sha256": "861658be7c90586776811fd7c66c9969ff3df693c459c5b89c119e7bf21770a1"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_008__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_008__01-single.wav",
+        "sha256": "9d544e81e702fd6d443ccbfff689e315402be90a443409b9cb1700f53948623c"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_008__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_008__02-single.wav",
+        "sha256": "57fc9ee8511f513310f332bd0e13c277a5696c9fad8cc052ced005930f073d81"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+          "wav": "tasks-10_008__02-single.wav",
+          "sha256": "0e69e17e907ca107fca3e8008164847cc31b3fc1480bfb6e185bf29cc58ba3f8"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_009__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_009__01-single.wav",
+        "sha256": "8e2f7a83cd094e7fa66573bd6532d6c36256cb35924bba7d43e04be60b5b8b32"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_010__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_010__01-male.wav",
+        "sha256": "5a543469570e5abceca75a01249da0adfaf9a9eb5fb3cc1669b4f74e8c52b5a0"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_010__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_010__01-female.wav",
+        "sha256": "54068c527e8c661554fe568ac09c2fdac776b1fffd189914ae475efdbda195bd"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+          "wav": "tasks-10_010__01-female.wav",
+          "sha256": "662ecb73bdc50dc99f1d6713f9e887e2cffc49655c4592e5be6e7587542fb5f1"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part02.zip",
+        "wav": "tasks-10_011__01-male.wav",
+        "sha256": "cb51f0453e4ba581f340a72b3d80a65a11e2b51e3acae7450a95c793832166ef"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__02-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_011__02-male.wav",
+        "sha256": "5ce36a2e94bee3dd7502de62958aded85f6d26b9bc7347549a3efb220ae5bd13"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part03.zip",
+          "wav": "tasks-10_011__02-male.wav",
+          "sha256": "500f37a222a11b61025f0e48c0b7edab0f118783aef955e183dd2a652ba5eb17"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__03-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part03.zip",
+        "wav": "tasks-10_011__03-male.wav",
+        "sha256": "03d9cf91a5b8138a645ee741ca03b91c5588a3499a5be6f7f240309210f662a8"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__04-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part03.zip",
+        "wav": "tasks-10_011__04-male.wav",
+        "sha256": "ca07f63e947ee728069373283e49a9f929f846a1f4269bb218308d7c46199cfe"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part03.zip",
+        "wav": "tasks-10_011__01-female.wav",
+        "sha256": "5712697c7f2dfe22eba67f089dd540795e5a97758d2b1f3c19b3cfcb75a27a67"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__02-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_011__02-female.wav",
+        "sha256": "ca262511024fa3141583b8425c73acc4e8eb12779ac516e34bd80aeefc5f208e"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part03.zip",
+          "wav": "tasks-10_011__02-female.wav",
+          "sha256": "d5e8001cec8aed7741262f427ff4cc5412e6eca12fb78d56c90b9b8efb81b5b8"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__03-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_011__03-female.wav",
+        "sha256": "19130ffd6be5f2290cd0a1712c0f23fcd875f9e448b8a3b82c63d51857971bf4"
+      },
+      "alternates": [
+        {
+          "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p01/remaining_tasks-10-p01_part03.zip",
+          "wav": "tasks-10_011__03-female.wav",
+          "sha256": "519c5ed74031654dcb16d8bee4a3fa642754c134a023cb756f11ad75568a4927"
+        }
+      ],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_011__04-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_011__04-female.wav",
+        "sha256": "821a2983d39449fe4a0f9e40bda8fa3d2f1fcee7d7cdb6eacd4b00ba468dbda5"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_012__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_012__01-male.wav",
+        "sha256": "ab33d74d7d8d39e3c934fee8250043eba38981dcd0c2b54921d306b75587f70f"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_012__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_012__01-female.wav",
+        "sha256": "2a6c1944723bdf54d6c27f87f9901bdcc253da0a4affaaa6dd146cd3a253a318"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_013__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_013__01-single.wav",
+        "sha256": "2ecc02520e5044e6a40e991eed168d9b4482cf6d9c21af089209819e14df3b85"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_013__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_013__02-single.wav",
+        "sha256": "75f7f8726086235329da6eecc02863abbd2e72e273de2c4eea3230a0984b42e8"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_014__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_014__01-single.wav",
+        "sha256": "0cfb579dcc833c6ce7563050ef296f3345f0b54bc1ec705a3bb99ac97fd7162e"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_015__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_015__01-male.wav",
+        "sha256": "dc30396717e5afd8ac816dc0f912652ce72a22e4f0ee43acfe1828b245e31067"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_015__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_015__01-female.wav",
+        "sha256": "72c37ceda76ba326201362cd1046c0e0906dd26672cad7d2e3fd1f2aeaa0b405"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_016__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part01.zip",
+        "wav": "tasks-10_016__01-single.wav",
+        "sha256": "340411de878ac9f7019d41387d73fb74f16ef80f863221ef65ebe39583f7e1f6"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_016__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_016__02-single.wav",
+        "sha256": "3ff2f80d1035795288f95f7c79afa011eaf014610bc199c73bc53e74ef85c43d"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_017__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_017__01-single.wav",
+        "sha256": "db84b0b811ebd664ad581d62835c9c507737752893a449c3cf262802a90fc233"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_018__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_018__01-male.wav",
+        "sha256": "d5e487d77ccde3461042caaa24af41f6be419100d9c5dc4706e6be239799f5de"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_018__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_018__01-female.wav",
+        "sha256": "271c0cf3583a04f2ab12e116c460e5cea37c26eaea6881ee6c827fe1a18a9098"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_019__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_019__01-single.wav",
+        "sha256": "34c283431f6b4c8fc04b4d6974ce50e126e2f79569576e0304be6c3cd778e58b"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_019__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_019__02-single.wav",
+        "sha256": "6b8873ff6c35ce94125fd129995841d4f6c3c198f01402026cba787205c789e6"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_020__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_020__01-single.wav",
+        "sha256": "961bd662135e60132d9ddd9f8f70fef902f279f7705bcfcd80dd621957201d45"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_021__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_021__01-male.wav",
+        "sha256": "9e406b638cb46375986bb2206e2967f69dd79aaff29de887ecc0446d23e049cc"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_021__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part02.zip",
+        "wav": "tasks-10_021__01-female.wav",
+        "sha256": "b16890137f34811aa8043a275dd39fa203c85653b295560a08f9e0306a889bf0"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_022__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_022__01-single.wav",
+        "sha256": "3b9ffc8605b3f7c94c7eb6b5e2b5062d7cf0cda903cd9ff6ee8e0a907dcc1eb5"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_022__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_022__02-single.wav",
+        "sha256": "090303b46e7804671b2179a9e81df5840efc4d246ad10274c5a89feaea307789"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_022__03-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_022__03-single.wav",
+        "sha256": "3cd352de0e23ed17b2533a0d1a3d0aa7f1895cc048d92ca7067e554bb938e974"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_023__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_023__01-single.wav",
+        "sha256": "430abc54827ddb3a995976407d9864bdb71f11d35adfde90848674cac8d54180"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_023__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_023__02-single.wav",
+        "sha256": "e612947485f08902de998b3be0251828859ec0448572222bd3a0a73343c67458"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_024__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_024__01-single.wav",
+        "sha256": "2b1a9ae794fdfdebdec55f5ec667d95b8c235fa3de316856025a42c4c90f1558"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_025__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_025__01-single.wav",
+        "sha256": "139309b24ccbcc7faad3c13062aae86adeb370a100f9ca8c3baac63cd3e56a3f"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_026__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_026__01-single.wav",
+        "sha256": "f10f8fa21e23851f94125fd87ccd60588d4b324af7d93cf89f81462243aeea20"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_027__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part03.zip",
+        "wav": "tasks-10_027__01-single.wav",
+        "sha256": "16b819324a2614ca5ed16362a620cd3130b30336d600246518e3552c4356bc82"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_027__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_027__02-single.wav",
+        "sha256": "75d04ae65f26424e3eec5bc096ca8d59d5f2a6ed705d67836727d918d5edbf54"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_028__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_028__01-single.wav",
+        "sha256": "25586c73dd6a9e7ce72c6940522455642d08c0eefac3efc255bbd605a65a619f"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_028__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_028__02-single.wav",
+        "sha256": "7b3f1f66ebdc64739624d5c89bd92cc30211398c4e0ee4d8219fc6055ecdde2a"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_028__03-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_028__03-single.wav",
+        "sha256": "7fe7899992ab7321a2c58fdd8b1917d1870fbc005fb60f9f2a2b70fe7f0aa1c2"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_029__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_029__01-single.wav",
+        "sha256": "981292166a8f87f8d8265f9dfd998022961db022085006039c636aa54f57b7ae"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_030__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_030__01-single.wav",
+        "sha256": "d61f2c0080c7bb21706b94d7a7dbdcf0627bc2c6d12fa5662401481ddea51489"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_031__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_031__01-single.wav",
+        "sha256": "2e2da1e35064aa851603e4572156fa9ef0fe7720fec54f88ef37c2ec1ae7295c"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_031__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part04.zip",
+        "wav": "tasks-10_031__02-single.wav",
+        "sha256": "a1935c729691596b35ee31cb805f8cd54f6459d9cceb62eebae8143db1d3c596"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_032__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part05.zip",
+        "wav": "tasks-10_032__01-single.wav",
+        "sha256": "58c6d62e97a3e97acc9cb6aa64c22320fa4168d30cd5bdb8d6e8fcc7fc1445d4"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_033__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part05.zip",
+        "wav": "tasks-10_033__01-single.wav",
+        "sha256": "56fd59d606f8381b1beb6831dfc25ebc4921b64c3f4501eb7d395edb0381980c"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_034__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part05.zip",
+        "wav": "tasks-10_034__01-single.wav",
+        "sha256": "effbb6ba8493c47dfd5ef938330ab1814022e75619f7071f4b46011cdc93cc9b"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_034__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part05.zip",
+        "wav": "tasks-10_034__02-single.wav",
+        "sha256": "603537d036ea315a2708e82164e17a8da0edcb93b6f5839a3623c438489ebfbd"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_035__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part05.zip",
+        "wav": "tasks-10_035__01-single.wav",
+        "sha256": "2a4bbaf4ea26173fe2dd3c138a74cb363abb1a46ebf135447a549bf050bf2d48"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_035__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part05.zip",
+        "wav": "tasks-10_035__02-single.wav",
+        "sha256": "f7162dfcf872425efbcc082279b1ae7a4d523b08e5764c0b9736c03672172a42"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_036__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part05.zip",
+        "wav": "tasks-10_036__01-single.wav",
+        "sha256": "23b98c7148f706bea00f96fe8e7acbde4b3e024502209cd8c078b4c06f97e62e"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_037__01-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_037__01-shared.wav",
+        "sha256": "688e3e1b6c38d9f163a3f061a444fcd7ea2f68f63c9b9a2e2e6f3c97ac330043"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_037__02-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_037__02-male.wav",
+        "sha256": "f08145e6a1a060480154937cc59ca725f5d006736d76b292d4519e5779f59856"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_037__03-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_037__03-shared.wav",
+        "sha256": "9900ac3c0a78e82351c0b8ff8a7ce8495cb57a26b3a99b302507428a97cc8f81"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_037__02-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_037__02-female.wav",
+        "sha256": "33d83a7b750e3a2fa0275beee8c35b648d4e711ccbee7c36610562fa610ff132"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_038__01-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_038__01-shared.wav",
+        "sha256": "126cafdc011e5315a973a097a4f6192d1a4ad34b36a504e5a06131b48e49f9b6"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_039__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_039__01-single.wav",
+        "sha256": "e6ff9e51bcab8afc15085da1cc1732c785c7b0aa8baf3b2fdeff729c5c4108b6"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_040__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_040__01-single.wav",
+        "sha256": "8052776e816e60d2f9d0f0ad34c33c86a60cd7a2e6c48f09af9951eca65dc9b9"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_040__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p02-p03/remaining_tasks-10-p02-p03_part06.zip",
+        "wav": "tasks-10_040__02-single.wav",
+        "sha256": "a3081f12e095aae1bcc2373792158c71ce5e7e5fef1e4b989de359c80c66eb43"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_040__03-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_040__03-single.wav",
+        "sha256": "eff2863affd3305c3e0d1d18d97aed2850208ead719c1a47717d912c51308889"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_041__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_041__01-single.wav",
+        "sha256": "1bbe22c396a0f04ebf1b129354927192a4fd820a142150ad5b92473bd6aef2fc"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_042__01-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_042__01-single.wav",
+        "sha256": "6424ed56f06b63a7ca6a630b5c493377b7c9880d6c7028f4032a54c14eaacb1b"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_042__02-single.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_042__02-single.wav",
+        "sha256": "37d934a4802dc406fa9ca6d2352277f62792f80ef20f228a3f3a60313c5d0a1f"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_043__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_043__01-male.wav",
+        "sha256": "605ad09066f7ef2d86c2190ca2f3370d3303f17f02a906c533538a53096ffefa"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_043__02-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_043__02-shared.wav",
+        "sha256": "b246a66c9b9c27e504bbc1386e919e19971456efb69c256a83d7f0ca80891d87"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_043__03-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_043__03-shared.wav",
+        "sha256": "c11f0624ac826a94c379b04fea61ff58c6df9a14d50099215f27e610e5b24862"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_043__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_043__01-female.wav",
+        "sha256": "a256dc765f2c7b01c534fecb73d0bef6bc19fd48d5e8bf0463b3c0d4a324ec78"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_044__01-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_044__01-shared.wav",
+        "sha256": "af12279f2f507cfdc43373bf1a202666a3005b6a94fa60e7391108b6ef82227e"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_044__02-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_044__02-shared.wav",
+        "sha256": "c737668c34e4b74c69c80695aa7cee2799fc07f07167f1b992ed90211e4d5484"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_044__03-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part01.zip",
+        "wav": "tasks-10_044__03-male.wav",
+        "sha256": "5df8cac3ab3948754a018d6eeb957df65ad9d752969767d09a504ea76cc0f1d2"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_044__03-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_044__03-female.wav",
+        "sha256": "611f577066fded15c525bc442db35f1e3d1564607eba2dcca0e0c6869b713ab7"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_045__01-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_045__01-shared.wav",
+        "sha256": "d9919ac9e5cd01b1a174d4d6ea8bde27cbec870d54c89b2f2c432d62e95497a2"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_046__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_046__01-male.wav",
+        "sha256": "d30a16373179a574ff0ad585b3fe380f4d748487bb84804e4f8f1ae6d04bb2d4"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_046__02-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_046__02-shared.wav",
+        "sha256": "02f9b940ef48eb59c78cfce7234293db6584fac05b48ef01f3a05350d5c47c5d"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_046__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_046__01-female.wav",
+        "sha256": "1477b3575274009374caa0e465c3c92e541f238c7bd2b3205e66b6391ab8c9e5"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_047__01-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_047__01-male.wav",
+        "sha256": "6333a296ae59819e80328afe3ac11b4c597fa374d8093062fcb61505e9e59f68"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_047__01-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_047__01-female.wav",
+        "sha256": "28cdb5436859d49cc76327ad0bdb5097ea072b2d053bc4c0ecec6767dea2d9ab"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_048__01-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_048__01-shared.wav",
+        "sha256": "c0c399b4e983d1992d08ceb9d8f2de80815185228c375748c26a8ef93e971d95"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_048__02-male.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part02.zip",
+        "wav": "tasks-10_048__02-male.wav",
+        "sha256": "4ddd5f44093dc1459dd49fa1391f818ed8dc18f115294291cc8176b92a66f0b1"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_048__02-female.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_048__02-female.wav",
+        "sha256": "343d65a865678e66d6e4443904487f25f0bb1893d787b210c6a7d062664698ce"
+      },
+      "alternates": [],
+      "status": "retake pending"
+    },
+    {
+      "wav": "tasks-10_049__01-shared.wav",
+      "candidate": {
+        "archive_path": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-p04-and-retakes/remaining_tasks-10-p04-and-retakes_part03.zip",
+        "wav": "tasks-10_049__01-shared.wav",
+        "sha256": "5391829c653d07f5898e2b565d8817df66580c5ae861f48bad722059a9242665"
+      },
+      "alternates": [],
+      "status": "independent ASR checked; audio still awaits review"
+    },
+    {
+      "wav": "tasks-10_037__01-female.wav",
+      "candidate": null,
+      "alternates": [],
+      "status": "missing female take pending"
+    }
+  ]
+}
