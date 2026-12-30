@@ -9,13 +9,22 @@
     "source_id": "messages-4_001"
   },
   {
-    "id": "messages-4_002__01-single",
-    "wav": "messages-4_002__01-single.wav",
+    "id": "messages-4_002__01-male",
+    "wav": "messages-4_002__01-male.wav",
     "original": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת.",
-    "spoken_text": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת.",
-    "gender": "single",
+    "spoken_text": "פְּעֻלָּה זוֹ תִּמְחַק אֶת מַצַּב הַלּוֹמְדָה, כּוֹלֵל הַמְּשִׂימוֹת שֶׁכְּבָר הִשְׁלַמְתָּ.",
+    "gender": "male",
     "source_group": "messages-4",
     "source_id": "messages-4_002"
+  },
+  {
+    "id": "messages-4_002__01-female",
+    "wav": "messages-4_002__01-female.wav",
+    "original": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת.",
+    "spoken_text": "פְּעֻלָּה זוֹ תִּמְחַק אֶת מַצַּב הַלּוֹמְדָה, כּוֹלֵל הַמְּשִׂימוֹת שֶׁכְּבָר הִשְׁלַמְתְּ.",
+    "gender": "female",
+    "source_group": "messages-4",
+    "source_id": "messages-4_002_female"
   },
   {
     "id": "messages-4_002__02-single",

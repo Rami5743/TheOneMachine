@@ -690,11 +690,21 @@
   {
     "id": "messages-2_067",
     "source_text": "עדיין לא שמרת אף תוכנה.",
-    "to": "",
+    "to": "שחקן",
     "supplemental_gender": false,
     "requires_display_form_check": false,
     "sentences": [
-      "messages-2_067__01-single"
+      "messages-2_067__01-male"
+    ]
+  },
+  {
+    "id": "messages-2_067_female",
+    "source_text": "עדיין לא שמרת אף תוכנה.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_067__01-female"
     ]
   },
   {

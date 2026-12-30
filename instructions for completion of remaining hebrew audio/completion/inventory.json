@@ -137,8 +137,8 @@
   {
     "group": "messages-2",
     "source_rows": 70,
-    "target_rows": 74,
-    "sentence_jobs": 82,
+    "target_rows": 75,
+    "sentence_jobs": 83,
     "batches": [
       {
         "name": "messages-2-p01",
@@ -157,7 +157,7 @@
       },
       {
         "name": "messages-2-p04",
-        "expected": 7,
+        "expected": 8,
         "status": "prepared"
       }
     ]
@@ -198,12 +198,12 @@
   {
     "group": "messages-4",
     "source_rows": 70,
-    "target_rows": 70,
-    "sentence_jobs": 82,
+    "target_rows": 71,
+    "sentence_jobs": 83,
     "batches": [
       {
         "name": "messages-4-p01",
-        "expected": 25,
+        "expected": 26,
         "status": "prepared"
       },
       {
@@ -226,12 +226,12 @@
   {
     "group": "messages-5",
     "source_rows": 25,
-    "target_rows": 27,
-    "sentence_jobs": 43,
+    "target_rows": 28,
+    "sentence_jobs": 44,
     "batches": [
       {
         "name": "messages-5-p01",
-        "expected": 25,
+        "expected": 26,
         "status": "prepared"
       },
       {

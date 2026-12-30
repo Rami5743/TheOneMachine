@@ -68,11 +68,21 @@
   {
     "id": "messages-5_006",
     "source_text": "אני רוצה עוד לשחק עם זה",
-    "to": "",
+    "to": "שחקן",
     "supplemental_gender": false,
     "requires_display_form_check": false,
     "sentences": [
-      "messages-5_006__01-single"
+      "messages-5_006__01-male"
+    ]
+  },
+  {
+    "id": "messages-5_006_female",
+    "source_text": "אני רוצה עוד לשחק עם זה",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_006__01-female"
     ]
   },
   {

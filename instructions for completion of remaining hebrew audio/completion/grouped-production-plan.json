@@ -206,7 +206,7 @@
       "messages-2-p03",
       "messages-2-p04"
     ],
-    "expected": 32
+    "expected": 33
   },
   {
     "group": "messages-3",
@@ -234,7 +234,7 @@
       "messages-4-p01",
       "messages-4-p02"
     ],
-    "expected": 50
+    "expected": 51
   },
   {
     "group": "messages-4",
@@ -252,6 +252,6 @@
       "messages-5-p01",
       "messages-5-p02"
     ],
-    "expected": 43
+    "expected": 44
   }
 ]

@@ -684,13 +684,22 @@
     "source_id": "messages-2_066"
   },
   {
-    "id": "messages-2_067__01-single",
-    "wav": "messages-2_067__01-single.wav",
+    "id": "messages-2_067__01-male",
+    "wav": "messages-2_067__01-male.wav",
     "original": "עדיין לא שמרת אף תוכנה.",
-    "spoken_text": "עדיין לא שמרת אף תוכנה.",
-    "gender": "single",
+    "spoken_text": "עֲדַיִן לֹא שָׁמַרְתָּ אַף תּוֹכְנָה.",
+    "gender": "male",
     "source_group": "messages-2",
     "source_id": "messages-2_067"
+  },
+  {
+    "id": "messages-2_067__01-female",
+    "wav": "messages-2_067__01-female.wav",
+    "original": "עדיין לא שמרת אף תוכנה.",
+    "spoken_text": "עֲדַיִן לֹא שָׁמַרְתְּ אַף תּוֹכְנָה.",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_067_female"
   },
   {
     "id": "messages-2_068__01-single",

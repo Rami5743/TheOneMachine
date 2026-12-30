@@ -12,11 +12,22 @@
   {
     "id": "messages-4_002",
     "source_text": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת. האם לאשר?",
-    "to": "",
+    "to": "שחקן",
     "supplemental_gender": false,
     "requires_display_form_check": false,
     "sentences": [
-      "messages-4_002__01-single",
+      "messages-4_002__01-male",
+      "messages-4_002__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_002_female",
+    "source_text": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת. האם לאשר?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_002__01-female",
       "messages-4_002__02-single"
     ]
   },

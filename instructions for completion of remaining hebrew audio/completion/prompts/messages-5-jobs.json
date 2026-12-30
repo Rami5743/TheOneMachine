@@ -99,13 +99,22 @@
     "source_id": "messages-5_005"
   },
   {
-    "id": "messages-5_006__01-single",
-    "wav": "messages-5_006__01-single.wav",
+    "id": "messages-5_006__01-male",
+    "wav": "messages-5_006__01-male.wav",
     "original": "אני רוצה עוד לשחק עם זה",
-    "spoken_text": "אני רוצה עוד לשחק עם זה",
-    "gender": "single",
+    "spoken_text": "אֲנִי רוֹצֶה עוֹד לְשַׂחֵק עִם זֶה",
+    "gender": "male",
     "source_group": "messages-5",
     "source_id": "messages-5_006"
+  },
+  {
+    "id": "messages-5_006__01-female",
+    "wav": "messages-5_006__01-female.wav",
+    "original": "אני רוצה עוד לשחק עם זה",
+    "spoken_text": "אֲנִי רוֹצָה עוֹד לְשַׂחֵק עִם זֶה",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_006_female"
   },
   {
     "id": "messages-5_007__01-male",
