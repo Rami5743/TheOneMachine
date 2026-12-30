@@ -1,0 +1,10 @@
+{
+  "scope": "Preflight of not-yet-produced grouped solution 3–5, test, and message prompts. Scanned shared/single clips for common gender-ambiguous second-person forms and inspected matching contexts.",
+  "result": "No missing variant found in these targeted patterns. הכנת in solutions-3_011 and messages-4_015 are verbal nouns, not second-person forms. messages-5_002 explicitly addresses a girl; its pointed feminine עשית is intentional, and messages-5_001 contains the masculine counterpart. This is not a complete morphological guarantee.",
+  "source_ids": [
+    "solutions-3_011__02-single",
+    "messages-4_015__01-single",
+    "messages-5_001",
+    "messages-5_002"
+  ]
+}
