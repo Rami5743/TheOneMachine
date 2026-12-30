@@ -395,7 +395,7 @@
     "group": "tasks-10",
     "source_rows": 65,
     "target_rows": 65,
-    "sentence_jobs": 97,
+    "sentence_jobs": 98,
     "batches": [
       {
         "name": "tasks-10-p01",
@@ -415,6 +415,11 @@
       {
         "name": "tasks-10-p04",
         "expected": 22,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-10-gender-supplement",
+        "expected": 1,
         "status": "prepared"
       }
     ]

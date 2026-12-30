@@ -871,5 +871,14 @@
     "gender": "shared",
     "source_group": "tasks-10",
     "source_id": "tasks-10_049"
+  },
+  {
+    "id": "tasks-10_037__01-female",
+    "wav": "tasks-10_037__01-female.wav",
+    "original": "שימי לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "spoken_text": "שימי לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_037_female"
   }
 ]
