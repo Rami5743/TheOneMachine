@@ -247,9 +247,16 @@
  {
   "id": "explain-2_033",
   "speaker": "narrator",
-  "to": "",
+  "to": "שחקן",
   "owner": "PANEL_OBJECTS",
   "text": "התאם את הספרות שעליו למספר שאתה רוצה, והוא יוציא בס עם הביטים שמתאימים למספר."
+ },
+ {
+  "id": "explain-2_033_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
+  "owner": "PANEL_OBJECTS",
+  "text": "התאימי את הספרות שעליו למספר שאת רוצה, והוא יוציא בס עם הביטים שמתאימים למספר."
  },
  {
   "id": "explain-2_034",
@@ -296,7 +303,14 @@
  {
   "id": "explain-2_039",
   "speaker": "narrator",
-  "to": "",
+  "to": "שחקן",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "לכתוב לך מה משמעות ההוראה של ה-ALU מעל הביטים של ההוראה שלו?"
+ },
+ {
+  "id": "explain-2_039_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
   "owner": "INSTRUCTION_SHEET",
   "text": "לכתוב לך מה משמעות ההוראה של ה-ALU מעל הביטים של ההוראה שלו?"
  },
@@ -338,7 +352,14 @@
  {
   "id": "explain-2_043",
   "speaker": "narrator",
-  "to": "",
+  "to": "שחקן",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "למלא לך את הרגיסטרים שלא השתנו ב-0?"
+ },
+ {
+  "id": "explain-2_043_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
   "owner": "INSTRUCTION_SHEET",
   "text": "למלא לך את הרגיסטרים שלא השתנו ב-0?"
  },
@@ -366,7 +387,14 @@
  {
   "id": "explain-2_047",
   "speaker": "narrator",
-  "to": "",
+  "to": "שחקן",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "רוצה שאעתיק את המצב של הרגיסטרים שלא השתנו?"
+ },
+ {
+  "id": "explain-2_047_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
   "owner": "INSTRUCTION_SHEET",
   "text": "רוצה שאעתיק את המצב של הרגיסטרים שלא השתנו?"
  },
@@ -387,7 +415,14 @@
  {
   "id": "explain-2_050",
   "speaker": "narrator",
-  "to": "",
+  "to": "שחקן",
+  "owner": "INSTRUCTION_SHEET",
+  "text": "רוצה שאעתיק לך את המצב של כל הרגיסטרים שלא השתנו?"
+ },
+ {
+  "id": "explain-2_050_female",
+  "speaker": "narrator",
+  "to": "שחקנית",
   "owner": "INSTRUCTION_SHEET",
   "text": "רוצה שאעתיק לך את המצב של כל הרגיסטרים שלא השתנו?"
  },
