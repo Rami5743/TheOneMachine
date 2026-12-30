@@ -1,0 +1,62 @@
+[
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_002__01-single.wav",
+    "duration": 2.71,
+    "cosine_to_robust_centroid": 0.70886
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_005__02-single.wav",
+    "duration": 1.58,
+    "cosine_to_robust_centroid": 0.64272
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_007__01-single.wav",
+    "duration": 4.286375,
+    "cosine_to_robust_centroid": 0.74398
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_007__03-single.wav",
+    "duration": 6.23,
+    "cosine_to_robust_centroid": 0.83167
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_008__01-single.wav",
+    "duration": 8.69,
+    "cosine_to_robust_centroid": 0.79824
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_010__01-single.wav",
+    "duration": 4.644,
+    "cosine_to_robust_centroid": 0.55861
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_010__02-single.wav",
+    "duration": 8.98,
+    "cosine_to_robust_centroid": 0.79974
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_013__02-single.wav",
+    "duration": 10.96,
+    "cosine_to_robust_centroid": 0.86942
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_015__02-single.wav",
+    "duration": 6.39,
+    "cosine_to_robust_centroid": 0.72512
+  },
+  {
+    "batch": "solutions-1-qa-retakes-p01-p02",
+    "wav": "solutions-1_021__01-single.wav",
+    "duration": 12.42,
+    "cosine_to_robust_centroid": 0.80465
+  }
+]

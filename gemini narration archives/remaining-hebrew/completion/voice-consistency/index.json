@@ -1,0 +1,405 @@
+{
+  "scope": "Relative synthetic narrator embedding consistency; not biometric identity, not proof of named voice, accent, pronunciation, or acting. Short clips can score low; candidates need context. Robust centroid based on clips at least 3 seconds, trimming low 15% three times. No raw embeddings included.",
+  "model": "3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx",
+  "model_source": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/speaker-recongition-models",
+  "count": 822,
+  "summary": [
+    {
+      "batch": "hints-1-p01-p02",
+      "count": 50,
+      "median": 0.73549,
+      "min": 0.49939,
+      "p10": 0.59695
+    },
+    {
+      "batch": "hints-1-p03-p05",
+      "count": 54,
+      "median": 0.73616,
+      "min": 0.46781,
+      "p10": 0.63693
+    },
+    {
+      "batch": "hints-1-qa-retakes",
+      "count": 24,
+      "median": 0.71429,
+      "min": 0.51086,
+      "p10": 0.57203
+    },
+    {
+      "batch": "hints-2-p01-p02",
+      "count": 50,
+      "median": 0.72189,
+      "min": 0.56017,
+      "p10": 0.64261
+    },
+    {
+      "batch": "hints-2-p03-p04",
+      "count": 43,
+      "median": 0.77568,
+      "min": 0.52087,
+      "p10": 0.61587
+    },
+    {
+      "batch": "hints-3-p01-p02",
+      "count": 50,
+      "median": 0.7693,
+      "min": 0.53098,
+      "p10": 0.66977
+    },
+    {
+      "batch": "hints-3-p03-p04",
+      "count": 41,
+      "median": 0.75191,
+      "min": 0.54546,
+      "p10": 0.6257
+    },
+    {
+      "batch": "hints-3-qa-retakes-p03-p04",
+      "count": 9,
+      "median": 0.77047,
+      "min": 0.6936,
+      "p10": 0.72174
+    },
+    {
+      "batch": "hints-4-p01-p03",
+      "count": 53,
+      "median": 0.73808,
+      "min": 0.59197,
+      "p10": 0.65922
+    },
+    {
+      "batch": "solutions-1-p01-p02",
+      "count": 50,
+      "median": 0.77526,
+      "min": 0.39384,
+      "p10": 0.6337
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "count": 68,
+      "median": 0.78889,
+      "min": 0.45564,
+      "p10": 0.62716
+    },
+    {
+      "batch": "solutions-1-qa-retakes-p01-p02",
+      "count": 10,
+      "median": 0.77111,
+      "min": 0.55861,
+      "p10": 0.63431
+    },
+    {
+      "batch": "solutions-2-p01-p02",
+      "count": 50,
+      "median": 0.7755,
+      "min": 0.47383,
+      "p10": 0.65231
+    },
+    {
+      "batch": "solutions-2-p03-p04",
+      "count": 40,
+      "median": 0.82483,
+      "min": 0.71317,
+      "p10": 0.74782
+    },
+    {
+      "batch": "tasks-10-p01",
+      "count": 25,
+      "median": 0.76457,
+      "min": 0.52812,
+      "p10": 0.65956
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "count": 50,
+      "median": 0.78419,
+      "min": 0.44704,
+      "p10": 0.65161
+    },
+    {
+      "batch": "tasks-10-p04-and-retakes",
+      "count": 31,
+      "median": 0.74089,
+      "min": 0.52978,
+      "p10": 0.62035
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "count": 17,
+      "median": 0.76771,
+      "min": 0.48027,
+      "p10": 0.57947
+    },
+    {
+      "batch": "tasks-11-calculator-supplement-p01",
+      "count": 3,
+      "median": 0.64968,
+      "min": 0.41907,
+      "p10": 0.46519
+    },
+    {
+      "batch": "tasks-11-jmpcnt-female-p01",
+      "count": 1,
+      "median": 0.70265,
+      "min": 0.70265,
+      "p10": 0.70265
+    },
+    {
+      "batch": "tasks-11-p01-p02",
+      "count": 50,
+      "median": 0.75377,
+      "min": 0.47918,
+      "p10": 0.59711
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "count": 53,
+      "median": 0.77404,
+      "min": 0.49012,
+      "p10": 0.61622
+    }
+  ],
+  "lowest_scores": [
+    {
+      "batch": "solutions-1-p01-p02",
+      "wav": "solutions-1_013__01-single.wav",
+      "duration": 1.66,
+      "cosine_to_robust_centroid": 0.39384
+    },
+    {
+      "batch": "tasks-11-calculator-supplement-p01",
+      "wav": "tasks-11-calculator-supplement_heading__01-single.wav",
+      "duration": 1.26,
+      "cosine_to_robust_centroid": 0.41907
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "wav": "tasks-10_037__02-female.wav",
+      "duration": 1.32,
+      "cosine_to_robust_centroid": 0.44704
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_052__01-single.wav",
+      "duration": 1.23,
+      "cosine_to_robust_centroid": 0.45564
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_048__02-single.wav",
+      "duration": 1.04,
+      "cosine_to_robust_centroid": 0.46014
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_042__01-single.wav",
+      "duration": 1.05,
+      "cosine_to_robust_centroid": 0.46129
+    },
+    {
+      "batch": "solutions-1-p01-p02",
+      "wav": "solutions-1_025__01-single.wav",
+      "duration": 1.11,
+      "cosine_to_robust_centroid": 0.46171
+    },
+    {
+      "batch": "hints-1-p03-p05",
+      "wav": "hints-1_034__02-male.wav",
+      "duration": 2.16,
+      "cosine_to_robust_centroid": 0.46781
+    },
+    {
+      "batch": "solutions-2-p01-p02",
+      "wav": "solutions-2_014__01-single.wav",
+      "duration": 1.19,
+      "cosine_to_robust_centroid": 0.47383
+    },
+    {
+      "batch": "tasks-11-p01-p02",
+      "wav": "tasks-11_022__01-single.wav",
+      "duration": 1.99,
+      "cosine_to_robust_centroid": 0.47918
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_044__03-female.wav",
+      "duration": 1.4834375,
+      "cosine_to_robust_centroid": 0.48027
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "wav": "tasks-11_055__01-single.wav",
+      "duration": 2.81,
+      "cosine_to_robust_centroid": 0.49012
+    },
+    {
+      "batch": "tasks-11-p01-p02",
+      "wav": "tasks-11_031__01-single.wav",
+      "duration": 2.57,
+      "cosine_to_robust_centroid": 0.49892
+    },
+    {
+      "batch": "hints-1-p01-p02",
+      "wav": "hints-1_016__01-male.wav",
+      "duration": 1.49,
+      "cosine_to_robust_centroid": 0.49939
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_037__02-male.wav",
+      "duration": 1.76725,
+      "cosine_to_robust_centroid": 0.50437
+    },
+    {
+      "batch": "tasks-11-p01-p02",
+      "wav": "tasks-11_032__01-single.wav",
+      "duration": 3.01,
+      "cosine_to_robust_centroid": 0.50602
+    },
+    {
+      "batch": "hints-1-qa-retakes",
+      "wav": "hints-1_016__01-male.wav",
+      "duration": 1.65,
+      "cosine_to_robust_centroid": 0.51086
+    },
+    {
+      "batch": "hints-2-p03-p04",
+      "wav": "hints-2_026__02-female.wav",
+      "duration": 1.23,
+      "cosine_to_robust_centroid": 0.52087
+    },
+    {
+      "batch": "tasks-10-p01",
+      "wav": "tasks-10_002__02-single.wav",
+      "duration": 2.92,
+      "cosine_to_robust_centroid": 0.52812
+    },
+    {
+      "batch": "tasks-10-p04-and-retakes",
+      "wav": "tasks-10_044__03-male.wav",
+      "duration": 1.62,
+      "cosine_to_robust_centroid": 0.52978
+    },
+    {
+      "batch": "hints-3-p01-p02",
+      "wav": "hints-3_013__01-female.wav",
+      "duration": 4.17,
+      "cosine_to_robust_centroid": 0.53098
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "wav": "tasks-11_062__03-single.wav",
+      "duration": 2.2660625,
+      "cosine_to_robust_centroid": 0.53261
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "wav": "tasks-11_044__01-single.wav",
+      "duration": 1.52,
+      "cosine_to_robust_centroid": 0.53408
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "wav": "tasks-11_054__01-single.wav",
+      "duration": 2.03,
+      "cosine_to_robust_centroid": 0.53668
+    },
+    {
+      "batch": "hints-1-p01-p02",
+      "wav": "hints-1_004__01-female.wav",
+      "duration": 3.01,
+      "cosine_to_robust_centroid": 0.53689
+    },
+    {
+      "batch": "tasks-11-p01-p02",
+      "wav": "tasks-11_008__01-single.wav",
+      "duration": 2.22,
+      "cosine_to_robust_centroid": 0.53916
+    },
+    {
+      "batch": "tasks-11-p01-p02",
+      "wav": "tasks-11_009__01-single.wav",
+      "duration": 1.75,
+      "cosine_to_robust_centroid": 0.54388
+    },
+    {
+      "batch": "hints-3-p03-p04",
+      "wav": "hints-3_037__02-single.wav",
+      "duration": 1.52,
+      "cosine_to_robust_centroid": 0.54546
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_054__01-single.wav",
+      "duration": 1.61,
+      "cosine_to_robust_centroid": 0.54809
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_030__01-single.wav",
+      "duration": 0.84,
+      "cosine_to_robust_centroid": 0.55611
+    },
+    {
+      "batch": "solutions-1-p01-p02",
+      "wav": "solutions-1_024__01-single.wav",
+      "duration": 1.21,
+      "cosine_to_robust_centroid": 0.55654
+    },
+    {
+      "batch": "solutions-1-qa-retakes-p01-p02",
+      "wav": "solutions-1_010__01-single.wav",
+      "duration": 4.644,
+      "cosine_to_robust_centroid": 0.55861
+    },
+    {
+      "batch": "hints-2-p03-p04",
+      "wav": "hints-2_026__02-male.wav",
+      "duration": 1.12,
+      "cosine_to_robust_centroid": 0.55925
+    },
+    {
+      "batch": "hints-2-p01-p02",
+      "wav": "hints-2_014__01-female.wav",
+      "duration": 1.95,
+      "cosine_to_robust_centroid": 0.56017
+    },
+    {
+      "batch": "hints-1-p03-p05",
+      "wav": "hints-1_022__01-female.wav",
+      "duration": 2.12,
+      "cosine_to_robust_centroid": 0.5641
+    },
+    {
+      "batch": "hints-1-qa-retakes",
+      "wav": "hints-1_019__01-male.wav",
+      "duration": 2.49,
+      "cosine_to_robust_centroid": 0.56491
+    },
+    {
+      "batch": "hints-1-qa-retakes",
+      "wav": "hints-1_016__01-female.wav",
+      "duration": 1.54,
+      "cosine_to_robust_centroid": 0.56633
+    },
+    {
+      "batch": "hints-1-p01-p02",
+      "wav": "hints-1_016__02-shared.wav",
+      "duration": 4.69,
+      "cosine_to_robust_centroid": 0.57259
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "wav": "tasks-10_034__02-single.wav",
+      "duration": 2.27,
+      "cosine_to_robust_centroid": 0.57608
+    },
+    {
+      "batch": "solutions-2-p01-p02",
+      "wav": "solutions-2_015__01-single.wav",
+      "duration": 2.0898125,
+      "cosine_to_robust_centroid": 0.5809
+    }
+  ],
+  "interpretation": "All 822 available WAV candidates screened. Across 20 batches with at least five clips of 3s or longer, pairwise centroid cosine ranges 0.8822–0.9879 (median 0.9678). No obvious separate batch-level voice cluster; most lowest individual scores are short. Duration and acting may affect score. Requires audible review, not proof of the named Gemini voice."
+}

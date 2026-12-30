@@ -1,0 +1,992 @@
+{
+  "batch_centroid_cosines": [
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.88221
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "tasks-10-p01",
+      "cosine": 0.89915
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.90079
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-3-qa-retakes-p03-p04",
+      "cosine": 0.91511
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "hints-3-qa-retakes-p03-p04",
+      "cosine": 0.91567
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.91652
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "hints-3-qa-retakes-p03-p04",
+      "cosine": 0.91929
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "hints-3-qa-retakes-p03-p04",
+      "cosine": 0.92056
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.92061
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.92254
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.92287
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.92292
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.92643
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "hints-3-qa-retakes-p03-p04",
+      "cosine": 0.92759
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "hints-3-qa-retakes-p03-p04",
+      "cosine": 0.92826
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.93117
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.93183
+    },
+    {
+      "a": "hints-3-qa-retakes-p03-p04",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.93324
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.93365
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.93376
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "hints-3-qa-retakes-p03-p04",
+      "cosine": 0.93622
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.93811
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.93873
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.93897
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.94094
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.94131
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "tasks-10-p01",
+      "cosine": 0.94161
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.94363
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.9462
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.94713
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.94741
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.94825
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.94844
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.94918
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.94934
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.95041
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "tasks-10-p01",
+      "cosine": 0.95079
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.95105
+    },
+    {
+      "a": "tasks-10-qa2-retakes",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.95123
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.95168
+    },
+    {
+      "a": "tasks-10-p01",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.95191
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.95372
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "tasks-10-p01",
+      "cosine": 0.95442
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.95573
+    },
+    {
+      "a": "tasks-10-qa2-retakes",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.95698
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "hints-2-p03-p04",
+      "cosine": 0.95699
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.9571
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "tasks-10-p01",
+      "cosine": 0.95737
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "hints-2-p01-p02",
+      "cosine": 0.9574
+    },
+    {
+      "a": "solutions-2-p03-p04",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.95842
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "tasks-10-p01",
+      "cosine": 0.95844
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.95858
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.96082
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.96082
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96194
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.962
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.96214
+    },
+    {
+      "a": "tasks-10-p04-and-retakes",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96233
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "hints-3-p03-p04",
+      "cosine": 0.96241
+    },
+    {
+      "a": "solutions-1-qa-retakes-p01-p02",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.96277
+    },
+    {
+      "a": "solutions-2-p01-p02",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96313
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "hints-3-p01-p02",
+      "cosine": 0.96325
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.96327
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96327
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.96363
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "hints-2-p01-p02",
+      "cosine": 0.96366
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.96386
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.96387
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "solutions-1-qa-retakes-p01-p02",
+      "cosine": 0.96393
+    },
+    {
+      "a": "tasks-10-p02-p03",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96398
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.96436
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "tasks-10-p01",
+      "cosine": 0.96464
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.96509
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-1-qa-retakes",
+      "cosine": 0.96515
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "hints-3-p03-p04",
+      "cosine": 0.96525
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96544
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.9655
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "tasks-10-p01",
+      "cosine": 0.96598
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.96601
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "tasks-10-p01",
+      "cosine": 0.96626
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.96628
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.9663
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-1-p03-p05",
+      "cosine": 0.9664
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "hints-3-p03-p04",
+      "cosine": 0.96647
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.96652
+    },
+    {
+      "a": "solutions-2-p03-p04",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.96664
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.9667
+    },
+    {
+      "a": "solutions-2-p03-p04",
+      "b": "tasks-10-p01",
+      "cosine": 0.96673
+    },
+    {
+      "a": "tasks-10-p01",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96687
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.96695
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "tasks-10-qa2-retakes",
+      "cosine": 0.96715
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "hints-2-p03-p04",
+      "cosine": 0.96718
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.96736
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.96755
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-2-p03-p04",
+      "cosine": 0.96776
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.96785
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.96788
+    },
+    {
+      "a": "tasks-10-p04-and-retakes",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.96801
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.96808
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.96812
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.96838
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.96937
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.96963
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.96964
+    },
+    {
+      "a": "tasks-10-p01",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97016
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.97039
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.97055
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.9706
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "tasks-10-p01",
+      "cosine": 0.97065
+    },
+    {
+      "a": "solutions-2-p01-p02",
+      "b": "tasks-10-p01",
+      "cosine": 0.97087
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.97098
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.97117
+    },
+    {
+      "a": "tasks-11-p01-p02",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97139
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "hints-3-p03-p04",
+      "cosine": 0.97146
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97152
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.97155
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "hints-3-p03-p04",
+      "cosine": 0.97177
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.97179
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.97187
+    },
+    {
+      "a": "solutions-2-p01-p02",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.97206
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.97208
+    },
+    {
+      "a": "tasks-10-p01",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.9734
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.9735
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97351
+    },
+    {
+      "a": "hints-3-p03-p04",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.97364
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-3-p01-p02",
+      "cosine": 0.97369
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.97372
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "tasks-10-p01",
+      "cosine": 0.97381
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.97401
+    },
+    {
+      "a": "tasks-10-p02-p03",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.97402
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "tasks-10-p01",
+      "cosine": 0.97411
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97424
+    },
+    {
+      "a": "hints-1-qa-retakes",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.97454
+    },
+    {
+      "a": "solutions-2-p03-p04",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.97464
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "hints-1-qa-retakes",
+      "cosine": 0.97494
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.97508
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.97516
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-2-p01-p02",
+      "cosine": 0.97518
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.97537
+    },
+    {
+      "a": "tasks-10-p04-and-retakes",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97543
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97548
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.97549
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.97606
+    },
+    {
+      "a": "tasks-10-p02-p03",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.97608
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97608
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.97637
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.97671
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "hints-3-p01-p02",
+      "cosine": 0.97699
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.97703
+    },
+    {
+      "a": "solutions-2-p03-p04",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97703
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.97718
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.97723
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.97723
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.97731
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.97737
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "hints-2-p03-p04",
+      "cosine": 0.97741
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.9777
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-3-p03-p04",
+      "cosine": 0.97782
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "hints-3-p01-p02",
+      "cosine": 0.978
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.97811
+    },
+    {
+      "a": "hints-1-p03-p05",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.97822
+    },
+    {
+      "a": "solutions-2-p03-p04",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.9783
+    },
+    {
+      "a": "tasks-10-p01",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.97865
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.9788
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.97886
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.97911
+    },
+    {
+      "a": "hints-2-p01-p02",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.97914
+    },
+    {
+      "a": "solutions-2-p01-p02",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.9797
+    },
+    {
+      "a": "hints-2-p03-p04",
+      "b": "hints-3-p01-p02",
+      "cosine": 0.97976
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "tasks-11-p01-p02",
+      "cosine": 0.97988
+    },
+    {
+      "a": "tasks-10-p02-p03",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.98048
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.98072
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.98077
+    },
+    {
+      "a": "hints-1-p01-p02",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.98117
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "tasks-10-p04-and-retakes",
+      "cosine": 0.98138
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.98163
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.98173
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "hints-4-p01-p03",
+      "cosine": 0.98175
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.98179
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.98236
+    },
+    {
+      "a": "hints-4-p01-p03",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.98317
+    },
+    {
+      "a": "solutions-2-p01-p02",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.98322
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "tasks-10-p02-p03",
+      "cosine": 0.9838
+    },
+    {
+      "a": "hints-3-p01-p02",
+      "b": "solutions-1-p01-p02",
+      "cosine": 0.98394
+    },
+    {
+      "a": "solutions-1-p03-p05",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.98399
+    },
+    {
+      "a": "solutions-2-p01-p02",
+      "b": "tasks-11-p03-p05",
+      "cosine": 0.98468
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.98476
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "solutions-1-p03-p05",
+      "cosine": 0.98485
+    },
+    {
+      "a": "solutions-2-p01-p02",
+      "b": "solutions-2-p03-p04",
+      "cosine": 0.98691
+    },
+    {
+      "a": "solutions-1-p01-p02",
+      "b": "solutions-2-p01-p02",
+      "cosine": 0.98786
+    }
+  ],
+  "duration_thresholds": [
+    {
+      "minimum_seconds": 0,
+      "count": 822,
+      "min": 0.39384,
+      "median": 0.761675,
+      "p10": 0.633356
+    },
+    {
+      "minimum_seconds": 2,
+      "count": 759,
+      "min": 0.46781,
+      "median": 0.76649,
+      "p10": 0.664926
+    },
+    {
+      "minimum_seconds": 3,
+      "count": 657,
+      "min": 0.50602,
+      "median": 0.77663,
+      "p10": 0.688142
+    },
+    {
+      "minimum_seconds": 5,
+      "count": 400,
+      "min": 0.60899,
+      "median": 0.80547,
+      "p10": 0.734807
+    },
+    {
+      "minimum_seconds": 8,
+      "count": 164,
+      "min": 0.65017,
+      "median": 0.8259449999999999,
+      "p10": 0.766467
+    }
+  ],
+  "note": "No calibrated cross-language voice identity threshold. Across sufficiently long clips, pairwise batch centroids are compared, limiting duration-related instability; short clips are not automatic rejects."
+}

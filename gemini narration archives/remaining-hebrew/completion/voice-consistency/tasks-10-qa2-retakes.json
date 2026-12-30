@@ -1,0 +1,104 @@
+[
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_014__01-single.wav",
+    "duration": 10.98,
+    "cosine_to_robust_centroid": 0.85299
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_015__01-female.wav",
+    "duration": 4.07,
+    "cosine_to_robust_centroid": 0.77598
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_015__01-male.wav",
+    "duration": 4.4,
+    "cosine_to_robust_centroid": 0.6868
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_017__01-single.wav",
+    "duration": 10.51,
+    "cosine_to_robust_centroid": 0.71121
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_018__01-female.wav",
+    "duration": 4.72,
+    "cosine_to_robust_centroid": 0.80563
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_018__01-male.wav",
+    "duration": 4.16,
+    "cosine_to_robust_centroid": 0.73697
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_020__01-single.wav",
+    "duration": 11.01,
+    "cosine_to_robust_centroid": 0.82998
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_021__01-female.wav",
+    "duration": 4.37,
+    "cosine_to_robust_centroid": 0.76771
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_021__01-male.wav",
+    "duration": 5.16,
+    "cosine_to_robust_centroid": 0.68165
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_027__01-single.wav",
+    "duration": 7.44,
+    "cosine_to_robust_centroid": 0.82249
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_032__01-single.wav",
+    "duration": 3.3,
+    "cosine_to_robust_centroid": 0.64347
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_037__01-female.wav",
+    "duration": 6.2,
+    "cosine_to_robust_centroid": 0.77882
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_037__02-female.wav",
+    "duration": 1.69,
+    "cosine_to_robust_centroid": 0.62953
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_037__02-male.wav",
+    "duration": 1.76725,
+    "cosine_to_robust_centroid": 0.50437
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_042__01-single.wav",
+    "duration": 7.44,
+    "cosine_to_robust_centroid": 0.79782
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_044__03-female.wav",
+    "duration": 1.4834375,
+    "cosine_to_robust_centroid": 0.48027
+  },
+  {
+    "batch": "tasks-10-qa2-retakes",
+    "wav": "tasks-10_048__02-female.wav",
+    "duration": 5.89,
+    "cosine_to_robust_centroid": 0.80052
+  }
+]

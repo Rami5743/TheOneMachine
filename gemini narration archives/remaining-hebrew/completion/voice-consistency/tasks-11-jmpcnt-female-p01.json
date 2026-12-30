@@ -1,0 +1,8 @@
+[
+  {
+    "batch": "tasks-11-jmpcnt-female-p01",
+    "wav": "tasks-11_026__02-female.wav",
+    "duration": 4.98,
+    "cosine_to_robust_centroid": 0.70265
+  }
+]
