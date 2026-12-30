@@ -1,0 +1,4 @@
+4b16c85de723a5e866b106a5b0095c53af6890a557ea658e64bba55d51cdb1cf  tasks-4-original-sentences_part01.zip
+6a5842ab2e75e1d2697705a3df07c7f1c54b8c6d0ff9d3998fd0addac1ee13a9  tasks-4-original-sentences_part02.zip
+74045f3dda10babad04c277f95eb992e2b3d3c5f01fd778990640fcbb99fd9aa  tasks-4-original-sentences_part03.zip
+8a55d82880d25f315780d9633572fa7f909fb761d621202f8e477a7b8d9d1e33  tasks-4-original-sentences_part04.zip
