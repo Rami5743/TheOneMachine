@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "solutions-1_001__01-single",
+    "wav": "solutions-1_001__01-single.wav",
+    "original": "יש שתי דרכים להמיר מספר עשרוני לכתיב בינרי:",
+    "spoken_text": "יש שתי דרכים להמיר מספר עשרוני לכתיב בינרי:",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_001"
+  },
+  {
+    "id": "solutions-1_002__01-single",
+    "wav": "solutions-1_002__01-single.wav",
+    "original": "להתחיל מהספרה המשמעותית ביותר.",
+    "spoken_text": "להתחיל מהספרה המשמעותית ביותר.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_002"
+  },
+  {
+    "id": "solutions-1_003__01-single",
+    "wav": "solutions-1_003__01-single.wav",
+    "original": "להתחיל מהספרה הכי פחות משמעותית (ספרת האחדות).",
+    "spoken_text": "להתחיל מהספרה הכי פחות משמעותית (ספרת האחדות).",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_003"
+  },
+  {
+    "id": "solutions-1_004__01-single",
+    "wav": "solutions-1_004__01-single.wav",
+    "original": "השיטה השנייה קלה יותר לביצוע אך מסובכת יותר להבנה.",
+    "spoken_text": "השיטה השנייה קלה יותר לביצוע אך מסובכת יותר להבנה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_004"
+  },
+  {
+    "id": "solutions-1_005__01-single",
+    "wav": "solutions-1_005__01-single.wav",
+    "original": "ראשית ניצור טבלת אמת על ידי חישוב כל ארבע האפשרויות: 0+0=0, 1+0=1, 0+1=1, 1+1=2=10 בבינרית.",
+    "spoken_text": "ראשית ניצור טבלת אמת על ידי חישוב כל ארבע האפשרויות: 0+0=0, 1+0=1, 0+1=1, 1+1=2=10 בבינרית.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_005"
+  },
+  {
+    "id": "solutions-1_005__02-single",
+    "wav": "solutions-1_005__02-single.wav",
+    "original": "נמלא את הטבלה בהתאם.",
+    "spoken_text": "נמלא את הטבלה בהתאם.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_005"
+  },
+  {
+    "id": "solutions-1_006__01-single",
+    "wav": "solutions-1_006__01-single.wav",
+    "original": "עכשיו אנחנו רואים שה-sum הוא בעצם XOR.",
+    "spoken_text": "עכשיו אנחנו רואים שה-sum הוא בעצם XOR.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_006"
+  },
+  {
+    "id": "solutions-1_007__01-single",
+    "wav": "solutions-1_007__01-single.wav",
+    "original": "ראשית אנחנו מחברים 2 מהכניסות בעזרת halfAdder.",
+    "spoken_text": "ראשית אנחנו מחברים 2 מהכניסות בעזרת halfAdder.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_007"
+  },
+  {
+    "id": "solutions-1_007__02-single",
+    "wav": "solutions-1_007__02-single.wav",
+    "original": "התוצאה היא מספר דו-ספרתי.",
+    "spoken_text": "התוצאה היא מספר דו-ספרתי.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_007"
+  },
+  {
+    "id": "solutions-1_007__03-single",
+    "wav": "solutions-1_007__03-single.wav",
+    "original": "אנחנו מחברים את ספרת האחדות שלו עם הכניסה השלישית בעזרת halfAdder נוסף.",
+    "spoken_text": "אנחנו מחברים את ספרת האחדות שלו עם הכניסה השלישית בעזרת halfAdder נוסף.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_007"
+  },
+  {
+    "id": "solutions-1_008__01-single",
+    "wav": "solutions-1_008__01-single.wav",
+    "original": "ספרת האחדות של התוצאה היא ספרת האחדות שיוצאת מה-halfAdder השני, ואותה אנחנו מוציאים מיציאת ה-sum של הכרטיס.",
+    "spoken_text": "ספרת האחדות של התוצאה היא ספרת האחדות שיוצאת מה-halfAdder השני, ואותה אנחנו מוציאים מיציאת ה-sum של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_008"
+  },
+  {
+    "id": "solutions-1_009__01-single",
+    "wav": "solutions-1_009__01-single.wav",
+    "original": "נשים לב שבאופן עקרוני הסכום הזה יכול היה להיות דו-ספרתי.",
+    "spoken_text": "נשים לב שבאופן עקרוני הסכום הזה יכול היה להיות דו-ספרתי.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_009"
+  },
+  {
+    "id": "solutions-1_009__02-single",
+    "wav": "solutions-1_009__02-single.wav",
+    "original": "ספרת ה-2 שלו היא למעשה ספרת ה-4 של הסכום שאנחנו מחשבים, ולכן היא חייבת להיות 0 (הסכום הכי גדול הוא 1+1+1=3=11 בבינרית, שהוא דו-ספרתי).",
+    "spoken_text": "ספרת ה-2 שלו היא למעשה ספרת ה-4 של הסכום שאנחנו מחשבים, ולכן היא חייבת להיות 0 (הסכום הכי גדול הוא 1+1+1=3=11 בבינרית, שהוא דו-ספרתי).",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_009"
+  },
+  {
+    "id": "solutions-1_009__03-single",
+    "wav": "solutions-1_009__03-single.wav",
+    "original": "לכן אנחנו מתעלמים מהספרה הזאת, וה-sum של ה-halfAdder השלישי הוא ספרת ה-2 של התוצאה.",
+    "spoken_text": "לכן אנחנו מתעלמים מהספרה הזאת, וה-sum של ה-halfAdder השלישי הוא ספרת ה-2 של התוצאה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_009"
+  },
+  {
+    "id": "solutions-1_010__01-single",
+    "wav": "solutions-1_010__01-single.wav",
+    "original": "כרטיס זיכרון בנוי מפליפ-פלופים — כל פליפ-פלופ שומר ביט אחד.",
+    "spoken_text": "כרטיס זיכרון בנוי מפליפ-פלופים — כל פליפ-פלופ שומר ביט אחד.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_010"
+  },
+  {
+    "id": "solutions-1_010__02-single",
+    "wav": "solutions-1_010__02-single.wav",
+    "original": "הכניסה שלנו היא בס ברוחב 4, אז נתחיל מלפצל אותה ל-4 כבלים בודדים, כל אחד לפליפ-פלופ אחר.",
+    "spoken_text": "הכניסה שלנו היא בַּס ברוחב 4, אז נתחיל מלפצל אותה ל-4 קַבֶּלִים בודדים, כל אחד לפליפ-פלופ אחר.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_010"
+  },
+  {
+    "id": "solutions-1_011__01-single",
+    "wav": "solutions-1_011__01-single.wav",
+    "original": "כל אחת מ-4 הרגליים של המפצל נכנסת לכניסת המידע של פליפ-פלופ אחר.",
+    "spoken_text": "כל אחת מ-4 הרגליים של המפצל נכנסת לכניסת המידע של פליפ-פלופ אחר.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_011"
+  },
+  {
+    "id": "solutions-1_011__02-single",
+    "wav": "solutions-1_011__02-single.wav",
+    "original": "עכשיו כל ביט של המספר מגיע לפליפ-פלופ שישמור אותו.",
+    "spoken_text": "עכשיו כל ביט של המספר מגיע לפליפ-פלופ שישמור אותו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_011"
+  },
+  {
+    "id": "solutions-1_012__01-shared",
+    "wav": "solutions-1_012__01-shared.wav",
+    "original": "היציאות של 4 הפליפ-פלופים מתאחדות בחזרה לבס אחד ברוחב 4 (מפצל הפוך), וזאת היציאה של הכרטיס.",
+    "spoken_text": "היציאות של 4 הפליפ-פלופים מתאחדות בחזרה לבַּס אחד ברוחב 4 (מפצל הפוך), וזאת היציאה של הכרטיס.",
+    "gender": "shared",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_012"
+  },
+  {
+    "id": "solutions-1_012__02-male",
+    "wav": "solutions-1_012__02-male.wav",
+    "original": "שים לב: הכרטיס מוציא תמיד את מה ששמור בפליפ-פלופים — לא את מה שנכנס אליו.",
+    "spoken_text": "שים לב: הכרטיס מוציא תמיד את מה ששמור בפליפ-פלופים — לא את מה שנכנס אליו.",
+    "gender": "male",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_012"
+  },
+  {
+    "id": "solutions-1_012__02-female",
+    "wav": "solutions-1_012__02-female.wav",
+    "original": "שימי לב: הכרטיס מוציא תמיד את מה ששמור בפליפ-פלופים — לא את מה שנכנס אליו.",
+    "spoken_text": "שימי לב: הכרטיס מוציא תמיד את מה ששמור בפליפ-פלופים — לא את מה שנכנס אליו.",
+    "gender": "female",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_012_female"
+  },
+  {
+    "id": "solutions-1_013__01-single",
+    "wav": "solutions-1_013__01-single.wav",
+    "original": "ולבסוף הבקרה.",
+    "spoken_text": "ולבסוף הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_013"
+  },
+  {
+    "id": "solutions-1_013__02-single",
+    "wav": "solutions-1_013__02-single.wav",
+    "original": "כשאנחנו כותבים — אנחנו כותבים את כל הכרטיס בבת אחת, ולכן כניסת הבקרה של כל ארבעת הפליפ-פלופים היא אותה כניסה בדיוק: כניסת הבקרה של הכרטיס.",
+    "spoken_text": "כשאנחנו כותבים — אנחנו כותבים את כל הכרטיס בבת אחת, ולכן כניסת הבקרה של כל ארבעת הפליפ-פלופים היא אותה כניסה בדיוק: כניסת הבקרה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_013"
+  },
+  {
+    "id": "solutions-1_013__03-single",
+    "wav": "solutions-1_013__03-single.wav",
+    "original": "כשהבקרה 1 כולם טוענים את הכניסה, וכשהיא 0 כולם שומרים.",
+    "spoken_text": "כשהבקרה 1 כולם טוענים את הכניסה, וכשהיא 0 כולם שומרים.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_013"
+  },
+  {
+    "id": "solutions-1_014__01-single",
+    "wav": "solutions-1_014__01-single.wav",
+    "original": "אפשר לבנות את Register בדיוק כמו את Register4, רק עם 16 פליפ-פלופים.",
+    "spoken_text": "אפשר לבנות את רֶגִיסְטֶר בדיוק כמו את רֶגִיסְטֶר4, רק עם 16 פליפ-פלופים.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_014"
+  },
+  {
+    "id": "solutions-1_014__02-single",
+    "wav": "solutions-1_014__02-single.wav",
+    "original": "אבל יש דרך קצרה: כבר בנינו כרטיס ששומר 4 ביטים — נשתמש בו.",
+    "spoken_text": "אבל יש דרך קצרה: כבר בנינו כרטיס ששומר 4 ביטים — נשתמש בו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_014"
+  },
+  {
+    "id": "solutions-1_014__03-single",
+    "wav": "solutions-1_014__03-single.wav",
+    "original": "מפצלים את בס הכניסה (16) לארבעה בסים ברוחב 4.",
+    "spoken_text": "מפצלים את בַּס הכניסה (16) לארבעה בַּסִים ברוחב 4.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_014"
+  },
+  {
+    "id": "solutions-1_015__01-single",
+    "wav": "solutions-1_015__01-single.wav",
+    "original": "כל בס ברוחב 4 נכנס ל-Register4 משלו.",
+    "spoken_text": "כל בַּס ברוחב 4 נכנס ל-רֶגִיסְטֶר4 משלו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_015"
+  },
+  {
+    "id": "solutions-1_015__02-single",
+    "wav": "solutions-1_015__02-single.wav",
+    "original": "ארבעה כרטיסי Register4 שומרים יחד 4×4 = 16 ביטים.",
+    "spoken_text": "ארבעה כרטיסי רֶגִיסְטֶר4 שומרים יחד 4×4 = 16 ביטים.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_015"
+  },
+  {
+    "id": "solutions-1_016__01-single",
+    "wav": "solutions-1_016__01-single.wav",
+    "original": "היציאות של ארבעת הכרטיסים מתאחדות חזרה לבס אחד ברוחב 16 — היציאה של הכרטיס.",
+    "spoken_text": "היציאות של ארבעת הכרטיסים מתאחדות חזרה לבַּס אחד ברוחב 16 — היציאה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_016"
+  },
+  {
+    "id": "solutions-1_017__01-single",
+    "wav": "solutions-1_017__01-single.wav",
+    "original": "וכמו קודם — כניסת הבקרה של כל ארבעת ה-Register4 היא אותה כניסה: כניסת הבקרה של הכרטיס.",
+    "spoken_text": "וכמו קודם — כניסת הבקרה של כל ארבעת ה-רֶגִיסְטֶר4 היא אותה כניסה: כניסת הבקרה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_017"
+  },
+  {
+    "id": "solutions-1_017__02-single",
+    "wav": "solutions-1_017__02-single.wav",
+    "original": "כך כל 16 הביטים נכתבים בבת אחת, ואף חלק לא נשאר מאחור.",
+    "spoken_text": "כך כל 16 הביטים נכתבים בבת אחת, ואף חלק לא נשאר מאחור.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_017"
+  },
+  {
+    "id": "solutions-1_018__01-single",
+    "wav": "solutions-1_018__01-single.wav",
+    "original": "הכתובת היא 3 ביטים, אבל לכל אחד משני החצאים יש כתובת של 2 ביטים בלבד.",
+    "spoken_text": "הכתובת היא 3 ביטים, אבל לכל אחד משני החצאים יש כתובת של 2 ביטים בלבד.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_018"
+  },
+  {
+    "id": "solutions-1_018__02-single",
+    "wav": "solutions-1_018__02-single.wav",
+    "original": "לכן מפצלים אותה: שני הביטים האחרונים הם הכתובת בתוך הכרטיס, והביט הראשון (העליון) הוא זה שקובע באיזה מהשניים מדובר.",
+    "spoken_text": "לכן מפצלים אותה: שני הביטים האחרונים הם הכתובת בתוך הכרטיס, והביט הראשון (העליון) הוא זה שקובע באיזה מהשניים מדובר.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_018"
+  },
+  {
+    "id": "solutions-1_019__01-single",
+    "wav": "solutions-1_019__01-single.wav",
+    "original": "הכתיבה: ביט הבקרה נכנס ל-DMux שהביט הראשון של הכתובת הוא הבקרה שלו.",
+    "spoken_text": "הכתיבה: ביט הבקרה נכנס ל-דִי־מוּקְס שהביט הראשון של הכתובת הוא הבקרה שלו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_019"
+  },
+  {
+    "id": "solutions-1_019__02-single",
+    "wav": "solutions-1_019__02-single.wav",
+    "original": "רק היציאה הראשונה שלו מחוברת — זו שפעילה כשהביט הוא 0 — ולכן הבקרה מגיעה ל-OPorts בלבד.",
+    "spoken_text": "רק היציאה הראשונה שלו מחוברת — זו שפעילה כשהביט הוא 0 — ולכן הבקרה מגיעה ל-OPorts בלבד.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_019"
+  },
+  {
+    "id": "solutions-1_019__03-single",
+    "wav": "solutions-1_019__03-single.wav",
+    "original": "אם המחשב ינסה לכתוב לכתובת של קלט, הבקרה פשוט לא מגיעה לשום מקום ולא קורה כלום.",
+    "spoken_text": "אם המחשב ינסה לכתוב לכתובת של קלט, הבקרה פשוט לא מגיעה לשום מקום ולא קורה כלום.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_019"
+  },
+  {
+    "id": "solutions-1_020__01-single",
+    "wav": "solutions-1_020__01-single.wav",
+    "original": "הקריאה היא בדיוק ההפך: MUX16 בוחר בין היציאה של ה-OPorts לבין היציאה של ה-IPorts, לפי אותו ביט ראשון.",
+    "spoken_text": "הקריאה היא בדיוק ההפך: מוּקְס16 בוחר בין היציאה של ה-OPorts לבין היציאה של ה-IPorts, לפי אותו ביט ראשון.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_020"
+  },
+  {
+    "id": "solutions-1_020__02-single",
+    "wav": "solutions-1_020__02-single.wav",
+    "original": "מה שיוצא ממנו הוא היציאה של הכרטיס.",
+    "spoken_text": "מה שיוצא ממנו הוא היציאה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_020"
+  },
+  {
+    "id": "solutions-1_021__01-single",
+    "wav": "solutions-1_021__01-single.wav",
+    "original": "ולבסוף שמונת הבסים של העולם החיצוני עוברים דרך הכרטיס כמו שהם: ארבע היציאות של ה-OPorts יוצאות החוצה, וארבע הכניסות מבחוץ נכנסות ל-IPorts.",
+    "spoken_text": "ולבסוף שמונת הבַּסִים של העולם החיצוני עוברים דרך הכרטיס כמו שהם: ארבע היציאות של ה-OPorts יוצאות החוצה, וארבע הכניסות מבחוץ נכנסות ל-IPorts.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_021"
+  },
+  {
+    "id": "solutions-1_022__01-single",
+    "wav": "solutions-1_022__01-single.wav",
+    "original": "בלב ה-PC0 יושב רגיסטר אחד.",
+    "spoken_text": "בלב ה-PC0 יושב רֶגִיסְטֶר אחד.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_022"
+  },
+  {
+    "id": "solutions-1_022__02-single",
+    "wav": "solutions-1_022__02-single.wav",
+    "original": "הוא זה שמחזיק את המספר, והיציאה שלו היא היציאה של הכרטיס.",
+    "spoken_text": "הוא זה שמחזיק את המספר, והיציאה שלו היא היציאה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_022"
+  },
+  {
+    "id": "solutions-1_023__01-single",
+    "wav": "solutions-1_023__01-single.wav",
+    "original": "המספר משתנה בכל פעם, ולכן הרגיסטר צריך להיות פתוח לכתיבה תמיד.",
+    "spoken_text": "המספר משתנה בכל פעם, ולכן הרֶגִיסְטֶר צריך להיות פתוח לכתיבה תמיד.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_023"
+  },
+  {
+    "id": "solutions-1_023__02-single",
+    "wav": "solutions-1_023__02-single.wav",
+    "original": "כניסת הבקרה שלו מחוברת ישר למקור מתח.",
+    "spoken_text": "כניסת הבקרה שלו מחוברת ישר למקור מתח.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_023"
+  },
+  {
+    "id": "solutions-1_024__01-single",
+    "wav": "solutions-1_024__01-single.wav",
+    "original": "ומה נכתב אליו?",
+    "spoken_text": "ומה נכתב אליו?",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_024"
+  },
+  {
+    "id": "solutions-1_024__02-single",
+    "wav": "solutions-1_024__02-single.wav",
+    "original": "מה שיש בו ועוד 1.",
+    "spoken_text": "מה שיש בו ועוד 1.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_024"
+  },
+  {
+    "id": "solutions-1_024__03-single",
+    "wav": "solutions-1_024__03-single.wav",
+    "original": "היציאה של הרגיסטר נכנסת לכרטיס ה-Inc, וזה כל מנגנון הספירה — הכרטיס מזין את עצמו דרך המחבר.",
+    "spoken_text": "היציאה של הרֶגִיסְטֶר נכנסת לכרטיס ה-Inc, וזה כל מנגנון הספירה — הכרטיס מזין את עצמו דרך המחבר.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_024"
+  },
+  {
+    "id": "solutions-1_025__01-single",
+    "wav": "solutions-1_025__01-single.wav",
+    "original": "נשאר הריסט.",
+    "spoken_text": "נשאר הריסט.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_025"
+  },
+  {
+    "id": "solutions-1_025__02-single",
+    "wav": "solutions-1_025__02-single.wav",
+    "original": "הכניסה של הרגיסטר היא לא תמיד \"מה שיש בו ועוד 1\" — כשהריסט דלוק היא צריכה להיות 0.",
+    "spoken_text": "הכניסה של הרֶגִיסְטֶר היא לא תמיד \"מה שיש בו ועוד 1\" — כשהריסט דלוק היא צריכה להיות 0.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_025"
+  },
+  {
+    "id": "solutions-1_025__03-single",
+    "wav": "solutions-1_025__03-single.wav",
+    "original": "MUX16 בוחר בין השניים, וכניסת הריסט של הכרטיס היא זו שבוחרת.",
+    "spoken_text": "מוּקְס16 בוחר בין השניים, וכניסת הריסט של הכרטיס היא זו שבוחרת.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_025"
+  },
+  {
+    "id": "solutions-1_026__01-single",
+    "wav": "solutions-1_026__01-single.wav",
+    "original": "בכניסה הראשונה של ה-MUX16 יושבת התוצאה של ה-Inc, הכניסה השנייה שלו לא מחוברת לכלום — כלומר 0.",
+    "spoken_text": "בכניסה הראשונה של ה-מוּקְס16 יושבת התוצאה של ה-Inc, הכניסה השנייה שלו לא מחוברת לכלום — כלומר 0.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_026"
+  },
+  {
+    "id": "solutions-1_026__02-single",
+    "wav": "solutions-1_026__02-single.wav",
+    "original": "ריסט כבוי מעביר את הספירה, ריסט דלוק מעביר 0.",
+    "spoken_text": "ריסט כבוי מעביר את הספירה, ריסט דלוק מעביר 0.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_026"
+  },
+  {
+    "id": "solutions-1_027__01-male",
+    "wav": "solutions-1_027__01-male.wav",
+    "original": "ה-PC הוא ה-PC0 שכבר בנית: רגיסטר אחד שמחזיק את המספר, פתוח לכתיבה תמיד, והיציאה שלו היא היציאה של הכרטיס.",
+    "spoken_text": "ה-PC הוא ה-PC0 שכבר בָּנִיתָ: רֶגִיסְטֶר אחד שמחזיק את המספר, פתוח לכתיבה תמיד, והיציאה שלו היא היציאה של הכרטיס.",
+    "gender": "male",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_027"
+  },
+  {
+    "id": "solutions-1_028__01-single",
+    "wav": "solutions-1_028__01-single.wav",
+    "original": "וכמו קודם, מה שנכתב אליו הוא מה שיש בו ועוד 1: היציאה חוזרת דרך ה-Inc והמחברים אל תחילת השרשרת.",
+    "spoken_text": "וכמו קודם, מה שנכתב אליו הוא מה שיש בו ועוד 1: היציאה חוזרת דרך ה-Inc והמחברים אל תחילת השרשרת.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_028"
+  },
+  {
+    "id": "solutions-1_029__01-single",
+    "wav": "solutions-1_029__01-single.wav",
+    "original": "כל ההבדל הוא MUX16 נוסף, לפני זה של הריסט.",
+    "spoken_text": "כל ההבדל הוא מוּקְס16 נוסף, לפני זה של הריסט.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_029"
+  },
+  {
+    "id": "solutions-1_029__02-single",
+    "wav": "solutions-1_029__02-single.wav",
+    "original": "הוא בוחר בין הספירה — היציאה ועוד 1 — ובין כניסת הדאטה של הכרטיס, המספר שאליו רוצים לקפוץ.",
+    "spoken_text": "הוא בוחר בין הספירה — היציאה ועוד 1 — ובין כניסת הדאטה של הכרטיס, המספר שאליו רוצים לקפוץ.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_029"
+  },
+  {
+    "id": "solutions-1_030__01-single",
+    "wav": "solutions-1_030__01-single.wav",
+    "original": "מי בוחר?",
+    "spoken_text": "מי בוחר?",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_030"
+  },
+  {
+    "id": "solutions-1_030__02-single",
+    "wav": "solutions-1_030__02-single.wav",
+    "original": "כניסת הבקרה.",
+    "spoken_text": "כניסת הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_030"
+  },
+  {
+    "id": "solutions-1_030__03-single",
+    "wav": "solutions-1_030__03-single.wav",
+    "original": "כשהיא 0 ממשיכים לספור, וכשהיא 1 הכרטיס לוקח את כניסת הדאטה — זאת הקפיצה.",
+    "spoken_text": "כשהיא 0 ממשיכים לספור, וכשהיא 1 הכרטיס לוקח את כניסת הדאטה — זאת הקפיצה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_030"
+  },
+  {
+    "id": "solutions-1_031__01-single",
+    "wav": "solutions-1_031__01-single.wav",
+    "original": "והריסט נשאר האחרון שאומר את דברו.",
+    "spoken_text": "והריסט נשאר האחרון שאומר את דברו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_031"
+  },
+  {
+    "id": "solutions-1_031__02-single",
+    "wav": "solutions-1_031__02-single.wav",
+    "original": "ה-MUX16 השני מקבל את התוצאה של הראשון בכניסה אחת, ולא כלום — כלומר 0 — בשנייה, וכניסת הריסט היא שבוחרת.",
+    "spoken_text": "ה-מוּקְס16 השני מקבל את התוצאה של הראשון בכניסה אחת, ולא כלום — כלומר 0 — בשנייה, וכניסת הריסט היא שבוחרת.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_031"
+  },
+  {
+    "id": "solutions-1_031__03-single",
+    "wav": "solutions-1_031__03-single.wav",
+    "original": "לכן ריסט דלוק מאפס, לא חשוב מה קורה בבקרה.",
+    "spoken_text": "לכן ריסט דלוק מאפס, לא חשוב מה קורה בבקרה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_031"
+  },
+  {
+    "id": "solutions-1_032__01-male",
+    "wav": "solutions-1_032__01-male.wav",
+    "original": "המחשב כולו הוא שלושה כרטיסים שכבר בנית: המעבד CPU — זה שיודע לקפוץ — זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו.",
+    "spoken_text": "המחשב כולו הוא שלושה כרטיסים שכבר בָּנִיתָ: המעבד CPU — זה שיודע לקפוץ — זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו.",
+    "gender": "male",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_032"
+  },
+  {
+    "id": "solutions-1_032__02-shared",
+    "wav": "solutions-1_032__02-shared.wav",
+    "original": "אין כאן שום דבר נוסף, רק החיווט ביניהם.",
+    "spoken_text": "אין כאן שום דבר נוסף, רק החיווט ביניהם.",
+    "gender": "shared",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_032"
+  },
+  {
+    "id": "solutions-1_033__01-single",
+    "wav": "solutions-1_033__01-single.wav",
+    "original": "והחיווט הוא בדיוק זה של המחשב הפשוט: ה-PC של המעבד הוא כתובת הקריאה של זיכרון התוכנה, והפקודה שיוצאת ממנו חוזרת לכניסת הפקודה של המעבד.",
+    "spoken_text": "והחיווט הוא בדיוק זה של המחשב הפשוט: ה-PC של המעבד הוא כתובת הקריאה של זיכרון התוכנה, והפקודה שיוצאת ממנו חוזרת לכניסת הפקודה של המעבד.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_033"
+  },
+  {
+    "id": "solutions-1_033__02-single",
+    "wav": "solutions-1_033__02-single.wav",
+    "original": "זה מחזור הפעולה שג'ון תיאר.",
+    "spoken_text": "זה מחזור הפעולה שג'ון תיאר.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_033"
+  },
+  {
+    "id": "solutions-1_034__01-single",
+    "wav": "solutions-1_034__01-single.wav",
+    "original": "רגיסטר A הוא הכתובת בזיכרון הדאטה, הפלט של המעבד הוא מה שנכתב לשם, וכבל הבקרה אומר האם לכתוב.",
+    "spoken_text": "רֶגִיסְטֶר A הוא הכתובת בזיכרון הדאטה, הפלט של המעבד הוא מה שנכתב לשם, וקַבֶּל הבקרה אומר האם לכתוב.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_034"
+  },
+  {
+    "id": "solutions-1_034__02-single",
+    "wav": "solutions-1_034__02-single.wav",
+    "original": "מה שיוצא מהזיכרון חוזר לכניסת הקלט של המעבד — הבס *A.",
+    "spoken_text": "מה שיוצא מהזיכרון חוזר לכניסת הקלט של המעבד — הבַּס *A.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_034"
+  },
+  {
+    "id": "solutions-1_035__01-single",
+    "wav": "solutions-1_035__01-single.wav",
+    "original": "הפורטים של הזיכרון הם הכניסות והיציאות של המחשב, וכניסות התוכנה נכנסות ישר ל-Prg — עם הריסט ככניסת הבקרה שלו, ולכן אפשר לכתוב תוכנה רק כשהמחשב עצור.",
+    "spoken_text": "הפורטים של הזיכרון הם הכניסות והיציאות של המחשב, וכניסות התוכנה נכנסות ישר ל-Prg — עם הריסט ככניסת הבקרה שלו, ולכן אפשר לכתוב תוכנה רק כשהמחשב עצור.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_035"
+  },
+  {
+    "id": "solutions-1_036__01-single",
+    "wav": "solutions-1_036__01-single.wav",
+    "original": "כל ההבדל מהמחשב הפשוט הוא הכרטיס האמצעי: במקום CPU0 יושב כאן CPU.",
+    "spoken_text": "כל ההבדל מהמחשב הפשוט הוא הכרטיס האמצעי: במקום CPU0 יושב כאן CPU.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_036"
+  },
+  {
+    "id": "solutions-1_036__02-single",
+    "wav": "solutions-1_036__02-single.wav",
+    "original": "אף כבל לא זז — הכניסות והיציאות שלו זהות.",
+    "spoken_text": "אף קַבֶּל לא זז — הכניסות והיציאות שלו זהות.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_036"
+  },
+  {
+    "id": "solutions-1_036__03-single",
+    "wav": "solutions-1_036__03-single.wav",
+    "original": "מה שהשתנה הוא רק מה שקורה בפנים כשהפקודה אומרת לקפוץ.",
+    "spoken_text": "מה שהשתנה הוא רק מה שקורה בפנים כשהפקודה אומרת לקפוץ.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_036"
+  },
+  {
+    "id": "solutions-1_037__01-single",
+    "wav": "solutions-1_037__01-single.wav",
+    "original": "הכניסות והיציאות של הכרטיס זהות לאלו של CPU0: אותה פקודה נכנסת, אותו קלט מהזיכרון, אותו ריסט, ואותן ארבע יציאות.",
+    "spoken_text": "הכניסות והיציאות של הכרטיס זהות לאלו של CPU0: אותה פקודה נכנסת, אותו קלט מהזיכרון, אותו ריסט, ואותן ארבע יציאות.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_037"
+  },
+  {
+    "id": "solutions-1_037__02-single",
+    "wav": "solutions-1_037__02-single.wav",
+    "original": "גם הפנים כמעט זהה — ה-ALU עובד תמיד על אותן שלוש כניסות, ושני הרגיסטרים A ו-D יושבים במקומם.",
+    "spoken_text": "גם הפנים כמעט זהה — ה-ALU עובד תמיד על אותן שלוש כניסות, ושני הרֶגִיסְטֶרִים A ו-D יושבים במקומם.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_037"
+  },
+  {
+    "id": "solutions-1_038__01-single",
+    "wav": "solutions-1_038__01-single.wav",
+    "original": "ההבדל הראשון הוא בפיצול הפקודה.",
+    "spoken_text": "ההבדל הראשון הוא בפיצול הפקודה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_038"
+  },
+  {
+    "id": "solutions-1_038__02-single",
+    "wav": "solutions-1_038__02-single.wav",
+    "original": "קודם הופרדו שני ביטי היעד מ-12 ביטי ההוראה; עכשיו ארבעת הביטים האחרונים יוצאים יחד — היעד ותנאי הקפיצה — כי כולם הולכים לאותו מקום.",
+    "spoken_text": "קודם הופרדו שני ביטי היעד מ-12 ביטי ההוראה; עכשיו ארבעת הביטים האחרונים יוצאים יחד — היעד ותנאי הקפיצה — כי כולם הולכים לאותו מקום.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_038"
+  },
+  {
+    "id": "solutions-1_039__01-single",
+    "wav": "solutions-1_039__01-single.wav",
+    "original": "ההבדל השני: במקום Cont0 יושב כאן Cont, והוא מקבל את כל ארבעת הביטים.",
+    "spoken_text": "ההבדל השני: במקום Cont0 יושב כאן Cont, והוא מקבל את כל ארבעת הביטים.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_039"
+  },
+  {
+    "id": "solutions-1_039__02-single",
+    "wav": "solutions-1_039__02-single.wav",
+    "original": "הוא צריך גם לדעת מה יצא בחישוב — ולכן zr ו-ng של ה-ALU4 נכנסים אליו.",
+    "spoken_text": "הוא צריך גם לדעת מה יצא בחישוב — ולכן zr ו-ng של ה-ALU4 נכנסים אליו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_039"
+  },
+  {
+    "id": "solutions-1_039__03-single",
+    "wav": "solutions-1_039__03-single.wav",
+    "original": "זאת הסיבה שכאן צריך ALU4 ולא ALU3.",
+    "spoken_text": "זאת הסיבה שכאן צריך ALU4 ולא ALU3.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_039"
+  },
+  {
+    "id": "solutions-1_040__01-single",
+    "wav": "solutions-1_040__01-single.wav",
+    "original": "שלוש היציאות הראשונות שלו עושות בדיוק מה שעשו קודם — אומרות לאן לרשום את התוצאה.",
+    "spoken_text": "שלוש היציאות הראשונות שלו עושות בדיוק מה שעשו קודם — אומרות לאן לרשום את התוצאה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_040"
+  },
+  {
+    "id": "solutions-1_041__01-single",
+    "wav": "solutions-1_041__01-single.wav",
+    "original": "וההבדל האחרון: במקום PC0 יושב PC, והיציאה הרביעית של ה-Cont — זו שאומרת האם לקפוץ — היא כניסת הבקרה שלו.",
+    "spoken_text": "וההבדל האחרון: במקום PC0 יושב PC, והיציאה הרביעית של ה-Cont — זו שאומרת האם לקפוץ — היא כניסת הבקרה שלו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_041"
+  },
+  {
+    "id": "solutions-1_041__02-single",
+    "wav": "solutions-1_041__02-single.wav",
+    "original": "כשהיא דלוקה הוא לא סופר הלאה אלא לוקח את מה שבכניסת הדאטה שלו.",
+    "spoken_text": "כשהיא דלוקה הוא לא סופר הלאה אלא לוקח את מה שבכניסת הדאטה שלו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_041"
+  },
+  {
+    "id": "solutions-1_042__01-single",
+    "wav": "solutions-1_042__01-single.wav",
+    "original": "ולאן קופצים?",
+    "spoken_text": "ולאן קופצים?",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_042"
+  },
+  {
+    "id": "solutions-1_042__02-single",
+    "wav": "solutions-1_042__02-single.wav",
+    "original": "לכתובת שבתוך A — בדיוק כמו שהסביר ג'ון.",
+    "spoken_text": "לכתובת שבתוך A — בדיוק כמו שהסביר ג'ון.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_042"
+  },
+  {
+    "id": "solutions-1_042__03-single",
+    "wav": "solutions-1_042__03-single.wav",
+    "original": "אז היציאה של רגיסטר A מגיעה גם לכניסת הדאטה של ה-PC.",
+    "spoken_text": "אז היציאה של רֶגִיסְטֶר A מגיעה גם לכניסת הדאטה של ה-PC.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_042"
+  },
+  {
+    "id": "solutions-1_042__04-single",
+    "wav": "solutions-1_042__04-single.wav",
+    "original": "הריסט נשאר כפי שהיה, אם הוא מופעל הוא גובר גם על הקפיצה וגם על הספירה.",
+    "spoken_text": "הריסט נשאר כפי שהיה, אם הוא מופעל הוא גובר גם על הקפיצה וגם על הספירה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_042"
+  },
+  {
+    "id": "solutions-1_043__01-single",
+    "wav": "solutions-1_043__01-single.wav",
+    "original": "ארבעת ביטי הבקרה מגיעים כבס אחד, אבל הם שני דברים שונים: שני הביטים הראשונים אומרים לאן לרשום, ושני האחרונים מתי לקפוץ.",
+    "spoken_text": "ארבעת ביטי הבקרה מגיעים כבַּס אחד, אבל הם שני דברים שונים: שני הביטים הראשונים אומרים לאן לרשום, ושני האחרונים מתי לקפוץ.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_043"
+  },
+  {
+    "id": "solutions-1_043__02-single",
+    "wav": "solutions-1_043__02-single.wav",
+    "original": "אז קודם כל מפצלים את הבס לשני חצאים.",
+    "spoken_text": "אז קודם כל מפצלים את הבַּס לשני חצאים.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_043"
+  },
+  {
+    "id": "solutions-1_044__01-male",
+    "wav": "solutions-1_044__01-male.wav",
+    "original": "החצי הראשון — שני הביטים העליונים — הוא בדיוק מה שה-Cont0 שבנית כבר יודע לקרוא, והוא נותן את שלוש היציאות של הכתיבה: D, A ו-*A.",
+    "spoken_text": "החצי הראשון — שני הביטים העליונים — הוא בדיוק מה שה-Cont0 שֶׁבָּנִיתָ כבר יודע לקרוא, והוא נותן את שלוש היציאות של הכתיבה: D, A ו-*A.",
+    "gender": "male",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_044"
+  },
+  {
+    "id": "solutions-1_045__01-single",
+    "wav": "solutions-1_045__01-single.wav",
+    "original": "והחצי השני הוא בדיוק מה שה-JmpCnt יודע לקרוא.",
+    "spoken_text": "והחצי השני הוא בדיוק מה שה-JmpCnt יודע לקרוא.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_045"
+  },
+  {
+    "id": "solutions-1_045__02-single",
+    "wav": "solutions-1_045__02-single.wav",
+    "original": "יחד איתו נכנסים גם zr ו-ng, שמגיעים ישר מכניסות הכרטיס.",
+    "spoken_text": "יחד איתו נכנסים גם zr ו-ng, שמגיעים ישר מכניסות הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_045"
+  },
+  {
+    "id": "solutions-1_046__01-single",
+    "wav": "solutions-1_046__01-single.wav",
+    "original": "היציאה שלו היא היציאה הרביעית של הכרטיס: האם לכתוב ל-PC — כלומר האם לקפוץ.",
+    "spoken_text": "היציאה שלו היא היציאה הרביעית של הכרטיס: האם לכתוב ל-PC — כלומר האם לקפוץ.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_046"
+  },
+  {
+    "id": "solutions-1_046__02-single",
+    "wav": "solutions-1_046__02-single.wav",
+    "original": "שני הכרטיסים לא מדברים זה עם זה בכלל; כל אחד קורא את החצי שלו.",
+    "spoken_text": "שני הכרטיסים לא מדברים זה עם זה בכלל; כל אחד קורא את החצי שלו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_046"
+  },
+  {
+    "id": "solutions-1_047__01-single",
+    "wav": "solutions-1_047__01-single.wav",
+    "original": "שני ביטי התנאי מגיעים כבס אחד, אז קודם כל מפצלים אותו.",
+    "spoken_text": "שני ביטי התנאי מגיעים כבַּס אחד, אז קודם כל מפצלים אותו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_047"
+  },
+  {
+    "id": "solutions-1_047__02-single",
+    "wav": "solutions-1_047__02-single.wav",
+    "original": "הביט הראשון — העליון — הוא זה שאומר \"לקפוץ אם התוצאה 0\", והשני אומר \"לקפוץ אם היא שלילית\".",
+    "spoken_text": "הביט הראשון — העליון — הוא זה שאומר \"לקפוץ אם התוצאה 0\", והשני אומר \"לקפוץ אם היא שלילית\".",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_047"
+  },
+  {
+    "id": "solutions-1_048__01-single",
+    "wav": "solutions-1_048__01-single.wav",
+    "original": "האפשרות הראשונה דורשת ששני דברים יתקיימו יחד: שביקשו לקפוץ על 0, ושה-ALU באמת אומר zr.",
+    "spoken_text": "האפשרות הראשונה דורשת ששני דברים יתקיימו יחד: שביקשו לקפוץ על 0, ושה-ALU באמת אומר zr.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_048"
+  },
+  {
+    "id": "solutions-1_048__02-single",
+    "wav": "solutions-1_048__02-single.wav",
+    "original": "זה בדיוק And.",
+    "spoken_text": "זה בדיוק And.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_048"
+  },
+  {
+    "id": "solutions-1_049__01-single",
+    "wav": "solutions-1_049__01-single.wav",
+    "original": "והאפשרות השנייה בדיוק אותו דבר, עם הביט השני ועם ng: And נוסף.",
+    "spoken_text": "והאפשרות השנייה בדיוק אותו דבר, עם הביט השני ועם ng: And נוסף.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_049"
+  },
+  {
+    "id": "solutions-1_050__01-single",
+    "wav": "solutions-1_050__01-single.wav",
+    "original": "עכשיו יש שני ביטים, אחד לכל אפשרות, ומספיק שאחד מהם הוא 1 כדי לקפוץ.",
+    "spoken_text": "עכשיו יש שני ביטים, אחד לכל אפשרות, ומספיק שאחד מהם הוא 1 כדי לקפוץ.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_050"
+  },
+  {
+    "id": "solutions-1_050__02-single",
+    "wav": "solutions-1_050__02-single.wav",
+    "original": "Or אחד מחבר ביניהם, והיציאה שלו היא היציאה של הכרטיס.",
+    "spoken_text": "Or אחד מחבר ביניהם, והיציאה שלו היא היציאה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_050"
+  },
+  {
+    "id": "solutions-1_050__03-single",
+    "wav": "solutions-1_050__03-single.wav",
+    "original": "כששני ביטי התנאי דלוקים, כל אחד מהמקרים לבדו מספיק — וזה יוצא מעצמו.",
+    "spoken_text": "כששני ביטי התנאי דלוקים, כל אחד מהמקרים לבדו מספיק — וזה יוצא מעצמו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_050"
+  },
+  {
+    "id": "solutions-1_051__01-single",
+    "wav": "solutions-1_051__01-single.wav",
+    "original": "כל יחידת הבקרה היא DMux4Way אחד.",
+    "spoken_text": "כל יחידת הבקרה היא דִי־מוּקְס4Way אחד.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_051"
+  },
+  {
+    "id": "solutions-1_051__02-single",
+    "wav": "solutions-1_051__02-single.wav",
+    "original": "שני ביטי היעד של הפקודה נכנסים אליו בתור בס הבחירה שלו, והוא מעביר את מה שנכנס אליו בדיוק ליציאה אחת מארבע.",
+    "spoken_text": "שני ביטי היעד של הפקודה נכנסים אליו בתור בַּס הבחירה שלו, והוא מעביר את מה שנכנס אליו בדיוק ליציאה אחת מארבע.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_051"
+  },
+  {
+    "id": "solutions-1_052__01-single",
+    "wav": "solutions-1_052__01-single.wav",
+    "original": "ומה נכנס אליו?",
+    "spoken_text": "ומה נכנס אליו?",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_052"
+  },
+  {
+    "id": "solutions-1_052__02-single",
+    "wav": "solutions-1_052__02-single.wav",
+    "original": "1 קבוע, ממקור מתח.",
+    "spoken_text": "1 קבוע, ממקור מתח.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_052"
+  },
+  {
+    "id": "solutions-1_052__03-single",
+    "wav": "solutions-1_052__03-single.wav",
+    "original": "כך היציאה שהוא בחר מקבלת 1 וכל השאר מקבלות 0 — בדיוק \"תרשום לכאן, ולא לשאר\".",
+    "spoken_text": "כך היציאה שהוא בחר מקבלת 1 וכל השאר מקבלות 0 — בדיוק \"תרשום לכאן, ולא לשאר\".",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_052"
+  },
+  {
+    "id": "solutions-1_053__01-male",
+    "wav": "solutions-1_053__01-male.wav",
+    "original": "היציאה הראשונה של ה-DMux4Way, זו של יעד 0, לא מחוברת לכלום — יעד 0 זה \"אל תרשום לשום מקום\".",
+    "spoken_text": "היציאה הראשונה של ה-דִי־מוּקְס4Way, זו של יעד 0, לא מחוברת לכלום — יעד 0 זה \"אל תרשום לשום מקום\".",
+    "gender": "male",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_053"
+  },
+  {
+    "id": "solutions-1_053__02-shared",
+    "wav": "solutions-1_053__02-shared.wav",
+    "original": "השלוש שאחריה הן היציאות של הכרטיס: ל-D, ל-A ול-*A, לפי הסדר.",
+    "spoken_text": "השלוש שאחריה הן היציאות של הכרטיס: ל-D, ל-A ול-*A, לפי הסדר.",
+    "gender": "shared",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_053"
+  },
+  {
+    "id": "solutions-1_053__01-female",
+    "wav": "solutions-1_053__01-female.wav",
+    "original": "היציאה הראשונה של ה-DMux4Way, זו של יעד 0, לא מחוברת לכלום — יעד 0 זה \"אל תרשמי לשום מקום\".",
+    "spoken_text": "היציאה הראשונה של ה-דִי־מוּקְס4Way, זו של יעד 0, לא מחוברת לכלום — יעד 0 זה \"אל תרשמי לשום מקום\".",
+    "gender": "female",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_053_female"
+  },
+  {
+    "id": "solutions-1_054__01-single",
+    "wav": "solutions-1_054__01-single.wav",
+    "original": "הכול מתחיל מהפקודה.",
+    "spoken_text": "הכול מתחיל מהפקודה.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_054"
+  },
+  {
+    "id": "solutions-1_054__02-single",
+    "wav": "solutions-1_054__02-single.wav",
+    "original": "מפצל חותך את בס ה-16 לשלושה חלקים: 12 הביטים הראשונים הם ההוראה של ה-ALU, שני הביטים שאחריהם אומרים לאן לרשום, ושני האחרונים מיותרים ולא מחוברים לכלום.",
+    "spoken_text": "מפצל חותך את בַּס ה-16 לשלושה חלקים: 12 הביטים הראשונים הם ההוראה של ה-ALU, שני הביטים שאחריהם אומרים לאן לרשום, ושני האחרונים מיותרים ולא מחוברים לכלום.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_054"
+  },
+  {
+    "id": "solutions-1_055__01-single",
+    "wav": "solutions-1_055__01-single.wav",
+    "original": "12 הביטים של ההוראה הולכים לכניסת הבקרה של ה-ALU3.",
+    "spoken_text": "12 הביטים של ההוראה הולכים לכניסת הבקרה של ה-ALU3.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_055"
+  },
+  {
+    "id": "solutions-1_055__02-single",
+    "wav": "solutions-1_055__02-single.wav",
+    "original": "ALU3 ולא ALU4 — המעבד לא צריך את ng ואת zr, אז אין סיבה לכרטיס גדול יותר.",
+    "spoken_text": "ALU3 ולא ALU4 — המעבד לא צריך את ng ואת zr, אז אין סיבה לכרטיס גדול יותר.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_055"
+  },
+  {
+    "id": "solutions-1_056__01-single",
+    "wav": "solutions-1_056__01-single.wav",
+    "original": "לשלוש הכניסות של ה-ALU3 נכנסים שלושת המספרים שהוא יודע לעבוד איתם: מה שיש ב-D, מה שיש ב-A, ומה שהגיע מהזיכרון - הבס *A.",
+    "spoken_text": "לשלוש הכניסות של ה-ALU3 נכנסים שלושת המספרים שהוא יודע לעבוד איתם: מה שיש ב-D, מה שיש ב-A, ומה שהגיע מהזיכרון - הבַּס *A.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_056"
+  },
+  {
+    "id": "solutions-1_057__01-single",
+    "wav": "solutions-1_057__01-single.wav",
+    "original": "שני ביטי היעד הולכים ל-Cont0, ושלוש היציאות שלו הן כניסות הבקרה: אחת אומרת ל-D לרשום, אחת אומרת ל-A לרשום, והשלישית יוצאת מהכרטיס ואומרת לזיכרון שרושמים אליו.",
+    "spoken_text": "שני ביטי היעד הולכים ל-Cont0, ושלוש היציאות שלו הן כניסות הבקרה: אחת אומרת ל-D לרשום, אחת אומרת ל-A לרשום, והשלישית יוצאת מהכרטיס ואומרת לזיכרון שרושמים אליו.",
+    "gender": "single",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_057"
+  },
+  {
+    "id": "solutions-1_027__01-female",
+    "wav": "solutions-1_027__01-female.wav",
+    "original": "ה-PC הוא ה-PC0 שכבר בנית: רגיסטר אחד שמחזיק את המספר, פתוח לכתיבה תמיד, והיציאה שלו היא היציאה של הכרטיס.",
+    "spoken_text": "ה-PC הוא ה-PC0 שכבר בָּנִיתְ: רֶגִיסְטֶר אחד שמחזיק את המספר, פתוח לכתיבה תמיד, והיציאה שלו היא היציאה של הכרטיס.",
+    "gender": "female",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_027_female"
+  },
+  {
+    "id": "solutions-1_032__01-female",
+    "wav": "solutions-1_032__01-female.wav",
+    "original": "המחשב כולו הוא שלושה כרטיסים שכבר בנית: המעבד CPU — זה שיודע לקפוץ — זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו.",
+    "spoken_text": "המחשב כולו הוא שלושה כרטיסים שכבר בָּנִיתְ: המעבד CPU — זה שיודע לקפוץ — זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו.",
+    "gender": "female",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_032_female"
+  },
+  {
+    "id": "solutions-1_044__01-female",
+    "wav": "solutions-1_044__01-female.wav",
+    "original": "החצי הראשון — שני הביטים העליונים — הוא בדיוק מה שה-Cont0 שבנית כבר יודע לקרוא, והוא נותן את שלוש היציאות של הכתיבה: D, A ו-*A.",
+    "spoken_text": "החצי הראשון — שני הביטים העליונים — הוא בדיוק מה שה-Cont0 שֶׁבָּנִיתְ כבר יודע לקרוא, והוא נותן את שלוש היציאות של הכתיבה: D, A ו-*A.",
+    "gender": "female",
+    "source_group": "solutions-1",
+    "source_id": "solutions-1_044_female"
+  }
+]

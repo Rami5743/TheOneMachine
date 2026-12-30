@@ -1,0 +1,730 @@
+[
+  {
+    "id": "solutions-4_001",
+    "source_text": "כך שאפשר להחליף אותם ב־Nand ולחסוך.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_001__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_002",
+    "source_text": "קיבלנו עוד פתרון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_002__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_003",
+    "source_text": "עוד דרך לחשוב על הפתרון הזה היא שגם Nand וגם Or מוציאים 0 רק במקרה אחד. ההבדל ביניהם הוא שאצל Or המקרה הזה הוא כששתי הכניסות הן 0, ואצל Nand המקרה הזה הוא כששתי הכניסות הן 1. ה־Not-ים בהתחלה מחליפים בין המקרים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_003__01-single",
+      "solutions-4_003__02-single",
+      "solutions-4_003__03-single"
+    ]
+  },
+  {
+    "id": "solutions-4_004",
+    "source_text": "כך אנו יכולים לעשות Or באמצעות Nand.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_004__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_005",
+    "source_text": "כדי לבדוק ששלוש הכניסות הן 1, נתחיל משתי הכניסות הראשונות. נחבר אותן ל־And.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_005__01-single",
+      "solutions-4_005__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_006",
+    "source_text": "היציאה של ה־And הראשון היא 1 רק אם שתי הכניסות הראשונות הן 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_006__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_007",
+    "source_text": "עכשיו נשאר לבדוק שגם הכניסה השלישית היא 1. לכן נחבר את היציאה של ה־And הראשון ואת הכניסה השלישית ל־And נוסף.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_007__01-single",
+      "solutions-4_007__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_008",
+    "source_text": "היציאה של ה־And השני היא 1 רק אם שתי הכניסות שלו הן 1, כלומר רק אם שלוש הכניסות המקוריות הן 1. לכן נוציא אותה החוצה מהכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_008__01-single",
+      "solutions-4_008__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_009",
+    "source_text": "בפתרון הראשון נתחיל משתי הכניסות הראשונות. נחבר את הכניסות 1 ו־2 ל־Or.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_009__01-single",
+      "solutions-4_009__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_010",
+    "source_text": "היציאה של ה־Or הראשון היא 1 אם הכניסה הראשונה היא 1 או שהכניסה השנייה היא 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_010__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_011",
+    "source_text": "עכשיו נוסיף את הכניסה השלישית. נחבר את התוצאה שקיבלנו ואת הכניסה השלישית ל־Or נוסף. הוא מוציא 1 אם לפחות אחת משלוש הכניסות הראשונות היא 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_011__01-single",
+      "solutions-4_011__02-single",
+      "solutions-4_011__03-single"
+    ]
+  },
+  {
+    "id": "solutions-4_012",
+    "source_text": "לבסוף נוסיף את הכניסה הרביעית באותה דרך. נחבר את התוצאה הקודמת ואת הכניסה הרביעית ל־Or אחרון, ואת היציאה שלו נוציא החוצה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_012__01-single",
+      "solutions-4_012__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_013",
+    "source_text": "יש גם פתרון סימטרי יותר: נחלק את ארבע הכניסות לשני זוגות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_013__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_014",
+    "source_text": "ה־Or העליון בודק את שתי הכניסות הראשונות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_014__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_015",
+    "source_text": "ה־Or התחתון בודק את שתי הכניסות האחרונות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_015__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_016",
+    "source_text": "עכשיו נחבר את שתי התוצאות ל־Or אחרון. אם אחד מהזוגות הכיל 1, היציאה הסופית תהיה 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_016__01-single",
+      "solutions-4_016__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_017",
+    "source_text": "שים לב, אתה יכול להשתמש בכרטיס הזה גם עם 3 כניסות. אתה לא חייב להשתמש בכל הכניסות. אם כניסה לא מחוברת היא לא מקבלת מתח, כלומר מקבלת 0, ולכן היא לא תשפיע על התנהגות הכרטיס. הוא יוציא 1 רק אם אחת משלוש הכניסות האחרות מקבלת 1.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_017__01-male",
+      "solutions-4_017__02-male",
+      "solutions-4_017__03-shared",
+      "solutions-4_017__04-shared"
+    ]
+  },
+  {
+    "id": "solutions-4_017_female",
+    "source_text": "שימי לב, את יכולה להשתמש בכרטיס הזה גם עם 3 כניסות. את לא חייבת להשתמש בכל הכניסות. אם כניסה לא מחוברת היא לא מקבלת מתח, כלומר מקבלת 0, ולכן היא לא תשפיע על התנהגות הכרטיס. הוא יוציא 1 רק אם אחת משלוש הכניסות האחרות מקבלת 1.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_017__01-female",
+      "solutions-4_017__02-female",
+      "solutions-4_017__03-shared",
+      "solutions-4_017__04-shared"
+    ]
+  },
+  {
+    "id": "solutions-4_018",
+    "source_text": "החלק הזה בודק האם לפחות אחת משתי הכניסות היא 1, ומוציא 1 רק אם כן.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_018__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_019",
+    "source_text": "החלק הזה בודק האם שתי הכניסות הן 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_019__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_020",
+    "source_text": "הכרטיס Xor צריך להוציא 1 רק אם החלק הראשון מוציא 1 והשני 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_020__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_021",
+    "source_text": "החלק הזה הופך את התוצאה של החלק השני.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_021__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_022",
+    "source_text": "כך שיחד הם מוציאים 1 אלא אם כן שתי הכניסות הן 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_022__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_023",
+    "source_text": "לסיכום, אנחנו צריכים להוציא 1 רק כאשר שני הכבלים האלה הם 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_023__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_024",
+    "source_text": "את זה עושה החלק האחרון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_024__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_025",
+    "source_text": "שוב, השילוב בין ה־And ל־Not הוא בעצם Nand.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_025__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_026",
+    "source_text": "יש גם פתרון אחר לגמרי: כשמסתכלים על טבלת האמת רואים שיש בדיוק שני מקרים שבהם הכרטיס צריך להוציא 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_026__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_027",
+    "source_text": "החלק הזה מטפל במקרה הראשון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_027__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_028",
+    "source_text": "החלק הזה מטפל במקרה השני.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_028__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_029",
+    "source_text": "וכאן אנחנו בודקים האם אחד מהמקרים התקיים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_029__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_030",
+    "source_text": "אפשר לטפל בכל יציאה בנפרד, כאילו מדובר בשני כרטיסים. יציאה 1 צריכה לקבל את הכניסה כאשר הבקרה 0, ויציאה 2 כאשר הבקרה 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_030__01-single",
+      "solutions-4_030__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_031",
+    "source_text": "יציאה 1 היא הכניסה כאשר הבקרה 0 — כלומר הכניסה וגם (לא בקרה). הופכים את הבקרה עם Not ומבצעים And עם הכניסה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_031__01-single",
+      "solutions-4_031__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_032",
+    "source_text": "יציאה 2 היא הכניסה כאשר הבקרה 1 — כלומר הכניסה וגם הבקרה. פשוט And בין הכניסה לבקרה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_032__01-single",
+      "solutions-4_032__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_033",
+    "source_text": "לפי טבלת האמת יש 4 שורות שבהן הכרטיס צריך להוציא 1 (מסומנות). הרעיון הכללי — השיטה שג'ון לימד: לכל שורה כזאת בונים חלק שמוציא 1 בדיוק במקרה שלה, ובסוף מאחדים את כולם עם Or.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_033__01-single",
+      "solutions-4_033__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_034",
+    "source_text": "החלק הזה מוציא 1 בדיוק במקרה של השורה הראשונה שמסומנת: כניסה 1 היא 1, כניסה 2 היא 0, והבקרה 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_034__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_035",
+    "source_text": "וזה מטפל בשורה השנייה: כניסה 1 היא 1, כניסה 2 היא 1, והבקרה 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_035__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_036",
+    "source_text": "וזה בשורה השלישית: כניסה 1 היא 0, כניסה 2 היא 1, והבקרה 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_036__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_037",
+    "source_text": "וזה בשורה הרביעית: שלוש הכניסות הן 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_037__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_038",
+    "source_text": "בסוף מחברים את כל ארבעת החלקים ל־Or: אם אחד מהם מוציא 1, גם הכרטיס מוציא 1. זה פתרון שעובד תמיד, אבל אפשר לעשות אותו בצורה חסכונית יותר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_038__01-single",
+      "solutions-4_038__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_039",
+    "source_text": "למעשה יש רק 2 אפשרויות שבהן מופיע 1: (1) כשהכניסה הראשונה 1 וכניסת הבקרה 0, ו־(2) כשהכניסה השנייה 1 וכניסת הבקרה 1. כל אחת מהאפשרויות מופיעה פעמיים בטבלת האמת מכיוון שהיא לא רגישה לכניסה האחרת. לכן מספיק: (כניסה 1 וגם לא בקרה) או (כניסה 2 וגם בקרה).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_039__01-single",
+      "solutions-4_039__02-single",
+      "solutions-4_039__03-single"
+    ]
+  },
+  {
+    "id": "solutions-4_040",
+    "source_text": "החלק הזה מטפל באפשרות הראשונה,",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_040__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_041",
+    "source_text": "והחלק הזה בשנייה,",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_041__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_042",
+    "source_text": "כרגיל בסוף עושים Or לשתיהן.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_042__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_043",
+    "source_text": "קודם מפצלים את בס הבקרה לשני הביטים שלו בעזרת מפצל.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_043__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_044",
+    "source_text": "מחברים DMux ראשון: הכניסה הרגילה נכנסת אליו, וכניסת הבקרה שלו היא הביט הראשון (זה שבוחר בין הזוגות). כך הכניסה נשלחת לזוג היציאות הנכון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_044__01-single",
+      "solutions-4_044__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_045",
+    "source_text": "כל אחת משתי היציאות של ה-DMux הראשון מובילה לזוג יציאות אחר. מחברים לכל אחת מהן DMux נוסף שכניסת הבקרה שלו היא הביט השני, והוא בוחר בתוך הזוג.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_045__01-single",
+      "solutions-4_045__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_046",
+    "source_text": "ארבע היציאות של שני ה-DMux-ים האחרונים הן ארבע היציאות של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_046__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_047",
+    "source_text": "בעזרת Mux16 בוחרים בין שתי הכניסות הראשונות לפי הביט השני של הבקרה, וכך גם בין שתי הכניסות האחרונות בעזרת Mux16 נוסף.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_047__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_048",
+    "source_text": "עכשיו יש שתי אפשרויות ליציאה. בעזרת Mux16 נוסף בוחרים ביניהן לפי הביט הראשון של הבקרה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_048__01-single",
+      "solutions-4_048__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_049",
+    "source_text": "היציאה של ה-Mux16 האחרון היא היציאה של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_049__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_050",
+    "source_text": "*שיטה ב׳ (זוגיות וחלוקה):*",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_050__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_051",
+    "source_text": "*שיטה ראשונה — מהספרה המשמעותית ביותר:*",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_051__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_052",
+    "source_text": "רושמים בצד את המשמעויות של הספרות: @[1, 2, 4, 8, 16, 32, ...] (חזקות של 2), וממשיכים עד שעוברים את המספר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_052__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_053",
+    "source_text": "*שיטה שנייה — מספרת האחדות:*",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_053__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_054",
+    "source_text": "המשמעות של כל הספרות פרט לספרת האחדות היא זוגית, לכן אם המספר זוגי ספרת האחדות היא @[0], ואם הוא אי-זוגי היא @[1].",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_054__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_055",
+    "source_text": "ביט האחדות הוא @[0]. הוא לא תורם כלום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_055__01-single",
+      "solutions-4_055__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_056",
+    "source_text": "עכשיו צריך לסכם הכל.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_056__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_057",
+    "source_text": "ראשית רושמים בצד את המשמעויות של הספרות — הן חזקות של 2: @[1, 2, 4, 8, 16, ...]. ממשיכים עד שעוברים את המספר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_057__01-single",
+      "solutions-4_057__02-single"
+    ]
+  },
+  {
+    "id": "solutions-4_058",
+    "source_text": "ממשיכים כך עד שהמספר נגמר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_058__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_059",
+    "source_text": "כעת רואים אילו ספרות הן @[1] — אלה שהחזקה המתאימה שלהן מופיעה בפירוק — ואילו @[0] (אלה שלא מופיעות).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_059__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_060",
+    "source_text": "נקבל את הפתרון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_060__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_061",
+    "source_text": "אפשר לכתוב את זה גם בטור.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_061__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_062",
+    "source_text": "בודקים אילו חזקות של 2 השתתפו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_062__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_063",
+    "source_text": "ומקבלים את התוצאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_063__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_064",
+    "source_text": "נעבור לשיטה השנייה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_064__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_065",
+    "source_text": "בשיטה הבינרית (כמו גם בעשרונית) אם המספר זוגי אז ביט האחדות הוא @[0], ואם הוא אי-זוגי אז ביט האחדות הוא @[1].",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_065__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_066",
+    "source_text": "זאת מכיוון שכל הספרות חוץ מביט האחדות מסמלות מספרים זוגיים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_066__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_067",
+    "source_text": "כך קל לזהות את ביט האחדות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_067__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_068",
+    "source_text": "נפחית את ביט האחדות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_068__01-single"
+    ]
+  },
+  {
+    "id": "solutions-4_069",
+    "source_text": "זהו מספר זוגי, לכן בכתב בינרי הוא מסתיים ב-@[0] — בדיוק כמו שבשיטה העשרונית מספר שמתחלק ב-10 מסתיים ב-@[0].",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-4_069__01-single"
+    ]
+  }
+]

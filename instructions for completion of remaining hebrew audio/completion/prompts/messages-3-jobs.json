@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "messages-3_001__01-male",
+    "wav": "messages-3_001__01-male.wav",
+    "original": "הדף שלך ריק — אין מה לשמור.",
+    "spoken_text": "הדף שֶׁלְךָ ריק — אין מה לשמור.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_001"
+  },
+  {
+    "id": "messages-3_001__02-male",
+    "wav": "messages-3_001__02-male.wav",
+    "original": "(מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שלך.)",
+    "spoken_text": "(מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שֶׁלְךָ.)",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_001"
+  },
+  {
+    "id": "messages-3_002__01-male",
+    "wav": "messages-3_002__01-male.wav",
+    "original": "לנקות את מה שכתבת בדף?",
+    "spoken_text": "לנקות את מה שֶׁכָּתַבְתָּ בדף?",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_002"
+  },
+  {
+    "id": "messages-3_003__01-male",
+    "wav": "messages-3_003__01-male.wav",
+    "original": "הפעולה תמחק את כל התוכנה שכתבת ותשאיר דף ריק.",
+    "spoken_text": "הפעולה תמחק את כל התוכנה שֶׁכָּתַבְתָּ ותשאיר דף ריק.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_003"
+  },
+  {
+    "id": "messages-3_004__01-single",
+    "wav": "messages-3_004__01-single.wav",
+    "original": "אין עוד פקודות",
+    "spoken_text": "אין עוד פקודות",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_004"
+  },
+  {
+    "id": "messages-3_005__01-single",
+    "wav": "messages-3_005__01-single.wav",
+    "original": "שולחן העבודה עם המכונה",
+    "spoken_text": "שולחן העבודה עם המכונה",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_005"
+  },
+  {
+    "id": "messages-3_006__01-single",
+    "wav": "messages-3_006__01-single.wav",
+    "original": "חזרה לתוכנות שלי",
+    "spoken_text": "חזרה לתוכנות שלי",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_006"
+  },
+  {
+    "id": "messages-3_007__01-male",
+    "wav": "messages-3_007__01-male.wav",
+    "original": "השלך את הכרטיס",
+    "spoken_text": "השלך את הכרטיס",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_007"
+  },
+  {
+    "id": "messages-3_008__01-male",
+    "wav": "messages-3_008__01-male.wav",
+    "original": "הי, אתה יכול ללחוץ עליי כדי ליצור כרטיס חדש, שתוכל להשתמש בו בכרטיסים האחרים שאתה בונה.",
+    "spoken_text": "הי, אתה יכול ללחוץ עליי כדי ליצור כרטיס חדש, שתוכל להשתמש בו בכרטיסים האחרים שאתה בונה.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_008"
+  },
+  {
+    "id": "messages-3_008__01-female",
+    "wav": "messages-3_008__01-female.wav",
+    "original": "הי, את יכולה ללחוץ עליי כדי ליצור כרטיס חדש, שתוכלי להשתמש בו בכרטיסים האחרים שאת בונה.",
+    "spoken_text": "הי, את יכולה ללחוץ עליי כדי ליצור כרטיס חדש, שתוכלי להשתמש בו בכרטיסים האחרים שאת בונה.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_008_female"
+  },
+  {
+    "id": "messages-3_009__01-shared",
+    "wav": "messages-3_009__01-shared.wav",
+    "original": "אני ממיר מבינרי לעשרוני.",
+    "spoken_text": "אני ממיר מבינרי לעשרוני.",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_009"
+  },
+  {
+    "id": "messages-3_009__02-male",
+    "wav": "messages-3_009__02-male.wav",
+    "original": "חבר אותי לבס, אני אציג לך את הכתוב העשרוני של המספר שמקודד בבס.",
+    "spoken_text": "חבר אותי לבַּס, אני אציג לְךָ את הכתוב העשרוני של המספר שמקודד בבַּס.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_009"
+  },
+  {
+    "id": "messages-3_009__03-shared",
+    "wav": "messages-3_009__03-shared.wav",
+    "original": "בשולחן העבודה אני נראה כך:",
+    "spoken_text": "בשולחן העבודה אני נראה כך:",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_009"
+  },
+  {
+    "id": "messages-3_010__01-shared",
+    "wav": "messages-3_010__01-shared.wav",
+    "original": "אני ממיר מעשרוני לבינרי.",
+    "spoken_text": "אני ממיר מעשרוני לבינרי.",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_010"
+  },
+  {
+    "id": "messages-3_010__02-male",
+    "wav": "messages-3_010__02-male.wav",
+    "original": "התאם את הספרות שעליי למספר שאתה רוצה, ואני אוציא בס עם הביטים שמתאימים למספר.",
+    "spoken_text": "התאם את הספרות שעליי למספר שאתה רוֹצֶה, ואני אוציא בַּס עם הביטים שמתאימים למספר.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_010"
+  },
+  {
+    "id": "messages-3_011__01-single",
+    "wav": "messages-3_011__01-single.wav",
+    "original": "איזה מספר עשרוני להתאים על הגלגלים?",
+    "spoken_text": "איזה מספר עשרוני להתאים על הגלגלים?",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_011"
+  },
+  {
+    "id": "messages-3_012__01-shared",
+    "wav": "messages-3_012__01-shared.wav",
+    "original": "מומלץ לעשות את הלומדה במצב \"שלב אחר שלב\".",
+    "spoken_text": "מומלץ לעשות את הלומדה במצב \"שלב אחר שלב\".",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_012"
+  },
+  {
+    "id": "messages-3_012__02-male",
+    "wav": "messages-3_012__02-male.wav",
+    "original": "אולם אם אתה כבר יודע את החומר, או שאתה מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לך, אתה מוזמן לעבור מצב.",
+    "spoken_text": "אולם אם אתה כבר יודע את החומר, או שאתה מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לְךָ, אתה מוזמן לעבור מצב.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_012"
+  },
+  {
+    "id": "messages-3_012__02-female",
+    "wav": "messages-3_012__02-female.wav",
+    "original": "אולם אם את כבר יודעת את החומר, או שאת מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לך, את מוזמנת לעבור מצב.",
+    "spoken_text": "אולם אם את כבר יודעת את החומר, או שאת מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לָךְ, את מוזמנת לעבור מצב.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_012_female"
+  },
+  {
+    "id": "messages-3_013__01-single",
+    "wav": "messages-3_013__01-single.wav",
+    "original": "הפרק יינעל עד שתגיע אליו",
+    "spoken_text": "הפרק יינעל עד שתגיע אליו",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_013"
+  },
+  {
+    "id": "messages-3_014__01-single",
+    "wav": "messages-3_014__01-single.wav",
+    "original": "דלג על המבוא",
+    "spoken_text": "דלג על המבוא",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_014"
+  },
+  {
+    "id": "messages-3_015__01-single",
+    "wav": "messages-3_015__01-single.wav",
+    "original": "דלג על קטע מעבר",
+    "spoken_text": "דלג על קטע מעבר",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_015"
+  },
+  {
+    "id": "messages-3_016__01-single",
+    "wav": "messages-3_016__01-single.wav",
+    "original": "דלג על הדוגמאות",
+    "spoken_text": "דלג על הדוגמאות",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_016"
+  },
+  {
+    "id": "messages-3_017__01-single",
+    "wav": "messages-3_017__01-single.wav",
+    "original": "אני לא חושב",
+    "spoken_text": "אני לא חושב",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_017"
+  },
+  {
+    "id": "messages-3_018__01-single",
+    "wav": "messages-3_018__01-single.wav",
+    "original": "אם בכניסה של ה־Not יש מתח, הוא מגיע לשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand אין מתח.",
+    "spoken_text": "אם בכניסה של ה־נוֹט יש מתח, הוא מגיע לשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand אין מתח.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_018"
+  },
+  {
+    "id": "messages-3_018__02-single",
+    "wav": "messages-3_018__02-single.wav",
+    "original": "אם אין מתח בכניסה של ה־Not, אין גם מתח בשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand יש מתח.",
+    "spoken_text": "אם אין מתח בכניסה של ה־נוֹט, אין גם מתח בשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand יש מתח.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_018"
+  },
+  {
+    "id": "messages-3_019__01-single",
+    "wav": "messages-3_019__01-single.wav",
+    "original": "מה זה ביט?",
+    "spoken_text": "מה זה ביט?",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_019"
+  },
+  {
+    "id": "messages-3_020__01-single",
+    "wav": "messages-3_020__01-single.wav",
+    "original": "יצירת כרטיסים לפי טבלת אמת",
+    "spoken_text": "יצירת כרטיסים לפי טבלת אמת",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_020"
+  },
+  {
+    "id": "messages-3_021__01-single",
+    "wav": "messages-3_021__01-single.wav",
+    "original": "טבלת אמת של Xor",
+    "spoken_text": "טבלת אמת של Xor",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_021"
+  },
+  {
+    "id": "messages-3_022__01-male",
+    "wav": "messages-3_022__01-male.wav",
+    "original": "אתה רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+    "spoken_text": "אתה רוֹצֶה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_022"
+  },
+  {
+    "id": "messages-3_022__01-female",
+    "wav": "messages-3_022__01-female.wav",
+    "original": "את רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+    "spoken_text": "את רוֹצָה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_022_female"
+  },
+  {
+    "id": "messages-3_023__01-single",
+    "wav": "messages-3_023__01-single.wav",
+    "original": "ללכת לחפש את נעמי לייבסיי",
+    "spoken_text": "ללכת לחפש את נעמי לייבסיי",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_023"
+  },
+  {
+    "id": "messages-3_024__01-single",
+    "wav": "messages-3_024__01-single.wav",
+    "original": "הדלת לחדר הַמֶחַשְּׁבִים",
+    "spoken_text": "הדלת לחדר הַמֶחַשְּׁבִים",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_024"
+  },
+  {
+    "id": "messages-3_025__01-single",
+    "wav": "messages-3_025__01-single.wav",
+    "original": "חזרה לשולחן העבודה",
+    "spoken_text": "חזרה לשולחן העבודה",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_025"
+  },
+  {
+    "id": "messages-3_026__01-shared",
+    "wav": "messages-3_026__01-shared.wav",
+    "original": "חלק זה של המשחק עדיין בבנייה.",
+    "spoken_text": "חלק זה של המשחק עדיין בבנייה.",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_026"
+  },
+  {
+    "id": "messages-3_026__02-male",
+    "wav": "messages-3_026__02-male.wav",
+    "original": "אתה יכול בינתיים לשמוע על זה",
+    "spoken_text": "אתה יכול בינתיים לשמוע על זה",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_026"
+  },
+  {
+    "id": "messages-3_026__02-female",
+    "wav": "messages-3_026__02-female.wav",
+    "original": "את יכולה בינתיים לשמוע על זה",
+    "spoken_text": "את יכולה בינתיים לשמוע על זה",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_026_female"
+  },
+  {
+    "id": "messages-3_027__01-single",
+    "wav": "messages-3_027__01-single.wav",
+    "original": "שקף את המפצל",
+    "spoken_text": "שקף את המפצל",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_027"
+  },
+  {
+    "id": "messages-3_028__01-single",
+    "wav": "messages-3_028__01-single.wav",
+    "original": "למה צריך את זה לעזאזל?",
+    "spoken_text": "למה צריך את זה לעזאזל?",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_028"
+  },
+  {
+    "id": "messages-3_029__01-male",
+    "wav": "messages-3_029__01-male.wav",
+    "original": "הצג שוב את השקף",
+    "spoken_text": "הצג שוב את השקף",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_029"
+  },
+  {
+    "id": "messages-3_030__01-single",
+    "wav": "messages-3_030__01-single.wav",
+    "original": "דלג לפרק הבא",
+    "spoken_text": "דלג לפרק הבא",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_030"
+  },
+  {
+    "id": "messages-3_031__01-single",
+    "wav": "messages-3_031__01-single.wav",
+    "original": "שולחן עבודה אלקטרוני",
+    "spoken_text": "שולחן עבודה אלקטרוני",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_031"
+  },
+  {
+    "id": "messages-3_032__01-male",
+    "wav": "messages-3_032__01-male.wav",
+    "original": "מעכשיו אתה יכול להשתמש בכרטיס הזה.",
+    "spoken_text": "מעכשיו אתה יכול להשתמש בכרטיס הזה.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_032"
+  },
+  {
+    "id": "messages-3_032__02-male",
+    "wav": "messages-3_032__02-male.wav",
+    "original": "תוכל גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\".",
+    "spoken_text": "תוכל גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\".",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_032"
+  },
+  {
+    "id": "messages-3_032__03-male",
+    "wav": "messages-3_032__03-male.wav",
+    "original": "שם גם תוכל לשמור אותו במקום בטוח",
+    "spoken_text": "שם גם תוכל לשמור אותו במקום בטוח",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_032"
+  },
+  {
+    "id": "messages-3_032__01-female",
+    "wav": "messages-3_032__01-female.wav",
+    "original": "מעכשיו את יכולה להשתמש בכרטיס הזה.",
+    "spoken_text": "מעכשיו את יכולה להשתמש בכרטיס הזה.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_032_female"
+  },
+  {
+    "id": "messages-3_032__02-female",
+    "wav": "messages-3_032__02-female.wav",
+    "original": "תוכלי גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\".",
+    "spoken_text": "תוכלי גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\".",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_032_female"
+  },
+  {
+    "id": "messages-3_032__03-female",
+    "wav": "messages-3_032__03-female.wav",
+    "original": "שם גם תוכלי לשמור אותו במקום בטוח",
+    "spoken_text": "שם גם תוכלי לשמור אותו במקום בטוח",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_032_female"
+  },
+  {
+    "id": "messages-3_033__01-single",
+    "wav": "messages-3_033__01-single.wav",
+    "original": "הסבר יצירת כרטיס",
+    "spoken_text": "הסבר יצירת כרטיס",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_033"
+  },
+  {
+    "id": "messages-3_034__01-male",
+    "wav": "messages-3_034__01-male.wav",
+    "original": "אתה יכול להוסיף כניסות ויציאות.",
+    "spoken_text": "אתה יכול להוסיף כניסות ויציאות.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_034"
+  },
+  {
+    "id": "messages-3_034__02-male",
+    "wav": "messages-3_034__02-male.wav",
+    "original": "לחיצה כפולה על כל אחת מהן מאפשרת לך להפוך אותן לבס ברוחב שאתה רוצה.",
+    "spoken_text": "לחיצה כפולה על כל אחת מהן מאפשרת לְךָ להפוך אותן לבַּס ברוחב שאתה רוֹצֶה.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_034"
+  },
+  {
+    "id": "messages-3_034__01-female",
+    "wav": "messages-3_034__01-female.wav",
+    "original": "את יכולה להוסיף כניסות ויציאות.",
+    "spoken_text": "את יכולה להוסיף כניסות ויציאות.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_034_female"
+  },
+  {
+    "id": "messages-3_034__02-female",
+    "wav": "messages-3_034__02-female.wav",
+    "original": "לחיצה כפולה על כל אחת מהן מאפשרת לך להפוך אותן לבס ברוחב שאת רוצה.",
+    "spoken_text": "לחיצה כפולה על כל אחת מהן מאפשרת לָךְ להפוך אותן לבַּס ברוחב שאת רוֹצָה.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_034_female"
+  },
+  {
+    "id": "messages-3_035__01-male",
+    "wav": "messages-3_035__01-male.wav",
+    "original": "(לחיצה על \"הפעל רמז\" תמחק את מה שעשית)",
+    "spoken_text": "(לחיצה על \"הפעל רמז\" תמחק את מה שֶׁעָשִׂיתָ)",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_035"
+  },
+  {
+    "id": "messages-3_036__01-single",
+    "wav": "messages-3_036__01-single.wav",
+    "original": "לא קטנה מ-10",
+    "spoken_text": "לא קטנה מ-10",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_036"
+  },
+  {
+    "id": "messages-3_037__01-male",
+    "wav": "messages-3_037__01-male.wav",
+    "original": "רוצה עוד רמז?",
+    "spoken_text": "רוֹצֶה עוד רמז?",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_037"
+  },
+  {
+    "id": "messages-3_038__01-single",
+    "wav": "messages-3_038__01-single.wav",
+    "original": "כל הכבוד!",
+    "spoken_text": "כל הכבוד!",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_038"
+  },
+  {
+    "id": "messages-3_038__02-single",
+    "wav": "messages-3_038__02-single.wav",
+    "original": "פתרת נכון.",
+    "spoken_text": "פתרת נכון.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_038"
+  },
+  {
+    "id": "messages-3_038__03-single",
+    "wav": "messages-3_038__03-single.wav",
+    "original": "עכשיו נעבור על הפתרון.",
+    "spoken_text": "עכשיו נעבור על הפתרון.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_038"
+  },
+  {
+    "id": "messages-3_039__01-single",
+    "wav": "messages-3_039__01-single.wav",
+    "original": "הפתרון עדיין שגוי.",
+    "spoken_text": "הפתרון עדיין שגוי.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_039"
+  },
+  {
+    "id": "messages-3_040__01-single",
+    "wav": "messages-3_040__01-single.wav",
+    "original": "שקף העלילה הבא יגיע בהמשך…",
+    "spoken_text": "שקף העלילה הבא יגיע בהמשך…",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_040"
+  },
+  {
+    "id": "messages-3_041__01-single",
+    "wav": "messages-3_041__01-single.wav",
+    "original": "אפשר לראות את הפתרון המלא של התרגיל.",
+    "spoken_text": "אפשר לראות את הפתרון המלא של התרגיל.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_041"
+  },
+  {
+    "id": "messages-3_042__01-single",
+    "wav": "messages-3_042__01-single.wav",
+    "original": "חזרה על חיבור מספרים עשרוניים",
+    "spoken_text": "חזרה על חיבור מספרים עשרוניים",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_042"
+  },
+  {
+    "id": "messages-3_043__01-shared",
+    "wav": "messages-3_043__01-shared.wav",
+    "original": "אפשר לעשות חשבון עם מספרים הכתובים בשיטה הבינרית בדיוק כמו שעושים חשבון עם מספרים הכתובים בשיטה העשרונית.",
+    "spoken_text": "אפשר לעשות חשבון עם מספרים הכתובים בשיטה הבינרית בדיוק כמו שעושים חשבון עם מספרים הכתובים בשיטה העשרונית.",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_043"
+  },
+  {
+    "id": "messages-3_043__02-shared",
+    "wav": "messages-3_043__02-shared.wav",
+    "original": "זה אפילו יותר פשוט כי יש פחות ספרות.",
+    "spoken_text": "זה אפילו יותר פשוט כי יש פחות ספרות.",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_043"
+  },
+  {
+    "id": "messages-3_043__03-male",
+    "wav": "messages-3_043__03-male.wav",
+    "original": "בוא תנסה.",
+    "spoken_text": "בוא תנסה.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_043"
+  },
+  {
+    "id": "messages-3_044__03-single",
+    "wav": "messages-3_044__03-single.wav",
+    "original": "עכשיו נעבור על ההסבר.",
+    "spoken_text": "עכשיו נעבור על ההסבר.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_044"
+  },
+  {
+    "id": "messages-3_045__01-male",
+    "wav": "messages-3_045__01-male.wav",
+    "original": "ג'ון לא אמר לך את כל האמת.",
+    "spoken_text": "ג'ון לא אמר לְךָ את כל האמת.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_045"
+  },
+  {
+    "id": "messages-3_045__02-male",
+    "wav": "messages-3_045__02-male.wav",
+    "original": "רוצה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחץ כאן.",
+    "spoken_text": "רוֹצֶה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחץ כאן.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_045"
+  },
+  {
+    "id": "messages-3_045__01-female",
+    "wav": "messages-3_045__01-female.wav",
+    "original": "ג'ון לא אמר לך את כל האמת.",
+    "spoken_text": "ג'ון לא אמר לָךְ את כל האמת.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_045_female"
+  },
+  {
+    "id": "messages-3_045__02-female",
+    "wav": "messages-3_045__02-female.wav",
+    "original": "רוצה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחצי כאן.",
+    "spoken_text": "רוֹצָה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחצי כאן.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_045_female"
+  },
+  {
+    "id": "messages-3_046__01-single",
+    "wav": "messages-3_046__01-single.wav",
+    "original": "צריך קודם לבנות את שאר הכרטיסים.",
+    "spoken_text": "צריך קודם לבנות את שאר הכרטיסים.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_046"
+  },
+  {
+    "id": "messages-3_047__01-male",
+    "wav": "messages-3_047__01-male.wav",
+    "original": "קודם תבדוק את כל הציוד.",
+    "spoken_text": "קודם תבדוק את כל הציוד.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_047"
+  },
+  {
+    "id": "messages-3_048__01-male",
+    "wav": "messages-3_048__01-male.wav",
+    "original": "קודם כל תבדוק את כל הציוד החדש.",
+    "spoken_text": "קודם כל תבדוק את כל הציוד החדש.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_048"
+  },
+  {
+    "id": "messages-3_049__01-single",
+    "wav": "messages-3_049__01-single.wav",
+    "original": "לנקות את ההתקדמות בפתק המשימות הזה?",
+    "spoken_text": "לנקות את ההתקדמות בפתק המשימות הזה?",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_049"
+  },
+  {
+    "id": "messages-3_050__01-male",
+    "wav": "messages-3_050__01-male.wav",
+    "original": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרך לבנות אותן מחדש.",
+    "spoken_text": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרך לבנות אותן מחדש.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_050"
+  },
+  {
+    "id": "messages-3_050__01-female",
+    "wav": "messages-3_050__01-female.wav",
+    "original": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרכי לבנות אותן מחדש.",
+    "spoken_text": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרכי לבנות אותן מחדש.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_050_female"
+  },
+  {
+    "id": "messages-3_051__01-single",
+    "wav": "messages-3_051__01-single.wav",
+    "original": "כרגע המשחק נעצר כאן.",
+    "spoken_text": "כרגע המשחק נעצר כאן.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_051"
+  },
+  {
+    "id": "messages-3_051__02-single",
+    "wav": "messages-3_051__02-single.wav",
+    "original": "המשך יבוא...",
+    "spoken_text": "המשך יבוא...",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_051"
+  },
+  {
+    "id": "messages-3_052__01-single",
+    "wav": "messages-3_052__01-single.wav",
+    "original": "המספר גדול מדי לרוחב הבס.",
+    "spoken_text": "המספר גדול מדי לרוחב הבַּס.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_052"
+  },
+  {
+    "id": "messages-3_053__01-single",
+    "wav": "messages-3_053__01-single.wav",
+    "original": "צריך להקליד מספר שלם.",
+    "spoken_text": "צריך להקליד מספר שלם.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_053"
+  },
+  {
+    "id": "messages-3_054__01-single",
+    "wav": "messages-3_054__01-single.wav",
+    "original": "לא הצלחתי לקרוא את הקובץ.",
+    "spoken_text": "לא הצלחתי לקרוא את הקובץ.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_054"
+  },
+  {
+    "id": "messages-3_055__01-shared",
+    "wav": "messages-3_055__01-shared.wav",
+    "original": "הכינוי הזה כבר תפוס.",
+    "spoken_text": "הכינוי הזה כבר תפוס.",
+    "gender": "shared",
+    "source_group": "messages-3",
+    "source_id": "messages-3_055"
+  },
+  {
+    "id": "messages-3_055__02-male",
+    "wav": "messages-3_055__02-male.wav",
+    "original": "בחר כינוי אחר.",
+    "spoken_text": "בחר כינוי אחר.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_055"
+  },
+  {
+    "id": "messages-3_056__01-male",
+    "wav": "messages-3_056__01-male.wav",
+    "original": "האם אתה מסכים לעזור",
+    "spoken_text": "האם אתה מסכים לעזור",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_056"
+  },
+  {
+    "id": "messages-3_056__01-female",
+    "wav": "messages-3_056__01-female.wav",
+    "original": "האם את מסכימה לעזור",
+    "spoken_text": "האם את מסכימה לעזור",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_056_female"
+  },
+  {
+    "id": "messages-3_057__01-single",
+    "wav": "messages-3_057__01-single.wav",
+    "original": "חבל מאוד.",
+    "spoken_text": "חבל מאוד.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_057"
+  },
+  {
+    "id": "messages-3_057__02-single",
+    "wav": "messages-3_057__02-single.wav",
+    "original": "פון-נוימן לא יצליח לבנות את המחשב לבד בזמן הפרויקט.",
+    "spoken_text": "פון-נוימן לא יצליח לבנות את המחשב לבד בזמן הפרויקט.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_057"
+  },
+  {
+    "id": "messages-3_057__03-single",
+    "wav": "messages-3_057__03-single.wav",
+    "original": "את הפצצה הגרעינית הם יצליחו לבנות, אבל מאוחר מדי.",
+    "spoken_text": "את הפצצה הגרעינית הם יצליחו לבנות, אבל מאוחר מדי.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_057"
+  },
+  {
+    "id": "messages-3_057__04-single",
+    "wav": "messages-3_057__04-single.wav",
+    "original": "גרמניה הנאצית תיכנע כמה חודשים קודם לכן, אבל לא לפני שהיא תהרוס את אירופה ותרצח כמעט את כל היהודים בה.",
+    "spoken_text": "גרמניה הנאצית תיכנע כמה חודשים קודם לכן, אבל לא לפני שהיא תהרוס את אירופה ותרצח כמעט את כל היהודים בה.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_057"
+  },
+  {
+    "id": "messages-3_057__05-single",
+    "wav": "messages-3_057__05-single.wav",
+    "original": "חלק גדול מהיהודים נרצחו ממש בחודשים האחרונים של המלחמה.",
+    "spoken_text": "חלק גדול מהיהודים נרצחו ממש בחודשים האחרונים של המלחמה.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_057"
+  },
+  {
+    "id": "messages-3_057__06-single",
+    "wav": "messages-3_057__06-single.wav",
+    "original": "אם הפצצה הייתה מוכנה שנה קודם לכן, מותם היה נמנע.",
+    "spoken_text": "אם הפצצה הייתה מוכנה שנה קודם לכן, מותם היה נמנע.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_057"
+  },
+  {
+    "id": "messages-3_058__01-single",
+    "wav": "messages-3_058__01-single.wav",
+    "original": "בסופו של דבר הצליח פון-נוימן לממש את החזון של בבג', טיורינג ושלו, ובנה מחשב אלקטרוני.",
+    "spoken_text": "בסופו של דבר הצליח פון-נוימן לממש את החזון של בַּבִּיג׳, טיורינג ושלו, ובנה מחשב אלקטרוני.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_058"
+  },
+  {
+    "id": "messages-3_058__02-single",
+    "wav": "messages-3_058__02-single.wav",
+    "original": "אבל זה לקח עוד 10 שנים.",
+    "spoken_text": "אבל זה לקח עוד 10 שנים.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_058"
+  },
+  {
+    "id": "messages-3_058__03-single",
+    "wav": "messages-3_058__03-single.wav",
+    "original": "המחשבים האלקטרוניים לא רק החליפו את הַמֶחַשְּׁבִים האנושיים, הם הפכו לאחד הכלים המרכזיים בעולם המודרני.",
+    "spoken_text": "המחשבים האלקטרוניים לא רק החליפו את הַמֶחַשְּׁבִים האנושיים, הם הפכו לאחד הכלים המרכזיים בעולם המודרני.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_058"
+  },
+  {
+    "id": "messages-3_058__04-single",
+    "wav": "messages-3_058__04-single.wav",
+    "original": "מלבד המחשבים האישיים המקיפים אותנו, היום יש מחשבים כמעט בכל מכשיר אלקטרוני.",
+    "spoken_text": "מלבד המחשבים האישיים המקיפים אותנו, היום יש מחשבים כמעט בכל מכשיר אלקטרוני.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_058"
+  },
+  {
+    "id": "messages-3_058__05-single",
+    "wav": "messages-3_058__05-single.wav",
+    "original": "אפשר רק לדמיין איפה היינו היום אם המהפכה הזאת הייתה קורה 10 שנים קודם.",
+    "spoken_text": "אפשר רק לדמיין איפה היינו היום אם המהפכה הזאת הייתה קורה 10 שנים קודם.",
+    "gender": "single",
+    "source_group": "messages-3",
+    "source_id": "messages-3_058"
+  },
+  {
+    "id": "messages-3_059__01-male",
+    "wav": "messages-3_059__01-male.wav",
+    "original": "אבל הי, כנראה שיש לך דברים יותר חשובים לעשות...",
+    "spoken_text": "אבל הי, כנראה שיש לְךָ דברים יותר חשובים לעשות...",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_059"
+  },
+  {
+    "id": "messages-3_060__01-male",
+    "wav": "messages-3_060__01-male.wav",
+    "original": "או שאולי לא..., האם תרצה לשנות את דעתך?",
+    "spoken_text": "או שאולי לא..., האם תרצה לשנות את דַּעְתְּךָ?",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_060"
+  },
+  {
+    "id": "messages-3_061__01-male",
+    "wav": "messages-3_061__01-male.wav",
+    "original": "היי, אתה כבר מכיר אותי.",
+    "spoken_text": "היי, אתה כבר מכיר אותי.",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_061"
+  },
+  {
+    "id": "messages-3_061__02-male",
+    "wav": "messages-3_061__02-male.wav",
+    "original": "רוצה לשמוע עליי שוב?",
+    "spoken_text": "רוֹצֶה לשמוע עליי שוב?",
+    "gender": "male",
+    "source_group": "messages-3",
+    "source_id": "messages-3_061"
+  },
+  {
+    "id": "messages-3_061__01-female",
+    "wav": "messages-3_061__01-female.wav",
+    "original": "היי, את כבר מכירה אותי.",
+    "spoken_text": "היי, את כבר מכירה אותי.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_061_female"
+  },
+  {
+    "id": "messages-3_061__02-female",
+    "wav": "messages-3_061__02-female.wav",
+    "original": "רוצה לשמוע עליי שוב?",
+    "spoken_text": "רוֹצָה לשמוע עליי שוב?",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_061_female"
+  },
+  {
+    "id": "messages-3_001__01-female",
+    "wav": "messages-3_001__01-female.wav",
+    "original": "הדף שלך ריק — אין מה לשמור.",
+    "spoken_text": "הדף שֶׁלָךְ ריק — אין מה לשמור.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_001_female"
+  },
+  {
+    "id": "messages-3_001__02-female",
+    "wav": "messages-3_001__02-female.wav",
+    "original": "(מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שלך.)",
+    "spoken_text": "(מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שֶׁלָךְ.)",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_001_female"
+  },
+  {
+    "id": "messages-3_002__01-female",
+    "wav": "messages-3_002__01-female.wav",
+    "original": "לנקות את מה שכתבת בדף?",
+    "spoken_text": "לנקות את מה שֶׁכָּתַבְתְּ בדף?",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_002_female"
+  },
+  {
+    "id": "messages-3_003__01-female",
+    "wav": "messages-3_003__01-female.wav",
+    "original": "הפעולה תמחק את כל התוכנה שכתבת ותשאיר דף ריק.",
+    "spoken_text": "הפעולה תמחק את כל התוכנה שֶׁכָּתַבְתְּ ותשאיר דף ריק.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_003_female"
+  },
+  {
+    "id": "messages-3_007__01-female",
+    "wav": "messages-3_007__01-female.wav",
+    "original": "השליכי את הכרטיס",
+    "spoken_text": "השליכי את הכרטיס",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_007_female"
+  },
+  {
+    "id": "messages-3_009__02-female",
+    "wav": "messages-3_009__02-female.wav",
+    "original": "חברי אותי לבס, אני אציג לך את הכתוב העשרוני של המספר שמקודד בבס.",
+    "spoken_text": "חברי אותי לבַּס, אני אציג לָךְ את הכתוב העשרוני של המספר שמקודד בבַּס.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_009_female"
+  },
+  {
+    "id": "messages-3_010__02-female",
+    "wav": "messages-3_010__02-female.wav",
+    "original": "התאימי את הספרות שעליי למספר שאת רוצה, ואני אוציא בס עם הביטים שמתאימים למספר.",
+    "spoken_text": "התאימי את הספרות שעליי למספר שאת רוֹצָה, ואני אוציא בַּס עם הביטים שמתאימים למספר.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_010_female"
+  },
+  {
+    "id": "messages-3_029__01-female",
+    "wav": "messages-3_029__01-female.wav",
+    "original": "הציגי שוב את השקף",
+    "spoken_text": "הציגי שוב את השקף",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_029_female"
+  },
+  {
+    "id": "messages-3_035__01-female",
+    "wav": "messages-3_035__01-female.wav",
+    "original": "(לחיצה על \"הפעל רמז\" תמחק את מה שעשית)",
+    "spoken_text": "(לחיצה על \"הפעל רמז\" תמחק את מה שֶׁעָשִׂיתְ)",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_035_female"
+  },
+  {
+    "id": "messages-3_037__01-female",
+    "wav": "messages-3_037__01-female.wav",
+    "original": "רוצה עוד רמז?",
+    "spoken_text": "רוֹצָה עוד רמז?",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_037_female"
+  },
+  {
+    "id": "messages-3_043__03-female",
+    "wav": "messages-3_043__03-female.wav",
+    "original": "בואי תנסי.",
+    "spoken_text": "בואי תנסי.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_043_female"
+  },
+  {
+    "id": "messages-3_047__01-female",
+    "wav": "messages-3_047__01-female.wav",
+    "original": "קודם תבדקי את כל הציוד.",
+    "spoken_text": "קודם תבדקי את כל הציוד.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_047_female"
+  },
+  {
+    "id": "messages-3_048__01-female",
+    "wav": "messages-3_048__01-female.wav",
+    "original": "קודם כל תבדקי את כל הציוד החדש.",
+    "spoken_text": "קודם כל תבדקי את כל הציוד החדש.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_048_female"
+  },
+  {
+    "id": "messages-3_055__02-female",
+    "wav": "messages-3_055__02-female.wav",
+    "original": "בחרי כינוי אחר.",
+    "spoken_text": "בחרי כינוי אחר.",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_055_female"
+  },
+  {
+    "id": "messages-3_059__01-female",
+    "wav": "messages-3_059__01-female.wav",
+    "original": "אבל הי, כנראה שיש לך דברים יותר חשובים לעשות...",
+    "spoken_text": "אבל הי, כנראה שיש לָךְ דברים יותר חשובים לעשות...",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_059_female"
+  },
+  {
+    "id": "messages-3_060__01-female",
+    "wav": "messages-3_060__01-female.wav",
+    "original": "או שאולי לא..., האם תרצי לשנות את דעתך?",
+    "spoken_text": "או שאולי לא..., האם תרצי לשנות את דַּעְתֵּךְ?",
+    "gender": "female",
+    "source_group": "messages-3",
+    "source_id": "messages-3_060_female"
+  }
+]

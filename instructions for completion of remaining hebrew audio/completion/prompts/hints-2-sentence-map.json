@@ -1,0 +1,763 @@
+[
+  {
+    "id": "hints-2_001",
+    "source_text": "כל אחת מהיציאות של ה-≠0_4 בודקת האם רבע מהבס שונה מ-0. מה אתה צריך לבדוק על היציאות האלה?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_001__01-shared",
+      "hints-2_001__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_001_female",
+    "source_text": "כל אחת מהיציאות של ה-≠0_4 בודקת האם רבע מהבס שונה מ-0. מה את צריכה לבדוק על היציאות האלה?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_001__01-shared",
+      "hints-2_001__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_002",
+    "source_text": "היציאה של כל הכרטיס צריכה להיות 1 אם לפחות אחת מהיציאות שקיבלת היא 1. איך אתה יכול לבדוק את זה?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_002__01-male",
+      "hints-2_002__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_002_female",
+    "source_text": "היציאה של כל הכרטיס צריכה להיות 1 אם לפחות אחת מהיציאות שקיבלת היא 1. איך את יכולה לבדוק את זה?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_002__01-female",
+      "hints-2_002__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_003",
+    "source_text": "זה דומה ל-And4 רק שצריך להשתמש ב-Mux במקום ב-And.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_003__01-single"
+    ]
+  },
+  {
+    "id": "hints-2_004",
+    "source_text": "שים לב, כניסת הבקרה בוחרת בין שתי האפשרויות, לכן אתה צריך להשתמש בה בכל אחד מ-Mux-ים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_004__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_004_female",
+    "source_text": "שימי לב, כניסת הבקרה בוחרת בין שתי האפשרויות, לכן את צריכה להשתמש בה בכל אחד מ-Mux-ים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_004__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_005",
+    "source_text": "זה בדיוק כמו Mux4 רק שצריך להשתמש ב-Mux4 במקום ב-Mux.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_005__01-single"
+    ]
+  },
+  {
+    "id": "hints-2_006",
+    "source_text": "זכור שמדובר בחישוב, הבן באילו אפשרויות יוצא 1 וטפל בהן.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_006__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_006_female",
+    "source_text": "זכרי שמדובר בחישוב, הביני באילו אפשרויות יוצא 1 וטפלי בהן.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_006__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_007",
+    "source_text": "אתה יכול להשתמש בשיטה שג'ון סיפר לך. אם זאת, אפשר קצת לפשט אותה במקרה זה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_007__01-male",
+      "hints-2_007__02-shared"
+    ]
+  },
+  {
+    "id": "hints-2_007_female",
+    "source_text": "את יכולה להשתמש בשיטה שג'ון סיפר לך. אם זאת, אפשר קצת לפשט אותה במקרה זה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_007__01-female",
+      "hints-2_007__02-shared"
+    ]
+  },
+  {
+    "id": "hints-2_008",
+    "source_text": "נסה להכין טבלת אמת. יש סה\"כ שלוש כניסות, לכן יש 8 אפשרויות (4 אם כניסת הבקרה היא 0 ועוד 4 אם כניסת הבקרה היא 1). נסה לרשום את כולן, ומכל אחת מהן לרשום מה היציאה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_008__01-male",
+      "hints-2_008__02-shared",
+      "hints-2_008__03-male"
+    ]
+  },
+  {
+    "id": "hints-2_008_female",
+    "source_text": "נסי להכין טבלת אמת. יש סה\"כ שלוש כניסות, לכן יש 8 אפשרויות (4 אם כניסת הבקרה היא 0 ועוד 4 אם כניסת הבקרה היא 1). נסי לרשום את כולן, ומכל אחת מהן לרשום מה היציאה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_008__01-female",
+      "hints-2_008__02-shared",
+      "hints-2_008__03-female"
+    ]
+  },
+  {
+    "id": "hints-2_009",
+    "source_text": "תתחיל מלפצל את בס הבקרה לשני הביטים שלו.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_009__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_009_female",
+    "source_text": "תתחילי מלפצל את בס הבקרה לשני הביטים שלו.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_009__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_010",
+    "source_text": "הביט הראשון של כניסת הבקרה בוחר לאיזה זוג יציאות צריך \"לחבר\" את הכניסה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_010__01-single"
+    ]
+  },
+  {
+    "id": "hints-2_011",
+    "source_text": "תנסה להשתמש ב-DMux כדי לשלוח את הכניסה לכיוון זוג היציאות שמתוך אחת מהן היא תצטרך לצאת. תחשוב באיזה ביט בקרה אתה משתמש בשביל זה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_011__01-male",
+      "hints-2_011__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_011_female",
+    "source_text": "תנסי להשתמש ב-DMux כדי לשלוח את הכניסה לכיוון זוג היציאות שמתוך אחת מהן היא תצטרך לצאת. תחשבי באיזה ביט בקרה את משתמשת בשביל זה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_011__01-female",
+      "hints-2_011__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_012",
+    "source_text": "מחברים את ה-DMux הראשון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_012__01-single"
+    ]
+  },
+  {
+    "id": "hints-2_013",
+    "source_text": "נניח שה-DMux בחר בזוג הראשון. איך מחליטים לאן לשלוח את הכניסה? אולי תשתמש בעוד DMux?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_013__01-shared",
+      "hints-2_013__02-shared",
+      "hints-2_013__03-male"
+    ]
+  },
+  {
+    "id": "hints-2_013_female",
+    "source_text": "נניח שה-DMux בחר בזוג הראשון. איך מחליטים לאן לשלוח את הכניסה? אולי תשתמשי בעוד DMux?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_013__01-shared",
+      "hints-2_013__02-shared",
+      "hints-2_013__03-female"
+    ]
+  },
+  {
+    "id": "hints-2_014",
+    "source_text": "תחשוב על כל ספרה בנפרד.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_014__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_014_female",
+    "source_text": "תחשבי על כל ספרה בנפרד.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_014__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_015",
+    "source_text": "תנסה להרכיב טבלת אמת.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_015__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_015_female",
+    "source_text": "תנסי להרכיב טבלת אמת.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_015__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_016",
+    "source_text": "בשביל לכתוב טבלת אמת אפשר לעבור על כל ארבעת האפשרויות ולכתוב את התוצאה בשיטה הבינרית.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_016__01-single"
+    ]
+  },
+  {
+    "id": "hints-2_017",
+    "source_text": "אתה צריך עוד עזרה עם טבלת האמת? (אם תלחץ על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_017__01-male",
+      "hints-2_017__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_017_female",
+    "source_text": "את צריכה עוד עזרה עם טבלת האמת? (אם תלחצי על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_017__01-female",
+      "hints-2_017__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_018",
+    "source_text": "שים לב, לכל אחת מהיציאות יש טבלת אמת שכבר ראית פעם.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_018__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_018_female",
+    "source_text": "שימי לב, לכל אחת מהיציאות יש טבלת אמת שכבר ראית פעם.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_018__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_019",
+    "source_text": "בשביל לחבר שלושה מספרים אפשר לחבר קודם את השניים הראשונים ואז לחבר את השלישי לתוצאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_019__01-single"
+    ]
+  },
+  {
+    "id": "hints-2_020",
+    "source_text": "אתה יכול לחבר את השניים הראשונים עם halfAdder. שים לב, התוצאה היא דו-ספרתית.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_020__01-male",
+      "hints-2_020__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_020_female",
+    "source_text": "את יכולה לחבר את השניים הראשונים עם halfAdder. שימי לב, התוצאה היא דו-ספרתית.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_020__01-female",
+      "hints-2_020__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_021",
+    "source_text": "אניח בשבילך את ה-halfAdder הראשון ואחבר אליו את שתי הכניסות הראשונות. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_021__01-male",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_021_female",
+    "source_text": "אניח בשבילך את ה-halfAdder הראשון ואחבר אליו את שתי הכניסות הראשונות. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_021__01-female",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_022",
+    "source_text": "כדי לחבר את השלישי לתוצאה אתה יכול לחבר אותו לספרת האחדות.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_022__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_022_female",
+    "source_text": "כדי לחבר את השלישי לתוצאה את יכולה לחבר אותו לספרת האחדות.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_022__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_023",
+    "source_text": "אניח את ה-halfAdder השני ואחבר אליו את ספרת האחדות של הסכום הקודם ואת הכניסה השלישית. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_023__01-shared",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_023_female",
+    "source_text": "אניח את ה-halfAdder השני ואחבר אליו את ספרת האחדות של הסכום הקודם ואת הכניסה השלישית. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_023__01-shared",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_024",
+    "source_text": "עכשיו אתה יודע כבר את ספרת האחדות של הסכום של כל השלושה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_024__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_024_female",
+    "source_text": "עכשיו את יודעת כבר את ספרת האחדות של הסכום של כל השלושה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_024__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_025",
+    "source_text": "אחבר את היציאה sum של ה-halfAdder השני ליציאת ה-sum של הכרטיס. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_025__01-shared",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_025_female",
+    "source_text": "אחבר את היציאה sum של ה-halfAdder השני ליציאת ה-sum של הכרטיס. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_025__01-shared",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_026",
+    "source_text": "עכשיו יש שני דברים שתורמים לספרת ה-2. תנסה לאתר אותם.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_026__01-shared",
+      "hints-2_026__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_026_female",
+    "source_text": "עכשיו יש שני דברים שתורמים לספרת ה-2. תנסי לאתר אותם.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_026__01-shared",
+      "hints-2_026__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_027",
+    "source_text": "שני התורמים לספרת ה-2 הם היציאה carry של ה-halfAdder הראשון והיציאה carry של ה-halfAdder השני. אחזיר את המעגל למצב שבו רואים אותם. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_027__01-shared",
+      "hints-2_027__02-shared",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_027_female",
+    "source_text": "שני התורמים לספרת ה-2 הם היציאה carry של ה-halfAdder הראשון והיציאה carry של ה-halfAdder השני. אחזיר את המעגל למצב שבו רואים אותם. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_027__01-shared",
+      "hints-2_027__02-shared",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_028",
+    "source_text": "מה לדעתך צריך לעשות להם?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_028__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_029",
+    "source_text": "אניח halfAdder שמחבר את שתי היציאות carry. ה-sum שלו הוא ספרת ה-2 של התוצאה — נותר לך רק לחבר אותו ליציאת ה-carry של הכרטיס. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_029__01-shared",
+      "hints-2_029__02-male",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_029_female",
+    "source_text": "אניח halfAdder שמחבר את שתי היציאות carry. ה-sum שלו הוא ספרת ה-2 של התוצאה — נותר לך רק לחבר אותו ליציאת ה-carry של הכרטיס. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_029__01-shared",
+      "hints-2_029__02-female",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_030",
+    "source_text": "שים לב, קיבלנו 2 ספרות, אבל התוצאה צריכה להיות ספרת ה-2 של הסכום של שלושת המספרים, ולכן היא צריכה להיות חד-ספרתית — אחרת הסכום המקורי היה תלת-ספרתי. הספרה הנוספת (ספרת ה-4) תמיד 0, ולכן מתעלמים ממנה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_030__01-male",
+      "hints-2_030__02-shared"
+    ]
+  },
+  {
+    "id": "hints-2_030_female",
+    "source_text": "שימי לב, קיבלנו 2 ספרות, אבל התוצאה צריכה להיות ספרת ה-2 של הסכום של שלושת המספרים, ולכן היא צריכה להיות חד-ספרתית — אחרת הסכום המקורי היה תלת-ספרתי. הספרה הנוספת (ספרת ה-4) תמיד 0, ולכן מתעלמים ממנה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_030__01-female",
+      "hints-2_030__02-shared"
+    ]
+  },
+  {
+    "id": "hints-2_031",
+    "source_text": "תחבר את המספרים כמו שעשית בתרגילי החיבור בטור.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_031__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_031_female",
+    "source_text": "תחברי את המספרים כמו שעשית בתרגילי החיבור בטור.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_031__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_032",
+    "source_text": "תתחיל מלפצל את הכניסות לכל הספרות שלהן.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_032__01-male"
+    ]
+  },
+  {
+    "id": "hints-2_032_female",
+    "source_text": "תתחילי מלפצל את הכניסות לכל הספרות שלהן.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_032__01-female"
+    ]
+  },
+  {
+    "id": "hints-2_033",
+    "source_text": "אתה יכול לחבר את ספרות האחדות אחת לשנייה בעזרת fullAdder. אל תשכח את הכניסה הנוספת (הנשיאה הקודמת).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_033__01-male",
+      "hints-2_033__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_033_female",
+    "source_text": "את יכולה לחבר את ספרות האחדות אחת לשנייה בעזרת fullAdder. אל תשכחי את הכניסה הנוספת (הנשיאה הקודמת).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_033__01-female",
+      "hints-2_033__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_034",
+    "source_text": "אדגים בשבילך: אפצל את שני המספרים לספרות, ואחבר את שתי ספרות האחדות יחד עם הנשיאה הנכנסת בעזרת fullAdder. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_034__01-male",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_034_female",
+    "source_text": "אדגים בשבילך: אפצל את שני המספרים לספרות, ואחבר את שתי ספרות האחדות יחד עם הנשיאה הנכנסת בעזרת fullAdder. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_034__01-female",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_035",
+    "source_text": "כמו בחיבור בטור, ספרת האחדות של הסכום היא כבר ספרת האחדות של התוצאה. את ספרת ה-2 (הנשיאה) אתה צריך לשמור בשביל הפעולה הבאה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_035__01-shared",
+      "hints-2_035__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_035_female",
+    "source_text": "כמו בחיבור בטור, ספרת האחדות של הסכום היא כבר ספרת האחדות של התוצאה. את ספרת ה-2 (הנשיאה) את צריכה לשמור בשביל הפעולה הבאה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_035__01-shared",
+      "hints-2_035__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_036",
+    "source_text": "אוציא את ספרת האחדות של הסכום ליציאה: אחבר את יציאת ה-sum של ה-fullAdder לספרת האחדות של בס הסכום (דרך מאחד). (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_036__01-shared",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_036_female",
+    "source_text": "אוציא את ספרת האחדות של הסכום ליציאה: אחבר את יציאת ה-sum של ה-fullAdder לספרת האחדות של בס הסכום (דרך מאחד). (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_036__01-shared",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_037",
+    "source_text": "עכשיו אתה צריך לחשב את הספרה הבאה. חבר את שתי הספרות הבאות של המספרים, אבל אל תשכח להוסיף עליהן את הנשיאה מהפעולה הקודמת — שוב בעזרת fullAdder.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_037__01-male",
+      "hints-2_037__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_037_female",
+    "source_text": "עכשיו את צריכה לחשב את הספרה הבאה. חברי את שתי הספרות הבאות של המספרים, אבל אל תשכחי להוסיף עליהן את הנשיאה מהפעולה הקודמת — שוב בעזרת fullAdder.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_037__01-female",
+      "hints-2_037__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_038",
+    "source_text": "אבצע את החיבור של הספרה הבאה: fullAdder שמחבר את שתי הספרות הבאות עם הנשיאה מהקודם, ואוציא את ה-sum שלו לספרה הבאה של בס הסכום. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_038__01-shared",
+      "hints-2_021__02-male"
+    ]
+  },
+  {
+    "id": "hints-2_038_female",
+    "source_text": "אבצע את החיבור של הספרה הבאה: fullAdder שמחבר את שתי הספרות הבאות עם הנשיאה מהקודם, ואוציא את ה-sum שלו לספרה הבאה של בס הסכום. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_038__01-shared",
+      "hints-2_021__02-female"
+    ]
+  },
+  {
+    "id": "hints-2_039",
+    "source_text": "מכאן ממשיכים הלאה באותו אופן עד הספרה האחרונה. הנשיאה האחרונה היא הספרה המובילה של הסכום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_039__01-single",
+      "hints-2_039__02-single"
+    ]
+  },
+  {
+    "id": "hints-2_028_female",
+    "source_text": "מה לדעתך צריך לעשות להם?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-2_028__01-female"
+    ]
+  }
+]

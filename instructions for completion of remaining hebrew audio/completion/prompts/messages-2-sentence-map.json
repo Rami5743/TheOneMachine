@@ -1,0 +1,751 @@
+[
+  {
+    "id": "messages-2_001",
+    "source_text": "כניסת פורט In3",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_001__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_002",
+    "source_text": "כניסת פורט In3 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_002__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_003",
+    "source_text": "יציאת פורט Out0 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_003__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_004",
+    "source_text": "יציאת פורט Out0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_004__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_005",
+    "source_text": "יציאת פורט Out1 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_005__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_006",
+    "source_text": "יציאת פורט Out1",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_006__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_007",
+    "source_text": "יציאת פורט Out2 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_007__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_008",
+    "source_text": "יציאת פורט Out2",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_008__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_009",
+    "source_text": "יציאת פורט Out3 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_009__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_010",
+    "source_text": "יציאת פורט Out3",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_010__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_011",
+    "source_text": "כניסת הפקודה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_011__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_012",
+    "source_text": "כניסת הקלט פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_012__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_013",
+    "source_text": "יציאת A פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_013__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_014",
+    "source_text": "יציאת PC פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_014__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_015",
+    "source_text": "יציאת הפלט פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_015__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_016",
+    "source_text": "יציאת הכתיבה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_016__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_017",
+    "source_text": "יציאת D פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_017__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_018",
+    "source_text": "יציאת *A פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_018__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_019",
+    "source_text": "כניסת כתובת הקריאה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_019__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_020",
+    "source_text": "כניסת כתובת הקריאה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_020__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_021",
+    "source_text": "כניסת כתובת הכתיבה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_021__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_022",
+    "source_text": "כניסת כתובת הכתיבה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_022__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_023",
+    "source_text": "יציאה 1 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_023__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_024",
+    "source_text": "יציאה 1 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_024__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_025",
+    "source_text": "יציאה 2 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_025__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_026",
+    "source_text": "יציאה 2 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_026__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_027",
+    "source_text": "יציאה 3 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_027__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_028",
+    "source_text": "יציאה 3 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_028__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_029",
+    "source_text": "יציאה 4 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_029__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_030",
+    "source_text": "יציאה 4 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_030__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_031",
+    "source_text": "כניסה 1 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_031__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_032",
+    "source_text": "כניסה 1 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_032__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_033",
+    "source_text": "כניסה 2 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_033__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_034",
+    "source_text": "כניסה 2 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_034__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_035",
+    "source_text": "כניסה 3 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_035__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_036",
+    "source_text": "כניסה 3 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_036__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_037",
+    "source_text": "כניסה 4 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_037__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_038",
+    "source_text": "כניסה 4 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_038__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_039",
+    "source_text": "חזרה לתפריט ההסברים",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_039__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_040",
+    "source_text": "זהו פיילוט ראשוני של לומדה לפי הקורס",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_040__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_041",
+    "source_text": "מטרת הלומדה היא להנגיש באופן פשוט וחווייתי את התשובה לשאלה \"איך בונים מחשב?\". הלומדה מיועדת לקהל רחב עם התמקדות בילדים ובני נוער. מתחת לגיל 10 מומלץ ליווי מבוגר. הלומדה מתאימה גם לבוגרים, אבל אם יש לכם את הבגרות והקשב ללמוד קורס ברמה אוניברסיטאית, עדיף ללמוד את",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_041__01-single",
+      "messages-2_041__02-single",
+      "messages-2_041__03-single",
+      "messages-2_041__04-single"
+    ]
+  },
+  {
+    "id": "messages-2_042",
+    "source_text": "הקורס המקורי באתר קמפוס.il",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_042__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_043",
+    "source_text": "ולבוא לבקר כאן, בשביל החוויה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_043__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_044",
+    "source_text": "יצירת הלומדה היא באישור יוצרי הקורס המקורי",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_044__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_045",
+    "source_text": ", אך הם אינם נושאים בכל אחריות לתוכן הלומדה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_045__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_046",
+    "source_text": "העלילה בלומדה שואבת השראה מאירועים היסטוריים, אך היא בדיונית לחלוטין. אל תשתמשו בה כדי ללמוד היסטוריה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_046__01-single",
+      "messages-2_046__02-single"
+    ]
+  },
+  {
+    "id": "messages-2_047",
+    "source_text": "אשמח לשמוע הערות ב־",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_047__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_048",
+    "source_text": "דף זה עדיין לא מוכן.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_048__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_049",
+    "source_text": "הפעולה בלתי הפיכה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_049__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_050",
+    "source_text": "חזרה לדף הפקודות",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_050__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_051",
+    "source_text": "הרגיסטרים של המעבד",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_051__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_052",
+    "source_text": "שלושת הרגיסטרים הראשונים של הזיכרון",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_052__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_053",
+    "source_text": "רוצה לבדוק כרטיסים?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_053__01-male"
+    ]
+  },
+  {
+    "id": "messages-2_054",
+    "source_text": "לנקות את ההתקדמות בדף הפקודות?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_054__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_055",
+    "source_text": "הפעולה תמחק את כל מה שכתבת בדף ותחזיר אותו לפקודה הראשונה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_055__01-male"
+    ]
+  },
+  {
+    "id": "messages-2_056",
+    "source_text": "הבדיקה הצליחה. סיימת את כל הפקודות!",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_056__01-shared",
+      "messages-2_056__02-male"
+    ]
+  },
+  {
+    "id": "messages-2_057",
+    "source_text": "אפשר לראות את הפתרון המלא, פקודה אחר פקודה, על הדף עצמו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_057__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_058",
+    "source_text": "חזור למשימה הראשית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_058__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_059",
+    "source_text": "שמירה בשם חדש",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_059__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_060",
+    "source_text": "אתה יכול לשמור את התוכנות שלך כדי שתוכל להשתמש אחר כך בהן או בחלקים מהן.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_060__01-male"
+    ]
+  },
+  {
+    "id": "messages-2_060_female",
+    "source_text": "את יכולה לשמור את התוכנות שלך כדי שתוכלי להשתמש אחר כך בהן או בחלקים מהן.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_060__01-female"
+    ]
+  },
+  {
+    "id": "messages-2_061",
+    "source_text": "רוצה לשמור את הפתרון שלך?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_061__01-male"
+    ]
+  },
+  {
+    "id": "messages-2_062",
+    "source_text": ", לא הפתרון שמוצג עכשיו על הדף.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_062__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_063",
+    "source_text": "לכל תוכנה שם משלה. שם שכבר תפוס לא יתקבל.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_063__01-single",
+      "messages-2_063__02-single"
+    ]
+  },
+  {
+    "id": "messages-2_064",
+    "source_text": "איך לקרוא לתוכנה הזאת?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_064__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_065",
+    "source_text": "עכשיו תוכל להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאתה כותב תוכנות. תוכל לחזור ולערוך את התוכנות שלך מתפריט \"התוכנות שלי\" למעלה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_065__01-male",
+      "messages-2_065__02-male"
+    ]
+  },
+  {
+    "id": "messages-2_065_female",
+    "source_text": "עכשיו תוכלי להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאת כותבת תוכנות. תוכלי לחזור ולערוך את התוכנות שלך מתפריט \"התוכנות שלי\" למעלה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_065__01-female",
+      "messages-2_065__02-female"
+    ]
+  },
+  {
+    "id": "messages-2_066",
+    "source_text": "יציאה בלי לשמור",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_066__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_067",
+    "source_text": "עדיין לא שמרת אף תוכנה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_067__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_068",
+    "source_text": "הטעינה לא מוחקת כלום מהדף: התוכנה נפתחת בחלונית לצד הדף, ואפשר לסמן בה ולהעתיק ממנה לדף.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_068__01-single"
+    ]
+  },
+  {
+    "id": "messages-2_053_female",
+    "source_text": "רוצה לבדוק כרטיסים?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_053__01-female"
+    ]
+  },
+  {
+    "id": "messages-2_055_female",
+    "source_text": "הפעולה תמחק את כל מה שכתבת בדף ותחזיר אותו לפקודה הראשונה.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_055__01-female"
+    ]
+  },
+  {
+    "id": "messages-2_056_female",
+    "source_text": "הבדיקה הצליחה. סיימת את כל הפקודות!",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_056__01-shared",
+      "messages-2_056__02-female"
+    ]
+  },
+  {
+    "id": "messages-2_061_female",
+    "source_text": "רוצה לשמור את הפתרון שלך?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-2_061__01-female"
+    ]
+  }
+]

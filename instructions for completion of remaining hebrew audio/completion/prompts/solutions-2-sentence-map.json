@@ -1,0 +1,520 @@
+[
+  {
+    "id": "solutions-2_001",
+    "source_text": "התוצאה של ה-ALU3 הולכת לשלושה מקומות בבת אחת: לכניסת הדאטה של שני הרגיסטרים - רק זה שהבקרה שלו דלוקה באמת ישמור אותה - והחוצה מהכרטיס, בתור המספר שנרשם ל-*A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_001__01-single"
+    ]
+  },
+  {
+    "id": "solutions-2_002",
+    "source_text": "ולבסוף שתי הכתובות יוצאות שלמות: מה שיש ב-A יוצא ישר מהרגיסטר, וה-PC0 מחובר לריסט של הכרטיס ומוציא את הספירה שלו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_002__01-single"
+    ]
+  },
+  {
+    "id": "solutions-2_003",
+    "source_text": "המחשב כולו הוא שלושה כרטיסים שכבר בנית: המעבד CPU0, זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו. אין כאן שום דבר נוסף - רק החיווט ביניהם.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_003__01-male",
+      "solutions-2_003__02-shared"
+    ]
+  },
+  {
+    "id": "solutions-2_004",
+    "source_text": "יציאת ה-PC של המעבד היא כתובת הקריאה של זיכרון התוכנה. זה כל מנגנון \"הבא את הפקודה הבאה\": ה-PC סופר, וזיכרון התוכנה מוציא את הפקודה שבכתובת הזאת.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_004__01-single",
+      "solutions-2_004__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_005",
+    "source_text": "והפקודה חוזרת למעבד, על נעצים מעל הלוח, אל כניסת הפקודה שלו. זאת הלולאה הראשונה של המחשב.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_005__01-single",
+      "solutions-2_005__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_006",
+    "source_text": "שתי כניסות כתיבת התוכנה של המחשב הולכות לזיכרון התוכנה כמו שהן: Prg-Adr לכתובת הכתיבה ו-Prg לדאטה. כניסת הריסט היא כניסת הבקרה שלו - ולכן כשהמחשב רץ הוא פשוט מתעלם משתיהן, בדיוק כמו שהדרישות אומרות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_006__01-single",
+      "solutions-2_006__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_007",
+    "source_text": "בצד השני של המעבד יושב זיכרון הדאטה: יציאת A היא הכתובת שלו, הפלט הוא הדאטה שנרשם אליו, וכבל הבקרה של המעבד אומר לו מתי לרשום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_007__01-single"
+    ]
+  },
+  {
+    "id": "solutions-2_008",
+    "source_text": "ומה שהזיכרון מוציא חוזר למעבד מתחת ללוח, לכניסת ה-*A שלו. זאת הלולאה השנייה, וכאן המחשב סגור: הוא מביא פקודה, מבצע אותה על מספר מהזיכרון, וכותב את התוצאה חזרה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_008__01-single",
+      "solutions-2_008__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_009",
+    "source_text": "נשארו הפורטים: ארבע הכניסות In0-In3 נכנסות לפורטי הכניסה של הזיכרון, וארבעת פורטי היציאה שלו יוצאים אל Out0-Out3. דרכם המחשב מדבר עם העולם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_009__01-single",
+      "solutions-2_009__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_010",
+    "source_text": "כל הזיכרון עצמו הוא RAM1024 אחד — 1024 רגיסטרים, בדיוק מה שצריך. כל מה שנשאר זה להחליט איזו כתובת מגיעה אליו ומה יוצא ממנו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_010__01-single",
+      "solutions-2_010__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_011",
+    "source_text": "לזיכרון יש כניסת כתובת אחת, ולנו יש שתיים. MUX16 פותר את זה: כתובת הקריאה נכנסת אליו בכניסה הראשונה, כתובת הכתיבה בשנייה, וכניסת הבקרה של הכרטיס היא זו שבוחרת. כשהבקרה 0 עוברת כתובת הקריאה, וכשהיא 1 עוברת כתובת הכתיבה — בדיוק ההתעלמות שהתבקשה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_011__01-single",
+      "solutions-2_011__02-single",
+      "solutions-2_011__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_012",
+    "source_text": "הכתובת שיצאה מה-MUX היא בס של 16, ול-RAM1024 יש כניסת כתובת של 10. מפצל חותך אותה: עשרת הביטים האחרונים הולכים לזיכרון, ושישה הביטים הראשונים לא מחוברים לכלום — הכרטיס מתעלם מהם, בדיוק כמו שנכתב בדרישות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_012__01-single",
+      "solutions-2_012__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_013",
+    "source_text": "הדאטה וכניסת הבקרה נכנסות ל-RAM1024 כמו שהן. הבקרה עושה כאן שתי עבודות באותו רגע: היא זו שפותחת את הזיכרון לכתיבה, והיא זו שכבר בחרה למעלה שהכתובת שתגיע אליו היא כתובת הכתיבה. כך הכתיבה תמיד נוחתת במקום הנכון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_013__01-single",
+      "solutions-2_013__02-single",
+      "solutions-2_013__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_014",
+    "source_text": "נשארה היציאה. בזמן כתיבה הכרטיס צריך להוציא 0, ולכן MUX16 שני יושב על היציאה: בכניסה הראשונה שלו מה שיצא מהזיכרון, הכניסה השנייה שלו לא מחוברת לכלום — כלומר 0 — ואותה כניסת בקרה בוחרת. בקרה 0 מוציאה את מה שקראנו, בקרה 1 מוציאה 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_014__01-single",
+      "solutions-2_014__02-single",
+      "solutions-2_014__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_015",
+    "source_text": "אותו רעיון שוב, בגדול. בס הכתובת הוא 16 ביטים, אבל הכרטיס קורא רק את אחד עשר האחרונים - חמשת הראשונים פשוט לא מחוברים לכלום. מבין האחד עשר, כל מה שצריך כדי להחליט לאן פונים זה הביט הראשון (העליון). לכן המפצל חותך שלושה חלקים: עשרת הביטים האחרונים, שהם בדיוק הכתובת של ה-RAM1024, הביט שמעליהם לחוד, וחמשת הביטים הראשונים שנזרקים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_015__01-single",
+      "solutions-2_015__02-single",
+      "solutions-2_015__03-single",
+      "solutions-2_015__04-single"
+    ]
+  },
+  {
+    "id": "solutions-2_016",
+    "source_text": "ה-Ports צריך כתובת של 3 ביטים בלבד, אז מפצלים שוב: מאותם עשרה ביטים לוקחים את שלושת האחרונים ושולחים אותם אליו. שים לב שאותו בס עצמו הולך גם ל-RAM1024 במלואו — אף אחד מהם לא מפריע לשני, כי בכל רגע רק אחד מהם באמת פעיל.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_016__01-shared",
+      "solutions-2_016__02-male"
+    ]
+  },
+  {
+    "id": "solutions-2_016_female",
+    "source_text": "ה-Ports צריך כתובת של 3 ביטים בלבד, אז מפצלים שוב: מאותם עשרה ביטים לוקחים את שלושת האחרונים ושולחים אותם אליו. שימי לב שאותו בס עצמו הולך גם ל-RAM1024 במלואו — אף אחד מהם לא מפריע לשני, כי בכל רגע רק אחד מהם באמת פעיל.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_016__01-shared",
+      "solutions-2_016__02-female"
+    ]
+  },
+  {
+    "id": "solutions-2_017",
+    "source_text": "הכתיבה: DMux מעביר את ביט הבקרה רק לכרטיס שאליו פונים — לזיכרון הרגיל כשהביט הראשון 0, ול-Ports כשהוא 1. כניסת הדאטה מגיעה לשניהם במקביל; רק מי שקיבל את הבקרה באמת ישמור.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_017__01-single",
+      "solutions-2_017__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_018",
+    "source_text": "והקריאה, שוב, היא MUX16 שבוחר בין השניים לפי אותו ביט ראשון. שמונת הבסים של הפורטים ממשיכים החוצה כמו שהם — הם כבר עברו דרך ה-Ports.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_018__01-single",
+      "solutions-2_018__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_019",
+    "source_text": "בפנים זה בדיוק ה-RAM4 שכבר בנית: כניסת הדאטה מגיעה לכל ארבעת הרגיסטרים, DMux4Way מעביר את הבקרה רק לרגיסטר שהכתובת מצביעה עליו, ו-Mux4Way16 בוחר איזו יציאה יוצאת מהכרטיס.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_019__01-male"
+    ]
+  },
+  {
+    "id": "solutions-2_020",
+    "source_text": "והנה כל ההבדל: היציאה של כל רגיסטר הולכת גם ליציאה נוספת משלו. אלו הפורטים — הן מראות את התוכן של הרגיסטרים כל הזמן, בלי קשר לכתובת שנמצאת בכניסה, כך שמכשיר שמחובר לשם תמיד רואה מה כתוב ברגיסטר שלו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_020__01-single",
+      "solutions-2_020__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_021",
+    "source_text": "כאן אין בכלל רגיסטרים — אין מה לשמור, המכשירים שבחוץ מחזיקים את המידע בעצמם. כל מה שצריך זה לבחור אחת מארבע הכניסות, וזה בדיוק Mux4Way16: ארבע הכניסות נכנסות אליו, בס הכתובת הוא בס הבקרה שלו, ומה שיוצא ממנו הוא היציאה של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_021__01-single",
+      "solutions-2_021__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_022",
+    "source_text": "כניסת הדאטה מגיעה לכל ארבעת הרגיסטרים במקביל. זה בסדר גמור — המידע עומד בכניסה של כולם, אבל רק מי שכניסת הבקרה שלו היא 1 באמת ישמור אותו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_022__01-single",
+      "solutions-2_022__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_023",
+    "source_text": "עכשיו הבקרה. כניסת הבקרה של הכרטיס נכנסת ל-DMux4Way — הכרטיס שבנינו כדי להעביר כניסה אחת לאחת מארבע יציאות. בס הכתובת משמש בתור בס הבקרה שלו, ולכן בדיוק אחת מארבע היציאות שלו מקבלת את הבקרה וכל השאר מקבלות 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_023__01-single",
+      "solutions-2_023__02-single",
+      "solutions-2_023__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_024",
+    "source_text": "כל יציאה של ה-DMux4Way הולכת לכניסת הבקרה של רגיסטר אחר. כך, כשהבקרה 1, נכתב רק הרגיסטר שהכתובת מצביעה עליו — וכל השאר שומרים על מה שיש להם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_024__01-single",
+      "solutions-2_024__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_025",
+    "source_text": "נשארה הקריאה, והיא בדיוק ההפך: Mux4Way16 מקבל את ארבע היציאות ובוחר אחת מהן לפי אותו בס בקרה. מה שיוצא ממנו הוא היציאה של הכרטיס — מה ששמור בכתובת שביקשנו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_025__01-single",
+      "solutions-2_025__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_026",
+    "source_text": "ה-RAM16 בנוי בדיוק כמו ה-RAM4, רק שבמקום ארבעה רגיסטרים יש בתוכו ארבעה כרטיסי RAM4 — וכל אחד מהם כבר יודע לטפל בכתובת משלו. לכן קודם כל מפצלים את בס הכתובת (4 ביטים) לשניים: 2 הביטים התחתונים הם הכתובת שבתוך הכרטיס, ושני הביטים העליונים בוחרים לאיזה מארבעת הכרטיסים פונים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_026__01-single",
+      "solutions-2_026__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_027",
+    "source_text": "2 ביטי הכתובת הפנימיים מגיעים לכל ארבעת ה-RAM4 במקביל. כל אחד מהם מסתכל על אותה כתובת פנימית — ורק אחד מהם באמת יופעל.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_027__01-single",
+      "solutions-2_027__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_028",
+    "source_text": "כניסת הדאטה מגיעה לכל ארבעת הכרטיסים במקביל. זה בסדר גמור — המידע עומד בכניסה של כולם, אבל רק מי שכניסת הבקרה שלו היא 1 באמת ישמור אותו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_028__01-single",
+      "solutions-2_022__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_029",
+    "source_text": "עכשיו הבקרה. כניסת הבקרה של הכרטיס נכנסת ל-DMux4Way — הכרטיס שבנינו כדי להעביר כניסה אחת לאחת מארבע יציאות. שני ביטי הבחירה משמשים בתור בס הבקרה שלו, ולכן בדיוק אחת מארבע היציאות שלו מקבלת את הבקרה וכל השאר מקבלות 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_023__01-single",
+      "solutions-2_023__02-single",
+      "solutions-2_029__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_030",
+    "source_text": "כל יציאה של ה-DMux4Way הולכת לכניסת הבקרה של כרטיס אחר. כך, כשהבקרה 1, נכתב רק הכרטיס שהכתובת מצביעה עליו — וכל השאר שומרים על מה שיש להם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_030__01-single",
+      "solutions-2_030__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_031",
+    "source_text": "זה בדיוק כמו RAM16 אלא שבמקום RAM4 משתמשים ב-RAM16",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_031__01-single"
+    ]
+  },
+  {
+    "id": "solutions-2_032",
+    "source_text": "זה בדיוק כמו RAM64 אלא שבמקום RAM16 משתמשים ב-RAM64",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_032__01-single"
+    ]
+  },
+  {
+    "id": "solutions-2_033",
+    "source_text": "זה בדיוק כמו RAM256 אלא שבמקום RAM64 משתמשים ב-RAM256",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_033__01-single"
+    ]
+  },
+  {
+    "id": "solutions-2_034",
+    "source_text": "כמו בחיבור ארוך בעמודות — קודם מפצלים כל אחד משני המספרים ל-4 הספרות שלו בעזרת מפצל, כדי לעבוד על כל עמודה (ספרה) בנפרד. עובדים מלמטה למעלה: ספרת האחדות למטה, הספרה המשמעותית ביותר למעלה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_034__01-single",
+      "solutions-2_034__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_035",
+    "source_text": "מתחילים מעמודת האחדות (למטה). מחברים את שתי ספרות האחדות יחד עם ספרת הנשיאה שנכנסת לכרטיס, בעזרת fullAdder — בדיוק שלוש הספרות שהוא יודע לחבר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_035__01-single",
+      "solutions-2_035__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_036",
+    "source_text": "התוצאה של החיבור הזה היא ספרה אחת ועוד נשיאה. הספרה שיצאה היא ספרת האחדות של התוצאה הסופית — אותה מחזירים לספרת האחדות (התחתונה) של בס הסכום. את הנשיאה מעבירים הלאה לעמודה הבאה, זו שמעל.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_036__01-single",
+      "solutions-2_036__02-single",
+      "solutions-2_036__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_037",
+    "source_text": "עכשיו העמודה השנייה, זו שמעל האחדות: מחברים את שתי הספרות השניות של המספרים יחד עם הנשיאה שקיבלנו מעמודת האחדות, שוב בעזרת fullAdder. הספרה שיוצאת ממנו היא הספרה השנייה של התוצאה (מחזירים אותה לבס הסכום), והנשיאה שלו ממשיכה לעמודה שמעליה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_037__01-single",
+      "solutions-2_037__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_038",
+    "source_text": "ממשיכים באותו אופן, עמודה-עמודה כלפי מעלה, עד הספרה השמאלית ביותר — כל fullAdder מקבל את שתי הספרות שלו ואת הנשיאה מהעמודה שמתחתיו, ומעביר את הנשיאה שלו כלפי מעלה. כך שרשרת של ארבעה fullAdder-ים מכסה את כל ארבע הספרות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_038__01-single",
+      "solutions-2_038__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_039",
+    "source_text": "מאחדים בחזרה את ארבע הספרות שיצאו מהמחברים לבס אחד — אלה ארבע הספרות הימניות של התוצאה. הנשיאה האחרונה, זו שיוצאת מהמחבר של הספרה השמאלית ביותר (העליון), היא הספרה החמישית והשמאלית ביותר של התוצאה — ואותה מוציאים מהיציאה הבודדת של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_039__01-single",
+      "solutions-2_039__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_040",
+    "source_text": "בדיוק כמו בחיבור ארוך — רק שהפעם כל \"ספרה\" היא בעצם קבוצה של 4 ביטים. מפצלים כל אחד משני המספרים לארבע קבוצות של 4 ביטים בעזרת מפצל. קבוצת האחדות (4 הביטים התחתונים) למטה, הקבוצה המשמעותית ביותר למעלה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_040__01-single",
+      "solutions-2_040__02-single",
+      "solutions-2_040__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_041",
+    "source_text": "מתחילים מקבוצת האחדות (למטה): מחברים את שתי קבוצות ה-4 התחתונות בעזרת Add4 — הכרטיס שכבר בנינו שיודע לחבר שני מספרים בני 4 ספרות. אין כאן נשיאה נכנסת (Add16 לא מקבל נשיאה), אז את כניסת הנשיאה של ה-Add4 הזה משאירים לא מחוברת (0).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_041__01-single",
+      "solutions-2_041__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_042",
+    "source_text": "יציאת הסכום (4 ביטים) של ה-Add4 הזה היא קבוצת האחדות של התוצאה — מחזירים אותה לקבוצה התחתונה של בס הסכום. יציאת הנשיאה שלו היא הנשיאה שעוברת הלאה לקבוצה הבאה (כלפי מעלה).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_042__01-single",
+      "solutions-2_042__02-single"
+    ]
+  },
+  {
+    "id": "solutions-2_043",
+    "source_text": "ממשיכים כך קבוצה-קבוצה כלפי מעלה עד הקבוצה המשמעותית ביותר. שרשרת של ארבעה Add4 מכסה את כל 16 הביטים. הנשיאה האחרונה — היוצאת מה-Add4 העליון — היא הספרה ה-17, ואותה פשוט מתעלמים ממנה (משאירים אותה לא מחוברת).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_043__01-single",
+      "solutions-2_043__02-single",
+      "solutions-2_043__03-single"
+    ]
+  },
+  {
+    "id": "solutions-2_044",
+    "source_text": "מאחדים בחזרה את ארבע קבוצות הסכום (4 ביטים כל אחת) לבס אחד ברוחב 16 בעזרת מאחד — זו התוצאה הסופית, ואותה מוציאים מיציאת הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_044__01-single"
+    ]
+  },
+  {
+    "id": "solutions-2_003_female",
+    "source_text": "המחשב כולו הוא שלושה כרטיסים שכבר בנית: המעבד CPU0, זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו. אין כאן שום דבר נוסף - רק החיווט ביניהם.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_003__01-female",
+      "solutions-2_003__02-shared"
+    ]
+  },
+  {
+    "id": "solutions-2_019_female",
+    "source_text": "בפנים זה בדיוק ה-RAM4 שכבר בנית: כניסת הדאטה מגיעה לכל ארבעת הרגיסטרים, DMux4Way מעביר את הבקרה רק לרגיסטר שהכתובת מצביעה עליו, ו-Mux4Way16 בוחר איזו יציאה יוצאת מהכרטיס.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-2_019__01-female"
+    ]
+  }
+]

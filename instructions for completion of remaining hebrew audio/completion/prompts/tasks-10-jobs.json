@@ -1,0 +1,875 @@
+[
+  {
+    "id": "tasks-10_001__01-single",
+    "wav": "tasks-10_001__01-single.wav",
+    "original": "ה-ALU4 הוא כרטיס עם 4 כניסות ו-3 יציאות.",
+    "spoken_text": "ה-ALU4 הוא כרטיס עם 4 כניסות ו-3 יציאות.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_001"
+  },
+  {
+    "id": "tasks-10_001__02-single",
+    "wav": "tasks-10_001__02-single.wav",
+    "original": "הוא זהה בפעולתו ל-ALU3, אבל בנוסף מוציא עוד 2 יציאות למטה: האחת (ng) זהה לביט הראשון בבס היציאה של ה-ALU3, והשנייה (zr) היא ביט שהוא 1 אם כל היציאה של ה-ALU3 היא 0, ו-0 אחרת.",
+    "spoken_text": "הוא זהה בפעולתו ל-ALU3, אבל בנוסף מוציא עוד 2 יציאות למטה: האחת (ng) זהה לביט הראשון בבַּס היציאה של ה-ALU3, והשנייה (zr) היא ביט שהוא 1 אם כל היציאה של ה-ALU3 היא 0, ו-0 אחרת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_001"
+  },
+  {
+    "id": "tasks-10_002__01-single",
+    "wav": "tasks-10_002__01-single.wav",
+    "original": "ה-RAM4 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "spoken_text": "ה-RAM4 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_002"
+  },
+  {
+    "id": "tasks-10_002__02-single",
+    "wav": "tasks-10_002__02-single.wav",
+    "original": "ה-RAM4 מכיל 4 רגיסטרים.",
+    "spoken_text": "ה-RAM4 מכיל 4 רֶגִיסְטֶרִים.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_002"
+  },
+  {
+    "id": "tasks-10_003__01-single",
+    "wav": "tasks-10_003__01-single.wav",
+    "original": "1. כניסת דאטה - בס של 16 ביטים עם המידע שאנחנו רוצים לשמור בזיכרון",
+    "spoken_text": "1. כניסת דאטה - בַּס של 16 ביטים עם המידע שאנחנו רוצים לשמור בזיכרון",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_003"
+  },
+  {
+    "id": "tasks-10_004__01-single",
+    "wav": "tasks-10_004__01-single.wav",
+    "original": "2. כניסת הכתובת - בס של 2 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "spoken_text": "2. כניסת הכתובת - בַּס של 2 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_004"
+  },
+  {
+    "id": "tasks-10_005__01-single",
+    "wav": "tasks-10_005__01-single.wav",
+    "original": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו",
+    "spoken_text": "3. כניסת בקרה - קַבֶּל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_005"
+  },
+  {
+    "id": "tasks-10_006__01-single",
+    "wav": "tasks-10_006__01-single.wav",
+    "original": "בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "spoken_text": "בַּס של 16 ביטים שמוציא את מה שכתוב ברֶגִיסְטֶר שבחרנו.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_006"
+  },
+  {
+    "id": "tasks-10_007__01-male",
+    "wav": "tasks-10_007__01-male.wav",
+    "original": "שים לב, לבס הכתובת יש 4 אפשרויות.",
+    "spoken_text": "שים לב, לבַּס הכתובת יש 4 אפשרויות.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_007"
+  },
+  {
+    "id": "tasks-10_007__02-shared",
+    "wav": "tasks-10_007__02-shared.wav",
+    "original": "כך שזה מתאים למספר הרגיסטרים.",
+    "spoken_text": "כך שזה מתאים למספר הרֶגִיסְטֶרִים.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_007"
+  },
+  {
+    "id": "tasks-10_007__03-male",
+    "wav": "tasks-10_007__03-male.wav",
+    "original": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "spoken_text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_007"
+  },
+  {
+    "id": "tasks-10_007__01-female",
+    "wav": "tasks-10_007__01-female.wav",
+    "original": "שימי לב, לבס הכתובת יש 4 אפשרויות.",
+    "spoken_text": "שימי לב, לבַּס הכתובת יש 4 אפשרויות.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_007_female"
+  },
+  {
+    "id": "tasks-10_007__03-female",
+    "wav": "tasks-10_007__03-female.wav",
+    "original": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "spoken_text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_007_female"
+  },
+  {
+    "id": "tasks-10_008__01-single",
+    "wav": "tasks-10_008__01-single.wav",
+    "original": "ה-RAM16 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "spoken_text": "ה-RAM16 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_008"
+  },
+  {
+    "id": "tasks-10_008__02-single",
+    "wav": "tasks-10_008__02-single.wav",
+    "original": "ה-RAM16 מכיל 4 כרטיסי RAM4.",
+    "spoken_text": "ה-RAM16 מכיל 4 כרטיסי RAM4.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_008"
+  },
+  {
+    "id": "tasks-10_009__01-single",
+    "wav": "tasks-10_009__01-single.wav",
+    "original": "2. כניסת הכתובת - בס של 4 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "spoken_text": "2. כניסת הכתובת - בַּס של 4 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_009"
+  },
+  {
+    "id": "tasks-10_010__01-male",
+    "wav": "tasks-10_010__01-male.wav",
+    "original": "שים לב, לבס הכתובת יש 16 אפשרויות.",
+    "spoken_text": "שים לב, לבַּס הכתובת יש 16 אפשרויות.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_010"
+  },
+  {
+    "id": "tasks-10_010__01-female",
+    "wav": "tasks-10_010__01-female.wav",
+    "original": "שימי לב, לבס הכתובת יש 16 אפשרויות.",
+    "spoken_text": "שימי לב, לבַּס הכתובת יש 16 אפשרויות.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_010_female"
+  },
+  {
+    "id": "tasks-10_011__01-male",
+    "wav": "tasks-10_011__01-male.wav",
+    "original": "שים לב, אתה יכול לשלוח את שני הביטים האחרונים של הכתובת לכל ארבעת כרטיסי ה-RAM4.",
+    "spoken_text": "שים לב, אתה יכול לשלוח את שני הביטים האחרונים של הכתובת לכל ארבעת כרטיסי ה-RAM4.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011"
+  },
+  {
+    "id": "tasks-10_011__02-male",
+    "wav": "tasks-10_011__02-male.wav",
+    "original": "בדיוק כמו שאתה יכול לשלוח את כניסת הדאטה לארבעתם.",
+    "spoken_text": "בדיוק כמו שאתה יכול לשלוח את כניסת הדאטה לארבעתם.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011"
+  },
+  {
+    "id": "tasks-10_011__03-male",
+    "wav": "tasks-10_011__03-male.wav",
+    "original": "אתה רק צריך להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז אתה תכתוב רק לרגיסטר שאתה רוצה.",
+    "spoken_text": "אתה רק צריך להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז אתה תכתוב רק לרֶגִיסְטֶר שאתה רוֹצֶה.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011"
+  },
+  {
+    "id": "tasks-10_011__04-male",
+    "wav": "tasks-10_011__04-male.wav",
+    "original": "בסוף אתה גם צריך להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבל את התוכן של הרגיסטר שבחרת.",
+    "spoken_text": "בסוף אתה גם צריך להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבל את התוכן של הרֶגִיסְטֶר שֶׁבָּחַרְתָּ.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011"
+  },
+  {
+    "id": "tasks-10_011__01-female",
+    "wav": "tasks-10_011__01-female.wav",
+    "original": "שימי לב, את יכולה לשלוח את שני הביטים האחרונים של הכתובת לכל ארבעת כרטיסי ה-RAM4.",
+    "spoken_text": "שימי לב, את יכולה לשלוח את שני הביטים האחרונים של הכתובת לכל ארבעת כרטיסי ה-RAM4.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011_female"
+  },
+  {
+    "id": "tasks-10_011__02-female",
+    "wav": "tasks-10_011__02-female.wav",
+    "original": "בדיוק כמו שאת יכולה לשלוח את כניסת הדאטה לארבעתם.",
+    "spoken_text": "בדיוק כמו שאת יכולה לשלוח את כניסת הדאטה לארבעתם.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011_female"
+  },
+  {
+    "id": "tasks-10_011__03-female",
+    "wav": "tasks-10_011__03-female.wav",
+    "original": "את רק צריכה להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז את תכתבי רק לרגיסטר שאת רוצה.",
+    "spoken_text": "את רק צריכה להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז את תכתבי רק לרֶגִיסְטֶר שאת רוֹצָה.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011_female"
+  },
+  {
+    "id": "tasks-10_011__04-female",
+    "wav": "tasks-10_011__04-female.wav",
+    "original": "בסוף את גם צריכה להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבלי את התוכן של הרגיסטר שבחרת.",
+    "spoken_text": "בסוף את גם צריכה להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבלי את התוכן של הרֶגִיסְטֶר שֶׁבָּחַרְתְּ.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_011_female"
+  },
+  {
+    "id": "tasks-10_012__01-male",
+    "wav": "tasks-10_012__01-male.wav",
+    "original": "בשביל זה אתה משתמש ב-DMUX וב-MUX בדיוק כמו שעשית ב-RAM4",
+    "spoken_text": "בשביל זה אתה משתמש ב-דִי־מוּקְס וב-מוּקְס בדיוק כמו שֶׁעָשִׂיתָ ב-RAM4",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_012"
+  },
+  {
+    "id": "tasks-10_012__01-female",
+    "wav": "tasks-10_012__01-female.wav",
+    "original": "בשביל זה את משתמשת ב-DMUX וב-MUX בדיוק כמו שעשית ב-RAM4",
+    "spoken_text": "בשביל זה את משתמשת ב-דִי־מוּקְס וב-מוּקְס בדיוק כמו שֶׁעָשִׂיתְ ב-RAM4",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_012_female"
+  },
+  {
+    "id": "tasks-10_013__01-single",
+    "wav": "tasks-10_013__01-single.wav",
+    "original": "ה-RAM64 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "spoken_text": "ה-RAM64 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_013"
+  },
+  {
+    "id": "tasks-10_013__02-single",
+    "wav": "tasks-10_013__02-single.wav",
+    "original": "ה-RAM64 מכיל 4 כרטיסי RAM16.",
+    "spoken_text": "ה-RAM64 מכיל 4 כרטיסי RAM16.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_013"
+  },
+  {
+    "id": "tasks-10_014__01-single",
+    "wav": "tasks-10_014__01-single.wav",
+    "original": "2. כניסת הכתובת - בס של 6 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "spoken_text": "2. כניסת הכתובת - בַּס של 6 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_014"
+  },
+  {
+    "id": "tasks-10_015__01-male",
+    "wav": "tasks-10_015__01-male.wav",
+    "original": "שים לב, לבס הכתובת יש 64 אפשרויות.",
+    "spoken_text": "שים לב, לבַּס הכתובת יש 64 אפשרויות.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_015"
+  },
+  {
+    "id": "tasks-10_015__01-female",
+    "wav": "tasks-10_015__01-female.wav",
+    "original": "שימי לב, לבס הכתובת יש 64 אפשרויות.",
+    "spoken_text": "שימי לב, לבַּס הכתובת יש 64 אפשרויות.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_015_female"
+  },
+  {
+    "id": "tasks-10_016__01-single",
+    "wav": "tasks-10_016__01-single.wav",
+    "original": "ה-RAM256 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "spoken_text": "ה-RAM256 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_016"
+  },
+  {
+    "id": "tasks-10_016__02-single",
+    "wav": "tasks-10_016__02-single.wav",
+    "original": "ה-RAM256 מכיל 4 כרטיסי RAM64.",
+    "spoken_text": "ה-RAM256 מכיל 4 כרטיסי RAM64.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_016"
+  },
+  {
+    "id": "tasks-10_017__01-single",
+    "wav": "tasks-10_017__01-single.wav",
+    "original": "2. כניסת הכתובת - בס של 8 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "spoken_text": "2. כניסת הכתובת - בַּס של 8 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_017"
+  },
+  {
+    "id": "tasks-10_018__01-male",
+    "wav": "tasks-10_018__01-male.wav",
+    "original": "שים לב, לבס הכתובת יש 256 אפשרויות.",
+    "spoken_text": "שים לב, לבַּס הכתובת יש 256 אפשרויות.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_018"
+  },
+  {
+    "id": "tasks-10_018__01-female",
+    "wav": "tasks-10_018__01-female.wav",
+    "original": "שימי לב, לבס הכתובת יש 256 אפשרויות.",
+    "spoken_text": "שימי לב, לבַּס הכתובת יש 256 אפשרויות.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_018_female"
+  },
+  {
+    "id": "tasks-10_019__01-single",
+    "wav": "tasks-10_019__01-single.wav",
+    "original": "ה-RAM1024 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "spoken_text": "ה-RAM1024 הוא כרטיס עם 3 כניסות ויציאה אחת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_019"
+  },
+  {
+    "id": "tasks-10_019__02-single",
+    "wav": "tasks-10_019__02-single.wav",
+    "original": "ה-RAM1024 מכיל 4 כרטיסי RAM256.",
+    "spoken_text": "ה-RAM1024 מכיל 4 כרטיסי RAM256.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_019"
+  },
+  {
+    "id": "tasks-10_020__01-single",
+    "wav": "tasks-10_020__01-single.wav",
+    "original": "2. כניסת הכתובת - בס של 10 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "spoken_text": "2. כניסת הכתובת - בַּס של 10 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_020"
+  },
+  {
+    "id": "tasks-10_021__01-male",
+    "wav": "tasks-10_021__01-male.wav",
+    "original": "שים לב, לבס הכתובת יש 1024 אפשרויות.",
+    "spoken_text": "שים לב, לבַּס הכתובת יש 1024 אפשרויות.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_021"
+  },
+  {
+    "id": "tasks-10_021__01-female",
+    "wav": "tasks-10_021__01-female.wav",
+    "original": "שימי לב, לבס הכתובת יש 1024 אפשרויות.",
+    "spoken_text": "שימי לב, לבַּס הכתובת יש 1024 אפשרויות.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_021_female"
+  },
+  {
+    "id": "tasks-10_022__01-single",
+    "wav": "tasks-10_022__01-single.wav",
+    "original": "כרטיס זה לא מכיל רגיסטרים.",
+    "spoken_text": "כרטיס זה לא מכיל רֶגִיסְטֶרִים.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_022"
+  },
+  {
+    "id": "tasks-10_022__02-single",
+    "wav": "tasks-10_022__02-single.wav",
+    "original": "הוא נותן למחשב לקרוא מידע שנותנים לו מכשירים חיצוניים.",
+    "spoken_text": "הוא נותן למחשב לקרוא מידע שנותנים לו מכשירים חיצוניים.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_022"
+  },
+  {
+    "id": "tasks-10_022__03-single",
+    "wav": "tasks-10_022__03-single.wav",
+    "original": "מבחינת המחשב זה יהיה כמו קריאה מזיכרון.",
+    "spoken_text": "מבחינת המחשב זה יהיה כמו קריאה מזיכרון.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_022"
+  },
+  {
+    "id": "tasks-10_023__01-single",
+    "wav": "tasks-10_023__01-single.wav",
+    "original": "יש לו כניסת כתובת שהיא בס ברוחב 2 (בדיוק כמו ל-RAM4) ו-4 כניסות שהם בס ברוחב 16, אלו הן הכניסות שיחוברו אל מכשירים חיצוניים.",
+    "spoken_text": "יש לו כניסת כתובת שהיא בַּס ברוחב 2 (בדיוק כמו ל-RAM4) ו-4 כניסות שהם בַּס ברוחב 16, אלו הן הכניסות שיחוברו אל מכשירים חיצוניים.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_023"
+  },
+  {
+    "id": "tasks-10_023__02-single",
+    "wav": "tasks-10_023__02-single.wav",
+    "original": "הן ממוספרות בשיטה הבינרית בין 00 ל-11.",
+    "spoken_text": "הן ממוספרות בשיטה הבינרית בין 00 ל-11.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_023"
+  },
+  {
+    "id": "tasks-10_024__01-single",
+    "wav": "tasks-10_024__01-single.wav",
+    "original": "יש לו יציאה אחת, גם היא בס ברוחב 16 שמראה מה יש בכניסה שמספרה הוא הכתובת שנכנסת.",
+    "spoken_text": "יש לו יציאה אחת, גם היא בַּס ברוחב 16 שמראה מה יש בכניסה שמספרה הוא הכתובת שנכנסת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_024"
+  },
+  {
+    "id": "tasks-10_025__01-single",
+    "wav": "tasks-10_025__01-single.wav",
+    "original": "ה-Ports מחבר את שני הכרטיסים הקודמים לבלוק אחד של 8 כתובות, וזה הבלוק שדרכו המחשב מדבר עם העולם.",
+    "spoken_text": "ה-Ports מחבר את שני הכרטיסים הקודמים לבלוק אחד של 8 כתובות, וזה הבלוק שדרכו המחשב מדבר עם העולם.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_025"
+  },
+  {
+    "id": "tasks-10_026__01-single",
+    "wav": "tasks-10_026__01-single.wav",
+    "original": "כניסת הכתובת שלו היא בס ברוחב 3, כך שיש לה 8 אפשרויות:",
+    "spoken_text": "כניסת הכתובת שלו היא בַּס ברוחב 3, כך שיש לה 8 אפשרויות:",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_026"
+  },
+  {
+    "id": "tasks-10_027__01-single",
+    "wav": "tasks-10_027__01-single.wav",
+    "original": "1. הכתובות 000 עד 011 הן ארבעת הרגיסטרים של ה-OPorts.",
+    "spoken_text": "1. הכתובות 000 עד 011 הן ארבעת הרֶגִיסְטֶרִים של ה-OPorts.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_027"
+  },
+  {
+    "id": "tasks-10_027__02-single",
+    "wav": "tasks-10_027__02-single.wav",
+    "original": "המחשב כותב אליהם, והמכשירים שבחוץ קוראים מהם ביציאות הנוספות.",
+    "spoken_text": "המחשב כותב אליהם, והמכשירים שבחוץ קוראים מהם ביציאות הנוספות.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_027"
+  },
+  {
+    "id": "tasks-10_028__01-single",
+    "wav": "tasks-10_028__01-single.wav",
+    "original": "2. הכתובות 100 עד 111 הן ארבע הכניסות של ה-IPorts.",
+    "spoken_text": "2. הכתובות 100 עד 111 הן ארבע הכניסות של ה-IPorts.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_028"
+  },
+  {
+    "id": "tasks-10_028__02-single",
+    "wav": "tasks-10_028__02-single.wav",
+    "original": "המכשירים שבחוץ מעבירים אליהן מידע, והמחשב רק קורא מהן.",
+    "spoken_text": "המכשירים שבחוץ מעבירים אליהן מידע, והמחשב רק קורא מהן.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_028"
+  },
+  {
+    "id": "tasks-10_028__03-single",
+    "wav": "tasks-10_028__03-single.wav",
+    "original": "אם המחשב ינסה לכתוב לכתובת כזאת פשוט לא יקרה כלום.",
+    "spoken_text": "אם המחשב ינסה לכתוב לכתובת כזאת פשוט לא יקרה כלום.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_028"
+  },
+  {
+    "id": "tasks-10_029__01-single",
+    "wav": "tasks-10_029__01-single.wav",
+    "original": "חוץ מזה הוא נראה בדיוק כמו כרטיס זיכרון רגיל: כניסת דאטה של 16 ביטים, כניסת כתובת, כניסת בקרה מלמעלה ויציאת דאטה אחת של 16 ביטים שמוציאה את מה שכתוב בכתובת שבחרנו.",
+    "spoken_text": "חוץ מזה הוא נראה בדיוק כמו כרטיס זיכרון רגיל: כניסת דאטה של 16 ביטים, כניסת כתובת, כניסת בקרה מלמעלה ויציאת דאטה אחת של 16 ביטים שמוציאה את מה שכתוב בכתובת שבחרנו.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_029"
+  },
+  {
+    "id": "tasks-10_030__01-single",
+    "wav": "tasks-10_030__01-single.wav",
+    "original": "זהו הזיכרון השלם של המחשב: ה-RAM1024 וה-Ports יחד, בכרטיס אחד.",
+    "spoken_text": "זהו הזיכרון השלם של המחשב: ה-RAM1024 וה-Ports יחד, בכרטיס אחד.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_030"
+  },
+  {
+    "id": "tasks-10_031__01-single",
+    "wav": "tasks-10_031__01-single.wav",
+    "original": "כניסת הכתובת שלו (Adr) היא בס ברוחב 16, אבל הכרטיס מתעלם מחמשת הביטים הראשונים של הכתובת.",
+    "spoken_text": "כניסת הכתובת שלו (Adr) היא בַּס ברוחב 16, אבל הכרטיס מתעלם מחמשת הביטים הראשונים של הכתובת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_031"
+  },
+  {
+    "id": "tasks-10_031__02-single",
+    "wav": "tasks-10_031__02-single.wav",
+    "original": "(הכנסנו אותם רק כדי שיהיה נוח לשלב אותו עם רכיבים אחרים במחשב)",
+    "spoken_text": "(הכנסנו אותם רק כדי שיהיה נוח לשלב אותו עם רכיבים אחרים במחשב)",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_031"
+  },
+  {
+    "id": "tasks-10_032__01-single",
+    "wav": "tasks-10_032__01-single.wav",
+    "original": "אחד עשר הביטים האחרונים הם הכתובת עצמה:",
+    "spoken_text": "אחד עשר הביטים האחרונים הם הכתובת עצמה:",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_032"
+  },
+  {
+    "id": "tasks-10_033__01-single",
+    "wav": "tasks-10_033__01-single.wav",
+    "original": "1. הכתובות 0 עד 1023, הן הכתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 0, אלו הן הכתובות של הרגיסטרים הרגילים של ה-RAM1024.",
+    "spoken_text": "1. הכתובות 0 עד 1023, הן הכתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 0, אלו הן הכתובות של הרֶגִיסְטֶרִים הרגילים של ה-RAM1024.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_033"
+  },
+  {
+    "id": "tasks-10_034__01-single",
+    "wav": "tasks-10_034__01-single.wav",
+    "original": "2. הכתובות 1024 עד 1031 הן הכתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "spoken_text": "2. הכתובות 1024 עד 1031 הן הכתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_034"
+  },
+  {
+    "id": "tasks-10_034__02-single",
+    "wav": "tasks-10_034__02-single.wav",
+    "original": "אלו הן הכתובות של שמונת הפורטים.",
+    "spoken_text": "אלו הן הכתובות של שמונת הפורטים.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_034"
+  },
+  {
+    "id": "tasks-10_035__01-single",
+    "wav": "tasks-10_035__01-single.wav",
+    "original": "מבחינת המחשב אין ביניהם שום הבדל - הוא פונה לכולם באותה דרך, עם כתובת.",
+    "spoken_text": "מבחינת המחשב אין ביניהם שום הבדל - הוא פונה לכולם באותה דרך, עם כתובת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_035"
+  },
+  {
+    "id": "tasks-10_035__02-single",
+    "wav": "tasks-10_035__02-single.wav",
+    "original": "ההבדל היחיד הוא שלארבע הכתובות האחרונות הוא לא יכול לכתוב, ואם ינסה פשוט לא יקרה כלום.",
+    "spoken_text": "ההבדל היחיד הוא שלארבע הכתובות האחרונות הוא לא יכול לכתוב, ואם ינסה פשוט לא יקרה כלום.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_035"
+  },
+  {
+    "id": "tasks-10_036__01-single",
+    "wav": "tasks-10_036__01-single.wav",
+    "original": "בנוסף לכניסות והיציאות הרגילות יש לכרטיס עוד 4 כניסות שהן הבסים שמובילים לארבעת הפורטים האחרונים ועוד 4 יציאות שהן הבסים שיוצאים מארבעת הפורטים הראשונים.",
+    "spoken_text": "בנוסף לכניסות והיציאות הרגילות יש לכרטיס עוד 4 כניסות שהן הבַּסִים שמובילים לארבעת הפורטים האחרונים ועוד 4 יציאות שהן הבַּסִים שיוצאים מארבעת הפורטים הראשונים.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_036"
+  },
+  {
+    "id": "tasks-10_037__01-shared",
+    "wav": "tasks-10_037__01-shared.wav",
+    "original": "שים לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "spoken_text": "שים לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_037"
+  },
+  {
+    "id": "tasks-10_037__02-male",
+    "wav": "tasks-10_037__02-male.wav",
+    "original": "אתה יכול להתעלם מהן.",
+    "spoken_text": "אתה יכול להתעלם מהן.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_037"
+  },
+  {
+    "id": "tasks-10_037__03-shared",
+    "wav": "tasks-10_037__03-shared.wav",
+    "original": "המחשב לא אמור לנסות לקרוא או לכתוב מהן, ואם הוא ינסה אז לא ייכתב כלום והקריאה תהיה - 0",
+    "spoken_text": "המחשב לא אמור לנסות לקרוא או לכתוב מהן, ואם הוא ינסה אז לא ייכתב כלום והקריאה תהיה - 0",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_037"
+  },
+  {
+    "id": "tasks-10_037__02-female",
+    "wav": "tasks-10_037__02-female.wav",
+    "original": "את יכולה להתעלם מהן.",
+    "spoken_text": "את יכולה להתעלם מהן.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_037_female"
+  },
+  {
+    "id": "tasks-10_038__01-shared",
+    "wav": "tasks-10_038__01-shared.wav",
+    "original": "יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "spoken_text": "יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_038"
+  },
+  {
+    "id": "tasks-10_039__01-single",
+    "wav": "tasks-10_039__01-single.wav",
+    "original": "Prg הוא זיכרון התוכנה של המחשב.",
+    "spoken_text": "Prg הוא זיכרון התוכנה של המחשב.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_039"
+  },
+  {
+    "id": "tasks-10_040__01-single",
+    "wav": "tasks-10_040__01-single.wav",
+    "original": "יש לו 2 כניסות כתובת ברוחב 16 ביטים כל אחת, אבל הוא מתייחס רק ל-10 הביטים האחרונים של הכתובת.",
+    "spoken_text": "יש לו 2 כניסות כתובת ברוחב 16 ביטים כל אחת, אבל הוא מתייחס רק ל-10 הביטים האחרונים של הכתובת.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_040"
+  },
+  {
+    "id": "tasks-10_040__02-single",
+    "wav": "tasks-10_040__02-single.wav",
+    "original": "אחת מכניסות הכתובת היא לכתיבה (WAdr) והשנייה לקריאה (RAdr).",
+    "spoken_text": "אחת מכניסות הכתובת היא לכתיבה (WAdr) והשנייה לקריאה (RAdr).",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_040"
+  },
+  {
+    "id": "tasks-10_040__03-single",
+    "wav": "tasks-10_040__03-single.wav",
+    "original": "יש לו גם כניסת בקרה וכניסת דאטה.",
+    "spoken_text": "יש לו גם כניסת בקרה וכניסת דאטה.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_040"
+  },
+  {
+    "id": "tasks-10_041__01-single",
+    "wav": "tasks-10_041__01-single.wav",
+    "original": "אם כניסת הבקרה היא 0, הוא מתעלם מכתובת הכתיבה ומוציא את הערך של הרגיסטר שנמצא בכתובת הקריאה.",
+    "spoken_text": "אם כניסת הבקרה היא 0, הוא מתעלם מכתובת הכתיבה ומוציא את הערך של הרֶגִיסְטֶר שנמצא בכתובת הקריאה.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_041"
+  },
+  {
+    "id": "tasks-10_042__01-single",
+    "wav": "tasks-10_042__01-single.wav",
+    "original": "אם כניסת הבקרה היא 1 הוא מתעלם מכתובת הקריאה וכותב לרגיסטר שנמצא בכתובת הכתיבה.",
+    "spoken_text": "אם כניסת הבקרה היא 1 הוא מתעלם מכתובת הקריאה וכותב לרֶגִיסְטֶר שנמצא בכתובת הכתיבה.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_042"
+  },
+  {
+    "id": "tasks-10_042__02-single",
+    "wav": "tasks-10_042__02-single.wav",
+    "original": "במקרה זה הוא מוציא 0.",
+    "spoken_text": "במקרה זה הוא מוציא 0.",
+    "gender": "single",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_042"
+  },
+  {
+    "id": "tasks-10_043__01-male",
+    "wav": "tasks-10_043__01-male.wav",
+    "original": "כתוב תוכנה שסופרת ללא הגבלה.",
+    "spoken_text": "כתוב תוכנה שסופרת ללא הגבלה.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_043"
+  },
+  {
+    "id": "tasks-10_043__02-shared",
+    "wav": "tasks-10_043__02-shared.wav",
+    "original": "היא צריכה להציג את כל המספרים החל מ-0 בפורט Out0 ולהוסיף 1 כל פעם.",
+    "spoken_text": "היא צריכה להציג את כל המספרים החל מ-0 בפורט Out0 ולהוסיף 1 כל פעם.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_043"
+  },
+  {
+    "id": "tasks-10_043__03-shared",
+    "wav": "tasks-10_043__03-shared.wav",
+    "original": "היא לא צריכה לעצור אף פעם.",
+    "spoken_text": "היא לא צריכה לעצור אף פעם.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_043"
+  },
+  {
+    "id": "tasks-10_043__01-female",
+    "wav": "tasks-10_043__01-female.wav",
+    "original": "כתבי תוכנה שסופרת ללא הגבלה.",
+    "spoken_text": "כתבי תוכנה שסופרת ללא הגבלה.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_043_female"
+  },
+  {
+    "id": "tasks-10_044__01-shared",
+    "wav": "tasks-10_044__01-shared.wav",
+    "original": "הערה: מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1.",
+    "spoken_text": "הערה: מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_044"
+  },
+  {
+    "id": "tasks-10_044__02-shared",
+    "wav": "tasks-10_044__02-shared.wav",
+    "original": "בפועל כשננסה להוסיף לו 1 המחשב יתעלם מהנשיאה (ה-carry) ולא ירשום את המספר הבא (שהוא 2¹⁶) אלא 0.",
+    "spoken_text": "בפועל כשננסה להוסיף לו 1 המחשב יתעלם מהנשיאה (ה-carry) ולא ירשום את המספר הבא (שהוא 2¹⁶) אלא 0.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_044"
+  },
+  {
+    "id": "tasks-10_044__03-male",
+    "wav": "tasks-10_044__03-male.wav",
+    "original": "אתה יכול להתעלם מזה.",
+    "spoken_text": "אתה יכול להתעלם מזה.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_044"
+  },
+  {
+    "id": "tasks-10_044__03-female",
+    "wav": "tasks-10_044__03-female.wav",
+    "original": "את יכולה להתעלם מזה.",
+    "spoken_text": "את יכולה להתעלם מזה.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_044_female"
+  },
+  {
+    "id": "tasks-10_045__01-shared",
+    "wav": "tasks-10_045__01-shared.wav",
+    "original": "מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1.",
+    "spoken_text": "מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_045"
+  },
+  {
+    "id": "tasks-10_046__01-male",
+    "wav": "tasks-10_046__01-male.wav",
+    "original": "כתוב תוכנה שסופרת מ-0 עד המספר שנמצא בקלט In0.",
+    "spoken_text": "כתוב תוכנה שסופרת מ-0 עד המספר שנמצא בקלט In0.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_046"
+  },
+  {
+    "id": "tasks-10_046__02-shared",
+    "wav": "tasks-10_046__02-shared.wav",
+    "original": "היא צריכה להציג ב-Out0 את כל המספרים בדרך, אחד אחרי השני, ולעצור כשהיא מגיעה למספר שב-In0 — כלומר להישאר עליו ולא להמשיך.",
+    "spoken_text": "היא צריכה להציג ב-Out0 את כל המספרים בדרך, אחד אחרי השני, ולעצור כשהיא מגיעה למספר שב-In0 — כלומר להישאר עליו ולא להמשיך.",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_046"
+  },
+  {
+    "id": "tasks-10_046__01-female",
+    "wav": "tasks-10_046__01-female.wav",
+    "original": "כתבי תוכנה שסופרת מ-0 עד המספר שנמצא בקלט In0.",
+    "spoken_text": "כתבי תוכנה שסופרת מ-0 עד המספר שנמצא בקלט In0.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_046_female"
+  },
+  {
+    "id": "tasks-10_047__01-male",
+    "wav": "tasks-10_047__01-male.wav",
+    "original": "אתה יכול להניח שהקלט ב-In0 הוא לפחות 1.",
+    "spoken_text": "אתה יכול להניח שהקלט ב-In0 הוא לפחות 1.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_047"
+  },
+  {
+    "id": "tasks-10_047__01-female",
+    "wav": "tasks-10_047__01-female.wav",
+    "original": "את יכולה להניח שהקלט ב-In0 הוא לפחות 1.",
+    "spoken_text": "את יכולה להניח שהקלט ב-In0 הוא לפחות 1.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_047_female"
+  },
+  {
+    "id": "tasks-10_048__01-shared",
+    "wav": "tasks-10_048__01-shared.wav",
+    "original": "הערה: אין למחשב פקודה שאומרת \"עצור\".",
+    "spoken_text": "הערה: אין למחשב פקודה שאומרת \"עצור\".",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_048"
+  },
+  {
+    "id": "tasks-10_048__02-male",
+    "wav": "tasks-10_048__02-male.wav",
+    "original": "אתה רק צריך לדאוג שהתוכנה תצא מהלולאה, ואחרי זה אתה יכול להשאיר את הפקודות ריקות.",
+    "spoken_text": "אתה רק צריך לדאוג שהתוכנה תצא מהלולאה, ואחרי זה אתה יכול להשאיר את הפקודות ריקות.",
+    "gender": "male",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_048"
+  },
+  {
+    "id": "tasks-10_048__02-female",
+    "wav": "tasks-10_048__02-female.wav",
+    "original": "את רק צריכה לדאוג שהתוכנה תצא מהלולאה, ואחרי זה את יכולה להשאיר את הפקודות ריקות.",
+    "spoken_text": "את רק צריכה לדאוג שהתוכנה תצא מהלולאה, ואחרי זה את יכולה להשאיר את הפקודות ריקות.",
+    "gender": "female",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_048_female"
+  },
+  {
+    "id": "tasks-10_049__01-shared",
+    "wav": "tasks-10_049__01-shared.wav",
+    "original": "אין למחשב פקודה שאומרת \"עצור\".",
+    "spoken_text": "אין למחשב פקודה שאומרת \"עצור\".",
+    "gender": "shared",
+    "source_group": "tasks-10",
+    "source_id": "tasks-10_049"
+  }
+]

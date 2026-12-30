@@ -1,0 +1,866 @@
+[
+  {
+    "id": "solutions-4_001__01-single",
+    "wav": "solutions-4_001__01-single.wav",
+    "original": "כך שאפשר להחליף אותם ב־Nand ולחסוך.",
+    "spoken_text": "כך שאפשר להחליף אותם ב־Nand ולחסוך.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_001"
+  },
+  {
+    "id": "solutions-4_002__01-single",
+    "wav": "solutions-4_002__01-single.wav",
+    "original": "קיבלנו עוד פתרון.",
+    "spoken_text": "קיבלנו עוד פתרון.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_002"
+  },
+  {
+    "id": "solutions-4_003__01-single",
+    "wav": "solutions-4_003__01-single.wav",
+    "original": "עוד דרך לחשוב על הפתרון הזה היא שגם Nand וגם Or מוציאים 0 רק במקרה אחד.",
+    "spoken_text": "עוד דרך לחשוב על הפתרון הזה היא שגם Nand וגם Or מוציאים 0 רק במקרה אחד.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_003"
+  },
+  {
+    "id": "solutions-4_003__02-single",
+    "wav": "solutions-4_003__02-single.wav",
+    "original": "ההבדל ביניהם הוא שאצל Or המקרה הזה הוא כששתי הכניסות הן 0, ואצל Nand המקרה הזה הוא כששתי הכניסות הן 1.",
+    "spoken_text": "ההבדל ביניהם הוא שאצל Or המקרה הזה הוא כששתי הכניסות הן 0, ואצל Nand המקרה הזה הוא כששתי הכניסות הן 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_003"
+  },
+  {
+    "id": "solutions-4_003__03-single",
+    "wav": "solutions-4_003__03-single.wav",
+    "original": "ה־Not-ים בהתחלה מחליפים בין המקרים.",
+    "spoken_text": "ה־נוֹט-ים בהתחלה מחליפים בין המקרים.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_003"
+  },
+  {
+    "id": "solutions-4_004__01-single",
+    "wav": "solutions-4_004__01-single.wav",
+    "original": "כך אנו יכולים לעשות Or באמצעות Nand.",
+    "spoken_text": "כך אנו יכולים לעשות Or באמצעות Nand.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_004"
+  },
+  {
+    "id": "solutions-4_005__01-single",
+    "wav": "solutions-4_005__01-single.wav",
+    "original": "כדי לבדוק ששלוש הכניסות הן 1, נתחיל משתי הכניסות הראשונות.",
+    "spoken_text": "כדי לבדוק ששלוש הכניסות הן 1, נתחיל משתי הכניסות הראשונות.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_005"
+  },
+  {
+    "id": "solutions-4_005__02-single",
+    "wav": "solutions-4_005__02-single.wav",
+    "original": "נחבר אותן ל־And.",
+    "spoken_text": "נחבר אותן ל־And.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_005"
+  },
+  {
+    "id": "solutions-4_006__01-single",
+    "wav": "solutions-4_006__01-single.wav",
+    "original": "היציאה של ה־And הראשון היא 1 רק אם שתי הכניסות הראשונות הן 1.",
+    "spoken_text": "היציאה של ה־And הראשון היא 1 רק אם שתי הכניסות הראשונות הן 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_006"
+  },
+  {
+    "id": "solutions-4_007__01-single",
+    "wav": "solutions-4_007__01-single.wav",
+    "original": "עכשיו נשאר לבדוק שגם הכניסה השלישית היא 1.",
+    "spoken_text": "עכשיו נשאר לבדוק שגם הכניסה השלישית היא 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_007"
+  },
+  {
+    "id": "solutions-4_007__02-single",
+    "wav": "solutions-4_007__02-single.wav",
+    "original": "לכן נחבר את היציאה של ה־And הראשון ואת הכניסה השלישית ל־And נוסף.",
+    "spoken_text": "לכן נחבר את היציאה של ה־And הראשון ואת הכניסה השלישית ל־And נוסף.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_007"
+  },
+  {
+    "id": "solutions-4_008__01-single",
+    "wav": "solutions-4_008__01-single.wav",
+    "original": "היציאה של ה־And השני היא 1 רק אם שתי הכניסות שלו הן 1, כלומר רק אם שלוש הכניסות המקוריות הן 1.",
+    "spoken_text": "היציאה של ה־And השני היא 1 רק אם שתי הכניסות שלו הן 1, כלומר רק אם שלוש הכניסות המקוריות הן 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_008"
+  },
+  {
+    "id": "solutions-4_008__02-single",
+    "wav": "solutions-4_008__02-single.wav",
+    "original": "לכן נוציא אותה החוצה מהכרטיס.",
+    "spoken_text": "לכן נוציא אותה החוצה מהכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_008"
+  },
+  {
+    "id": "solutions-4_009__01-single",
+    "wav": "solutions-4_009__01-single.wav",
+    "original": "בפתרון הראשון נתחיל משתי הכניסות הראשונות.",
+    "spoken_text": "בפתרון הראשון נתחיל משתי הכניסות הראשונות.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_009"
+  },
+  {
+    "id": "solutions-4_009__02-single",
+    "wav": "solutions-4_009__02-single.wav",
+    "original": "נחבר את הכניסות 1 ו־2 ל־Or.",
+    "spoken_text": "נחבר את הכניסות 1 ו־2 ל־Or.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_009"
+  },
+  {
+    "id": "solutions-4_010__01-single",
+    "wav": "solutions-4_010__01-single.wav",
+    "original": "היציאה של ה־Or הראשון היא 1 אם הכניסה הראשונה היא 1 או שהכניסה השנייה היא 1.",
+    "spoken_text": "היציאה של ה־Or הראשון היא 1 אם הכניסה הראשונה היא 1 או שהכניסה השנייה היא 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_010"
+  },
+  {
+    "id": "solutions-4_011__01-single",
+    "wav": "solutions-4_011__01-single.wav",
+    "original": "עכשיו נוסיף את הכניסה השלישית.",
+    "spoken_text": "עכשיו נוסיף את הכניסה השלישית.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_011"
+  },
+  {
+    "id": "solutions-4_011__02-single",
+    "wav": "solutions-4_011__02-single.wav",
+    "original": "נחבר את התוצאה שקיבלנו ואת הכניסה השלישית ל־Or נוסף.",
+    "spoken_text": "נחבר את התוצאה שקיבלנו ואת הכניסה השלישית ל־Or נוסף.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_011"
+  },
+  {
+    "id": "solutions-4_011__03-single",
+    "wav": "solutions-4_011__03-single.wav",
+    "original": "הוא מוציא 1 אם לפחות אחת משלוש הכניסות הראשונות היא 1.",
+    "spoken_text": "הוא מוציא 1 אם לפחות אחת משלוש הכניסות הראשונות היא 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_011"
+  },
+  {
+    "id": "solutions-4_012__01-single",
+    "wav": "solutions-4_012__01-single.wav",
+    "original": "לבסוף נוסיף את הכניסה הרביעית באותה דרך.",
+    "spoken_text": "לבסוף נוסיף את הכניסה הרביעית באותה דרך.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_012"
+  },
+  {
+    "id": "solutions-4_012__02-single",
+    "wav": "solutions-4_012__02-single.wav",
+    "original": "נחבר את התוצאה הקודמת ואת הכניסה הרביעית ל־Or אחרון, ואת היציאה שלו נוציא החוצה.",
+    "spoken_text": "נחבר את התוצאה הקודמת ואת הכניסה הרביעית ל־Or אחרון, ואת היציאה שלו נוציא החוצה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_012"
+  },
+  {
+    "id": "solutions-4_013__01-single",
+    "wav": "solutions-4_013__01-single.wav",
+    "original": "יש גם פתרון סימטרי יותר: נחלק את ארבע הכניסות לשני זוגות.",
+    "spoken_text": "יש גם פתרון סימטרי יותר: נחלק את ארבע הכניסות לשני זוגות.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_013"
+  },
+  {
+    "id": "solutions-4_014__01-single",
+    "wav": "solutions-4_014__01-single.wav",
+    "original": "ה־Or העליון בודק את שתי הכניסות הראשונות.",
+    "spoken_text": "ה־Or העליון בודק את שתי הכניסות הראשונות.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_014"
+  },
+  {
+    "id": "solutions-4_015__01-single",
+    "wav": "solutions-4_015__01-single.wav",
+    "original": "ה־Or התחתון בודק את שתי הכניסות האחרונות.",
+    "spoken_text": "ה־Or התחתון בודק את שתי הכניסות האחרונות.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_015"
+  },
+  {
+    "id": "solutions-4_016__01-single",
+    "wav": "solutions-4_016__01-single.wav",
+    "original": "עכשיו נחבר את שתי התוצאות ל־Or אחרון.",
+    "spoken_text": "עכשיו נחבר את שתי התוצאות ל־Or אחרון.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_016"
+  },
+  {
+    "id": "solutions-4_016__02-single",
+    "wav": "solutions-4_016__02-single.wav",
+    "original": "אם אחד מהזוגות הכיל 1, היציאה הסופית תהיה 1.",
+    "spoken_text": "אם אחד מהזוגות הכיל 1, היציאה הסופית תהיה 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_016"
+  },
+  {
+    "id": "solutions-4_017__01-male",
+    "wav": "solutions-4_017__01-male.wav",
+    "original": "שים לב, אתה יכול להשתמש בכרטיס הזה גם עם 3 כניסות.",
+    "spoken_text": "שים לב, אתה יכול להשתמש בכרטיס הזה גם עם 3 כניסות.",
+    "gender": "male",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_017"
+  },
+  {
+    "id": "solutions-4_017__02-male",
+    "wav": "solutions-4_017__02-male.wav",
+    "original": "אתה לא חייב להשתמש בכל הכניסות.",
+    "spoken_text": "אתה לא חייב להשתמש בכל הכניסות.",
+    "gender": "male",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_017"
+  },
+  {
+    "id": "solutions-4_017__03-shared",
+    "wav": "solutions-4_017__03-shared.wav",
+    "original": "אם כניסה לא מחוברת היא לא מקבלת מתח, כלומר מקבלת 0, ולכן היא לא תשפיע על התנהגות הכרטיס.",
+    "spoken_text": "אם כניסה לא מחוברת היא לא מקבלת מתח, כלומר מקבלת 0, ולכן היא לא תשפיע על התנהגות הכרטיס.",
+    "gender": "shared",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_017"
+  },
+  {
+    "id": "solutions-4_017__04-shared",
+    "wav": "solutions-4_017__04-shared.wav",
+    "original": "הוא יוציא 1 רק אם אחת משלוש הכניסות האחרות מקבלת 1.",
+    "spoken_text": "הוא יוציא 1 רק אם אחת משלוש הכניסות האחרות מקבלת 1.",
+    "gender": "shared",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_017"
+  },
+  {
+    "id": "solutions-4_017__01-female",
+    "wav": "solutions-4_017__01-female.wav",
+    "original": "שימי לב, את יכולה להשתמש בכרטיס הזה גם עם 3 כניסות.",
+    "spoken_text": "שימי לב, את יכולה להשתמש בכרטיס הזה גם עם 3 כניסות.",
+    "gender": "female",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_017_female"
+  },
+  {
+    "id": "solutions-4_017__02-female",
+    "wav": "solutions-4_017__02-female.wav",
+    "original": "את לא חייבת להשתמש בכל הכניסות.",
+    "spoken_text": "את לא חייבת להשתמש בכל הכניסות.",
+    "gender": "female",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_017_female"
+  },
+  {
+    "id": "solutions-4_018__01-single",
+    "wav": "solutions-4_018__01-single.wav",
+    "original": "החלק הזה בודק האם לפחות אחת משתי הכניסות היא 1, ומוציא 1 רק אם כן.",
+    "spoken_text": "החלק הזה בודק האם לפחות אחת משתי הכניסות היא 1, ומוציא 1 רק אם כן.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_018"
+  },
+  {
+    "id": "solutions-4_019__01-single",
+    "wav": "solutions-4_019__01-single.wav",
+    "original": "החלק הזה בודק האם שתי הכניסות הן 1.",
+    "spoken_text": "החלק הזה בודק האם שתי הכניסות הן 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_019"
+  },
+  {
+    "id": "solutions-4_020__01-single",
+    "wav": "solutions-4_020__01-single.wav",
+    "original": "הכרטיס Xor צריך להוציא 1 רק אם החלק הראשון מוציא 1 והשני 0.",
+    "spoken_text": "הכרטיס Xor צריך להוציא 1 רק אם החלק הראשון מוציא 1 והשני 0.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_020"
+  },
+  {
+    "id": "solutions-4_021__01-single",
+    "wav": "solutions-4_021__01-single.wav",
+    "original": "החלק הזה הופך את התוצאה של החלק השני.",
+    "spoken_text": "החלק הזה הופך את התוצאה של החלק השני.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_021"
+  },
+  {
+    "id": "solutions-4_022__01-single",
+    "wav": "solutions-4_022__01-single.wav",
+    "original": "כך שיחד הם מוציאים 1 אלא אם כן שתי הכניסות הן 1.",
+    "spoken_text": "כך שיחד הם מוציאים 1 אלא אם כן שתי הכניסות הן 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_022"
+  },
+  {
+    "id": "solutions-4_023__01-single",
+    "wav": "solutions-4_023__01-single.wav",
+    "original": "לסיכום, אנחנו צריכים להוציא 1 רק כאשר שני הכבלים האלה הם 1.",
+    "spoken_text": "לסיכום, אנחנו צריכים להוציא 1 רק כאשר שני הקַבֶּלִים האלה הם 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_023"
+  },
+  {
+    "id": "solutions-4_024__01-single",
+    "wav": "solutions-4_024__01-single.wav",
+    "original": "את זה עושה החלק האחרון.",
+    "spoken_text": "את זה עושה החלק האחרון.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_024"
+  },
+  {
+    "id": "solutions-4_025__01-single",
+    "wav": "solutions-4_025__01-single.wav",
+    "original": "שוב, השילוב בין ה־And ל־Not הוא בעצם Nand.",
+    "spoken_text": "שוב, השילוב בין ה־And ל־נוֹט הוא בעצם Nand.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_025"
+  },
+  {
+    "id": "solutions-4_026__01-single",
+    "wav": "solutions-4_026__01-single.wav",
+    "original": "יש גם פתרון אחר לגמרי: כשמסתכלים על טבלת האמת רואים שיש בדיוק שני מקרים שבהם הכרטיס צריך להוציא 1.",
+    "spoken_text": "יש גם פתרון אחר לגמרי: כשמסתכלים על טבלת האמת רואים שיש בדיוק שני מקרים שבהם הכרטיס צריך להוציא 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_026"
+  },
+  {
+    "id": "solutions-4_027__01-single",
+    "wav": "solutions-4_027__01-single.wav",
+    "original": "החלק הזה מטפל במקרה הראשון.",
+    "spoken_text": "החלק הזה מטפל במקרה הראשון.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_027"
+  },
+  {
+    "id": "solutions-4_028__01-single",
+    "wav": "solutions-4_028__01-single.wav",
+    "original": "החלק הזה מטפל במקרה השני.",
+    "spoken_text": "החלק הזה מטפל במקרה השני.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_028"
+  },
+  {
+    "id": "solutions-4_029__01-single",
+    "wav": "solutions-4_029__01-single.wav",
+    "original": "וכאן אנחנו בודקים האם אחד מהמקרים התקיים.",
+    "spoken_text": "וכאן אנחנו בודקים האם אחד מהמקרים התקיים.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_029"
+  },
+  {
+    "id": "solutions-4_030__01-single",
+    "wav": "solutions-4_030__01-single.wav",
+    "original": "אפשר לטפל בכל יציאה בנפרד, כאילו מדובר בשני כרטיסים.",
+    "spoken_text": "אפשר לטפל בכל יציאה בנפרד, כאילו מדובר בשני כרטיסים.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_030"
+  },
+  {
+    "id": "solutions-4_030__02-single",
+    "wav": "solutions-4_030__02-single.wav",
+    "original": "יציאה 1 צריכה לקבל את הכניסה כאשר הבקרה 0, ויציאה 2 כאשר הבקרה 1.",
+    "spoken_text": "יציאה 1 צריכה לקבל את הכניסה כאשר הבקרה 0, ויציאה 2 כאשר הבקרה 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_030"
+  },
+  {
+    "id": "solutions-4_031__01-single",
+    "wav": "solutions-4_031__01-single.wav",
+    "original": "יציאה 1 היא הכניסה כאשר הבקרה 0 — כלומר הכניסה וגם (לא בקרה).",
+    "spoken_text": "יציאה 1 היא הכניסה כאשר הבקרה 0 — כלומר הכניסה וגם (לא בקרה).",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_031"
+  },
+  {
+    "id": "solutions-4_031__02-single",
+    "wav": "solutions-4_031__02-single.wav",
+    "original": "הופכים את הבקרה עם Not ומבצעים And עם הכניסה.",
+    "spoken_text": "הופכים את הבקרה עם נוֹט ומבצעים And עם הכניסה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_031"
+  },
+  {
+    "id": "solutions-4_032__01-single",
+    "wav": "solutions-4_032__01-single.wav",
+    "original": "יציאה 2 היא הכניסה כאשר הבקרה 1 — כלומר הכניסה וגם הבקרה.",
+    "spoken_text": "יציאה 2 היא הכניסה כאשר הבקרה 1 — כלומר הכניסה וגם הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_032"
+  },
+  {
+    "id": "solutions-4_032__02-single",
+    "wav": "solutions-4_032__02-single.wav",
+    "original": "פשוט And בין הכניסה לבקרה.",
+    "spoken_text": "פשוט And בין הכניסה לבקרה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_032"
+  },
+  {
+    "id": "solutions-4_033__01-single",
+    "wav": "solutions-4_033__01-single.wav",
+    "original": "לפי טבלת האמת יש 4 שורות שבהן הכרטיס צריך להוציא 1 (מסומנות).",
+    "spoken_text": "לפי טבלת האמת יש 4 שורות שבהן הכרטיס צריך להוציא 1 (מסומנות).",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_033"
+  },
+  {
+    "id": "solutions-4_033__02-single",
+    "wav": "solutions-4_033__02-single.wav",
+    "original": "הרעיון הכללי — השיטה שג'ון לימד: לכל שורה כזאת בונים חלק שמוציא 1 בדיוק במקרה שלה, ובסוף מאחדים את כולם עם Or.",
+    "spoken_text": "הרעיון הכללי — השיטה שג'ון לימד: לכל שורה כזאת בונים חלק שמוציא 1 בדיוק במקרה שלה, ובסוף מאחדים את כולם עם Or.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_033"
+  },
+  {
+    "id": "solutions-4_034__01-single",
+    "wav": "solutions-4_034__01-single.wav",
+    "original": "החלק הזה מוציא 1 בדיוק במקרה של השורה הראשונה שמסומנת: כניסה 1 היא 1, כניסה 2 היא 0, והבקרה 0.",
+    "spoken_text": "החלק הזה מוציא 1 בדיוק במקרה של השורה הראשונה שמסומנת: כניסה 1 היא 1, כניסה 2 היא 0, והבקרה 0.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_034"
+  },
+  {
+    "id": "solutions-4_035__01-single",
+    "wav": "solutions-4_035__01-single.wav",
+    "original": "וזה מטפל בשורה השנייה: כניסה 1 היא 1, כניסה 2 היא 1, והבקרה 0.",
+    "spoken_text": "וזה מטפל בשורה השנייה: כניסה 1 היא 1, כניסה 2 היא 1, והבקרה 0.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_035"
+  },
+  {
+    "id": "solutions-4_036__01-single",
+    "wav": "solutions-4_036__01-single.wav",
+    "original": "וזה בשורה השלישית: כניסה 1 היא 0, כניסה 2 היא 1, והבקרה 1.",
+    "spoken_text": "וזה בשורה השלישית: כניסה 1 היא 0, כניסה 2 היא 1, והבקרה 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_036"
+  },
+  {
+    "id": "solutions-4_037__01-single",
+    "wav": "solutions-4_037__01-single.wav",
+    "original": "וזה בשורה הרביעית: שלוש הכניסות הן 1.",
+    "spoken_text": "וזה בשורה הרביעית: שלוש הכניסות הן 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_037"
+  },
+  {
+    "id": "solutions-4_038__01-single",
+    "wav": "solutions-4_038__01-single.wav",
+    "original": "בסוף מחברים את כל ארבעת החלקים ל־Or: אם אחד מהם מוציא 1, גם הכרטיס מוציא 1.",
+    "spoken_text": "בסוף מחברים את כל ארבעת החלקים ל־Or: אם אחד מהם מוציא 1, גם הכרטיס מוציא 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_038"
+  },
+  {
+    "id": "solutions-4_038__02-single",
+    "wav": "solutions-4_038__02-single.wav",
+    "original": "זה פתרון שעובד תמיד, אבל אפשר לעשות אותו בצורה חסכונית יותר.",
+    "spoken_text": "זה פתרון שעובד תמיד, אבל אפשר לעשות אותו בצורה חסכונית יותר.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_038"
+  },
+  {
+    "id": "solutions-4_039__01-single",
+    "wav": "solutions-4_039__01-single.wav",
+    "original": "למעשה יש רק 2 אפשרויות שבהן מופיע 1: (1) כשהכניסה הראשונה 1 וכניסת הבקרה 0, ו־(2) כשהכניסה השנייה 1 וכניסת הבקרה 1.",
+    "spoken_text": "למעשה יש רק 2 אפשרויות שבהן מופיע 1: (1) כשהכניסה הראשונה 1 וכניסת הבקרה 0, ו־(2) כשהכניסה השנייה 1 וכניסת הבקרה 1.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_039"
+  },
+  {
+    "id": "solutions-4_039__02-single",
+    "wav": "solutions-4_039__02-single.wav",
+    "original": "כל אחת מהאפשרויות מופיעה פעמיים בטבלת האמת מכיוון שהיא לא רגישה לכניסה האחרת.",
+    "spoken_text": "כל אחת מהאפשרויות מופיעה פעמיים בטבלת האמת מכיוון שהיא לא רגישה לכניסה האחרת.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_039"
+  },
+  {
+    "id": "solutions-4_039__03-single",
+    "wav": "solutions-4_039__03-single.wav",
+    "original": "לכן מספיק: (כניסה 1 וגם לא בקרה) או (כניסה 2 וגם בקרה).",
+    "spoken_text": "לכן מספיק: (כניסה 1 וגם לא בקרה) או (כניסה 2 וגם בקרה).",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_039"
+  },
+  {
+    "id": "solutions-4_040__01-single",
+    "wav": "solutions-4_040__01-single.wav",
+    "original": "החלק הזה מטפל באפשרות הראשונה,",
+    "spoken_text": "החלק הזה מטפל באפשרות הראשונה,",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_040"
+  },
+  {
+    "id": "solutions-4_041__01-single",
+    "wav": "solutions-4_041__01-single.wav",
+    "original": "והחלק הזה בשנייה,",
+    "spoken_text": "והחלק הזה בשנייה,",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_041"
+  },
+  {
+    "id": "solutions-4_042__01-single",
+    "wav": "solutions-4_042__01-single.wav",
+    "original": "כרגיל בסוף עושים Or לשתיהן.",
+    "spoken_text": "כרגיל בסוף עושים Or לשתיהן.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_042"
+  },
+  {
+    "id": "solutions-4_043__01-single",
+    "wav": "solutions-4_043__01-single.wav",
+    "original": "קודם מפצלים את בס הבקרה לשני הביטים שלו בעזרת מפצל.",
+    "spoken_text": "קודם מפצלים את בַּס הבקרה לשני הביטים שלו בעזרת מפצל.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_043"
+  },
+  {
+    "id": "solutions-4_044__01-single",
+    "wav": "solutions-4_044__01-single.wav",
+    "original": "מחברים DMux ראשון: הכניסה הרגילה נכנסת אליו, וכניסת הבקרה שלו היא הביט הראשון (זה שבוחר בין הזוגות).",
+    "spoken_text": "מחברים דִי־מוּקְס ראשון: הכניסה הרגילה נכנסת אליו, וכניסת הבקרה שלו היא הביט הראשון (זה שבוחר בין הזוגות).",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_044"
+  },
+  {
+    "id": "solutions-4_044__02-single",
+    "wav": "solutions-4_044__02-single.wav",
+    "original": "כך הכניסה נשלחת לזוג היציאות הנכון.",
+    "spoken_text": "כך הכניסה נשלחת לזוג היציאות הנכון.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_044"
+  },
+  {
+    "id": "solutions-4_045__01-single",
+    "wav": "solutions-4_045__01-single.wav",
+    "original": "כל אחת משתי היציאות של ה-DMux הראשון מובילה לזוג יציאות אחר.",
+    "spoken_text": "כל אחת משתי היציאות של ה-דִי־מוּקְס הראשון מובילה לזוג יציאות אחר.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_045"
+  },
+  {
+    "id": "solutions-4_045__02-single",
+    "wav": "solutions-4_045__02-single.wav",
+    "original": "מחברים לכל אחת מהן DMux נוסף שכניסת הבקרה שלו היא הביט השני, והוא בוחר בתוך הזוג.",
+    "spoken_text": "מחברים לכל אחת מהן דִי־מוּקְס נוסף שכניסת הבקרה שלו היא הביט השני, והוא בוחר בתוך הזוג.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_045"
+  },
+  {
+    "id": "solutions-4_046__01-single",
+    "wav": "solutions-4_046__01-single.wav",
+    "original": "ארבע היציאות של שני ה-DMux-ים האחרונים הן ארבע היציאות של הכרטיס.",
+    "spoken_text": "ארבע היציאות של שני ה-דִי־מוּקְס-ים האחרונים הן ארבע היציאות של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_046"
+  },
+  {
+    "id": "solutions-4_047__01-single",
+    "wav": "solutions-4_047__01-single.wav",
+    "original": "בעזרת Mux16 בוחרים בין שתי הכניסות הראשונות לפי הביט השני של הבקרה, וכך גם בין שתי הכניסות האחרונות בעזרת Mux16 נוסף.",
+    "spoken_text": "בעזרת מוּקְס16 בוחרים בין שתי הכניסות הראשונות לפי הביט השני של הבקרה, וכך גם בין שתי הכניסות האחרונות בעזרת מוּקְס16 נוסף.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_047"
+  },
+  {
+    "id": "solutions-4_048__01-single",
+    "wav": "solutions-4_048__01-single.wav",
+    "original": "עכשיו יש שתי אפשרויות ליציאה.",
+    "spoken_text": "עכשיו יש שתי אפשרויות ליציאה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_048"
+  },
+  {
+    "id": "solutions-4_048__02-single",
+    "wav": "solutions-4_048__02-single.wav",
+    "original": "בעזרת Mux16 נוסף בוחרים ביניהן לפי הביט הראשון של הבקרה.",
+    "spoken_text": "בעזרת מוּקְס16 נוסף בוחרים ביניהן לפי הביט הראשון של הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_048"
+  },
+  {
+    "id": "solutions-4_049__01-single",
+    "wav": "solutions-4_049__01-single.wav",
+    "original": "היציאה של ה-Mux16 האחרון היא היציאה של הכרטיס.",
+    "spoken_text": "היציאה של ה-מוּקְס16 האחרון היא היציאה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_049"
+  },
+  {
+    "id": "solutions-4_050__01-single",
+    "wav": "solutions-4_050__01-single.wav",
+    "original": "*שיטה ב׳ (זוגיות וחלוקה):*",
+    "spoken_text": "*שיטה ב׳ (זוגיות וחלוקה):*",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_050"
+  },
+  {
+    "id": "solutions-4_051__01-single",
+    "wav": "solutions-4_051__01-single.wav",
+    "original": "*שיטה ראשונה — מהספרה המשמעותית ביותר:*",
+    "spoken_text": "*שיטה ראשונה — מהספרה המשמעותית ביותר:*",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_051"
+  },
+  {
+    "id": "solutions-4_052__01-single",
+    "wav": "solutions-4_052__01-single.wav",
+    "original": "רושמים בצד את המשמעויות של הספרות: @[1, 2, 4, 8, 16, 32, ...] (חזקות של 2), וממשיכים עד שעוברים את המספר.",
+    "spoken_text": "רושמים בצד את המשמעויות של הספרות: @[1, 2, 4, 8, 16, 32, ...] (חזקות של 2), וממשיכים עד שעוברים את המספר.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_052"
+  },
+  {
+    "id": "solutions-4_053__01-single",
+    "wav": "solutions-4_053__01-single.wav",
+    "original": "*שיטה שנייה — מספרת האחדות:*",
+    "spoken_text": "*שיטה שנייה — מספרת האחדות:*",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_053"
+  },
+  {
+    "id": "solutions-4_054__01-single",
+    "wav": "solutions-4_054__01-single.wav",
+    "original": "המשמעות של כל הספרות פרט לספרת האחדות היא זוגית, לכן אם המספר זוגי ספרת האחדות היא @[0], ואם הוא אי-זוגי היא @[1].",
+    "spoken_text": "המשמעות של כל הספרות פרט לספרת האחדות היא זוגית, לכן אם המספר זוגי ספרת האחדות היא @[0], ואם הוא אי-זוגי היא @[1].",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_054"
+  },
+  {
+    "id": "solutions-4_055__01-single",
+    "wav": "solutions-4_055__01-single.wav",
+    "original": "ביט האחדות הוא @[0].",
+    "spoken_text": "ביט האחדות הוא @[0].",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_055"
+  },
+  {
+    "id": "solutions-4_055__02-single",
+    "wav": "solutions-4_055__02-single.wav",
+    "original": "הוא לא תורם כלום.",
+    "spoken_text": "הוא לא תורם כלום.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_055"
+  },
+  {
+    "id": "solutions-4_056__01-single",
+    "wav": "solutions-4_056__01-single.wav",
+    "original": "עכשיו צריך לסכם הכל.",
+    "spoken_text": "עכשיו צריך לסכם הכל.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_056"
+  },
+  {
+    "id": "solutions-4_057__01-single",
+    "wav": "solutions-4_057__01-single.wav",
+    "original": "ראשית רושמים בצד את המשמעויות של הספרות — הן חזקות של 2: @[1, 2, 4, 8, 16, ...].",
+    "spoken_text": "ראשית רושמים בצד את המשמעויות של הספרות — הן חזקות של 2: @[1, 2, 4, 8, 16, ...].",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_057"
+  },
+  {
+    "id": "solutions-4_057__02-single",
+    "wav": "solutions-4_057__02-single.wav",
+    "original": "ממשיכים עד שעוברים את המספר.",
+    "spoken_text": "ממשיכים עד שעוברים את המספר.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_057"
+  },
+  {
+    "id": "solutions-4_058__01-single",
+    "wav": "solutions-4_058__01-single.wav",
+    "original": "ממשיכים כך עד שהמספר נגמר.",
+    "spoken_text": "ממשיכים כך עד שהמספר נגמר.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_058"
+  },
+  {
+    "id": "solutions-4_059__01-single",
+    "wav": "solutions-4_059__01-single.wav",
+    "original": "כעת רואים אילו ספרות הן @[1] — אלה שהחזקה המתאימה שלהן מופיעה בפירוק — ואילו @[0] (אלה שלא מופיעות).",
+    "spoken_text": "כעת רואים אילו ספרות הן @[1] — אלה שהחזקה המתאימה שלהן מופיעה בפירוק — ואילו @[0] (אלה שלא מופיעות).",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_059"
+  },
+  {
+    "id": "solutions-4_060__01-single",
+    "wav": "solutions-4_060__01-single.wav",
+    "original": "נקבל את הפתרון.",
+    "spoken_text": "נקבל את הפתרון.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_060"
+  },
+  {
+    "id": "solutions-4_061__01-single",
+    "wav": "solutions-4_061__01-single.wav",
+    "original": "אפשר לכתוב את זה גם בטור.",
+    "spoken_text": "אפשר לכתוב את זה גם בטור.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_061"
+  },
+  {
+    "id": "solutions-4_062__01-single",
+    "wav": "solutions-4_062__01-single.wav",
+    "original": "בודקים אילו חזקות של 2 השתתפו.",
+    "spoken_text": "בודקים אילו חזקות של 2 השתתפו.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_062"
+  },
+  {
+    "id": "solutions-4_063__01-single",
+    "wav": "solutions-4_063__01-single.wav",
+    "original": "ומקבלים את התוצאה.",
+    "spoken_text": "ומקַבֶּלִים את התוצאה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_063"
+  },
+  {
+    "id": "solutions-4_064__01-single",
+    "wav": "solutions-4_064__01-single.wav",
+    "original": "נעבור לשיטה השנייה.",
+    "spoken_text": "נעבור לשיטה השנייה.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_064"
+  },
+  {
+    "id": "solutions-4_065__01-single",
+    "wav": "solutions-4_065__01-single.wav",
+    "original": "בשיטה הבינרית (כמו גם בעשרונית) אם המספר זוגי אז ביט האחדות הוא @[0], ואם הוא אי-זוגי אז ביט האחדות הוא @[1].",
+    "spoken_text": "בשיטה הבינרית (כמו גם בעשרונית) אם המספר זוגי אז ביט האחדות הוא @[0], ואם הוא אי-זוגי אז ביט האחדות הוא @[1].",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_065"
+  },
+  {
+    "id": "solutions-4_066__01-single",
+    "wav": "solutions-4_066__01-single.wav",
+    "original": "זאת מכיוון שכל הספרות חוץ מביט האחדות מסמלות מספרים זוגיים.",
+    "spoken_text": "זאת מכיוון שכל הספרות חוץ מביט האחדות מסמלות מספרים זוגיים.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_066"
+  },
+  {
+    "id": "solutions-4_067__01-single",
+    "wav": "solutions-4_067__01-single.wav",
+    "original": "כך קל לזהות את ביט האחדות.",
+    "spoken_text": "כך קל לזהות את ביט האחדות.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_067"
+  },
+  {
+    "id": "solutions-4_068__01-single",
+    "wav": "solutions-4_068__01-single.wav",
+    "original": "נפחית את ביט האחדות.",
+    "spoken_text": "נפחית את ביט האחדות.",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_068"
+  },
+  {
+    "id": "solutions-4_069__01-single",
+    "wav": "solutions-4_069__01-single.wav",
+    "original": "זהו מספר זוגי, לכן בכתב בינרי הוא מסתיים ב-@[0] — בדיוק כמו שבשיטה העשרונית מספר שמתחלק ב-10 מסתיים ב-@[0].",
+    "spoken_text": "זהו מספר זוגי, לכן בכתב בינרי הוא מסתיים ב-@[0] — בדיוק כמו שבשיטה העשרונית מספר שמתחלק ב-10 מסתיים ב-@[0].",
+    "gender": "single",
+    "source_group": "solutions-4",
+    "source_id": "solutions-4_069"
+  }
+]

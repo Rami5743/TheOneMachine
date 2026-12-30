@@ -1,0 +1,389 @@
+[
+  {
+    "id": "messages-5_001__01-male",
+    "wav": "messages-5_001__01-male.wav",
+    "original": "מה עשית?!",
+    "spoken_text": "מה עָשִׂיתָ?!",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_001"
+  },
+  {
+    "id": "messages-5_001__02-male",
+    "wav": "messages-5_001__02-male.wav",
+    "original": "ילד נזק.",
+    "spoken_text": "ילד נזק.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_001"
+  },
+  {
+    "id": "messages-5_001__03-male",
+    "wav": "messages-5_001__03-male.wav",
+    "original": "טוב, אתה יכול לקחת חדש.",
+    "spoken_text": "טוב, אתה יכול לקחת חדש.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_001"
+  },
+  {
+    "id": "messages-5_001__01-female",
+    "wav": "messages-5_001__01-female.wav",
+    "original": "מה עשית?!",
+    "spoken_text": "מה עָשִׂיתְ?!",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_001_female"
+  },
+  {
+    "id": "messages-5_001__02-female",
+    "wav": "messages-5_001__02-female.wav",
+    "original": "ילדת נזק.",
+    "spoken_text": "ילדת נזק.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_001_female"
+  },
+  {
+    "id": "messages-5_001__03-female",
+    "wav": "messages-5_001__03-female.wav",
+    "original": "טוב, את יכולה לקחת חדש.",
+    "spoken_text": "טוב, את יכולה לקחת חדש.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_001_female"
+  },
+  {
+    "id": "messages-5_002__01-single",
+    "wav": "messages-5_002__01-single.wav",
+    "original": "מה עשית?!",
+    "spoken_text": "מה עָשִׂיתְ?!",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_002"
+  },
+  {
+    "id": "messages-5_002__02-single",
+    "wav": "messages-5_002__02-single.wav",
+    "original": "ילדה נוזקה.",
+    "spoken_text": "ילדה נוזקה.",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_002"
+  },
+  {
+    "id": "messages-5_003__01-single",
+    "wav": "messages-5_003__01-single.wav",
+    "original": "העשרה: הסבר על בניית Nand",
+    "spoken_text": "העשרה: הסבר על בניית Nand",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_003"
+  },
+  {
+    "id": "messages-5_004__01-male",
+    "wav": "messages-5_004__01-male.wav",
+    "original": "רוצה לדעת איך בונים Nand (ומה זה לעזאזל טריודה, נגד ומקור מתח)?",
+    "spoken_text": "רוֹצֶה לדעת איך בונים Nand (ומה זה לעזאזל טריודה, נגד ומקור מתח)?",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_004"
+  },
+  {
+    "id": "messages-5_005__01-male",
+    "wav": "messages-5_005__01-male.wav",
+    "original": "רוצה לדעת איך בונים Nand",
+    "spoken_text": "רוֹצֶה לדעת איך בונים Nand",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_005"
+  },
+  {
+    "id": "messages-5_006__01-single",
+    "wav": "messages-5_006__01-single.wav",
+    "original": "אני רוצה עוד לשחק עם זה",
+    "spoken_text": "אני רוצה עוד לשחק עם זה",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_006"
+  },
+  {
+    "id": "messages-5_007__01-male",
+    "wav": "messages-5_007__01-male.wav",
+    "original": "ג'ון לא אמר לך את כל האמת.",
+    "spoken_text": "ג'ון לא אמר לְךָ את כל האמת.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_007"
+  },
+  {
+    "id": "messages-5_007__02-male",
+    "wav": "messages-5_007__02-male.wav",
+    "original": "רוצה לדעת את האמת?",
+    "spoken_text": "רוֹצֶה לדעת את האמת?",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_007"
+  },
+  {
+    "id": "messages-5_007__03-male",
+    "wav": "messages-5_007__03-male.wav",
+    "original": "לחץ כאן",
+    "spoken_text": "לחץ כאן",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_007"
+  },
+  {
+    "id": "messages-5_007__01-female",
+    "wav": "messages-5_007__01-female.wav",
+    "original": "ג'ון לא אמר לך את כל האמת.",
+    "spoken_text": "ג'ון לא אמר לָךְ את כל האמת.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_007_female"
+  },
+  {
+    "id": "messages-5_007__02-female",
+    "wav": "messages-5_007__02-female.wav",
+    "original": "רוצה לדעת את האמת?",
+    "spoken_text": "רוֹצָה לדעת את האמת?",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_007_female"
+  },
+  {
+    "id": "messages-5_007__03-female",
+    "wav": "messages-5_007__03-female.wav",
+    "original": "לחצי כאן",
+    "spoken_text": "לחצי כאן",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_007_female"
+  },
+  {
+    "id": "messages-5_008__01-single",
+    "wav": "messages-5_008__01-single.wav",
+    "original": "4.1 מחשב פשוט",
+    "spoken_text": "4.1 מחשב פשוט",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_008"
+  },
+  {
+    "id": "messages-5_009__01-shared",
+    "wav": "messages-5_009__01-shared.wav",
+    "original": "ג'ון לא יודע את כל האמת.",
+    "spoken_text": "ג'ון לא יודע את כל האמת.",
+    "gender": "shared",
+    "source_group": "messages-5",
+    "source_id": "messages-5_009"
+  },
+  {
+    "id": "messages-5_009__02-male",
+    "wav": "messages-5_009__02-male.wav",
+    "original": "רוצה לדעת איך עובדות לולאות בעולם המודרני, לחץ כאן",
+    "spoken_text": "רוֹצֶה לדעת איך עובדות לולאות בעולם המודרני, לחץ כאן",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_009"
+  },
+  {
+    "id": "messages-5_009__02-female",
+    "wav": "messages-5_009__02-female.wav",
+    "original": "רוצה לדעת איך עובדות לולאות בעולם המודרני, לחצי כאן",
+    "spoken_text": "רוֹצָה לדעת איך עובדות לולאות בעולם המודרני, לחצי כאן",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_009_female"
+  },
+  {
+    "id": "messages-5_010__01-male",
+    "wav": "messages-5_010__01-male.wav",
+    "original": "ג'ון לא ידע את כל האמת, אם אתה רוצה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחץ כאן.",
+    "spoken_text": "ג'ון לא ידע את כל האמת, אם אתה רוֹצֶה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחץ כאן.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_010"
+  },
+  {
+    "id": "messages-5_010__01-female",
+    "wav": "messages-5_010__01-female.wav",
+    "original": "ג'ון לא ידע את כל האמת, אם את רוצה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחצי כאן.",
+    "spoken_text": "ג'ון לא ידע את כל האמת, אם את רוֹצָה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחצי כאן.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_010_female"
+  },
+  {
+    "id": "messages-5_011__01-male",
+    "wav": "messages-5_011__01-male.wav",
+    "original": "מוכן להציג להנהלה?",
+    "spoken_text": "מוכן להציג להנהלה?",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_011"
+  },
+  {
+    "id": "messages-5_011__01-female",
+    "wav": "messages-5_011__01-female.wav",
+    "original": "מוכנה להציג להנהלה?",
+    "spoken_text": "מוכנה להציג להנהלה?",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_011_female"
+  },
+  {
+    "id": "messages-5_012__01-single",
+    "wav": "messages-5_012__01-single.wav",
+    "original": "And ו־Not הם כרטיסים שמבצעים חישוב.",
+    "spoken_text": "And ו־נוֹט הם כרטיסים שמבצעים חישוב.",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_012"
+  },
+  {
+    "id": "messages-5_013__01-male",
+    "wav": "messages-5_013__01-male.wav",
+    "original": "שים לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "spoken_text": "שים לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_013"
+  },
+  {
+    "id": "messages-5_013__02-male",
+    "wav": "messages-5_013__02-male.wav",
+    "original": "אתה יכול להתעלם מהן.",
+    "spoken_text": "אתה יכול להתעלם מהן.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_013"
+  },
+  {
+    "id": "messages-5_013__03-shared",
+    "wav": "messages-5_013__03-shared.wav",
+    "original": "המחשב לא אמור לנסות לקרוא או לכתוב מהן, ואם הוא ינסה אז לא ייכתב כלום והקריאה תהיה - 0",
+    "spoken_text": "המחשב לא אמור לנסות לקרוא או לכתוב מהן, ואם הוא ינסה אז לא ייכתב כלום והקריאה תהיה - 0",
+    "gender": "shared",
+    "source_group": "messages-5",
+    "source_id": "messages-5_013"
+  },
+  {
+    "id": "messages-5_013__01-female",
+    "wav": "messages-5_013__01-female.wav",
+    "original": "שימי לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "spoken_text": "שימי לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_013_female"
+  },
+  {
+    "id": "messages-5_013__02-female",
+    "wav": "messages-5_013__02-female.wav",
+    "original": "את יכולה להתעלם מהן.",
+    "spoken_text": "את יכולה להתעלם מהן.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_013_female"
+  },
+  {
+    "id": "messages-5_014__01-shared",
+    "wav": "messages-5_014__01-shared.wav",
+    "original": "הערה: מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1.",
+    "spoken_text": "הערה: מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1.",
+    "gender": "shared",
+    "source_group": "messages-5",
+    "source_id": "messages-5_014"
+  },
+  {
+    "id": "messages-5_014__02-shared",
+    "wav": "messages-5_014__02-shared.wav",
+    "original": "בפועל כשננסה להוסיף לו 1 המחשב יתעלם מהנשיאה (ה-carry) ולא ירשום את המספר הבא (שהוא 2¹⁶) אלא 0.",
+    "spoken_text": "בפועל כשננסה להוסיף לו 1 המחשב יתעלם מהנשיאה (ה-carry) ולא ירשום את המספר הבא (שהוא 2¹⁶) אלא 0.",
+    "gender": "shared",
+    "source_group": "messages-5",
+    "source_id": "messages-5_014"
+  },
+  {
+    "id": "messages-5_014__03-male",
+    "wav": "messages-5_014__03-male.wav",
+    "original": "אתה יכול להתעלם מזה.",
+    "spoken_text": "אתה יכול להתעלם מזה.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_014"
+  },
+  {
+    "id": "messages-5_014__03-female",
+    "wav": "messages-5_014__03-female.wav",
+    "original": "את יכולה להתעלם מזה.",
+    "spoken_text": "את יכולה להתעלם מזה.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_014_female"
+  },
+  {
+    "id": "messages-5_015__01-shared",
+    "wav": "messages-5_015__01-shared.wav",
+    "original": "הערה: אין למחשב פקודה שאומרת \"עצור\".",
+    "spoken_text": "הערה: אין למחשב פקודה שאומרת \"עצור\".",
+    "gender": "shared",
+    "source_group": "messages-5",
+    "source_id": "messages-5_015"
+  },
+  {
+    "id": "messages-5_015__02-male",
+    "wav": "messages-5_015__02-male.wav",
+    "original": "אתה רק צריך לדאוג שהתוכנה תצא מהלולאה, ואחרי זה אתה יכול להשאיר את הפקודות ריקות.",
+    "spoken_text": "אתה רק צריך לדאוג שהתוכנה תצא מהלולאה, ואחרי זה אתה יכול להשאיר את הפקודות ריקות.",
+    "gender": "male",
+    "source_group": "messages-5",
+    "source_id": "messages-5_015"
+  },
+  {
+    "id": "messages-5_015__02-female",
+    "wav": "messages-5_015__02-female.wav",
+    "original": "את רק צריכה לדאוג שהתוכנה תצא מהלולאה, ואחרי זה את יכולה להשאיר את הפקודות ריקות.",
+    "spoken_text": "את רק צריכה לדאוג שהתוכנה תצא מהלולאה, ואחרי זה את יכולה להשאיר את הפקודות ריקות.",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_015_female"
+  },
+  {
+    "id": "messages-5_016__01-single",
+    "wav": "messages-5_016__01-single.wav",
+    "original": "רשימת הפעולות: 0 - חיבור 1 - חיסור (In0-In1) 2 - כפל 3 - חילוק (In0/In1) 4 - ריבוע (In0²)",
+    "spoken_text": "רשימת הפעולות: 0 - חיבור 1 - חיסור (In0-In1) 2 - כפל 3 - חילוק (In0/In1) 4 - ריבוע (In0²)",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_016"
+  },
+  {
+    "id": "messages-5_017__01-single",
+    "wav": "messages-5_017__01-single.wav",
+    "original": "3 - רושמים ל-*A",
+    "spoken_text": "3 - רושמים ל-*A",
+    "gender": "single",
+    "source_group": "messages-5",
+    "source_id": "messages-5_017"
+  },
+  {
+    "id": "messages-5_004__01-female",
+    "wav": "messages-5_004__01-female.wav",
+    "original": "רוצה לדעת איך בונים Nand (ומה זה לעזאזל טריודה, נגד ומקור מתח)?",
+    "spoken_text": "רוֹצָה לדעת איך בונים Nand (ומה זה לעזאזל טריודה, נגד ומקור מתח)?",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_004_female"
+  },
+  {
+    "id": "messages-5_005__01-female",
+    "wav": "messages-5_005__01-female.wav",
+    "original": "רוצה לדעת איך בונים Nand",
+    "spoken_text": "רוֹצָה לדעת איך בונים Nand",
+    "gender": "female",
+    "source_group": "messages-5",
+    "source_id": "messages-5_005_female"
+  }
+]

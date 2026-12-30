@@ -1,0 +1,983 @@
+[
+  {
+    "id": "solutions-3_001__01-single",
+    "wav": "solutions-3_001__01-single.wav",
+    "original": "כדי להוסיף 1 צריך בס ברוחב 16 שמייצג את המספר 1.",
+    "spoken_text": "כדי להוסיף 1 צריך בַּס ברוחב 16 שמייצג את המספר 1.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_001"
+  },
+  {
+    "id": "solutions-3_001__02-single",
+    "wav": "solutions-3_001__02-single.wav",
+    "original": "מוסיפים מקור מתח משלנו (מלבד מקור המתח החיצוני שמשמש לבדיקות) ומפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב ביט אחד ומחוברת למקור המתח, והרגל העליונה ברוחב 15 ביט ונשארת לא מחוברת (0).",
+    "spoken_text": "מוסיפים מקור מתח משלנו (מלבד מקור המתח החיצוני שמשמש לבדיקות) ומפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב ביט אחד ומחוברת למקור המתח, והרגל העליונה ברוחב 15 ביט ונשארת לא מחוברת (0).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_001"
+  },
+  {
+    "id": "solutions-3_001__03-single",
+    "wav": "solutions-3_001__03-single.wav",
+    "original": "כך הצד המאוחד הוא בס ברוחב 16 שמייצג בדיוק 0001 — המספר 1.",
+    "spoken_text": "כך הצד המאוחד הוא בַּס ברוחב 16 שמייצג בדיוק 0001 — המספר 1.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_001"
+  },
+  {
+    "id": "solutions-3_002__01-single",
+    "wav": "solutions-3_002__01-single.wav",
+    "original": "עכשיו מחברים את הכניסה של הכרטיס ואת בס ה-1 לשתי הכניסות של Add16.",
+    "spoken_text": "עכשיו מחברים את הכניסה של הכרטיס ואת בַּס ה-1 לשתי הכניסות של Add16.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_002"
+  },
+  {
+    "id": "solutions-3_002__02-single",
+    "wav": "solutions-3_002__02-single.wav",
+    "original": "הסכום — הכניסה ועוד 1 — הוא התוצאה, ואותה מוציאים מיציאת הכרטיס.",
+    "spoken_text": "הסכום — הכניסה ועוד 1 — הוא התוצאה, ואותה מוציאים מיציאת הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_002"
+  },
+  {
+    "id": "solutions-3_003__01-single",
+    "wav": "solutions-3_003__01-single.wav",
+    "original": "הכרטיס צריך לבצע אחת משתי פעולות לפי הבקרה.",
+    "spoken_text": "הכרטיס צריך לבצע אחת משתי פעולות לפי הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_003"
+  },
+  {
+    "id": "solutions-3_003__02-single",
+    "wav": "solutions-3_003__02-single.wav",
+    "original": "הרעיון: מבצעים את שתי הפעולות במקביל, ואז \"בוחרים\" ביניהן לפי ביט הבקרה.",
+    "spoken_text": "הרעיון: מבצעים את שתי הפעולות במקביל, ואז \"בוחרים\" ביניהן לפי ביט הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_003"
+  },
+  {
+    "id": "solutions-3_004__01-single",
+    "wav": "solutions-3_004__01-single.wav",
+    "original": "קודם מבצעים את הפעולה הראשונה — AND על שתי הכניסות בעזרת AND16.",
+    "spoken_text": "קודם מבצעים את הפעולה הראשונה — AND על שתי הכניסות בעזרת AND16.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_004"
+  },
+  {
+    "id": "solutions-3_005__01-single",
+    "wav": "solutions-3_005__01-single.wav",
+    "original": "במקביל מחברים את אותן שתי הכניסות בעזרת Add16.",
+    "spoken_text": "במקביל מחברים את אותן שתי הכניסות בעזרת Add16.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_005"
+  },
+  {
+    "id": "solutions-3_006__01-single",
+    "wav": "solutions-3_006__01-single.wav",
+    "original": "עכשיו יש שתי תוצאות.",
+    "spoken_text": "עכשיו יש שתי תוצאות.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_006"
+  },
+  {
+    "id": "solutions-3_006__02-single",
+    "wav": "solutions-3_006__02-single.wav",
+    "original": "בעזרת MUX16 בוחרים ביניהן לפי ביט הבקרה: כשהבקרה 0 יוצאת תוצאת ה-AND, וכשהיא 1 יוצאת תוצאת החיבור.",
+    "spoken_text": "בעזרת מוּקְס16 בוחרים ביניהן לפי ביט הבקרה: כשהבקרה 0 יוצאת תוצאת ה-AND, וכשהיא 1 יוצאת תוצאת החיבור.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_006"
+  },
+  {
+    "id": "solutions-3_006__03-single",
+    "wav": "solutions-3_006__03-single.wav",
+    "original": "היציאה של ה-MUX16 היא היציאה של הכרטיס.",
+    "spoken_text": "היציאה של ה-מוּקְס16 היא היציאה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_006"
+  },
+  {
+    "id": "solutions-3_007__01-single",
+    "wav": "solutions-3_007__01-single.wav",
+    "original": "כניסת הבקרה היא בס ברוחב 2.",
+    "spoken_text": "כניסת הבקרה היא בַּס ברוחב 2.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_007"
+  },
+  {
+    "id": "solutions-3_007__02-single",
+    "wav": "solutions-3_007__02-single.wav",
+    "original": "קודם מפצלים אותה לשני הביטים שלה — הביט הראשון (למעלה) והביט השני (למטה).",
+    "spoken_text": "קודם מפצלים אותה לשני הביטים שלה — הביט הראשון (למעלה) והביט השני (למטה).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_007"
+  },
+  {
+    "id": "solutions-3_008__01-single",
+    "wav": "solutions-3_008__01-single.wav",
+    "original": "שלב 1 — לאפס אם ביט הבקרה השני הוא 1: בעזרת MUX16 בוחרים בין הכניסה (כשהביט 0) לבין בס של אפסים (כשהביט 1).",
+    "spoken_text": "שלב 1 — לאפס אם ביט הבקרה השני הוא 1: בעזרת מוּקְס16 בוחרים בין הכניסה (כשהביט 0) לבין בַּס של אפסים (כשהביט 1).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_008"
+  },
+  {
+    "id": "solutions-3_008__02-single",
+    "wav": "solutions-3_008__02-single.wav",
+    "original": "את בס האפסים לא צריך לבנות — כניסה לא מחוברת של ה-MUX16 היא ממילא 0.",
+    "spoken_text": "את בַּס האפסים לא צריך לבנות — כניסה לא מחוברת של ה-מוּקְס16 היא ממילא 0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_008"
+  },
+  {
+    "id": "solutions-3_008__03-single",
+    "wav": "solutions-3_008__03-single.wav",
+    "original": "הבחירה נעשית לפי הביט השני (למטה).",
+    "spoken_text": "הבחירה נעשית לפי הביט השני (למטה).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_008"
+  },
+  {
+    "id": "solutions-3_009__01-single",
+    "wav": "solutions-3_009__01-single.wav",
+    "original": "שלב 2 — לבצע NOT אם ביט הבקרה הראשון הוא 1: קודם מכינים את ה-NOT של תוצאת שלב 1 בעזרת Not16.",
+    "spoken_text": "שלב 2 — לבצע נוֹט אם ביט הבקרה הראשון הוא 1: קודם מכינים את ה-נוֹט של תוצאת שלב 1 בעזרת נוֹט16.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_009"
+  },
+  {
+    "id": "solutions-3_010__01-single",
+    "wav": "solutions-3_010__01-single.wav",
+    "original": "ואז בעזרת MUX16 נוסף בוחרים בין תוצאת שלב 1 (כשהביט 0) לבין ה-NOT שלה (כשהביט 1), לפי ביט הבקרה הראשון (למעלה).",
+    "spoken_text": "ואז בעזרת מוּקְס16 נוסף בוחרים בין תוצאת שלב 1 (כשהביט 0) לבין ה-נוֹט שלה (כשהביט 1), לפי ביט הבקרה הראשון (למעלה).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_010"
+  },
+  {
+    "id": "solutions-3_010__02-single",
+    "wav": "solutions-3_010__02-single.wav",
+    "original": "התוצאה יוצאת מהכרטיס.",
+    "spoken_text": "התוצאה יוצאת מהכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_010"
+  },
+  {
+    "id": "solutions-3_011__01-single",
+    "wav": "solutions-3_011__01-single.wav",
+    "original": "לפנינו מימוש של ALU1 בעזרת הכרטיסים שכבר בנינו — PreperNum ו-ALU0.",
+    "spoken_text": "לפנינו מימוש של ALU1 בעזרת הכרטיסים שכבר בנינו — PreperNum ו-ALU0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_011"
+  },
+  {
+    "id": "solutions-3_011__02-single",
+    "wav": "solutions-3_011__02-single.wav",
+    "original": "קודם מפצלים את כניסת הבקרה לארבעה חלקים: החלק התחתון (שני הביטים האחרונים) עבור הכנת הכניסה הראשונה, החלק שמעליו (שני ביטים) עבור הכנת הכניסה השנייה, ומעליהם שני ביטים בודדים — ביט הפעולה (השני) וביט ה-NOT (הראשון, העליון).",
+    "spoken_text": "קודם מפצלים את כניסת הבקרה לארבעה חלקים: החלק התחתון (שני הביטים האחרונים) עבור הכנת הכניסה הראשונה, החלק שמעליו (שני ביטים) עבור הכנת הכניסה השנייה, ומעליהם שני ביטים בודדים — ביט הפעולה (השני) וביט ה-נוֹט (הראשון, העליון).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_011"
+  },
+  {
+    "id": "solutions-3_012__01-single",
+    "wav": "solutions-3_012__01-single.wav",
+    "original": "החלק הזה מכין את הכניסה הראשונה — PreperNum על הכניסה הראשונה, עם החלק המתאים של הבקרה (שני הביטים האחרונים).",
+    "spoken_text": "החלק הזה מכין את הכניסה הראשונה — PreperNum על הכניסה הראשונה, עם החלק המתאים של הבקרה (שני הביטים האחרונים).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_012"
+  },
+  {
+    "id": "solutions-3_013__01-single",
+    "wav": "solutions-3_013__01-single.wav",
+    "original": "החלק הזה מכין את הכניסה השנייה — PreperNum על הכניסה השנייה, עם שני הביטים הבאים של הבקרה.",
+    "spoken_text": "החלק הזה מכין את הכניסה השנייה — PreperNum על הכניסה השנייה, עם שני הביטים הבאים של הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_013"
+  },
+  {
+    "id": "solutions-3_014__01-single",
+    "wav": "solutions-3_014__01-single.wav",
+    "original": "החלק הזה מבצע את הפעולה על שתי ההכנות — ALU0 שמקבל את תוצאות שתי ההכנות ואת הביט השני של הבקרה (שקובע אם AND או חיבור).",
+    "spoken_text": "החלק הזה מבצע את הפעולה על שתי ההכנות — ALU0 שמקבל את תוצאות שתי ההכנות ואת הביט השני של הבקרה (שקובע אם AND או חיבור).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_014"
+  },
+  {
+    "id": "solutions-3_015__01-single",
+    "wav": "solutions-3_015__01-single.wav",
+    "original": "החלק הזה עושה NOT לפי הצורך, בעזרת PreperNum נוסף על תוצאת ה-ALU0.",
+    "spoken_text": "החלק הזה עושה נוֹט לפי הצורך, בעזרת PreperNum נוסף על תוצאת ה-ALU0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_015"
+  },
+  {
+    "id": "solutions-3_015__02-single",
+    "wav": "solutions-3_015__02-single.wav",
+    "original": "כניסת הבקרה שלו היא בס של 2 ביטים, ולנו יש רק ביט אחד — ביט ה-NOT — לכן מאחדים אותו בחזרה לבס של 2 ביטים במאחד.",
+    "spoken_text": "כניסת הבקרה שלו היא בַּס של 2 ביטים, ולנו יש רק ביט אחד — ביט ה-נוֹט — לכן מאחדים אותו בחזרה לבַּס של 2 ביטים במאחד.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_015"
+  },
+  {
+    "id": "solutions-3_015__03-single",
+    "wav": "solutions-3_015__03-single.wav",
+    "original": "הרגל התחתונה של המאחד לא מחוברת, וביט לא מחובר הוא 0 — לכן שלב האיפוס אף פעם לא קורה, ורק ה-NOT מתבצע לפי הביט הראשון.",
+    "spoken_text": "הרגל התחתונה של המאחד לא מחוברת, וביט לא מחובר הוא 0 — לכן שלב האיפוס אף פעם לא קורה, ורק ה-נוֹט מתבצע לפי הביט הראשון.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_015"
+  },
+  {
+    "id": "solutions-3_016__01-single",
+    "wav": "solutions-3_016__01-single.wav",
+    "original": "פתרון נוסף: במקום ה-PreperNum האחרון אפשר פשוט לעשות MUX16 שבוחר בין תוצאת ה-ALU0 (כשהביט הראשון 0) לבין ה-NOT שלה (כשהוא 1).",
+    "spoken_text": "פתרון נוסף: במקום ה-PreperNum האחרון אפשר פשוט לעשות מוּקְס16 שבוחר בין תוצאת ה-ALU0 (כשהביט הראשון 0) לבין ה-נוֹט שלה (כשהוא 1).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_016"
+  },
+  {
+    "id": "solutions-3_016__02-single",
+    "wav": "solutions-3_016__02-single.wav",
+    "original": "זה פתרון חסכוני יותר, אבל לפעמים קל יותר להשתמש ב-PreperNum מוכן.",
+    "spoken_text": "זה פתרון חסכוני יותר, אבל לפעמים קל יותר להשתמש ב-PreperNum מוכן.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_016"
+  },
+  {
+    "id": "solutions-3_017__01-single",
+    "wav": "solutions-3_017__01-single.wav",
+    "original": "ה-ALU2 מבצע את הפעולה של ALU1 על הכניסה הראשונה ועל אחת משתי הכניסות האחרות.",
+    "spoken_text": "ה-ALU2 מבצע את הפעולה של ALU1 על הכניסה הראשונה ועל אחת משתי הכניסות האחרות.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_017"
+  },
+  {
+    "id": "solutions-3_017__02-single",
+    "wav": "solutions-3_017__02-single.wav",
+    "original": "מפצלים את כניסת הבקרה (7 ביטים) לשתי רגליים לא־שוות: הרגל התחתונה ברוחב 6 ביט — היא בדיוק כניסת הבקרה של ה-ALU1, והרגל העליונה ברוחב ביט אחד — היא בוחרת על איזו כניסה עובדים.",
+    "spoken_text": "מפצלים את כניסת הבקרה (7 ביטים) לשתי רגליים לא־שוות: הרגל התחתונה ברוחב 6 ביט — היא בדיוק כניסת הבקרה של ה-ALU1, והרגל העליונה ברוחב ביט אחד — היא בוחרת על איזו כניסה עובדים.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_017"
+  },
+  {
+    "id": "solutions-3_018__01-single",
+    "wav": "solutions-3_018__01-single.wav",
+    "original": "בוחרים את הכניסה השנייה של ה-ALU1: בעזרת MUX16 בוחרים בין הכניסה השנייה (כשביט הבחירה 0) לבין הכניסה השלישית (כשהוא 1), לפי הרגל העליונה (ביט אחד) של הבקרה.",
+    "spoken_text": "בוחרים את הכניסה השנייה של ה-ALU1: בעזרת מוּקְס16 בוחרים בין הכניסה השנייה (כשביט הבחירה 0) לבין הכניסה השלישית (כשהוא 1), לפי הרגל העליונה (ביט אחד) של הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_018"
+  },
+  {
+    "id": "solutions-3_019__01-single",
+    "wav": "solutions-3_019__01-single.wav",
+    "original": "לבסוף מכניסים ל-ALU1 את הכניסה הראשונה, את הכניסה שבחרנו (השנייה או השלישית), ואת ששת ביטי הבקרה (הרגל התחתונה) ישירות ככניסת הבקרה שלו.",
+    "spoken_text": "לבסוף מכניסים ל-ALU1 את הכניסה הראשונה, את הכניסה שבחרנו (השנייה או השלישית), ואת ששת ביטי הבקרה (הרגל התחתונה) ישירות ככניסת הבקרה שלו.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_019"
+  },
+  {
+    "id": "solutions-3_019__02-single",
+    "wav": "solutions-3_019__02-single.wav",
+    "original": "היציאה של ה-ALU1 היא היציאה של הכרטיס.",
+    "spoken_text": "היציאה של ה-ALU1 היא היציאה של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_019"
+  },
+  {
+    "id": "solutions-3_020__01-single",
+    "wav": "solutions-3_020__01-single.wav",
+    "original": "ל-ALU3 יש שתי אפשרויות ליציאה, לפי הביט העליון של הבקרה.",
+    "spoken_text": "ל-ALU3 יש שתי אפשרויות ליציאה, לפי הביט העליון של הבקרה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_020"
+  },
+  {
+    "id": "solutions-3_020__02-single",
+    "wav": "solutions-3_020__02-single.wav",
+    "original": "נכין את שתיהן ונבחר ביניהן בעזרת MUX16.",
+    "spoken_text": "נכין את שתיהן ונבחר ביניהן בעזרת מוּקְס16.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_020"
+  },
+  {
+    "id": "solutions-3_020__03-single",
+    "wav": "solutions-3_020__03-single.wav",
+    "original": "מפצלים את כניסת הבקרה (12 ביטים) לשלוש רגליים לא־שוות: הרגל התחתונה ברוחב 7 ביט (בקרת ה-ALU2), הרגל האמצעית ברוחב 4 ביט (אינה בשימוש), והרגל העליונה ברוחב ביט אחד (ביט הבחירה).",
+    "spoken_text": "מפצלים את כניסת הבקרה (12 ביטים) לשלוש רגליים לא־שוות: הרגל התחתונה ברוחב 7 ביט (בקרת ה-ALU2), הרגל האמצעית ברוחב 4 ביט (אינה בשימוש), והרגל העליונה ברוחב ביט אחד (ביט הבחירה).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_020"
+  },
+  {
+    "id": "solutions-3_021__01-single",
+    "wav": "solutions-3_021__01-single.wav",
+    "original": "האפשרות הראשונה (כשביט הבחירה 0): היציאה זהה לכניסת הבקרה עם 4 אפסים לפניה.",
+    "spoken_text": "האפשרות הראשונה (כשביט הבחירה 0): היציאה זהה לכניסת הבקרה עם 4 אפסים לפניה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_021"
+  },
+  {
+    "id": "solutions-3_021__02-single",
+    "wav": "solutions-3_021__02-single.wav",
+    "original": "מרכיבים בס ברוחב 16 בעזרת מפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב 12 ביט ומחוברת ישירות לכניסת הבקרה, והרגל העליונה ברוחב 4 ביט ונשארת לא מחוברת (0).",
+    "spoken_text": "מרכיבים בַּס ברוחב 16 בעזרת מפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב 12 ביט ומחוברת ישירות לכניסת הבקרה, והרגל העליונה ברוחב 4 ביט ונשארת לא מחוברת (0).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_021"
+  },
+  {
+    "id": "solutions-3_022__01-single",
+    "wav": "solutions-3_022__01-single.wav",
+    "original": "האפשרות השנייה (כשביט הבחירה 1): הפעולה של ALU2 על שלוש הכניסות, לפי 7 ביטי הבקרה התחתונים — הרגל התחתונה של המפצל.",
+    "spoken_text": "האפשרות השנייה (כשביט הבחירה 1): הפעולה של ALU2 על שלוש הכניסות, לפי 7 ביטי הבקרה התחתונים — הרגל התחתונה של המפצל.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_022"
+  },
+  {
+    "id": "solutions-3_022__02-single",
+    "wav": "solutions-3_022__02-single.wav",
+    "original": "מזינים אותה ואת שלוש הכניסות ל-ALU2.",
+    "spoken_text": "מזינים אותה ואת שלוש הכניסות ל-ALU2.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_022"
+  },
+  {
+    "id": "solutions-3_023__01-single",
+    "wav": "solutions-3_023__01-single.wav",
+    "original": "לבסוף, בעזרת MUX16 בוחרים בין שתי האפשרויות לפי הביט העליון של הבקרה (הרגל העליונה): כשהוא 0 יוצאת האפשרות הראשונה, וכשהוא 1 יוצאת תוצאת ה-ALU2.",
+    "spoken_text": "לבסוף, בעזרת מוּקְס16 בוחרים בין שתי האפשרויות לפי הביט העליון של הבקרה (הרגל העליונה): כשהוא 0 יוצאת האפשרות הראשונה, וכשהוא 1 יוצאת תוצאת ה-ALU2.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_023"
+  },
+  {
+    "id": "solutions-3_024__01-single",
+    "wav": "solutions-3_024__01-single.wav",
+    "original": "מכניסים את שלושת המספרים ואת כניסת הבקרה ל-ALU3.",
+    "spoken_text": "מכניסים את שלושת המספרים ואת כניסת הבקרה ל-ALU3.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_024"
+  },
+  {
+    "id": "solutions-3_024__02-single",
+    "wav": "solutions-3_024__02-single.wav",
+    "original": "היציאה שלו היא בדיוק היציאה הראשית של הכרטיס.",
+    "spoken_text": "היציאה שלו היא בדיוק היציאה הראשית של הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_024"
+  },
+  {
+    "id": "solutions-3_025__01-single",
+    "wav": "solutions-3_025__01-single.wav",
+    "original": "היציאה ng היא הביט הראשון (העליון) של בס היציאה.",
+    "spoken_text": "היציאה ng היא הביט הראשון (העליון) של בַּס היציאה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_025"
+  },
+  {
+    "id": "solutions-3_025__02-single",
+    "wav": "solutions-3_025__02-single.wav",
+    "original": "מפצלים את בס היציאה לשתי רגליים לא־שוות — 15 ביט למטה וביט אחד למעלה — והרגל העליונה (ביט אחד) היא ng.",
+    "spoken_text": "מפצלים את בַּס היציאה לשתי רגליים לא־שוות — 15 ביט למטה וביט אחד למעלה — והרגל העליונה (ביט אחד) היא ng.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_025"
+  },
+  {
+    "id": "solutions-3_026__01-single",
+    "wav": "solutions-3_026__01-single.wav",
+    "original": "היציאה zr היא 1 אם בס היציאה הוא 0.",
+    "spoken_text": "היציאה zr היא 1 אם בַּס היציאה הוא 0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_026"
+  },
+  {
+    "id": "solutions-3_026__02-single",
+    "wav": "solutions-3_026__02-single.wav",
+    "original": "מכניסים את בס היציאה ל-≠0_16 — היציאה שלו היא 1 כשהבס שונה מ-0 — ומעבירים אותה דרך Not, וזה zr.",
+    "spoken_text": "מכניסים את בַּס היציאה ל-≠0_16 — היציאה שלו היא 1 כשהבַּס שונה מ-0 — ומעבירים אותה דרך נוֹט, וזה zr.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_026"
+  },
+  {
+    "id": "solutions-3_027__01-single",
+    "wav": "solutions-3_027__01-single.wav",
+    "original": "מפצלים את בס הכניסה ל-4 כבלים בודדים בעזרת מפצל.",
+    "spoken_text": "מפצלים את בַּס הכניסה ל-4 קַבֶּלִים בודדים בעזרת מפצל.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_027"
+  },
+  {
+    "id": "solutions-3_028__01-single",
+    "wav": "solutions-3_028__01-single.wav",
+    "original": "מחברים את כל 4 הכבלים ל-Or4way.",
+    "spoken_text": "מחברים את כל 4 הקַבֶּלִים ל-Or4way.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_028"
+  },
+  {
+    "id": "solutions-3_028__02-single",
+    "wav": "solutions-3_028__02-single.wav",
+    "original": "הפלט שלו הוא 1 בדיוק כאשר לפחות ביט אחד דלוק — כלומר כשהבס שונה מ-0.",
+    "spoken_text": "הפלט שלו הוא 1 בדיוק כאשר לפחות ביט אחד דלוק — כלומר כשהבַּס שונה מ-0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_028"
+  },
+  {
+    "id": "solutions-3_028__03-single",
+    "wav": "solutions-3_028__03-single.wav",
+    "original": "זו יציאת הכרטיס.",
+    "spoken_text": "זו יציאת הכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_028"
+  },
+  {
+    "id": "solutions-3_029__01-single",
+    "wav": "solutions-3_029__01-single.wav",
+    "original": "מפצלים את בס הכניסה (רוחב 16) ל-4 בסים ברוחב 4 בעזרת מפצל.",
+    "spoken_text": "מפצלים את בַּס הכניסה (רוחב 16) ל-4 בַּסִים ברוחב 4 בעזרת מפצל.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_029"
+  },
+  {
+    "id": "solutions-3_030__01-male",
+    "wav": "solutions-3_030__01-male.wav",
+    "original": "בודקים כל אחד מ-4 הבסים שהתקבלו בעזרת ≠0_4 שכבר בנית — כל אחד מוציא 1 אם הבס שלו שונה מ-0.",
+    "spoken_text": "בודקים כל אחד מ-4 הבַּסִים שהתקבלו בעזרת ≠0_4 שכבר בָּנִיתָ — כל אחד מוציא 1 אם הבַּס שלו שונה מ-0.",
+    "gender": "male",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_030"
+  },
+  {
+    "id": "solutions-3_031__01-single",
+    "wav": "solutions-3_031__01-single.wav",
+    "original": "מחברים את 4 התוצאות ל-Or4way.",
+    "spoken_text": "מחברים את 4 התוצאות ל-Or4way.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_031"
+  },
+  {
+    "id": "solutions-3_031__02-single",
+    "wav": "solutions-3_031__02-single.wav",
+    "original": "היציאה היא 1 אם לפחות בס אחד שונה מ-0 — כלומר הבס כולו שונה מ-0.",
+    "spoken_text": "היציאה היא 1 אם לפחות בַּס אחד שונה מ-0 — כלומר הבַּס כולו שונה מ-0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_031"
+  },
+  {
+    "id": "solutions-3_032__01-single",
+    "wav": "solutions-3_032__01-single.wav",
+    "original": "מפצלים את בס הכניסה ל-4 כבלים נפרדים בעזרת מפצל.",
+    "spoken_text": "מפצלים את בַּס הכניסה ל-4 קַבֶּלִים נפרדים בעזרת מפצל.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_032"
+  },
+  {
+    "id": "solutions-3_033__01-single",
+    "wav": "solutions-3_033__01-single.wav",
+    "original": "מפעילים Not על כל אחד מ-4 הכבלים בנפרד.",
+    "spoken_text": "מפעילים נוֹט על כל אחד מ-4 הקַבֶּלִים בנפרד.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_033"
+  },
+  {
+    "id": "solutions-3_034__01-single",
+    "wav": "solutions-3_034__01-single.wav",
+    "original": "מצרפים את 4 הכבלים חזרה לבס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+    "spoken_text": "מצרפים את 4 הקַבֶּלִים חזרה לבַּס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_034"
+  },
+  {
+    "id": "solutions-3_035__01-single",
+    "wav": "solutions-3_035__01-single.wav",
+    "original": "מפעילים Not4 על כל אחד מ-4 הבסים.",
+    "spoken_text": "מפעילים נוֹט4 על כל אחד מ-4 הבַּסִים.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_035"
+  },
+  {
+    "id": "solutions-3_036__01-single",
+    "wav": "solutions-3_036__01-single.wav",
+    "original": "מצרפים את 4 הבסים חזרה לבס אחד ברוחב 16 בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+    "spoken_text": "מצרפים את 4 הבַּסִים חזרה לבַּס אחד ברוחב 16 בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_036"
+  },
+  {
+    "id": "solutions-3_037__01-single",
+    "wav": "solutions-3_037__01-single.wav",
+    "original": "אפשר כמובן גם לעשות את זה ישירות עם Not.",
+    "spoken_text": "אפשר כמובן גם לעשות את זה ישירות עם נוֹט.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_037"
+  },
+  {
+    "id": "solutions-3_037__02-single",
+    "wav": "solutions-3_037__02-single.wav",
+    "original": "זה גם דומה ל-Not4, רק צריך לפצל ל-16 חלקים במקום ל-4.",
+    "spoken_text": "זה גם דומה ל-נוֹט4, רק צריך לפצל ל-16 חלקים במקום ל-4.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_037"
+  },
+  {
+    "id": "solutions-3_037__03-single",
+    "wav": "solutions-3_037__03-single.wav",
+    "original": "זה הרבה יותר מסורבל.",
+    "spoken_text": "זה הרבה יותר מסורבל.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_037"
+  },
+  {
+    "id": "solutions-3_038__01-single",
+    "wav": "solutions-3_038__01-single.wav",
+    "original": "מפצלים כל אחת משתי כניסות הבס ל-4 כבלים נפרדים בעזרת שני מפצלים.",
+    "spoken_text": "מפצלים כל אחת משתי כניסות הבַּס ל-4 קַבֶּלִים נפרדים בעזרת שני מפצלים.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_038"
+  },
+  {
+    "id": "solutions-3_039__01-single",
+    "wav": "solutions-3_039__01-single.wav",
+    "original": "מחברים כל שני כבלים מתאימים (אחד מכל כניסה) ל-And.",
+    "spoken_text": "מחברים כל שני קַבֶּלִים מתאימים (אחד מכל כניסה) ל-And.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_039"
+  },
+  {
+    "id": "solutions-3_040__01-single",
+    "wav": "solutions-3_040__01-single.wav",
+    "original": "מצרפים את 4 התוצאות חזרה לבס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+    "spoken_text": "מצרפים את 4 התוצאות חזרה לבַּס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_040"
+  },
+  {
+    "id": "solutions-3_041__01-single",
+    "wav": "solutions-3_041__01-single.wav",
+    "original": "מחברים כל שני כבלים מתאימים (אחד מכל כניסה) ל-Or.",
+    "spoken_text": "מחברים כל שני קַבֶּלִים מתאימים (אחד מכל כניסה) ל-Or.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_041"
+  },
+  {
+    "id": "solutions-3_042__01-single",
+    "wav": "solutions-3_042__01-single.wav",
+    "original": "אפשר גם לממש את Or4 בדיוק כמו שמימשנו את Or הרגיל.",
+    "spoken_text": "אפשר גם לממש את Or4 בדיוק כמו שמימשנו את Or הרגיל.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_042"
+  },
+  {
+    "id": "solutions-3_042__02-single",
+    "wav": "solutions-3_042__02-single.wav",
+    "original": "נזכיר: Or שקול ל-Not של And על שתי הכניסות ההפוכות.",
+    "spoken_text": "נזכיר: Or שקול ל-נוֹט של And על שתי הכניסות ההפוכות.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_042"
+  },
+  {
+    "id": "solutions-3_042__03-single",
+    "wav": "solutions-3_042__03-single.wav",
+    "original": "קודם מבצעים Not4 לכל אחת משתי הכניסות.",
+    "spoken_text": "קודם מבצעים נוֹט4 לכל אחת משתי הכניסות.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_042"
+  },
+  {
+    "id": "solutions-3_043__01-single",
+    "wav": "solutions-3_043__01-single.wav",
+    "original": "מכניסים את שתי התוצאות ל-And4.",
+    "spoken_text": "מכניסים את שתי התוצאות ל-And4.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_043"
+  },
+  {
+    "id": "solutions-3_044__01-single",
+    "wav": "solutions-3_044__01-single.wav",
+    "original": "ומבצעים Not4 על התוצאה.",
+    "spoken_text": "ומבצעים נוֹט4 על התוצאה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_044"
+  },
+  {
+    "id": "solutions-3_044__02-single",
+    "wav": "solutions-3_044__02-single.wav",
+    "original": "זה בדיוק אותו רעיון כמו במימוש המקורי של Or, רק שהפעם הכול קורה על בסים ברוחב 4.",
+    "spoken_text": "זה בדיוק אותו רעיון כמו במימוש המקורי של Or, רק שהפעם הכול קורה על בַּסִים ברוחב 4.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_044"
+  },
+  {
+    "id": "solutions-3_045__01-single",
+    "wav": "solutions-3_045__01-single.wav",
+    "original": "מפצלים כל אחת משתי כניסות הבס (רוחב 16) ל-4 בסים ברוחב 4 בעזרת שני מפצלים.",
+    "spoken_text": "מפצלים כל אחת משתי כניסות הבַּס (רוחב 16) ל-4 בַּסִים ברוחב 4 בעזרת שני מפצלים.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_045"
+  },
+  {
+    "id": "solutions-3_046__01-single",
+    "wav": "solutions-3_046__01-single.wav",
+    "original": "מחברים כל שני בסים מתאימים (אחד מכל כניסה) ל-And4.",
+    "spoken_text": "מחברים כל שני בַּסִים מתאימים (אחד מכל כניסה) ל-And4.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_046"
+  },
+  {
+    "id": "solutions-3_047__01-single",
+    "wav": "solutions-3_047__01-single.wav",
+    "original": "אפשר כמובן גם לעשות את זה ישירות עם And.",
+    "spoken_text": "אפשר כמובן גם לעשות את זה ישירות עם And.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_047"
+  },
+  {
+    "id": "solutions-3_047__02-single",
+    "wav": "solutions-3_047__02-single.wav",
+    "original": "זה גם דומה ל-And4, רק צריך לפצל ל-16 חלקים במקום ל-4.",
+    "spoken_text": "זה גם דומה ל-And4, רק צריך לפצל ל-16 חלקים במקום ל-4.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_047"
+  },
+  {
+    "id": "solutions-3_048__02-single",
+    "wav": "solutions-3_048__02-single.wav",
+    "original": "את כניסת הבקרה משאירים כמו שהיא.",
+    "spoken_text": "את כניסת הבקרה משאירים כמו שהיא.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_048"
+  },
+  {
+    "id": "solutions-3_049__01-single",
+    "wav": "solutions-3_049__01-single.wav",
+    "original": "מחברים כל שני כבלים מתאימים (אחד מכל כניסה) ל-Mux, ומחברים את כניסת הבקרה לכל אחד מה-Mux-ים כדי שכולם יבחרו לפי אותו ביט בקרה.",
+    "spoken_text": "מחברים כל שני קַבֶּלִים מתאימים (אחד מכל כניסה) ל-מוּקְס, ומחברים את כניסת הבקרה לכל אחד מה-מוּקְס-ים כדי שכולם יבחרו לפי אותו ביט בקרה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_049"
+  },
+  {
+    "id": "solutions-3_050__01-single",
+    "wav": "solutions-3_050__01-single.wav",
+    "original": "אפשר גם לעשות את זה כמו שבונים מוקס רגיל, רק להשתמש ב-And4, Or4, Not4 במקום ב-And, Or, Not.",
+    "spoken_text": "אפשר גם לעשות את זה כמו שבונים מוקס רגיל, רק להשתמש ב-And4, Or4, נוֹט4 במקום ב-And, Or, נוֹט.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_050"
+  },
+  {
+    "id": "solutions-3_051__01-single",
+    "wav": "solutions-3_051__01-single.wav",
+    "original": "מתחילים מלשכפל את כניסת הבקרה ולארוז את כל העותקים שלה יחד.",
+    "spoken_text": "מתחילים מלשכפל את כניסת הבקרה ולארוז את כל העותקים שלה יחד.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_051"
+  },
+  {
+    "id": "solutions-3_052__01-single",
+    "wav": "solutions-3_052__01-single.wav",
+    "original": "זה יאפשר לנו להשתמש בה בכרטיסים And4, Or4, Not4 כך שהיא תשפיע על כל ביט בנפרד.",
+    "spoken_text": "זה יאפשר לנו להשתמש בה בכרטיסים And4, Or4, נוֹט4 כך שהיא תשפיע על כל ביט בנפרד.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_052"
+  },
+  {
+    "id": "solutions-3_053__01-single",
+    "wav": "solutions-3_053__01-single.wav",
+    "original": "מבצעים Not4 על בס הבקרה כדי לקבל את ההפך שלו.",
+    "spoken_text": "מבצעים נוֹט4 על בַּס הבקרה כדי לקבל את ההפך שלו.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_053"
+  },
+  {
+    "id": "solutions-3_054__01-single",
+    "wav": "solutions-3_054__01-single.wav",
+    "original": "עושים And4 בין הכניסה הראשונה לבס הבקרה ההפוך.",
+    "spoken_text": "עושים And4 בין הכניסה הראשונה לבַּס הבקרה ההפוך.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_054"
+  },
+  {
+    "id": "solutions-3_054__02-single",
+    "wav": "solutions-3_054__02-single.wav",
+    "original": "כך הכניסה הראשונה עוברת רק כשהבקרה היא 0.",
+    "spoken_text": "כך הכניסה הראשונה עוברת רק כשהבקרה היא 0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_054"
+  },
+  {
+    "id": "solutions-3_055__01-single",
+    "wav": "solutions-3_055__01-single.wav",
+    "original": "ו-And4 בין הכניסה השנייה לבס הבקרה עצמו.",
+    "spoken_text": "ו-And4 בין הכניסה השנייה לבַּס הבקרה עצמו.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_055"
+  },
+  {
+    "id": "solutions-3_055__02-single",
+    "wav": "solutions-3_055__02-single.wav",
+    "original": "כך הכניסה השנייה עוברת רק כשהבקרה היא 1.",
+    "spoken_text": "כך הכניסה השנייה עוברת רק כשהבקרה היא 1.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_055"
+  },
+  {
+    "id": "solutions-3_056__01-single",
+    "wav": "solutions-3_056__01-single.wav",
+    "original": "מאחדים את שתי התוצאות ב-Or4 ומוציאים אותן מהכרטיס.",
+    "spoken_text": "מאחדים את שתי התוצאות ב-Or4 ומוציאים אותן מהכרטיס.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_056"
+  },
+  {
+    "id": "solutions-3_058__01-single",
+    "wav": "solutions-3_058__01-single.wav",
+    "original": "מחברים כל שני בסים מתאימים (אחד מכל כניסה) ל-Mux4, ומחברים את כניסת הבקרה לכל אחד מה-Mux4-ים כדי שכולם יבחרו לפי אותו ביט בקרה.",
+    "spoken_text": "מחברים כל שני בַּסִים מתאימים (אחד מכל כניסה) ל-מוּקְס4, ומחברים את כניסת הבקרה לכל אחד מה-מוּקְס4-ים כדי שכולם יבחרו לפי אותו ביט בקרה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_058"
+  },
+  {
+    "id": "solutions-3_059__01-single",
+    "wav": "solutions-3_059__01-single.wav",
+    "original": "גם כאן אפשר לחזור על המימוש המקורי של Mux, אבל הפעם עם And16, Not16, OR16 במקום ב-And, Not, Or.",
+    "spoken_text": "גם כאן אפשר לחזור על המימוש המקורי של מוּקְס, אבל הפעם עם And16, נוֹט16, OR16 במקום ב-And, נוֹט, Or.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_059"
+  },
+  {
+    "id": "solutions-3_059__02-single",
+    "wav": "solutions-3_059__02-single.wav",
+    "original": "בשביל זה יהיה צורך לבנות את OR16, שהוא לא אחת מהמשימות.",
+    "spoken_text": "בשביל זה יהיה צורך לבנות את OR16, שהוא לא אחת מהמשימות.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_059"
+  },
+  {
+    "id": "solutions-3_060__01-single",
+    "wav": "solutions-3_060__01-single.wav",
+    "original": "אנחנו מחברים את שתי הכניסות ל־Nand.",
+    "spoken_text": "אנחנו מחברים את שתי הכניסות ל־Nand.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_060"
+  },
+  {
+    "id": "solutions-3_061__01-single",
+    "wav": "solutions-3_061__01-single.wav",
+    "original": "היציאה שלו היא 0 (בלי מתח) רק אם 2 הכניסות הן 1 (עם מתח).",
+    "spoken_text": "היציאה שלו היא 0 (בלי מתח) רק אם 2 הכניסות הן 1 (עם מתח).",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_061"
+  },
+  {
+    "id": "solutions-3_061__02-single",
+    "wav": "solutions-3_061__02-single.wav",
+    "original": "זה בדיוק המקרה היחיד שבו הכרטיס And צריך להוציא 1.",
+    "spoken_text": "זה בדיוק המקרה היחיד שבו הכרטיס And צריך להוציא 1.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_061"
+  },
+  {
+    "id": "solutions-3_062__01-single",
+    "wav": "solutions-3_062__01-single.wav",
+    "original": "לכן אנחנו מחברים את היציאה של ה־Nand ל־Not.",
+    "spoken_text": "לכן אנחנו מחברים את היציאה של ה־Nand ל־נוֹט.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_062"
+  },
+  {
+    "id": "solutions-3_063__01-single",
+    "wav": "solutions-3_063__01-single.wav",
+    "original": "היציאה שלו היא בדיוק מה שאנחנו צריכים.",
+    "spoken_text": "היציאה שלו היא בדיוק מה שאנחנו צריכים.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_063"
+  },
+  {
+    "id": "solutions-3_063__02-single",
+    "wav": "solutions-3_063__02-single.wav",
+    "original": "לכן אנחנו מוציאים אותה החוצה מכל הכרטיס And.",
+    "spoken_text": "לכן אנחנו מוציאים אותה החוצה מכל הכרטיס And.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_063"
+  },
+  {
+    "id": "solutions-3_064__01-single",
+    "wav": "solutions-3_064__01-single.wav",
+    "original": "אנחנו צריכים לבדוק האם שתי הכניסות הן 0 ורק במקרה הזה להוציא 0.",
+    "spoken_text": "אנחנו צריכים לבדוק האם שתי הכניסות הן 0 ורק במקרה הזה להוציא 0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_064"
+  },
+  {
+    "id": "solutions-3_064__02-single",
+    "wav": "solutions-3_064__02-single.wav",
+    "original": "And עושה בדיוק את ההפך: הוא בודק אם שתי הכניסות הן 1 ורק במקרה הזה מוציא 1.",
+    "spoken_text": "And עושה בדיוק את ההפך: הוא בודק אם שתי הכניסות הן 1 ורק במקרה הזה מוציא 1.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_064"
+  },
+  {
+    "id": "solutions-3_065__01-single",
+    "wav": "solutions-3_065__01-single.wav",
+    "original": "לכן אנחנו הופכים את שתי הכניסות על ידי Not-ים.",
+    "spoken_text": "לכן אנחנו הופכים את שתי הכניסות על ידי נוֹט-ים.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_065"
+  },
+  {
+    "id": "solutions-3_066__01-single",
+    "wav": "solutions-3_066__01-single.wav",
+    "original": "ואז אנחנו מכניסים אותם ל־And.",
+    "spoken_text": "ואז אנחנו מכניסים אותם ל־And.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_066"
+  },
+  {
+    "id": "solutions-3_067__01-single",
+    "wav": "solutions-3_067__01-single.wav",
+    "original": "כרגע אנחנו מכבלים 1 בדיוק במקרה שבו אנחנו צריכים לקבל 0.",
+    "spoken_text": "כרגע אנחנו מקַבֶּלִים 1 בדיוק במקרה שבו אנחנו צריכים לקבל 0.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_067"
+  },
+  {
+    "id": "solutions-3_068__01-single",
+    "wav": "solutions-3_068__01-single.wav",
+    "original": "לכן אנחנו מבצעים Not נוסף.",
+    "spoken_text": "לכן אנחנו מבצעים נוֹט נוסף.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_068"
+  },
+  {
+    "id": "solutions-3_069__01-single",
+    "wav": "solutions-3_069__01-single.wav",
+    "original": "ומוציאים את התוצאה.",
+    "spoken_text": "ומוציאים את התוצאה.",
+    "gender": "single",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_069"
+  },
+  {
+    "id": "solutions-3_070__01-male",
+    "wav": "solutions-3_070__01-male.wav",
+    "original": "שים לב, שהשילוב בין ה־And ל־Not הוא בעצם Nand.",
+    "spoken_text": "שים לב, שהשילוב בין ה־And ל־נוֹט הוא בעצם Nand.",
+    "gender": "male",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_070"
+  },
+  {
+    "id": "solutions-3_070__01-female",
+    "wav": "solutions-3_070__01-female.wav",
+    "original": "שימי לב, שהשילוב בין ה־And ל־Not הוא בעצם Nand.",
+    "spoken_text": "שימי לב, שהשילוב בין ה־And ל־נוֹט הוא בעצם Nand.",
+    "gender": "female",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_070_female"
+  },
+  {
+    "id": "solutions-3_030__01-female",
+    "wav": "solutions-3_030__01-female.wav",
+    "original": "בודקים כל אחד מ-4 הבסים שהתקבלו בעזרת ≠0_4 שכבר בנית — כל אחד מוציא 1 אם הבס שלו שונה מ-0.",
+    "spoken_text": "בודקים כל אחד מ-4 הבַּסִים שהתקבלו בעזרת ≠0_4 שכבר בָּנִיתְ — כל אחד מוציא 1 אם הבַּס שלו שונה מ-0.",
+    "gender": "female",
+    "source_group": "solutions-3",
+    "source_id": "solutions-3_030_female"
+  }
+]

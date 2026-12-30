@@ -1,0 +1,718 @@
+[
+  {
+    "id": "messages-4_001",
+    "source_text": "לאפס את כל ההתקדמות?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_001__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_002",
+    "source_text": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת. האם לאשר?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_002__01-single",
+      "messages-4_002__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_003",
+    "source_text": "חלק זה של המשחק עדיין בבנייה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_003__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_004",
+    "source_text": "כאן אפשר לשמוע על זה:",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_004__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_005",
+    "source_text": "כאן אפשר לשמוע איך גורמים לזה שבמחשב הכל יהיה מתוזמן:",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_005__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_006",
+    "source_text": "לולאה: 1024 → A",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_006__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_007",
+    "source_text": "לולאה: 1028 → A",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_007__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_008",
+    "source_text": "לולאה: 1029 → A",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_008__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_009",
+    "source_text": "המעבד \"יודע\" מה הכתובת של הפקודה שהוא צריך לקרוא. הוא צריך להעביר אותה לזיכרון התוכנה כדי שזה יוכל לתת לו את הפקודה הנכונה. המעבד גם \"יודע\" על איזה רגיסטר בזיכרון הדאטה הוא צריך לעבוד, הוא צריך לשלוח את המידע הזה לזיכרון, כדי לקבל ממנו את תוכן הרגיסטר. לבסוף המעבד גם צריך לכתוב משהו לזיכרון, הוא צריך להעביר לזיכרון את מה שהוא צריך לכתוב, הוא גם צריך לתת לזיכרון את כבל הבקרה שאומר האם צריך לכתוב בו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_009__01-single",
+      "messages-4_009__02-single",
+      "messages-4_009__03-single",
+      "messages-4_009__04-single"
+    ]
+  },
+  {
+    "id": "messages-4_010",
+    "source_text": "כתובות 0-1023 -- זיכרון",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_010__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_011",
+    "source_text": "פקודות חישוב ב-ALU1",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_011__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_012",
+    "source_text": "כניסה + 1 (16 ביט)",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_012__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_013",
+    "source_text": "בקרה 0 → AND · 1 → חיבור",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_013__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_014",
+    "source_text": "בקרה 2 ביט: השני מאפס, הראשון עושה NOT",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_014__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_015",
+    "source_text": "בקרה 6 ביט: 0,1 הכנת כניסה1 · 2,3 כניסה2 · 4 פעולה · 5 NOT",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_015__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_016",
+    "source_text": "ביט 7 בוחר אופרנד; 6 התחתונים = בקרת ALU1",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_016__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_017",
+    "source_text": "ביט 12: 0 → בקרה+אפסים · 1 → ALU2 על 7 התחתונים",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_017__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_018",
+    "source_text": "סכום שני מספרים בני 16 ביט (הנשא ה-17 מושמט)",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_018__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_019",
+    "source_text": "סכום שני מספרים בני 4 ביט + נשא נכנס; הנשא היוצא הוא הספרה החמישית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_019__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_020",
+    "source_text": "שלושה halfAdder-ים. הבדיקה עצמה היא טבלת אמת (בהגדרת המשימה).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_020__01-single",
+      "messages-4_020__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_021",
+    "source_text": "כניסת המידע חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_021__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_022",
+    "source_text": "כניסת המידע פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_022__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_023",
+    "source_text": "יציאת המידע פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_023__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_024",
+    "source_text": "יציאת המידע חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_024__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_025",
+    "source_text": "כרטיס מתוזמן: אין טבלת אמת. מזינים ערכים לאורך כמה פעימות שעון ובודקים שהיציאה משקפת את הערך השמור (בקרה=1 כותב, בקרה=0 שומר).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_025__01-single",
+      "messages-4_025__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_026",
+    "source_text": "כרטיס מתוזמן: אין טבלת אמת. כותבים ערכים לכמה כתובות לאורך פעימות שעון וקוראים אותם בחזרה — הבדיקה מסתכלת רק על ההתנהגות מבחוץ.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_025__01-single",
+      "messages-4_026__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_027",
+    "source_text": "יציאת פורט 00",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_027__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_028",
+    "source_text": "יציאת פורט 01",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_028__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_029",
+    "source_text": "יציאת פורט 10",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_029__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_030",
+    "source_text": "יציאת פורט 11",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_030__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_031",
+    "source_text": "כרטיס מתוזמן: כותבים ערכים לכל ארבע הכתובות וקוראים בחזרה, ובכל שלב גם ארבעת בסי הפורטים חייבים להראות את הרגיסטרים שלהם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_031__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_032",
+    "source_text": "כרטיס צירופי: מזינים ארבעה ערכים לפורטים ובוחרים כל כתובת בתורה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_032__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_033",
+    "source_text": "כרטיס מתוזמן: כותבים לארבע הכתובות הראשונות וקוראים בחזרה, קוראים את ארבע הכתובות האחרונות מהמכשירים, ומוודאים שכתיבה אליהן לא עושה כלום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_033__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_034",
+    "source_text": "כרטיס מתוזמן: הזיכרון הרגיל והפורטים בכתובת אחת. כותבים וקוראים בשני הטווחים, ומוודאים שהכתובות הקוראות-בלבד לא ניתנות לכתיבה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_034__01-single",
+      "messages-4_034__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_035",
+    "source_text": "כרטיס מתוזמן: אין טבלת אמת. הבדיקה כותבת לכתובות בשני קצות הבנק — בכל כתיבה כתובת הקריאה מכוונת למקום אחר — קוראת הכל בחזרה, ומוודאת שבזמן כתיבה היציאה היא 0 ושכתיבה עם בקרה כבויה לא משנה כלום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_025__01-single",
+      "messages-4_035__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_036",
+    "source_text": "כרטיס מתוזמן: אין טבלת אמת. מחזיקים את האיפוס פעימה אחת, ואז המספר חייב לגדול ב-1 בכל פעימה ולחזור לנקודת ההתחלה אחרי איפוס נוסף. הבדיקה לא כופה מאיזה מספר מתחילים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_025__01-single",
+      "messages-4_036__02-single",
+      "messages-4_036__03-single"
+    ]
+  },
+  {
+    "id": "messages-4_037",
+    "source_text": "כל ארבעת הערכים של בס הבקרה: 0 לא מדליק אף יציאה, 1 את D, 2 את A, 3 את *A. היציאה הראשונה של ה-DMux4Way (זו של הערך 0) לא מחוברת לשום מקום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_037__01-single",
+      "messages-4_037__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_038",
+    "source_text": "כרטיס מתוזמן: אין טבלת אמת. הבדיקה מריצה תוכנית של פקודות אמיתיות ובכל פעימה משווה את ארבע היציאות למה שהפרק אומר. הרגיסטרים מראים מה שהם מחזיקים, ולכן כתיבה נראית בפעימה שאחריה. הבנייה היא ALU3 (המעבד לא צריך את ng ו-zr), שני רגיסטרים, יחידת הבקרה, המונה ומפצל אחד לפקודה — שתי הכתובות יוצאות שלמות, ולכן אין בו אף מפצל של כתובת.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_025__01-single",
+      "messages-4_038__02-single",
+      "messages-4_038__03-single",
+      "messages-4_038__04-single"
+    ]
+  },
+  {
+    "id": "messages-4_039",
+    "source_text": "כרטיס מתוזמן: הבדיקה כותבת תוכנית לזיכרון התוכנה (Prg) כשהריסט דלוק, מרפה ממנו ומריצה אותה פקודה בכל פעימה. הבנייה היא שלושה כרטיסים — CPU0, זיכרון התוכנה Prg וזיכרון הדאטה RAM — ושתי לולאות שחוזרות למעבד על נעצים: הפקודה מעל הלוח והמספר מהזיכרון מתחתיו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_039__01-single",
+      "messages-4_039__02-single"
+    ]
+  },
+  {
+    "id": "messages-4_040",
+    "source_text": "כל 16 הצירופים של שני ביטי התנאי, zr ו-ng.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_040__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_041",
+    "source_text": "כל 64 הצירופים של שני ביטי היעד, שני ביטי תנאי הקפיצה, zr ו-ng.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_041__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_042",
+    "source_text": "תוכנית קצרה שמסתיימת בקפיצות: על 0, על שלילי, על שניהם, ואיפוס שגובר על קפיצה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_042__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_043",
+    "source_text": "אותן תוכניות כמו במחשב הפשוט, ועוד תוכנית שקופצת מעל שתי פקודות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_043__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_044",
+    "source_text": "התחבר עם חשבון Google",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_044__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_045",
+    "source_text": "חיבור כבל לנעץ",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_045__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_046",
+    "source_text": "טבלת אמת של Nand",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_046__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_047",
+    "source_text": "זמין למשתמשים רשומים",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_047__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_048",
+    "source_text": "גרור מעלה או מטה כדי לשנות את מספר הפינים של המפצל",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_048__01-male"
+    ]
+  },
+  {
+    "id": "messages-4_048_female",
+    "source_text": "גררי מעלה או מטה כדי לשנות את מספר הפינים של המפצל",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_048__01-female"
+    ]
+  },
+  {
+    "id": "messages-4_049",
+    "source_text": "ADR של הזיכרון",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_049__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_050",
+    "source_text": "IN של הזיכרון",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_050__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_051",
+    "source_text": "OUT של הזיכרון",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_051__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_052",
+    "source_text": "האגף הימני של הארגז החדש",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_052__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_053",
+    "source_text": "האגף השמאלי של הארגז החדש",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_053__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_054",
+    "source_text": "הממיר העליון (בינרי לעשרוני)",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_054__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_055",
+    "source_text": "הממיר התחתון (עשרוני לבינרי)",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_055__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_056",
+    "source_text": "השולחן של רוזוולט",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_056__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_057",
+    "source_text": "כבל הבקרה של הזיכרון",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_057__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_058",
+    "source_text": "לחץ על הפתק",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_058__01-male"
+    ]
+  },
+  {
+    "id": "messages-4_058_female",
+    "source_text": "לחצי על הפתק",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_058__01-female"
+    ]
+  },
+  {
+    "id": "messages-4_059",
+    "source_text": "לחץ על נאנד",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_059__01-male"
+    ]
+  },
+  {
+    "id": "messages-4_059_female",
+    "source_text": "לחצי על נאנד",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_059__01-female"
+    ]
+  },
+  {
+    "id": "messages-4_060",
+    "source_text": "פורט יציאה OUT0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_060__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_061",
+    "source_text": "פורט יציאה OUT1",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_061__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_062",
+    "source_text": "פורט יציאה OUT2",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_062__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_063",
+    "source_text": "פורט יציאה OUT3",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_063__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_064",
+    "source_text": "פורט כניסה IN0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_064__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_065",
+    "source_text": "פורט כניסה IN1",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_065__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_066",
+    "source_text": "פורט כניסה IN2",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_066__01-single"
+    ]
+  },
+  {
+    "id": "messages-4_067",
+    "source_text": "פורט כניסה IN3",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-4_067__01-single"
+    ]
+  }
+]

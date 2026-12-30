@@ -1,0 +1,173 @@
+[
+  {
+    "id": "tests_001__01-male",
+    "wav": "tests_001__01-male.wav",
+    "original": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שכתבת.",
+    "spoken_text": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שֶׁכָּתַבְתָּ.",
+    "gender": "male",
+    "source_group": "tests",
+    "source_id": "tests_001"
+  },
+  {
+    "id": "tests_001__02-shared",
+    "wav": "tests_001__02-shared.wav",
+    "original": "התוכנה לא נגמרת.",
+    "spoken_text": "התוכנה לא נגמרת.",
+    "gender": "shared",
+    "source_group": "tests",
+    "source_id": "tests_001"
+  },
+  {
+    "id": "tests_002__01-male",
+    "wav": "tests_002__01-male.wav",
+    "original": "עדיין לא כתבת אף פקודה.",
+    "spoken_text": "עדיין לא כָּתַבְתָּ אף פקודה.",
+    "gender": "male",
+    "source_group": "tests",
+    "source_id": "tests_002"
+  },
+  {
+    "id": "tests_003__01-single",
+    "wav": "tests_003__01-single.wav",
+    "original": "התוכנה נטענת לזיכרון התוכנה",
+    "spoken_text": "התוכנה נטענת לזיכרון התוכנה",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_003"
+  },
+  {
+    "id": "tests_004__01-single",
+    "wav": "tests_004__01-single.wav",
+    "original": "בודקים אם המכונה עדיין בתוך הפקודות",
+    "spoken_text": "בודקים אם המכונה עדיין בתוך הפקודות",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_004"
+  },
+  {
+    "id": "tests_005__01-single",
+    "wav": "tests_005__01-single.wav",
+    "original": "המכונה איפסה את Out0 וספרה ממנו והלאה, מספר אחרי מספר, בלי לעצור.",
+    "spoken_text": "המכונה איפסה את Out0 וספרה ממנו והלאה, מספר אחרי מספר, בלי לעצור.",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_005"
+  },
+  {
+    "id": "tests_006__01-single",
+    "wav": "tests_006__01-single.wav",
+    "original": "בודקים את סדרת המספרים שיצאה ב-Out0",
+    "spoken_text": "בודקים את סדרת המספרים שיצאה ב-Out0",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_006"
+  },
+  {
+    "id": "tests_007__01-single",
+    "wav": "tests_007__01-single.wav",
+    "original": "התוכנה ספרה מ-0 עד המספר שב-In0, הראתה את כל המספרים בדרך, ונעצרה עליו.",
+    "spoken_text": "התוכנה ספרה מ-0 עד המספר שב-In0, הראתה את כל המספרים בדרך, ונעצרה עליו.",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_007"
+  },
+  {
+    "id": "tests_008__01-single",
+    "wav": "tests_008__01-single.wav",
+    "original": "בודקים על מה נעצר Out0",
+    "spoken_text": "בודקים על מה נעצר Out0",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_008"
+  },
+  {
+    "id": "tests_009__01-single",
+    "wav": "tests_009__01-single.wav",
+    "original": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המכפלה של In0 ב-In1 ונעצרה.",
+    "spoken_text": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המכפלה של In0 ב-In1 ונעצרה.",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_009"
+  },
+  {
+    "id": "tests_010__01-single",
+    "wav": "tests_010__01-single.wav",
+    "original": "בודקים מה יצא ב-Out0",
+    "spoken_text": "בודקים מה יצא ב-Out0",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_010"
+  },
+  {
+    "id": "tests_011__01-single",
+    "wav": "tests_011__01-single.wav",
+    "original": "בכל חמש הפעולות שנבדקו התוכנה כתבה ב-Out0 את התשובה הנכונה ונעצרה.",
+    "spoken_text": "בכל חמש הפעולות שנבדקו התוכנה כתבה ב-Out0 את התשובה הנכונה ונעצרה.",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_011"
+  },
+  {
+    "id": "tests_012__01-single",
+    "wav": "tests_012__01-single.wav",
+    "original": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המנה השלמה של In0 ב-In1 ונעצרה.",
+    "spoken_text": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המנה השלמה של In0 ב-In1 ונעצרה.",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_012"
+  },
+  {
+    "id": "tests_013__01-single",
+    "wav": "tests_013__01-single.wav",
+    "original": "התוכנה החזירה את התוצאה הנכונה בכל הבדיקות.",
+    "spoken_text": "התוכנה החזירה את התוצאה הנכונה בכל הבדיקות.",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_013"
+  },
+  {
+    "id": "tests_014__01-single",
+    "wav": "tests_014__01-single.wav",
+    "original": "הריסט מתנתק, והממירים מתחברים ל-In0 ול-Out0",
+    "spoken_text": "הריסט מתנתק, והממירים מתחברים ל-In0 ול-Out0",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_014"
+  },
+  {
+    "id": "tests_015__01-single",
+    "wav": "tests_015__01-single.wav",
+    "original": "בודקים את Out0",
+    "spoken_text": "בודקים את Out0",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_015"
+  },
+  {
+    "id": "tests_016__01-single",
+    "wav": "tests_016__01-single.wav",
+    "original": "הריסט מתחבר מחדש, והמספר בקלט מתחלף",
+    "spoken_text": "הריסט מתחבר מחדש, והמספר בקלט מתחלף",
+    "gender": "single",
+    "source_group": "tests",
+    "source_id": "tests_016"
+  },
+  {
+    "id": "tests_001__01-female",
+    "wav": "tests_001__01-female.wav",
+    "original": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שכתבת.",
+    "spoken_text": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שֶׁכָּתַבְתְּ.",
+    "gender": "female",
+    "source_group": "tests",
+    "source_id": "tests_001_female"
+  },
+  {
+    "id": "tests_002__01-female",
+    "wav": "tests_002__01-female.wav",
+    "original": "עדיין לא כתבת אף פקודה.",
+    "spoken_text": "עדיין לא כָּתַבְתְּ אף פקודה.",
+    "gender": "female",
+    "source_group": "tests",
+    "source_id": "tests_002_female"
+  }
+]

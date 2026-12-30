@@ -1,0 +1,745 @@
+[
+  {
+    "id": "hints-3_001",
+    "source_text": "תחבר את המספרים כמו בחיבור בטור — רק שהפעם כל \"ספרה\" היא בעצם קבוצה של 4 ביטים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_001__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_001_female",
+    "source_text": "תחברי את המספרים כמו בחיבור בטור — רק שהפעם כל \"ספרה\" היא בעצם קבוצה של 4 ביטים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_001__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_002",
+    "source_text": "תתחיל מלפצל כל אחד משני המספרים לארבע קבוצות של 4 ביטים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_002__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_002_female",
+    "source_text": "תתחילי מלפצל כל אחד משני המספרים לארבע קבוצות של 4 ביטים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_002__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_003",
+    "source_text": "אתה יכול לחבר את שתי קבוצות האחדות (התחתונות) בעזרת Add4 — הכרטיס שכבר בנית. שים לב: אין נשיאה נכנסת, אז את כניסת הנשיאה של ה-Add4 הזה משאירים לא מחוברת.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_003__01-male",
+      "hints-3_003__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_003_female",
+    "source_text": "את יכולה לחבר את שתי קבוצות האחדות (התחתונות) בעזרת Add4 — הכרטיס שכבר בנית. שימי לב: אין נשיאה נכנסת, אז את כניסת הנשיאה של ה-Add4 הזה משאירים לא מחוברת.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_003__01-female",
+      "hints-3_003__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_004",
+    "source_text": "אדגים בשבילך: אפצל את שני המספרים לקבוצות של 4 ביטים, ואחבר את שתי קבוצות האחדות בעזרת Add4 (בלי נשיאה נכנסת). (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_004__01-male",
+      "hints-3_004__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_004_female",
+    "source_text": "אדגים בשבילך: אפצל את שני המספרים לקבוצות של 4 ביטים, ואחבר את שתי קבוצות האחדות בעזרת Add4 (בלי נשיאה נכנסת). (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_004__01-female",
+      "hints-3_004__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_005",
+    "source_text": "יציאת הסכום של ה-Add4 הזה היא קבוצת האחדות של התוצאה. את יציאת הנשיאה שלו צריך לשמור בשביל הקבוצה הבאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_005__01-single",
+      "hints-3_005__02-single"
+    ]
+  },
+  {
+    "id": "hints-3_006",
+    "source_text": "אוציא את קבוצת האחדות של הסכום ליציאה: אחבר את יציאת הסכום של ה-Add4 לקבוצה התחתונה של בס הסכום (דרך מאחד). (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_006__01-shared",
+      "hints-3_004__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_006_female",
+    "source_text": "אוציא את קבוצת האחדות של הסכום ליציאה: אחבר את יציאת הסכום של ה-Add4 לקבוצה התחתונה של בס הסכום (דרך מאחד). (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_006__01-shared",
+      "hints-3_004__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_007",
+    "source_text": "עכשיו הקבוצה הבאה: חבר את שתי הקבוצות הבאות יחד עם הנשיאה מהקודם, שוב בעזרת Add4.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_007__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_007_female",
+    "source_text": "עכשיו הקבוצה הבאה: חברי את שתי הקבוצות הבאות יחד עם הנשיאה מהקודם, שוב בעזרת Add4.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_007__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_008",
+    "source_text": "אבצע את החיבור של הקבוצה הבאה: Add4 שמחבר את שתי הקבוצות הבאות עם הנשיאה מהקודם, ואוציא את הסכום שלו לקבוצה הבאה של בס הסכום. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_008__01-shared",
+      "hints-3_004__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_008_female",
+    "source_text": "אבצע את החיבור של הקבוצה הבאה: Add4 שמחבר את שתי הקבוצות הבאות עם הנשיאה מהקודם, ואוציא את הסכום שלו לקבוצה הבאה של בס הסכום. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_008__01-shared",
+      "hints-3_004__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_009",
+    "source_text": "ממשיכים כך קבוצה-קבוצה עד הקבוצה העליונה. הנשיאה האחרונה — הספרה ה-17 — לא נכנסת לתוצאה, אז משאירים אותה לא מחוברת.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_009__01-single",
+      "hints-3_009__02-single"
+    ]
+  },
+  {
+    "id": "hints-3_010",
+    "source_text": "אם אתה רוצה ליצור כבל שיש בו 1 אתה יכול פשוט לחבר אותו למקור מתח. אם אתה לא מחבר כניסה מסוימת לשום דבר, אז היא מקבלת 0 (כי היא לא מקבלת מתח).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_010__01-male",
+      "hints-3_010__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_010_female",
+    "source_text": "אם את רוצה ליצור כבל שיש בו 1 את יכולה פשוט לחבר אותו למקור מתח. אם את לא מחברת כניסה מסוימת לשום דבר, אז היא מקבלת 0 (כי היא לא מקבלת מתח).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_010__01-female",
+      "hints-3_010__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_011",
+    "source_text": "אתה יכול להשתמש ב-Add16.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_011__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_011_female",
+    "source_text": "את יכולה להשתמש ב-Add16.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_011__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_012",
+    "source_text": "אתה יודע איך כותבים את המספר 1 בשיטה הבינרית. הוא אומנם חד ספרתי אבל אתה יכול לכתוב אותו גם כ-16 ספרתי, פשוט תכתוב 0 בספרות שלא מופיעות.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_012__01-male",
+      "hints-3_012__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_012_female",
+    "source_text": "את יודעת איך כותבים את המספר 1 בשיטה הבינרית. הוא אומנם חד ספרתי אבל את יכולה לכתוב אותו גם כ-16 ספרתי, פשוט תכתבי 0 בספרות שלא מופיעות.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_012__01-female",
+      "hints-3_012__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_013",
+    "source_text": "אתה יכול להשתמש במפצל כדי לאגד כבלים לתוך בס.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_013__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_013_female",
+    "source_text": "את יכולה להשתמש במפצל כדי לאגד כבלים לתוך בס.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_013__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_014",
+    "source_text": "אדגים בשבילך איך יוצרים בס ברוחב 16 שמייצג את המספר 1 — באמצעות מפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב ביט אחד ומחוברת למקור מתח, והרגל העליונה ברוחב 15 ביט ונשארת לא מחוברת (0). כך הצד המאוחד הוא בס ברוחב 16 שמייצג בדיוק 0001. (שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_014__01-male",
+      "hints-3_014__02-shared",
+      "hints-3_004__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_014_female",
+    "source_text": "אדגים בשבילך איך יוצרים בס ברוחב 16 שמייצג את המספר 1 — באמצעות מפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב ביט אחד ומחוברת למקור מתח, והרגל העליונה ברוחב 15 ביט ונשארת לא מחוברת (0). כך הצד המאוחד הוא בס ברוחב 16 שמייצג בדיוק 0001. (שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_014__01-female",
+      "hints-3_014__02-shared",
+      "hints-3_004__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_015",
+    "source_text": "תבצע את שתי הפעולות בנפרד, ואז \"תחליט\" איזה מהן אתה מוציא. אתה יכול להשתמש ב-Add16.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_015__01-male",
+      "hints-3_011__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_015_female",
+    "source_text": "תבצעי את שתי הפעולות בנפרד, ואז \"תחליטי\" איזה מהן את מוציאה. את יכולה להשתמש ב-Add16.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_015__01-female",
+      "hints-3_011__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_016",
+    "source_text": "אתה יכול להשתמש ב-MUX16 כדי \"להחליט\".",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_016__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_016_female",
+    "source_text": "את יכולה להשתמש ב-MUX16 כדי \"להחליט\".",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_016__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_017",
+    "source_text": "תפצל את כניסת הבקרה לביטים שמהם היא מורכבת.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_017__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_017_female",
+    "source_text": "תפצלי את כניסת הבקרה לביטים שמהם היא מורכבת.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_017__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_018",
+    "source_text": "כדי ליצור בס של אפסים לא צריך לעשות כלום. כניסה שלא מחוברת היא 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_018__01-single",
+      "hints-3_018__02-single"
+    ]
+  },
+  {
+    "id": "hints-3_019",
+    "source_text": "בכל אחד מהשלבים אתה יכול לבצע את שתי האפשרויות ולבחור ביניהן בעזרת MUX16.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_019__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_019_female",
+    "source_text": "בכל אחד מהשלבים את יכולה לבצע את שתי האפשרויות ולבחור ביניהן בעזרת MUX16.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_019__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_020",
+    "source_text": "תתחיל מלפצל את כניסת הבקרה ל-3 חלקים. את החלק האחרון אתה יכול לפצל ל-2.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_020__01-male",
+      "hints-3_020__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_020_female",
+    "source_text": "תתחילי מלפצל את כניסת הבקרה ל-3 חלקים. את החלק האחרון את יכולה לפצל ל-2.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_020__01-female",
+      "hints-3_020__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_021",
+    "source_text": "כעת אתה יכול לבצע PreperNum לכל אחת מהכניסות (לא הבקרה) עם החלק המתאים של כניסת הבקרה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_021__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_021_female",
+    "source_text": "כעת את יכולה לבצע PreperNum לכל אחת מהכניסות (לא הבקרה) עם החלק המתאים של כניסת הבקרה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_021__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_022",
+    "source_text": "את התוצאה אתה יכול להכניס ל-ALU0 עם החלק המתאים של כניסת הבקרה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_022__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_022_female",
+    "source_text": "את התוצאה את יכולה להכניס ל-ALU0 עם החלק המתאים של כניסת הבקרה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_022__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_023",
+    "source_text": "בסוף אתה צריך לבצע NOT לפי הצורך. אתה יכול לעשות זאת עם PreperNum (פשוט לא להשתמש בכל הביטים של כניסת הבקרה שלו) או עם MUX16.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_023__01-male",
+      "hints-3_023__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_023_female",
+    "source_text": "בסוף את צריכה לבצע NOT לפי הצורך. את יכולה לעשות זאת עם PreperNum (פשוט לא להשתמש בכל הביטים של כניסת הבקרה שלו) או עם MUX16.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_023__01-female",
+      "hints-3_023__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_024",
+    "source_text": "אתה יכול להשתמש ב-ALU1.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_024__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_024_female",
+    "source_text": "את יכולה להשתמש ב-ALU1.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_024__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_025",
+    "source_text": "קודם כל תפצל את כניסת הבקרה ותרכיב ממנה את מה שאנחנו צריכים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_025__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_025_female",
+    "source_text": "קודם כל תפצלי את כניסת הבקרה ותרכיבי ממנה את מה שאנחנו צריכים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_025__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_026",
+    "source_text": "אתה יודע מה צריכה להיות אחת מהכניסות של ה-ALU1 שאתה משתמש בו. תחבר אותה, ואז תחשוב מה צריכה להיות השנייה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_026__01-male",
+      "hints-3_026__02-male"
+    ]
+  },
+  {
+    "id": "hints-3_026_female",
+    "source_text": "את יודעת מה צריכה להיות אחת מהכניסות של ה-ALU1 שאת משתמשת בו. תחברי אותה, ואז תחשבי מה צריכה להיות השנייה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_026__01-female",
+      "hints-3_026__02-female"
+    ]
+  },
+  {
+    "id": "hints-3_027",
+    "source_text": "כרגיל, כשיש 2 אפשרויות, אתה יכול לבחור ביניהן בעזרת MUX.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_027__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_027_female",
+    "source_text": "כרגיל, כשיש 2 אפשרויות, את יכולה לבחור ביניהן בעזרת MUX.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_027__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_028",
+    "source_text": "ה-MUX שאתה צריך כאן הוא MUX16 (כי אתה בוחר בין 2 בסים ברוחב 16).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_028__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_028_female",
+    "source_text": "ה-MUX שאת צריכה כאן הוא MUX16 (כי את בוחרת בין 2 בסים ברוחב 16).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_028__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_029",
+    "source_text": "אתה יכול להשתמש ב-ALU2.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_029__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_029_female",
+    "source_text": "את יכולה להשתמש ב-ALU2.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_029__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_030",
+    "source_text": "כרגיל, כשיש 2 אפשרויות, אתה מכין את שתיהן ומבצע MUX שבוחר ביניהן.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_030__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_030_female",
+    "source_text": "כרגיל, כשיש 2 אפשרויות, את מכינה את שתיהן ומבצעת MUX שבוחר ביניהן.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_030__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_031",
+    "source_text": "ה-MUX שאתה צריך כאן הוא MUX16 (כי היציאה היא בס ברוחב 16).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_031__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_032",
+    "source_text": "אתה יכול להשתמש ב-≠0.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_032__01-male"
+    ]
+  },
+  {
+    "id": "hints-3_032_female",
+    "source_text": "את יכולה להשתמש ב-≠0.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_032__01-female"
+    ]
+  },
+  {
+    "id": "hints-3_033",
+    "source_text": "הביט הראשון של כניסת הבקרה בוחר מאיזה זוג כניסות תבחר הכניסה אותה צריך \"לחבר\" ליציאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_033__01-single"
+    ]
+  },
+  {
+    "id": "hints-3_034",
+    "source_text": "תניחו שהביט הראשון של כניסת הבקרה הוא 0. תבנו רכיב שנותן את היציאה הנדרשת במקרה הזה. אל תחברו אותו בינתיים ליציאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_034__01-single",
+      "hints-3_034__02-single",
+      "hints-3_034__03-single"
+    ]
+  },
+  {
+    "id": "hints-3_035",
+    "source_text": "אתם מתקשים ליצור רכיב כזה? אתם יכולים להשתמש ב-Mux16.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_035__01-single",
+      "hints-3_035__02-single"
+    ]
+  },
+  {
+    "id": "hints-3_036",
+    "source_text": "תניחו שהביט הראשון של כניסת הבקרה הוא 1. תבנו רכיב שנותן את היציאה הנדרשת במקרה הזה. אל תחברו אותו בינתיים ליציאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_036__01-single",
+      "hints-3_034__02-single",
+      "hints-3_034__03-single"
+    ]
+  },
+  {
+    "id": "hints-3_037",
+    "source_text": "קיבלתם 2 אפשרויות ליציאה, אבל רק אחת מהן נכונה. איך בוחרים ביניהן?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_037__01-single",
+      "hints-3_037__02-single"
+    ]
+  },
+  {
+    "id": "hints-3_038",
+    "source_text": "אתם יכולים להשתמש שוב ב-Mux16.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_038__01-single"
+    ]
+  },
+  {
+    "id": "hints-3_039",
+    "source_text": "טבלת האמת של Xor מראה את כל האפשרויות לשתי הכניסות ואת היציאה המתאימה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_039__01-single"
+    ]
+  },
+  {
+    "id": "hints-3_040",
+    "source_text": "אלה שתי השורות שבהן Xor צריך להוציא 1: בדיוק כאשר אחת משתי הכניסות היא 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_040__01-single"
+    ]
+  },
+  {
+    "id": "hints-3_041",
+    "source_text": "אפשר לחשוב על בניית הכרטיס דרך המקרים שבהם היציאה צריכה להיות 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_041__01-single"
+    ]
+  },
+  {
+    "id": "hints-3_042",
+    "source_text": "כאן מסומן אחד מהמקרים האלה: הכניסה הראשונה היא 0 והכניסה השנייה היא 1, ולכן היציאה היא 1.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-3_042__01-single"
+    ]
+  },
+  {
+    "id": "hints-3_031_female",
+    "source_text": "ה-MUX שאת צריכה כאן הוא MUX16 (כי היציאה היא בס ברוחב 16).",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "hints-3_031__01-female"
+    ]
+  }
+]

@@ -1,0 +1,494 @@
+[
+  {
+    "group": "hints-1",
+    "source_rows": 70,
+    "target_rows": 74,
+    "sentence_jobs": 104,
+    "batches": [
+      {
+        "name": "hints-1-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-1-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-1-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-1-p04",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-1-p05",
+        "expected": 4,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "hints-2",
+    "source_rows": 70,
+    "target_rows": 71,
+    "sentence_jobs": 93,
+    "batches": [
+      {
+        "name": "hints-2-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-2-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-2-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-2-p04",
+        "expected": 18,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "hints-3",
+    "source_rows": 70,
+    "target_rows": 71,
+    "sentence_jobs": 91,
+    "batches": [
+      {
+        "name": "hints-3-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-3-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-3-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-3-p04",
+        "expected": 16,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "hints-4",
+    "source_rows": 28,
+    "target_rows": 31,
+    "sentence_jobs": 53,
+    "batches": [
+      {
+        "name": "hints-4-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-4-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "hints-4-p03",
+        "expected": 3,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "messages-1",
+    "source_rows": 70,
+    "target_rows": 70,
+    "sentence_jobs": 70,
+    "batches": [
+      {
+        "name": "messages-1-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-1-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-1-p03",
+        "expected": 20,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "messages-2",
+    "source_rows": 70,
+    "target_rows": 74,
+    "sentence_jobs": 82,
+    "batches": [
+      {
+        "name": "messages-2-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-2-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-2-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-2-p04",
+        "expected": 7,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "messages-3",
+    "source_rows": 71,
+    "target_rows": 86,
+    "sentence_jobs": 119,
+    "batches": [
+      {
+        "name": "messages-3-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-3-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-3-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-3-p04",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-3-p05",
+        "expected": 19,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "messages-4",
+    "source_rows": 70,
+    "target_rows": 70,
+    "sentence_jobs": 82,
+    "batches": [
+      {
+        "name": "messages-4-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-4-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-4-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-4-p04",
+        "expected": 7,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "messages-5",
+    "source_rows": 25,
+    "target_rows": 27,
+    "sentence_jobs": 43,
+    "batches": [
+      {
+        "name": "messages-5-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "messages-5-p02",
+        "expected": 18,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "solutions-1",
+    "source_rows": 59,
+    "target_rows": 62,
+    "sentence_jobs": 118,
+    "batches": [
+      {
+        "name": "solutions-1-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-1-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-1-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-1-p04",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-1-p05",
+        "expected": 18,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "solutions-2",
+    "source_rows": 45,
+    "target_rows": 47,
+    "sentence_jobs": 90,
+    "batches": [
+      {
+        "name": "solutions-2-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-2-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-2-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-2-p04",
+        "expected": 15,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "solutions-3",
+    "source_rows": 71,
+    "target_rows": 72,
+    "sentence_jobs": 109,
+    "batches": [
+      {
+        "name": "solutions-3-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-3-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-3-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-3-p04",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-3-p05",
+        "expected": 9,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "solutions-4",
+    "source_rows": 70,
+    "target_rows": 70,
+    "sentence_jobs": 96,
+    "batches": [
+      {
+        "name": "solutions-4-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-4-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-4-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-4-p04",
+        "expected": 21,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "solutions-5",
+    "source_rows": 51,
+    "target_rows": 51,
+    "sentence_jobs": 77,
+    "batches": [
+      {
+        "name": "solutions-5-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-5-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-5-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "solutions-5-p04",
+        "expected": 2,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "tasks-10",
+    "source_rows": 65,
+    "target_rows": 65,
+    "sentence_jobs": 97,
+    "batches": [
+      {
+        "name": "tasks-10-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-10-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-10-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-10-p04",
+        "expected": 22,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "tasks-11-calculator-supplement",
+    "source_rows": 3,
+    "target_rows": 3,
+    "sentence_jobs": 3,
+    "batches": [
+      {
+        "name": "tasks-11-calculator-supplement-p01",
+        "expected": 3,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "tasks-11-jmpcnt-female",
+    "source_rows": 1,
+    "target_rows": 1,
+    "sentence_jobs": 1,
+    "batches": [
+      {
+        "name": "tasks-11-jmpcnt-female-p01",
+        "expected": 1,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "tasks-11",
+    "source_rows": 72,
+    "target_rows": 72,
+    "sentence_jobs": 103,
+    "batches": [
+      {
+        "name": "tasks-11-p01",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-11-p02",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-11-p03",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-11-p04",
+        "expected": 25,
+        "status": "prepared"
+      },
+      {
+        "name": "tasks-11-p05",
+        "expected": 3,
+        "status": "prepared"
+      }
+    ]
+  },
+  {
+    "group": "tests",
+    "source_rows": 16,
+    "target_rows": 18,
+    "sentence_jobs": 19,
+    "batches": [
+      {
+        "name": "tests-p01",
+        "expected": 19,
+        "status": "prepared"
+      }
+    ]
+  }
+]

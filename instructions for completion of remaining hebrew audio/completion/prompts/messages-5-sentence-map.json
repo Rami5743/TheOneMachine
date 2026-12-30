@@ -1,0 +1,294 @@
+[
+  {
+    "id": "messages-5_001",
+    "source_text": "מה עשית?! ילד נזק. טוב, אתה יכול לקחת חדש.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_001__01-male",
+      "messages-5_001__02-male",
+      "messages-5_001__03-male"
+    ]
+  },
+  {
+    "id": "messages-5_001_female",
+    "source_text": "מה עשית?! ילדת נזק. טוב, את יכולה לקחת חדש.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_001__01-female",
+      "messages-5_001__02-female",
+      "messages-5_001__03-female"
+    ]
+  },
+  {
+    "id": "messages-5_002",
+    "source_text": "מה עשית?! ילדה נוזקה. טוב, את יכולה לקחת חדש.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_002__01-single",
+      "messages-5_002__02-single",
+      "messages-5_001__03-female"
+    ]
+  },
+  {
+    "id": "messages-5_003",
+    "source_text": "העשרה: הסבר על בניית Nand",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_003__01-single"
+    ]
+  },
+  {
+    "id": "messages-5_004",
+    "source_text": "רוצה לדעת איך בונים Nand (ומה זה לעזאזל טריודה, נגד ומקור מתח)?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_004__01-male"
+    ]
+  },
+  {
+    "id": "messages-5_005",
+    "source_text": "רוצה לדעת איך בונים Nand",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_005__01-male"
+    ]
+  },
+  {
+    "id": "messages-5_006",
+    "source_text": "אני רוצה עוד לשחק עם זה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_006__01-single"
+    ]
+  },
+  {
+    "id": "messages-5_007",
+    "source_text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת את האמת? לחץ כאן",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_007__01-male",
+      "messages-5_007__02-male",
+      "messages-5_007__03-male"
+    ]
+  },
+  {
+    "id": "messages-5_007_female",
+    "source_text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת את האמת? לחצי כאן",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_007__01-female",
+      "messages-5_007__02-female",
+      "messages-5_007__03-female"
+    ]
+  },
+  {
+    "id": "messages-5_008",
+    "source_text": "4.1 מחשב פשוט",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_008__01-single"
+    ]
+  },
+  {
+    "id": "messages-5_009",
+    "source_text": "ג'ון לא יודע את כל האמת. רוצה לדעת איך עובדות לולאות בעולם המודרני, לחץ כאן",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_009__01-shared",
+      "messages-5_009__02-male"
+    ]
+  },
+  {
+    "id": "messages-5_009_female",
+    "source_text": "ג'ון לא יודע את כל האמת. רוצה לדעת איך עובדות לולאות בעולם המודרני, לחצי כאן",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_009__01-shared",
+      "messages-5_009__02-female"
+    ]
+  },
+  {
+    "id": "messages-5_010",
+    "source_text": "ג'ון לא ידע את כל האמת, אם אתה רוצה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחץ כאן.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_010__01-male"
+    ]
+  },
+  {
+    "id": "messages-5_010_female",
+    "source_text": "ג'ון לא ידע את כל האמת, אם את רוצה לדעת איך מטפלים בדברים כאלה בעולם המודרני, לחצי כאן.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_010__01-female"
+    ]
+  },
+  {
+    "id": "messages-5_011",
+    "source_text": "מוכן להציג להנהלה?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_011__01-male"
+    ]
+  },
+  {
+    "id": "messages-5_011_female",
+    "source_text": "מוכנה להציג להנהלה?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_011__01-female"
+    ]
+  },
+  {
+    "id": "messages-5_012",
+    "source_text": "And ו־Not הם כרטיסים שמבצעים חישוב.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_012__01-single"
+    ]
+  },
+  {
+    "id": "messages-5_013",
+    "source_text": "שים לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1. אתה יכול להתעלם מהן. המחשב לא אמור לנסות לקרוא או לכתוב מהן, ואם הוא ינסה אז לא ייכתב כלום והקריאה תהיה - 0",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_013__01-male",
+      "messages-5_013__02-male",
+      "messages-5_013__03-shared"
+    ]
+  },
+  {
+    "id": "messages-5_013_female",
+    "source_text": "שימי לב: יש עוד הרבה כתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 1. את יכולה להתעלם מהן. המחשב לא אמור לנסות לקרוא או לכתוב מהן, ואם הוא ינסה אז לא ייכתב כלום והקריאה תהיה - 0",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_013__01-female",
+      "messages-5_013__02-female",
+      "messages-5_013__03-shared"
+    ]
+  },
+  {
+    "id": "messages-5_014",
+    "source_text": "הערה: מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1. בפועל כשננסה להוסיף לו 1 המחשב יתעלם מהנשיאה (ה-carry) ולא ירשום את המספר הבא (שהוא 2¹⁶) אלא 0. אתה יכול להתעלם מזה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_014__01-shared",
+      "messages-5_014__02-shared",
+      "messages-5_014__03-male"
+    ]
+  },
+  {
+    "id": "messages-5_014_female",
+    "source_text": "הערה: מכיוון שהמספרים שלנו מוגבלים ל-16 ביטים, המספר הכי גדול שנגיע אליו יהיה 2¹⁶ − 1. בפועל כשננסה להוסיף לו 1 המחשב יתעלם מהנשיאה (ה-carry) ולא ירשום את המספר הבא (שהוא 2¹⁶) אלא 0. את יכולה להתעלם מזה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_014__01-shared",
+      "messages-5_014__02-shared",
+      "messages-5_014__03-female"
+    ]
+  },
+  {
+    "id": "messages-5_015",
+    "source_text": "הערה: אין למחשב פקודה שאומרת \"עצור\". אתה רק צריך לדאוג שהתוכנה תצא מהלולאה, ואחרי זה אתה יכול להשאיר את הפקודות ריקות.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_015__01-shared",
+      "messages-5_015__02-male"
+    ]
+  },
+  {
+    "id": "messages-5_015_female",
+    "source_text": "הערה: אין למחשב פקודה שאומרת \"עצור\". את רק צריכה לדאוג שהתוכנה תצא מהלולאה, ואחרי זה את יכולה להשאיר את הפקודות ריקות.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_015__01-shared",
+      "messages-5_015__02-female"
+    ]
+  },
+  {
+    "id": "messages-5_016",
+    "source_text": "רשימת הפעולות: 0 - חיבור 1 - חיסור (In0-In1) 2 - כפל 3 - חילוק (In0/In1) 4 - ריבוע (In0²)",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_016__01-single"
+    ]
+  },
+  {
+    "id": "messages-5_017",
+    "source_text": "3 - רושמים ל-*A",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_017__01-single"
+    ]
+  },
+  {
+    "id": "messages-5_004_female",
+    "source_text": "רוצה לדעת איך בונים Nand (ומה זה לעזאזל טריודה, נגד ומקור מתח)?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_004__01-female"
+    ]
+  },
+  {
+    "id": "messages-5_005_female",
+    "source_text": "רוצה לדעת איך בונים Nand",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-5_005__01-female"
+    ]
+  }
+]

@@ -1,0 +1,740 @@
+[
+  {
+    "id": "messages-4_001__01-single",
+    "wav": "messages-4_001__01-single.wav",
+    "original": "לאפס את כל ההתקדמות?",
+    "spoken_text": "לאפס את כל ההתקדמות?",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_001"
+  },
+  {
+    "id": "messages-4_002__01-single",
+    "wav": "messages-4_002__01-single.wav",
+    "original": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת.",
+    "spoken_text": "פעולה זו תמחק את מצב הלומדה, כולל המשימות שכבר השלמת.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_002"
+  },
+  {
+    "id": "messages-4_002__02-single",
+    "wav": "messages-4_002__02-single.wav",
+    "original": "האם לאשר?",
+    "spoken_text": "האם לאשר?",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_002"
+  },
+  {
+    "id": "messages-4_003__01-single",
+    "wav": "messages-4_003__01-single.wav",
+    "original": "חלק זה של המשחק עדיין בבנייה",
+    "spoken_text": "חלק זה של המשחק עדיין בבנייה",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_003"
+  },
+  {
+    "id": "messages-4_004__01-single",
+    "wav": "messages-4_004__01-single.wav",
+    "original": "כאן אפשר לשמוע על זה:",
+    "spoken_text": "כאן אפשר לשמוע על זה:",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_004"
+  },
+  {
+    "id": "messages-4_005__01-single",
+    "wav": "messages-4_005__01-single.wav",
+    "original": "כאן אפשר לשמוע איך גורמים לזה שבמחשב הכל יהיה מתוזמן:",
+    "spoken_text": "כאן אפשר לשמוע איך גורמים לזה שבמחשב הכל יהיה מתוזמן:",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_005"
+  },
+  {
+    "id": "messages-4_006__01-single",
+    "wav": "messages-4_006__01-single.wav",
+    "original": "לולאה: 1024 → A",
+    "spoken_text": "לולאה: 1024 → A",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_006"
+  },
+  {
+    "id": "messages-4_007__01-single",
+    "wav": "messages-4_007__01-single.wav",
+    "original": "לולאה: 1028 → A",
+    "spoken_text": "לולאה: 1028 → A",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_007"
+  },
+  {
+    "id": "messages-4_008__01-single",
+    "wav": "messages-4_008__01-single.wav",
+    "original": "לולאה: 1029 → A",
+    "spoken_text": "לולאה: 1029 → A",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_008"
+  },
+  {
+    "id": "messages-4_009__01-single",
+    "wav": "messages-4_009__01-single.wav",
+    "original": "המעבד \"יודע\" מה הכתובת של הפקודה שהוא צריך לקרוא.",
+    "spoken_text": "המעבד \"יודע\" מה הכתובת של הפקודה שהוא צריך לקרוא.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_009"
+  },
+  {
+    "id": "messages-4_009__02-single",
+    "wav": "messages-4_009__02-single.wav",
+    "original": "הוא צריך להעביר אותה לזיכרון התוכנה כדי שזה יוכל לתת לו את הפקודה הנכונה.",
+    "spoken_text": "הוא צריך להעביר אותה לזיכרון התוכנה כדי שזה יוכל לתת לו את הפקודה הנכונה.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_009"
+  },
+  {
+    "id": "messages-4_009__03-single",
+    "wav": "messages-4_009__03-single.wav",
+    "original": "המעבד גם \"יודע\" על איזה רגיסטר בזיכרון הדאטה הוא צריך לעבוד, הוא צריך לשלוח את המידע הזה לזיכרון, כדי לקבל ממנו את תוכן הרגיסטר.",
+    "spoken_text": "המעבד גם \"יודע\" על איזה רֶגִיסְטֶר בזיכרון הדאטה הוא צריך לעבוד, הוא צריך לשלוח את המידע הזה לזיכרון, כדי לקבל ממנו את תוכן הרֶגִיסְטֶר.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_009"
+  },
+  {
+    "id": "messages-4_009__04-single",
+    "wav": "messages-4_009__04-single.wav",
+    "original": "לבסוף המעבד גם צריך לכתוב משהו לזיכרון, הוא צריך להעביר לזיכרון את מה שהוא צריך לכתוב, הוא גם צריך לתת לזיכרון את כבל הבקרה שאומר האם צריך לכתוב בו.",
+    "spoken_text": "לבסוף המעבד גם צריך לכתוב משהו לזיכרון, הוא צריך להעביר לזיכרון את מה שהוא צריך לכתוב, הוא גם צריך לתת לזיכרון את קַבֶּל הבקרה שאומר האם צריך לכתוב בו.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_009"
+  },
+  {
+    "id": "messages-4_010__01-single",
+    "wav": "messages-4_010__01-single.wav",
+    "original": "כתובות 0-1023 -- זיכרון",
+    "spoken_text": "כתובות 0-1023 -- זיכרון",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_010"
+  },
+  {
+    "id": "messages-4_011__01-single",
+    "wav": "messages-4_011__01-single.wav",
+    "original": "פקודות חישוב ב-ALU1",
+    "spoken_text": "פקודות חישוב ב-ALU1",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_011"
+  },
+  {
+    "id": "messages-4_012__01-single",
+    "wav": "messages-4_012__01-single.wav",
+    "original": "כניסה + 1 (16 ביט)",
+    "spoken_text": "כניסה + 1 (16 ביט)",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_012"
+  },
+  {
+    "id": "messages-4_013__01-single",
+    "wav": "messages-4_013__01-single.wav",
+    "original": "בקרה 0 → AND · 1 → חיבור",
+    "spoken_text": "בקרה 0 → AND · 1 → חיבור",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_013"
+  },
+  {
+    "id": "messages-4_014__01-single",
+    "wav": "messages-4_014__01-single.wav",
+    "original": "בקרה 2 ביט: השני מאפס, הראשון עושה NOT",
+    "spoken_text": "בקרה 2 ביט: השני מאפס, הראשון עושה נוֹט",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_014"
+  },
+  {
+    "id": "messages-4_015__01-single",
+    "wav": "messages-4_015__01-single.wav",
+    "original": "בקרה 6 ביט: 0,1 הכנת כניסה1 · 2,3 כניסה2 · 4 פעולה · 5 NOT",
+    "spoken_text": "בקרה 6 ביט: 0,1 הכנת כניסה1 · 2,3 כניסה2 · 4 פעולה · 5 נוֹט",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_015"
+  },
+  {
+    "id": "messages-4_016__01-single",
+    "wav": "messages-4_016__01-single.wav",
+    "original": "ביט 7 בוחר אופרנד; 6 התחתונים = בקרת ALU1",
+    "spoken_text": "ביט 7 בוחר אופרנד; 6 התחתונים = בקרת ALU1",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_016"
+  },
+  {
+    "id": "messages-4_017__01-single",
+    "wav": "messages-4_017__01-single.wav",
+    "original": "ביט 12: 0 → בקרה+אפסים · 1 → ALU2 על 7 התחתונים",
+    "spoken_text": "ביט 12: 0 → בקרה+אפסים · 1 → ALU2 על 7 התחתונים",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_017"
+  },
+  {
+    "id": "messages-4_018__01-single",
+    "wav": "messages-4_018__01-single.wav",
+    "original": "סכום שני מספרים בני 16 ביט (הנשא ה-17 מושמט)",
+    "spoken_text": "סכום שני מספרים בני 16 ביט (הנשא ה-17 מושמט)",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_018"
+  },
+  {
+    "id": "messages-4_019__01-single",
+    "wav": "messages-4_019__01-single.wav",
+    "original": "סכום שני מספרים בני 4 ביט + נשא נכנס; הנשא היוצא הוא הספרה החמישית",
+    "spoken_text": "סכום שני מספרים בני 4 ביט + נשא נכנס; הנשא היוצא הוא הספרה החמישית",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_019"
+  },
+  {
+    "id": "messages-4_020__01-single",
+    "wav": "messages-4_020__01-single.wav",
+    "original": "שלושה halfAdder-ים.",
+    "spoken_text": "שלושה halfAdder-ים.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_020"
+  },
+  {
+    "id": "messages-4_020__02-single",
+    "wav": "messages-4_020__02-single.wav",
+    "original": "הבדיקה עצמה היא טבלת אמת (בהגדרת המשימה).",
+    "spoken_text": "הבדיקה עצמה היא טבלת אמת (בהגדרת המשימה).",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_020"
+  },
+  {
+    "id": "messages-4_021__01-single",
+    "wav": "messages-4_021__01-single.wav",
+    "original": "כניסת המידע חיצונית",
+    "spoken_text": "כניסת המידע חיצונית",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_021"
+  },
+  {
+    "id": "messages-4_022__01-single",
+    "wav": "messages-4_022__01-single.wav",
+    "original": "כניסת המידע פנימית",
+    "spoken_text": "כניסת המידע פנימית",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_022"
+  },
+  {
+    "id": "messages-4_023__01-single",
+    "wav": "messages-4_023__01-single.wav",
+    "original": "יציאת המידע פנימית",
+    "spoken_text": "יציאת המידע פנימית",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_023"
+  },
+  {
+    "id": "messages-4_024__01-single",
+    "wav": "messages-4_024__01-single.wav",
+    "original": "יציאת המידע חיצונית",
+    "spoken_text": "יציאת המידע חיצונית",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_024"
+  },
+  {
+    "id": "messages-4_025__01-single",
+    "wav": "messages-4_025__01-single.wav",
+    "original": "כרטיס מתוזמן: אין טבלת אמת.",
+    "spoken_text": "כרטיס מתוזמן: אין טבלת אמת.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_025"
+  },
+  {
+    "id": "messages-4_025__02-single",
+    "wav": "messages-4_025__02-single.wav",
+    "original": "מזינים ערכים לאורך כמה פעימות שעון ובודקים שהיציאה משקפת את הערך השמור (בקרה=1 כותב, בקרה=0 שומר).",
+    "spoken_text": "מזינים ערכים לאורך כמה פעימות שעון ובודקים שהיציאה משקפת את הערך השמור (בקרה=1 כותב, בקרה=0 שומר).",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_025"
+  },
+  {
+    "id": "messages-4_026__02-single",
+    "wav": "messages-4_026__02-single.wav",
+    "original": "כותבים ערכים לכמה כתובות לאורך פעימות שעון וקוראים אותם בחזרה — הבדיקה מסתכלת רק על ההתנהגות מבחוץ.",
+    "spoken_text": "כותבים ערכים לכמה כתובות לאורך פעימות שעון וקוראים אותם בחזרה — הבדיקה מסתכלת רק על ההתנהגות מבחוץ.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_026"
+  },
+  {
+    "id": "messages-4_027__01-single",
+    "wav": "messages-4_027__01-single.wav",
+    "original": "יציאת פורט 00",
+    "spoken_text": "יציאת פורט 00",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_027"
+  },
+  {
+    "id": "messages-4_028__01-single",
+    "wav": "messages-4_028__01-single.wav",
+    "original": "יציאת פורט 01",
+    "spoken_text": "יציאת פורט 01",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_028"
+  },
+  {
+    "id": "messages-4_029__01-single",
+    "wav": "messages-4_029__01-single.wav",
+    "original": "יציאת פורט 10",
+    "spoken_text": "יציאת פורט 10",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_029"
+  },
+  {
+    "id": "messages-4_030__01-single",
+    "wav": "messages-4_030__01-single.wav",
+    "original": "יציאת פורט 11",
+    "spoken_text": "יציאת פורט 11",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_030"
+  },
+  {
+    "id": "messages-4_031__01-single",
+    "wav": "messages-4_031__01-single.wav",
+    "original": "כרטיס מתוזמן: כותבים ערכים לכל ארבע הכתובות וקוראים בחזרה, ובכל שלב גם ארבעת בסי הפורטים חייבים להראות את הרגיסטרים שלהם.",
+    "spoken_text": "כרטיס מתוזמן: כותבים ערכים לכל ארבע הכתובות וקוראים בחזרה, ובכל שלב גם ארבעת בסי הפורטים חייבים להראות את הרֶגִיסְטֶרִים שלהם.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_031"
+  },
+  {
+    "id": "messages-4_032__01-single",
+    "wav": "messages-4_032__01-single.wav",
+    "original": "כרטיס צירופי: מזינים ארבעה ערכים לפורטים ובוחרים כל כתובת בתורה.",
+    "spoken_text": "כרטיס צירופי: מזינים ארבעה ערכים לפורטים ובוחרים כל כתובת בתורה.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_032"
+  },
+  {
+    "id": "messages-4_033__01-single",
+    "wav": "messages-4_033__01-single.wav",
+    "original": "כרטיס מתוזמן: כותבים לארבע הכתובות הראשונות וקוראים בחזרה, קוראים את ארבע הכתובות האחרונות מהמכשירים, ומוודאים שכתיבה אליהן לא עושה כלום.",
+    "spoken_text": "כרטיס מתוזמן: כותבים לארבע הכתובות הראשונות וקוראים בחזרה, קוראים את ארבע הכתובות האחרונות מהמכשירים, ומוודאים שכתיבה אליהן לא עושה כלום.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_033"
+  },
+  {
+    "id": "messages-4_034__01-single",
+    "wav": "messages-4_034__01-single.wav",
+    "original": "כרטיס מתוזמן: הזיכרון הרגיל והפורטים בכתובת אחת.",
+    "spoken_text": "כרטיס מתוזמן: הזיכרון הרגיל והפורטים בכתובת אחת.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_034"
+  },
+  {
+    "id": "messages-4_034__02-single",
+    "wav": "messages-4_034__02-single.wav",
+    "original": "כותבים וקוראים בשני הטווחים, ומוודאים שהכתובות הקוראות-בלבד לא ניתנות לכתיבה.",
+    "spoken_text": "כותבים וקוראים בשני הטווחים, ומוודאים שהכתובות הקוראות-בלבד לא ניתנות לכתיבה.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_034"
+  },
+  {
+    "id": "messages-4_035__02-single",
+    "wav": "messages-4_035__02-single.wav",
+    "original": "הבדיקה כותבת לכתובות בשני קצות הבנק — בכל כתיבה כתובת הקריאה מכוונת למקום אחר — קוראת הכל בחזרה, ומוודאת שבזמן כתיבה היציאה היא 0 ושכתיבה עם בקרה כבויה לא משנה כלום.",
+    "spoken_text": "הבדיקה כותבת לכתובות בשני קצות הבנק — בכל כתיבה כתובת הקריאה מכוונת למקום אחר — קוראת הכל בחזרה, ומוודאת שבזמן כתיבה היציאה היא 0 ושכתיבה עם בקרה כבויה לא משנה כלום.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_035"
+  },
+  {
+    "id": "messages-4_036__02-single",
+    "wav": "messages-4_036__02-single.wav",
+    "original": "מחזיקים את האיפוס פעימה אחת, ואז המספר חייב לגדול ב-1 בכל פעימה ולחזור לנקודת ההתחלה אחרי איפוס נוסף.",
+    "spoken_text": "מחזיקים את האיפוס פעימה אחת, ואז המספר חייב לגדול ב-1 בכל פעימה ולחזור לנקודת ההתחלה אחרי איפוס נוסף.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_036"
+  },
+  {
+    "id": "messages-4_036__03-single",
+    "wav": "messages-4_036__03-single.wav",
+    "original": "הבדיקה לא כופה מאיזה מספר מתחילים.",
+    "spoken_text": "הבדיקה לא כופה מאיזה מספר מתחילים.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_036"
+  },
+  {
+    "id": "messages-4_037__01-single",
+    "wav": "messages-4_037__01-single.wav",
+    "original": "כל ארבעת הערכים של בס הבקרה: 0 לא מדליק אף יציאה, 1 את D, 2 את A, 3 את *A.",
+    "spoken_text": "כל ארבעת הערכים של בַּס הבקרה: 0 לא מדליק אף יציאה, 1 את D, 2 את A, 3 את *A.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_037"
+  },
+  {
+    "id": "messages-4_037__02-single",
+    "wav": "messages-4_037__02-single.wav",
+    "original": "היציאה הראשונה של ה-DMux4Way (זו של הערך 0) לא מחוברת לשום מקום.",
+    "spoken_text": "היציאה הראשונה של ה-דִי־מוּקְס4Way (זו של הערך 0) לא מחוברת לשום מקום.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_037"
+  },
+  {
+    "id": "messages-4_038__02-single",
+    "wav": "messages-4_038__02-single.wav",
+    "original": "הבדיקה מריצה תוכנית של פקודות אמיתיות ובכל פעימה משווה את ארבע היציאות למה שהפרק אומר.",
+    "spoken_text": "הבדיקה מריצה תוכנית של פקודות אמיתיות ובכל פעימה משווה את ארבע היציאות למה שהפרק אומר.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_038"
+  },
+  {
+    "id": "messages-4_038__03-single",
+    "wav": "messages-4_038__03-single.wav",
+    "original": "הרגיסטרים מראים מה שהם מחזיקים, ולכן כתיבה נראית בפעימה שאחריה.",
+    "spoken_text": "הרֶגִיסְטֶרִים מראים מה שהם מחזיקים, ולכן כתיבה נראית בפעימה שאחריה.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_038"
+  },
+  {
+    "id": "messages-4_038__04-single",
+    "wav": "messages-4_038__04-single.wav",
+    "original": "הבנייה היא ALU3 (המעבד לא צריך את ng ו-zr), שני רגיסטרים, יחידת הבקרה, המונה ומפצל אחד לפקודה — שתי הכתובות יוצאות שלמות, ולכן אין בו אף מפצל של כתובת.",
+    "spoken_text": "הבנייה היא ALU3 (המעבד לא צריך את ng ו-zr), שני רֶגִיסְטֶרִים, יחידת הבקרה, המונה ומפצל אחד לפקודה — שתי הכתובות יוצאות שלמות, ולכן אין בו אף מפצל של כתובת.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_038"
+  },
+  {
+    "id": "messages-4_039__01-single",
+    "wav": "messages-4_039__01-single.wav",
+    "original": "כרטיס מתוזמן: הבדיקה כותבת תוכנית לזיכרון התוכנה (Prg) כשהריסט דלוק, מרפה ממנו ומריצה אותה פקודה בכל פעימה.",
+    "spoken_text": "כרטיס מתוזמן: הבדיקה כותבת תוכנית לזיכרון התוכנה (Prg) כשהריסט דלוק, מרפה ממנו ומריצה אותה פקודה בכל פעימה.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_039"
+  },
+  {
+    "id": "messages-4_039__02-single",
+    "wav": "messages-4_039__02-single.wav",
+    "original": "הבנייה היא שלושה כרטיסים — CPU0, זיכרון התוכנה Prg וזיכרון הדאטה RAM — ושתי לולאות שחוזרות למעבד על נעצים: הפקודה מעל הלוח והמספר מהזיכרון מתחתיו.",
+    "spoken_text": "הבנייה היא שלושה כרטיסים — CPU0, זיכרון התוכנה Prg וזיכרון הדאטה RAM — ושתי לולאות שחוזרות למעבד על נעצים: הפקודה מעל הלוח והמספר מהזיכרון מתחתיו.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_039"
+  },
+  {
+    "id": "messages-4_040__01-single",
+    "wav": "messages-4_040__01-single.wav",
+    "original": "כל 16 הצירופים של שני ביטי התנאי, zr ו-ng.",
+    "spoken_text": "כל 16 הצירופים של שני ביטי התנאי, zr ו-ng.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_040"
+  },
+  {
+    "id": "messages-4_041__01-single",
+    "wav": "messages-4_041__01-single.wav",
+    "original": "כל 64 הצירופים של שני ביטי היעד, שני ביטי תנאי הקפיצה, zr ו-ng.",
+    "spoken_text": "כל 64 הצירופים של שני ביטי היעד, שני ביטי תנאי הקפיצה, zr ו-ng.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_041"
+  },
+  {
+    "id": "messages-4_042__01-single",
+    "wav": "messages-4_042__01-single.wav",
+    "original": "תוכנית קצרה שמסתיימת בקפיצות: על 0, על שלילי, על שניהם, ואיפוס שגובר על קפיצה.",
+    "spoken_text": "תוכנית קצרה שמסתיימת בקפיצות: על 0, על שלילי, על שניהם, ואיפוס שגובר על קפיצה.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_042"
+  },
+  {
+    "id": "messages-4_043__01-single",
+    "wav": "messages-4_043__01-single.wav",
+    "original": "אותן תוכניות כמו במחשב הפשוט, ועוד תוכנית שקופצת מעל שתי פקודות.",
+    "spoken_text": "אותן תוכניות כמו במחשב הפשוט, ועוד תוכנית שקופצת מעל שתי פקודות.",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_043"
+  },
+  {
+    "id": "messages-4_044__01-single",
+    "wav": "messages-4_044__01-single.wav",
+    "original": "התחבר עם חשבון Google",
+    "spoken_text": "התחבר עם חשבון Google",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_044"
+  },
+  {
+    "id": "messages-4_045__01-single",
+    "wav": "messages-4_045__01-single.wav",
+    "original": "חיבור כבל לנעץ",
+    "spoken_text": "חיבור קַבֶּל לנעץ",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_045"
+  },
+  {
+    "id": "messages-4_046__01-single",
+    "wav": "messages-4_046__01-single.wav",
+    "original": "טבלת אמת של Nand",
+    "spoken_text": "טבלת אמת של Nand",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_046"
+  },
+  {
+    "id": "messages-4_047__01-single",
+    "wav": "messages-4_047__01-single.wav",
+    "original": "זמין למשתמשים רשומים",
+    "spoken_text": "זמין למשתמשים רשומים",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_047"
+  },
+  {
+    "id": "messages-4_048__01-male",
+    "wav": "messages-4_048__01-male.wav",
+    "original": "גרור מעלה או מטה כדי לשנות את מספר הפינים של המפצל",
+    "spoken_text": "גרור מעלה או מטה כדי לשנות את מספר הפינים של המפצל",
+    "gender": "male",
+    "source_group": "messages-4",
+    "source_id": "messages-4_048"
+  },
+  {
+    "id": "messages-4_048__01-female",
+    "wav": "messages-4_048__01-female.wav",
+    "original": "גררי מעלה או מטה כדי לשנות את מספר הפינים של המפצל",
+    "spoken_text": "גררי מעלה או מטה כדי לשנות את מספר הפינים של המפצל",
+    "gender": "female",
+    "source_group": "messages-4",
+    "source_id": "messages-4_048_female"
+  },
+  {
+    "id": "messages-4_049__01-single",
+    "wav": "messages-4_049__01-single.wav",
+    "original": "ADR של הזיכרון",
+    "spoken_text": "ADR של הזיכרון",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_049"
+  },
+  {
+    "id": "messages-4_050__01-single",
+    "wav": "messages-4_050__01-single.wav",
+    "original": "IN של הזיכרון",
+    "spoken_text": "IN של הזיכרון",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_050"
+  },
+  {
+    "id": "messages-4_051__01-single",
+    "wav": "messages-4_051__01-single.wav",
+    "original": "OUT של הזיכרון",
+    "spoken_text": "OUT של הזיכרון",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_051"
+  },
+  {
+    "id": "messages-4_052__01-single",
+    "wav": "messages-4_052__01-single.wav",
+    "original": "האגף הימני של הארגז החדש",
+    "spoken_text": "האגף הימני של הארגז החדש",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_052"
+  },
+  {
+    "id": "messages-4_053__01-single",
+    "wav": "messages-4_053__01-single.wav",
+    "original": "האגף השמאלי של הארגז החדש",
+    "spoken_text": "האגף השמאלי של הארגז החדש",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_053"
+  },
+  {
+    "id": "messages-4_054__01-single",
+    "wav": "messages-4_054__01-single.wav",
+    "original": "הממיר העליון (בינרי לעשרוני)",
+    "spoken_text": "הממיר העליון (בינרי לעשרוני)",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_054"
+  },
+  {
+    "id": "messages-4_055__01-single",
+    "wav": "messages-4_055__01-single.wav",
+    "original": "הממיר התחתון (עשרוני לבינרי)",
+    "spoken_text": "הממיר התחתון (עשרוני לבינרי)",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_055"
+  },
+  {
+    "id": "messages-4_056__01-single",
+    "wav": "messages-4_056__01-single.wav",
+    "original": "השולחן של רוזוולט",
+    "spoken_text": "השולחן של רוזוולט",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_056"
+  },
+  {
+    "id": "messages-4_057__01-single",
+    "wav": "messages-4_057__01-single.wav",
+    "original": "כבל הבקרה של הזיכרון",
+    "spoken_text": "קַבֶּל הבקרה של הזיכרון",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_057"
+  },
+  {
+    "id": "messages-4_058__01-male",
+    "wav": "messages-4_058__01-male.wav",
+    "original": "לחץ על הפתק",
+    "spoken_text": "לחץ על הפתק",
+    "gender": "male",
+    "source_group": "messages-4",
+    "source_id": "messages-4_058"
+  },
+  {
+    "id": "messages-4_058__01-female",
+    "wav": "messages-4_058__01-female.wav",
+    "original": "לחצי על הפתק",
+    "spoken_text": "לחצי על הפתק",
+    "gender": "female",
+    "source_group": "messages-4",
+    "source_id": "messages-4_058_female"
+  },
+  {
+    "id": "messages-4_059__01-male",
+    "wav": "messages-4_059__01-male.wav",
+    "original": "לחץ על נאנד",
+    "spoken_text": "לחץ על נאנד",
+    "gender": "male",
+    "source_group": "messages-4",
+    "source_id": "messages-4_059"
+  },
+  {
+    "id": "messages-4_059__01-female",
+    "wav": "messages-4_059__01-female.wav",
+    "original": "לחצי על נאנד",
+    "spoken_text": "לחצי על נאנד",
+    "gender": "female",
+    "source_group": "messages-4",
+    "source_id": "messages-4_059_female"
+  },
+  {
+    "id": "messages-4_060__01-single",
+    "wav": "messages-4_060__01-single.wav",
+    "original": "פורט יציאה OUT0",
+    "spoken_text": "פורט יציאה OUT0",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_060"
+  },
+  {
+    "id": "messages-4_061__01-single",
+    "wav": "messages-4_061__01-single.wav",
+    "original": "פורט יציאה OUT1",
+    "spoken_text": "פורט יציאה OUT1",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_061"
+  },
+  {
+    "id": "messages-4_062__01-single",
+    "wav": "messages-4_062__01-single.wav",
+    "original": "פורט יציאה OUT2",
+    "spoken_text": "פורט יציאה OUT2",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_062"
+  },
+  {
+    "id": "messages-4_063__01-single",
+    "wav": "messages-4_063__01-single.wav",
+    "original": "פורט יציאה OUT3",
+    "spoken_text": "פורט יציאה OUT3",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_063"
+  },
+  {
+    "id": "messages-4_064__01-single",
+    "wav": "messages-4_064__01-single.wav",
+    "original": "פורט כניסה IN0",
+    "spoken_text": "פורט כניסה IN0",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_064"
+  },
+  {
+    "id": "messages-4_065__01-single",
+    "wav": "messages-4_065__01-single.wav",
+    "original": "פורט כניסה IN1",
+    "spoken_text": "פורט כניסה IN1",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_065"
+  },
+  {
+    "id": "messages-4_066__01-single",
+    "wav": "messages-4_066__01-single.wav",
+    "original": "פורט כניסה IN2",
+    "spoken_text": "פורט כניסה IN2",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_066"
+  },
+  {
+    "id": "messages-4_067__01-single",
+    "wav": "messages-4_067__01-single.wav",
+    "original": "פורט כניסה IN3",
+    "spoken_text": "פורט כניסה IN3",
+    "gender": "single",
+    "source_group": "messages-4",
+    "source_id": "messages-4_067"
+  }
+]

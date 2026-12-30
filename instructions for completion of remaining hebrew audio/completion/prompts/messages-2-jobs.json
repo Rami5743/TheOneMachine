@@ -1,0 +1,740 @@
+[
+  {
+    "id": "messages-2_001__01-single",
+    "wav": "messages-2_001__01-single.wav",
+    "original": "כניסת פורט In3",
+    "spoken_text": "כניסת פורט In3",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_001"
+  },
+  {
+    "id": "messages-2_002__01-single",
+    "wav": "messages-2_002__01-single.wav",
+    "original": "כניסת פורט In3 פנימית",
+    "spoken_text": "כניסת פורט In3 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_002"
+  },
+  {
+    "id": "messages-2_003__01-single",
+    "wav": "messages-2_003__01-single.wav",
+    "original": "יציאת פורט Out0 פנימית",
+    "spoken_text": "יציאת פורט Out0 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_003"
+  },
+  {
+    "id": "messages-2_004__01-single",
+    "wav": "messages-2_004__01-single.wav",
+    "original": "יציאת פורט Out0",
+    "spoken_text": "יציאת פורט Out0",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_004"
+  },
+  {
+    "id": "messages-2_005__01-single",
+    "wav": "messages-2_005__01-single.wav",
+    "original": "יציאת פורט Out1 פנימית",
+    "spoken_text": "יציאת פורט Out1 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_005"
+  },
+  {
+    "id": "messages-2_006__01-single",
+    "wav": "messages-2_006__01-single.wav",
+    "original": "יציאת פורט Out1",
+    "spoken_text": "יציאת פורט Out1",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_006"
+  },
+  {
+    "id": "messages-2_007__01-single",
+    "wav": "messages-2_007__01-single.wav",
+    "original": "יציאת פורט Out2 פנימית",
+    "spoken_text": "יציאת פורט Out2 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_007"
+  },
+  {
+    "id": "messages-2_008__01-single",
+    "wav": "messages-2_008__01-single.wav",
+    "original": "יציאת פורט Out2",
+    "spoken_text": "יציאת פורט Out2",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_008"
+  },
+  {
+    "id": "messages-2_009__01-single",
+    "wav": "messages-2_009__01-single.wav",
+    "original": "יציאת פורט Out3 פנימית",
+    "spoken_text": "יציאת פורט Out3 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_009"
+  },
+  {
+    "id": "messages-2_010__01-single",
+    "wav": "messages-2_010__01-single.wav",
+    "original": "יציאת פורט Out3",
+    "spoken_text": "יציאת פורט Out3",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_010"
+  },
+  {
+    "id": "messages-2_011__01-single",
+    "wav": "messages-2_011__01-single.wav",
+    "original": "כניסת הפקודה פנימית",
+    "spoken_text": "כניסת הפקודה פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_011"
+  },
+  {
+    "id": "messages-2_012__01-single",
+    "wav": "messages-2_012__01-single.wav",
+    "original": "כניסת הקלט פנימית",
+    "spoken_text": "כניסת הקלט פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_012"
+  },
+  {
+    "id": "messages-2_013__01-single",
+    "wav": "messages-2_013__01-single.wav",
+    "original": "יציאת A פנימית",
+    "spoken_text": "יציאת A פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_013"
+  },
+  {
+    "id": "messages-2_014__01-single",
+    "wav": "messages-2_014__01-single.wav",
+    "original": "יציאת PC פנימית",
+    "spoken_text": "יציאת PC פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_014"
+  },
+  {
+    "id": "messages-2_015__01-single",
+    "wav": "messages-2_015__01-single.wav",
+    "original": "יציאת הפלט פנימית",
+    "spoken_text": "יציאת הפלט פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_015"
+  },
+  {
+    "id": "messages-2_016__01-single",
+    "wav": "messages-2_016__01-single.wav",
+    "original": "יציאת הכתיבה פנימית",
+    "spoken_text": "יציאת הכתיבה פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_016"
+  },
+  {
+    "id": "messages-2_017__01-single",
+    "wav": "messages-2_017__01-single.wav",
+    "original": "יציאת D פנימית",
+    "spoken_text": "יציאת D פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_017"
+  },
+  {
+    "id": "messages-2_018__01-single",
+    "wav": "messages-2_018__01-single.wav",
+    "original": "יציאת *A פנימית",
+    "spoken_text": "יציאת *A פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_018"
+  },
+  {
+    "id": "messages-2_019__01-single",
+    "wav": "messages-2_019__01-single.wav",
+    "original": "כניסת כתובת הקריאה",
+    "spoken_text": "כניסת כתובת הקריאה",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_019"
+  },
+  {
+    "id": "messages-2_020__01-single",
+    "wav": "messages-2_020__01-single.wav",
+    "original": "כניסת כתובת הקריאה פנימית",
+    "spoken_text": "כניסת כתובת הקריאה פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_020"
+  },
+  {
+    "id": "messages-2_021__01-single",
+    "wav": "messages-2_021__01-single.wav",
+    "original": "כניסת כתובת הכתיבה",
+    "spoken_text": "כניסת כתובת הכתיבה",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_021"
+  },
+  {
+    "id": "messages-2_022__01-single",
+    "wav": "messages-2_022__01-single.wav",
+    "original": "כניסת כתובת הכתיבה פנימית",
+    "spoken_text": "כניסת כתובת הכתיבה פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_022"
+  },
+  {
+    "id": "messages-2_023__01-single",
+    "wav": "messages-2_023__01-single.wav",
+    "original": "יציאה 1 פנימית",
+    "spoken_text": "יציאה 1 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_023"
+  },
+  {
+    "id": "messages-2_024__01-single",
+    "wav": "messages-2_024__01-single.wav",
+    "original": "יציאה 1 חיצונית",
+    "spoken_text": "יציאה 1 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_024"
+  },
+  {
+    "id": "messages-2_025__01-single",
+    "wav": "messages-2_025__01-single.wav",
+    "original": "יציאה 2 פנימית",
+    "spoken_text": "יציאה 2 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_025"
+  },
+  {
+    "id": "messages-2_026__01-single",
+    "wav": "messages-2_026__01-single.wav",
+    "original": "יציאה 2 חיצונית",
+    "spoken_text": "יציאה 2 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_026"
+  },
+  {
+    "id": "messages-2_027__01-single",
+    "wav": "messages-2_027__01-single.wav",
+    "original": "יציאה 3 פנימית",
+    "spoken_text": "יציאה 3 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_027"
+  },
+  {
+    "id": "messages-2_028__01-single",
+    "wav": "messages-2_028__01-single.wav",
+    "original": "יציאה 3 חיצונית",
+    "spoken_text": "יציאה 3 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_028"
+  },
+  {
+    "id": "messages-2_029__01-single",
+    "wav": "messages-2_029__01-single.wav",
+    "original": "יציאה 4 פנימית",
+    "spoken_text": "יציאה 4 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_029"
+  },
+  {
+    "id": "messages-2_030__01-single",
+    "wav": "messages-2_030__01-single.wav",
+    "original": "יציאה 4 חיצונית",
+    "spoken_text": "יציאה 4 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_030"
+  },
+  {
+    "id": "messages-2_031__01-single",
+    "wav": "messages-2_031__01-single.wav",
+    "original": "כניסה 1 חיצונית",
+    "spoken_text": "כניסה 1 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_031"
+  },
+  {
+    "id": "messages-2_032__01-single",
+    "wav": "messages-2_032__01-single.wav",
+    "original": "כניסה 1 פנימית",
+    "spoken_text": "כניסה 1 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_032"
+  },
+  {
+    "id": "messages-2_033__01-single",
+    "wav": "messages-2_033__01-single.wav",
+    "original": "כניסה 2 חיצונית",
+    "spoken_text": "כניסה 2 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_033"
+  },
+  {
+    "id": "messages-2_034__01-single",
+    "wav": "messages-2_034__01-single.wav",
+    "original": "כניסה 2 פנימית",
+    "spoken_text": "כניסה 2 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_034"
+  },
+  {
+    "id": "messages-2_035__01-single",
+    "wav": "messages-2_035__01-single.wav",
+    "original": "כניסה 3 חיצונית",
+    "spoken_text": "כניסה 3 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_035"
+  },
+  {
+    "id": "messages-2_036__01-single",
+    "wav": "messages-2_036__01-single.wav",
+    "original": "כניסה 3 פנימית",
+    "spoken_text": "כניסה 3 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_036"
+  },
+  {
+    "id": "messages-2_037__01-single",
+    "wav": "messages-2_037__01-single.wav",
+    "original": "כניסה 4 חיצונית",
+    "spoken_text": "כניסה 4 חיצונית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_037"
+  },
+  {
+    "id": "messages-2_038__01-single",
+    "wav": "messages-2_038__01-single.wav",
+    "original": "כניסה 4 פנימית",
+    "spoken_text": "כניסה 4 פנימית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_038"
+  },
+  {
+    "id": "messages-2_039__01-single",
+    "wav": "messages-2_039__01-single.wav",
+    "original": "חזרה לתפריט ההסברים",
+    "spoken_text": "חזרה לתפריט ההסברים",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_039"
+  },
+  {
+    "id": "messages-2_040__01-single",
+    "wav": "messages-2_040__01-single.wav",
+    "original": "זהו פיילוט ראשוני של לומדה לפי הקורס",
+    "spoken_text": "זהו פיילוט ראשוני של לומדה לפי הקורס",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_040"
+  },
+  {
+    "id": "messages-2_041__01-single",
+    "wav": "messages-2_041__01-single.wav",
+    "original": "מטרת הלומדה היא להנגיש באופן פשוט וחווייתי את התשובה לשאלה \"איך בונים מחשב?\".",
+    "spoken_text": "מטרת הלומדה היא להנגיש באופן פשוט וחווייתי את התשובה לשאלה \"איך בונים מחשב?\".",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_041"
+  },
+  {
+    "id": "messages-2_041__02-single",
+    "wav": "messages-2_041__02-single.wav",
+    "original": "הלומדה מיועדת לקהל רחב עם התמקדות בילדים ובני נוער.",
+    "spoken_text": "הלומדה מיועדת לקהל רחב עם התמקדות בילדים ובני נוער.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_041"
+  },
+  {
+    "id": "messages-2_041__03-single",
+    "wav": "messages-2_041__03-single.wav",
+    "original": "מתחת לגיל 10 מומלץ ליווי מבוגר.",
+    "spoken_text": "מתחת לגיל 10 מומלץ ליווי מבוגר.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_041"
+  },
+  {
+    "id": "messages-2_041__04-single",
+    "wav": "messages-2_041__04-single.wav",
+    "original": "הלומדה מתאימה גם לבוגרים, אבל אם יש לכם את הבגרות והקשב ללמוד קורס ברמה אוניברסיטאית, עדיף ללמוד את",
+    "spoken_text": "הלומדה מתאימה גם לבוגרים, אבל אם יש לכם את הבגרות והקשב ללמוד קורס ברמה אוניברסיטאית, עדיף ללמוד את",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_041"
+  },
+  {
+    "id": "messages-2_042__01-single",
+    "wav": "messages-2_042__01-single.wav",
+    "original": "הקורס המקורי באתר קמפוס.il",
+    "spoken_text": "הקורס המקורי באתר קמפוס.il",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_042"
+  },
+  {
+    "id": "messages-2_043__01-single",
+    "wav": "messages-2_043__01-single.wav",
+    "original": "ולבוא לבקר כאן, בשביל החוויה.",
+    "spoken_text": "ולבוא לבקר כאן, בשביל החוויה.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_043"
+  },
+  {
+    "id": "messages-2_044__01-single",
+    "wav": "messages-2_044__01-single.wav",
+    "original": "יצירת הלומדה היא באישור יוצרי הקורס המקורי",
+    "spoken_text": "יצירת הלומדה היא באישור יוצרי הקורס המקורי",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_044"
+  },
+  {
+    "id": "messages-2_045__01-single",
+    "wav": "messages-2_045__01-single.wav",
+    "original": ", אך הם אינם נושאים בכל אחריות לתוכן הלומדה.",
+    "spoken_text": ", אך הם אינם נושאים בכל אחריות לתוכן הלומדה.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_045"
+  },
+  {
+    "id": "messages-2_046__01-single",
+    "wav": "messages-2_046__01-single.wav",
+    "original": "העלילה בלומדה שואבת השראה מאירועים היסטוריים, אך היא בדיונית לחלוטין.",
+    "spoken_text": "העלילה בלומדה שואבת השראה מאירועים היסטוריים, אך היא בדיונית לחלוטין.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_046"
+  },
+  {
+    "id": "messages-2_046__02-single",
+    "wav": "messages-2_046__02-single.wav",
+    "original": "אל תשתמשו בה כדי ללמוד היסטוריה.",
+    "spoken_text": "אל תשתמשו בה כדי ללמוד היסטוריה.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_046"
+  },
+  {
+    "id": "messages-2_047__01-single",
+    "wav": "messages-2_047__01-single.wav",
+    "original": "אשמח לשמוע הערות ב־",
+    "spoken_text": "אשמח לשמוע הערות ב־",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_047"
+  },
+  {
+    "id": "messages-2_048__01-single",
+    "wav": "messages-2_048__01-single.wav",
+    "original": "דף זה עדיין לא מוכן.",
+    "spoken_text": "דף זה עדיין לא מוכן.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_048"
+  },
+  {
+    "id": "messages-2_049__01-single",
+    "wav": "messages-2_049__01-single.wav",
+    "original": "הפעולה בלתי הפיכה.",
+    "spoken_text": "הפעולה בלתי הפיכה.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_049"
+  },
+  {
+    "id": "messages-2_050__01-single",
+    "wav": "messages-2_050__01-single.wav",
+    "original": "חזרה לדף הפקודות",
+    "spoken_text": "חזרה לדף הפקודות",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_050"
+  },
+  {
+    "id": "messages-2_051__01-single",
+    "wav": "messages-2_051__01-single.wav",
+    "original": "הרגיסטרים של המעבד",
+    "spoken_text": "הרֶגִיסְטֶרִים של המעבד",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_051"
+  },
+  {
+    "id": "messages-2_052__01-single",
+    "wav": "messages-2_052__01-single.wav",
+    "original": "שלושת הרגיסטרים הראשונים של הזיכרון",
+    "spoken_text": "שלושת הרֶגִיסְטֶרִים הראשונים של הזיכרון",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_052"
+  },
+  {
+    "id": "messages-2_053__01-male",
+    "wav": "messages-2_053__01-male.wav",
+    "original": "רוצה לבדוק כרטיסים?",
+    "spoken_text": "רוֹצֶה לבדוק כרטיסים?",
+    "gender": "male",
+    "source_group": "messages-2",
+    "source_id": "messages-2_053"
+  },
+  {
+    "id": "messages-2_054__01-single",
+    "wav": "messages-2_054__01-single.wav",
+    "original": "לנקות את ההתקדמות בדף הפקודות?",
+    "spoken_text": "לנקות את ההתקדמות בדף הפקודות?",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_054"
+  },
+  {
+    "id": "messages-2_055__01-male",
+    "wav": "messages-2_055__01-male.wav",
+    "original": "הפעולה תמחק את כל מה שכתבת בדף ותחזיר אותו לפקודה הראשונה.",
+    "spoken_text": "הפעולה תמחק את כל מה שֶׁכָּתַבְתָּ בדף ותחזיר אותו לפקודה הראשונה.",
+    "gender": "male",
+    "source_group": "messages-2",
+    "source_id": "messages-2_055"
+  },
+  {
+    "id": "messages-2_056__01-shared",
+    "wav": "messages-2_056__01-shared.wav",
+    "original": "הבדיקה הצליחה.",
+    "spoken_text": "הבדיקה הצליחה.",
+    "gender": "shared",
+    "source_group": "messages-2",
+    "source_id": "messages-2_056"
+  },
+  {
+    "id": "messages-2_056__02-male",
+    "wav": "messages-2_056__02-male.wav",
+    "original": "סיימת את כל הפקודות!",
+    "spoken_text": "סִיַּמְתָּ את כל הפקודות!",
+    "gender": "male",
+    "source_group": "messages-2",
+    "source_id": "messages-2_056"
+  },
+  {
+    "id": "messages-2_057__01-single",
+    "wav": "messages-2_057__01-single.wav",
+    "original": "אפשר לראות את הפתרון המלא, פקודה אחר פקודה, על הדף עצמו.",
+    "spoken_text": "אפשר לראות את הפתרון המלא, פקודה אחר פקודה, על הדף עצמו.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_057"
+  },
+  {
+    "id": "messages-2_058__01-single",
+    "wav": "messages-2_058__01-single.wav",
+    "original": "חזור למשימה הראשית",
+    "spoken_text": "חזור למשימה הראשית",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_058"
+  },
+  {
+    "id": "messages-2_059__01-single",
+    "wav": "messages-2_059__01-single.wav",
+    "original": "שמירה בשם חדש",
+    "spoken_text": "שמירה בשם חדש",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_059"
+  },
+  {
+    "id": "messages-2_060__01-male",
+    "wav": "messages-2_060__01-male.wav",
+    "original": "אתה יכול לשמור את התוכנות שלך כדי שתוכל להשתמש אחר כך בהן או בחלקים מהן.",
+    "spoken_text": "אתה יכול לשמור את התוכנות שֶׁלְךָ כדי שתוכל להשתמש אחר כך בהן או בחלקים מהן.",
+    "gender": "male",
+    "source_group": "messages-2",
+    "source_id": "messages-2_060"
+  },
+  {
+    "id": "messages-2_060__01-female",
+    "wav": "messages-2_060__01-female.wav",
+    "original": "את יכולה לשמור את התוכנות שלך כדי שתוכלי להשתמש אחר כך בהן או בחלקים מהן.",
+    "spoken_text": "את יכולה לשמור את התוכנות שֶׁלָךְ כדי שתוכלי להשתמש אחר כך בהן או בחלקים מהן.",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_060_female"
+  },
+  {
+    "id": "messages-2_061__01-male",
+    "wav": "messages-2_061__01-male.wav",
+    "original": "רוצה לשמור את הפתרון שלך?",
+    "spoken_text": "רוֹצֶה לשמור את הפתרון שֶׁלְךָ?",
+    "gender": "male",
+    "source_group": "messages-2",
+    "source_id": "messages-2_061"
+  },
+  {
+    "id": "messages-2_062__01-single",
+    "wav": "messages-2_062__01-single.wav",
+    "original": ", לא הפתרון שמוצג עכשיו על הדף.",
+    "spoken_text": ", לא הפתרון שמוצג עכשיו על הדף.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_062"
+  },
+  {
+    "id": "messages-2_063__01-single",
+    "wav": "messages-2_063__01-single.wav",
+    "original": "לכל תוכנה שם משלה.",
+    "spoken_text": "לכל תוכנה שם משלה.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_063"
+  },
+  {
+    "id": "messages-2_063__02-single",
+    "wav": "messages-2_063__02-single.wav",
+    "original": "שם שכבר תפוס לא יתקבל.",
+    "spoken_text": "שם שכבר תפוס לא יתקבל.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_063"
+  },
+  {
+    "id": "messages-2_064__01-single",
+    "wav": "messages-2_064__01-single.wav",
+    "original": "איך לקרוא לתוכנה הזאת?",
+    "spoken_text": "איך לקרוא לתוכנה הזאת?",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_064"
+  },
+  {
+    "id": "messages-2_065__01-male",
+    "wav": "messages-2_065__01-male.wav",
+    "original": "עכשיו תוכל להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאתה כותב תוכנות.",
+    "spoken_text": "עכשיו תוכל להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאתה כותב תוכנות.",
+    "gender": "male",
+    "source_group": "messages-2",
+    "source_id": "messages-2_065"
+  },
+  {
+    "id": "messages-2_065__02-male",
+    "wav": "messages-2_065__02-male.wav",
+    "original": "תוכל לחזור ולערוך את התוכנות שלך מתפריט \"התוכנות שלי\" למעלה.",
+    "spoken_text": "תוכל לחזור ולערוך את התוכנות שֶׁלְךָ מתפריט \"התוכנות שלי\" למעלה.",
+    "gender": "male",
+    "source_group": "messages-2",
+    "source_id": "messages-2_065"
+  },
+  {
+    "id": "messages-2_065__01-female",
+    "wav": "messages-2_065__01-female.wav",
+    "original": "עכשיו תוכלי להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאת כותבת תוכנות.",
+    "spoken_text": "עכשיו תוכלי להשתמש בתוכנה הזאת על ידי לחיצה על כפתור \"טעינת תוכנה\" למטה בזמן שאת כותבת תוכנות.",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_065_female"
+  },
+  {
+    "id": "messages-2_065__02-female",
+    "wav": "messages-2_065__02-female.wav",
+    "original": "תוכלי לחזור ולערוך את התוכנות שלך מתפריט \"התוכנות שלי\" למעלה.",
+    "spoken_text": "תוכלי לחזור ולערוך את התוכנות שֶׁלָךְ מתפריט \"התוכנות שלי\" למעלה.",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_065_female"
+  },
+  {
+    "id": "messages-2_066__01-single",
+    "wav": "messages-2_066__01-single.wav",
+    "original": "יציאה בלי לשמור",
+    "spoken_text": "יציאה בלי לשמור",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_066"
+  },
+  {
+    "id": "messages-2_067__01-single",
+    "wav": "messages-2_067__01-single.wav",
+    "original": "עדיין לא שמרת אף תוכנה.",
+    "spoken_text": "עדיין לא שמרת אף תוכנה.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_067"
+  },
+  {
+    "id": "messages-2_068__01-single",
+    "wav": "messages-2_068__01-single.wav",
+    "original": "הטעינה לא מוחקת כלום מהדף: התוכנה נפתחת בחלונית לצד הדף, ואפשר לסמן בה ולהעתיק ממנה לדף.",
+    "spoken_text": "הטעינה לא מוחקת כלום מהדף: התוכנה נפתחת בחלונית לצד הדף, ואפשר לסמן בה ולהעתיק ממנה לדף.",
+    "gender": "single",
+    "source_group": "messages-2",
+    "source_id": "messages-2_068"
+  },
+  {
+    "id": "messages-2_053__01-female",
+    "wav": "messages-2_053__01-female.wav",
+    "original": "רוצה לבדוק כרטיסים?",
+    "spoken_text": "רוֹצָה לבדוק כרטיסים?",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_053_female"
+  },
+  {
+    "id": "messages-2_055__01-female",
+    "wav": "messages-2_055__01-female.wav",
+    "original": "הפעולה תמחק את כל מה שכתבת בדף ותחזיר אותו לפקודה הראשונה.",
+    "spoken_text": "הפעולה תמחק את כל מה שֶׁכָּתַבְתְּ בדף ותחזיר אותו לפקודה הראשונה.",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_055_female"
+  },
+  {
+    "id": "messages-2_056__02-female",
+    "wav": "messages-2_056__02-female.wav",
+    "original": "סיימת את כל הפקודות!",
+    "spoken_text": "סִיַּמְתְּ את כל הפקודות!",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_056_female"
+  },
+  {
+    "id": "messages-2_061__01-female",
+    "wav": "messages-2_061__01-female.wav",
+    "original": "רוצה לשמור את הפתרון שלך?",
+    "spoken_text": "רוֹצָה לשמור את הפתרון שֶׁלָךְ?",
+    "gender": "female",
+    "source_group": "messages-2",
+    "source_id": "messages-2_061_female"
+  }
+]

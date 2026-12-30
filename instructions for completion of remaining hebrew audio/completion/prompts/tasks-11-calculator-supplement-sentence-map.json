@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tasks-11-calculator-supplement_heading",
+    "source_text": "רשימת הפעולות:",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tasks-11-calculator-supplement_heading__01-single"
+    ]
+  },
+  {
+    "id": "tasks-11-calculator-supplement_op1",
+    "source_text": "1 - חיסור (In0-In1)",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tasks-11-calculator-supplement_op1__01-single"
+    ]
+  },
+  {
+    "id": "tasks-11-calculator-supplement_op3",
+    "source_text": "3 - חילוק (In0/In1)",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tasks-11-calculator-supplement_op3__01-single"
+    ]
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "messages-1_001__01-single",
+    "wav": "messages-1_001__01-single.wav",
+    "original": "כניסת Mux 1 חיצונית",
+    "spoken_text": "כניסת מוּקְס 1 חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_001"
+  },
+  {
+    "id": "messages-1_002__01-single",
+    "wav": "messages-1_002__01-single.wav",
+    "original": "כניסת Mux 1 פנימית",
+    "spoken_text": "כניסת מוּקְס 1 פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_002"
+  },
+  {
+    "id": "messages-1_003__01-single",
+    "wav": "messages-1_003__01-single.wav",
+    "original": "כניסת Mux 2 חיצונית",
+    "spoken_text": "כניסת מוּקְס 2 חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_003"
+  },
+  {
+    "id": "messages-1_004__01-single",
+    "wav": "messages-1_004__01-single.wav",
+    "original": "כניסת Mux 2 פנימית",
+    "spoken_text": "כניסת מוּקְס 2 פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_004"
+  },
+  {
+    "id": "messages-1_005__01-single",
+    "wav": "messages-1_005__01-single.wav",
+    "original": "כניסת בקרה חיצונית",
+    "spoken_text": "כניסת בקרה חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_005"
+  },
+  {
+    "id": "messages-1_006__01-single",
+    "wav": "messages-1_006__01-single.wav",
+    "original": "כניסת בקרה פנימית",
+    "spoken_text": "כניסת בקרה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_006"
+  },
+  {
+    "id": "messages-1_007__01-single",
+    "wav": "messages-1_007__01-single.wav",
+    "original": "יציאת Mux פנימית",
+    "spoken_text": "יציאת מוּקְס פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_007"
+  },
+  {
+    "id": "messages-1_008__01-single",
+    "wav": "messages-1_008__01-single.wav",
+    "original": "יציאת Mux חיצונית",
+    "spoken_text": "יציאת מוּקְס חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_008"
+  },
+  {
+    "id": "messages-1_009__01-single",
+    "wav": "messages-1_009__01-single.wav",
+    "original": "כניסת DMux חיצונית",
+    "spoken_text": "כניסת דִי־מוּקְס חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_009"
+  },
+  {
+    "id": "messages-1_010__01-single",
+    "wav": "messages-1_010__01-single.wav",
+    "original": "כניסת DMux פנימית",
+    "spoken_text": "כניסת דִי־מוּקְס פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_010"
+  },
+  {
+    "id": "messages-1_011__01-single",
+    "wav": "messages-1_011__01-single.wav",
+    "original": "יציאת DMux 1 פנימית",
+    "spoken_text": "יציאת דִי־מוּקְס 1 פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_011"
+  },
+  {
+    "id": "messages-1_012__01-single",
+    "wav": "messages-1_012__01-single.wav",
+    "original": "יציאת DMux 1 חיצונית",
+    "spoken_text": "יציאת דִי־מוּקְס 1 חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_012"
+  },
+  {
+    "id": "messages-1_013__01-single",
+    "wav": "messages-1_013__01-single.wav",
+    "original": "יציאת DMux 2 פנימית",
+    "spoken_text": "יציאת דִי־מוּקְס 2 פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_013"
+  },
+  {
+    "id": "messages-1_014__01-single",
+    "wav": "messages-1_014__01-single.wav",
+    "original": "יציאת DMux 2 חיצונית",
+    "spoken_text": "יציאת דִי־מוּקְס 2 חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_014"
+  },
+  {
+    "id": "messages-1_015__01-single",
+    "wav": "messages-1_015__01-single.wav",
+    "original": "כניסת בקרה של Mux",
+    "spoken_text": "כניסת בקרה של מוּקְס",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_015"
+  },
+  {
+    "id": "messages-1_016__01-single",
+    "wav": "messages-1_016__01-single.wav",
+    "original": "כניסת בקרה של DMux",
+    "spoken_text": "כניסת בקרה של דִי־מוּקְס",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_016"
+  },
+  {
+    "id": "messages-1_017__01-single",
+    "wav": "messages-1_017__01-single.wav",
+    "original": "יציאת carry פנימית",
+    "spoken_text": "יציאת carry פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_017"
+  },
+  {
+    "id": "messages-1_018__01-single",
+    "wav": "messages-1_018__01-single.wav",
+    "original": "יציאת carry חיצונית",
+    "spoken_text": "יציאת carry חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_018"
+  },
+  {
+    "id": "messages-1_019__01-single",
+    "wav": "messages-1_019__01-single.wav",
+    "original": "יציאת sum פנימית",
+    "spoken_text": "יציאת sum פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_019"
+  },
+  {
+    "id": "messages-1_020__01-single",
+    "wav": "messages-1_020__01-single.wav",
+    "original": "יציאת sum חיצונית",
+    "spoken_text": "יציאת sum חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_020"
+  },
+  {
+    "id": "messages-1_021__01-single",
+    "wav": "messages-1_021__01-single.wav",
+    "original": "כניסת המספר הראשון חיצונית",
+    "spoken_text": "כניסת המספר הראשון חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_021"
+  },
+  {
+    "id": "messages-1_022__01-single",
+    "wav": "messages-1_022__01-single.wav",
+    "original": "כניסת המספר הראשון פנימית",
+    "spoken_text": "כניסת המספר הראשון פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_022"
+  },
+  {
+    "id": "messages-1_023__01-single",
+    "wav": "messages-1_023__01-single.wav",
+    "original": "כניסת המספר השני חיצונית",
+    "spoken_text": "כניסת המספר השני חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_023"
+  },
+  {
+    "id": "messages-1_024__01-single",
+    "wav": "messages-1_024__01-single.wav",
+    "original": "כניסת המספר השני פנימית",
+    "spoken_text": "כניסת המספר השני פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_024"
+  },
+  {
+    "id": "messages-1_025__01-single",
+    "wav": "messages-1_025__01-single.wav",
+    "original": "כניסת הנשיאה חיצונית",
+    "spoken_text": "כניסת הנשיאה חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_025"
+  },
+  {
+    "id": "messages-1_026__01-single",
+    "wav": "messages-1_026__01-single.wav",
+    "original": "כניסת הנשיאה פנימית",
+    "spoken_text": "כניסת הנשיאה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_026"
+  },
+  {
+    "id": "messages-1_027__01-single",
+    "wav": "messages-1_027__01-single.wav",
+    "original": "יציאת הנשיאה האחרונה פנימית",
+    "spoken_text": "יציאת הנשיאה האחרונה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_027"
+  },
+  {
+    "id": "messages-1_028__01-single",
+    "wav": "messages-1_028__01-single.wav",
+    "original": "יציאת הנשיאה האחרונה חיצונית",
+    "spoken_text": "יציאת הנשיאה האחרונה חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_028"
+  },
+  {
+    "id": "messages-1_029__01-single",
+    "wav": "messages-1_029__01-single.wav",
+    "original": "יציאת הסכום פנימית",
+    "spoken_text": "יציאת הסכום פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_029"
+  },
+  {
+    "id": "messages-1_030__01-single",
+    "wav": "messages-1_030__01-single.wav",
+    "original": "יציאת הסכום חיצונית",
+    "spoken_text": "יציאת הסכום חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_030"
+  },
+  {
+    "id": "messages-1_031__01-single",
+    "wav": "messages-1_031__01-single.wav",
+    "original": "כניסת המספר הראשון",
+    "spoken_text": "כניסת המספר הראשון",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_031"
+  },
+  {
+    "id": "messages-1_032__01-single",
+    "wav": "messages-1_032__01-single.wav",
+    "original": "כניסת המספר השני",
+    "spoken_text": "כניסת המספר השני",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_032"
+  },
+  {
+    "id": "messages-1_033__01-single",
+    "wav": "messages-1_033__01-single.wav",
+    "original": "כניסת המספר חיצונית",
+    "spoken_text": "כניסת המספר חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_033"
+  },
+  {
+    "id": "messages-1_034__01-single",
+    "wav": "messages-1_034__01-single.wav",
+    "original": "כניסת המספר פנימית",
+    "spoken_text": "כניסת המספר פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_034"
+  },
+  {
+    "id": "messages-1_035__01-single",
+    "wav": "messages-1_035__01-single.wav",
+    "original": "יציאת התוצאה פנימית",
+    "spoken_text": "יציאת התוצאה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_035"
+  },
+  {
+    "id": "messages-1_036__01-single",
+    "wav": "messages-1_036__01-single.wav",
+    "original": "יציאת התוצאה חיצונית",
+    "spoken_text": "יציאת התוצאה חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_036"
+  },
+  {
+    "id": "messages-1_037__01-single",
+    "wav": "messages-1_037__01-single.wav",
+    "original": "כניסת הבקרה חיצונית",
+    "spoken_text": "כניסת הבקרה חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_037"
+  },
+  {
+    "id": "messages-1_038__01-single",
+    "wav": "messages-1_038__01-single.wav",
+    "original": "כניסת הבקרה פנימית",
+    "spoken_text": "כניסת הבקרה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_038"
+  },
+  {
+    "id": "messages-1_039__01-single",
+    "wav": "messages-1_039__01-single.wav",
+    "original": "יציאת המידע השמור",
+    "spoken_text": "יציאת המידע השמור",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_039"
+  },
+  {
+    "id": "messages-1_040__01-single",
+    "wav": "messages-1_040__01-single.wav",
+    "original": "כניסת הבקרה של Mux4Way16",
+    "spoken_text": "כניסת הבקרה של מוּקְס4Way16",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_040"
+  },
+  {
+    "id": "messages-1_041__01-single",
+    "wav": "messages-1_041__01-single.wav",
+    "original": "כניסת הכתובת פנימית",
+    "spoken_text": "כניסת הכתובת פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_041"
+  },
+  {
+    "id": "messages-1_042__01-single",
+    "wav": "messages-1_042__01-single.wav",
+    "original": "כניסת הדאטה פנימית",
+    "spoken_text": "כניסת הדאטה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_042"
+  },
+  {
+    "id": "messages-1_043__01-single",
+    "wav": "messages-1_043__01-single.wav",
+    "original": "כניסת פורט 00",
+    "spoken_text": "כניסת פורט 00",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_043"
+  },
+  {
+    "id": "messages-1_044__01-single",
+    "wav": "messages-1_044__01-single.wav",
+    "original": "כניסת פורט 01",
+    "spoken_text": "כניסת פורט 01",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_044"
+  },
+  {
+    "id": "messages-1_045__01-single",
+    "wav": "messages-1_045__01-single.wav",
+    "original": "כניסת פורט 10",
+    "spoken_text": "כניסת פורט 10",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_045"
+  },
+  {
+    "id": "messages-1_046__01-single",
+    "wav": "messages-1_046__01-single.wav",
+    "original": "כניסת פורט 11",
+    "spoken_text": "כניסת פורט 11",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_046"
+  },
+  {
+    "id": "messages-1_047__01-single",
+    "wav": "messages-1_047__01-single.wav",
+    "original": "כניסת המספר השלישי חיצונית",
+    "spoken_text": "כניסת המספר השלישי חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_047"
+  },
+  {
+    "id": "messages-1_048__01-single",
+    "wav": "messages-1_048__01-single.wav",
+    "original": "כניסת המספר השלישי פנימית",
+    "spoken_text": "כניסת המספר השלישי פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_048"
+  },
+  {
+    "id": "messages-1_049__01-single",
+    "wav": "messages-1_049__01-single.wav",
+    "original": "כניסת המספר השלישי",
+    "spoken_text": "כניסת המספר השלישי",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_049"
+  },
+  {
+    "id": "messages-1_050__01-single",
+    "wav": "messages-1_050__01-single.wav",
+    "original": "יציאת ng פנימית",
+    "spoken_text": "יציאת ng פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_050"
+  },
+  {
+    "id": "messages-1_051__01-single",
+    "wav": "messages-1_051__01-single.wav",
+    "original": "יציאת ng חיצונית",
+    "spoken_text": "יציאת ng חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_051"
+  },
+  {
+    "id": "messages-1_052__01-single",
+    "wav": "messages-1_052__01-single.wav",
+    "original": "יציאת zr פנימית",
+    "spoken_text": "יציאת zr פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_052"
+  },
+  {
+    "id": "messages-1_053__01-single",
+    "wav": "messages-1_053__01-single.wav",
+    "original": "יציאת zr חיצונית",
+    "spoken_text": "יציאת zr חיצונית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_053"
+  },
+  {
+    "id": "messages-1_054__01-single",
+    "wav": "messages-1_054__01-single.wav",
+    "original": "כניסת האיפוס פנימית",
+    "spoken_text": "כניסת האיפוס פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_054"
+  },
+  {
+    "id": "messages-1_055__01-single",
+    "wav": "messages-1_055__01-single.wav",
+    "original": "יציאת המונה פנימית",
+    "spoken_text": "יציאת המונה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_055"
+  },
+  {
+    "id": "messages-1_056__01-single",
+    "wav": "messages-1_056__01-single.wav",
+    "original": "כניסת תנאי הקפיצה",
+    "spoken_text": "כניסת תנאי הקפיצה",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_056"
+  },
+  {
+    "id": "messages-1_057__01-single",
+    "wav": "messages-1_057__01-single.wav",
+    "original": "כניסת תנאי הקפיצה פנימית",
+    "spoken_text": "כניסת תנאי הקפיצה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_057"
+  },
+  {
+    "id": "messages-1_058__01-single",
+    "wav": "messages-1_058__01-single.wav",
+    "original": "כניסת zr פנימית",
+    "spoken_text": "כניסת zr פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_058"
+  },
+  {
+    "id": "messages-1_059__01-single",
+    "wav": "messages-1_059__01-single.wav",
+    "original": "כניסת ng פנימית",
+    "spoken_text": "כניסת ng פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_059"
+  },
+  {
+    "id": "messages-1_060__01-single",
+    "wav": "messages-1_060__01-single.wav",
+    "original": "יציאת הקפיצה פנימית",
+    "spoken_text": "יציאת הקפיצה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_060"
+  },
+  {
+    "id": "messages-1_061__01-single",
+    "wav": "messages-1_061__01-single.wav",
+    "original": "כניסת כתובת התוכנה",
+    "spoken_text": "כניסת כתובת התוכנה",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_061"
+  },
+  {
+    "id": "messages-1_062__01-single",
+    "wav": "messages-1_062__01-single.wav",
+    "original": "כניסת כתובת התוכנה פנימית",
+    "spoken_text": "כניסת כתובת התוכנה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_062"
+  },
+  {
+    "id": "messages-1_063__01-single",
+    "wav": "messages-1_063__01-single.wav",
+    "original": "כניסת הפקודה לכתיבה",
+    "spoken_text": "כניסת הפקודה לכתיבה",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_063"
+  },
+  {
+    "id": "messages-1_064__01-single",
+    "wav": "messages-1_064__01-single.wav",
+    "original": "כניסת הפקודה לכתיבה פנימית",
+    "spoken_text": "כניסת הפקודה לכתיבה פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_064"
+  },
+  {
+    "id": "messages-1_065__01-single",
+    "wav": "messages-1_065__01-single.wav",
+    "original": "כניסת פורט In0",
+    "spoken_text": "כניסת פורט In0",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_065"
+  },
+  {
+    "id": "messages-1_066__01-single",
+    "wav": "messages-1_066__01-single.wav",
+    "original": "כניסת פורט In0 פנימית",
+    "spoken_text": "כניסת פורט In0 פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_066"
+  },
+  {
+    "id": "messages-1_067__01-single",
+    "wav": "messages-1_067__01-single.wav",
+    "original": "כניסת פורט In1",
+    "spoken_text": "כניסת פורט In1",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_067"
+  },
+  {
+    "id": "messages-1_068__01-single",
+    "wav": "messages-1_068__01-single.wav",
+    "original": "כניסת פורט In1 פנימית",
+    "spoken_text": "כניסת פורט In1 פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_068"
+  },
+  {
+    "id": "messages-1_069__01-single",
+    "wav": "messages-1_069__01-single.wav",
+    "original": "כניסת פורט In2",
+    "spoken_text": "כניסת פורט In2",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_069"
+  },
+  {
+    "id": "messages-1_070__01-single",
+    "wav": "messages-1_070__01-single.wav",
+    "original": "כניסת פורט In2 פנימית",
+    "spoken_text": "כניסת פורט In2 פנימית",
+    "gender": "single",
+    "source_group": "messages-1",
+    "source_id": "messages-1_070"
+  }
+]
