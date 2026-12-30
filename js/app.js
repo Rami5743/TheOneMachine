@@ -2548,6 +2548,13 @@
   let autoVoiceSig = "";
   let autoVoiceTimer = 0;
   function voicedTexts(el) {
+    // NAND narration is recorded as one paragraph, even when words are bold.
+    // Read only the paragraph, not the separate enrichment badge.
+    if (el.matches(".workspace-nand-speech")) {
+      const paragraph = el.querySelector("p");
+      const text = paragraph && window.VoiceAudio.norm(paragraph.textContent);
+      return text ? [text] : [];
+    }
     const out = [];
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     let n = walker.nextNode();
