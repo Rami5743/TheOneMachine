@@ -1,0 +1,2 @@
+0d5d756521dd65ea0148ab8ba332b773313b02f71eac105b8aa0a679197d4ea9  tasks-6-original-sentences_part01.zip
+6129a7e8b008fd31cb42fd77486419bd71d523d17cc2a3a6530dfa06928238b8  tasks-6-original-sentences_part02.zip
