@@ -1,0 +1,25 @@
+{
+  "batch": "tasks-11-jmpcnt-female-p01",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "tasks-11_026__02-female.wav": {
+      "sha256": "2fc9a1227cdc6ee0eb1bc991dd7ef02689f4844814b6df1971fcf0c0c3f1194c",
+      "bytes": 239084,
+      "duration": 4.98,
+      "peak": 0.919342041015625,
+      "rms": 0.16261760890483856
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "tasks-11-jmpcnt-female-p01_vocalized.txt",
+    "SHA256SUMS.txt",
+    "README.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
