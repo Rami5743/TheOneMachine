@@ -930,5 +930,42 @@
       }
     ],
     "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "solutions-4_032__02-single.wav",
+    "text": "פשוט End בין הכניסה לבקרה.",
+    "words": [
+      {
+        "word": " פשוט",
+        "start": 0,
+        "end": 0.42,
+        "prob": 0.9601457715034485
+      },
+      {
+        "word": " End",
+        "start": 0.6599999999999999,
+        "end": 1.18,
+        "prob": 0.1446581482887268
+      },
+      {
+        "word": " בין",
+        "start": 1.18,
+        "end": 1.52,
+        "prob": 0.9838797748088837
+      },
+      {
+        "word": " הכניסה",
+        "start": 1.52,
+        "end": 2.08,
+        "prob": 0.9995224475860596
+      },
+      {
+        "word": " לבקרה.",
+        "start": 2.08,
+        "end": 2.6,
+        "prob": 0.9983016103506088
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
   }
 ]
