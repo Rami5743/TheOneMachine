@@ -1,0 +1,2 @@
+b762e96a023be9c5717e11efc5583f76f714ad9a6c389e2abb07af509ace5fcd  tasks-7-original-sentences_part01.zip
+aae29f80a6224457fb23485c87d41bd8afe722ae2d59c6bc7da9f4e1f3008cd6  tasks-7-original-sentences_part02.zip
