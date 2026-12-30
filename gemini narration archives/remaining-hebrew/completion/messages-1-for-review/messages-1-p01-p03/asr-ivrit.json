@@ -1,0 +1,288 @@
+[
+  {
+    "wav": "messages-1_019__01-single.wav",
+    "text": "יצירת סם פנימית",
+    "words": [
+      {
+        "word": " יצירת",
+        "start": 0,
+        "end": 0.56,
+        "prob": 0.9775260537862778
+      },
+      {
+        "word": " סם",
+        "start": 0.56,
+        "end": 0.82,
+        "prob": 0.9907547533512115
+      },
+      {
+        "word": " פנימית",
+        "start": 0.82,
+        "end": 1.28,
+        "prob": 0.999376192688942
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_024__01-single.wav",
+    "text": "‫כניסת המספר השני פנימית.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.42,
+        "prob": 0.9030316472053528
+      },
+      {
+        "word": " המספר",
+        "start": 0.42,
+        "end": 0.9,
+        "prob": 0.999842902024587
+      },
+      {
+        "word": " השני",
+        "start": 0.9,
+        "end": 1.38,
+        "prob": 0.9996388554573059
+      },
+      {
+        "word": " פנימית.",
+        "start": 1.38,
+        "end": 2.04,
+        "prob": 0.9248564839363098
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_026__01-single.wav",
+    "text": "כניסת הנסיעה פנימה.",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.56,
+        "prob": 0.9192419946193695
+      },
+      {
+        "word": " הנסיעה",
+        "start": 0.56,
+        "end": 1.2,
+        "prob": 0.9995816051959991
+      },
+      {
+        "word": " פנימה.",
+        "start": 1.2,
+        "end": 1.68,
+        "prob": 0.9813207238912582
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_030__01-single.wav",
+    "text": "יציאת הסכום חיצונית.",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.5,
+        "prob": 0.9267831444740295
+      },
+      {
+        "word": " הסכום",
+        "start": 0.5,
+        "end": 0.92,
+        "prob": 0.999195913473765
+      },
+      {
+        "word": " חיצונית.",
+        "start": 0.92,
+        "end": 1.48,
+        "prob": 0.9975243359804153
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_033__01-single.wav",
+    "text": "כניסת המספר חיצוני",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.42,
+        "prob": 0.8683463111519814
+      },
+      {
+        "word": " המספר",
+        "start": 0.42,
+        "end": 0.9,
+        "prob": 0.999593714872996
+      },
+      {
+        "word": " חיצוני",
+        "start": 0.9,
+        "end": 1.42,
+        "prob": 0.9983153194189072
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_035__01-single.wav",
+    "text": "יציאת התוצאה פנימית.",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.52,
+        "prob": 0.9629337191581726
+      },
+      {
+        "word": " התוצאה",
+        "start": 0.52,
+        "end": 1.34,
+        "prob": 0.9997773617506027
+      },
+      {
+        "word": " פנימית.",
+        "start": 1.34,
+        "end": 1.96,
+        "prob": 0.9939155727624893
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_039__01-single.wav",
+    "text": "יציאת המידע השמור",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.66,
+        "prob": 0.9757850170135498
+      },
+      {
+        "word": " המידע",
+        "start": 0.66,
+        "end": 1.18,
+        "prob": 0.9988434712092081
+      },
+      {
+        "word": " השמור",
+        "start": 1.18,
+        "end": 1.74,
+        "prob": 0.9994670550028483
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_040__01-single.wav",
+    "text": "כניסת הבקרה של מוקס 4 ו-16",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.44,
+        "prob": 0.9081017524003983
+      },
+      {
+        "word": " הבקרה",
+        "start": 0.44,
+        "end": 0.92,
+        "prob": 0.9985169370969137
+      },
+      {
+        "word": " של",
+        "start": 0.92,
+        "end": 1.26,
+        "prob": 0.9991562366485596
+      },
+      {
+        "word": " מוקס",
+        "start": 1.26,
+        "end": 1.66,
+        "prob": 0.980471154054006
+      },
+      {
+        "word": " 4",
+        "start": 1.66,
+        "end": 1.98,
+        "prob": 0.9618016481399536
+      },
+      {
+        "word": " ו",
+        "start": 1.98,
+        "end": 2.18,
+        "prob": 0.97599858045578
+      },
+      {
+        "word": "-16",
+        "start": 2.18,
+        "end": 2.6,
+        "prob": 0.980249434709549
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_042__01-single.wav",
+    "text": "כניסת הדאטה פנימי",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.46,
+        "prob": 0.8912338614463806
+      },
+      {
+        "word": " הדאטה",
+        "start": 0.46,
+        "end": 0.9,
+        "prob": 0.951834574341774
+      },
+      {
+        "word": " פנימי",
+        "start": 0.9,
+        "end": 1.26,
+        "prob": 0.9701366722583771
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_043__01-single.wav",
+    "text": "כניסת פורט אפס אפס.",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.5,
+        "prob": 0.9268565773963928
+      },
+      {
+        "word": " פורט",
+        "start": 0.5,
+        "end": 1.04,
+        "prob": 0.9755858977635702
+      },
+      {
+        "word": " אפס",
+        "start": 1.04,
+        "end": 1.58,
+        "prob": 0.8300042748451233
+      },
+      {
+        "word": " אפס.",
+        "start": 1.58,
+        "end": 1.94,
+        "prob": 0.9737010300159454
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  }
+]
