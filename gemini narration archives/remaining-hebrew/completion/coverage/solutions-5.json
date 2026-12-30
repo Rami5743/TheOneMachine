@@ -2,61 +2,11 @@
   "group": "solutions-5",
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 77,
-  "available": 0,
+  "available": 50,
   "alternate_takes": 0,
   "missing": [
-    "solutions-5_001__01-single.wav",
-    "solutions-5_002__01-single.wav",
-    "solutions-5_003__01-single.wav",
-    "solutions-5_004__01-single.wav",
-    "solutions-5_004__02-single.wav",
-    "solutions-5_005__01-single.wav",
-    "solutions-5_006__01-single.wav",
-    "solutions-5_007__01-single.wav",
-    "solutions-5_008__01-single.wav",
-    "solutions-5_009__01-single.wav",
-    "solutions-5_009__02-single.wav",
-    "solutions-5_010__01-single.wav",
-    "solutions-5_010__02-single.wav",
-    "solutions-5_011__01-single.wav",
-    "solutions-5_012__01-single.wav",
-    "solutions-5_012__02-single.wav",
-    "solutions-5_013__01-single.wav",
-    "solutions-5_013__02-single.wav",
-    "solutions-5_014__01-single.wav",
-    "solutions-5_014__02-single.wav",
-    "solutions-5_015__01-single.wav",
-    "solutions-5_016__01-single.wav",
-    "solutions-5_016__02-single.wav",
-    "solutions-5_017__01-single.wav",
-    "solutions-5_017__02-single.wav",
-    "solutions-5_018__01-single.wav",
-    "solutions-5_019__01-single.wav",
-    "solutions-5_019__02-single.wav",
-    "solutions-5_020__01-single.wav",
-    "solutions-5_021__01-single.wav",
-    "solutions-5_022__01-single.wav",
-    "solutions-5_023__01-single.wav",
-    "solutions-5_024__01-single.wav",
-    "solutions-5_025__01-single.wav",
-    "solutions-5_026__01-single.wav",
-    "solutions-5_026__02-single.wav",
-    "solutions-5_027__01-single.wav",
-    "solutions-5_027__02-single.wav",
-    "solutions-5_028__02-single.wav",
-    "solutions-5_029__01-single.wav",
-    "solutions-5_029__02-single.wav",
-    "solutions-5_029__03-single.wav",
-    "solutions-5_030__01-single.wav",
-    "solutions-5_030__02-single.wav",
-    "solutions-5_031__01-single.wav",
-    "solutions-5_031__02-single.wav",
-    "solutions-5_032__01-single.wav",
-    "solutions-5_032__02-single.wav",
-    "solutions-5_033__01-shared.wav",
-    "solutions-5_033__02-shared.wav",
-    "solutions-5_033__03-male.wav",
     "solutions-5_033__03-female.wav",
+    "solutions-5_033__03-male.wav",
     "solutions-5_034__01-single.wav",
     "solutions-5_034__02-single.wav",
     "solutions-5_035__01-single.wav",
@@ -84,6 +34,415 @@
     "solutions-5_050__02-single.wav"
   ],
   "unexpected": [],
-  "batch_audits": [],
-  "recorded": {}
+  "batch_audits": [
+    {
+      "batch": "solutions-5-p01-p02",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/technical-audit.json",
+      "available": 50,
+      "checksum_count": 50,
+      "checksum_mismatches": []
+    }
+  ],
+  "recorded": {
+    "solutions-5_023__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "e76aed4f162d4da754d0a36c92e77313416408baef1225f651238c9f3758f89c",
+        "duration": 4.52,
+        "bytes": 217004
+      }
+    ],
+    "solutions-5_024__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "5cdd4d1989b2a71820553d11fe9ea02a194d607faa22d6b3ddba26fddfe5f756",
+        "duration": 3.44,
+        "bytes": 165164
+      }
+    ],
+    "solutions-5_025__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "d4d430ee7ab62ee33e3bb5412c0fe51da421bc2c5f8941cb50c435f34080f973",
+        "duration": 8.44,
+        "bytes": 405164
+      }
+    ],
+    "solutions-5_026__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "62124d58064afe0071ff362d4943804314af48a9f6e2b54e2994a9be650bb65b",
+        "duration": 4.36,
+        "bytes": 209324
+      }
+    ],
+    "solutions-5_026__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "4c0dc66cde1985a0bc9ecc266951fd6681e7c9d012330e3de9ad526f2547c83d",
+        "duration": 2.16,
+        "bytes": 103724
+      }
+    ],
+    "solutions-5_027__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "f0a06b7597e938be22652569dcd6f974166ebc5b4a4d3fd59114bcd744bb95d6",
+        "duration": 4.01,
+        "bytes": 192524
+      }
+    ],
+    "solutions-5_027__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "a03b11c508bc46f874e3e0086fe452726844c5aa01f074a0b10b50d37a17ad04",
+        "duration": 1.04,
+        "bytes": 49964
+      }
+    ],
+    "solutions-5_028__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "38b818db1f9e1672f98e0a0c2418cfaf057b4787577a504c9d09164f5563a061",
+        "duration": 4.33,
+        "bytes": 207884
+      }
+    ],
+    "solutions-5_029__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "203c92db40c45a5e9c27828ca9b68afd8cf87a08d36bdeb431ecd4b7a5ea8593",
+        "duration": 1.31,
+        "bytes": 62924
+      }
+    ],
+    "solutions-5_029__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "bd434120acce1d0bd4351cd427b08cab48ce12899955136fa25e3646789347c5",
+        "duration": 4.91,
+        "bytes": 235724
+      }
+    ],
+    "solutions-5_029__03-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "0221f37c4c9edc4933c46abe225ac7e4372e2c21a4f7d29750ffacd2c4261f4d",
+        "duration": 3.02,
+        "bytes": 145004
+      }
+    ],
+    "solutions-5_030__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "89f3da5bd0772f32f990aebf95dee5c4980926c5875fb40cd352443ab4648bfc",
+        "duration": 1.51,
+        "bytes": 72524
+      }
+    ],
+    "solutions-5_030__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "5a32b47afc91cde0cd56385158eb18f660faa2416c9157cd1e298f6afd1da50e",
+        "duration": 2.93,
+        "bytes": 140684
+      }
+    ],
+    "solutions-5_031__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "eeee90f422ad00193bdb49c4b75c36ad96003a7017a4742ee4922d390e2e4d26",
+        "duration": 1.14,
+        "bytes": 54764
+      }
+    ],
+    "solutions-5_031__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "f0c64d3c3f84111f96232f6e14bb449d9098924a1c1b96eaeb5f58909566d383",
+        "duration": 1.96,
+        "bytes": 94124
+      }
+    ],
+    "solutions-5_032__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "1022aab50a4967ca93bdbe00378a527548b14d26dbc13e076be69fb61e0e5c34",
+        "duration": 1.02,
+        "bytes": 49004
+      }
+    ],
+    "solutions-5_032__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "6d580bc688375c75210dfd325ed58bb50b2ed5e8a476f2cc3e4a402d51642c89",
+        "duration": 1.33,
+        "bytes": 63884
+      }
+    ],
+    "solutions-5_033__01-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "f3ab5eda186d4ba438faa963e76e761b2aaff6705799a6f843489806cefcdc57",
+        "duration": 1,
+        "bytes": 48044
+      }
+    ],
+    "solutions-5_033__02-shared.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "eadd94b09b3965484005be1be2b3f46a3dea82265d4bbc62a804364ccb7cf063",
+        "duration": 1.37,
+        "bytes": 65804
+      }
+    ],
+    "solutions-5_012__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "49bad01e85a09a7fb5d2f68d94255d8730f9f9eadf4f426234681c0c276a433b",
+        "duration": 2.12,
+        "bytes": 101804
+      }
+    ],
+    "solutions-5_013__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "c733f107523bcd3fcedaf35283582ad8b2614eded7a084db4a9fa34473c92600",
+        "duration": 2.95,
+        "bytes": 141644
+      }
+    ],
+    "solutions-5_013__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "4694615f6556d6522b5946cf9000c6ecfc1cd85aa31f15e811d13488525d7d65",
+        "duration": 2.7,
+        "bytes": 129644
+      }
+    ],
+    "solutions-5_014__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "9df9e32705ca330a6d682a1071a13e74a0cd6b1045fb8ba43c0e6bddfedd9860",
+        "duration": 3.02,
+        "bytes": 145004
+      }
+    ],
+    "solutions-5_014__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "28c412a3d2c38eb5fd9829204fff3a4967b5c321e76a4eaff11cf24bade146aa",
+        "duration": 3.45,
+        "bytes": 165644
+      }
+    ],
+    "solutions-5_015__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "42c746fe317eb2f66e8cff9a15bdd79d4c96de8eb23c6db6c152b7f4194ea0d4",
+        "duration": 3.49,
+        "bytes": 167564
+      }
+    ],
+    "solutions-5_016__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "c0fa8ada6e1ae4b84f1bf3c942d63fdf30aa8a5e411904a5b9807fa53e904d4e",
+        "duration": 3.82,
+        "bytes": 183404
+      }
+    ],
+    "solutions-5_016__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "e02ce838683e646bcb77b8ad115653710f47a8f2f16d12a9a10ce042ee6888f0",
+        "duration": 5.15,
+        "bytes": 247244
+      }
+    ],
+    "solutions-5_017__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "5c3c96c79de6b5fa1fdfa0006cc8dfd73f9e61ae1261940ca4cf94e9ea20947a",
+        "duration": 3.28,
+        "bytes": 157484
+      }
+    ],
+    "solutions-5_017__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "564f415643bd80908fa39441946d0ff5145fdfaf95ba5b0f0af0584fe619f727",
+        "duration": 2.79,
+        "bytes": 133964
+      }
+    ],
+    "solutions-5_018__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "4dac638d302f67180f279fbed31e279e171e365f95a1e16e2137cf11a88ab374",
+        "duration": 2.81,
+        "bytes": 134924
+      }
+    ],
+    "solutions-5_019__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "84a1b87fbae657b8aca15c00c1c39cee4204b3d43eddf6179ebf8844d79dbc96",
+        "duration": 4.58,
+        "bytes": 219884
+      }
+    ],
+    "solutions-5_019__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "4ae29900944727a600721ab7962ce67422eea1614e71039be3135cae5fb5d3bb",
+        "duration": 3.11,
+        "bytes": 149324
+      }
+    ],
+    "solutions-5_020__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "c66569bad088dcaee81ebbac7781f9dfea0018d53963fee3d733c9175f036e83",
+        "duration": 4.04,
+        "bytes": 193964
+      }
+    ],
+    "solutions-5_021__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "024906f7adfd3c25a88caf0af83bf670ccd63886eea7b5b0cc9ed2c63fbf7286",
+        "duration": 4.31,
+        "bytes": 206924
+      }
+    ],
+    "solutions-5_022__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "bef14ab04c69c0410fbe7dcae32e21eaddc6e40601434a59d4333a058f9b9bd8",
+        "duration": 3.24,
+        "bytes": 155564
+      }
+    ],
+    "solutions-5_001__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "d91028e1d28761c9a4a61247a1ac94e1a049e9e23dd1badebdf76e8ef641e024",
+        "duration": 1.45,
+        "bytes": 69644
+      }
+    ],
+    "solutions-5_002__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "c4b4f105881424ee303049d948f08a7fea9c80eaed4f7a7ef599782504552ca4",
+        "duration": 1.98,
+        "bytes": 95084
+      }
+    ],
+    "solutions-5_003__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "763fe4d5f4a9e3d2878dd941bb41be534454be4a189033157de80148041adbbe",
+        "duration": 2.82,
+        "bytes": 135404
+      }
+    ],
+    "solutions-5_004__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "3740aac54ae55a5ca16459dc5864dce2d4d01c8783b24eae02f3f01d649bd49c",
+        "duration": 2.3,
+        "bytes": 110444
+      }
+    ],
+    "solutions-5_004__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "400da05e5b8776e49d56f28a5ee31eea2bd5fd848f7f8c2172eb8bda8e0e0b4d",
+        "duration": 1.77,
+        "bytes": 85004
+      }
+    ],
+    "solutions-5_005__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "bcd1726124e56f119799fe002cf1d8f11d5d0c4f872b3e4a0e6187835bae195c",
+        "duration": 1.64,
+        "bytes": 78764
+      }
+    ],
+    "solutions-5_006__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "303a84cc7afba7ff3e61ce78b463a642db8ca55ca9d7ab17f00b9e722807da8c",
+        "duration": 1.29,
+        "bytes": 61964
+      }
+    ],
+    "solutions-5_007__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "771526dc8c3a1a64606f72d1887130f019bc204c425fcef3adc6fe04b87ca5fe",
+        "duration": 7.13,
+        "bytes": 342284
+      }
+    ],
+    "solutions-5_008__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "ed065ed460e4c930b0e2de4071de8d673efa448531d63a20340b9c69f35d97e5",
+        "duration": 2.07,
+        "bytes": 99404
+      }
+    ],
+    "solutions-5_009__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "e84d458e10974dc329dc3c74dd0faadf5ce87b40e8ef5b2e186f695235909bf7",
+        "duration": 8.42,
+        "bytes": 404204
+      }
+    ],
+    "solutions-5_009__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "9de4e9a0027bf0023bec66d97c9628e28e45e0ea4fd56a2c96851891e85efeb0",
+        "duration": 1.57,
+        "bytes": 75404
+      }
+    ],
+    "solutions-5_010__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "5bf92dddb3892c4bcd9d762810eb7172ee18d0cfbacce3ba61d70ea9014cee5a",
+        "duration": 5,
+        "bytes": 240044
+      }
+    ],
+    "solutions-5_010__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "95a0162b211a5b7ba84d295674efc6900b826fc5f56230bd2b4a7411bc6b0bab",
+        "duration": 4.44,
+        "bytes": 213164
+      }
+    ],
+    "solutions-5_011__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "68693d20b78a31f4797ae61955b71a08f05bad2336a9cbd71b22e2b8c6ddcdc0",
+        "duration": 7.06,
+        "bytes": 338924
+      }
+    ],
+    "solutions-5_012__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02",
+        "sha256": "031de7c7ffb2f860256aab506d0d41a2cf9cb5e952ec100cdd4a54df6496f015",
+        "duration": 5.15,
+        "bytes": 247244
+      }
+    ]
+  }
 }
