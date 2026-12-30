@@ -627,5 +627,36 @@
       }
     ],
     "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "tests_015__01-single.wav",
+    "text": "בודקים את אאוט אפס.",
+    "words": [
+      {
+        "word": " בודקים",
+        "start": 0,
+        "end": 0.6,
+        "prob": 0.8385185971856117
+      },
+      {
+        "word": " את",
+        "start": 0.6,
+        "end": 0.9,
+        "prob": 0.9992566704750061
+      },
+      {
+        "word": " אאוט",
+        "start": 0.9,
+        "end": 1.4,
+        "prob": 0.798174262046814
+      },
+      {
+        "word": " אפס.",
+        "start": 1.4,
+        "end": 1.76,
+        "prob": 0.9721560776233673
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
   }
 ]
