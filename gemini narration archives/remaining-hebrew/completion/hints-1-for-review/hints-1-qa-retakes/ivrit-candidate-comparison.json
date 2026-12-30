@@ -1,0 +1,245 @@
+{
+  "scope": "Provisional transcript-based preference, not approval or proof of stress/vowels. Same written Hebrew word may have identical sound (נשיאה/נסיעה) and technical English may be transcribed phonetically. Prefer original unless alternate offers clearer evidence, preserve both.",
+  "rows": [
+    {
+      "wav": "hints-1_001__02-single.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "הסכום שלו הוא הקבוצה הבאה של התוצאה, והנסיעה שלו ממשיכה כלפי מעלה."
+      },
+      "alternate": "הסכום שלו הוא הקבוצה הבאה של התוצאה, והנסיעה שלו ממשיכה כלפי מעלה.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_002__01-female.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "נסי להשתמש בננד."
+      },
+      "alternate": "נסי להשתמש בננד.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_002__01-male.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "נסה להשתמש ב-nand."
+      },
+      "alternate": "נסה להשתמש בננד.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_007__01-male.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "זה נותן תוצאה הפוכה ממה שאתה צריך. עכשיו נותר רק להפוך אותה."
+      },
+      "alternate": "זה נותן תוצאה הפוכה ממה שאתה צריך, עכשיו נותר רק להפוך אותה.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_011__01-female.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "אולי יהיה לך יותר נוח אם תבצעי לייאאוט לכל אחת מהכניסות?"
+      },
+      "alternate": "אולי יהיה לך יותר נוח אם תבצעי נוט לכל אחת מהכניסות.",
+      "recommendation": "alternate_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_011__01-male.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "אולי יהיה לך יותר נוח אם תבצע נוט לכל אחת מהכניסות."
+      },
+      "alternate": "אולי יהיה לך יותר נוח אם תבצע נול לכל אחת מהכניסות.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_012__02-female.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן אחת?"
+      },
+      "alternate": "ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן אחת?",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_013__01-female.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "נסי להשתמש ב-end."
+      },
+      "alternate": "נסי להשתמש ב-end.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_013__01-male.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "נסה להשתמש ב-end."
+      },
+      "alternate": "נסה להשתמש ב-end.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_016__01-female.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "עשית כבר את N3 way?"
+      },
+      "alternate": "עשית כבר את Entry way?",
+      "recommendation": "needs_review",
+      "note": "English And3Way transcription ambiguous in both; no proof of wrong pronunciation."
+    },
+    {
+      "wav": "hints-1_016__01-male.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "עשית כבר את End the Three-Way?"
+      },
+      "alternate": "עשית כבר את אנדס ריווי?",
+      "recommendation": "needs_review",
+      "note": "English And3Way transcription ambiguous in both; no proof of wrong pronunciation."
+    },
+    {
+      "wav": "hints-1_018__02-male.wav",
+      "original": {
+        "batch": "hints-1-p01-p02",
+        "text": "שים לב, יש בטבלה שתי עמודות ליציאה, אחת לכל יציאה."
+      },
+      "alternate": "שים לב, יש בטבלה שתי עמודות ליציאה, אחת לכל יציאה.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_019__01-male.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "אתה צריך עזרה בהכנת טבלת האמת?"
+      },
+      "alternate": "אתה צריך עזרה בהכנת טבלת האמת?",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_020__01-female.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "את צריכה עוד עזרה עם טבלת האמת?"
+      },
+      "alternate": "את צריכה עוד עזרה עם טבלת האמת?",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_025__01-female.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "שימי לב, ל-AMD יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים."
+      },
+      "alternate": "שימי לב, לאונד יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+      "recommendation": "alternate_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_029__01-single.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "זה דומה לארבע ארבע, רק שצריך להשתמש באור במקום באנד."
+      },
+      "alternate": "זה דומה לאנד ארבע, רק שצריך להשתמש באור במקום באנד.",
+      "recommendation": "alternate_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_035__01-single.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "‫לפצל את הבס לארבעה קבלים בודדים."
+      },
+      "alternate": "לפצל את הבס לארבעה כבלים בודדים.",
+      "recommendation": "original_candidate",
+      "note": "Original transcription 'קבלים' better matches user's hard-B custom pointing, but orthography does not establish sound."
+    },
+    {
+      "wav": "hints-1_037__01-female.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "את יכולה להשתמש בלא שווה 0.4 שכבר בנית."
+      },
+      "alternate": "את יכולה להשתמש בלא שווה 0.4 שכבר בנית.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_037__01-male.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "אתה יכול להשתמש בלא שווה 0.4 שכבר בנית."
+      },
+      "alternate": "אתה יכול להשתמש בלא שווה 0.4 שכבר בנית.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_038__01-female.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "פצלי את הכניסה לארבעה בסים ברוחב 4. כך תוכלי להשתמש בלא שווה 0.4."
+      },
+      "alternate": "פצלי את הכניסה לארבעה באסים ברוחב 4. כך תוכלי להשתמש בלא שווה 0.4.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_038__01-male.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "פצל את הכניסה לארבעה באסים ברוחב 4, כך תוכל להשתמש בלא שווה 0.4."
+      },
+      "alternate": "פצל את הכניסה לארבעה בסים ברוחב 4. כך תוכל להשתמש בלא שווה 0.4.",
+      "recommendation": "original_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_040__01-female.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "את יכולה להשתמש בלושב 04 על כל אחת מהיציאות של המפצל."
+      },
+      "alternate": "את יכולה להשתמש בטנב על כל אחת מהיציאות של המפצל.",
+      "recommendation": "needs_review",
+      "note": "Original closer to source; alternate recognition loses technical name. New alternate warranted."
+    },
+    {
+      "wav": "hints-1_041__01-female.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "הפעילו שווה 04 על כל אחת מהיציאות של המפצל."
+      },
+      "alternate": "הפעילי לו שווה 0.4 על כל אחת מהיציאות של המפצל.",
+      "recommendation": "alternate_candidate",
+      "note": ""
+    },
+    {
+      "wav": "hints-1_041__01-male.wav",
+      "original": {
+        "batch": "hints-1-p03-p05",
+        "text": "הפעל לא שווה 0.4 על כל אחת מהיציאות של המפצל."
+      },
+      "alternate": "הפעל לא שווה 0.4 על כל אחת מהיציאות של המפצל.",
+      "recommendation": "original_candidate",
+      "note": ""
+    }
+  ]
+}
