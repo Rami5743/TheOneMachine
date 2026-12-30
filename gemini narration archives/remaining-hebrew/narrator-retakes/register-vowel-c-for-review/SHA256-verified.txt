@@ -1,0 +1,3 @@
+14258b09b4a1d9b2947a65f03d047282fddfcb7deb225a4a0b08271dec28bdc0  register-vowel-c_part03.zip
+420db20593fd8d488b2adb7a2f5f9b98df7a85ebffc52efe94786bca809ad668  register-vowel-c_part02.zip
+a3f419ac1c7bda5c36696bbb4c626efc17183e83e05b5d5a3d1f0d39b9580fc6  register-vowel-c_part01.zip
