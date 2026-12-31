@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 96,
   "available": 96,
-  "alternate_takes": 3,
+  "alternate_takes": 4,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -26,6 +26,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-4-for-review/solutions-4-final-qa-retakes/technical-audit.json",
       "available": 3,
       "checksum_count": 3,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "solutions-4-tense-final",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-4-for-review/solutions-4-tense-final/technical-audit.json",
+      "available": 1,
+      "checksum_count": 1,
       "checksum_mismatches": []
     }
   ],
@@ -394,6 +401,12 @@
         "sha256": "5b829f8b121c15a904fe5b47b193bf7b3b3f450bb7207fbed2611a963902e683",
         "duration": 4.35,
         "bytes": 208844
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-4-for-review/solutions-4-tense-final",
+        "sha256": "869d9114858cf3b8f9a22cd3775d0034f40a14f70cd35c53d54f2238d9f244b8",
+        "duration": 4.15,
+        "bytes": 199244
       }
     ],
     "solutions-4_030__01-single.wav": [
