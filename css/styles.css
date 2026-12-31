@@ -6777,3 +6777,26 @@ html[lang|="en"] .expl-truth-table td.expl-tt-sep {
   user-select: none;
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.35));
 }
+
+/* Play / pause on a voiced box (dialog, hint, character bubble): a small round
+   button in the box's top corner. A dialog waits for it; a character's bubble
+   starts by itself and the button shows "pause". */
+.voice-box-host { position: relative; }
+.voice-box-btn.icon-btn {
+  position: absolute;
+  top: -13px;
+  inset-inline-start: -13px;
+  z-index: 6;
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.9;
+}
+.voice-box-btn.icon-btn .nav-icon { width: 16px; height: 16px; }
+.voice-box-btn.icon-btn:hover { opacity: 1; }

@@ -1856,7 +1856,8 @@
     chapterId: CHAPTERS[0].id,
     sceneId: CHAPTERS[0].sceneId,
     panelIndex: 0,
-    soundOn: false,
+    soundOn: true,
+    soundMuted: false,
     started: false,
     replayNonce: 0,
     dialog: null,
@@ -2545,8 +2546,94 @@
     ".workspace-task-hint:not(.workspace-task-hint-collapsed)"
   ].join(",");
   const VOICE_SKIP = "button, .btn, input, textarea, select, nav, table, svg, a, script, style, .hint-list, [data-voice-skip]";
+  // A character speaking in a bubble starts by itself; any other box (a dialog,
+  // a hint, a note) waits for the play button on it.
+  const CHARACTER_BOX_SELECTOR = [
+    ".component-monologue-body", ".workspace-nand-speech", ".clocked-intro-bubble",
+    ".subtraction-demo-speech", ".assembler-bubble-body", ".livesay-bubble"
+  ].join(",");
   let autoVoiceSig = "";
   let autoVoiceTimer = 0;
+  function voiceLang() { return window.I18N && window.I18N.isEn() ? "en" : "he"; }
+  function boxVoiceTag(el) { return "box:" + voicedTexts(el).join("\u0001"); }
+  function boxHasRecording(el) {
+    const lang = voiceLang();
+    return voicedTexts(el).some((t) => window.VoiceAudio.lookup(lang, t));
+  }
+  function voiceButtonHtml(playing, extraClass) {
+    const label = playing ? "הפסק" : "נגן";
+    return `<button type="button" class="btn icon-btn voice-box-btn${extraClass}" data-action="voice-box" data-voice-btn="box" data-voice-skip aria-label="${label}" data-tooltip="${label}">${navIcon(playing ? "pause" : "play")}<span class="visually-hidden">${label}</span></button>`;
+  }
+  // The topbar button plays the slide on a story screen, otherwise the topmost box.
+  function mainVoiceTag() {
+    if (state.screen === "story" && !state.dialog && !state.hintSlides) return "story";
+    if (state.hintSlides) return "hint-slides";
+    const box = lastVoiceBox();
+    return box ? boxVoiceTag(box) : "";
+  }
+  function lastVoiceBox() {
+    const all = Array.from(document.querySelectorAll(VOICED_SELECTOR)).filter(boxHasRecording);
+    return all.length ? all[all.length - 1] : null;
+  }
+  // The button sits on the box's own card (a dialog's frame, a bubble), at its
+  // top corner, half outside it, so it never covers a word.
+  const VOICE_HOST_SELECTOR = ".pace-dialog-card, .dialog-card, .bit-card, .solution-card, .nb-window, .workspace-why-note, .assembler-bubble";
+  function voiceHostOf(el) { return el.closest(VOICE_HOST_SELECTOR) || el; }
+  // A card can hold more than one voiced part (a dialog frame and its body):
+  // the button plays the last of them that has a recording.
+  function voiceBoxOfHost(host) {
+    const parts = [host, ...host.querySelectorAll(VOICED_SELECTOR)].filter((x) => x.matches(VOICED_SELECTOR));
+    const voiced = parts.filter(boxHasRecording);
+    return voiced.length ? voiced[voiced.length - 1] : null;
+  }
+  function voiceBoxOfButton(btn) {
+    return btn.parentElement ? voiceBoxOfHost(btn.parentElement) : null;
+  }
+  function placeVoiceBoxButtons() {
+    if (!window.VoiceAudio) return;
+    const playing = window.VoiceAudio.playingTag();
+    const hosts = new Set(Array.from(document.querySelectorAll(VOICED_SELECTOR)).map(voiceHostOf));
+    hosts.forEach((host) => {
+      const btn = Array.from(host.children).find((c) => c.matches && c.matches(".voice-box-btn"));
+      const box = state.soundOn ? voiceBoxOfHost(host) : null;
+      if (!box) { if (btn) btn.remove(); return; }
+      const on = playing === boxVoiceTag(box);
+      if (btn && btn.dataset.state === (on ? "on" : "off")) return;
+      if (btn) btn.remove();
+      host.insertAdjacentHTML("afterbegin", voiceButtonHtml(on, ""));
+      host.firstElementChild.dataset.state = on ? "on" : "off";
+      if (getComputedStyle(host).position === "static") host.classList.add("voice-box-host");
+    });
+  }
+  // Keeps every play/pause button's icon in step with what is playing.
+  function refreshVoiceButtons() {
+    if (!window.VoiceAudio) return;
+    const main = document.querySelector('[data-voice-btn="main"]');
+    if (main) {
+      const on = window.VoiceAudio.playingTag() === mainVoiceTag();
+      const label = on ? "הפסק" : "נגן";
+      if (main.dataset.tooltip !== label) {
+        main.innerHTML = `${navIcon(on ? "pause" : "play")}<span class="visually-hidden">${label}</span>`;
+        main.setAttribute("aria-label", label);
+        main.dataset.tooltip = label;
+      }
+    }
+    placeVoiceBoxButtons();
+  }
+  function toggleMainVoice() {
+    if (!window.VoiceAudio) return;
+    const tag = mainVoiceTag();
+    if (tag && window.VoiceAudio.playingTag() === tag) { window.VoiceAudio.stop(); return; }
+    if (tag === "story" || tag === "hint-slides") { speakCurrent(true); return; }
+    const box = lastVoiceBox();
+    if (box) playVoiceBox(box);
+  }
+  function playVoiceBox(el) {
+    const tag = boxVoiceTag(el);
+    if (window.VoiceAudio.playingTag() === tag) { window.VoiceAudio.stop(); return; }
+    const texts = voicedTexts(el), lang = voiceLang();
+    window.VoiceAudio.whenReady(lang, () => window.VoiceAudio.playSequence(lang, texts, tag));
+  }
   function voicedTexts(el) {
     // NAND narration is recorded as one paragraph, even when words are bold.
     // Read only the paragraph, not the separate enrichment badge.
@@ -2577,18 +2664,21 @@
       if (autoVoiceSig) { autoVoiceSig = ""; window.VoiceAudio.stopAuto(); }
       return;
     }
+    window.VoiceAudio.whenReady(voiceLang(), placeVoiceBoxButtons);
     const texts = voicedTexts(el);
     const sig = texts.join("\u0001");
     if (sig === autoVoiceSig) return;
     autoVoiceSig = sig;
     if (!texts.length) return;
-    const lang = window.I18N && window.I18N.isEn() ? "en" : "he";
+    const lang = voiceLang();
+    if (!el.matches(CHARACTER_BOX_SELECTOR)) { window.VoiceAudio.stopAuto(); return; }
     window.VoiceAudio.whenReady(lang, () => {
-      if (autoVoiceSig === sig) window.VoiceAudio.playSequence(lang, texts);
+      if (autoVoiceSig === sig) window.VoiceAudio.playSequence(lang, texts, "box:" + sig);
     });
   }
   function installAutoVoice() {
     if (typeof MutationObserver !== "function" || !document.body) return;
+    if (window.VoiceAudio) window.VoiceAudio.onChange(() => window.setTimeout(refreshVoiceButtons, 0));
     const obs = new MutationObserver(() => {
       window.clearTimeout(autoVoiceTimer);
       autoVoiceTimer = window.setTimeout(autoVoice, 120);
@@ -3734,7 +3824,7 @@
     try {
       const raw = localStorage.getItem(APP.storageKey);
       const stored = raw ? JSON.parse(raw) : null;
-      const loaded = stored ? { ...defaultState, ...stored, soundOn: false } : { ...defaultState };
+      const loaded = stored ? { ...defaultState, ...stored, soundOn: stored.soundMuted !== true } : { ...defaultState };
       if (stored) shiftArithmeticSlidesInOldSave(stored, loaded);
       const normalized = normalizeLoadedState(loaded);
       localStorage.setItem(APP.storageKey, JSON.stringify(stateForStorageValue(normalized)));
@@ -3843,7 +3933,7 @@
       return {
         ...loaded,
         ...chapterStartState(chapter.id),
-        soundOn: false,
+        soundOn: loaded.soundMuted !== true,
         replayNonce: Number.isInteger(loaded.replayNonce) ? loaded.replayNonce : 0,
         settings: normalizedSettings(loaded.settings),
         maxChapterReached: Math.max(Number.isInteger(loaded.maxChapterReached) ? loaded.maxChapterReached : 0, chapterIndexById(chapter.id)),
@@ -3880,7 +3970,7 @@
       chapterId: chapter.id,
       sceneId: scene.id,
       panelIndex,
-      soundOn: false,
+      soundOn: loaded.soundMuted !== true,
       dialog: null,
       taskDialog: null,
       notTest: null,
@@ -3956,12 +4046,12 @@
   // The recorded narration (js/voice-audio.js) when a file was made for this
   // text. A text with no recording stays silent: the browser's own speech is
   // never used.
-  function speak(text) {
+  function speak(text, tag = "story") {
     if (!state.soundOn || !text) return;
     stopSpeech();
     const english = Boolean(window.I18N && window.I18N.isEn());
     const said = english ? narrationText(window.I18N.tr(text)) : narrationText(text);
-    if (window.VoiceAudio) window.VoiceAudio.speak(english ? "en" : "he", said);
+    if (window.VoiceAudio) window.VoiceAudio.speak(english ? "en" : "he", said, null, tag);
   }
 
   function setState(patch, shouldSpeak = false) {
@@ -4061,10 +4151,23 @@
     return true;
   }
 
-  function speakCurrent() {
-    if (state.hintSlides) return speak(adaptGender(currentHintSlideReadText()));
+  // A slide where a character speaks is read on its own; a slide with no
+  // character (a caption such as "כעבור מספר חודשים", a ring) and the hint
+  // slides wait for the play button. force = that button.
+  const NARRATOR_SLIDES = ["018_1.2_berkeley-1942.svg", "019_1.2_berkeley-1942.svg", "052_1.3_oppenheimer-von-neumann-1943.svg", "064_1.3_oppenheimer-von-neumann-1943.svg", "321_5.3_months-later.svg", "322_5.3_berlin-1945.svg"];
+  function panelHasNoCharacter(panel) {
+    const name = String(displayPanelImage(panel) || (panel && panel.image) || "").split("/").pop().replace(/_(?:en|female|young|older|baby)\.svg$/, ".svg");
+    return NARRATOR_SLIDES.includes(name);
+  }
+  function speakCurrent(force = false) {
+    if (state.hintSlides) {
+      if (force) speak(adaptGender(currentHintSlideReadText()), "hint-slides");
+      return;
+    }
     if (state.screen !== "story" || state.dialog) return;
-    speak(panelReadText(currentPanel()));
+    const panel = currentPanel();
+    if (!force && panelHasNoCharacter(panel)) return;
+    speak(panelReadText(panel));
   }
 
   function navIcon(name) {
@@ -4082,6 +4185,12 @@
     }
     if (name === "speaker") {
       return `<svg ${common}><path d="M4 9 V15 H8 L13 19 V5 L8 9 Z" /><path d="M16 9.5 C17.2 10.8 17.2 13.2 16 14.5" /><path d="M18.5 7 C21 9.8 21 14.2 18.5 17" /></svg>`;
+    }
+    if (name === "play") {
+      return `<svg ${common}><path d="M8 5.5 L18.5 12 L8 18.5 Z" fill="currentColor" stroke="none" /></svg>`;
+    }
+    if (name === "pause") {
+      return `<svg ${common}><path d="M7.5 5.5 H10.5 V18.5 H7.5 Z M13.5 5.5 H16.5 V18.5 H13.5 Z" fill="currentColor" stroke="none" /></svg>`;
     }
     if (name === "speaker-muted") {
       return `<svg ${common}><path d="M4 9 V15 H8 L13 19 V5 L8 9 Z" /><path d="M17 9 L21 15" /><path d="M21 9 L17 15" /></svg>`;
@@ -4171,12 +4280,22 @@
     return "";
   }
 
+  // The mute button, and while the sound is on a play/pause button beside it
+  // for this screen's narration (refreshVoiceButtons keeps its icon true).
+  function soundButtons() {
+    const mute = navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד");
+    if (!state.soundOn) return mute;
+    const playing = window.VoiceAudio && window.VoiceAudio.playingTag() === mainVoiceTag();
+    return mute + navButton("voice-play", playing ? "pause" : "play", playing ? "הפסק" : "נגן", { attrs: 'data-voice-btn="main"' });
+  }
+
   function navButton(action, iconName, label, options = {}) {
     const classes = `btn icon-btn${options.primary ? " btn-primary" : ""}`;
     const disabled = options.disabled ? "disabled" : "";
+    const attrs = options.attrs ? ` ${options.attrs}` : "";
     // data-tooltip drives a CSS tooltip shown ABOVE the button (so the cursor,
     // which sits on the button, never covers it — unlike the native title).
-    return `<button class="${classes}" data-action="${esc(action)}" aria-label="${esc(label)}" data-tooltip="${esc(label)}" ${disabled}>${navIcon(iconName)}<span class="visually-hidden">${esc(label)}</span></button>`;
+    return `<button class="${classes}" data-action="${esc(action)}" aria-label="${esc(label)}" data-tooltip="${esc(label)}"${attrs} ${disabled}>${navIcon(iconName)}<span class="visually-hidden">${esc(label)}</span></button>`;
   }
 
   // A button with an icon shown beside its visible text label (top bar / menu).
@@ -5368,7 +5487,7 @@
           ${navButton("restart", "restart", "חזור")}
           <button class="btn" data-action="explanations-return-to-menu" type="button">חזרה לתפריט ההסברים</button>
           ${navButton("explanation-next", "arrow-left", "המשך", { primary: true })}
-          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+          ${soundButtons()}
         </section>`;
   }
 
@@ -5378,7 +5497,7 @@
           ${navButton("explanation-prev", "arrow-right", "הקודם")}
           <button class="btn" data-action="explanations-return-to-menu" type="button">חזרה לתפריט ההסברים</button>
           ${navButton("explanation-next", "arrow-left", "המשך", { primary: true })}
-          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+          ${soundButtons()}
         </section>`;
   }
 
@@ -6203,7 +6322,7 @@
       const priorAchievements = Array.isArray(state.achievementsUnlocked) ? state.achievementsUnlocked : [];
       let normalized;
       try {
-        normalized = normalizeLoadedState({ ...defaultState, ...stateObj, soundOn: false });
+        normalized = normalizeLoadedState({ ...defaultState, ...stateObj, soundOn: state.soundOn, soundMuted: state.soundMuted });
       } catch (e) {
         return false;
       }
@@ -11768,7 +11887,7 @@
           ${renderXorTableHelpButton()}
           ${renderRoutingCardsButton()}
           ${storyPromptMinimizedNow(panel) ? `<button class="btn btn-primary story-prompt-restore" data-action="story-prompt-restore" type="button">${esc(panel.prompt.text)}</button>` : ""}
-          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+          ${soundButtons()}
         </section>`}
       </main>
       ${renderDialog()}
@@ -15067,7 +15186,7 @@
         <section class="controls">
           ${step > 0 ? navButton("livesay-replay", "restart", "חזור") : ""}
           ${step === 2 ? navButton("livesay-next", "arrow-left", "המשך", { primary: true }) : ""}
-          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+          ${soundButtons()}
         </section>
         ${ask}
       </main>`;
@@ -15145,7 +15264,7 @@
             : (explanationReplayActive("truth-table-cards")
               ? `<button class="btn" data-action="explanations-return-to-menu" type="button">חזרה לתפריט ההסברים</button>`
               : navButton("hint-slides-close", "skip-rtl", "דלג"))}
-          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+          ${soundButtons()}
         </section>
       </main>`;
 
@@ -16099,7 +16218,7 @@
             ${navButton("subtraction-demo-replay", "restart", "הצג שוב את השקף")}
             ${navButton("subtraction-demo-next", "arrow-left", "המשך", { primary: true })}
             ${navButton("subtraction-demo-skip", "skip-rtl", "דלג לפרק הבא")}
-            ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+            ${soundButtons()}
           ` : `
           ${state.solutionDialog
             ? navButton("solution-reread", "restart", "הקרא מחדש")
@@ -16114,7 +16233,7 @@
           ${renderHintButton()}
           ${renderWorkspaceBuildHelpButton()}
           ${renderWorkspaceUnderstoodButton()}
-          ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+          ${soundButtons()}
           `}
         </section>`)}
       </main>
@@ -16906,7 +17025,7 @@
     }
     let normalized;
     try {
-      normalized = normalizeLoadedState({ ...defaultState, ...data.state, soundOn: false });
+      normalized = normalizeLoadedState({ ...defaultState, ...data.state, soundOn: state.soundOn, soundMuted: state.soundMuted });
     } catch (e) {
       return "לא הצלחתי לטעון את קובץ ההתקדמות.";
     }
@@ -17022,7 +17141,7 @@
       <section class="controls">
         ${navButton("card-creation-reset", "restart", "נקה שולחן")}
         <button class="btn" data-action="card-creation-back" type="button">${workspaceExitLabel()}</button>
-        ${navButton("sound", state.soundOn ? "speaker" : "speaker-muted", state.soundOn ? "השתק סאונד" : "הפעל סאונד")}
+        ${soundButtons()}
       </section>`;
   }
 
@@ -26685,7 +26804,7 @@
 
   function toggleSound() {
     const next = !state.soundOn;
-    setState({ soundOn: next }, false);
+    setState({ soundOn: next, soundMuted: !next }, false);
     if (next) speakCurrent();
   }
 
@@ -26753,7 +26872,7 @@
     state = {
       ...state,
       ...chapterStartState(state.chapterId),
-      soundOn: false,
+      soundOn: state.soundMuted !== true,
       replayNonce: state.replayNonce + 1,
       workspace: createDefaultWorkspace()
     };
@@ -29221,6 +29340,16 @@
   let pendingConverterDigit = null;
 
   document.addEventListener("click", (event) => {
+    // Play / pause: the topbar button and the one on a box. Before every other
+    // rule, so it works inside any dialog and never closes or advances it.
+    const voiceBtn = event.target.closest && event.target.closest('[data-action="voice-play"], [data-action="voice-box"]');
+    if (voiceBtn) {
+      event.preventDefault();
+      event.stopPropagation();
+      if (voiceBtn.dataset.action === "voice-play") toggleMainVoice();
+      else { const box = voiceBoxOfButton(voiceBtn); if (box) playVoiceBox(box); }
+      return;
+    }
     // A language flag: switch in place (the address is rewritten, nothing reloads).
     const flag = event.target.closest && event.target.closest("[data-set-lang]");
     if (flag && event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
