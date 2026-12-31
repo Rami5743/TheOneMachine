@@ -1,0 +1,53 @@
+{
+  "batch": "messages-1-label-retakes",
+  "expected": 5,
+  "available": 5,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "messages-1_019__01-single.wav": {
+      "sha256": "db35845080c2da9c5545bcd080a13c8722986e5b49e5004f50d2377db1282601",
+      "bytes": 81164,
+      "duration": 1.69,
+      "peak": 0.80328369140625,
+      "rms": 0.18551430106163025
+    },
+    "messages-1_026__01-single.wav": {
+      "sha256": "a63e0c48548afb9f94a75ead297b0ff9aced9edbcf78241085bb75e3b56b44ad",
+      "bytes": 82604,
+      "duration": 1.72,
+      "peak": 0.802978515625,
+      "rms": 0.19399872422218323
+    },
+    "messages-1_033__01-single.wav": {
+      "sha256": "d51b224bff849b17f635d1f60338dae725d807a0f737fbd51fc482507effc341",
+      "bytes": 87404,
+      "duration": 1.82,
+      "peak": 0.84228515625,
+      "rms": 0.1921287178993225
+    },
+    "messages-1_042__01-single.wav": {
+      "sha256": "a98cae5fc78c76cf9613870c540b8b2e880cff8b9b937206cb8b32694f6aa730",
+      "bytes": 95084,
+      "duration": 1.98,
+      "peak": 0.884002685546875,
+      "rms": 0.14234977960586548
+    },
+    "messages-1_062__01-single.wav": {
+      "sha256": "082ebad5b9f727947dde8cd6e1dcdd1ef9e2b439369314d46f2842078107cc6c",
+      "bytes": 99404,
+      "duration": 2.07,
+      "peak": 0.7647705078125,
+      "rms": 0.12603051960468292
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "README.txt",
+    "messages-1-label-retakes_vocalized_text.txt"
+  ],
+  "checksum_count": 5,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
