@@ -1,0 +1,17 @@
+{
+  "scope": "Provisional review selection only; not approved or installed. Evidence is independent ASR and acoustic screening, not human listening. All alternatives remain in original source archives.",
+  "group": "tasks-11-jmpcnt-female",
+  "count": 1,
+  "wav": [
+    {
+      "wav": "tasks-11_026__02-female.wav",
+      "source": "יש לָךְ כרטיס שבודק האם שני דברים שונים מתקיימים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tasks-11-jmpcnt-female-for-review/tasks-11-jmpcnt-female-p01/",
+      "sha256": "2fc9a1227cdc6ee0eb1bc991dd7ef02689f4844814b6df1971fcf0c0c3f1194c",
+      "duration": 4.98,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    }
+  ]
+}

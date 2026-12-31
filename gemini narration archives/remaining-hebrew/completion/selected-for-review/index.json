@@ -1,0 +1,158 @@
+{
+  "scope": "Provisional review selection, not approval or installation",
+  "total": 1454,
+  "groups": [
+    {
+      "group": "hints-1",
+      "file": "gemini-hints-1-for-review.zip",
+      "count": 104,
+      "sha256": "a66a0747b4241ffdf20bdf1def4f8c2ed0e0dd7c278c2f656dae8fbb968c8463",
+      "bytes": 20154276,
+      "review_flag_count": 2
+    },
+    {
+      "group": "hints-2",
+      "file": "gemini-hints-2-for-review.zip",
+      "count": 93,
+      "sha256": "3cb4ee022e7bf8384e67fd667e9a509ece7ae44bde70e3ce901eee908e87c55f",
+      "bytes": 18275584,
+      "review_flag_count": 0
+    },
+    {
+      "group": "hints-3",
+      "file": "gemini-hints-3-for-review.zip",
+      "count": 91,
+      "sha256": "2e40629422887b7b832b2eb922c41e2378809f6aac276c9ed9ddd772dacb5c6e",
+      "bytes": 21162050,
+      "review_flag_count": 1
+    },
+    {
+      "group": "hints-4",
+      "file": "gemini-hints-4-for-review.zip",
+      "count": 53,
+      "sha256": "98b973ff749c8ec9c58b9a9d23eabc62fc57ec3aa20c770c45f5b773a3312840",
+      "bytes": 10416164,
+      "review_flag_count": 0
+    },
+    {
+      "group": "messages-1",
+      "file": "gemini-messages-1-for-review.zip",
+      "count": 70,
+      "sha256": "13875030e4d76a87e0c2480688d9bf49a5bf0dfe945c8ac7200f1e1a0ed4313b",
+      "bytes": 6001009,
+      "review_flag_count": 0
+    },
+    {
+      "group": "messages-2",
+      "file": "gemini-messages-2-for-review.zip",
+      "count": 83,
+      "sha256": "0080d50609568351679c0365a40bd45299fbd508f9b48c34af48492a5bbbee78",
+      "bytes": 9620429,
+      "review_flag_count": 1
+    },
+    {
+      "group": "messages-3",
+      "file": "gemini-messages-3-for-review.zip",
+      "count": 119,
+      "sha256": "047d538c14ca76aab85ff9d9a7b5efb2ac3f8242aebf13e13c5a65254588bcdf",
+      "bytes": 15770700,
+      "review_flag_count": 0
+    },
+    {
+      "group": "messages-4",
+      "file": "gemini-messages-4-for-review.zip",
+      "count": 83,
+      "sha256": "7ce2bb2d24c78237d1158000ffc1e5ce39be70956fb10b7c3b56050ed53596a5",
+      "bytes": 15401457,
+      "review_flag_count": 0
+    },
+    {
+      "group": "messages-5",
+      "file": "gemini-messages-5-for-review.zip",
+      "count": 44,
+      "sha256": "108f53a7b3cf6f1f8fdf2fbe45862c7f8ea8b96252815039729f38309a39b8b4",
+      "bytes": 6397334,
+      "review_flag_count": 0
+    },
+    {
+      "group": "solutions-1",
+      "file": "gemini-solutions-1-for-review.zip",
+      "count": 118,
+      "sha256": "86dc5c11f0dda1305d80e17b52f8bbe00bfa9eed2fbe1477aa7812870ea56e80",
+      "bytes": 31975511,
+      "review_flag_count": 2
+    },
+    {
+      "group": "solutions-2",
+      "file": "gemini-solutions-2-for-review.zip",
+      "count": 90,
+      "sha256": "c5cfa135f9e8d1dc448408d97121222a67ac5efef57b4a2c1df5251c19692a6a",
+      "bytes": 30842511,
+      "review_flag_count": 2
+    },
+    {
+      "group": "solutions-3",
+      "file": "gemini-solutions-3-for-review.zip",
+      "count": 109,
+      "sha256": "3edabe418b79aa05378179439c14ad35f4bf29f1a8a3f658df069e1e73580306",
+      "bytes": 30708515,
+      "review_flag_count": 0
+    },
+    {
+      "group": "solutions-4",
+      "file": "gemini-solutions-4-for-review.zip",
+      "count": 96,
+      "sha256": "0d6dee2242a8b8dd34886f47093e708fe8845f9da9e3f71f534a8cf42f695a79",
+      "bytes": 20095293,
+      "review_flag_count": 0
+    },
+    {
+      "group": "solutions-5",
+      "file": "gemini-solutions-5-for-review.zip",
+      "count": 77,
+      "sha256": "8403b1987cf1f8aa2d791016be86e5ad0941a1be097759d0322407a0f2544ff9",
+      "bytes": 10675307,
+      "review_flag_count": 0
+    },
+    {
+      "group": "tasks-10",
+      "file": "gemini-tasks-10-for-review.zip",
+      "count": 98,
+      "sha256": "108fbcab71df92dabd0f37972a86ca15f9146b02a89ae4143f1e072febad5782",
+      "bytes": 25484052,
+      "review_flag_count": 2
+    },
+    {
+      "group": "tasks-11-calculator-supplement",
+      "file": "gemini-tasks-11-calculator-supplement-for-review.zip",
+      "count": 3,
+      "sha256": "3767f66ea0f9d1600c958243bfe66587f37f6442c1bb39b6a47e56bb2b13e447",
+      "bytes": 372180,
+      "review_flag_count": 0
+    },
+    {
+      "group": "tasks-11-jmpcnt-female",
+      "file": "gemini-tasks-11-jmpcnt-female-for-review.zip",
+      "count": 1,
+      "sha256": "7b5f2fa023725a4c3485147c02d1ef96947a065545f5aa6481445f2d2e7cb8b3",
+      "bytes": 215235,
+      "review_flag_count": 0
+    },
+    {
+      "group": "tasks-11",
+      "file": "gemini-tasks-11-for-review.zip",
+      "count": 103,
+      "sha256": "0eb43091155d736d47f7e2d5235cbb4bd3df8454ca614c1c3a25a66f6f1b8665",
+      "bytes": 25847947,
+      "review_flag_count": 1
+    },
+    {
+      "group": "tests",
+      "file": "gemini-tests-for-review.zip",
+      "count": 19,
+      "sha256": "c0c550265d49b2b8000335a02cd48bfba8644a084cb3331b493d81289efc298d",
+      "bytes": 3420237,
+      "review_flag_count": 0
+    }
+  ]
+}

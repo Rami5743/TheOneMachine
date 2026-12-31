@@ -1,0 +1,197 @@
+{
+  "scope": "Provisional review selection only; not approved or installed. Evidence is independent ASR and acoustic screening, not human listening. All alternatives remain in original source archives.",
+  "group": "tests",
+  "count": 19,
+  "wav": [
+    {
+      "wav": "tests_001__01-female.wav",
+      "source": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שֶׁכָּתַבְתְּ.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "f866a61ac5287d25efe1792fe43c3b6848e338f7239dda5cff7abef7aedaa379",
+      "duration": 5.7,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_001__01-male.wav",
+      "source": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שֶׁכָּתַבְתָּ.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "85e39a4c14cd351ee2fbe528d12690860d1c82307ba8ca290376097f9e994ffc",
+      "duration": 5.08,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_001__02-shared.wav",
+      "source": "התוכנה לא נגמרת.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "39554c13eb820939c52678295dd6e6c2048d940fde2c29fcdc5dfef33e0ab9c2",
+      "duration": 1.75,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_002__01-female.wav",
+      "source": "עדיין לא כָּתַבְתְּ אף פקודה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "eb77c120ae3c2f14a55670feff0d20e23a39e65a3aac09038f4a3d6d4aa42d16",
+      "duration": 1.69,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_002__01-male.wav",
+      "source": "עדיין לא כָּתַבְתָּ אף פקודה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "45b57d0a93298c6548836ce989f35a52b687259cdaf49a5301a2cbdb9b6c64c7",
+      "duration": 1.93,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_003__01-single.wav",
+      "source": "התוכנה נטענת לזיכרון התוכנה",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "825cffdb8fd04a17baaf0790560da8177990994caeed7b532d5f9a1b1f1d33c3",
+      "duration": 2.201,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_004__01-single.wav",
+      "source": "בודקים אם המכונה עדיין בתוך הפקודות",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "b4733c0292e029166f4ee613cb50a7caad54b0f708a93e216b2bca3f776d1071",
+      "duration": 2.79,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_005__01-single.wav",
+      "source": "המכונה איפסה את Out0 וספרה ממנו והלאה, מספר אחרי מספר, בלי לעצור.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-port-retakes/",
+      "sha256": "a09bcb1a91b2fc14ea1d81029344523939102beb02c195d9726506d487a483fa",
+      "duration": 7.32,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_006__01-single.wav",
+      "source": "בודקים את סדרת המספרים שיצאה ב-Out0",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "d7b727c1163288393ddeacb967e0243fe7d51049b588428b37c786c558f22134",
+      "duration": 3.25,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_007__01-single.wav",
+      "source": "התוכנה ספרה מ-0 עד המספר שב-In0, הראתה את כל המספרים בדרך, ונעצרה עליו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-port-retakes/",
+      "sha256": "5c21b1df622cfb8715f9154e1b44bf22057fea27ed0e89c29ededd6b6c7b64c9",
+      "duration": 6.94,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_008__01-single.wav",
+      "source": "בודקים על מה נעצר Out0",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "e6d767c3c7657fb3f0218bf69c07224b296f72e5ab009c5109edd5648636625c",
+      "duration": 2.052,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_009__01-single.wav",
+      "source": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המכפלה של In0 ב-In1 ונעצרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "0003a3d4a35b911d03bb23300adee17cff70e9dd2e5fb8d6645591421710437f",
+      "duration": 7.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_010__01-single.wav",
+      "source": "בודקים מה יצא ב-Out0",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "bb62861569f6e2057a83714788ac38676798e7a2aa572f6112f6c69f8259105b",
+      "duration": 2.26,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_011__01-single.wav",
+      "source": "בכל חמש הפעולות שנבדקו התוכנה כתבה ב-Out0 את התשובה הנכונה ונעצרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "0d59407239fd58014f8fd4bd0287f684fd8663b1359c72a82377283091ee14fc",
+      "duration": 6.64,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_012__01-single.wav",
+      "source": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המנה השלמה של In0 ב-In1 ונעצרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "792002754e1cbc3a1e342562bea49103505239bd6d189325f74f27f34144d273",
+      "duration": 8.28,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_013__01-single.wav",
+      "source": "התוכנה החזירה את התוצאה הנכונה בכל הבדיקות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "559fef778f4231a3e81233d5b2561ace4f86619072c054df6833a469dbb82ba3",
+      "duration": 3.6,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_014__01-single.wav",
+      "source": "הריסט מתנתק, והממירים מתחברים ל-In0 ול-Out0",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "36293d0fc0ebf21a10ac41dc40d73ab3bce72e7558edde2c32461bea4e0d147d",
+      "duration": 5.589,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_015__01-single.wav",
+      "source": "בודקים את Out0",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "959f1945f83a3ea5b8153ab03fa16fe91d66545a76a40be2a0439144a62cbd44",
+      "duration": 1.93,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tests_016__01-single.wav",
+      "source": "הריסט מתחבר מחדש, והמספר בקלט מתחלף",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tests-for-review/tests-p01/",
+      "sha256": "4a32f085bf643c7a4c2a710446f815a61d36ea09a380fa39ca305ae694b1a149",
+      "duration": 4.37,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    }
+  ]
+}
