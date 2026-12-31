@@ -1,0 +1,226 @@
+[
+  {
+    "wav": "messages-2_004__01-single.wav",
+    "text": "יציאת port out 0.",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.56,
+        "prob": 0.9554708480834961
+      },
+      {
+        "word": " port",
+        "start": 0.56,
+        "end": 0.88,
+        "prob": 0.6554266214370728
+      },
+      {
+        "word": " out",
+        "start": 0.88,
+        "end": 1.26,
+        "prob": 0.9264724850654602
+      },
+      {
+        "word": " 0.",
+        "start": 1.26,
+        "end": 1.56,
+        "prob": 0.9782102704048157
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-2_008__01-single.wav",
+    "text": "יציאת פורט אאוט 2",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.58,
+        "prob": 0.9575131893157959
+      },
+      {
+        "word": " פורט",
+        "start": 0.58,
+        "end": 1.06,
+        "prob": 0.8102165957291921
+      },
+      {
+        "word": " אאוט",
+        "start": 1.06,
+        "end": 1.42,
+        "prob": 0.921680728594462
+      },
+      {
+        "word": " 2",
+        "start": 1.42,
+        "end": 1.68,
+        "prob": 0.7609113454818726
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-2_011__01-single.wav",
+    "text": "כניסת הפקודה פנימית",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.5,
+        "prob": 0.9086542427539825
+      },
+      {
+        "word": " הפקודה",
+        "start": 0.5,
+        "end": 0.96,
+        "prob": 0.9996758500734965
+      },
+      {
+        "word": " פנימית",
+        "start": 0.96,
+        "end": 1.44,
+        "prob": 0.990519717335701
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-2_016__01-single.wav",
+    "text": "יציאת הכתיבה הפנימית",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.52,
+        "prob": 0.9483566403388977
+      },
+      {
+        "word": " הכתיבה",
+        "start": 0.52,
+        "end": 0.96,
+        "prob": 0.9997134953737259
+      },
+      {
+        "word": " הפנימית",
+        "start": 0.96,
+        "end": 1.4,
+        "prob": 0.993616595864296
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-2_017__01-single.wav",
+    "text": "יציאת D פנימית",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.66,
+        "prob": 0.9826805353164673
+      },
+      {
+        "word": " D",
+        "start": 0.66,
+        "end": 1,
+        "prob": 0.5386511087417603
+      },
+      {
+        "word": " פנימית",
+        "start": 1,
+        "end": 1.7,
+        "prob": 0.9958222806453705
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-2_020__01-single.wav",
+    "text": "כניסת כתובת הקריאה הפנימית",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.5,
+        "prob": 0.9193619042634964
+      },
+      {
+        "word": " כתובת",
+        "start": 0.5,
+        "end": 1,
+        "prob": 0.9964635968208313
+      },
+      {
+        "word": " הקריאה",
+        "start": 1,
+        "end": 1.5,
+        "prob": 0.9986235052347183
+      },
+      {
+        "word": " הפנימית",
+        "start": 1.5,
+        "end": 1.96,
+        "prob": 0.9988080859184265
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-2_021__01-single.wav",
+    "text": "כניסת כתובת הכתיבה",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.58,
+        "prob": 0.9249364286661148
+      },
+      {
+        "word": " כתובת",
+        "start": 0.58,
+        "end": 1.18,
+        "prob": 0.9991681724786758
+      },
+      {
+        "word": " הכתיבה",
+        "start": 1.18,
+        "end": 1.68,
+        "prob": 0.9998325407505035
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-2_022__01-single.wav",
+    "text": "כניסת כתובת הכתיבה הפנימית",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.5,
+        "prob": 0.9198277294635773
+      },
+      {
+        "word": " כתובת",
+        "start": 0.5,
+        "end": 1.08,
+        "prob": 0.9995829910039902
+      },
+      {
+        "word": " הכתיבה",
+        "start": 1.08,
+        "end": 1.62,
+        "prob": 0.9996813386678696
+      },
+      {
+        "word": " הפנימית",
+        "start": 1.62,
+        "end": 2.16,
+        "prob": 0.9177787005901337
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  }
+]

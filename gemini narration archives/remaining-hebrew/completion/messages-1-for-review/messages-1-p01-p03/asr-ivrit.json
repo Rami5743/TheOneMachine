@@ -284,5 +284,272 @@
       }
     ],
     "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_050__01-single.wav",
+    "text": "יציאת NG פנימית.",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.64,
+        "prob": 0.9636735200881958
+      },
+      {
+        "word": " NG",
+        "start": 0.64,
+        "end": 1.18,
+        "prob": 0.923204243183136
+      },
+      {
+        "word": " פנימית.",
+        "start": 1.18,
+        "end": 1.72,
+        "prob": 0.9982345551252365
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_054__01-single.wav",
+    "text": "‫כניסת האיפוס פנימית.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.44,
+        "prob": 0.9008934497833252
+      },
+      {
+        "word": " האיפוס",
+        "start": 0.44,
+        "end": 0.92,
+        "prob": 0.9833347598711649
+      },
+      {
+        "word": " פנימית.",
+        "start": 0.92,
+        "end": 1.3,
+        "prob": 0.9974095821380615
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_057__01-single.wav",
+    "text": "‫כניסת תנאי הקפיצה פנימית.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.4,
+        "prob": 0.8946913003921508
+      },
+      {
+        "word": " תנאי",
+        "start": 0.4,
+        "end": 0.76,
+        "prob": 0.9989678114652634
+      },
+      {
+        "word": " הקפיצה",
+        "start": 0.76,
+        "end": 1.24,
+        "prob": 0.9993833303451538
+      },
+      {
+        "word": " פנימית.",
+        "start": 1.24,
+        "end": 1.64,
+        "prob": 0.9897251576185226
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_059__01-single.wav",
+    "text": "כניסת NG פנימית",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.92,
+        "prob": 0.9396817833185196
+      },
+      {
+        "word": " NG",
+        "start": 0.92,
+        "end": 1.3,
+        "prob": 0.8839794099330902
+      },
+      {
+        "word": " פנימית",
+        "start": 1.3,
+        "end": 1.9,
+        "prob": 0.9983853548765182
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_061__01-single.wav",
+    "text": "‫כניסת כתובת התוכנה.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.48,
+        "prob": 0.9356341004371643
+      },
+      {
+        "word": " כתובת",
+        "start": 0.48,
+        "end": 0.94,
+        "prob": 0.9966829121112823
+      },
+      {
+        "word": " התוכנה.",
+        "start": 0.94,
+        "end": 1.32,
+        "prob": 0.999600867430369
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_062__01-single.wav",
+    "text": "‫כניסת כתובת אתר. ‫תוכנה פנימית.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.38,
+        "prob": 0.9359895348548889
+      },
+      {
+        "word": " כתובת",
+        "start": 0.38,
+        "end": 0.78,
+        "prob": 0.9992305934429169
+      },
+      {
+        "word": " אתר.",
+        "start": 0.78,
+        "end": 1.16,
+        "prob": 0.9993613064289093
+      },
+      {
+        "word": " ‫תוכנה",
+        "start": 2.07,
+        "end": 2.46,
+        "prob": 0.9573667347431183
+      },
+      {
+        "word": " פנימית.",
+        "start": 2.46,
+        "end": 2.96,
+        "prob": 0.9998857229948044
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_065__01-single.wav",
+    "text": "‫כניסת פורט N0.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.42,
+        "prob": 0.9059170722961426
+      },
+      {
+        "word": " פורט",
+        "start": 0.42,
+        "end": 0.84,
+        "prob": 0.9838516513506571
+      },
+      {
+        "word": " N0.",
+        "start": 0.84,
+        "end": 1.38,
+        "prob": 0.8961432874202728
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_066__01-single.wav",
+    "text": "כניסת פורט אין אפס פנימית.",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.48,
+        "prob": 0.8866223394870758
+      },
+      {
+        "word": " פורט",
+        "start": 0.48,
+        "end": 0.88,
+        "prob": 0.9721362988154093
+      },
+      {
+        "word": " אין",
+        "start": 0.88,
+        "end": 1.16,
+        "prob": 0.9477088153362274
+      },
+      {
+        "word": " אפס",
+        "start": 1.16,
+        "end": 1.74,
+        "prob": 0.9354290068149567
+      },
+      {
+        "word": " פנימית.",
+        "start": 1.74,
+        "end": 2.2,
+        "prob": 0.986516609787941
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_070__01-single.wav",
+    "text": "כניסת פורט אין שתיים פנימית",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.44,
+        "prob": 0.8865936696529388
+      },
+      {
+        "word": " פורט",
+        "start": 0.44,
+        "end": 0.78,
+        "prob": 0.813204437494278
+      },
+      {
+        "word": " אין",
+        "start": 0.78,
+        "end": 1.04,
+        "prob": 0.9126870632171631
+      },
+      {
+        "word": " שתיים",
+        "start": 1.04,
+        "end": 1.46,
+        "prob": 0.8828011751174927
+      },
+      {
+        "word": " פנימית",
+        "start": 1.46,
+        "end": 1.84,
+        "prob": 0.998984694480896
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
   }
 ]
