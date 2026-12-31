@@ -2,7 +2,7 @@
   "scope": "Technical recording coverage, before user approval or integration. Source: exact filename and hash manifests. Each source group is kept separate.",
   "expected": 1454,
   "available": 1454,
-  "alternate_takes": 86,
+  "alternate_takes": 88,
   "missing": 0,
   "groups": [
     {
@@ -23,7 +23,7 @@
       "group": "hints-3",
       "expected": 91,
       "available": 91,
-      "alternate_takes": 9,
+      "alternate_takes": 11,
       "missing": 0
     },
     {
