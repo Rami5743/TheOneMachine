@@ -1857,7 +1857,9 @@
     sceneId: CHAPTERS[0].sceneId,
     panelIndex: 0,
     soundOn: true,
-    soundMuted: false,
+    // The player's own on/off choice per language; none = the default
+    // (Hebrew: on, English: off). See soundOnFor().
+    soundPref: {},
     started: false,
     replayNonce: 0,
     dialog: null,
@@ -3829,7 +3831,8 @@
     try {
       const raw = localStorage.getItem(APP.storageKey);
       const stored = raw ? JSON.parse(raw) : null;
-      const loaded = stored ? { ...defaultState, ...stored, soundOn: stored.soundMuted !== true } : { ...defaultState };
+      const loaded = stored ? { ...defaultState, ...stored, soundPref: soundPrefOf(stored) } : { ...defaultState };
+      loaded.soundOn = soundOnFor(loaded.soundPref);
       if (stored) shiftArithmeticSlidesInOldSave(stored, loaded);
       const normalized = normalizeLoadedState(loaded);
       localStorage.setItem(APP.storageKey, JSON.stringify(stateForStorageValue(normalized)));
@@ -3938,7 +3941,7 @@
       return {
         ...loaded,
         ...chapterStartState(chapter.id),
-        soundOn: loaded.soundMuted !== true,
+        soundOn: soundOnFor(loaded.soundPref),
         replayNonce: Number.isInteger(loaded.replayNonce) ? loaded.replayNonce : 0,
         settings: normalizedSettings(loaded.settings),
         maxChapterReached: Math.max(Number.isInteger(loaded.maxChapterReached) ? loaded.maxChapterReached : 0, chapterIndexById(chapter.id)),
@@ -3975,7 +3978,7 @@
       chapterId: chapter.id,
       sceneId: scene.id,
       panelIndex,
-      soundOn: loaded.soundMuted !== true,
+      soundOn: soundOnFor(loaded.soundPref),
       dialog: null,
       taskDialog: null,
       notTest: null,
@@ -6319,7 +6322,7 @@
       const priorAchievements = Array.isArray(state.achievementsUnlocked) ? state.achievementsUnlocked : [];
       let normalized;
       try {
-        normalized = normalizeLoadedState({ ...defaultState, ...stateObj, soundOn: state.soundOn, soundMuted: state.soundMuted });
+        normalized = normalizeLoadedState({ ...defaultState, ...stateObj, soundOn: state.soundOn, soundPref: state.soundPref });
       } catch (e) {
         return false;
       }
@@ -17022,7 +17025,7 @@
     }
     let normalized;
     try {
-      normalized = normalizeLoadedState({ ...defaultState, ...data.state, soundOn: state.soundOn, soundMuted: state.soundMuted });
+      normalized = normalizeLoadedState({ ...defaultState, ...data.state, soundOn: state.soundOn, soundPref: state.soundPref });
     } catch (e) {
       return "לא הצלחתי לטעון את קובץ ההתקדמות.";
     }
@@ -19038,6 +19041,9 @@
     // The settings menu changed the language: switch before anything is drawn.
     if (window.I18N && state.settings && state.settings.language && state.settings.language !== window.I18N.lang) {
       window.I18N.set(state.settings.language);
+      // The sound follows the new language's own choice (English: off by default).
+      const on = soundOnFor(state.soundPref);
+      if (on !== state.soundOn) { state.soundOn = on; if (!on) stopSpeech(); saveState(); }
       // Whatever this render does not rebuild (the sign-in chip, dialogs outside #app).
       setTimeout(() => (window.I18N.isEn() ? translateTree(document.body) : restoreTree(document.body)), 0);
     }
@@ -26799,9 +26805,25 @@
     return lastIndex;
   }
 
+  // Sound starts on in Hebrew and off in English, until the player chooses;
+  // the choice is kept per language (soundPref).
+  function soundLang() {
+    return window.I18N && window.I18N.isEn() ? "en" : "he";
+  }
+  function soundOnFor(pref, lang = soundLang()) {
+    const chosen = pref && typeof pref[lang] === "boolean" ? pref[lang] : null;
+    return chosen === null ? lang !== "en" : chosen;
+  }
+  // A save from before soundPref may hold soundMuted (Hebrew only, one day old).
+  function soundPrefOf(stored) {
+    const pref = stored && stored.soundPref && typeof stored.soundPref === "object" ? { ...stored.soundPref } : {};
+    if (stored && stored.soundMuted === true && typeof pref.he !== "boolean") pref.he = false;
+    return pref;
+  }
+
   function toggleSound() {
     const next = !state.soundOn;
-    setState({ soundOn: next, soundMuted: !next }, false);
+    setState({ soundOn: next, soundPref: { ...(state.soundPref || {}), [soundLang()]: next } }, false);
     if (next) speakCurrent();
   }
 
@@ -26869,7 +26891,7 @@
     state = {
       ...state,
       ...chapterStartState(state.chapterId),
-      soundOn: state.soundMuted !== true,
+      soundOn: soundOnFor(state.soundPref),
       replayNonce: state.replayNonce + 1,
       workspace: createDefaultWorkspace()
     };
