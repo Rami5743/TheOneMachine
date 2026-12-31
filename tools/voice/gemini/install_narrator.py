@@ -167,6 +167,12 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
   if i%100==0:print('rendered',i,'/',len(unique),flush=True)
 new=dict(old)
 for k,r in keys.items():new[k]=r['filename']
+# Add exact aliases for player-facing female forms whose rendered text can remain masculine.
+alias_path=R/'tools/voice/gemini/narrator-female-route-aliases.json'
+if alias_path.exists():
+ for key,filename in read(alias_path).items():
+  if filename not in {r['filename'] for r in keys.values()}:raise ValueError('Missing female route source '+key)
+  new[key]=filename
 dump(M,new)
 # Don't delete archives or existing MP3s; avoid disrupting old references.
 voice=R/'js/voice-audio.js';v=voice.read_text();n=int(re.search(r'const MANIFEST_VERSION = "v(\d+)"',v)[1])+1

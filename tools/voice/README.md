@@ -186,3 +186,8 @@ Some Hebrew texts are spelled the same for a boy and a girl but said differently
 banit). The manifest holds the boy's take under the text and the girl's under "♀" + the text;
 `js/voice-audio.js` plays the "♀" take when the player is a girl (app.js calls
 `VoiceAudio.setFemale()` on every render) and falls back to the plain key otherwise.
+
+
+### Approved remaining Hebrew narration
+
+Installed 2026-12-31 on the development branch: 1,694 narrator versions in the Erinome voice, assembled from 2,464 selected source WAVs. Source archives, per-sentence hashes and output filenames are recorded in `tools/voice/gemini/narrator-installed-map.json`. The narrator selection includes the final consistency replacement takes, approved imperative retakes, earlier retained originals and register-vowel retakes. MP3: mono 24 kHz, 40 kb/s; -16 LUFS, guard for quiet opening consonants and a 0.35-second gap between assembled sentences. Existing character audio and English audio are preserved. The 21 additional female route aliases reference the same approved female files; no new audio is generated for the aliases.

@@ -1,5 +1,5 @@
 {
-  "status": "provisional candidate; not approved or integrated",
+  "status": "approved and installed on the development branch, 2026-12-31",
   "voice": "Gemini TTS Erinome",
   "archive": "narrator-consistency-final-2026-12-31.zip",
   "files": {
@@ -42,7 +42,7 @@
     "messages-3_038__02-male.wav": {
       "sha256": "349b52f87ea4d717f465e5c43b293cfde26a61aaa044b5583f27f076030b2248",
       "duration_seconds": 0.88,
-      "median_pitch_hz": 240.0,
+      "median_pitch_hz": 240,
       "relative_spectral_similarity": 0.7978
     },
     "messages-5_009__02-female.wav": {

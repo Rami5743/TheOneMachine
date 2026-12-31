@@ -1,4 +1,4 @@
-// voice-audio.js — the game's recorded narration (Azure voices, one per character).
+// voice-audio.js — the game's recorded narration (one voice per character; Gemini in Hebrew).
 //
 // assets/audio/manifest-<lang>.json maps a text, normalised by norm() below, to its
 // audio file in assets/audio/<lang>/. app.js's speak() asks play() first and falls
@@ -9,7 +9,7 @@
 // change a text, run the generator, and bump MANIFEST_VERSION here and this
 // file's ?v= in index.html.
 (function () {
-  const MANIFEST_VERSION = "v55";
+  const MANIFEST_VERSION = "v56";
   const manifests = {};
   const loading = {};
   let current = null;
