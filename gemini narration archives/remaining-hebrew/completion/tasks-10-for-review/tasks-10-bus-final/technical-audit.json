@@ -1,0 +1,25 @@
+{
+  "batch": "tasks-10-bus-final",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "tasks-10_015__01-male.wav": {
+      "sha256": "8584b1f460826683a640f0ab2ac178c2ec808ec667acd79f9167ab3a3e1ff66d",
+      "bytes": 199244,
+      "duration": 4.15,
+      "peak": 0.872894287109375,
+      "rms": 0.1687108725309372
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "README.txt",
+    "tasks-10_015__01-male_pointed.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
