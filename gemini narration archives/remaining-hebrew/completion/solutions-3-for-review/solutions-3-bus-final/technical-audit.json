@@ -1,0 +1,25 @@
+{
+  "batch": "solutions-3-bus-final",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "solutions-3_031__02-single.wav": {
+      "sha256": "462872110ed890cef7b16b0b1e627c28d05dda9a9f1f28b96773b57e386a4eed",
+      "bytes": 387884,
+      "duration": 8.08,
+      "peak": 0.919647216796875,
+      "rms": 0.15185250341892242
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "solutions-3_031__02-single_pointed.txt",
+    "SHA256SUMS.txt",
+    "README.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
