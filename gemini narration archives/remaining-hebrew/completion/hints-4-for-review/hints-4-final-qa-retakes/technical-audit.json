@@ -1,0 +1,39 @@
+{
+  "batch": "hints-4-final-qa-retakes",
+  "expected": 3,
+  "available": 3,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "hints-4_007__01-male.wav": {
+      "sha256": "b418bf9d643e855384b2c8fb8e3927d1dbee222446702f72f9847e8df8d8ce6c",
+      "bytes": 249644,
+      "duration": 5.2,
+      "peak": 0.877044677734375,
+      "rms": 0.14617976546287537
+    },
+    "hints-4_014__03-male.wav": {
+      "sha256": "2bc14036fcec491d940684124ccc3421d12da15ffe14403d11d1974668a14620",
+      "bytes": 134444,
+      "duration": 2.8,
+      "peak": 0.810943603515625,
+      "rms": 0.18758463859558105
+    },
+    "hints-4_003__01-male.wav": {
+      "sha256": "5e947c915e52834a6bd44ad7f33900017605ed0fc9bc9828a195f759f77ec66a",
+      "bytes": 211724,
+      "duration": 4.41,
+      "peak": 0.848297119140625,
+      "rms": 0.13400845229625702
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "SHA256SUMS.txt",
+    "nikud_text_hints-4.txt"
+  ],
+  "checksum_count": 3,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
