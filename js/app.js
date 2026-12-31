@@ -2562,7 +2562,7 @@
   }
   function voiceButtonHtml(playing, extraClass) {
     const label = playing ? "הפסק" : "נגן";
-    return `<button type="button" class="btn icon-btn voice-box-btn${extraClass}" data-action="voice-box" data-voice-btn="box" data-voice-skip aria-label="${label}" data-tooltip="${label}">${navIcon(playing ? "pause" : "play")}<span class="visually-hidden">${label}</span></button>`;
+    return `<button type="button" class="btn icon-btn btn-primary voice-box-btn${extraClass}" data-action="voice-box" data-voice-btn="box" data-voice-skip aria-label="${label}" data-tooltip="${label}">${navIcon(playing ? "pause" : "play")}<span class="visually-hidden">${label}</span></button>`;
   }
   // The topbar button plays the slide on a story screen, otherwise the topmost box.
   function mainVoiceTag() {
@@ -2600,7 +2600,10 @@
       const on = playing === boxVoiceTag(box);
       if (btn && btn.dataset.state === (on ? "on" : "off")) return;
       if (btn) btn.remove();
-      host.insertAdjacentHTML("afterbegin", voiceButtonHtml(on, ""));
+      // A character's bubble keeps the button half outside its corner (the text
+      // fills the bubble); a dialog's frame has room inside, and may clip.
+      const outside = host.matches(CHARACTER_BOX_SELECTOR) || host.matches(".assembler-bubble");
+      host.insertAdjacentHTML("afterbegin", voiceButtonHtml(on, outside ? " voice-box-btn-out" : ""));
       host.firstElementChild.dataset.state = on ? "on" : "off";
       if (getComputedStyle(host).position === "static") host.classList.add("voice-box-host");
     });
