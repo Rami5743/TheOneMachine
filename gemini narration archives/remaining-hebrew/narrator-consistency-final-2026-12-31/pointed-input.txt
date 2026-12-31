@@ -1,0 +1,29 @@
+Voice: Gemini TTS Erinome. Use the current narrator rules in instructions for completion of remaining hebrew audio/completion/rules.txt. Natural calm speaking voice, no whispering or exaggerated acting. Match the voice and pace of existing narration. Read only the pointed sentence, preserve all consonants and punctuation. WAV PCM16 mono 24000 Hz. One WAV per sentence, no isolated word splices.
+
+messages-3_038__02-male.wav
+פָּתַרְתָּ נָכוֹן.
+messages-3_038__02-female.wav
+פָּתַרְתְּ נָכוֹן.
+messages-5_009__02-female.wav
+רוֹצָה לָדַעַת אֵיךְ עוֹבְדוֹת לוּלָאוֹת בָּעוֹלָם הַמּוֹדֶרְנִי, לַחֲצִי כָּאן
+ui_2.5_notebook_18__01-male-qa.wav
+צָרִיךְ עֶזְרָה עִם חִשּׁוּב סִפְרַת הַמֵּאוֹת?
+hints-2_013__02-shared.wav
+אֵיךְ מַחְלִיטִים לְאָן לִשְׁלֹחַ אֶת הַכְּנִיסָה?
+tasks-3_012__01-male.wav
+תַּתְחִיל מֵהַמִּמּוּשׁ שֶׁל הָ־RAM4 וְאָז תּוֹסִיף מַה שֶּׁאַתָּה צָרִיךְ
+(RAM4: רֶם אַרְבַּע)
+tasks-7_033__01-single.wav
+תֵּשַׁע פְּקֻדּוֹת פָּחוֹת — שִׁבְעִים וּשְׁתַּיִם בִּמְקוֹם שְׁמוֹנִים וְאַחַת — וְלוּלָאָה אַחַת בִּמְקוֹם שְׁתַּיִם.
+tasks-7_033__02-single.wav
+הַמְּחִיר הוּא שְׁתֵּי פְּקֻדּוֹת הַקְּפִיצָה שֶׁהָרִבּוּעַ מְשַׁלֵּם בְּכָל הֲרָצָה, וּבַבְּדִיקָה בַּמְּכוֹנָה זֶה אַרְבָּעָה צְעָדִים בְּסַךְ הַכֹּל.
+tasks-7_033__03-single.wav
+זוֹ הָעִסְקָה הָרְגִילָה בְּתִכְנוּת, וְלָרֹב הִיא מִשְׁתַּלֶּמֶת.
+captions_001.wav
+לְאַחַר שָׁלוֹשׁ שָׁנִים
+captions_002.wav
+לְאַחַר מִסְפַּר חֳדָשִׁים.
+captions_003.wav
+כַּעֲבֹר מִסְפַּר חֳדָשִׁים
+captions_004.wav
+בֶּרְלִין אֶלֶף תְּשַׁע מֵאוֹת אַרְבָּעִים וְחָמֵשׁ

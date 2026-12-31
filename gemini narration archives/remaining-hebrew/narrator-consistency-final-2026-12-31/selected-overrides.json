@@ -1,0 +1,161 @@
+{
+  "status": "provisional candidate; not approved or integrated",
+  "voice": "Gemini TTS Erinome",
+  "archive": "narrator-consistency-final-2026-12-31.zip",
+  "files": {
+    "captions_001.wav": {
+      "sha256": "18207eb5e7361cbbc5a074335c4cdd831cb87ecd7c5f4bbfa32ae1909ef3cbcb",
+      "duration_seconds": 1.44,
+      "median_pitch_hz": 184.62,
+      "relative_spectral_similarity": 0.9512
+    },
+    "captions_002.wav": {
+      "sha256": "ce06749f48c60206abbacd5504b042c001fd63316ac558db6f587a1069604804",
+      "duration_seconds": 1.73,
+      "median_pitch_hz": 190.48,
+      "relative_spectral_similarity": 0.9409
+    },
+    "captions_003.wav": {
+      "sha256": "a7ec2a8db93a6cbc4a2afb130f4e613fb070bc87d12bbd9ca1ee81ee1fcfc3c5",
+      "duration_seconds": 1.5,
+      "median_pitch_hz": 196.72,
+      "relative_spectral_similarity": 0.9664
+    },
+    "captions_004.wav": {
+      "sha256": "18302af0a4d0e1c0ed8b0a4ccc4ac609079a39515fab61cf45c01d13d1abe073",
+      "duration_seconds": 2.48,
+      "median_pitch_hz": 187.5,
+      "relative_spectral_similarity": 0.9473
+    },
+    "hints-2_013__02-shared.wav": {
+      "sha256": "7c4e2aabff36437f91a613e163a8b4bb86e8d0ec548565d87f557531f651127c",
+      "duration_seconds": 2.39,
+      "median_pitch_hz": 252.66,
+      "relative_spectral_similarity": 0.7949
+    },
+    "messages-3_038__02-female.wav": {
+      "sha256": "581ffe4d6597d5f1242efd08d073c1c1975db5b1108ce0f94bcae9cea1c68c12",
+      "duration_seconds": 0.91,
+      "median_pitch_hz": 218.18,
+      "relative_spectral_similarity": 0.6745
+    },
+    "messages-3_038__02-male.wav": {
+      "sha256": "349b52f87ea4d717f465e5c43b293cfde26a61aaa044b5583f27f076030b2248",
+      "duration_seconds": 0.88,
+      "median_pitch_hz": 240.0,
+      "relative_spectral_similarity": 0.7978
+    },
+    "messages-5_009__02-female.wav": {
+      "sha256": "37da97cac0fab2a5fd19219035548ee3761d18e4e3eda287b96bbe61fc6dbce1",
+      "duration_seconds": 4.06,
+      "median_pitch_hz": 176.47,
+      "relative_spectral_similarity": 0.9173
+    },
+    "tasks-3_012__01-male.wav": {
+      "sha256": "3d6d63a82c70804ee0d72c6ff5d89cb5894ba96bc8ed1d6a1e88f419616f1adf",
+      "duration_seconds": 4.02,
+      "median_pitch_hz": 196.72,
+      "relative_spectral_similarity": 0.9105
+    },
+    "tasks-7_033__01-single.wav": {
+      "sha256": "fc622fa4ce55e26c79b6c7aab263953b2a8d0babfd83ca5b86773cb926ff02cc",
+      "duration_seconds": 6.72,
+      "median_pitch_hz": 192.01,
+      "relative_spectral_similarity": 0.9442
+    },
+    "tasks-7_033__02-single.wav": {
+      "sha256": "ad440a8cd09a54eaf05da9a342ba3b02bcc118694d2a2210f564b0ea5cb191bd",
+      "duration_seconds": 7.44,
+      "median_pitch_hz": 210.53,
+      "relative_spectral_similarity": 0.9759
+    },
+    "tasks-7_033__03-single.wav": {
+      "sha256": "37867f885c4e08978e45f975d3b7f976337330a34a7adcfd7cf5564ad41cba46",
+      "duration_seconds": 3.38,
+      "median_pitch_hz": 224.32,
+      "relative_spectral_similarity": 0.9161
+    },
+    "ui_2.5_notebook_18__01-male-qa.wav": {
+      "sha256": "6a3173dda6d0abf3b242feb7c73364adccfa48e168e78a3f17ec8cfa2b58811d",
+      "duration_seconds": 2.43,
+      "median_pitch_hz": 195.13,
+      "relative_spectral_similarity": 0.9533
+    }
+  },
+  "row_overrides": [
+    {
+      "rows": [
+        "messages-3_038",
+        "messages-3_044"
+      ],
+      "same_spelling_gender": true,
+      "sentence_index": 2,
+      "male": "messages-3_038__02-male.wav",
+      "female": "messages-3_038__02-female.wav",
+      "preserve_other_sentences": true
+    },
+    {
+      "rows": [
+        "messages-5_009_female"
+      ],
+      "sentence_index": 2,
+      "wav": "messages-5_009__02-female.wav"
+    },
+    {
+      "rows": [
+        "ui_2.5_notebook_18"
+      ],
+      "sentence_index": 1,
+      "wav": "ui_2.5_notebook_18__01-male-qa.wav"
+    },
+    {
+      "rows": [
+        "hints-2_013",
+        "hints-2_013_female"
+      ],
+      "sentence_index": 2,
+      "wav": "hints-2_013__02-shared.wav",
+      "preserve_other_sentences": true
+    },
+    {
+      "rows": [
+        "tasks-3_012"
+      ],
+      "wav": "tasks-3_012__01-male.wav"
+    },
+    {
+      "rows": [
+        "tasks-7_033"
+      ],
+      "sentence_files": [
+        "tasks-7_033__01-single.wav",
+        "tasks-7_033__02-single.wav",
+        "tasks-7_033__03-single.wav"
+      ]
+    },
+    {
+      "rows": [
+        "captions_001"
+      ],
+      "wav": "captions_001.wav"
+    },
+    {
+      "rows": [
+        "captions_002"
+      ],
+      "wav": "captions_002.wav"
+    },
+    {
+      "rows": [
+        "captions_003"
+      ],
+      "wav": "captions_003.wav"
+    },
+    {
+      "rows": [
+        "captions_004"
+      ],
+      "wav": "captions_004.wav"
+    }
+  ]
+}

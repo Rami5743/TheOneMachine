@@ -42,3 +42,8 @@
 ### דרישות המשימות, חלק 9
 
 70 הקראות: [1](remaining_tasks-9-part-01.zip) · [2](remaining_tasks-9-part-02.zip) · [3](remaining_tasks-9-part-03.zip) · [4](remaining_tasks-9-part-04.zip) · [5](remaining_tasks-9-part-05.zip) · [6](remaining_tasks-9-part-06.zip) · [7](remaining_tasks-9-part-07.zip). איחדתי שני משלוחים בני 35 קבצים ללא חוסרים או כפילויות, ובדקתי פורמט ותמלול. הטון וההגייה לא אושרו סופית וההקראות לא שולבו במשחק.
+
+
+## בדיקת כיסוי ואחידות הקריינית — 31 בדצמבר 2026
+
+[דוח בדיקה](narrator-consistency-final-2026-12-31/AUDIT.md) ו[מפת 13 הטייקים המשלימים](narrator-consistency-final-2026-12-31/selected-overrides.json), כולל צמד ״פתרת נכון״ לשני המינים. המפה משלימה את מפות הקריינית הקודמות. ההקלטות שרשומות בה מיועדות לבדיקה ואינן מסומנות כמשולבות או מאושרות.
