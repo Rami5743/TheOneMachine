@@ -1,0 +1,25 @@
+{
+  "batch": "tasks-10-bus-retake",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "tasks-10_015__01-male.wav": {
+      "sha256": "f3042945162326583485ad3a318f66fecef5765ece0a2cea060f01d63e63424c",
+      "bytes": 190124,
+      "duration": 3.96,
+      "peak": 0.8992919921875,
+      "rms": 0.13779570162296295
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "nikud_text_tasks-10.txt",
+    "README.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
