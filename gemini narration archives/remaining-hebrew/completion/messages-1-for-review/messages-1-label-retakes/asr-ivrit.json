@@ -1,0 +1,133 @@
+[
+  {
+    "wav": "messages-1_019__01-single.wav",
+    "text": "יציאת סם פנימית",
+    "words": [
+      {
+        "word": " יציאת",
+        "start": 0,
+        "end": 0.6,
+        "prob": 0.9564554572105408
+      },
+      {
+        "word": " סם",
+        "start": 0.6,
+        "end": 0.96,
+        "prob": 0.9871476292610168
+      },
+      {
+        "word": " פנימית",
+        "start": 0.96,
+        "end": 1.48,
+        "prob": 0.9994076937437057
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_026__01-single.wav",
+    "text": "‫כניסת הנסיעה הפנימית.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.46,
+        "prob": 0.9089390516281128
+      },
+      {
+        "word": " הנסיעה",
+        "start": 0.46,
+        "end": 1.04,
+        "prob": 0.9995130002498627
+      },
+      {
+        "word": " הפנימית.",
+        "start": 1.04,
+        "end": 1.42,
+        "prob": 0.8632964715361595
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_033__01-single.wav",
+    "text": "כניסת המספר חיצונית",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.46,
+        "prob": 0.8269365876913071
+      },
+      {
+        "word": " המספר",
+        "start": 0.46,
+        "end": 0.94,
+        "prob": 0.9996537566184998
+      },
+      {
+        "word": " חיצונית",
+        "start": 0.94,
+        "end": 1.62,
+        "prob": 0.9910116195678711
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_042__01-single.wav",
+    "text": "‫כניסת הדאטה פנימית.",
+    "words": [
+      {
+        "word": " ‫כניסת",
+        "start": 0,
+        "end": 0.46,
+        "prob": 0.9372716188430786
+      },
+      {
+        "word": " הדאטה",
+        "start": 0.46,
+        "end": 1.04,
+        "prob": 0.9977759271860123
+      },
+      {
+        "word": " פנימית.",
+        "start": 1.04,
+        "end": 1.6,
+        "prob": 0.9856798350811005
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-1_062__01-single.wav",
+    "text": "כניסת כתובת התוכנה פנימית",
+    "words": [
+      {
+        "word": " כניסת",
+        "start": 0,
+        "end": 0.44,
+        "prob": 0.8459777608513832
+      },
+      {
+        "word": " כתובת",
+        "start": 0.44,
+        "end": 0.94,
+        "prob": 0.9991803467273712
+      },
+      {
+        "word": " התוכנה",
+        "start": 0.94,
+        "end": 1.34,
+        "prob": 0.990694006284078
+      },
+      {
+        "word": " פנימית",
+        "start": 1.34,
+        "end": 1.74,
+        "prob": 0.9745479673147202
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  }
+]
