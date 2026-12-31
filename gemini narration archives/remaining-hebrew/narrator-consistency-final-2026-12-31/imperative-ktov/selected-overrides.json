@@ -1,0 +1,22 @@
+{
+  "scope": "Provisional acoustic review candidates; not approved or installed",
+  "voice": "Gemini TTS Erinome",
+  "overrides": [
+    {
+      "replaces": "tasks-11_001__01-male.wav",
+      "previous_sha256": "7dea13d7f251e6f5a84e0236eaa87e59d9d1f5ee9242b610ba3c11ed32e5330b",
+      "archive": "imperative-ktov-retakes.zip",
+      "wav": "tasks-11_001__01-male-take-c.wav",
+      "sha256": "1cd4ae82c9ee897f3fff3db6068bb645f9f506db25ba1cea1a97b307ae192d20",
+      "duration_seconds": 8.63
+    },
+    {
+      "replaces": "tasks-4_011__01-male-qa.wav",
+      "previous_sha256": "9f9b2c19c87aab3ff46d9cf53d2756f9dd7460189ea3c7f75c33eb5ccbd6d86e",
+      "archive": "imperative-ktov-tasks4-retakes.zip",
+      "wav": "tasks-4_011__01-male-take-a.wav",
+      "sha256": "d529f906206af382a2278f919429f87663e2acf18e001e30e0529294a01dcc7a",
+      "duration_seconds": 11.58
+    }
+  ]
+}

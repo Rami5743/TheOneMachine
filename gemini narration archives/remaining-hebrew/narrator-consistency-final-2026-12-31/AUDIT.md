@@ -21,3 +21,8 @@ The acoustic screen compared pitch, voiced-frame periodicity and spectral envelo
 13 new full-sentence/short-caption takes targeting a missing gender distinction and acoustic outliers are archived here. All 13 WAV hashes and the ZIP hash match Gemini's SHA256SUMS, and all WAVs are PCM16 mono 24 kHz. Independent acoustic screening found improvement in the targeted examples (female loops message from median pitch 128 to 176 Hz; notebook question from 140 to 195 Hz; hint question from 364 to 253 Hz; final caption from 174 to 188 Hz, with closer envelope). The other four captions/long task segments are in the preferred range of the overall narrator profile. Very short gender forms and the previously flagged pronunciation issues still cannot be certified by acoustic measurement alone. See selected-overrides.json for provisional candidate selection and assembly, and retain all old versions.
 
 No clips are installed or marked approved.
+
+
+## Imperative onset follow-up
+
+[Acoustic onset comparison](imperative-ktov/ONSET.md) and [two provisional full-sentence replacements](imperative-ktov/selected-overrides.json). The original production archive and delivered example were identical; two of fourteen male כתוב onsets lacked the separated /kt/ pattern. New full-sentence candidates were generated and compared, with alternatives preserved. No game assets changed.
