@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 83,
   "available": 83,
-  "alternate_takes": 0,
+  "alternate_takes": 2,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -19,6 +19,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p03-p04/technical-audit.json",
       "available": 32,
       "checksum_count": 32,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "messages-4-nand-retakes",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-nand-retakes/technical-audit.json",
+      "available": 2,
+      "checksum_count": 2,
       "checksum_mismatches": []
     }
   ],
@@ -525,6 +532,12 @@
         "sha256": "c9d43878c27b1ec24c9c9ee2849d1064cc0c843998b432aa57edc2e14101f975",
         "duration": 1.73,
         "bytes": 83084
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-nand-retakes",
+        "sha256": "883c6bbe98172eb03ee29a96d185eed4cfd95adae4440972c965895ee7753c57",
+        "duration": 1.42,
+        "bytes": 68204
       }
     ],
     "messages-4_059__01-female.wav": [
@@ -533,6 +546,12 @@
         "sha256": "73510b03d4effda6b22e8c9f9d2af6365668a4c50c1a966e7e511ea2022c2b4e",
         "duration": 1.77,
         "bytes": 85004
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-nand-retakes",
+        "sha256": "e075c589bf7116700f6efc520ad3d064e5106fd471d8fbcd6d1f49ebb8100be6",
+        "duration": 1.48,
+        "bytes": 71084
       }
     ],
     "messages-4_060__01-single.wav": [
