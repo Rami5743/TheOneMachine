@@ -246,3 +246,38 @@ https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBlade
 3. עבור את השלבים שנפתחים (פרטי תשלום, אישור) עד הכפתור "Upgrade" או "Reactivate" שבתחתית.
 
 לבסוף תראה בטבלת המנויים שבעמודה "Status" כתוב "Active". המפתח הישן חוזר לעבוד; אם לא, העתק את "KEY 1" מ־"Keys and Endpoint" של משאב ה־Speech.
+
+### Keeping the upgraded subscription free
+
+The Speech resource on the "Free F0" tier is the guard: past its monthly
+quota Azure answers with an error instead of billing. A budget only warns.
+
+**Check that the Speech resource is on F0**
+
+**1. The link**
+
+https://portal.azure.com/#browse/all
+
+**2. What to click**
+
+1. בטבלה שבמרכז הדף לחץ על השורה של משאב ה־Speech (בעמודה "Type" כתוב "Speech service" או "Azure AI services").
+2. בתפריט הצד, בצד שמאל, תחת "Resource Management", לחץ "Pricing tier".
+3. אם מסומן "Free F0" אל תשנה כלום. אם מסומן "Standard S0", בחר "Free F0" ולחץ על הכפתור "Select" שבתחתית.
+4. חזור לטבלה של כל המשאבים: כל משאב שאינו ה־Speech (מכונה, מסד נתונים, אחסון) עולה כסף — סמן אותו ולחץ "Delete" בסרגל שמעל הטבלה.
+
+לבסוף תראה בדף "Pricing tier" של משאב ה־Speech שמסומן "Free F0".
+
+**A budget alert (a warning by email, not a block)**
+
+**1. The link**
+
+https://portal.azure.com/#view/Microsoft_Azure_CostManagement/Menu/~/budgets
+
+**2. What to click**
+
+1. לחץ על הכפתור "+ Add" שבסרגל העליון, מעל הטבלה.
+2. בתיבה "Name" הקלד שם, בתיבה "Amount" הקלד 1, ולחץ "Next" שבתחתית.
+3. בטבלת "Alert conditions" בעמודה "% of budget" הקלד 1, ובתיבה "Alert recipients (email)" הקלד את כתובת המייל שלך.
+4. לחץ "Create" שבתחתית.
+
+לבסוף תראה בטבלת התקציבים שורה עם השם שנתת והסכום 1.
