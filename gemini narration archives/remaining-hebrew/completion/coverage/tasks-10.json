@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 98,
   "available": 98,
-  "alternate_takes": 26,
+  "alternate_takes": 27,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -32,6 +32,13 @@
     {
       "batch": "tasks-10-bus-retake",
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-bus-retake/technical-audit.json",
+      "available": 1,
+      "checksum_count": 1,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "tasks-10-bus-final",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-bus-final/technical-audit.json",
       "available": 1,
       "checksum_count": 1,
       "checksum_mismatches": []
@@ -752,6 +759,12 @@
         "sha256": "f3042945162326583485ad3a318f66fecef5765ece0a2cea060f01d63e63424c",
         "duration": 3.96,
         "bytes": 190124
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/tasks-10-for-review/tasks-10-bus-final",
+        "sha256": "8584b1f460826683a640f0ab2ac178c2ec808ec667acd79f9167ab3a3e1ff66d",
+        "duration": 4.15,
+        "bytes": 199244
       }
     ],
     "tasks-10_015__01-female.wav": [
