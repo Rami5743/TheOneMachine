@@ -191,3 +191,25 @@ banit). The manifest holds the boy's take under the text and the girl's under "�
 ### Approved remaining Hebrew narration
 
 Installed 2026-12-31 on the development branch: 1,694 narrator versions in the Erinome voice, assembled from 2,464 selected source WAVs. Source archives, per-sentence hashes and output filenames are recorded in `tools/voice/gemini/narrator-installed-map.json`. The narrator selection includes the final consistency replacement takes, approved imperative retakes, earlier retained originals and register-vowel retakes. MP3: mono 24 kHz, 40 kb/s; -16 LUFS, guard for quiet opening consonants and a 0.35-second gap between assembled sentences. Existing character audio and English audio are preserved. The 21 additional female route aliases reference the same approved female files; no new audio is generated for the aliases.
+
+## When Azure answers 401 (the key is rejected)
+
+The key is a network secret of the cloud environment (host
+`westeurope.tts.speech.microsoft.com`, header `Ocp-Apim-Subscription-Key`).
+A 401 means Azure no longer accepts it: the key was regenerated, or the
+subscription (a trial ends after its credit or 30 days) was disabled.
+
+**1. The link**
+
+https://portal.azure.com/#browse/Microsoft.CognitiveServices%2Faccounts
+
+**2. What to click**
+
+1. התחבר לחשבון Azure שבו נוצר משאב ההקראה.
+2. ברשימה שבמרכז הדף לחץ על שם משאב ה־Speech (האזור שלו westeurope).
+3. בתפריט הצד, בצד שמאל, תחת "Resource Management", לחץ על "Keys and Endpoint".
+4. ליד "KEY 1" לחץ על סמל ההעתקה שמימין לתיבה.
+5. אם הדף מודיע שהמנוי מושבת או שהמשאב לא נמצא — המנוי (למשל ניסיון חינמי) הסתיים; צריך להפעיל אותו מחדש או ליצור משאב Speech חדש באזור westeurope.
+6. בשיחה עם Claude ייפתח טופס מאובטח "Azure Speech key"; הדבק את המפתח לתיבת המפתח שבטופס ולחץ שמור. לעולם לא בצ'אט.
+
+לבסוף תראה בטופס הודעה שהמפתח נשמר, ו־Claude יוכל להקליט שוב.
