@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 77,
   "available": 77,
-  "alternate_takes": 0,
+  "alternate_takes": 3,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -20,6 +20,13 @@
       "available": 27,
       "checksum_count": 27,
       "checksum_mismatches": []
+    },
+    {
+      "batch": "solutions-5-wording-retakes",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-wording-retakes/technical-audit.json",
+      "available": 3,
+      "checksum_count": 3,
+      "checksum_mismatches": []
     }
   ],
   "recorded": {
@@ -29,6 +36,12 @@
         "sha256": "e76aed4f162d4da754d0a36c92e77313416408baef1225f651238c9f3758f89c",
         "duration": 4.52,
         "bytes": 217004
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-wording-retakes",
+        "sha256": "8de7f2d9b2b2be43799d6df11412fea294d2157d7d0fb3a3284abe9e4b06efea",
+        "duration": 5.18,
+        "bytes": 248684
       }
     ],
     "solutions-5_024__01-single.wav": [
@@ -45,6 +58,12 @@
         "sha256": "d4d430ee7ab62ee33e3bb5412c0fe51da421bc2c5f8941cb50c435f34080f973",
         "duration": 8.44,
         "bytes": 405164
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-wording-retakes",
+        "sha256": "44cad48ab67bb6d3342cdcdc89e1eeed5e97bbc0bd2c81d6dd1b00498ab50a54",
+        "duration": 7.57,
+        "bytes": 363404
       }
     ],
     "solutions-5_026__01-single.wav": [
@@ -357,6 +376,12 @@
         "sha256": "303a84cc7afba7ff3e61ce78b463a642db8ca55ca9d7ab17f00b9e722807da8c",
         "duration": 1.29,
         "bytes": 61964
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-wording-retakes",
+        "sha256": "6c2cafba00561511fd80c8fe33e2c6faeaca7d3244b8f77bbcaf7591685f19d5",
+        "duration": 1.68,
+        "bytes": 80684
       }
     ],
     "solutions-5_007__01-single.wav": [
