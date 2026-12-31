@@ -1,0 +1,25 @@
+{
+  "batch": "messages-2-boundary-final",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "messages-2_063__01-single.wav": {
+      "sha256": "b8b657abc0a8b154309fa85c753d63822d1b0e320ec2a876de14e74e296f4c46",
+      "bytes": 102764,
+      "duration": 2.14,
+      "peak": 0.8873291015625,
+      "rms": 0.2105940580368042
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "messages-2_063__01-single_pointed.txt",
+    "README.txt",
+    "SHA256SUMS.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
