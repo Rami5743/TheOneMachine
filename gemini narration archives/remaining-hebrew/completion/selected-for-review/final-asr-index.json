@@ -1,0 +1,367 @@
+{
+  "scope": "Exact inventory of candidate transcriptions: independent primary ASR and optional second model, not proof of exact niqqud/stress, voice, or acting.",
+  "primary_total": 1573,
+  "secondary_focused_total": 442,
+  "batches": [
+    {
+      "group": "hints-1",
+      "batch": "hints-1-p01-p02",
+      "primary": 50,
+      "secondary_focused": 11
+    },
+    {
+      "group": "hints-1",
+      "batch": "hints-1-p03-p05",
+      "primary": 54,
+      "secondary_focused": 13
+    },
+    {
+      "group": "hints-1",
+      "batch": "hints-1-qa-retakes",
+      "primary": 24,
+      "secondary_focused": 24
+    },
+    {
+      "group": "hints-1",
+      "batch": "hints-1-card-name-retake",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "hints-2",
+      "batch": "hints-2-p01-p02",
+      "primary": 50,
+      "secondary_focused": 8
+    },
+    {
+      "group": "hints-2",
+      "batch": "hints-2-p03-p04",
+      "primary": 43,
+      "secondary_focused": 9
+    },
+    {
+      "group": "hints-2",
+      "batch": "hints-2-final-qa-retakes",
+      "primary": 3,
+      "secondary_focused": 3
+    },
+    {
+      "group": "hints-3",
+      "batch": "hints-3-p01-p02",
+      "primary": 50,
+      "secondary_focused": 8
+    },
+    {
+      "group": "hints-3",
+      "batch": "hints-3-p03-p04",
+      "primary": 41,
+      "secondary_focused": 0
+    },
+    {
+      "group": "hints-3",
+      "batch": "hints-3-qa-retakes-p03-p04",
+      "primary": 9,
+      "secondary_focused": 4
+    },
+    {
+      "group": "hints-3",
+      "batch": "hints-3-wording-retakes",
+      "primary": 2,
+      "secondary_focused": 2
+    },
+    {
+      "group": "hints-4",
+      "batch": "hints-4-p01-p03",
+      "primary": 53,
+      "secondary_focused": 8
+    },
+    {
+      "group": "hints-4",
+      "batch": "hints-4-final-qa-retakes",
+      "primary": 3,
+      "secondary_focused": 3
+    },
+    {
+      "group": "messages-1",
+      "batch": "messages-1-p01-p03",
+      "primary": 70,
+      "secondary_focused": 19
+    },
+    {
+      "group": "messages-1",
+      "batch": "messages-1-label-retakes",
+      "primary": 5,
+      "secondary_focused": 5
+    },
+    {
+      "group": "messages-2",
+      "batch": "messages-2-p01-p02",
+      "primary": 50,
+      "secondary_focused": 13
+    },
+    {
+      "group": "messages-2",
+      "batch": "messages-2-p03-p04",
+      "primary": 33,
+      "secondary_focused": 16
+    },
+    {
+      "group": "messages-2",
+      "batch": "messages-2-wording-retakes",
+      "primary": 3,
+      "secondary_focused": 3
+    },
+    {
+      "group": "messages-2",
+      "batch": "messages-2-boundary-final",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "messages-3",
+      "batch": "messages-3-p01-p02",
+      "primary": 50,
+      "secondary_focused": 4
+    },
+    {
+      "group": "messages-3",
+      "batch": "messages-3-p03-p05",
+      "primary": 69,
+      "secondary_focused": 17
+    },
+    {
+      "group": "messages-3",
+      "batch": "messages-3-wording-retake",
+      "primary": 2,
+      "secondary_focused": 2
+    },
+    {
+      "group": "messages-3",
+      "batch": "messages-3-pronoun-final",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "messages-4",
+      "batch": "messages-4-p01-p02",
+      "primary": 51,
+      "secondary_focused": 17
+    },
+    {
+      "group": "messages-4",
+      "batch": "messages-4-p03-p04",
+      "primary": 32,
+      "secondary_focused": 11
+    },
+    {
+      "group": "messages-4",
+      "batch": "messages-4-nand-retakes",
+      "primary": 2,
+      "secondary_focused": 2
+    },
+    {
+      "group": "messages-5",
+      "batch": "messages-5-p01-p02",
+      "primary": 44,
+      "secondary_focused": 33
+    },
+    {
+      "group": "solutions-1",
+      "batch": "solutions-1-p01-p02",
+      "primary": 50,
+      "secondary_focused": 10
+    },
+    {
+      "group": "solutions-1",
+      "batch": "solutions-1-p03-p05",
+      "primary": 68,
+      "secondary_focused": 17
+    },
+    {
+      "group": "solutions-1",
+      "batch": "solutions-1-qa-retakes-p01-p02",
+      "primary": 10,
+      "secondary_focused": 8
+    },
+    {
+      "group": "solutions-1",
+      "batch": "solutions-1-qa-retakes-p03-p05",
+      "primary": 5,
+      "secondary_focused": 5
+    },
+    {
+      "group": "solutions-1",
+      "batch": "solutions-1-inc-final",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "solutions-2",
+      "batch": "solutions-2-p01-p02",
+      "primary": 50,
+      "secondary_focused": 16
+    },
+    {
+      "group": "solutions-2",
+      "batch": "solutions-2-p03-p04",
+      "primary": 40,
+      "secondary_focused": 8
+    },
+    {
+      "group": "solutions-2",
+      "batch": "solutions-2-final-qa-retakes",
+      "primary": 5,
+      "secondary_focused": 5
+    },
+    {
+      "group": "solutions-2",
+      "batch": "solutions-2-imperative-final",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "solutions-3",
+      "batch": "solutions-3-p01-p02",
+      "primary": 50,
+      "secondary_focused": 15
+    },
+    {
+      "group": "solutions-3",
+      "batch": "solutions-3-p03-p05",
+      "primary": 59,
+      "secondary_focused": 22
+    },
+    {
+      "group": "solutions-3",
+      "batch": "solutions-3-final-qa-retakes",
+      "primary": 3,
+      "secondary_focused": 3
+    },
+    {
+      "group": "solutions-3",
+      "batch": "solutions-3-bus-final",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "solutions-4",
+      "batch": "solutions-4-p01-p02",
+      "primary": 50,
+      "secondary_focused": 15
+    },
+    {
+      "group": "solutions-4",
+      "batch": "solutions-4-p03-p04",
+      "primary": 46,
+      "secondary_focused": 12
+    },
+    {
+      "group": "solutions-4",
+      "batch": "solutions-4-final-qa-retakes",
+      "primary": 3,
+      "secondary_focused": 3
+    },
+    {
+      "group": "solutions-4",
+      "batch": "solutions-4-tense-final",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "solutions-5",
+      "batch": "solutions-5-p01-p02",
+      "primary": 50,
+      "secondary_focused": 13
+    },
+    {
+      "group": "solutions-5",
+      "batch": "solutions-5-p03-p04",
+      "primary": 27,
+      "secondary_focused": 7
+    },
+    {
+      "group": "solutions-5",
+      "batch": "solutions-5-wording-retakes",
+      "primary": 3,
+      "secondary_focused": 3
+    },
+    {
+      "group": "tasks-10",
+      "batch": "tasks-10-p01",
+      "primary": 25,
+      "secondary_focused": 0
+    },
+    {
+      "group": "tasks-10",
+      "batch": "tasks-10-p02-p03",
+      "primary": 50,
+      "secondary_focused": 0
+    },
+    {
+      "group": "tasks-10",
+      "batch": "tasks-10-p04-and-retakes",
+      "primary": 31,
+      "secondary_focused": 0
+    },
+    {
+      "group": "tasks-10",
+      "batch": "tasks-10-qa2-retakes",
+      "primary": 17,
+      "secondary_focused": 14
+    },
+    {
+      "group": "tasks-10",
+      "batch": "tasks-10-bus-retake",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "tasks-10",
+      "batch": "tasks-10-bus-final",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "tasks-11-calculator-supplement",
+      "batch": "tasks-11-calculator-supplement-p01",
+      "primary": 3,
+      "secondary_focused": 0
+    },
+    {
+      "group": "tasks-11-jmpcnt-female",
+      "batch": "tasks-11-jmpcnt-female-p01",
+      "primary": 1,
+      "secondary_focused": 0
+    },
+    {
+      "group": "tasks-11",
+      "batch": "tasks-11-p01-p02",
+      "primary": 50,
+      "secondary_focused": 0
+    },
+    {
+      "group": "tasks-11",
+      "batch": "tasks-11-p03-p05",
+      "primary": 53,
+      "secondary_focused": 7
+    },
+    {
+      "group": "tasks-11",
+      "batch": "tasks-11-number-retake",
+      "primary": 1,
+      "secondary_focused": 1
+    },
+    {
+      "group": "tests",
+      "batch": "tests-p01",
+      "primary": 19,
+      "secondary_focused": 12
+    },
+    {
+      "group": "tests",
+      "batch": "tests-port-retakes",
+      "primary": 2,
+      "secondary_focused": 2
+    }
+  ]
+}
