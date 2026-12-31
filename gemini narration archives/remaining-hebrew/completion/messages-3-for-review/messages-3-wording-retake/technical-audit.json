@@ -1,0 +1,32 @@
+{
+  "batch": "messages-3-wording-retake",
+  "expected": 2,
+  "available": 2,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "messages-3_011__01-single.wav": {
+      "sha256": "91f309e85ff01f6a40fbc5e7624bee94b98ce6bd380f77ae2f20835f89831269",
+      "bytes": 125804,
+      "duration": 2.62,
+      "peak": 0.8116455078125,
+      "rms": 0.158124640583992
+    },
+    "messages-3_061__02-male.wav": {
+      "sha256": "a131f486e160b9a5ee8a115b8d16c3c5b868616e0656481cad60aa0910f06a18",
+      "bytes": 74924,
+      "duration": 1.56,
+      "peak": 0.89434814453125,
+      "rms": 0.21490001678466797
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "messages-3-wording-retake_vocalized_text.txt",
+    "SHA256SUMS.txt",
+    "README.txt"
+  ],
+  "checksum_count": 2,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
