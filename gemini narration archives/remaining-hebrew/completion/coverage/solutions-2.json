@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 90,
   "available": 90,
-  "alternate_takes": 5,
+  "alternate_takes": 6,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -26,6 +26,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-2-for-review/solutions-2-final-qa-retakes/technical-audit.json",
       "available": 5,
       "checksum_count": 5,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "solutions-2-imperative-final",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-2-for-review/solutions-2-imperative-final/technical-audit.json",
+      "available": 1,
+      "checksum_count": 1,
       "checksum_mismatches": []
     }
   ],
@@ -112,6 +119,12 @@
         "sha256": "18b6be53ec8c44d19f8da005701aadcf3e08d8c001c3d389a7ef4b89fb2bde01",
         "duration": 7.94,
         "bytes": 381164
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-2-for-review/solutions-2-imperative-final",
+        "sha256": "99cf4aa0eaa3ee141dde1bd6cf219ff794b3e55facd770a7746f55d08f1cc5bb",
+        "duration": 8.19,
+        "bytes": 393164
       }
     ],
     "solutions-2_016__02-female.wav": [
