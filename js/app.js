@@ -4153,23 +4153,15 @@
     return true;
   }
 
-  // A slide where a character speaks is read on its own; a slide with no
-  // character (a caption such as "כעבור מספר חודשים", a ring) and the hint
-  // slides wait for the play button. force = that button.
-  const NARRATOR_SLIDES = ["018_1.2_berkeley-1942.svg", "019_1.2_berkeley-1942.svg", "052_1.3_oppenheimer-von-neumann-1943.svg", "064_1.3_oppenheimer-von-neumann-1943.svg", "321_5.3_months-later.svg", "322_5.3_berlin-1945.svg"];
-  function panelHasNoCharacter(panel) {
-    const name = String(displayPanelImage(panel) || (panel && panel.image) || "").split("/").pop().replace(/_(?:en|female|young|older|baby)\.svg$/, ".svg");
-    return NARRATOR_SLIDES.includes(name);
-  }
+  // Every story slide is read on its own (captions such as "לאחר 3 שנים"
+  // too); the hint slides wait for the play button. force = that button.
   function speakCurrent(force = false) {
     if (state.hintSlides) {
       if (force) speak(adaptGender(currentHintSlideReadText()), "hint-slides");
       return;
     }
     if (state.screen !== "story" || state.dialog) return;
-    const panel = currentPanel();
-    if (!force && panelHasNoCharacter(panel)) return;
-    speak(panelReadText(panel));
+    speak(panelReadText(currentPanel()));
   }
 
   function navIcon(name) {
