@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 83,
   "available": 83,
-  "alternate_takes": 3,
+  "alternate_takes": 4,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -26,6 +26,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-wording-retakes/technical-audit.json",
       "available": 3,
       "checksum_count": 3,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "messages-2-boundary-final",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-boundary-final/technical-audit.json",
+      "available": 1,
+      "checksum_count": 1,
       "checksum_mismatches": []
     }
   ],
@@ -710,6 +717,12 @@
         "sha256": "39c91e2218cc5977eed1768fdc3bedd379acb314fe7f04a24bb41899c2941b06",
         "duration": 2.08,
         "bytes": 99884
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-boundary-final",
+        "sha256": "b8b657abc0a8b154309fa85c753d63822d1b0e320ec2a876de14e74e296f4c46",
+        "duration": 2.14,
+        "bytes": 102764
       }
     ]
   }
