@@ -1,0 +1,27 @@
+[
+  {
+    "wav": "messages-2_063__01-single.wav",
+    "text": "לכל תוכנה שמשלה.",
+    "words": [
+      {
+        "word": " לכל",
+        "start": 0,
+        "end": 0.42,
+        "prob": 0.8542163670063019
+      },
+      {
+        "word": " תוכנה",
+        "start": 0.42,
+        "end": 0.96,
+        "prob": 0.9994399944941202
+      },
+      {
+        "word": " שמשלה.",
+        "start": 0.96,
+        "end": 2.02,
+        "prob": 0.8482957482337952
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  }
+]
