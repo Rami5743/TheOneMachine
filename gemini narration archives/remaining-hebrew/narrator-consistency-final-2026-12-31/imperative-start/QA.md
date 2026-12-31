@@ -1,0 +1,3 @@
+# Opening-word QA
+
+Owner identified an incorrect first word in hints-2_009 and a different-sounding voice on the first word of tasks-11_036. Owner confirmed tasks-11_058 unchanged. Three complete independent Erinome takes per rejected sentence, no word splice; all six SHA256s and ZIP checksum verified. The old tasks-11_036 has a weak onset (first 0.30 seconds about -49 to -62 dBFS); retakes have clear voiced starts. Selection by waveform, spectrogram, duration, and acoustic alignment: hints take C (shorter, distinct initial consonant transient), tasks take B (closest whole-sentence acoustic alignment, stable vowel after onset). These are screening findings, not proof of exact pronunciation or speaker identity; pending owner review. No game installation.

@@ -1,0 +1,29 @@
+{
+  "scope": "Two full-sentence retakes awaiting owner review; third flagged original accepted by owner; not installed.",
+  "voice": "Gemini TTS Erinome",
+  "overrides": [
+    {
+      "replaces": "hints-2_009__01-male.wav",
+      "previous_sha256": "75fc3cf47c102c805c7fd4b64c41434a7a9ccd82930179471a5d3af94b83cfe2",
+      "archive": "imperative-start-retakes-2026-12-31.zip",
+      "wav": "hints-2_009__01-male-take-c.wav",
+      "sha256": "aba9b82d189f464180d639387a58f70dbe2decb27586d179acc23c1c995d2cc2",
+      "duration_seconds": 3.24
+    },
+    {
+      "replaces": "tasks-11_036__02-male.wav",
+      "previous_sha256": "ce3ab5a40755ddee1fd0879ecc0e605356606ebea3718fe52b605e0f174b097b",
+      "archive": "imperative-start-retakes-2026-12-31.zip",
+      "wav": "tasks-11_036__02-male-take-b.wav",
+      "sha256": "bad6614499a52fee988acbb43c666928d9180c6b47f9e31d7267713388016a0a",
+      "duration_seconds": 15.92
+    }
+  ],
+  "approved_unchanged": [
+    {
+      "wav": "tasks-11_058__02-male.wav",
+      "sha256": "a4e2e5c9152f3d939d81e0ee83ac8809259a389b4692472b3704f1362efb6780",
+      "approval_date": "2026-12-31"
+    }
+  ]
+}
