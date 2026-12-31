@@ -2623,14 +2623,16 @@
   function toggleMainVoice() {
     if (!window.VoiceAudio) return;
     const tag = mainVoiceTag();
-    if (tag && window.VoiceAudio.playingTag() === tag) { window.VoiceAudio.stop(); return; }
+    if (tag && window.VoiceAudio.playingTag() === tag) { window.VoiceAudio.pause(); return; }
+    if (tag && window.VoiceAudio.pausedTag() === tag) { window.VoiceAudio.resume(); return; }
     if (tag === "story" || tag === "hint-slides") { speakCurrent(true); return; }
     const box = lastVoiceBox();
     if (box) playVoiceBox(box);
   }
   function playVoiceBox(el) {
     const tag = boxVoiceTag(el);
-    if (window.VoiceAudio.playingTag() === tag) { window.VoiceAudio.stop(); return; }
+    if (window.VoiceAudio.playingTag() === tag) { window.VoiceAudio.pause(); return; }
+    if (window.VoiceAudio.pausedTag() === tag) { window.VoiceAudio.resume(); return; }
     const texts = voicedTexts(el), lang = voiceLang();
     window.VoiceAudio.whenReady(lang, () => window.VoiceAudio.playSequence(lang, texts, tag));
   }

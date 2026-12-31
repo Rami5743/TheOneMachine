@@ -55,6 +55,19 @@
   function onChange(fn) { listeners.push(fn); }
   function notify() { listeners.forEach((fn) => { try { fn(); } catch (e) { /* ignore */ } }); }
   function playingTag() { return current && !current.paused ? currentTag : null; }
+  // Pause keeps the place: resume() carries on from the same word (and a dialog
+  // read as a sequence goes on to its next piece afterwards).
+  function pausedTag() { return current && current.paused && !current.ended ? currentTag : null; }
+  function pause() {
+    if (current && !current.paused) { current.pause(); notify(); }
+  }
+  function resume() {
+    if (!current || !current.paused) return false;
+    const p = current.play();
+    if (p && typeof p.catch === "function") p.catch(() => {});
+    notify();
+    return true;
+  }
 
   function stop() {
     token += 1;
@@ -141,5 +154,5 @@
   }
 
   load(window.I18N && window.I18N.isEn() ? "en" : "he");
-  window.VoiceAudio = { speak, play, playSequence, whenReady, stop, stopAuto, lookup, load, norm, isPlaying, setFemale, onChange, playingTag };
+  window.VoiceAudio = { speak, play, playSequence, whenReady, stop, stopAuto, lookup, load, norm, isPlaying, setFemale, onChange, playingTag, pausedTag, pause, resume };
 })();
