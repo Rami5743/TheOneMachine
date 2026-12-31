@@ -3953,23 +3953,15 @@
     return String(text).replace(SPEAKER_PREFIX, "");
   }
 
-  // The recorded narration (js/voice-audio.js, one Azure voice per character)
-  // when a file was made for this text; the browser's own speech otherwise.
+  // The recorded narration (js/voice-audio.js) when a file was made for this
+  // text. A text with no recording stays silent: the browser's own speech is
+  // never used.
   function speak(text) {
     if (!state.soundOn || !text) return;
     stopSpeech();
     const english = Boolean(window.I18N && window.I18N.isEn());
     const said = english ? narrationText(window.I18N.tr(text)) : narrationText(text);
-    const browserSpeech = () => {
-      if (!("speechSynthesis" in window)) return;
-      const u = new SpeechSynthesisUtterance(said);
-      u.lang = english ? "en-US" : "he-IL";
-      u.rate = 0.9;
-      u.pitch = 1;
-      window.speechSynthesis.speak(u);
-    };
-    if (window.VoiceAudio) window.VoiceAudio.speak(english ? "en" : "he", said, browserSpeech);
-    else browserSpeech();
+    if (window.VoiceAudio) window.VoiceAudio.speak(english ? "en" : "he", said);
   }
 
   function setState(patch, shouldSpeak = false) {
