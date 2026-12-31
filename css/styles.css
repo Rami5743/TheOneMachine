@@ -1667,6 +1667,13 @@ button { font: inherit; }
 .dialog-card-large .dialog-body {
   flex: 1 1 auto;
   min-height: 0;
+  /* A long text (the refusal: "חבל מאוד…") shrinks on a short screen so the
+     whole of it shows; it scrolls only below the smallest size. */
+  font-size: clamp(0.82rem, min(2.55vh, 3.7vw), calc(var(--dialog-text) * 1.12));
+}
+@media (max-height: 760px), (max-width: 520px) {
+  .dialog-card-large { padding: 18px clamp(18px, 3vw, 34px); gap: 12px; }
+  .dialog-card-large .dialog-body p { margin-block: 0 0.55em; }
 }
 .dialog-card-large .dialog-actions {
   flex: 0 0 auto;
@@ -6802,3 +6809,6 @@ html[lang|="en"] .expl-truth-table td.expl-tt-sep {
 .voice-box-btn.icon-btn:hover { opacity: 1; }
 
 .voice-box-btn.voice-box-btn-out { top: -13px; inset-inline-start: -13px; }
+/* A dialog that opens straight on its text (no title) leaves a strip at the
+   top for the play button, so it never covers the first words. */
+.dialog-card:not(:has(> .dialog-title)):has(> .voice-box-btn) { padding-top: 48px; }
