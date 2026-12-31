@@ -1,0 +1,53 @@
+{
+  "batch": "solutions-2-final-qa-retakes",
+  "expected": 5,
+  "available": 5,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "solutions-2_003__02-shared.wav": {
+      "sha256": "169f24978d6bca36ba99b7f6bc15e6a8921b5a92a7c20c9deb0e00bc98a233cd",
+      "bytes": 149324,
+      "duration": 3.11,
+      "peak": 0.83721923828125,
+      "rms": 0.14203938841819763
+    },
+    "solutions-2_004__02-single.wav": {
+      "sha256": "18b6be53ec8c44d19f8da005701aadcf3e08d8c001c3d389a7ef4b89fb2bde01",
+      "bytes": 381164,
+      "duration": 7.94,
+      "peak": 0.85638427734375,
+      "rms": 0.1468459963798523
+    },
+    "solutions-2_006__01-single.wav": {
+      "sha256": "c1fb8d9584604215d23e731b72b9bba96f17cde5ecd5b7258b5850a6ba353ed5",
+      "bytes": 475724,
+      "duration": 9.91,
+      "peak": 0.838134765625,
+      "rms": 0.1263321489095688
+    },
+    "solutions-2_007__01-single.wav": {
+      "sha256": "98d58dfb0839d431fbcb1294f63c1cd719a213d327e1e99fca1368a8bf414753",
+      "bytes": 594764,
+      "duration": 12.39,
+      "peak": 0.90692138671875,
+      "rms": 0.1585833579301834
+    },
+    "solutions-2_043__02-single.wav": {
+      "sha256": "d7045230fbea20c57cfa46cfb535b308b0c73cd965dcf4d55c3170be57fe02f0",
+      "bytes": 218924,
+      "duration": 4.56,
+      "peak": 0.88836669921875,
+      "rms": 0.15176686644554138
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "SHA256SUMS.txt",
+    "solutions-2_niqqud.txt"
+  ],
+  "checksum_count": 5,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
