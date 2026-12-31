@@ -1,0 +1,1047 @@
+{
+  "scope": "Provisional review selection only; not approved or installed. Evidence is independent ASR and acoustic screening, not human listening. All alternatives remain in original source archives.",
+  "group": "hints-1",
+  "count": 104,
+  "wav": [
+    {
+      "wav": "hints-1_001__01-single.wav",
+      "source": "הקבוצה הבאה: Add4 שמחבר את שתי הקבוצות הבאות יחד עם הנשיאה שקיבלנו מקבוצת האחדות (דרך כניסת הנשיאה שלו).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "2299cebe6980bd08951f2c782b034ae1bc1079fc595ec64bb08ac8c29a6d81f6",
+      "duration": 8.56,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_001__02-single.wav",
+      "source": "הסכום שלו הוא הקבוצה הבאה של התוצאה, והנשיאה שלו ממשיכה כלפי מעלה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "5ea91468047afdaf2edca48eb897c5efed02b95ebc4e65d3cb23cefb6d653fbf",
+      "duration": 5.017,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_002__01-female.wav",
+      "source": "נסי להשתמש ב־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "ef5ccf83fa519f83b8b1327043322d13176fa8e25d0a4576552f152071e4523d",
+      "duration": 1.77,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_002__01-male.wav",
+      "source": "נסה להשתמש ב־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "6eb2e2640b96502554e14feef9f548b989f59a316813ce77e3ee0cf78875af73",
+      "duration": 1.7,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_003__01-female.wav",
+      "source": "את יכולה לחבר את הכניסה של ה־נוֹט לשתי רגלי ה־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "ac7df8041a933e941d3f383e9f299e419ab990420db0c310ff62592dd37ab5be",
+      "duration": 4.22,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_003__01-male.wav",
+      "source": "אתה יכול לחבר את הכניסה של ה־נוֹט לשתי רגלי ה־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "0c27c16d1385e13a0550d61cfebf35ac3ca0ba9a909d50aa102e33c31772d44d",
+      "duration": 3.756,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_004__01-female.wav",
+      "source": "חשבי על הקשר בין And ל־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "8cb16397c406f07a865921f4c8cf3e270ea91dd982a416274deb91b796a87ee9",
+      "duration": 3.01,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_004__01-male.wav",
+      "source": "חשוב על הקשר בין And ל־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "0ba70004f8f05c6bb8387c7fc6b67f2ffafdf7067a760acd5f88a9402cfc4405",
+      "duration": 3.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_005__01-single.wav",
+      "source": "אם Nand נותן תשובה הפוכה מ־And, אז גם And נותן תשובה הפוכה מ־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "65e3a1413bcad2b0cf57f94d998410e8bd78a3cebe2341e2efde907193911412",
+      "duration": 5.52,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_006__01-female.wav",
+      "source": "את יכולה קודם לבצע Nand על שתי הכניסות ואז לראות איך את מטפלת בתוצאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "a0fe00f7a3814d3e2ad6e75f08c2961ecd75043c016907b00c79230c52105636",
+      "duration": 5.54,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_006__01-male.wav",
+      "source": "אתה יכול קודם לבצע Nand על שתי הכניסות ואז לראות איך אתה מטפל בתוצאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "659b4925a226ccf25fa7b4f887a9b8e4104947a659ee6c6ec195089d40a80cc3",
+      "duration": 5.61,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_007__01-female.wav",
+      "source": "זה נותן תוצאה הפוכה ממה שאת צריכה, עכשיו נותר רק להפוך אותה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "cdfb5cae67607a374c34710c3653122b5a2a4692f92341f83938d8da35194002",
+      "duration": 4.37,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_007__01-male.wav",
+      "source": "זה נותן תוצאה הפוכה ממה שאתה צריך, עכשיו נותר רק להפוך אותה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "e9ef6eb1ef701a35777b3e662daa3c8692912a6d0bc1629a42994986a3d36aab",
+      "duration": 4.05,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_008__01-shared.wav",
+      "source": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "d9f4570bb447fe8e220fc87febef23167148836d5ff3c618ed08b708953c2adb",
+      "duration": 4.84,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_008__02-shared.wav",
+      "source": "גם Nand מוציא 0 רק במקרה אחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "c71aa16854e74bd40890bae2bdd0897b562370ab8f00eeec03f2f686faf29c7a",
+      "duration": 3,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_008__03-female.wav",
+      "source": "אולי תשתמשי ב־Nand כדי לבנות את Or.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "616e72a70468cc19b4fd3a45c2e104bd3d9ee03da1e2a23a269ae63535261294",
+      "duration": 2.84,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_008__03-male.wav",
+      "source": "אולי תשתמש ב־Nand כדי לבנות את Or.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "80dd0f3e7d83a4fcdb0678dbba9968a2975abce2d547f87c6104e9985cdb7a6e",
+      "duration": 2.65,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_008__04-shared.wav",
+      "source": "כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "a464b953274be6990958211e758d8a59440332a603efedf11735e9f01d15cb02",
+      "duration": 7.76,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_009__01-female.wav",
+      "source": "כיוון מחשבה 1: חשבי מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "ff1ce461798df651ed93a7aa5c14839cb880a6a8a615d7693e4b6beb2006f788",
+      "duration": 6.69,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_009__01-male.wav",
+      "source": "כיוון מחשבה 1: חשוב מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "b9cd80625f775c90a1e82fd42a3c11aff90419f4e280cd7bd410026f3fd7cb18",
+      "duration": 5.79,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_009__02-shared.wav",
+      "source": "מה הקשר בין המקרים?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "efef384a4b95c1272d83937036105c83d8b12c949f8a1ab6cc134b8765a15dcd",
+      "duration": 1.64,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_010__01-single.wav",
+      "source": "כיוון מחשבה 1: מה צריך להכניס ל־Nand כדי שהוא ייתן את התוצאה שה־Or צריך לתת?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "e2ed7773e2a5ee0933521b7145ca0be4be969c3183c11647017850d31cb83d22",
+      "duration": 6.79,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_011__01-female.wav",
+      "source": "אולי יהיה לָךְ יותר נוח אם תבצעי נוֹט לכל אחת מהכניסות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes/",
+      "sha256": "8cecc9996bb6b4340c437b219c46f32084b6202d1ff734a9fdbf04a5f32df169",
+      "duration": 4.49,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_011__01-male.wav",
+      "source": "אולי יהיה לְךָ יותר נוח אם תבצע נוֹט לכל אחת מהכניסות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "fe08e7cd1eed7acac78c1691499cae690625978eceab64dd664b48ccf453c181",
+      "duration": 4.36,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_011__02-female.wav",
+      "source": "ככה תוכלי לבדוק מתי שתיהן 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "49a3d031588c6838152fce438a5dbda21d8346b9c0617ff3dce869afe7e79e73",
+      "duration": 2.42,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_011__02-male.wav",
+      "source": "ככה תוכל לבדוק מתי שתיהן 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "c6dee9978daf71da9755deab16d608016d72cfa9b3ee018c0841525c12bbea74",
+      "duration": 3.04,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__01-female.wav",
+      "source": "כיוון מחשבה 1: את כבר יודעת לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "253b0a906c246ee34d7b1b133b3eec7b0d18989a5b91ea9a3f33a443d976bad5",
+      "duration": 7.43,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__01-male.wav",
+      "source": "כיוון מחשבה 1: אתה כבר יודע לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "c2a61c3c7f6d6241065aa920ccf0532d748d4afd3ba742828351b9816c1a51c6",
+      "duration": 7.216,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__02-female.wav",
+      "source": "ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "4066c6396c5b381f9a5f903d79d7575a1871e5c3c87d54750cb83a0cbb9c4e0a",
+      "duration": 3.3,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__02-male.wav",
+      "source": "ואתה יודע איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "f620e16ba1c9ce3902bc980137ec32e98c6ce0542f61d09f3d4f00ff25147ed7",
+      "duration": 4.18,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__03-female.wav",
+      "source": "נסי לשלב את הדברים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "51812c9e3697bc5350db606fdf65323dc0d775133de49f52cc1c396c4ffcc580",
+      "duration": 1.77,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__03-male.wav",
+      "source": "נסה לשלב את הדברים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "19505145b93d5995ba78a68229cdee4750216cb00f1d9acd87d002bc43680271",
+      "duration": 1.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__04-female.wav",
+      "source": "כיוון מחשבה 2: נסי להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "42b9814cec5875e4bbc7c2ed0d5e51b5b15e8ef4f48990cf7a42c018473cac65",
+      "duration": 9.11,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__04-male.wav",
+      "source": "כיוון מחשבה 2: נסה להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "ba9ffab76845830c79b7044d24b90106c8382164d62619c840bcd4fe55570976",
+      "duration": 9.12,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__05-female.wav",
+      "source": "בסוף את צריכה להוציא 1 כאשר אחד מהמקרים מתקיים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "1e787858502d72106f3af8da51a7ae8b594f8dfeb5c8bc1f0eb3f7a708807465",
+      "duration": 3.53,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_012__05-male.wav",
+      "source": "בסוף אתה צריך להוציא 1 כאשר אחד מהמקרים מתקיים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "3518e02b2d782a92ff314bd0e659311b7faa2c2370ed62b77481397523a2ac97",
+      "duration": 4.05,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_013__01-female.wav",
+      "source": "נסי להשתמש ב־And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "bda6efa267e379268d9fe0ab94d82029bf197f43aca31244cbf1a932181b3259",
+      "duration": 1.81,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_013__01-male.wav",
+      "source": "נסה להשתמש ב־And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "eb4b454018ad16f77c32bb1812ccc455ecdbe9dedb61df223cfffd1dac6a6980",
+      "duration": 1.94,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_014__01-female.wav",
+      "source": "את יכולה לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "f707aa5e2efd599e1b71ec3b17851e502d0f6d37f58b4f2ab611ea525174865f",
+      "duration": 4.88,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_014__01-male.wav",
+      "source": "אתה יכול לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "552bfbf1777fb090d06f42de9adcfa297c3baf1b026f139fe9dc33a275b16be1",
+      "duration": 4.87,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_015__01-female.wav",
+      "source": "את צריכה ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "d723ce7b822ad827eada358c745bbc87b31e967c56db85bfbceccae4974cac61",
+      "duration": 6.59,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_015__01-male.wav",
+      "source": "אתה צריך ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "8961e25cb2fd2de0480073f160b3207d47e308f19e00205b0773070b0ca50b5a",
+      "duration": 5.74,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_016__01-female.wav",
+      "source": "עָשִׂיתְ כבר את And3Way.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "8a8545f61c4d87bf3648b960f161988d961327d8ec93a829c4a6b5afb795b9ec",
+      "duration": 1.78,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": "תעתיק And3Way לא זוהה היטב באף טייק; בדיקת אוזן."
+    },
+    {
+      "wav": "hints-1_016__01-male.wav",
+      "source": "עָשִׂיתָ כבר את And3Way.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "80f39892178c8b3f80c501b8ac628f12cf709c3e2ba59299d581e0f6c6603555",
+      "duration": 1.49,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": "תעתיק And3Way לא זוהה היטב באף טייק; בדיקת אוזן."
+    },
+    {
+      "wav": "hints-1_016__02-shared.wav",
+      "source": "זה ממש דומה, רק עם Or במקום And ו־4 במקום 3.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "b159297b9f9fc97c41a077d3ab266179cecc048cc90e8af84abb5f6bf3e4be9a",
+      "duration": 4.69,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_017__01-female.wav",
+      "source": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא רָאִיתְ קודם.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "063a6d266606a9767590e4f670e385e8ae786db5ac850c28518252917157ab8e",
+      "duration": 4.34,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_017__01-male.wav",
+      "source": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא רָאִיתָ קודם.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "cd825c297b7b251d1ff1e71797e802e5dafd2aba5d9410c272f0b6723dd1b045",
+      "duration": 3.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_017__02-female.wav",
+      "source": "אבל למעשה את יכולה לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "72983e5651999a1f49a50cb99cdb24caa2a5c004ff6d5c0617a890b7fb73a2c9",
+      "duration": 5.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_017__02-male.wav",
+      "source": "אבל למעשה אתה יכול לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "e57d2994041f929a5bb06f5067bf98effbd1ebead787f89bd06facb3e6683316",
+      "duration": 5.73,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_018__01-female.wav",
+      "source": "רוֹצָה להכין לכרטיס טבלת אמת?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "e6b62aaf8f112d7209d483d9ec4b52de3d3dc468e2e6ffef673d31ba5a50720a",
+      "duration": 2.2,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_018__01-male.wav",
+      "source": "רוֹצֶה להכין לכרטיס טבלת אמת?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "5fd792ecae2a453cd14573d19df9ee7986ced07a3ff013aef9e1546c15878aac",
+      "duration": 2.12,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_018__02-female.wav",
+      "source": "שימי לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "ca3d1f8a3ff60b2e8ccb9ec902c72ff6c0f2d45ad3e529d41999ddcab6b0a307",
+      "duration": 4.7,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_018__02-male.wav",
+      "source": "שים לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "345f84a63942ec113981a66d611b73cb182b68e3fb061759ad4a722032938f49",
+      "duration": 4.556,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_018__03-shared.wav",
+      "source": "אבל עדיין יש רק 4 שורות, כי יש 4 אפשרויות בכניסה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p01-p02/",
+      "sha256": "8d3188e9b9b8bd5dc81933f9b8a335eefbcf351ed5f6ba3b03ab62fbb07b7eca",
+      "duration": 4.39,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_019__01-female.wav",
+      "source": "את צריכה עזרה בהכנת טבלת האמת?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "68546e58ac5359492f6864d513c4185d6e4a62fc77fbad5efffad2edc1d1e892",
+      "duration": 2.46,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_019__01-male.wav",
+      "source": "אתה צריך עזרה בהכנת טבלת האמת?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "4e544cb9614ccd6bb1b59befc3ffc3ce72a88626c495e9b19e2068e2314d3b96",
+      "duration": 2.67,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_019__02-female.wav",
+      "source": "(אם תלחצי על כן זה ימחק את כל מה שֶׁכָּתַבְתְּ בטבלה).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "fb1f75837ee36100fde90bd3cfae4254fa8dc18957e36e1d3891d3edc383e558",
+      "duration": 3.35,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_019__02-male.wav",
+      "source": "(אם תלחץ על כן זה ימחק את כל מה שֶׁכָּתַבְתָּ בטבלה).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "5e7ab6fe27ea38871c87042b879a3604902485578d3e021bb2b89b0e49087a74",
+      "duration": 3.82,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_020__01-female.wav",
+      "source": "את צריכה עוד עזרה עם טבלת האמת?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "14083271369d4e1f71e35a1f7f08892298379a0fe9e3256a336a3173c70912aa",
+      "duration": 2.31,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_020__01-male.wav",
+      "source": "אתה צריך עוד עזרה עם טבלת האמת?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "7dbef04e675739d3fed00aaba19684cb5225c2398aa7e346adb7088dee8d858c",
+      "duration": 2.36,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_021__01-female.wav",
+      "source": "תפצלי את הכניסה ל-4 קַבֶּלִים נפרדים, תפעילי את ה-Notים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "94307bf36882b3298a6c2f416aca4bde65092acb786bc05a66326aef830149c3",
+      "duration": 8.88,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_021__01-male.wav",
+      "source": "תפצל את הכניסה ל-4 קַבֶּלִים נפרדים, תפעיל את ה-Notים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "f92252de510f82161ca1eb1f3098e70649dac11836f99905bb207f370e4d22f8",
+      "duration": 8.52,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_022__01-female.wav",
+      "source": "את יכולה להשתמש ב-נוֹט4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "49796c482ef16d939e8bbbb45b3ac519822980ad9a26d1c6aec2fe4d1bfc1200",
+      "duration": 2.12,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_022__01-male.wav",
+      "source": "אתה יכול להשתמש ב-נוֹט4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "d775f8e9b5e2388b6f627d10de35251e41c92274975a9bde407a5c248a81e12b",
+      "duration": 2.11,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_023__01-female.wav",
+      "source": "את יכולה לפצל את הכניסה ל-4 בַּסִים ברוחב 4 כל אחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "f5274c816f69f32548c7227dfc894ced5b9f304ba6f404a30d43ac61bfd2c9f0",
+      "duration": 4.63,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_023__01-male.wav",
+      "source": "אתה יכול לפצל את הכניסה ל-4 בַּסִים ברוחב 4 כל אחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "c48bbaff74d8e344be72f9a39ff56936e31d4c8b7933ef997acb9cea213925b9",
+      "duration": 4.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_023__02-female.wav",
+      "source": "אחר כך זה ממש דומה ל-נוֹט4 רק שאת משתמשת ב-נוֹט4 במקום ב-נוֹט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "f701a4292125fa777f8a166f0a167a122e84c1b9e83f9664a7caf5b3e68d58a8",
+      "duration": 5.19,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_023__02-male.wav",
+      "source": "אחר כך זה ממש דומה ל-נוֹט4 רק שאתה משתמש ב-נוֹט4 במקום ב-נוֹט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "dbbe115b6ec3870157ed1ed268f0d766671a71e268bf7f48837c2df959f40645",
+      "duration": 5.64,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_024__01-single.wav",
+      "source": "זה דומה ל-נוֹט4 רק שצריך להשתמש ב-And במקום ב-נוֹט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "c4533683bb001370a75f0fe255d699af5bf76c49d6dff935eef232bf0ddaa63c",
+      "duration": 4.61,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_025__01-female.wav",
+      "source": "שימי לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes/",
+      "sha256": "95da009b5535954465ec801ef8375cd6d0a62baa4daea1df90bd8b06abc39fee",
+      "duration": 6.284,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_025__01-male.wav",
+      "source": "שים לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "90ef39302c2d3500f351dc96f1b4143027d245cbfbd4cb290a2c2529847c2cba",
+      "duration": 5.14,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_026__01-female.wav",
+      "source": "תפצלי את הכניסות ל-4 קַבֶּלִים נפרדים, תפעילי את ה-Andים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "7769838423ddb36a9ad859d42b4b996eb21e64a351955a532b922f88029d310e",
+      "duration": 9.09,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_026__01-male.wav",
+      "source": "תפצל את הכניסות ל-4 קַבֶּלִים נפרדים, תפעיל את ה-Andים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "772eac1ee2c9ba98e726f712e7c51b47a56082b25d754acf47ead512182930d6",
+      "duration": 9.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_027__01-female.wav",
+      "source": "את יכולה להשתמש ב-And4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "9e26a1933e369cfee0ce83eeef9d666a570ac1944adb2d25e0aaef80b18abdf5",
+      "duration": 2.13,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_027__01-male.wav",
+      "source": "אתה יכול להשתמש ב-And4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "207fe3811ba2334896bd85cccad51bb03b5ad270c6ccdd2814e00bd5ebd42944",
+      "duration": 1.88,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_028__01-female.wav",
+      "source": "את יכולה לפצל כל אחת מהכניסות ל-4 בַּסִים ברוחב 4 כל אחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "bd839bdfc63b18280c209f37e71f6cfbb11c4cb6d4c91545358a972a2c4cdeaa",
+      "duration": 4.88,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_028__01-male.wav",
+      "source": "אתה יכול לפצל כל אחת מהכניסות ל-4 בַּסִים ברוחב 4 כל אחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "02a43de4b51d1266abafe45c1a8b053087138a35ea388e315722e200db0f49fc",
+      "duration": 5.39,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_028__02-female.wav",
+      "source": "אחר כך זה ממש דומה ל-And4 רק שאת משתמשת ב-And4 במקום ב-And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "fed99e51a7e5942529b8c1fa7ead673a865c3224aaca79b9d40c81990afb2eea",
+      "duration": 4.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_028__02-male.wav",
+      "source": "אחר כך זה ממש דומה ל-And4 רק שאתה משתמש ב-And4 במקום ב-And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "d8b21d0ff8c3cf359fa05c268a543019cd71bfa9f717e2047576a86ad207b5d5",
+      "duration": 4.84,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_029__01-single.wav",
+      "source": "זה דומה ל-And4 רק שצריך להשתמש ב-Or במקום ב-And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes/",
+      "sha256": "164db45fdf331c98026f0e75df8ee518d82a52f316417f1037837559b2225b1e",
+      "duration": 4.81,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_030__01-female.wav",
+      "source": "שימי לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "5838dcb81b3cd57c7f9c5f281e22a04c0299cb7110c532255ad09a6c414a5059",
+      "duration": 5.71,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_030__01-male.wav",
+      "source": "שים לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "935db3f5d1e854cc30412f73dc23c2b81db4b04ad0c39bc9dd0d8215e75db8b7",
+      "duration": 5.13,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_031__01-female.wav",
+      "source": "תפצלי את הכניסות ל-4 קַבֶּלִים נפרדים, תפעילי את ה-Orים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "d5c9b6a514c23d0b46968871cd0ab256e0eef3ce5293e60a969b7143d340ab88",
+      "duration": 9.12,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_031__01-male.wav",
+      "source": "תפצל את הכניסות ל-4 קַבֶּלִים נפרדים, תפעיל את ה-Orים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "28ac53ba72f1fc4b601210da78133e72d6673090dd07da54ad0056a9a12a5290",
+      "duration": 8.59,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_032__01-shared.wav",
+      "source": "היציאה צריכה להיות 1 אם לפחות ביט אחד דלוק.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "9027a2b45c65f2e9006a4baa9550a3cba6c1f2ac4fe4d20d34342c680aa1ec9f",
+      "duration": 4.22,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_032__02-female.wav",
+      "source": "האם בָּנִיתְ כרטיס שעושה משהו דומה בעבר?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "d9b6f194d32531915b515bbb03c8920f05924297b5d60190ac3187adc49b2cb2",
+      "duration": 2.98,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_032__02-male.wav",
+      "source": "האם בָּנִיתָ כרטיס שעושה משהו דומה בעבר?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "e694ae98914916c4bedde0f23bf5fb0ca6e96f577baf2afe2c28e3e8e062fc6b",
+      "duration": 2.89,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_033__01-single.wav",
+      "source": "אם עושים OR לכל הביטים, מקַבֶּלִים 1 בדיוק כשלפחות אחד מהם דלוק — כלומר בדיוק כשהבַּס שונה מ-0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "47c19d9df2f0bbd8ed0ed4b383d54efeeb908781fe46c0170642fb0817af7135",
+      "duration": 9.17,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_034__01-female.wav",
+      "source": "פצלי את הבַּס ל-4 קַבֶּלִים בודדים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "2115beb2cc05b9f07bd35728d79536a7a9e7838f0193403819ae0029d4c59cbf",
+      "duration": 2.75,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_034__01-male.wav",
+      "source": "פצל את הבַּס ל-4 קַבֶּלִים בודדים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "84b3da8e7d0777a8ddcc3fa3ec6361bd29cc8f293eb4f1333ebe0b0a1319b56d",
+      "duration": 2.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_034__02-female.wav",
+      "source": "זה יכול לעזור לָךְ להשתמש ב-OR",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "866342d9c860bef9015fa6c6cd8f1c76146e7b448a35ef1a1e83d68e030f6785",
+      "duration": 2.34,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_034__02-male.wav",
+      "source": "זה יכול לעזור לְךָ להשתמש ב-OR",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "545876bfdc98749dddfda420782ddd0b2f7c2ba80cde61ed3128cc30ffaa72b4",
+      "duration": 2.16,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_035__01-single.wav",
+      "source": "לפצל את הבַּס ל-4 קַבֶּלִים בודדים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "73fe1c538d5edd62904051403da2c04d4e8c263fd8bf739a01125842ea8f404f",
+      "duration": 2.53,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_036__01-female.wav",
+      "source": "את יכולה להשתמש ב-Or4way",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "ce029e5aeb0f3fb2a6c7e51de95037a16aa9cafa427d02a3380c89312b8b04a3",
+      "duration": 2.24,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_036__01-male.wav",
+      "source": "אתה יכול להשתמש ב-Or4way",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "15187e8bf2ed6d39d99a4e9699811bafa15e4aaad55a7e2b8068535a52fdd7f7",
+      "duration": 2.87,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_037__01-female.wav",
+      "source": "את יכולה להשתמש ב-≠0_4 שכבר בָּנִיתְ.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "15b08a440374e563f0445aab14bd02aa88a135e7542a175fe435ee0b3396cef7",
+      "duration": 4.15,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_037__01-male.wav",
+      "source": "אתה יכול להשתמש ב-≠0_4 שכבר בָּנִיתָ.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "f3804a9e60ede8ddd0d21ba041643aa06d96d2f0ddf6bee015fda3e58bd7fc9f",
+      "duration": 3.98,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_038__01-female.wav",
+      "source": "פצלי את הכניסה ל-4 בַּסִים ברוחב 4, כך תוכלי להשתמש ב-≠0_4",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "c6586cfb91ba6d27a91439f36b513ca195a4ccfee7e9db1d3fe3e31132791d85",
+      "duration": 6.18,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_038__01-male.wav",
+      "source": "פצל את הכניסה ל-4 בַּסִים ברוחב 4, כך תוכל להשתמש ב-≠0_4",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "663145976e0223668128b3f56ed9ddc7661bb062fd2d125d127e60862eed581c",
+      "duration": 6.77,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_039__01-single.wav",
+      "source": "לפצל את הכניסה ל-4 בַּסִים ברוחב 4",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "0da5e9d973ecb19c3c5993081681414a2e7d7cea070199d9473b957f85e7f744",
+      "duration": 3.27,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_040__01-female.wav",
+      "source": "את יכולה להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-card-name-retake/",
+      "sha256": "b19decaa8cd63d98f8d9757c005e0bf09096a94887fc5ca702a0caaba10e7ba2",
+      "duration": 5.51,
+      "alternate_count": 2,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_040__01-male.wav",
+      "source": "אתה יכול להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "95d7c4a0791bbb66d6572f6373f0eac9ccfccb9303dc831850f7d88af43ef90f",
+      "duration": 4.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_041__01-female.wav",
+      "source": "הפעילי ≠0_4 על כל אחת מהיציאות של המפצל",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes/",
+      "sha256": "bfa835ad7e0837199082f40f3a3fc634053363ff31c11eafabbb02074ac54f9d",
+      "duration": 5.37,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "hints-1_041__01-male.wav",
+      "source": "הפעל ≠0_4 על כל אחת מהיציאות של המפצל",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-p03-p05/",
+      "sha256": "52507b7a158f0a9cd545354f6182f6708d9cabe1213aef523e79241f22596f67",
+      "duration": 5.35,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    }
+  ]
+}
