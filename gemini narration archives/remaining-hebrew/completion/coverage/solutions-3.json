@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 109,
   "available": 109,
-  "alternate_takes": 0,
+  "alternate_takes": 3,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -19,6 +19,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/technical-audit.json",
       "available": 59,
       "checksum_count": 59,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "solutions-3-final-qa-retakes",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-final-qa-retakes/technical-audit.json",
+      "available": 3,
+      "checksum_count": 3,
       "checksum_mismatches": []
     }
   ],
@@ -61,6 +68,12 @@
         "sha256": "78a190de49e609923dd97d9307743415d9d2278b1f3bf090c394f1858bd7d81c",
         "duration": 8.59,
         "bytes": 412364
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-final-qa-retakes",
+        "sha256": "084fb65745d1b94ae338042799989267878639a568498a3c1485f539d9faf4e1",
+        "duration": 8.53,
+        "bytes": 409484
       }
     ],
     "solutions-3_013__01-single.wav": [
@@ -621,6 +634,12 @@
         "sha256": "e965ce419df18bd5e642017eece7226f3cc70ea722a74576db3c7b5519175030",
         "duration": 6.42,
         "bytes": 308204
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-final-qa-retakes",
+        "sha256": "f46a13986499c00a8443cb701c8e89d243bc5851462871e18b3cc410d37c0e24",
+        "duration": 7.11,
+        "bytes": 341324
       }
     ],
     "solutions-3_032__01-single.wav": [
@@ -797,6 +816,12 @@
         "sha256": "b9ca544c187cb6262a7c95f56f526c077637fca620ec708491703b189a377caf",
         "duration": 5.43,
         "bytes": 260684
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-final-qa-retakes",
+        "sha256": "8f7f5b2c5ace9ee9ad523b5020139dae16e277fe306a7e0afb5288f98d11b5f0",
+        "duration": 4.76,
+        "bytes": 228524
       }
     ],
     "solutions-3_048__02-single.wav": [
