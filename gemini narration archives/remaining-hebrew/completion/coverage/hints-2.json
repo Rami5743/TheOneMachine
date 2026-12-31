@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 93,
   "available": 93,
-  "alternate_takes": 0,
+  "alternate_takes": 3,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -19,6 +19,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/hints-2-for-review/hints-2-p03-p04/technical-audit.json",
       "available": 43,
       "checksum_count": 43,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "hints-2-final-qa-retakes",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/hints-2-for-review/hints-2-final-qa-retakes/technical-audit.json",
+      "available": 3,
+      "checksum_count": 3,
       "checksum_mismatches": []
     }
   ],
@@ -157,6 +164,12 @@
         "sha256": "d9081083cc7a346c69a297f045fb13342d47a3c22df870c2e8972e063916a156",
         "duration": 4.29,
         "bytes": 205964
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-2-for-review/hints-2-final-qa-retakes",
+        "sha256": "b2f1eb0e1106b58a7a0f8f2e6776a0bc38ed755e7518968d704a1538bad0d249",
+        "duration": 4.55,
+        "bytes": 218444
       }
     ],
     "hints-2_008__01-female.wav": [
@@ -677,6 +690,12 @@
         "sha256": "10e229efde30ebc397942bff8c4d38433c7c76a23092e5cba35d213f075c2a95",
         "duration": 7.88,
         "bytes": 378284
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-2-for-review/hints-2-final-qa-retakes",
+        "sha256": "90189d2a0dc9a0becd5b25b53f4b8350bceafc34f571298dafe461bb05955268",
+        "duration": 7.62,
+        "bytes": 365804
       }
     ],
     "hints-2_031__01-female.wav": [
@@ -717,6 +736,12 @@
         "sha256": "6f6f0faa2a29ac2338f216f5f095f1deb24ff3a0c6f1cb01fb537e2ddb608b65",
         "duration": 4.05,
         "bytes": 194444
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-2-for-review/hints-2-final-qa-retakes",
+        "sha256": "9f83b4705fde16e75dd67039572135c51cb60462e0451b1e4cabf776ffa7f924",
+        "duration": 3.13,
+        "bytes": 150284
       }
     ],
     "hints-2_033__01-female.wav": [
