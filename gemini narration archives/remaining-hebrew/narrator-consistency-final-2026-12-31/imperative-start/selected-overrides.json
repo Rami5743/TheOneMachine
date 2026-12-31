@@ -1,5 +1,5 @@
 {
-  "scope": "Two full-sentence retakes awaiting owner review; third flagged original accepted by owner; not installed.",
+  "scope": "Two selected full-sentence retakes and unchanged third clip approved by owner on 2026-12-31; not installed.",
   "voice": "Gemini TTS Erinome",
   "overrides": [
     {
@@ -25,5 +25,6 @@
       "sha256": "a4e2e5c9152f3d939d81e0ee83ac8809259a389b4692472b3704f1362efb6780",
       "approval_date": "2026-12-31"
     }
-  ]
+  ],
+  "approval_date": "2026-12-31"
 }
