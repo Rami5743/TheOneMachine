@@ -1,0 +1,2 @@
+b19decaa8cd63d98f8d9757c005e0bf09096a94887fc5ca702a0caaba10e7ba2  hints-1_040__01-female.wav
+2a72f4b843388d66e29102d999a0b611678b68943fb1a04fdbfde9a3b275e5f0  remaining_hints-1-card-name-retake.zip
