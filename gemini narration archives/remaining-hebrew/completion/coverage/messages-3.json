@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 119,
   "available": 119,
-  "alternate_takes": 2,
+  "alternate_takes": 3,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -26,6 +26,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-wording-retake/technical-audit.json",
       "available": 2,
       "checksum_count": 2,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "messages-3-pronoun-final",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-pronoun-final/technical-audit.json",
+      "available": 1,
+      "checksum_count": 1,
       "checksum_mismatches": []
     }
   ],
@@ -992,6 +999,12 @@
         "sha256": "a131f486e160b9a5ee8a115b8d16c3c5b868616e0656481cad60aa0910f06a18",
         "duration": 1.56,
         "bytes": 74924
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-pronoun-final",
+        "sha256": "0ad8b6756cc30e6a3db23713a78f8e5921c68e0d747c98359263a30fa3f0e91c",
+        "duration": 1.49,
+        "bytes": 71564
       }
     ]
   }
