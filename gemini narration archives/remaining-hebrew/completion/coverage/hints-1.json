@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 104,
   "available": 104,
-  "alternate_takes": 24,
+  "alternate_takes": 25,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -26,6 +26,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-qa-retakes/technical-audit.json",
       "available": 24,
       "checksum_count": 24,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "hints-1-card-name-retake",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-card-name-retake/technical-audit.json",
+      "available": 1,
+      "checksum_count": 1,
       "checksum_mismatches": []
     }
   ],
@@ -566,6 +573,12 @@
         "sha256": "4d30c7fdd1b973deb76644aa9a564d57130f4646425db39651fae5472d4285ec",
         "duration": 4.04,
         "bytes": 193964
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/hints-1-for-review/hints-1-card-name-retake",
+        "sha256": "b19decaa8cd63d98f8d9757c005e0bf09096a94887fc5ca702a0caaba10e7ba2",
+        "duration": 5.51,
+        "bytes": 264524
       }
     ],
     "hints-1_041__01-male.wav": [
