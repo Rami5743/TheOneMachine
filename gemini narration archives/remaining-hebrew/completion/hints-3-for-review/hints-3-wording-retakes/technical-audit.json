@@ -1,0 +1,32 @@
+{
+  "batch": "hints-3-wording-retakes",
+  "expected": 2,
+  "available": 2,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "hints-3_006__01-shared.wav": {
+      "sha256": "6993f0a97d4b886fe23c76439cf1b57bc2e3cb01b1234f261909fad321c221fb",
+      "bytes": 511244,
+      "duration": 10.65,
+      "peak": 0.902923583984375,
+      "rms": 0.1416139155626297
+    },
+    "hints-3_017__01-female.wav": {
+      "sha256": "c303e8b9d8412dab2996359394bff1dc055ebdcacb42aa3845be1542d19d2b4d",
+      "bytes": 179084,
+      "duration": 3.73,
+      "peak": 0.8494873046875,
+      "rms": 0.1659698486328125
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "hints-3_niqqud.txt",
+    "README.txt"
+  ],
+  "checksum_count": 2,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
