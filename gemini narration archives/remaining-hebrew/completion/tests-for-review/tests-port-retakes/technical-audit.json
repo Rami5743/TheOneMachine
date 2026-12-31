@@ -1,0 +1,32 @@
+{
+  "batch": "tests-port-retakes",
+  "expected": 2,
+  "available": 2,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "tests_005__01-single.wav": {
+      "sha256": "a09bcb1a91b2fc14ea1d81029344523939102beb02c195d9726506d487a483fa",
+      "bytes": 351404,
+      "duration": 7.32,
+      "peak": 0.838226318359375,
+      "rms": 0.15484362840652466
+    },
+    "tests_007__01-single.wav": {
+      "sha256": "5c21b1df622cfb8715f9154e1b44bf22057fea27ed0e89c29ededd6b6c7b64c9",
+      "bytes": 333164,
+      "duration": 6.94,
+      "peak": 0.870147705078125,
+      "rms": 0.14061877131462097
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "SHA256SUMS.txt",
+    "tests-port-retakes_vocalized_text.txt"
+  ],
+  "checksum_count": 2,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}
