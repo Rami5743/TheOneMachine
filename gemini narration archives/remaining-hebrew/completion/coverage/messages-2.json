@@ -3,7 +3,7 @@
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 83,
   "available": 83,
-  "alternate_takes": 0,
+  "alternate_takes": 3,
   "missing": [],
   "unexpected": [],
   "batch_audits": [
@@ -19,6 +19,13 @@
       "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-p03-p04/technical-audit.json",
       "available": 33,
       "checksum_count": 33,
+      "checksum_mismatches": []
+    },
+    {
+      "batch": "messages-2-wording-retakes",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-wording-retakes/technical-audit.json",
+      "available": 3,
+      "checksum_count": 3,
       "checksum_mismatches": []
     }
   ],
@@ -445,6 +452,12 @@
         "sha256": "980682b2d21645838d38e4e77718bdfe4cbcb6af4f422e39d608eb380b9680bc",
         "duration": 7.31,
         "bytes": 350924
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-wording-retakes",
+        "sha256": "036f66384e211f02fa92cc8566aea9cb5a1991ffa158c4e4facbd72d16a5e0b0",
+        "duration": 8.24,
+        "bytes": 395564
       }
     ],
     "messages-2_065__02-male.wav": [
@@ -461,6 +474,12 @@
         "sha256": "0bf1101ab59a0be54c4b260bed7774d135e3145faa6cbf2ae4bcc713e7b73823",
         "duration": 6.64,
         "bytes": 318764
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-wording-retakes",
+        "sha256": "ce8912b86ac602449153a564b94173fcd5d9a6f8dadc6404b247d1f5613d9815",
+        "duration": 7.27,
+        "bytes": 349004
       }
     ],
     "messages-2_065__02-female.wav": [
@@ -685,6 +704,12 @@
         "sha256": "677447b4a2ce4f51b2ddba99e435a4a9ed26b63dd7b520c941374c77594e36ac",
         "duration": 1.71,
         "bytes": 82124
+      },
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-2-for-review/messages-2-wording-retakes",
+        "sha256": "39c91e2218cc5977eed1768fdc3bedd379acb314fe7f04a24bb41899c2941b06",
+        "duration": 2.08,
+        "bytes": 99884
       }
     ]
   }
