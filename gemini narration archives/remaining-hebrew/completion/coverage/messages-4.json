@@ -2,60 +2,9 @@
   "group": "messages-4",
   "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
   "expected": 83,
-  "available": 0,
+  "available": 51,
   "alternate_takes": 0,
   "missing": [
-    "messages-4_001__01-single.wav",
-    "messages-4_002__01-male.wav",
-    "messages-4_002__01-female.wav",
-    "messages-4_002__02-single.wav",
-    "messages-4_003__01-single.wav",
-    "messages-4_004__01-single.wav",
-    "messages-4_005__01-single.wav",
-    "messages-4_006__01-single.wav",
-    "messages-4_007__01-single.wav",
-    "messages-4_008__01-single.wav",
-    "messages-4_009__01-single.wav",
-    "messages-4_009__02-single.wav",
-    "messages-4_009__03-single.wav",
-    "messages-4_009__04-single.wav",
-    "messages-4_010__01-single.wav",
-    "messages-4_011__01-single.wav",
-    "messages-4_012__01-single.wav",
-    "messages-4_013__01-single.wav",
-    "messages-4_014__01-single.wav",
-    "messages-4_015__01-single.wav",
-    "messages-4_016__01-single.wav",
-    "messages-4_017__01-single.wav",
-    "messages-4_018__01-single.wav",
-    "messages-4_019__01-single.wav",
-    "messages-4_020__01-single.wav",
-    "messages-4_020__02-single.wav",
-    "messages-4_021__01-single.wav",
-    "messages-4_022__01-single.wav",
-    "messages-4_023__01-single.wav",
-    "messages-4_024__01-single.wav",
-    "messages-4_025__01-single.wav",
-    "messages-4_025__02-single.wav",
-    "messages-4_026__02-single.wav",
-    "messages-4_027__01-single.wav",
-    "messages-4_028__01-single.wav",
-    "messages-4_029__01-single.wav",
-    "messages-4_030__01-single.wav",
-    "messages-4_031__01-single.wav",
-    "messages-4_032__01-single.wav",
-    "messages-4_033__01-single.wav",
-    "messages-4_034__01-single.wav",
-    "messages-4_034__02-single.wav",
-    "messages-4_035__02-single.wav",
-    "messages-4_036__02-single.wav",
-    "messages-4_036__03-single.wav",
-    "messages-4_037__01-single.wav",
-    "messages-4_037__02-single.wav",
-    "messages-4_038__02-single.wav",
-    "messages-4_038__03-single.wav",
-    "messages-4_038__04-single.wav",
-    "messages-4_039__01-single.wav",
     "messages-4_039__02-single.wav",
     "messages-4_040__01-single.wav",
     "messages-4_041__01-single.wav",
@@ -65,8 +14,8 @@
     "messages-4_045__01-single.wav",
     "messages-4_046__01-single.wav",
     "messages-4_047__01-single.wav",
-    "messages-4_048__01-male.wav",
     "messages-4_048__01-female.wav",
+    "messages-4_048__01-male.wav",
     "messages-4_049__01-single.wav",
     "messages-4_050__01-single.wav",
     "messages-4_051__01-single.wav",
@@ -76,10 +25,10 @@
     "messages-4_055__01-single.wav",
     "messages-4_056__01-single.wav",
     "messages-4_057__01-single.wav",
-    "messages-4_058__01-male.wav",
     "messages-4_058__01-female.wav",
-    "messages-4_059__01-male.wav",
+    "messages-4_058__01-male.wav",
     "messages-4_059__01-female.wav",
+    "messages-4_059__01-male.wav",
     "messages-4_060__01-single.wav",
     "messages-4_061__01-single.wav",
     "messages-4_062__01-single.wav",
@@ -90,6 +39,423 @@
     "messages-4_067__01-single.wav"
   ],
   "unexpected": [],
-  "batch_audits": [],
-  "recorded": {}
+  "batch_audits": [
+    {
+      "batch": "messages-4-p01-p02",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02/technical-audit.json",
+      "available": 51,
+      "checksum_count": 51,
+      "checksum_mismatches": []
+    }
+  ],
+  "recorded": {
+    "messages-4_038__03-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "50db933f6b3574b2ce49bbdd5b1632b46b60a0cf0b3b91e92b2e05993a5ea69d",
+        "duration": 5.56,
+        "bytes": 266924
+      }
+    ],
+    "messages-4_038__04-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "023d7b3b0e8670d17e31a9642bdd0d973898d8f8eeea0d3408fe5b6d0ed0bfe5",
+        "duration": 14.59,
+        "bytes": 700364
+      }
+    ],
+    "messages-4_039__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "2f91a4d1b6d0d70c40b48771b1ec2b168a0ca19ba8218d0a2d0534b5d488fa2f",
+        "duration": 9.65,
+        "bytes": 463244
+      }
+    ],
+    "messages-4_029__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "5ef27c4b77ce017d4e996f839a1b73ac72f24e5a8ce40688244440c1d99a5ccb",
+        "duration": 2.06,
+        "bytes": 98924
+      }
+    ],
+    "messages-4_030__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "39b76fa981aaeb946d44e4ef1fbe8d21df3af5410fcec4a971bbb684e3caf5b1",
+        "duration": 2.19,
+        "bytes": 105164
+      }
+    ],
+    "messages-4_031__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "cef0a1dbd8fe9049a2ad3756dc585d8e642c78ebc36ce00737e6c8a0dc553d3b",
+        "duration": 10.12,
+        "bytes": 485804
+      }
+    ],
+    "messages-4_032__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "29a72a8e0c3c5ea11045ccc024ac6876f47e92bfc6fd24e1302457ff9a90860a",
+        "duration": 5.24,
+        "bytes": 251564
+      }
+    ],
+    "messages-4_033__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "880be25fb4baa770dda3945b5bad8b26bf10279cc07af316e187f71fb2701b76",
+        "duration": 10.87,
+        "bytes": 521804
+      }
+    ],
+    "messages-4_034__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "c213092e4830ea0235c52a1b081d310f13925a9692143e6bdcfea291ec008fc5",
+        "duration": 4.58,
+        "bytes": 219884
+      }
+    ],
+    "messages-4_034__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "2a24b44c2b32883ab60e8bf65ba074800789f5468aa844720eef665974d663c0",
+        "duration": 6.71,
+        "bytes": 322124
+      }
+    ],
+    "messages-4_018__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "d95714890e48cfe4ed8c224a4e67014c47503296a82ba89c6ca44b53e1600e8c",
+        "duration": 4.87,
+        "bytes": 233804
+      }
+    ],
+    "messages-4_019__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "45b244382f21f3f513cfe5354526803c66f4c9d7bdea65df460076e44bf7c484",
+        "duration": 8.08,
+        "bytes": 387884
+      }
+    ],
+    "messages-4_020__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "7918f4b408552048845d8fde6983e4582c30666042d4c92acd7e9e9dfbcfb6ab",
+        "duration": 1.57,
+        "bytes": 75404
+      }
+    ],
+    "messages-4_020__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "7a2a610dba966bb29335a62a1b3c01e3746ecec0a7b4433062bb8a0d8264c709",
+        "duration": 3.12,
+        "bytes": 149804
+      }
+    ],
+    "messages-4_021__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "7c74a7a3a872fea564f935ef29598e4e24795a31909e9b3fd10457ce1bbdad91",
+        "duration": 1.7,
+        "bytes": 81644
+      }
+    ],
+    "messages-4_022__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "fb03cd9f2e921beba55ef2706cffe7b93de0040ac5a7c6a1accab711dd2d04a5",
+        "duration": 1.63,
+        "bytes": 78284
+      }
+    ],
+    "messages-4_023__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "ae04e9aef4b93dc742f3812efa9a03256a598218fed13f9ae9370483b364bf66",
+        "duration": 1.58,
+        "bytes": 75884
+      }
+    ],
+    "messages-4_024__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "4db788798c29d8a2b1911548039a0d9ef89f19ace2f22abddc140f417a5a3068",
+        "duration": 2.13,
+        "bytes": 102284
+      }
+    ],
+    "messages-4_025__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "81888e1f35a2bbc2b9042b241457c738dcb6376a67ccff380f086d0b97a24575",
+        "duration": 3.06,
+        "bytes": 146924
+      }
+    ],
+    "messages-4_025__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "c543b7283017bde08960042edb68010a3c08b0b116ca540c3dfeb967ea6664a6",
+        "duration": 10.05,
+        "bytes": 482444
+      }
+    ],
+    "messages-4_026__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "64710aba861f4e938c39c59828a6671a013bc21d8b03e256d2db7c8215f4639a",
+        "duration": 8.41,
+        "bytes": 403724
+      }
+    ],
+    "messages-4_027__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "d2249be2dd370ca038291e86e2ac487868b510b2675fe2f29c2322b6253836c1",
+        "duration": 2.14,
+        "bytes": 102764
+      }
+    ],
+    "messages-4_028__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "571c58cb41803606429f0bba826b7fd709fa025c3d506f1497530e19a76f4293",
+        "duration": 2.27,
+        "bytes": 109004
+      }
+    ],
+    "messages-4_009__04-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "6a0670917cb0f278663f07e9090c1f635743f514e946f1f05927bdb3d2c01572",
+        "duration": 11.05,
+        "bytes": 530444
+      }
+    ],
+    "messages-4_010__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "e3b10998f72ef250255516ebd79c74e35ce0525354519537fba6c0c2ead698c7",
+        "duration": 4.5,
+        "bytes": 216044
+      }
+    ],
+    "messages-4_011__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "c494fce758c32978bf9f33f81e27ee90715fccd43959a2102de978148dda50e9",
+        "duration": 1.99,
+        "bytes": 95564
+      }
+    ],
+    "messages-4_012__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "bf2ac5cb3036c638028914891fd75ae62518d9ad1794e14401c0868e3370aa3d",
+        "duration": 2.74,
+        "bytes": 131564
+      }
+    ],
+    "messages-4_013__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "591200c1d207199933c2c3c3bc533aa532473dabd8bac3a2a864c79f1575937c",
+        "duration": 2.87,
+        "bytes": 137804
+      }
+    ],
+    "messages-4_014__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "693f51dd2b249b92b2bf4dc1c75be4e23dabbe6553eb7a7b44cc78b7e902d7db",
+        "duration": 3.8,
+        "bytes": 182444
+      }
+    ],
+    "messages-4_015__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "373730bca692f287815ea58ae81f8367e061c2cf5f64b4d55386ecb473abb917",
+        "duration": 10.47,
+        "bytes": 502604
+      }
+    ],
+    "messages-4_016__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "7afe9ab10ff71d75699ce2319641964586f1ff9bf7ccdf3e52c77d83aa676977",
+        "duration": 5.6,
+        "bytes": 268844
+      }
+    ],
+    "messages-4_017__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "3a10d010a1f96e971bcbfd310302e645ebf3e60b49620bc066687f358c893179",
+        "duration": 7.87,
+        "bytes": 377804
+      }
+    ],
+    "messages-4_035__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "85671baf48f2d374df12727d14c023355d9940d3867909f71a12d52c91113563",
+        "duration": 15.45,
+        "bytes": 741644
+      }
+    ],
+    "messages-4_036__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "4b8bcc23a76fef1180acbbd90f2948f454a2a3dca479cfe3e4a09ea5af5657a2",
+        "duration": 8.36,
+        "bytes": 401324
+      }
+    ],
+    "messages-4_036__03-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "8cb49fefa15e7e72d5b5607c7a9b857bbebd82afa3a191665b25a1e8150e0898",
+        "duration": 2.64,
+        "bytes": 126764
+      }
+    ],
+    "messages-4_037__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "12c0f585ee789992276973288c808f5ca52fbc03ee89cdc84d09370136160410",
+        "duration": 9.08,
+        "bytes": 435884
+      }
+    ],
+    "messages-4_037__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "7b22077594955789aedcc52c5f644797e0fbf1ab46f54b1f2645379a65fa29fc",
+        "duration": 6.15,
+        "bytes": 295244
+      }
+    ],
+    "messages-4_038__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "ef9b49a6f8c709d085a622be6dad9fe7d94ac6ea21015b40d116dce6c6736be3",
+        "duration": 7.13,
+        "bytes": 342284
+      }
+    ],
+    "messages-4_001__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "10b94d02dd3530ecfa092b6bd71c90839fddfb8e92ead641eb287e8306952f46",
+        "duration": 2.07,
+        "bytes": 99404
+      }
+    ],
+    "messages-4_002__01-male.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "5344fcdb79c676d907c9644ff5727ae49c096d8058a4ae959344892c50814a76",
+        "duration": 4.01,
+        "bytes": 192524
+      }
+    ],
+    "messages-4_002__01-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "2c29b16d7d42e045b26bcfad49883f0daf8e6ac18f583663551f6c3573416081",
+        "duration": 4.22,
+        "bytes": 202604
+      }
+    ],
+    "messages-4_002__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "0476e54db48a667c8c781cc9b405b91fee84040e418d9375d6cc79564c5dcc0c",
+        "duration": 0.94,
+        "bytes": 45164
+      }
+    ],
+    "messages-4_003__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "3ce6f1ea760ca721af45af8dafdd3fa7d865303af654419ae079f33821989227",
+        "duration": 2.41,
+        "bytes": 115724
+      }
+    ],
+    "messages-4_004__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "fcf86b37ca7cc49600465a1e2b37a0236bc7362d9e0ecc70ac76344ec93c9c05",
+        "duration": 1.32,
+        "bytes": 63404
+      }
+    ],
+    "messages-4_005__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "15b017dded2058e725ec5cf3fd293a6722dd1376999b33647e22ff8089afefae",
+        "duration": 3.95,
+        "bytes": 189644
+      }
+    ],
+    "messages-4_006__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "685523182ee58787b910ef13292c90fe134459a5a6ed3e830d7509bab823e8da",
+        "duration": 3.27,
+        "bytes": 157004
+      }
+    ],
+    "messages-4_007__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "1be251c4ba80efb4d1ebfdeee4786a21b3f57a2366da0b1e8cb44c59751213c7",
+        "duration": 2.99,
+        "bytes": 143564
+      }
+    ],
+    "messages-4_008__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "71debbdb80c8595ccc970613d1fe4f3ab5848c7f20b6fe4daf8c7555798146bc",
+        "duration": 3.45,
+        "bytes": 165644
+      }
+    ],
+    "messages-4_009__01-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "17b7043ffe36b69e56cfaf299a4984d91bb05cffbb6515ebf6bb0ed9f2a89698",
+        "duration": 3.6,
+        "bytes": 172844
+      }
+    ],
+    "messages-4_009__02-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "b2c63710b16aea8f2becc61327b54e07efa6697660de0edca5ecc2f2541e02c8",
+        "duration": 5.08,
+        "bytes": 243884
+      }
+    ],
+    "messages-4_009__03-single.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/messages-4-for-review/messages-4-p01-p02",
+        "sha256": "7a231db4a8f9e8ea26490baeed4fe34db691096b26fc7c9df4e3dfbc8a7f953f",
+        "duration": 8.86,
+        "bytes": 425324
+      }
+    ]
+  }
 }
