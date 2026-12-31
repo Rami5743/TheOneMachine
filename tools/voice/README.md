@@ -213,3 +213,18 @@ https://portal.azure.com/#browse/Microsoft.CognitiveServices%2Faccounts
 6. בשיחה עם Claude ייפתח טופס מאובטח "Azure Speech key"; הדבק את המפתח לתיבת המפתח שבטופס ולחץ שמור. לעולם לא בצ'אט.
 
 לבסוף תראה בטופס הודעה שהמפתח נשמר, ו־Claude יוכל להקליט שוב.
+
+### If the Speech list is empty
+
+**1. The link**
+
+https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBlade
+
+**2. What to click**
+
+1. בטבלה שבמרכז הדף מופיעים המנויים שלך. בעמודה "Status" בדוק את המצב של המנוי.
+2. אם המצב הוא "Disabled" או "Expired": המנוי הסתיים, ולכן המשאב והמפתח שלו כבר לא פעילים. לחץ על שם המנוי, ובראש הדף שנפתח לחץ על הכפתור "Upgrade" או "Reactivate".
+3. אם המצב הוא "Active": בתפריט העליון, בשורת החיפוש שבמרכז העליון של הדף, הקלד speech ולחץ על "Speech services" תחת "Services". אם הרשימה ריקה, לחץ על הכפתור "+ Create" שבצד ימין למעלה מעל הרשימה, בחר את המנוי, ב־"Region" בחר "West Europe", ב־"Pricing tier" בחר "Free F0", תן שם ולחץ "Review + create" ואז "Create".
+4. אחרי שהמשאב נוצר, לחץ "Go to resource", ובתפריט הצד, בצד שמאל, תחת "Resource Management", לחץ "Keys and Endpoint" והעתק את "KEY 1".
+
+לבסוף תראה בטופס המאובטח בשיחה הודעה שהמפתח נשמר.
