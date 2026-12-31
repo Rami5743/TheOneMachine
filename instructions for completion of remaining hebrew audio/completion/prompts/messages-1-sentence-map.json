@@ -1,0 +1,702 @@
+[
+  {
+    "id": "messages-1_001",
+    "source_text": "כניסת Mux 1 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_001__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_002",
+    "source_text": "כניסת Mux 1 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_002__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_003",
+    "source_text": "כניסת Mux 2 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_003__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_004",
+    "source_text": "כניסת Mux 2 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_004__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_005",
+    "source_text": "כניסת בקרה חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_005__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_006",
+    "source_text": "כניסת בקרה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_006__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_007",
+    "source_text": "יציאת Mux פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_007__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_008",
+    "source_text": "יציאת Mux חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_008__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_009",
+    "source_text": "כניסת DMux חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_009__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_010",
+    "source_text": "כניסת DMux פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_010__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_011",
+    "source_text": "יציאת DMux 1 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_011__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_012",
+    "source_text": "יציאת DMux 1 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_012__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_013",
+    "source_text": "יציאת DMux 2 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_013__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_014",
+    "source_text": "יציאת DMux 2 חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_014__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_015",
+    "source_text": "כניסת בקרה של Mux",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_015__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_016",
+    "source_text": "כניסת בקרה של DMux",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_016__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_017",
+    "source_text": "יציאת carry פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_017__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_018",
+    "source_text": "יציאת carry חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_018__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_019",
+    "source_text": "יציאת sum פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_019__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_020",
+    "source_text": "יציאת sum חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_020__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_021",
+    "source_text": "כניסת המספר הראשון חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_021__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_022",
+    "source_text": "כניסת המספר הראשון פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_022__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_023",
+    "source_text": "כניסת המספר השני חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_023__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_024",
+    "source_text": "כניסת המספר השני פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_024__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_025",
+    "source_text": "כניסת הנשיאה חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_025__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_026",
+    "source_text": "כניסת הנשיאה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_026__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_027",
+    "source_text": "יציאת הנשיאה האחרונה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_027__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_028",
+    "source_text": "יציאת הנשיאה האחרונה חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_028__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_029",
+    "source_text": "יציאת הסכום פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_029__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_030",
+    "source_text": "יציאת הסכום חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_030__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_031",
+    "source_text": "כניסת המספר הראשון",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_031__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_032",
+    "source_text": "כניסת המספר השני",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_032__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_033",
+    "source_text": "כניסת המספר חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_033__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_034",
+    "source_text": "כניסת המספר פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_034__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_035",
+    "source_text": "יציאת התוצאה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_035__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_036",
+    "source_text": "יציאת התוצאה חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_036__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_037",
+    "source_text": "כניסת הבקרה חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_037__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_038",
+    "source_text": "כניסת הבקרה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_038__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_039",
+    "source_text": "יציאת המידע השמור",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_039__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_040",
+    "source_text": "כניסת הבקרה של Mux4Way16",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_040__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_041",
+    "source_text": "כניסת הכתובת פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_041__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_042",
+    "source_text": "כניסת הדאטה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_042__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_043",
+    "source_text": "כניסת פורט 00",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_043__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_044",
+    "source_text": "כניסת פורט 01",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_044__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_045",
+    "source_text": "כניסת פורט 10",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_045__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_046",
+    "source_text": "כניסת פורט 11",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_046__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_047",
+    "source_text": "כניסת המספר השלישי חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_047__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_048",
+    "source_text": "כניסת המספר השלישי פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_048__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_049",
+    "source_text": "כניסת המספר השלישי",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_049__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_050",
+    "source_text": "יציאת ng פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_050__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_051",
+    "source_text": "יציאת ng חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_051__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_052",
+    "source_text": "יציאת zr פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_052__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_053",
+    "source_text": "יציאת zr חיצונית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_053__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_054",
+    "source_text": "כניסת האיפוס פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_054__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_055",
+    "source_text": "יציאת המונה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_055__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_056",
+    "source_text": "כניסת תנאי הקפיצה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_056__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_057",
+    "source_text": "כניסת תנאי הקפיצה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_057__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_058",
+    "source_text": "כניסת zr פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_058__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_059",
+    "source_text": "כניסת ng פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_059__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_060",
+    "source_text": "יציאת הקפיצה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_060__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_061",
+    "source_text": "כניסת כתובת התוכנה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_061__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_062",
+    "source_text": "כניסת כתובת התוכנה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_062__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_063",
+    "source_text": "כניסת הפקודה לכתיבה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_063__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_064",
+    "source_text": "כניסת הפקודה לכתיבה פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_064__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_065",
+    "source_text": "כניסת פורט In0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_065__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_066",
+    "source_text": "כניסת פורט In0 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_066__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_067",
+    "source_text": "כניסת פורט In1",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_067__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_068",
+    "source_text": "כניסת פורט In1 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_068__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_069",
+    "source_text": "כניסת פורט In2",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_069__01-single"
+    ]
+  },
+  {
+    "id": "messages-1_070",
+    "source_text": "כניסת פורט In2 פנימית",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-1_070__01-single"
+    ]
+  }
+]

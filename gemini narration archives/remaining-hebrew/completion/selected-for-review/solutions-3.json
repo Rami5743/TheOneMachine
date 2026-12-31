@@ -1,0 +1,1097 @@
+{
+  "scope": "Provisional review selection only; not approved or installed. Evidence is independent ASR and acoustic screening, not human listening. All alternatives remain in original source archives.",
+  "group": "solutions-3",
+  "count": 109,
+  "wav": [
+    {
+      "wav": "solutions-3_001__01-single.wav",
+      "source": "כדי להוסיף 1 צריך בַּס ברוחב 16 שמייצג את המספר 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "55b9c868560001432575278957fb785004e79c78cedc9c86505bb31377277284",
+      "duration": 5.4,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_001__02-single.wav",
+      "source": "מוסיפים מקור מתח משלנו (מלבד מקור המתח החיצוני שמשמש לבדיקות) ומפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב ביט אחד ומחוברת למקור המתח, והרגל העליונה ברוחב 15 ביט ונשארת לא מחוברת (0).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "f9f7a977a963caea6f3b5c0e4f34aec34ad994bd31059225bfc680fd9c52dafb",
+      "duration": 18.48,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_001__03-single.wav",
+      "source": "כך הצד המאוחד הוא בַּס ברוחב 16 שמייצג בדיוק 0001 — המספר 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "e07e912d9739c09f29a0f87585eab148d14b184665670303c375e55eb62b882b",
+      "duration": 7.92,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_002__01-single.wav",
+      "source": "עכשיו מחברים את הכניסה של הכרטיס ואת בַּס ה-1 לשתי הכניסות של Add16.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "e58a08e1d265d6359e6c59f2533b43f73ea8df223918fdf2da1988dd6b7d9853",
+      "duration": 6.63,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_002__02-single.wav",
+      "source": "הסכום — הכניסה ועוד 1 — הוא התוצאה, ואותה מוציאים מיציאת הכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "ee2bb0bc3b41b8a1ce93fb38f929c0d9303c9b3c5c0dda911a02df5b3dd09fdb",
+      "duration": 6.62,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_003__01-single.wav",
+      "source": "הכרטיס צריך לבצע אחת משתי פעולות לפי הבקרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "40a10c5f9ec879e6db8c496375e0d9ab97d70bd97029866a6f72a77d4040d2ec",
+      "duration": 3.81,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_003__02-single.wav",
+      "source": "הרעיון: מבצעים את שתי הפעולות במקביל, ואז \"בוחרים\" ביניהן לפי ביט הבקרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "19c8f9548d63609a772385674b99ac80e2dfad2b7db559e58cc2582b4fdf95c6",
+      "duration": 6.35,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_004__01-single.wav",
+      "source": "קודם מבצעים את הפעולה הראשונה — AND על שתי הכניסות בעזרת AND16.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "38d753bc6e8834769f346e52d9e54c5df367305c65f07975691c6be77075ac04",
+      "duration": 5.88,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_005__01-single.wav",
+      "source": "במקביל מחברים את אותן שתי הכניסות בעזרת Add16.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "ab7a772a25c8b85503d9734a7ef8e4fd7112e38a16321ce92481c2ebb37d86af",
+      "duration": 4.46,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_006__01-single.wav",
+      "source": "עכשיו יש שתי תוצאות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "49c093c059f7d7a4c220103913f4966a3c01fe12c1b8709b04eb6d954c6a8a20",
+      "duration": 1.95,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_006__02-single.wav",
+      "source": "בעזרת מוּקְס16 בוחרים ביניהן לפי ביט הבקרה: כשהבקרה 0 יוצאת תוצאת ה-AND, וכשהיא 1 יוצאת תוצאת החיבור.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "1eeb0f475556631c944edce566f66a1c42ea6894a3054fa6801dbff95d01b01a",
+      "duration": 9.25,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_006__03-single.wav",
+      "source": "היציאה של ה-מוּקְס16 היא היציאה של הכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "232f168b848893a0608aaeed1eec010b4b8481a5b6283d6969623e3b5d4a9d75",
+      "duration": 3.76,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_007__01-single.wav",
+      "source": "כניסת הבקרה היא בַּס ברוחב 2.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "528bf60bc6a8e4c6cef69a826722ecd3fab31bc503673b09609fe4a7cbf68a4e",
+      "duration": 3.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_007__02-single.wav",
+      "source": "קודם מפצלים אותה לשני הביטים שלה — הביט הראשון (למעלה) והביט השני (למטה).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "aa768ef29b5c75d105a9ea730189ccf92e0146d7f8f38e1d834c73041c8bd5ee",
+      "duration": 6.6,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_008__01-single.wav",
+      "source": "שלב 1 — לאפס אם ביט הבקרה השני הוא 1: בעזרת מוּקְס16 בוחרים בין הכניסה (כשהביט 0) לבין בַּס של אפסים (כשהביט 1).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "48fc49ac69445a5c87a98d286a5514917e318eb77c89a800a90bb1a1561ffcc0",
+      "duration": 12.4,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_008__02-single.wav",
+      "source": "את בַּס האפסים לא צריך לבנות — כניסה לא מחוברת של ה-מוּקְס16 היא ממילא 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "70b80510340969c4b66fe5a58e2b8b429adce7e1d45ed12c145508f02e81419b",
+      "duration": 6.55,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_008__03-single.wav",
+      "source": "הבחירה נעשית לפי הביט השני (למטה).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "953b8f4aedd0070d0b551ba068f618a28c5e9d4b90ca676c4b5cd9d637a91d13",
+      "duration": 3.08,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_009__01-single.wav",
+      "source": "שלב 2 — לבצע נוֹט אם ביט הבקרה הראשון הוא 1: קודם מכינים את ה-נוֹט של תוצאת שלב 1 בעזרת נוֹט16.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "9aff4b03a12eec2f68f376b6c80dc09577618f721f9ae35b2cb4bbcbd6a2f48e",
+      "duration": 10.03,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_010__01-single.wav",
+      "source": "ואז בעזרת מוּקְס16 נוסף בוחרים בין תוצאת שלב 1 (כשהביט 0) לבין ה-נוֹט שלה (כשהביט 1), לפי ביט הבקרה הראשון (למעלה).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "ad085bf8caea10bdaaa8906339fa9ac1d729dd33aa795ac6544ab009280daaba",
+      "duration": 10.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_010__02-single.wav",
+      "source": "התוצאה יוצאת מהכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "d23292471bc5c3bf02575c86a878626e16cb96e4b7c4607747dea1af85cb7bbc",
+      "duration": 1.89,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_011__01-single.wav",
+      "source": "לפנינו מימוש של ALU1 בעזרת הכרטיסים שכבר בנינו — PreperNum ו-ALU0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "22e9b013d919c741bd68d7d3563abcba43ca8e8294517df247cbadeeb4ed47af",
+      "duration": 7.52,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_011__02-single.wav",
+      "source": "קודם מפצלים את כניסת הבקרה לארבעה חלקים: החלק התחתון (שני הביטים האחרונים) עבור הכנת הכניסה הראשונה, החלק שמעליו (שני ביטים) עבור הכנת הכניסה השנייה, ומעליהם שני ביטים בודדים — ביט הפעולה (השני) וביט ה-נוֹט (הראשון, העליון).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "1e896afd0791734c1e3bfa27c8c98952028f87ca7c430ca1c27f4162883c0bae",
+      "duration": 20.08,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_012__01-single.wav",
+      "source": "החלק הזה מכין את הכניסה הראשונה — PreperNum על הכניסה הראשונה, עם החלק המתאים של הבקרה (שני הביטים האחרונים).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-final-qa-retakes/",
+      "sha256": "084fb65745d1b94ae338042799989267878639a568498a3c1485f539d9faf4e1",
+      "duration": 8.53,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_013__01-single.wav",
+      "source": "החלק הזה מכין את הכניסה השנייה — PreperNum על הכניסה השנייה, עם שני הביטים הבאים של הבקרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "fc6b43fc5a301faa8f6c59623a437dce17262ab6fe237976c2aa28b414a8d57b",
+      "duration": 6.51,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_014__01-single.wav",
+      "source": "החלק הזה מבצע את הפעולה על שתי ההכנות — ALU0 שמקבל את תוצאות שתי ההכנות ואת הביט השני של הבקרה (שקובע אם AND או חיבור).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "e6b3ae4f92184a5f0fd38076c36358be2616a6995a9e65e985d6545bb9634661",
+      "duration": 11.15,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_015__01-single.wav",
+      "source": "החלק הזה עושה נוֹט לפי הצורך, בעזרת PreperNum נוסף על תוצאת ה-ALU0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "f6030cb517225f96fcbf2ea109f08c9b40c6c010271415a2b7c2ca2193d5c69e",
+      "duration": 6.81,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_015__02-single.wav",
+      "source": "כניסת הבקרה שלו היא בַּס של 2 ביטים, ולנו יש רק ביט אחד — ביט ה-נוֹט — לכן מאחדים אותו בחזרה לבַּס של 2 ביטים במאחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "2b86b250ce10c10fc50366ebbf90540e47e02bd28230c6e0e029112b6f0d49e5",
+      "duration": 10.24,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_015__03-single.wav",
+      "source": "הרגל התחתונה של המאחד לא מחוברת, וביט לא מחובר הוא 0 — לכן שלב האיפוס אף פעם לא קורה, ורק ה-נוֹט מתבצע לפי הביט הראשון.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "eb311ac317a7e92534a7d35d28f74178d0bd99b2e27a8d9f4d3a1a070650b4cb",
+      "duration": 9.66,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_016__01-single.wav",
+      "source": "פתרון נוסף: במקום ה-PreperNum האחרון אפשר פשוט לעשות מוּקְס16 שבוחר בין תוצאת ה-ALU0 (כשהביט הראשון 0) לבין ה-נוֹט שלה (כשהוא 1).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "c17e235f7bf0412b1e606845482fa225e3239b5c8a71dbb88c7d6ac39ec9dc08",
+      "duration": 12.55,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_016__02-single.wav",
+      "source": "זה פתרון חסכוני יותר, אבל לפעמים קל יותר להשתמש ב-PreperNum מוכן.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "da07a0b3c3a06ceff38dd27a07944a74fcbb871e8dd1d8df798b235b6e61f269",
+      "duration": 4.82,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_017__01-single.wav",
+      "source": "ה-ALU2 מבצע את הפעולה של ALU1 על הכניסה הראשונה ועל אחת משתי הכניסות האחרות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "982e675ce6c7d59b2aa112d29e3f803997ad889e33b7911d5d0882b04d014612",
+      "duration": 7.56,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_017__02-single.wav",
+      "source": "מפצלים את כניסת הבקרה (7 ביטים) לשתי רגליים לא־שוות: הרגל התחתונה ברוחב 6 ביט — היא בדיוק כניסת הבקרה של ה-ALU1, והרגל העליונה ברוחב ביט אחד — היא בוחרת על איזו כניסה עובדים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "49eefcd7e9cb36a151749ae60b8c2f684c416aeb90b34ac0f146c2cb1d885136",
+      "duration": 16.46,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_018__01-single.wav",
+      "source": "בוחרים את הכניסה השנייה של ה-ALU1: בעזרת מוּקְס16 בוחרים בין הכניסה השנייה (כשביט הבחירה 0) לבין הכניסה השלישית (כשהוא 1), לפי הרגל העליונה (ביט אחד) של הבקרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "e12606c60d2e02aa38383288015816ddf66da8534e92c35deca07971f6ee02ae",
+      "duration": 15.11,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_019__01-single.wav",
+      "source": "לבסוף מכניסים ל-ALU1 את הכניסה הראשונה, את הכניסה שבחרנו (השנייה או השלישית), ואת ששת ביטי הבקרה (הרגל התחתונה) ישירות ככניסת הבקרה שלו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "50037e541a580fe91c2a7641ed5ba98691122518cd59fcb57ee1b97974832f26",
+      "duration": 13.31,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_019__02-single.wav",
+      "source": "היציאה של ה-ALU1 היא היציאה של הכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "ee85c32caea4787957c056e47c5bf03236f5c64584ea2297397fa052e65c05db",
+      "duration": 3.83,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_020__01-single.wav",
+      "source": "ל-ALU3 יש שתי אפשרויות ליציאה, לפי הביט העליון של הבקרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "3422228ea3a6c66b379dfb5f81f1d75e1009932cf74963ad7577d500bb0ce1d2",
+      "duration": 5.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_020__02-single.wav",
+      "source": "נכין את שתיהן ונבחר ביניהן בעזרת מוּקְס16.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "a8901d012beffb247b336eda04d4847a89177913bfa7e7841fa1be54c2ecbba8",
+      "duration": 3.86,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_020__03-single.wav",
+      "source": "מפצלים את כניסת הבקרה (12 ביטים) לשלוש רגליים לא־שוות: הרגל התחתונה ברוחב 7 ביט (בקרת ה-ALU2), הרגל האמצעית ברוחב 4 ביט (אינה בשימוש), והרגל העליונה ברוחב ביט אחד (ביט הבחירה).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "abd2980d4b8429ea0b98a94d61fb9050ed30a419ec833a1a1d78bddd4bb3abf8",
+      "duration": 17.32,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_021__01-single.wav",
+      "source": "האפשרות הראשונה (כשביט הבחירה 0): היציאה זהה לכניסת הבקרה עם 4 אפסים לפניה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "82e0d5cd291555f66e28e3c68e1fe3c4d34cdd623279c9be7526bd4203b2c0f1",
+      "duration": 7.33,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_021__02-single.wav",
+      "source": "מרכיבים בַּס ברוחב 16 בעזרת מפצל־מיזוג בעל שתי רגליים לא־שוות: הרגל התחתונה ברוחב 12 ביט ומחוברת ישירות לכניסת הבקרה, והרגל העליונה ברוחב 4 ביט ונשארת לא מחוברת (0).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "b866e5d4e3e19d52d9f4c599a878a7a2f6fb3474e0d94e9a5622b0f849ff19b7",
+      "duration": 15.37,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_022__01-single.wav",
+      "source": "האפשרות השנייה (כשביט הבחירה 1): הפעולה של ALU2 על שלוש הכניסות, לפי 7 ביטי הבקרה התחתונים — הרגל התחתונה של המפצל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "4141f68542179e8863add45b623b07ceb3c394da5f66ea906f91d08ec00a5e07",
+      "duration": 11.23,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_022__02-single.wav",
+      "source": "מזינים אותה ואת שלוש הכניסות ל-ALU2.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "40b432f52da061859d7548a5ae16c937cc9a82ebf0efbea219be8dcaeb94919e",
+      "duration": 3.59,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_023__01-single.wav",
+      "source": "לבסוף, בעזרת מוּקְס16 בוחרים בין שתי האפשרויות לפי הביט העליון של הבקרה (הרגל העליונה): כשהוא 0 יוצאת האפשרות הראשונה, וכשהוא 1 יוצאת תוצאת ה-ALU2.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "4124b6bbe9a530fc436bf41c4db9716d12eafe42e6ca1e4a6b18c525dec09d25",
+      "duration": 14.67,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_024__01-single.wav",
+      "source": "מכניסים את שלושת המספרים ואת כניסת הבקרה ל-ALU3.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "cab052a785d32de17b69bf0dd318df54053ef372436d7a4c7008febc27a8e9d9",
+      "duration": 4.85,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_024__02-single.wav",
+      "source": "היציאה שלו היא בדיוק היציאה הראשית של הכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "9e093f885ca9c8305a281941c1557f2716c1af79e975c44ae9bfc336662124bb",
+      "duration": 3.39,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_025__01-single.wav",
+      "source": "היציאה ng היא הביט הראשון (העליון) של בַּס היציאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "e5abc4d57f514359231243f6a16fee4815924b8d83548d5f5f1d63a50ba24946",
+      "duration": 5.19,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_025__02-single.wav",
+      "source": "מפצלים את בַּס היציאה לשתי רגליים לא־שוות — 15 ביט למטה וביט אחד למעלה — והרגל העליונה (ביט אחד) היא ng.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "f2b55f6457f6be7c532e0f8d878e59a41dda62e29bd2cb3fb562819257d709a3",
+      "duration": 10.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_026__01-single.wav",
+      "source": "היציאה zr היא 1 אם בַּס היציאה הוא 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "c4bfc3770c2ba447f79052b84fb0a1df4bb130585fab877fdf346f8d65f7c877",
+      "duration": 4.29,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_026__02-single.wav",
+      "source": "מכניסים את בַּס היציאה ל-≠0_16 — היציאה שלו היא 1 כשהבַּס שונה מ-0 — ומעבירים אותה דרך נוֹט, וזה zr.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "7b275e77346673bfc1fe2492e7bd218e79a4162b28e347d81bb58c47b7ba8c05",
+      "duration": 12.19,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_027__01-single.wav",
+      "source": "מפצלים את בַּס הכניסה ל-4 קַבֶּלִים בודדים בעזרת מפצל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p01-p02/",
+      "sha256": "44a9f0177f788cf6b6b34a435fc3d548a6badc95f19603522adc4b14a325f098",
+      "duration": 5.15,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_028__01-single.wav",
+      "source": "מחברים את כל 4 הקַבֶּלִים ל-Or4way.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "5b915c781a89fe74aac7a4a40b82ac9f2a4e4eb21bfd700ae24446579e59a903",
+      "duration": 3.35,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_028__02-single.wav",
+      "source": "הפלט שלו הוא 1 בדיוק כאשר לפחות ביט אחד דלוק — כלומר כשהבַּס שונה מ-0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "fe7794d193b2f5be31367b9c7ad02cdd23062f7faf901b8057b30d9f9ac7e061",
+      "duration": 6.39,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_028__03-single.wav",
+      "source": "זו יציאת הכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "21f07e42b412572f703637ab9554ddbb8ab483c54f5fcf373253ed884550a161",
+      "duration": 1.58,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_029__01-single.wav",
+      "source": "מפצלים את בַּס הכניסה (רוחב 16) ל-4 בַּסִים ברוחב 4 בעזרת מפצל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "451a49ce863bacc17339f01afabbff24b3d108a1663911ca60ba5da1aac5a191",
+      "duration": 6.78,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_030__01-female.wav",
+      "source": "בודקים כל אחד מ-4 הבַּסִים שהתקבלו בעזרת ≠0_4 שכבר בָּנִיתְ — כל אחד מוציא 1 אם הבַּס שלו שונה מ-0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "418d4b589ecbe621f5f008542b7d6816b4efcf03f9062cbf57bf48f3306ffeec",
+      "duration": 9.97,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_030__01-male.wav",
+      "source": "בודקים כל אחד מ-4 הבַּסִים שהתקבלו בעזרת ≠0_4 שכבר בָּנִיתָ — כל אחד מוציא 1 אם הבַּס שלו שונה מ-0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "5ce78c16bd8a8b07bb2be141547be4b6a85ca416fef0d98aa4eb35671a473c4b",
+      "duration": 10.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_031__01-single.wav",
+      "source": "מחברים את 4 התוצאות ל-Or4way.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "f2ea420831e9f936f5f8f2d9b3769a651da2eb3f3036515da8f89cb550b4c6a1",
+      "duration": 3.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_031__02-single.wav",
+      "source": "היציאה היא 1 אם לפחות בַּס אחד שונה מ-0 — כלומר הבַּס כולו שונה מ-0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-bus-final/",
+      "sha256": "462872110ed890cef7b16b0b1e627c28d05dda9a9f1f28b96773b57e386a4eed",
+      "duration": 8.08,
+      "alternate_count": 2,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_032__01-single.wav",
+      "source": "מפצלים את בַּס הכניסה ל-4 קַבֶּלִים נפרדים בעזרת מפצל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "b5da6aece2fd4f8c079ae7cefb9f746a61753829f801ee014a2b2b4cecd1552a",
+      "duration": 4.63,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_033__01-single.wav",
+      "source": "מפעילים נוֹט על כל אחד מ-4 הקַבֶּלִים בנפרד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "c9895fb602a3909a296314e905b1352b9a29a71a78feca76dc23ec5cd637f84a",
+      "duration": 3.69,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_034__01-single.wav",
+      "source": "מצרפים את 4 הקַבֶּלִים חזרה לבַּס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "89599be0d05fcca493122dc277cc4e3f9025bec619d8c4459a9ae90783755fed",
+      "duration": 7.02,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_035__01-single.wav",
+      "source": "מפעילים נוֹט4 על כל אחד מ-4 הבַּסִים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "abdab32420b7eb15c97463e5b650c7be4270e0b296aac8d97c6d89d7adc3c0eb",
+      "duration": 3.63,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_036__01-single.wav",
+      "source": "מצרפים את 4 הבַּסִים חזרה לבַּס אחד ברוחב 16 בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "6743de563e0c809ff9119690f307410837b4f8ca15a9cb292fe5cba89ca5fc92",
+      "duration": 8.17,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_037__01-single.wav",
+      "source": "אפשר כמובן גם לעשות את זה ישירות עם נוֹט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "c48c30211b0c3e1cece449134687d064bed8af09439a8f45f744adb486353872",
+      "duration": 3.51,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_037__02-single.wav",
+      "source": "זה גם דומה ל-נוֹט4, רק צריך לפצל ל-16 חלקים במקום ל-4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "b8dff869160d402012035959045ad7a484234b4fee737174910227aaa5eb0b7f",
+      "duration": 5.41,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_037__03-single.wav",
+      "source": "זה הרבה יותר מסורבל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "b67395626d8e4fd48fbc0d3b959e8c14a1990c4fc10e729f85ea06b30545560e",
+      "duration": 1.65,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_038__01-single.wav",
+      "source": "מפצלים כל אחת משתי כניסות הבַּס ל-4 קַבֶּלִים נפרדים בעזרת שני מפצלים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "6bdf24fb93e7c5a19fd94acca1f427c4b4368c66ccc4bdd1f99ec460ae42426a",
+      "duration": 6.186,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_039__01-single.wav",
+      "source": "מחברים כל שני קַבֶּלִים מתאימים (אחד מכל כניסה) ל-And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "339f0e662df5042d5523739f38b363f7fe87553912dc3cb3a90ba5eeeaf9f3f9",
+      "duration": 4.87,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_040__01-single.wav",
+      "source": "מצרפים את 4 התוצאות חזרה לבַּס אחד בעזרת מפצל נוסף, ומוציאים אותו מהכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "576bb7d797bd797d4a2dfe4e3a2fb2e7508ac1eba375975cded6d35441b17281",
+      "duration": 6.73,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_041__01-single.wav",
+      "source": "מחברים כל שני קַבֶּלִים מתאימים (אחד מכל כניסה) ל-Or.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "2f1e19ef76df26769bc7e65f162060af684b1598db248076d9459fdd3311f4b6",
+      "duration": 4.7,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_042__01-single.wav",
+      "source": "אפשר גם לממש את Or4 בדיוק כמו שמימשנו את Or הרגיל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "201ec49795625062475e5711f2c1d87eadca3ad945df0a993fd3afc2d1a24815",
+      "duration": 5,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_042__02-single.wav",
+      "source": "נזכיר: Or שקול ל-נוֹט של And על שתי הכניסות ההפוכות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "2bfa3e606e3189861ce7fe58291eddc554f70e7c948be2d43603aed74dfa2772",
+      "duration": 5.56,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_042__03-single.wav",
+      "source": "קודם מבצעים נוֹט4 לכל אחת משתי הכניסות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "f11810efd847e41ce9e1f1058cc0913db08f9f03d8e6f9d00d2cb4e815321f97",
+      "duration": 3.75,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_043__01-single.wav",
+      "source": "מכניסים את שתי התוצאות ל-And4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "b121da6fd8cffba0de084e5b7f6f0548f4358f2969415ac17e4a9d5124592df6",
+      "duration": 2.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_044__01-single.wav",
+      "source": "ומבצעים נוֹט4 על התוצאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "fcb95f3a0a35908c168844227cc720f0bfe2baed2351017de496ec57f559f51f",
+      "duration": 3.12,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_044__02-single.wav",
+      "source": "זה בדיוק אותו רעיון כמו במימוש המקורי של Or, רק שהפעם הכול קורה על בַּסִים ברוחב 4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "ff18c6cf02f1696f9d830d47ad49872a174cff8f0bb27a004994a1b5e1c73c0d",
+      "duration": 6.98,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_045__01-single.wav",
+      "source": "מפצלים כל אחת משתי כניסות הבַּס (רוחב 16) ל-4 בַּסִים ברוחב 4 בעזרת שני מפצלים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "e8094e138ade1c05149e184696592db74be18d7c3347edd6a1ae7bff5f8f53ea",
+      "duration": 7.69,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_046__01-single.wav",
+      "source": "מחברים כל שני בַּסִים מתאימים (אחד מכל כניסה) ל-And4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "1e7cbf3d98b52eb09c58c302b5706c94d353de25cbf891e1bf79b33950cb1054",
+      "duration": 5.09,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_047__01-single.wav",
+      "source": "אפשר כמובן גם לעשות את זה ישירות עם And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "b47bfd776d45583d0708bcf033a5390a4352668dfbe96a7b37812a7f23993c84",
+      "duration": 3.15,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_047__02-single.wav",
+      "source": "זה גם דומה ל-And4, רק צריך לפצל ל-16 חלקים במקום ל-4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-final-qa-retakes/",
+      "sha256": "8f7f5b2c5ace9ee9ad523b5020139dae16e277fe306a7e0afb5288f98d11b5f0",
+      "duration": 4.76,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_048__02-single.wav",
+      "source": "את כניסת הבקרה משאירים כמו שהיא.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "1c1236a2347f06ca908ad7406fca5df100e5d890b207ae7e6f3b9b23dfde2eb9",
+      "duration": 2.84,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_049__01-single.wav",
+      "source": "מחברים כל שני קַבֶּלִים מתאימים (אחד מכל כניסה) ל-מוּקְס, ומחברים את כניסת הבקרה לכל אחד מה-מוּקְס-ים כדי שכולם יבחרו לפי אותו ביט בקרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "246228055abf9146f88b3cc8bec6e9a3dd4587009d6b1d6b7142dd37541cbdf1",
+      "duration": 11.52,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_050__01-single.wav",
+      "source": "אפשר גם לעשות את זה כמו שבונים מוקס רגיל, רק להשתמש ב-And4, Or4, נוֹט4 במקום ב-And, Or, נוֹט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "38733e3c74f58f2e5e5e0e413f8f3bb1ee934fafbb9ebdd8b92bce617ed479c9",
+      "duration": 9.58,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_051__01-single.wav",
+      "source": "מתחילים מלשכפל את כניסת הבקרה ולארוז את כל העותקים שלה יחד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "b10a5aa13634fc354a0212ed52bb7e22dfc658038c42692adc69af7382ffc299",
+      "duration": 4.83,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_052__01-single.wav",
+      "source": "זה יאפשר לנו להשתמש בה בכרטיסים And4, Or4, נוֹט4 כך שהיא תשפיע על כל ביט בנפרד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "262eff4cc171def0dc0eb2f738eebf38109f0dc5edfa34b26e85047f5ccca1de",
+      "duration": 8.39,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_053__01-single.wav",
+      "source": "מבצעים נוֹט4 על בַּס הבקרה כדי לקבל את ההפך שלו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "24abe8becdfa0f36a4e4e1296747687ec538441b20f7b404ac1e611aee67b3ec",
+      "duration": 4.08,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_054__01-single.wav",
+      "source": "עושים And4 בין הכניסה הראשונה לבַּס הבקרה ההפוך.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "a695cc448c5426a18fffea37fd697fbcf2f23ad516bd272024f2ece6cbda61fa",
+      "duration": 4.53,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_054__02-single.wav",
+      "source": "כך הכניסה הראשונה עוברת רק כשהבקרה היא 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "ec7fc8850edcf3d68a59bb2d7245e1f59f7d77eab6a130e66c9d22cd78122aef",
+      "duration": 4.61,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_055__01-single.wav",
+      "source": "ו-And4 בין הכניסה השנייה לבַּס הבקרה עצמו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "848437fec379a28f810af30101d151b804c4421c1442c86983d22bb245618778",
+      "duration": 3.95,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_055__02-single.wav",
+      "source": "כך הכניסה השנייה עוברת רק כשהבקרה היא 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "11a0df6180eb8b75490f08818f6edcf4a670741a05e7551fa7f85f566514fee3",
+      "duration": 3.785,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_056__01-single.wav",
+      "source": "מאחדים את שתי התוצאות ב-Or4 ומוציאים אותן מהכרטיס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "a33b8a4a055a5fb10a41110e2eaccd56e0f1866fd8d19ea592cf5a88b068e00c",
+      "duration": 4.41,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_058__01-single.wav",
+      "source": "מחברים כל שני בַּסִים מתאימים (אחד מכל כניסה) ל-מוּקְס4, ומחברים את כניסת הבקרה לכל אחד מה-מוּקְס4-ים כדי שכולם יבחרו לפי אותו ביט בקרה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "4fe8e69bda05585ce4ebcc091f42dc1b2874d76299e2ff2327b3b442c5045729",
+      "duration": 12.119,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_059__01-single.wav",
+      "source": "גם כאן אפשר לחזור על המימוש המקורי של מוּקְס, אבל הפעם עם And16, נוֹט16, OR16 במקום ב-And, נוֹט, Or.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "a8ee53103a9647c8a8162f8020e5f9694bf793b5fe218da08726fd6868cb70a0",
+      "duration": 10.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_059__02-single.wav",
+      "source": "בשביל זה יהיה צורך לבנות את OR16, שהוא לא אחת מהמשימות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "38ef5056d780d6e82eda19f748155ecd4ca217c196e39a373d6f38cb94039ecc",
+      "duration": 5.24,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_060__01-single.wav",
+      "source": "אנחנו מחברים את שתי הכניסות ל־Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "562a6bf5aa3d2735184f0db27dfcb3e317f588833641612c6230dfdd6fae6e4b",
+      "duration": 3.33,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_061__01-single.wav",
+      "source": "היציאה שלו היא 0 (בלי מתח) רק אם 2 הכניסות הן 1 (עם מתח).",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "32545f612d2a6b028fa2262d45a38b5051224621fa19f43297f1ed76d86dd055",
+      "duration": 7.48,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_061__02-single.wav",
+      "source": "זה בדיוק המקרה היחיד שבו הכרטיס And צריך להוציא 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "10df88a03b9b558d599bdb65828b86d06693b52110152117f39cdabee8442334",
+      "duration": 4.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_062__01-single.wav",
+      "source": "לכן אנחנו מחברים את היציאה של ה־Nand ל־נוֹט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "f816ed3e8f16b1112a5bc93a809aa05a9f1f0f6afca30aab4926ba5e38e70a6d",
+      "duration": 4.03,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_063__01-single.wav",
+      "source": "היציאה שלו היא בדיוק מה שאנחנו צריכים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "97e8429fcb97711d8475682ec8e810cb671e2b46a38749533ce1d5770ac05a85",
+      "duration": 3.12,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_063__02-single.wav",
+      "source": "לכן אנחנו מוציאים אותה החוצה מכל הכרטיס And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "b6972fdefddbeb7b4e742fca0b1fb20673838135b64af7039dba58cce32d07ce",
+      "duration": 2.66,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_064__01-single.wav",
+      "source": "אנחנו צריכים לבדוק האם שתי הכניסות הן 0 ורק במקרה הזה להוציא 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "a15696d1d6b5ebecf9c53932a0e0dd173f809059e74cced3bcb85c0b803c7f82",
+      "duration": 6.14,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_064__02-single.wav",
+      "source": "And עושה בדיוק את ההפך: הוא בודק אם שתי הכניסות הן 1 ורק במקרה הזה מוציא 1.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "dc1d35b90b11556b2b9918eeb1943b359114691c9c7f8e19190dd42342530019",
+      "duration": 7.22,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_065__01-single.wav",
+      "source": "לכן אנחנו הופכים את שתי הכניסות על ידי נוֹט-ים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "66c12d9e82fbd4640808dc7b617bb6b2641443121659ee752ba809251c2291fd",
+      "duration": 3.76,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_066__01-single.wav",
+      "source": "ואז אנחנו מכניסים אותם ל־And.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "3e7dd77fbaf52819f4545077f6b2f284c456f15e392e2369c2939c99fc459e1f",
+      "duration": 3.01,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_067__01-single.wav",
+      "source": "כרגע אנחנו מקַבֶּלִים 1 בדיוק במקרה שבו אנחנו צריכים לקבל 0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "3830403e47cdc1cb187e8155ec2a265b1e39c94dddd018e68ead05463eef97c5",
+      "duration": 5.58,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_068__01-single.wav",
+      "source": "לכן אנחנו מבצעים נוֹט נוסף.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "e1a45f48de2d6bf64d74db59db2ad11cb02f3eb14fade85fa088bb5896e11a83",
+      "duration": 2.51,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_069__01-single.wav",
+      "source": "ומוציאים את התוצאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "2225c654c58cf343c03e5c4b958abc70fd5b278df8af581b1871691f30c80ed5",
+      "duration": 1.46,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_070__01-female.wav",
+      "source": "שימי לב, שהשילוב בין ה־And ל־נוֹט הוא בעצם Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "38a0d7728ac9a2603ecdcac1e20209c9ef0259122fb8320320b264de202a1063",
+      "duration": 4.3,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-3_070__01-male.wav",
+      "source": "שים לב, שהשילוב בין ה־And ל־נוֹט הוא בעצם Nand.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-3-for-review/solutions-3-p03-p05/",
+      "sha256": "a252f126d13ea42d0898213e67361b2133486f8d45aed146a6a09dfa842e4e99",
+      "duration": 5.09,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    }
+  ]
+}

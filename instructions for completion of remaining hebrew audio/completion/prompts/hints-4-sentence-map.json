@@ -1,0 +1,338 @@
+[
+  {
+    "id": "hints-4_001",
+    "source_text": "זהו סיכום הרעיון: משתמשים בטבלת האמת כדי לזהות את המקרים הרצויים, ואז בונים כרטיס שמוציא 1 בדיוק במקרים האלה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_001__01-single"
+    ]
+  },
+  {
+    "id": "hints-4_002",
+    "source_text": "להכפיל מספר ב-8 זה לחבר אותו ל-0 8 פעמים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_002__01-single"
+    ]
+  },
+  {
+    "id": "hints-4_003",
+    "source_text": "תנסה לכתוב תוכנה שמחברת את IN0 לרגיסטר D.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_003__01-male"
+    ]
+  },
+  {
+    "id": "hints-4_003_female",
+    "source_text": "תנסי לכתוב תוכנה שמחברת את IN0 לרגיסטר D.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_003__01-female"
+    ]
+  },
+  {
+    "id": "hints-4_004",
+    "source_text": "אתה יכול לבדוק מה קורה כשאתה לוחץ על בדיקה ידנית.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_004__01-male"
+    ]
+  },
+  {
+    "id": "hints-4_004_female",
+    "source_text": "את יכולה לבדוק מה קורה כשאת לוחצת על בדיקה ידנית.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_004__01-female"
+    ]
+  },
+  {
+    "id": "hints-4_005",
+    "source_text": "אם הסתבכת עם הרמז הקודם, אתה יכול לעבור למשימת עזר.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_005__01-male"
+    ]
+  },
+  {
+    "id": "hints-4_005_female",
+    "source_text": "אם הסתבכת עם הרמז הקודם, את יכולה לעבור למשימת עזר.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_005__01-female"
+    ]
+  },
+  {
+    "id": "hints-4_006",
+    "source_text": "אם הסתדרת עם ההוספה ל-D, עכשיו אתה יכול לבצע את זה שוב ושוב 8 פעמים. אתה יכול לעשות פעולות העתק הדבק כדי לא לכתוב סתם את אותו הדבר שוב ושוב.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_006__01-male",
+      "hints-4_006__02-male"
+    ]
+  },
+  {
+    "id": "hints-4_006_female",
+    "source_text": "אם הסתדרת עם ההוספה ל-D, עכשיו את יכולה לבצע את זה שוב ושוב 8 פעמים. את יכולה לעשות פעולות העתק הדבק כדי לא לכתוב סתם את אותו הדבר שוב ושוב.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_006__01-female",
+      "hints-4_006__02-female"
+    ]
+  },
+  {
+    "id": "hints-4_007",
+    "source_text": "בסוף כל מה שנשאר לך זה להעביר את התוכן של D ל-Out0.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_007__01-male"
+    ]
+  },
+  {
+    "id": "hints-4_008",
+    "source_text": "בשביל זה תצטרך לקבוע את הערך של A להיות הכתובת של Out0. אתה יכול לבדוק מהי, בחלונית מבנה הזיכרון משמאל.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_008__01-male",
+      "hints-4_008__02-male"
+    ]
+  },
+  {
+    "id": "hints-4_008_female",
+    "source_text": "בשביל זה תצטרכי לקבוע את הערך של A להיות הכתובת של Out0. את יכולה לבדוק מהי, בחלונית מבנה הזיכרון משמאל.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_008__01-female",
+      "hints-4_008__02-female"
+    ]
+  },
+  {
+    "id": "hints-4_009",
+    "source_text": "אתה לא יכול להעביר ישירות תכנים בין רגיסטרים בזיכרון. זאת מכיוון שבכל רגע אתה קורא רק דבר אחד בזיכרון. תנסה להעביר למקום אחר כשלב ביניים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_009__01-male",
+      "hints-4_009__02-male",
+      "hints-4_009__03-male"
+    ]
+  },
+  {
+    "id": "hints-4_009_female",
+    "source_text": "את לא יכולה להעביר ישירות תכנים בין רגיסטרים בזיכרון. זאת מכיוון שבכל רגע את קוראת רק דבר אחד בזיכרון. תנסי להעביר למקום אחר כשלב ביניים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_009__01-female",
+      "hints-4_009__02-female",
+      "hints-4_009__03-female"
+    ]
+  },
+  {
+    "id": "hints-4_010",
+    "source_text": "בדיוק בשביל דברים כאלה נועד רגיסטר D. תתחיל מלהעביר את In0 לרגיסטר D.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_010__01-shared",
+      "hints-4_010__02-male"
+    ]
+  },
+  {
+    "id": "hints-4_010_female",
+    "source_text": "בדיוק בשביל דברים כאלה נועד רגיסטר D. תתחילי מלהעביר את In0 לרגיסטר D.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_010__01-shared",
+      "hints-4_010__02-female"
+    ]
+  },
+  {
+    "id": "hints-4_011",
+    "source_text": "בשביל זה תצטרך לקבוע את A להיות הכתובת של In0. אתה יכול לבדוק מהי בחלונית מבנה הזיכרון מצד שמאל. אחרי זה פשוט תצטרך לשים את *A ב-D.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_011__01-male",
+      "hints-4_011__02-male",
+      "hints-4_011__03-male"
+    ]
+  },
+  {
+    "id": "hints-4_011_female",
+    "source_text": "בשביל זה תצטרכי לקבוע את A להיות הכתובת של In0. את יכולה לבדוק מהי בחלונית מבנה הזיכרון מצד שמאל. אחרי זה פשוט תצטרכי לשים את *A ב-D.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_011__01-female",
+      "hints-4_011__02-female",
+      "hints-4_011__03-female"
+    ]
+  },
+  {
+    "id": "hints-4_012",
+    "source_text": "רוצה שאני אכתוב לך את 2 הפקודות שמעבירות את In0 לרגיסטר D (זה ימחק את כל מה שכתבת)?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_012__01-male"
+    ]
+  },
+  {
+    "id": "hints-4_013",
+    "source_text": "עכשיו נשאר להעביר את D ל-Out0. זה מאוד דומה למה שכבר עשית.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_013__01-shared",
+      "hints-4_013__02-male"
+    ]
+  },
+  {
+    "id": "hints-4_014",
+    "source_text": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד. גם Nand מוציא 0 רק במקרה אחד. אולי תשתמש ב־Nand כדי לבנות את Or.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_014__01-shared",
+      "hints-4_014__02-shared",
+      "hints-4_014__03-male"
+    ]
+  },
+  {
+    "id": "hints-4_014_female",
+    "source_text": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד. גם Nand מוציא 0 רק במקרה אחד. אולי תשתמשי ב־Nand כדי לבנות את Or.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_014__01-shared",
+      "hints-4_014__02-shared",
+      "hints-4_014__03-female"
+    ]
+  },
+  {
+    "id": "hints-4_015",
+    "source_text": "כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_015__01-single"
+    ]
+  },
+  {
+    "id": "hints-4_016",
+    "source_text": "כיוון מחשבה 1: אתה כבר יודע לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1. ואתה יודע איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1. נסה לשלב את הדברים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_016__01-male",
+      "hints-4_016__02-male",
+      "hints-4_016__03-male"
+    ]
+  },
+  {
+    "id": "hints-4_016_female",
+    "source_text": "כיוון מחשבה 1: את כבר יודעת לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1. ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1. נסי לשלב את הדברים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_016__01-female",
+      "hints-4_016__02-female",
+      "hints-4_016__03-female"
+    ]
+  },
+  {
+    "id": "hints-4_017",
+    "source_text": "כיוון מחשבה 2: נסה להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד. בסוף אתה צריך להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_017__01-male",
+      "hints-4_017__02-male"
+    ]
+  },
+  {
+    "id": "hints-4_017_female",
+    "source_text": "כיוון מחשבה 2: נסי להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד. בסוף את צריכה להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_017__01-female",
+      "hints-4_017__02-female"
+    ]
+  },
+  {
+    "id": "hints-4_007_female",
+    "source_text": "בסוף כל מה שנשאר לך זה להעביר את התוכן של D ל-Out0.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_007__01-female"
+    ]
+  },
+  {
+    "id": "hints-4_012_female",
+    "source_text": "רוצה שאני אכתוב לך את 2 הפקודות שמעבירות את In0 לרגיסטר D (זה ימחק את כל מה שכתבת)?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_012__01-female"
+    ]
+  },
+  {
+    "id": "hints-4_013_female",
+    "source_text": "עכשיו נשאר להעביר את D ל-Out0. זה מאוד דומה למה שכבר עשית.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-4_013__01-shared",
+      "hints-4_013__02-female"
+    ]
+  }
+]

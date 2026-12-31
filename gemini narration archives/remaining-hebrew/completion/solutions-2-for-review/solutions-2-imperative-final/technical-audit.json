@@ -1,0 +1,25 @@
+{
+  "batch": "solutions-2-imperative-final",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "solutions-2_004__02-single.wav": {
+      "sha256": "99cf4aa0eaa3ee141dde1bd6cf219ff794b3e55facd770a7746f55d08f1cc5bb",
+      "bytes": 393164,
+      "duration": 8.19,
+      "peak": 0.887969970703125,
+      "rms": 0.15083028376102448
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "solutions-2_004__02-single_pointed.txt",
+    "README.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

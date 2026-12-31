@@ -1,0 +1,19 @@
+{
+  "scope": "Comparison of independent ASR on original and alternates, not an audible acceptance or proof of exact phonetics.",
+  "preferred_alternate_candidates": [
+    "solutions-1_002__01-single.wav",
+    "solutions-1_007__01-single.wav",
+    "solutions-1_007__03-single.wav",
+    "solutions-1_010__01-single.wav",
+    "solutions-1_010__02-single.wav",
+    "solutions-1_015__02-single.wav",
+    "solutions-1_021__01-single.wav"
+  ],
+  "notes": "002 now has definite form; 007 recognizer recovered halfAdder more clearly; 010 memory card and four cables now recognizable; 015 no explicit ג׳ in transcript and correct arithmetic; 021 opening now ולבסוף. These are candidate preferences only.",
+  "unresolved": [
+    "solutions-1_005__02-single.wav",
+    "solutions-1_008__01-single.wav",
+    "solutions-1_013__02-single.wav"
+  ],
+  "unresolved_reason": "005 and 008 still phonetic segmentation ambiguity; 013 both candidates transcribe הרבה + תפליפ instead of ארבעת הפליפ, possibly recognizer mis-segmentation. Do not select based on spelling alone or blindly rerecord; compare audible clarity where possible. Entire text metadata contains אַרְבַּעַת."
+}

@@ -1,4 +1,4 @@
-// voice-audio.js — the game's recorded narration (Azure voices, one per character).
+// voice-audio.js — the game's recorded narration (one voice per character; Gemini in Hebrew).
 //
 // assets/audio/manifest-<lang>.json maps a text, normalised by norm() below, to its
 // audio file in assets/audio/<lang>/. app.js's speak() asks play() first and falls
@@ -9,7 +9,7 @@
 // change a text, run the generator, and bump MANIFEST_VERSION here and this
 // file's ?v= in index.html.
 (function () {
-  const MANIFEST_VERSION = "v54";
+  const MANIFEST_VERSION = "v59-en11";
   const manifests = {};
   const loading = {};
   let current = null;
@@ -48,59 +48,90 @@
   }
 
   let token = 0;
+  // What is playing, so a play/pause button can show its state: the tag the
+  // caller gave (the slide's narration, one dialog box …) or null.
+  let currentTag = null;
+  const listeners = [];
+  function onChange(fn) { listeners.push(fn); }
+  function notify() { listeners.forEach((fn) => { try { fn(); } catch (e) { /* ignore */ } }); }
+  function playingTag() { return current && !current.paused ? currentTag : null; }
+  // Pause keeps the place: resume() carries on from the same word (and a dialog
+  // read as a sequence goes on to its next piece afterwards).
+  function pausedTag() { return current && current.paused && !current.ended ? currentTag : null; }
+  function pause() {
+    if (current && !current.paused) { current.pause(); notify(); }
+  }
+  function resume() {
+    if (!current || !current.paused) return false;
+    const p = current.play();
+    if (p && typeof p.catch === "function") p.catch(() => {});
+    notify();
+    return true;
+  }
 
   function stop() {
     token += 1;
-    if (!current) return;
+    currentTag = null;
+    if (!current) { notify(); return; }
     try { current.pause(); } catch (e) { /* ignore */ }
     current = null;
+    notify();
   }
 
+
   // Plays the recorded file for this text. Returns true when there is one.
-  function play(lang, text) {
+  function play(lang, text, tag) {
     const file = lookup(lang, text);
     if (!file) return false;
     stop();
     const audio = new Audio(`assets/audio/${lang}/${file}`);
     current = audio;
+    currentTag = tag || null;
     currentIsAuto = false;
-    audio.addEventListener("ended", () => { if (current === audio) current = null; });
+    const done = () => { if (current === audio) { current = null; currentTag = null; notify(); } };
+    audio.addEventListener("ended", done);
+    audio.addEventListener("playing", notify);
     const p = audio.play();
-    if (p && typeof p.catch === "function") p.catch(() => { if (current === audio) current = null; });
+    if (p && typeof p.catch === "function") p.catch(done);
     return true;
   }
 
   // Plays the file for this text, or calls fallback() when there is none. Before
   // the manifest has arrived it waits for it; a stop() in the meantime cancels.
-  function speak(lang, text, fallback) {
+  function speak(lang, text, fallback, tag) {
     load(lang);
     if (manifests[lang]) {
-      if (!play(lang, text) && fallback) fallback();
+      if (!play(lang, text, tag) && fallback) fallback();
       return;
     }
     const mine = ++token;
     loading[lang].then(() => {
       if (mine !== token) return;
-      if (!play(lang, text) && fallback) fallback();
+      if (!play(lang, text, tag) && fallback) fallback();
     });
   }
 
   // Several texts one after another (the pieces of a dialog). Texts with no
   // file are skipped. Returns how many have a file.
-  function playSequence(lang, texts) {
+  function playSequence(lang, texts, tag) {
     stop();
     const files = texts.map((t) => lookup(lang, t)).filter(Boolean);
     if (!files.length) return 0;
     const mine = token;
     currentIsAuto = true;
+    currentTag = tag || null;
     let i = 0;
     const next = () => {
-      if (mine !== token || i >= files.length) { if (mine === token) current = null; return; }
+      if (mine !== token || i >= files.length) {
+        if (mine === token) { current = null; currentTag = null; notify(); }
+        return;
+      }
       const audio = new Audio(`assets/audio/${lang}/${files[i++]}`);
       current = audio;
       audio.addEventListener("ended", () => { if (mine === token) window.setTimeout(next, 250); });
+      audio.addEventListener("playing", notify);
       const p = audio.play();
-      if (p && typeof p.catch === "function") p.catch(() => { if (current === audio) current = null; });
+      if (p && typeof p.catch === "function") p.catch(() => { if (current === audio) { current = null; currentTag = null; notify(); } });
     };
     next();
     return files.length;
@@ -123,5 +154,5 @@
   }
 
   load(window.I18N && window.I18N.isEn() ? "en" : "he");
-  window.VoiceAudio = { speak, play, playSequence, whenReady, stop, stopAuto, lookup, load, norm, isPlaying, setFemale };
+  window.VoiceAudio = { speak, play, playSequence, whenReady, stop, stopAuto, lookup, load, norm, isPlaying, setFemale, onChange, playingTag, pausedTag, pause, resume };
 })();

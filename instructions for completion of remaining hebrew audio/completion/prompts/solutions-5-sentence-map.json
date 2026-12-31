@@ -1,0 +1,543 @@
+[
+  {
+    "id": "solutions-5_001",
+    "source_text": "מוצאים את ביט האחדות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_001__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_002",
+    "source_text": "מפחיתים במידת הצורך.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_002__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_003",
+    "source_text": "המספר זוגי, לכן אין צורך להפחית.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_003__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_004",
+    "source_text": "וממשיכים עד שהמספר נגמר. מקבלים שוב את אותה התשובה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_004__01-single",
+      "solutions-5_004__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_005",
+    "source_text": "מוצאים את ספרת האחדות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_005__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_006",
+    "source_text": "מוצאים את הספרה הבאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_006__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_007",
+    "source_text": "נחבר עמודה־עמודה, מימין לשמאל — בדיוק כמו בחיבור עשרוני, רק שנושאים כשמגיעים ל-2.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_007__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_008",
+    "source_text": "וקיבלנו את הסכום בכתיב בינרי.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_008__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_009",
+    "source_text": "אין דרך להעביר מספר מרגיסטר אחד בזיכרון לאחר בפקודה אחת — בכל רגע קוראים רק כתובת אחת. לכן עוברים דרך D.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_009__01-single",
+      "solutions-5_009__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_010",
+    "source_text": "כתובת הקלט In0 היא 1028. נכניס אותה ל-A, וכך *A הוא הקלט.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_010__01-single",
+      "solutions-5_010__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_011",
+    "source_text": "הביט הראשון הוא 0, ולכן ה-ALU לא מחשב כלום אלא פשוט מוציא את המספר שכתוב בפקודה עצמה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_011__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_012",
+    "source_text": "אחד עשר הביטים האלה הם המספר עצמו — 1028 בבינארית. את זה האסמבלר מילא במקומנו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_012__01-single",
+      "solutions-5_012__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_013",
+    "source_text": "שני הביטים האלה אומרים לאן הולכת התוצאה. כאן 10, כלומר לרגיסטר A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_013__01-single",
+      "solutions-5_013__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_014",
+    "source_text": "לוקחים את הקלט אל רגיסטר D. עכשיו המספר נמצא במעבד, לא בזיכרון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_014__01-single",
+      "solutions-5_014__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_015",
+    "source_text": "הפעם הביט הראשון הוא 1: ה-ALU מחשב.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_015__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_016",
+    "source_text": "הביט הזה בוחר על מי ה-ALU עובד חוץ מ-D. הוא 1, כלומר X הוא *A — מה שנמצא בכתובת שב-A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_016__01-single",
+      "solutions-5_016__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_017",
+    "source_text": "ששת הביטים האלה הם ההוראה ל-ALU. זאת ההוראה שאומרת לו להוציא את X כמו שהוא.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_017__01-single",
+      "solutions-5_017__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_018",
+    "source_text": "01 — התוצאה נכתבת לרגיסטר D.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_018__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_019",
+    "source_text": "עכשיו משנים את A לכתובת הפלט, 1024. הקלט כבר לא נחוץ לנו — הוא שמור ב-D.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_019__01-single",
+      "solutions-5_019__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_020",
+    "source_text": "שוב 0: הפקודה מוציאה מספר, לא מחשבת.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_020__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_021",
+    "source_text": "המספר הפעם הוא 1024 — הכתובת של Out0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_021__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_022",
+    "source_text": "10, כלומר שוב לרגיסטר A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_022__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_023",
+    "source_text": "כותבים את מה שב-D לכתובת שב-A, כלומר ל-Out0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_023__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_024",
+    "source_text": "ההוראה שאומרת ל-ALU להוציא את D כמו שהוא.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_024__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_025",
+    "source_text": "11 — וזה החלק החשוב: התוצאה נכתבת ל-*A, כלומר לכתובת שנמצאת ב-A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_025__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_026",
+    "source_text": "ארבע פקודות: שתיים כדי לקרוא, שתיים כדי לכתוב. רגיסטר D הוא תחנת הביניים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_026__01-single",
+      "solutions-5_026__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_027",
+    "source_text": "להכפיל ב-8 זה לחבר את המספר ל-0 שמונה פעמים. נעשה בדיוק את זה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_027__01-single",
+      "solutions-5_027__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_028",
+    "source_text": "כתובת הקלט In0 היא 1028. קודם כל נכניס אותה ל-A, כדי שנוכל לקרוא את הקלט עם *A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_010__01-single",
+      "solutions-5_028__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_029",
+    "source_text": "מתחילים מאפס. אין כאן שום חישוב — הפקודה פשוט מוציאה את המספר 0 וכותבת אותו ל-D. זה המספר שאליו נחבר את הקלט שוב ושוב.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_029__01-single",
+      "solutions-5_029__02-single",
+      "solutions-5_029__03-single"
+    ]
+  },
+  {
+    "id": "solutions-5_030",
+    "source_text": "החיבור הראשון. עכשיו ב-D יש את הקלט פעם אחת.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_030__01-single",
+      "solutions-5_030__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_031",
+    "source_text": "החיבור השני. ב-D יש פי 2.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_031__01-single",
+      "solutions-5_031__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_032",
+    "source_text": "החיבור השלישי. ב-D יש פי 3.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_032__01-single",
+      "solutions-5_032__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_033",
+    "source_text": "החיבור הרביעי. ב-D יש פי 4. שים לב שכל השורות האלה זהות — אפשר לסמן אחת ולהדביק אותה שוב ושוב במקום לכתוב אותה מחדש.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_033__01-shared",
+      "solutions-5_033__02-shared",
+      "solutions-5_033__03-male"
+    ]
+  },
+  {
+    "id": "solutions-5_033_female",
+    "source_text": "החיבור הרביעי. ב-D יש פי 4. שימי לב שכל השורות האלה זהות — אפשר לסמן אחת ולהדביק אותה שוב ושוב במקום לכתוב אותה מחדש.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_033__01-shared",
+      "solutions-5_033__02-shared",
+      "solutions-5_033__03-female"
+    ]
+  },
+  {
+    "id": "solutions-5_034",
+    "source_text": "החיבור החמישי. ב-D יש פי 5.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_034__01-single",
+      "solutions-5_034__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_035",
+    "source_text": "החיבור השישי. ב-D יש פי 6.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_035__01-single",
+      "solutions-5_035__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_036",
+    "source_text": "החיבור השביעי. ב-D יש פי 7.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_036__01-single",
+      "solutions-5_036__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_037",
+    "source_text": "החיבור השמיני. ב-D יש פי 8 — זאת התשובה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_037__01-single",
+      "solutions-5_037__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_038",
+    "source_text": "סיימנו לחשב. כתובת הפלט Out0 היא 1024, ולכן נכניס אותה ל-A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_038__01-single",
+      "solutions-5_038__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_039",
+    "source_text": "כותבים את מה שב-D לכתובת שנמצאת ב-A, כלומר ל-Out0. זהו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_039__01-single",
+      "solutions-5_039__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_040",
+    "source_text": "שתים עשרה פקודות, שמונה מהן אותה פקודה בדיוק.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_040__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_041",
+    "source_text": "אפשר להגיע לאותה תשובה מהר יותר: במקום לחבר שמונה פעמים, נכפיל פי 2 שלוש פעמים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_041__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_042",
+    "source_text": "שוב מתחילים מכתובת הקלט.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_042__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_043",
+    "source_text": "הפעם פשוט לוקחים את הקלט אל D.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_043__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_044",
+    "source_text": "וזה הטריק: מעתיקים את D גם ל-A. עכשיו אותו מספר נמצא בשני הרגיסטרים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_044__01-single",
+      "solutions-5_044__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_045",
+    "source_text": "מחברים את D לעצמו, ובזה הכפלנו אותו. ב-D יש פי 2.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_045__01-single",
+      "solutions-5_031__02-single"
+    ]
+  },
+  {
+    "id": "solutions-5_046",
+    "source_text": "שוב מעתיקים את D ל-A...",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_046__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_047",
+    "source_text": "...ומכפילים שוב. ב-D יש פי 4.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_047__01-single",
+      "solutions-5_033__02-shared"
+    ]
+  },
+  {
+    "id": "solutions-5_048",
+    "source_text": "ב-D יש פי 8 — אחרי שלוש הכפלות בלבד.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_048__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_049",
+    "source_text": "וכותבים אותה החוצה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_049__01-single"
+    ]
+  },
+  {
+    "id": "solutions-5_050",
+    "source_text": "8 = 2 בחזקת 3, ולכן שלוש הכפלות הספיקו. אילו היינו צריכים להכפיל ב-1024 היינו צריכים עשר הכפלות — במקום 1024 חיבורים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-5_050__01-single",
+      "solutions-5_050__02-single"
+    ]
+  }
+]

@@ -1,0 +1,672 @@
+[
+  {
+    "id": "tasks-2_011__01-single",
+    "batch": "tasks-2",
+    "source": "ל-Register4 יש 2 כניסות: אחת בס ברוחב 4 והשנייה כניסה בודדת שהיא כניסת הבקרה.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_011__01-single"
+    ],
+    "reading_text": "ל-רֶגִיסְטֶר אַרְבַּע יש 2 כניסות: אחת בס ברוחב 4 והשנייה כניסה בודדת שהיא כניסת הבקרה."
+  },
+  {
+    "id": "tasks-2_016__01-female",
+    "batch": "tasks-2",
+    "source": "את יכולה להשתמש ב-Register4, או לעשות את הכרטיס כמו שעשית את Register4, רק עם 16 פליפ-פלופים במקום 4.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_016__01-female"
+    ],
+    "reading_text": "את יכולה להשתמש ב-רֶגִיסְטֶר אַרְבַּע, או לעשות את הכרטיס כמו שעשית את רֶגִיסְטֶר אַרְבַּע, רק עם 16 פליפ-פלופים במקום 4."
+  },
+  {
+    "id": "tasks-2_016__01-male",
+    "batch": "tasks-2",
+    "source": "אתה יכול להשתמש ב-Register4, או לעשות את הכרטיס כמו שעשית את Register4, רק עם 16 פליפ-פלופים במקום 4.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_016__01-male"
+    ],
+    "reading_text": "אתה יכול להשתמש ב-רֶגִיסְטֶר אַרְבַּע, או לעשות את הכרטיס כמו שעשית את רֶגִיסְטֶר אַרְבַּע, רק עם 16 פליפ-פלופים במקום 4."
+  },
+  {
+    "id": "tasks-2_018__02-shared",
+    "batch": "tasks-2",
+    "source": "ה-RAM4 מכיל 4 רגיסטרים.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_018__02-shared"
+    ],
+    "reading_text": "ה-RAM4 מכיל 4 רֶגִיסְטֶרִים."
+  },
+  {
+    "id": "tasks-2_018__05-shared",
+    "batch": "tasks-2",
+    "source": "2. כניסת הכתובת - בס של 2 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_018__05-shared"
+    ],
+    "reading_text": "2. כניסת הכתובת - בס של 2 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)"
+  },
+  {
+    "id": "tasks-2_018__06-shared",
+    "batch": "tasks-2",
+    "source": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_018__06-shared"
+    ],
+    "reading_text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברֶגִיסְטֶר שבחרנו."
+  },
+  {
+    "id": "tasks-2_018__08-shared",
+    "batch": "tasks-2",
+    "source": "כך שזה מתאים למספר הרגיסטרים.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_018__08-shared"
+    ],
+    "reading_text": "כך שזה מתאים למספר הרֶגִיסְטֶרִים."
+  },
+  {
+    "id": "tasks-2_018__09-female",
+    "batch": "tasks-2",
+    "source": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_018__09-female"
+    ],
+    "reading_text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-2_018__09-male",
+    "batch": "tasks-2",
+    "source": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_018__09-male"
+    ],
+    "reading_text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-2_021__01-single",
+    "batch": "tasks-2",
+    "source": "כניסת הבקרה צריכה להגיע רק לרגיסטר אחד — זה שהכתובת מצביעה עליו.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_021__01-single"
+    ],
+    "reading_text": "כניסת הבקרה צריכה להגיע רק לרֶגִיסְטֶר אחד — זה שהכתובת מצביעה עליו."
+  },
+  {
+    "id": "tasks-2_022__01-single",
+    "batch": "tasks-2",
+    "source": "כניסת הדאטה יכולה להתחבר לכל ארבעת הרגיסטרים במקביל.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_022__01-single"
+    ],
+    "reading_text": "כניסת הדאטה יכולה להתחבר לכל ארבעת הרֶגִיסְטֶרִים במקביל."
+  },
+  {
+    "id": "tasks-2_022__02-single",
+    "batch": "tasks-2",
+    "source": "זה לא מפריע, כי רק הרגיסטר שכניסת הבקרה שלו היא 1 באמת ישמור את המידע.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_022__02-single"
+    ],
+    "reading_text": "זה לא מפריע, כי רק הרֶגִיסְטֶר שכניסת הבקרה שלו היא 1 באמת ישמור את המידע."
+  },
+  {
+    "id": "tasks-2_024__02-male",
+    "batch": "tasks-2",
+    "source": "חבר אליו את היציאות של ארבעת הרגיסטרים, ואת אותו בס כתובת.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_024__02-male"
+    ],
+    "reading_text": "חבר אליו את היציאות של ארבעת הרֶגִיסְטֶרִים, ואת אותו בס כתובת."
+  },
+  {
+    "id": "tasks-2_025__05-shared",
+    "batch": "tasks-2",
+    "source": "2. כניסת הכתובת - בס של 4 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_025__05-shared"
+    ],
+    "reading_text": "2. כניסת הכתובת - בס של 4 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)"
+  },
+  {
+    "id": "tasks-2_025__06-shared",
+    "batch": "tasks-2",
+    "source": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_025__06-shared"
+    ],
+    "reading_text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברֶגִיסְטֶר שבחרנו."
+  },
+  {
+    "id": "tasks-2_025__09-male",
+    "batch": "tasks-2",
+    "source": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-2_025__09-male"
+    ],
+    "reading_text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-3_001__01-single",
+    "batch": "tasks-3",
+    "source": "ה-RAM16 הוא בדיוק אותו רעיון כמו ה-RAM4, רק שבמקום 4 רגיסטרים יש בתוכו 4 כרטיסי RAM4.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_001__01-single"
+    ],
+    "reading_text": "ה-RAM16 הוא בדיוק אותו רעיון כמו ה-RAM4, רק שבמקום 4 רֶגִיסְטֶרִים יש בתוכו 4 כרטיסי RAM4."
+  },
+  {
+    "id": "tasks-3_006__03-female",
+    "batch": "tasks-3",
+    "source": "את רק צריכה להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז את תכתבי רק לרגיסטר שאת רוצה.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_006__03-female"
+    ],
+    "reading_text": "את רק צריכה להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז את תכתבי רק לרֶגִיסְטֶר שאת רוצה."
+  },
+  {
+    "id": "tasks-3_006__03-male",
+    "batch": "tasks-3",
+    "source": "אתה רק צריך להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז אתה תכתוב רק לרגיסטר שאתה רוצה.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_006__03-male"
+    ],
+    "reading_text": "אתה רק צריך להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז אתה תכתוב רק לרֶגִיסְטֶר שאתה רוצה."
+  },
+  {
+    "id": "tasks-3_006__04-female",
+    "batch": "tasks-3",
+    "source": "בסוף את גם צריכה להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבלי את התוכן של הרגיסטר שבחרת.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_006__04-female"
+    ],
+    "reading_text": "בסוף את גם צריכה להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבלי את התוכן של הרֶגִיסְטֶר שבחרת."
+  },
+  {
+    "id": "tasks-3_006__04-male",
+    "batch": "tasks-3",
+    "source": "בסוף אתה גם צריך להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבל את התוכן של הרגיסטר שבחרת.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_006__04-male"
+    ],
+    "reading_text": "בסוף אתה גם צריך להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבל את התוכן של הרֶגִיסְטֶר שבחרת."
+  },
+  {
+    "id": "tasks-3_007__05-shared",
+    "batch": "tasks-3",
+    "source": "2. כניסת הכתובת - בס של 6 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_007__05-shared"
+    ],
+    "reading_text": "2. כניסת הכתובת - בס של 6 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)"
+  },
+  {
+    "id": "tasks-3_007__09-female",
+    "batch": "tasks-3",
+    "source": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_007__09-female"
+    ],
+    "reading_text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-3_007__09-male",
+    "batch": "tasks-3",
+    "source": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_007__09-male"
+    ],
+    "reading_text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-3_009__05-shared",
+    "batch": "tasks-3",
+    "source": "2. כניסת הכתובת - בס של 8 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_009__05-shared"
+    ],
+    "reading_text": "2. כניסת הכתובת - בס של 8 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)"
+  },
+  {
+    "id": "tasks-3_009__06-shared",
+    "batch": "tasks-3",
+    "source": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_009__06-shared"
+    ],
+    "reading_text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברֶגִיסְטֶר שבחרנו."
+  },
+  {
+    "id": "tasks-3_009__08-shared",
+    "batch": "tasks-3",
+    "source": "כך שזה מתאים למספר הרגיסטרים.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_009__08-shared"
+    ],
+    "reading_text": "כך שזה מתאים למספר הרֶגִיסְטֶרִים."
+  },
+  {
+    "id": "tasks-3_009__09-female",
+    "batch": "tasks-3",
+    "source": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_009__09-female"
+    ],
+    "reading_text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-3_010__05-shared",
+    "batch": "tasks-3",
+    "source": "2. כניסת הכתובת - בס של 10 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_010__05-shared"
+    ],
+    "reading_text": "2. כניסת הכתובת - בס של 10 ביטים שאומר לאיזה רֶגִיסְטֶר אנחנו רוצים לכתוב או מאיזה רֶגִיסְטֶר נרצה לקרוא (לקבל את מה שכתוב שם)"
+  },
+  {
+    "id": "tasks-3_010__06-shared",
+    "batch": "tasks-3",
+    "source": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_010__06-shared"
+    ],
+    "reading_text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברֶגִיסְטֶר שבחרנו."
+  },
+  {
+    "id": "tasks-3_010__08-shared",
+    "batch": "tasks-3",
+    "source": "כך שזה מתאים למספר הרגיסטרים.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_010__08-shared"
+    ],
+    "reading_text": "כך שזה מתאים למספר הרֶגִיסְטֶרִים."
+  },
+  {
+    "id": "tasks-3_010__09-female",
+    "batch": "tasks-3",
+    "source": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_010__09-female"
+    ],
+    "reading_text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-3_010__09-male",
+    "batch": "tasks-3",
+    "source": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_010__09-male"
+    ],
+    "reading_text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-3_011__02-single",
+    "batch": "tasks-3",
+    "source": "היציאות ממוספרות בשיטה הבינרית בין 00 עד 11 והן משקפות את הרגיסטרים עם הכתובות האלו.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_011__02-single"
+    ],
+    "reading_text": "היציאות ממוספרות בשיטה הבינרית בין 00 עד 11 והן משקפות את הרֶגִיסְטֶרִים עם הכתובות האלו."
+  },
+  {
+    "id": "tasks-3_014__01-female",
+    "batch": "tasks-3",
+    "source": "עכשיו נשאר לך להוציא את היציאות של כל הרגיסטרים ליציאות הנוספות.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-3_014__01-female"
+    ],
+    "reading_text": "עכשיו נשאר לך להוציא את היציאות של כל הרֶגִיסְטֶרִים ליציאות הנוספות."
+  },
+  {
+    "id": "tasks-3_015__01-single",
+    "batch": "tasks-3",
+    "source": "כרטיס זה לא מכיל רגיסטרים.",
+    "reason": "user-confirmed first vowel is patah",
+    "destinations": [
+      "tasks-3_015__01-single"
+    ],
+    "reading_text": "כרטיס זה לא מכיל רֶגִיסְטֶרִים."
+  },
+  {
+    "id": "tasks-4_005__06-single",
+    "batch": "tasks-4",
+    "source": "אם כניסת הבקרה היא 1 הוא מתעלם מכתובת הקריאה וכותב לרגיסטר שנמצא בכתובת הכתיבה.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-4_005__06-single"
+    ],
+    "reading_text": "אם כניסת הבקרה היא 1 הוא מתעלם מכתובת הקריאה וכותב לרֶגִיסְטֶר שנמצא בכתובת הכתיבה."
+  },
+  {
+    "id": "tasks-4_013__02-female",
+    "batch": "tasks-4",
+    "source": "את זוכרת שפקודת קפיצה לא יכולה להגיד למחשב לאן לקפוץ, הוא תמיד קופץ למה שכתוב לו ברגיסטר A.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-4_013__02-female"
+    ],
+    "reading_text": "את זוכרת שפקודת קפיצה לא יכולה להגיד למחשב לאן לקפוץ, הוא תמיד קופץ למה שכתוב לו ברֶגִיסְטֶר A."
+  },
+  {
+    "id": "tasks-4_014__01-male",
+    "batch": "tasks-4",
+    "source": "אתה צריך לכתוב ברגיסטר A את מספר הפקודה אליה אתה רוצה לקפוץ.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-4_014__01-male"
+    ],
+    "reading_text": "אתה צריך לכתוב ברֶגִיסְטֶר A את מספר הפקודה אליה אתה רוצה לקפוץ."
+  },
+  {
+    "id": "tasks-4_014__02-shared",
+    "batch": "tasks-4",
+    "source": "למשל זו פקודה 1 כי התחלנו לתכנת ברגיסטר מספר 1.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-4_014__02-shared"
+    ],
+    "reading_text": "למשל זו פקודה 1 כי התחלנו לתכנת ברֶגִיסְטֶר מספר 1."
+  },
+  {
+    "id": "tasks-5_001__01-female",
+    "batch": "tasks-5",
+    "source": "את זוכרת, את צריכה קודם לקבוע את רגיסטר A כך שיכיל את הכתובת של Out0 ואז לשנות את הערך של Out0.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-5_001__01-female"
+    ],
+    "reading_text": "את זוכרת, את צריכה קודם לקבוע את רֶגִיסְטֶר A כך שיכיל את הכתובת של Out0 ואז לשנות את הערך של Out0."
+  },
+  {
+    "id": "tasks-7_038__01-female",
+    "batch": "tasks-7",
+    "source": "תחשבי על הכניסה של הרגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-7_038__01-female"
+    ],
+    "reading_text": "תחשבי על הכניסה של הרֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-8_009__07-single",
+    "batch": "tasks-8",
+    "source": "יש לו גם כניסת reset שמאפשרת לנו לאפס את הרגיסטר PC ובכך לגרום למחשב להתחיל לבצע את רשימת הפקודות מהתחלה.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-8_009__07-single"
+    ],
+    "reading_text": "יש לו גם כניסת reset שמאפשרת לנו לאפס את הרֶגִיסְטֶר PC ובכך לגרום למחשב להתחיל לבצע את רשימת הפקודות מהתחלה."
+  },
+  {
+    "id": "tasks-8_016__02-female",
+    "batch": "tasks-8",
+    "source": "הכניסי לתוכו רגיסטר ואז תחשבי איך את מפעילה אותו נכון.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-8_016__02-female"
+    ],
+    "reading_text": "הכניסי לתוכו רֶגִיסְטֶר ואז תחשבי איך את מפעילה אותו נכון."
+  },
+  {
+    "id": "tasks-8_017__01-shared",
+    "batch": "tasks-8",
+    "source": "ה-PC0 כל הזמן משתנה, לכן אנחנו צריכים כל הזמן לכתוב משהו לרגיסטר.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-8_017__01-shared"
+    ],
+    "reading_text": "ה-PC0 כל הזמן משתנה, לכן אנחנו צריכים כל הזמן לכתוב משהו לרֶגִיסְטֶר."
+  },
+  {
+    "id": "tasks-8_020__01-female",
+    "batch": "tasks-8",
+    "source": "אם טיפלת בהוספת 1 לרגיסטר עכשיו צריך לטפל בריסט.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-8_020__01-female"
+    ],
+    "reading_text": "אם טיפלת בהוספת 1 לרֶגִיסְטֶר עכשיו צריך לטפל בריסט."
+  },
+  {
+    "id": "tasks-8_020__01-male",
+    "batch": "tasks-8",
+    "source": "אם טיפלת בהוספת 1 לרגיסטר עכשיו צריך לטפל בריסט.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-8_020__01-male"
+    ],
+    "reading_text": "אם טיפלת בהוספת 1 לרֶגִיסְטֶר עכשיו צריך לטפל בריסט."
+  },
+  {
+    "id": "tasks-8_027__10-shared",
+    "batch": "tasks-8",
+    "source": "1. התוכן של רגיסטר A - בס של 16 ביטים.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-8_027__10-shared"
+    ],
+    "reading_text": "1. התוכן של רֶגִיסְטֶר A - בס של 16 ביטים."
+  },
+  {
+    "id": "tasks-9_002__01-male",
+    "batch": "tasks-9",
+    "source": "אתה צריך 2 רגיסטרים רגילים ואת הרגיסטר PC.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-9_002__01-male"
+    ],
+    "reading_text": "אתה צריך 2 רֶגִיסְטֶרִים רגילים ואת הרֶגִיסְטֶר PC."
+  },
+  {
+    "id": "tasks-9_007__01-female",
+    "batch": "tasks-9",
+    "source": "שימי לב: הרגיסטר העליון הוא D והתחתון הוא A.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-9_007__01-female"
+    ],
+    "reading_text": "שימי לב: הרֶגִיסְטֶר העליון הוא D והתחתון הוא A."
+  },
+  {
+    "id": "tasks-9_007__01-male",
+    "batch": "tasks-9",
+    "source": "שים לב: הרגיסטר העליון הוא D והתחתון הוא A.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-9_007__01-male"
+    ],
+    "reading_text": "שים לב: הרֶגִיסְטֶר העליון הוא D והתחתון הוא A."
+  },
+  {
+    "id": "tasks-9_015__03-single",
+    "batch": "tasks-9",
+    "source": "אלו הם הפורטים של הזיכרון, שמאפשרים לנו לכתוב ולקרוא לרגיסטרים המיוחדים בזיכרון.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-9_015__03-single"
+    ],
+    "reading_text": "אלו הם הפורטים של הזיכרון, שמאפשרים לנו לכתוב ולקרוא לרֶגִיסְטֶרִים המיוחדים בזיכרון."
+  },
+  {
+    "id": "tasks-9_015__04-single",
+    "batch": "tasks-9",
+    "source": "יש לו גם כניסת reset שמאפשרת לנו לאפס את הרגיסטר PC0 ובכך לגרום למחשב להתחיל לבצע את רשימת הפקודות מהתחלה.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-9_015__04-single"
+    ],
+    "reading_text": "יש לו גם כניסת reset שמאפשרת לנו לאפס את הרֶגִיסְטֶר PC0 ובכך לגרום למחשב להתחיל לבצע את רשימת הפקודות מהתחלה."
+  },
+  {
+    "id": "tasks-9_019__02-single",
+    "batch": "tasks-9",
+    "source": "הוא גם צריך את התוכן של הרגיסטר בזיכרון שהוא עובד עליו.",
+    "reason": "suspected open vowel or acoustic result inconclusive",
+    "destinations": [
+      "tasks-9_019__02-single"
+    ],
+    "reading_text": "הוא גם צריך את התוכן של הרֶגִיסְטֶר בזיכרון שהוא עובד עליו."
+  },
+  {
+    "id": "explain-1_009_s01",
+    "batch": "explain-1",
+    "source": "כאן אנחנו רואים את החשיבות שלרגיסטר יש כניסת בקרה שאם היא אינה מופעלת אנחנו לא יכולים לשנות אותו.",
+    "reason": "first-vowel acoustic review; reuse shared sentence",
+    "destinations": [
+      "explain-1_009_s01"
+    ],
+    "affected_rows": [
+      "explain-1_009"
+    ],
+    "sentence": 1,
+    "reading_text": "כאן אנחנו רואים את החשיבות שלרֶגִיסְטֶר יש כניסת בקרה שאם היא אינה מופעלת אנחנו לא יכולים לשנות אותו."
+  },
+  {
+    "id": "explain-1_011_s03",
+    "batch": "explain-1",
+    "source": "זה מתאים ל-16 הרגיסטרים שיש ב-RAM16.",
+    "reason": "first-vowel acoustic review; reuse shared sentence",
+    "destinations": [
+      "explain-1_011_s03",
+      "explain-1_011_s03"
+    ],
+    "affected_rows": [
+      "explain-1_011",
+      "explain-1_011_female"
+    ],
+    "sentence": 3,
+    "reading_text": "זה מתאים ל-16 הרֶגִיסְטֶרִים שיש ב-RAM16."
+  },
+  {
+    "id": "explain-1_017_s02",
+    "batch": "explain-1",
+    "source": "בשביל שזה יקרה בפועל, הפליפ-פלופים של הרגיסטרים צריכים להיות בנויים באופן שונה ממה שבנינו אותם.",
+    "reason": "first-vowel acoustic review; reuse shared sentence",
+    "destinations": [
+      "explain-1_017_s02",
+      "explain-1_017_s02"
+    ],
+    "affected_rows": [
+      "explain-1_017",
+      "explain-1_017_female"
+    ],
+    "sentence": 2,
+    "reading_text": "בשביל שזה יקרה בפועל, הפליפ-פלופים של הרֶגִיסְטֶרִים צריכים להיות בנויים באופן שונה ממה שבנינו אותם."
+  },
+  {
+    "id": "explain-2_017",
+    "batch": "explain-2",
+    "source": "הכתובת בזיכרון — היא קובעת לאיזה רגיסטר קוראים או כותבים.",
+    "reason": "first-vowel acoustic review",
+    "destinations": [
+      "explain-2_017"
+    ],
+    "affected_rows": [
+      "explain-2_017"
+    ],
+    "sentence": 1,
+    "reading_text": "הכתובת בזיכרון — היא קובעת לאיזה רֶגִיסְטֶר קוראים או כותבים."
+  },
+  {
+    "id": "explain-2_043_s1",
+    "batch": "explain-2",
+    "source": "למלא לך את הרגיסטרים שלא השתנו ב-0?",
+    "reason": "first-vowel acoustic review",
+    "destinations": [
+      "explain-2_043_s1"
+    ],
+    "affected_rows": [
+      "explain-2_043"
+    ],
+    "sentence": 1,
+    "reading_text": "למלא לך את הרֶגִיסְטֶרִים שלא השתנו ב-0?"
+  },
+  {
+    "id": "explain-2_043_female_s1",
+    "batch": "explain-2",
+    "source": "למלא לך את הרגיסטרים שלא השתנו ב-0?",
+    "reason": "first-vowel acoustic review",
+    "destinations": [
+      "explain-2_043_female_s1"
+    ],
+    "affected_rows": [
+      "explain-2_043_female"
+    ],
+    "sentence": 1,
+    "reading_text": "למלא לך את הרֶגִיסְטֶרִים שלא השתנו ב-0?"
+  },
+  {
+    "id": "explain-2_045_s1",
+    "batch": "explain-2",
+    "source": "הביטים האלה אומרים שהיציאה של ה-ALU נרשמת ל-*A — הרגיסטר בזיכרון שכתובתו היא התוכן של A.",
+    "reason": "first-vowel acoustic review",
+    "destinations": [
+      "explain-2_045_s1"
+    ],
+    "affected_rows": [
+      "explain-2_045"
+    ],
+    "sentence": 1,
+    "reading_text": "הביטים האלה אומרים שהיציאה של ה-ALU נרשמת ל-*A — הרֶגִיסְטֶר בזיכרון שכתובתו היא התוכן של A."
+  },
+  {
+    "id": "explain-2_046_s1",
+    "batch": "explain-2",
+    "source": "חוץ מהרגיסטר *A שאר הרגיסטרים הם באותו המצב בדיוק.",
+    "reason": "first-vowel acoustic review",
+    "destinations": [
+      "explain-2_046_s1"
+    ],
+    "affected_rows": [
+      "explain-2_046"
+    ],
+    "sentence": 1,
+    "reading_text": "חוץ מהרֶגִיסְטֶר *A שאר הרֶגִיסְטֶרִים הם באותו המצב בדיוק."
+  },
+  {
+    "id": "explain-2_050_s1",
+    "batch": "explain-2",
+    "source": "רוצה שאעתיק לך את המצב של כל הרגיסטרים שלא השתנו?",
+    "reason": "first-vowel acoustic review",
+    "destinations": [
+      "explain-2_050_s1"
+    ],
+    "affected_rows": [
+      "explain-2_050"
+    ],
+    "sentence": 1,
+    "reading_text": "רוצה שאעתיק לך את המצב של כל הרֶגִיסְטֶרִים שלא השתנו?"
+  }
+]

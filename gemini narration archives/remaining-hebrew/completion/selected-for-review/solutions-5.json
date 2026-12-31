@@ -1,0 +1,777 @@
+{
+  "scope": "Provisional review selection only; not approved or installed. Evidence is independent ASR and acoustic screening, not human listening. All alternatives remain in original source archives.",
+  "group": "solutions-5",
+  "count": 77,
+  "wav": [
+    {
+      "wav": "solutions-5_001__01-single.wav",
+      "source": "מוצאים את ביט האחדות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "d91028e1d28761c9a4a61247a1ac94e1a049e9e23dd1badebdf76e8ef641e024",
+      "duration": 1.45,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_002__01-single.wav",
+      "source": "מפחיתים במידת הצורך.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "c4b4f105881424ee303049d948f08a7fea9c80eaed4f7a7ef599782504552ca4",
+      "duration": 1.98,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_003__01-single.wav",
+      "source": "המספר זוגי, לכן אין צורך להפחית.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "763fe4d5f4a9e3d2878dd941bb41be534454be4a189033157de80148041adbbe",
+      "duration": 2.82,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_004__01-single.wav",
+      "source": "וממשיכים עד שהמספר נגמר.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "3740aac54ae55a5ca16459dc5864dce2d4d01c8783b24eae02f3f01d649bd49c",
+      "duration": 2.3,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_004__02-single.wav",
+      "source": "מקַבֶּלִים שוב את אותה התשובה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "400da05e5b8776e49d56f28a5ee31eea2bd5fd848f7f8c2172eb8bda8e0e0b4d",
+      "duration": 1.77,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_005__01-single.wav",
+      "source": "מוצאים את ספרת האחדות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "bcd1726124e56f119799fe002cf1d8f11d5d0c4f872b3e4a0e6187835bae195c",
+      "duration": 1.64,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_006__01-single.wav",
+      "source": "מוצאים את הספרה הבאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-wording-retakes/",
+      "sha256": "6c2cafba00561511fd80c8fe33e2c6faeaca7d3244b8f77bbcaf7591685f19d5",
+      "duration": 1.68,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_007__01-single.wav",
+      "source": "נחבר עמודה־עמודה, מימין לשמאל — בדיוק כמו בחיבור עשרוני, רק שנושאים כשמגיעים ל-2.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "771526dc8c3a1a64606f72d1887130f019bc204c425fcef3adc6fe04b87ca5fe",
+      "duration": 7.13,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_008__01-single.wav",
+      "source": "וקיבלנו את הסכום בכתיב בינרי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "ed065ed460e4c930b0e2de4071de8d673efa448531d63a20340b9c69f35d97e5",
+      "duration": 2.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_009__01-single.wav",
+      "source": "אין דרך להעביר מספר מרֶגִיסְטֶר אחד בזיכרון לאחר בפקודה אחת — בכל רגע קוראים רק כתובת אחת.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "e84d458e10974dc329dc3c74dd0faadf5ce87b40e8ef5b2e186f695235909bf7",
+      "duration": 8.42,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_009__02-single.wav",
+      "source": "לכן עוברים דרך D.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "9de4e9a0027bf0023bec66d97c9628e28e45e0ea4fd56a2c96851891e85efeb0",
+      "duration": 1.57,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_010__01-single.wav",
+      "source": "כתובת הקלט In0 היא 1028.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "5bf92dddb3892c4bcd9d762810eb7172ee18d0cfbacce3ba61d70ea9014cee5a",
+      "duration": 5,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_010__02-single.wav",
+      "source": "נכניס אותה ל-A, וכך *A הוא הקלט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "95a0162b211a5b7ba84d295674efc6900b826fc5f56230bd2b4a7411bc6b0bab",
+      "duration": 4.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_011__01-single.wav",
+      "source": "הביט הראשון הוא 0, ולכן ה-ALU לא מחשב כלום אלא פשוט מוציא את המספר שכתוב בפקודה עצמה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "68693d20b78a31f4797ae61955b71a08f05bad2336a9cbd71b22e2b8c6ddcdc0",
+      "duration": 7.06,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_012__01-single.wav",
+      "source": "אחד עשר הביטים האלה הם המספר עצמו — 1028 בבינארית.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "031de7c7ffb2f860256aab506d0d41a2cf9cb5e952ec100cdd4a54df6496f015",
+      "duration": 5.15,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_012__02-single.wav",
+      "source": "את זה האסמבלר מילא במקומנו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "49bad01e85a09a7fb5d2f68d94255d8730f9f9eadf4f426234681c0c276a433b",
+      "duration": 2.12,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_013__01-single.wav",
+      "source": "שני הביטים האלה אומרים לאן הולכת התוצאה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "c733f107523bcd3fcedaf35283582ad8b2614eded7a084db4a9fa34473c92600",
+      "duration": 2.95,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_013__02-single.wav",
+      "source": "כאן 10, כלומר לרֶגִיסְטֶר A.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "4694615f6556d6522b5946cf9000c6ecfc1cd85aa31f15e811d13488525d7d65",
+      "duration": 2.7,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_014__01-single.wav",
+      "source": "לוקחים את הקלט אל רֶגִיסְטֶר D.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "9df9e32705ca330a6d682a1071a13e74a0cd6b1045fb8ba43c0e6bddfedd9860",
+      "duration": 3.02,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_014__02-single.wav",
+      "source": "עכשיו המספר נמצא במעבד, לא בזיכרון.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "28c412a3d2c38eb5fd9829204fff3a4967b5c321e76a4eaff11cf24bade146aa",
+      "duration": 3.45,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_015__01-single.wav",
+      "source": "הפעם הביט הראשון הוא 1: ה-ALU מחשב.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "42c746fe317eb2f66e8cff9a15bdd79d4c96de8eb23c6db6c152b7f4194ea0d4",
+      "duration": 3.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_016__01-single.wav",
+      "source": "הביט הזה בוחר על מי ה-ALU עובד חוץ מ-D.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "c0fa8ada6e1ae4b84f1bf3c942d63fdf30aa8a5e411904a5b9807fa53e904d4e",
+      "duration": 3.82,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_016__02-single.wav",
+      "source": "הוא 1, כלומר X הוא *A — מה שנמצא בכתובת שב-A.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "e02ce838683e646bcb77b8ad115653710f47a8f2f16d12a9a10ce042ee6888f0",
+      "duration": 5.15,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_017__01-single.wav",
+      "source": "ששת הביטים האלה הם ההוראה ל-ALU.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "5c3c96c79de6b5fa1fdfa0006cc8dfd73f9e61ae1261940ca4cf94e9ea20947a",
+      "duration": 3.28,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_017__02-single.wav",
+      "source": "זאת ההוראה שאומרת לו להוציא את X כמו שהוא.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "564f415643bd80908fa39441946d0ff5145fdfaf95ba5b0f0af0584fe619f727",
+      "duration": 2.79,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_018__01-single.wav",
+      "source": "01 — התוצאה נכתבת לרֶגִיסְטֶר D.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "4dac638d302f67180f279fbed31e279e171e365f95a1e16e2137cf11a88ab374",
+      "duration": 2.81,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_019__01-single.wav",
+      "source": "עכשיו משנים את A לכתובת הפלט, 1024.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "84a1b87fbae657b8aca15c00c1c39cee4204b3d43eddf6179ebf8844d79dbc96",
+      "duration": 4.58,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_019__02-single.wav",
+      "source": "הקלט כבר לא נחוץ לנו — הוא שמור ב-D.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "4ae29900944727a600721ab7962ce67422eea1614e71039be3135cae5fb5d3bb",
+      "duration": 3.11,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_020__01-single.wav",
+      "source": "שוב 0: הפקודה מוציאה מספר, לא מחשבת.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "c66569bad088dcaee81ebbac7781f9dfea0018d53963fee3d733c9175f036e83",
+      "duration": 4.04,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_021__01-single.wav",
+      "source": "המספר הפעם הוא 1024 — הכתובת של Out0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "024906f7adfd3c25a88caf0af83bf670ccd63886eea7b5b0cc9ed2c63fbf7286",
+      "duration": 4.31,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_022__01-single.wav",
+      "source": "10, כלומר שוב לרֶגִיסְטֶר A.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "bef14ab04c69c0410fbe7dcae32e21eaddc6e40601434a59d4333a058f9b9bd8",
+      "duration": 3.24,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_023__01-single.wav",
+      "source": "כותבים את מה שב-D לכתובת שב-A, כלומר ל-Out0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-wording-retakes/",
+      "sha256": "8de7f2d9b2b2be43799d6df11412fea294d2157d7d0fb3a3284abe9e4b06efea",
+      "duration": 5.18,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_024__01-single.wav",
+      "source": "ההוראה שאומרת ל-ALU להוציא את D כמו שהוא.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "5cdd4d1989b2a71820553d11fe9ea02a194d607faa22d6b3ddba26fddfe5f756",
+      "duration": 3.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_025__01-single.wav",
+      "source": "11 — וזה החלק החשוב: התוצאה נכתבת ל-*A, כלומר לכתובת שנמצאת ב-A.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-wording-retakes/",
+      "sha256": "44cad48ab67bb6d3342cdcdc89e1eeed5e97bbc0bd2c81d6dd1b00498ab50a54",
+      "duration": 7.57,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_026__01-single.wav",
+      "source": "ארבע פקודות: שתיים כדי לקרוא, שתיים כדי לכתוב.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "62124d58064afe0071ff362d4943804314af48a9f6e2b54e2994a9be650bb65b",
+      "duration": 4.36,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_026__02-single.wav",
+      "source": "רֶגִיסְטֶר D הוא תחנת הביניים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "4c0dc66cde1985a0bc9ecc266951fd6681e7c9d012330e3de9ad526f2547c83d",
+      "duration": 2.16,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_027__01-single.wav",
+      "source": "להכפיל ב-8 זה לחבר את המספר ל-0 שמונה פעמים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "f0a06b7597e938be22652569dcd6f974166ebc5b4a4d3fd59114bcd744bb95d6",
+      "duration": 4.01,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_027__02-single.wav",
+      "source": "נעשה בדיוק את זה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "a03b11c508bc46f874e3e0086fe452726844c5aa01f074a0b10b50d37a17ad04",
+      "duration": 1.04,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_028__02-single.wav",
+      "source": "קודם כל נכניס אותה ל-A, כדי שנוכל לקרוא את הקלט עם *A.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "38b818db1f9e1672f98e0a0c2418cfaf057b4787577a504c9d09164f5563a061",
+      "duration": 4.33,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_029__01-single.wav",
+      "source": "מתחילים מאפס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "203c92db40c45a5e9c27828ca9b68afd8cf87a08d36bdeb431ecd4b7a5ea8593",
+      "duration": 1.31,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_029__02-single.wav",
+      "source": "אין כאן שום חישוב — הפקודה פשוט מוציאה את המספר 0 וכותבת אותו ל-D.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "bd434120acce1d0bd4351cd427b08cab48ce12899955136fa25e3646789347c5",
+      "duration": 4.91,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_029__03-single.wav",
+      "source": "זה המספר שאליו נחבר את הקלט שוב ושוב.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "0221f37c4c9edc4933c46abe225ac7e4372e2c21a4f7d29750ffacd2c4261f4d",
+      "duration": 3.02,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_030__01-single.wav",
+      "source": "החיבור הראשון.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "89f3da5bd0772f32f990aebf95dee5c4980926c5875fb40cd352443ab4648bfc",
+      "duration": 1.51,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_030__02-single.wav",
+      "source": "עכשיו ב-D יש את הקלט פעם אחת.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "5a32b47afc91cde0cd56385158eb18f660faa2416c9157cd1e298f6afd1da50e",
+      "duration": 2.93,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_031__01-single.wav",
+      "source": "החיבור השני.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "eeee90f422ad00193bdb49c4b75c36ad96003a7017a4742ee4922d390e2e4d26",
+      "duration": 1.14,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_031__02-single.wav",
+      "source": "ב-D יש פי 2.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "f0c64d3c3f84111f96232f6e14bb449d9098924a1c1b96eaeb5f58909566d383",
+      "duration": 1.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_032__01-single.wav",
+      "source": "החיבור השלישי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "1022aab50a4967ca93bdbe00378a527548b14d26dbc13e076be69fb61e0e5c34",
+      "duration": 1.02,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_032__02-single.wav",
+      "source": "ב-D יש פי 3.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "6d580bc688375c75210dfd325ed58bb50b2ed5e8a476f2cc3e4a402d51642c89",
+      "duration": 1.33,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_033__01-shared.wav",
+      "source": "החיבור הרביעי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "f3ab5eda186d4ba438faa963e76e761b2aaff6705799a6f843489806cefcdc57",
+      "duration": 1,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_033__02-shared.wav",
+      "source": "ב-D יש פי 4.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p01-p02/",
+      "sha256": "eadd94b09b3965484005be1be2b3f46a3dea82265d4bbc62a804364ccb7cf063",
+      "duration": 1.37,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_033__03-female.wav",
+      "source": "שימי לב שכל השורות האלה זהות — אפשר לסמן אחת ולהדביק אותה שוב ושוב במקום לכתוב אותה מחדש.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "c433015429634c00a5c2f2f6b4662ba6b4162a3e9cffecd784a2a1e334d23d72",
+      "duration": 6.98,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_033__03-male.wav",
+      "source": "שים לב שכל השורות האלה זהות — אפשר לסמן אחת ולהדביק אותה שוב ושוב במקום לכתוב אותה מחדש.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "2484719aaa314cc7872378a643588fdf6f0126798d20733e726031d069fef0c9",
+      "duration": 7.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_034__01-single.wav",
+      "source": "החיבור החמישי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "ef6e54b62037863b7ed207a2d69bf81e6f1f17054f7e52ec964e2c6ff50ed784",
+      "duration": 1.31,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_034__02-single.wav",
+      "source": "ב-D יש פי 5.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "83b9ba737022eab0536d3f39a19ce25c2c3945e9be90dee698dd5c647fb0b31c",
+      "duration": 1.93,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_035__01-single.wav",
+      "source": "החיבור השישי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "7a0f57a40c8c0190fb36e6bae12b6d9f6c17d8725d27a7c2c67ded1cd7ab7a8f",
+      "duration": 1.42,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_035__02-single.wav",
+      "source": "ב-D יש פי 6.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "51b96deda64f6a6bf302c8a7900f7868e5a06c9f33c19468b37ee3ef82a59af1",
+      "duration": 1.67,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_036__01-single.wav",
+      "source": "החיבור השביעי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "75383de7046f2d6044a73e50d7b221b70648831258463bd5c7014dc22758089e",
+      "duration": 1.4,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_036__02-single.wav",
+      "source": "ב-D יש פי 7.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "3790db7719e7d0739bc526d73c08a2729f42d4fe6e154fd173a87e325b7d3ecb",
+      "duration": 2.13,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_037__01-single.wav",
+      "source": "החיבור השמיני.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "323774f6a159832c7917bdce981f6a02505cc2df040e80776db7cafc57375e13",
+      "duration": 1.453,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_037__02-single.wav",
+      "source": "ב-D יש פי 8 — זאת התשובה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "becbc9b7e604540a096cc7de9326831c81c7e1eb403be145ca44bc44f4b20ceb",
+      "duration": 2.87,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_038__01-single.wav",
+      "source": "סיימנו לחשב.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "bd0543f6b3b30a98b3766a95e32485c5e08d7314431a5f904cab6096fa26fb55",
+      "duration": 1.08,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_038__02-single.wav",
+      "source": "כתובת הפלט Out0 היא 1024, ולכן נכניס אותה ל-A.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "e0c5d0cefcc7612ed4bbc4db06e5e4a117a43d44f604d1b66e884bc305f7ac17",
+      "duration": 5.38,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_039__01-single.wav",
+      "source": "כותבים את מה שב-D לכתובת שנמצאת ב-A, כלומר ל-Out0.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "1394eb1a4462962fdad43befe1756939e31037e2262907847891cf616ed3c265",
+      "duration": 4.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_039__02-single.wav",
+      "source": "זהו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "5b7d5d98868922a739d65d2e4bd47aa11af532de68fd436a6d6fadf4db3db3f0",
+      "duration": 0.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_040__01-single.wav",
+      "source": "שתים עשרה פקודות, שמונה מהן אותה פקודה בדיוק.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "07e00e5173059a7d7e1676c321e4e513fd5b4e2746b1f764c2cbd3071fc9bc49",
+      "duration": 3.81,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_041__01-single.wav",
+      "source": "אפשר להגיע לאותה תשובה מהר יותר: במקום לחבר שמונה פעמים, נכפיל פי 2 שלוש פעמים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "8449c0733d00caaabe7faa50d4f8bc62e7fd2cf3a3e280ba165ceadef0aa0fe0",
+      "duration": 7.47,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_042__01-single.wav",
+      "source": "שוב מתחילים מכתובת הקלט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "d083a0842d949dc32b1bbb25fa385500b62140d83a28ff4a09b0054afc5c6d07",
+      "duration": 2.48,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_043__01-single.wav",
+      "source": "הפעם פשוט לוקחים את הקלט אל D.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "599e4eb6aa4b0aa7558464515b0bb2c98af18c08cea638869a9a182bfc282fc0",
+      "duration": 2.82,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_044__01-single.wav",
+      "source": "וזה הטריק: מעתיקים את D גם ל-A.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "0a973b23c42b9a00b2b1e82fdac2e3f5527223968640b7c86636ceec43816c0e",
+      "duration": 3.28,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_044__02-single.wav",
+      "source": "עכשיו אותו מספר נמצא בשני הרֶגִיסְטֶרִים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "2234de7fa8976fb0287124daefd5fe5339f3147a99e937948c799f5d27bd70a7",
+      "duration": 3.56,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_045__01-single.wav",
+      "source": "מחברים את D לעצמו, ובזה הכפלנו אותו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "a1bc72d5b33e2eeb01c93da34c8d764531aba79b690cf74440dca393cd74c727",
+      "duration": 2.95,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_046__01-single.wav",
+      "source": "שוב מעתיקים את D ל-A...",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "eeecc86befac50072695efe1a8f9269f78262ebf3cf9860c4dfd8315eb4788cd",
+      "duration": 2.32,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_047__01-single.wav",
+      "source": "...ומכפילים שוב.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "d69b74825f6c14da19b81d8c93a20d22922ca1a64ec0bbea4cdf736d74fec394",
+      "duration": 1.27,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_048__01-single.wav",
+      "source": "ב-D יש פי 8 — אחרי שלוש הכפלות בלבד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "9acfe3bb38b989d2bbebff679fa6ec4af843234de6f3dee63c127bd5fd12bf24",
+      "duration": 4.11,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_049__01-single.wav",
+      "source": "וכותבים אותה החוצה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "0d752dbab46be67423654e458cf6f67a77effdc31fedc0be33faad981c960968",
+      "duration": 1.66,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_050__01-single.wav",
+      "source": "8 = 2 בחזקת 3, ולכן שלוש הכפלות הספיקו.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "eca04dd9c16a5ce1c09f999dfa31928a603f34e3d9d1829841063ffcfe985523",
+      "duration": 4.14,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "solutions-5_050__02-single.wav",
+      "source": "אילו היינו צריכים להכפיל ב-1024 היינו צריכים עשר הכפלות — במקום 1024 חיבורים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/solutions-5-for-review/solutions-5-p03-p04/",
+      "sha256": "28113f50ff1387eeb1ee5f2a4071bfb02aa7f221f2a8b3ae61a11de9d87a9002",
+      "duration": 8.06,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    }
+  ]
+}

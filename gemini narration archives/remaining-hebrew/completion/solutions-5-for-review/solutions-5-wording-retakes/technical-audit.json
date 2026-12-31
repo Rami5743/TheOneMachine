@@ -1,0 +1,39 @@
+{
+  "batch": "solutions-5-wording-retakes",
+  "expected": 3,
+  "available": 3,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "solutions-5_006__01-single.wav": {
+      "sha256": "6c2cafba00561511fd80c8fe33e2c6faeaca7d3244b8f77bbcaf7591685f19d5",
+      "bytes": 80684,
+      "duration": 1.68,
+      "peak": 0.824066162109375,
+      "rms": 0.17335006594657898
+    },
+    "solutions-5_023__01-single.wav": {
+      "sha256": "8de7f2d9b2b2be43799d6df11412fea294d2157d7d0fb3a3284abe9e4b06efea",
+      "bytes": 248684,
+      "duration": 5.18,
+      "peak": 0.842742919921875,
+      "rms": 0.16207754611968994
+    },
+    "solutions-5_025__01-single.wav": {
+      "sha256": "44cad48ab67bb6d3342cdcdc89e1eeed5e97bbc0bd2c81d6dd1b00498ab50a54",
+      "bytes": 363404,
+      "duration": 7.57,
+      "peak": 0.86773681640625,
+      "rms": 0.1593758910894394
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "SHA256SUMS.txt",
+    "solutions-5-wording-retakes_vocalized_text.txt"
+  ],
+  "checksum_count": 3,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

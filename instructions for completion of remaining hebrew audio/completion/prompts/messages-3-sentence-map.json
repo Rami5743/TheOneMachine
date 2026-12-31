@@ -1,0 +1,907 @@
+[
+  {
+    "id": "messages-3_001",
+    "source_text": "הדף שלך ריק — אין מה לשמור. (מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שלך.)",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_001__01-male",
+      "messages-3_001__02-male"
+    ]
+  },
+  {
+    "id": "messages-3_002",
+    "source_text": "לנקות את מה שכתבת בדף?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_002__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_003",
+    "source_text": "הפעולה תמחק את כל התוכנה שכתבת ותשאיר דף ריק.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_003__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_004",
+    "source_text": "אין עוד פקודות",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_004__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_005",
+    "source_text": "שולחן העבודה עם המכונה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_005__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_006",
+    "source_text": "חזרה לתוכנות שלי",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_006__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_007",
+    "source_text": "השלך את הכרטיס",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_007__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_008",
+    "source_text": "הי, אתה יכול ללחוץ עליי כדי ליצור כרטיס חדש, שתוכל להשתמש בו בכרטיסים האחרים שאתה בונה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_008__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_008_female",
+    "source_text": "הי, את יכולה ללחוץ עליי כדי ליצור כרטיס חדש, שתוכלי להשתמש בו בכרטיסים האחרים שאת בונה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_008__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_009",
+    "source_text": "אני ממיר מבינרי לעשרוני. חבר אותי לבס, אני אציג לך את הכתוב העשרוני של המספר שמקודד בבס. בשולחן העבודה אני נראה כך:",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_009__01-shared",
+      "messages-3_009__02-male",
+      "messages-3_009__03-shared"
+    ]
+  },
+  {
+    "id": "messages-3_010",
+    "source_text": "אני ממיר מעשרוני לבינרי. התאם את הספרות שעליי למספר שאתה רוצה, ואני אוציא בס עם הביטים שמתאימים למספר. בשולחן העבודה אני נראה כך:",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_010__01-shared",
+      "messages-3_010__02-male",
+      "messages-3_009__03-shared"
+    ]
+  },
+  {
+    "id": "messages-3_011",
+    "source_text": "איזה מספר עשרוני להתאים על הגלגלים?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_011__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_012",
+    "source_text": "מומלץ לעשות את הלומדה במצב \"שלב אחר שלב\". אולם אם אתה כבר יודע את החומר, או שאתה מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לך, אתה מוזמן לעבור מצב.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_012__01-shared",
+      "messages-3_012__02-male"
+    ]
+  },
+  {
+    "id": "messages-3_012_female",
+    "source_text": "מומלץ לעשות את הלומדה במצב \"שלב אחר שלב\". אולם אם את כבר יודעת את החומר, או שאת מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לך, את מוזמנת לעבור מצב.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_012__01-shared",
+      "messages-3_012__02-female"
+    ]
+  },
+  {
+    "id": "messages-3_013",
+    "source_text": "הפרק יינעל עד שתגיע אליו",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_013__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_014",
+    "source_text": "דלג על המבוא",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_014__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_015",
+    "source_text": "דלג על קטע מעבר",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_015__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_016",
+    "source_text": "דלג על הדוגמאות",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_016__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_017",
+    "source_text": "אני לא חושב",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_017__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_018",
+    "source_text": "אם בכניסה של ה־Not יש מתח, הוא מגיע לשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand אין מתח. אם אין מתח בכניסה של ה־Not, אין גם מתח בשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand יש מתח.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_018__01-single",
+      "messages-3_018__02-single"
+    ]
+  },
+  {
+    "id": "messages-3_019",
+    "source_text": "מה זה ביט?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_019__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_020",
+    "source_text": "יצירת כרטיסים לפי טבלת אמת",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_020__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_021",
+    "source_text": "טבלת אמת של Xor",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_021__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_022",
+    "source_text": "אתה רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_022__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_022_female",
+    "source_text": "את רוצה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_022__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_023",
+    "source_text": "ללכת לחפש את נעמי לייבסיי",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_023__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_024",
+    "source_text": "הדלת לחדר הַמֶחַשְּׁבִים",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_024__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_025",
+    "source_text": "חזרה לשולחן העבודה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_025__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_026",
+    "source_text": "חלק זה של המשחק עדיין בבנייה. אתה יכול בינתיים לשמוע על זה",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_026__01-shared",
+      "messages-3_026__02-male"
+    ]
+  },
+  {
+    "id": "messages-3_026_female",
+    "source_text": "חלק זה של המשחק עדיין בבנייה. את יכולה בינתיים לשמוע על זה",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_026__01-shared",
+      "messages-3_026__02-female"
+    ]
+  },
+  {
+    "id": "messages-3_027",
+    "source_text": "שקף את המפצל",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_027__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_028",
+    "source_text": "למה צריך את זה לעזאזל?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_028__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_029",
+    "source_text": "הצג שוב את השקף",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_029__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_030",
+    "source_text": "דלג לפרק הבא",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_030__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_031",
+    "source_text": "שולחן עבודה אלקטרוני",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_031__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_032",
+    "source_text": "מעכשיו אתה יכול להשתמש בכרטיס הזה. תוכל גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\". שם גם תוכל לשמור אותו במקום בטוח",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_032__01-male",
+      "messages-3_032__02-male",
+      "messages-3_032__03-male"
+    ]
+  },
+  {
+    "id": "messages-3_032_female",
+    "source_text": "מעכשיו את יכולה להשתמש בכרטיס הזה. תוכלי גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\". שם גם תוכלי לשמור אותו במקום בטוח",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_032__01-female",
+      "messages-3_032__02-female",
+      "messages-3_032__03-female"
+    ]
+  },
+  {
+    "id": "messages-3_033",
+    "source_text": "הסבר יצירת כרטיס",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_033__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_034",
+    "source_text": "אתה יכול להוסיף כניסות ויציאות. לחיצה כפולה על כל אחת מהן מאפשרת לך להפוך אותן לבס ברוחב שאתה רוצה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_034__01-male",
+      "messages-3_034__02-male"
+    ]
+  },
+  {
+    "id": "messages-3_034_female",
+    "source_text": "את יכולה להוסיף כניסות ויציאות. לחיצה כפולה על כל אחת מהן מאפשרת לך להפוך אותן לבס ברוחב שאת רוצה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_034__01-female",
+      "messages-3_034__02-female"
+    ]
+  },
+  {
+    "id": "messages-3_035",
+    "source_text": "(לחיצה על \"הפעל רמז\" תמחק את מה שעשית)",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_035__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_036",
+    "source_text": "לא קטנה מ-10",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_036__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_037",
+    "source_text": "רוצה עוד רמז?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_037__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_038",
+    "source_text": "כל הכבוד! פתרת נכון. עכשיו נעבור על הפתרון.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_038__01-single",
+      "messages-3_038__02-single",
+      "messages-3_038__03-single"
+    ]
+  },
+  {
+    "id": "messages-3_039",
+    "source_text": "הפתרון עדיין שגוי.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_039__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_040",
+    "source_text": "שקף העלילה הבא יגיע בהמשך…",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_040__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_041",
+    "source_text": "אפשר לראות את הפתרון המלא של התרגיל.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_041__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_042",
+    "source_text": "חזרה על חיבור מספרים עשרוניים",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_042__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_043",
+    "source_text": "אפשר לעשות חשבון עם מספרים הכתובים בשיטה הבינרית בדיוק כמו שעושים חשבון עם מספרים הכתובים בשיטה העשרונית. זה אפילו יותר פשוט כי יש פחות ספרות. בוא תנסה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_043__01-shared",
+      "messages-3_043__02-shared",
+      "messages-3_043__03-male"
+    ]
+  },
+  {
+    "id": "messages-3_044",
+    "source_text": "כל הכבוד! פתרת נכון. עכשיו נעבור על ההסבר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_038__01-single",
+      "messages-3_038__02-single",
+      "messages-3_044__03-single"
+    ]
+  },
+  {
+    "id": "messages-3_045",
+    "source_text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחץ כאן.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_045__01-male",
+      "messages-3_045__02-male"
+    ]
+  },
+  {
+    "id": "messages-3_045_female",
+    "source_text": "ג'ון לא אמר לך את כל האמת. רוצה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחצי כאן.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_045__01-female",
+      "messages-3_045__02-female"
+    ]
+  },
+  {
+    "id": "messages-3_046",
+    "source_text": "צריך קודם לבנות את שאר הכרטיסים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_046__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_047",
+    "source_text": "קודם תבדוק את כל הציוד.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_047__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_048",
+    "source_text": "קודם כל תבדוק את כל הציוד החדש.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_048__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_049",
+    "source_text": "לנקות את ההתקדמות בפתק המשימות הזה?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_049__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_050",
+    "source_text": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרך לבנות אותן מחדש.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_050__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_050_female",
+    "source_text": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרכי לבנות אותן מחדש.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_050__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_051",
+    "source_text": "כרגע המשחק נעצר כאן. המשך יבוא...",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_051__01-single",
+      "messages-3_051__02-single"
+    ]
+  },
+  {
+    "id": "messages-3_052",
+    "source_text": "המספר גדול מדי לרוחב הבס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_052__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_053",
+    "source_text": "צריך להקליד מספר שלם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_053__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_054",
+    "source_text": "לא הצלחתי לקרוא את הקובץ.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_054__01-single"
+    ]
+  },
+  {
+    "id": "messages-3_055",
+    "source_text": "הכינוי הזה כבר תפוס. בחר כינוי אחר.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_055__01-shared",
+      "messages-3_055__02-male"
+    ]
+  },
+  {
+    "id": "messages-3_056",
+    "source_text": "האם אתה מסכים לעזור",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_056__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_056_female",
+    "source_text": "האם את מסכימה לעזור",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_056__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_057",
+    "source_text": "חבל מאוד. פון-נוימן לא יצליח לבנות את המחשב לבד בזמן הפרויקט. את הפצצה הגרעינית הם יצליחו לבנות, אבל מאוחר מדי. גרמניה הנאצית תיכנע כמה חודשים קודם לכן, אבל לא לפני שהיא תהרוס את אירופה ותרצח כמעט את כל היהודים בה. חלק גדול מהיהודים נרצחו ממש בחודשים האחרונים של המלחמה. אם הפצצה הייתה מוכנה שנה קודם לכן, מותם היה נמנע.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_057__01-single",
+      "messages-3_057__02-single",
+      "messages-3_057__03-single",
+      "messages-3_057__04-single",
+      "messages-3_057__05-single",
+      "messages-3_057__06-single"
+    ]
+  },
+  {
+    "id": "messages-3_058",
+    "source_text": "בסופו של דבר הצליח פון-נוימן לממש את החזון של בבג', טיורינג ושלו, ובנה מחשב אלקטרוני. אבל זה לקח עוד 10 שנים. המחשבים האלקטרוניים לא רק החליפו את הַמֶחַשְּׁבִים האנושיים, הם הפכו לאחד הכלים המרכזיים בעולם המודרני. מלבד המחשבים האישיים המקיפים אותנו, היום יש מחשבים כמעט בכל מכשיר אלקטרוני. אפשר רק לדמיין איפה היינו היום אם המהפכה הזאת הייתה קורה 10 שנים קודם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_058__01-single",
+      "messages-3_058__02-single",
+      "messages-3_058__03-single",
+      "messages-3_058__04-single",
+      "messages-3_058__05-single"
+    ]
+  },
+  {
+    "id": "messages-3_059",
+    "source_text": "אבל הי, כנראה שיש לך דברים יותר חשובים לעשות...",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_059__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_060",
+    "source_text": "או שאולי לא..., האם תרצה לשנות את דעתך?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_060__01-male"
+    ]
+  },
+  {
+    "id": "messages-3_061",
+    "source_text": "היי, אתה כבר מכיר אותי. רוצה לשמוע עליי שוב?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_061__01-male",
+      "messages-3_061__02-male"
+    ]
+  },
+  {
+    "id": "messages-3_061_female",
+    "source_text": "היי, את כבר מכירה אותי. רוצה לשמוע עליי שוב?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_061__01-female",
+      "messages-3_061__02-female"
+    ]
+  },
+  {
+    "id": "messages-3_001_female",
+    "source_text": "הדף שלך ריק — אין מה לשמור. (מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שלך.)",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_001__01-female",
+      "messages-3_001__02-female"
+    ]
+  },
+  {
+    "id": "messages-3_002_female",
+    "source_text": "לנקות את מה שכתבת בדף?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_002__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_003_female",
+    "source_text": "הפעולה תמחק את כל התוכנה שכתבת ותשאיר דף ריק.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_003__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_007_female",
+    "source_text": "השליכי את הכרטיס",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_007__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_009_female",
+    "source_text": "אני ממיר מבינרי לעשרוני. חברי אותי לבס, אני אציג לך את הכתוב העשרוני של המספר שמקודד בבס. בשולחן העבודה אני נראה כך:",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_009__01-shared",
+      "messages-3_009__02-female",
+      "messages-3_009__03-shared"
+    ]
+  },
+  {
+    "id": "messages-3_010_female",
+    "source_text": "אני ממיר מעשרוני לבינרי. התאימי את הספרות שעליי למספר שאת רוצה, ואני אוציא בס עם הביטים שמתאימים למספר. בשולחן העבודה אני נראה כך:",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_010__01-shared",
+      "messages-3_010__02-female",
+      "messages-3_009__03-shared"
+    ]
+  },
+  {
+    "id": "messages-3_029_female",
+    "source_text": "הציגי שוב את השקף",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_029__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_035_female",
+    "source_text": "(לחיצה על \"הפעל רמז\" תמחק את מה שעשית)",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_035__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_037_female",
+    "source_text": "רוצה עוד רמז?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_037__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_043_female",
+    "source_text": "אפשר לעשות חשבון עם מספרים הכתובים בשיטה הבינרית בדיוק כמו שעושים חשבון עם מספרים הכתובים בשיטה העשרונית. זה אפילו יותר פשוט כי יש פחות ספרות. בואי תנסי.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_043__01-shared",
+      "messages-3_043__02-shared",
+      "messages-3_043__03-female"
+    ]
+  },
+  {
+    "id": "messages-3_047_female",
+    "source_text": "קודם תבדקי את כל הציוד.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_047__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_048_female",
+    "source_text": "קודם כל תבדקי את כל הציוד החדש.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_048__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_055_female",
+    "source_text": "הכינוי הזה כבר תפוס. בחרי כינוי אחר.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_055__01-shared",
+      "messages-3_055__02-female"
+    ]
+  },
+  {
+    "id": "messages-3_059_female",
+    "source_text": "אבל הי, כנראה שיש לך דברים יותר חשובים לעשות...",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "messages-3_059__01-female"
+    ]
+  },
+  {
+    "id": "messages-3_060_female",
+    "source_text": "או שאולי לא..., האם תרצי לשנות את דעתך?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "messages-3_060__01-female"
+    ]
+  }
+]

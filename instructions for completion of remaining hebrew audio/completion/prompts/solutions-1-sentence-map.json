@@ -1,0 +1,681 @@
+[
+  {
+    "id": "solutions-1_001",
+    "source_text": "יש שתי דרכים להמיר מספר עשרוני לכתיב בינרי:",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_001__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_002",
+    "source_text": "להתחיל מהספרה המשמעותית ביותר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_002__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_003",
+    "source_text": "להתחיל מהספרה הכי פחות משמעותית (ספרת האחדות).",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_003__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_004",
+    "source_text": "השיטה השנייה קלה יותר לביצוע אך מסובכת יותר להבנה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_004__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_005",
+    "source_text": "ראשית ניצור טבלת אמת על ידי חישוב כל ארבע האפשרויות: 0+0=0, 1+0=1, 0+1=1, 1+1=2=10 בבינרית. נמלא את הטבלה בהתאם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_005__01-single",
+      "solutions-1_005__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_006",
+    "source_text": "עכשיו אנחנו רואים שה-sum הוא בעצם XOR.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_006__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_007",
+    "source_text": "ראשית אנחנו מחברים 2 מהכניסות בעזרת halfAdder. התוצאה היא מספר דו-ספרתי. אנחנו מחברים את ספרת האחדות שלו עם הכניסה השלישית בעזרת halfAdder נוסף.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_007__01-single",
+      "solutions-1_007__02-single",
+      "solutions-1_007__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_008",
+    "source_text": "ספרת האחדות של התוצאה היא ספרת האחדות שיוצאת מה-halfAdder השני, ואותה אנחנו מוציאים מיציאת ה-sum של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_008__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_009",
+    "source_text": "נשים לב שבאופן עקרוני הסכום הזה יכול היה להיות דו-ספרתי. ספרת ה-2 שלו היא למעשה ספרת ה-4 של הסכום שאנחנו מחשבים, ולכן היא חייבת להיות 0 (הסכום הכי גדול הוא 1+1+1=3=11 בבינרית, שהוא דו-ספרתי). לכן אנחנו מתעלמים מהספרה הזאת, וה-sum של ה-halfAdder השלישי הוא ספרת ה-2 של התוצאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_009__01-single",
+      "solutions-1_009__02-single",
+      "solutions-1_009__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_010",
+    "source_text": "כרטיס זיכרון בנוי מפליפ-פלופים — כל פליפ-פלופ שומר ביט אחד. הכניסה שלנו היא בס ברוחב 4, אז נתחיל מלפצל אותה ל-4 כבלים בודדים, כל אחד לפליפ-פלופ אחר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_010__01-single",
+      "solutions-1_010__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_011",
+    "source_text": "כל אחת מ-4 הרגליים של המפצל נכנסת לכניסת המידע של פליפ-פלופ אחר. עכשיו כל ביט של המספר מגיע לפליפ-פלופ שישמור אותו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_011__01-single",
+      "solutions-1_011__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_012",
+    "source_text": "היציאות של 4 הפליפ-פלופים מתאחדות בחזרה לבס אחד ברוחב 4 (מפצל הפוך), וזאת היציאה של הכרטיס. שים לב: הכרטיס מוציא תמיד את מה ששמור בפליפ-פלופים — לא את מה שנכנס אליו.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_012__01-shared",
+      "solutions-1_012__02-male"
+    ]
+  },
+  {
+    "id": "solutions-1_012_female",
+    "source_text": "היציאות של 4 הפליפ-פלופים מתאחדות בחזרה לבס אחד ברוחב 4 (מפצל הפוך), וזאת היציאה של הכרטיס. שימי לב: הכרטיס מוציא תמיד את מה ששמור בפליפ-פלופים — לא את מה שנכנס אליו.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_012__01-shared",
+      "solutions-1_012__02-female"
+    ]
+  },
+  {
+    "id": "solutions-1_013",
+    "source_text": "ולבסוף הבקרה. כשאנחנו כותבים — אנחנו כותבים את כל הכרטיס בבת אחת, ולכן כניסת הבקרה של כל ארבעת הפליפ-פלופים היא אותה כניסה בדיוק: כניסת הבקרה של הכרטיס. כשהבקרה 1 כולם טוענים את הכניסה, וכשהיא 0 כולם שומרים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_013__01-single",
+      "solutions-1_013__02-single",
+      "solutions-1_013__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_014",
+    "source_text": "אפשר לבנות את Register בדיוק כמו את Register4, רק עם 16 פליפ-פלופים. אבל יש דרך קצרה: כבר בנינו כרטיס ששומר 4 ביטים — נשתמש בו. מפצלים את בס הכניסה (16) לארבעה בסים ברוחב 4.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_014__01-single",
+      "solutions-1_014__02-single",
+      "solutions-1_014__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_015",
+    "source_text": "כל בס ברוחב 4 נכנס ל-Register4 משלו. ארבעה כרטיסי Register4 שומרים יחד 4×4 = 16 ביטים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_015__01-single",
+      "solutions-1_015__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_016",
+    "source_text": "היציאות של ארבעת הכרטיסים מתאחדות חזרה לבס אחד ברוחב 16 — היציאה של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_016__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_017",
+    "source_text": "וכמו קודם — כניסת הבקרה של כל ארבעת ה-Register4 היא אותה כניסה: כניסת הבקרה של הכרטיס. כך כל 16 הביטים נכתבים בבת אחת, ואף חלק לא נשאר מאחור.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_017__01-single",
+      "solutions-1_017__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_018",
+    "source_text": "הכתובת היא 3 ביטים, אבל לכל אחד משני החצאים יש כתובת של 2 ביטים בלבד. לכן מפצלים אותה: שני הביטים האחרונים הם הכתובת בתוך הכרטיס, והביט הראשון (העליון) הוא זה שקובע באיזה מהשניים מדובר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_018__01-single",
+      "solutions-1_018__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_019",
+    "source_text": "הכתיבה: ביט הבקרה נכנס ל-DMux שהביט הראשון של הכתובת הוא הבקרה שלו. רק היציאה הראשונה שלו מחוברת — זו שפעילה כשהביט הוא 0 — ולכן הבקרה מגיעה ל-OPorts בלבד. אם המחשב ינסה לכתוב לכתובת של קלט, הבקרה פשוט לא מגיעה לשום מקום ולא קורה כלום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_019__01-single",
+      "solutions-1_019__02-single",
+      "solutions-1_019__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_020",
+    "source_text": "הקריאה היא בדיוק ההפך: MUX16 בוחר בין היציאה של ה-OPorts לבין היציאה של ה-IPorts, לפי אותו ביט ראשון. מה שיוצא ממנו הוא היציאה של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_020__01-single",
+      "solutions-1_020__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_021",
+    "source_text": "ולבסוף שמונת הבסים של העולם החיצוני עוברים דרך הכרטיס כמו שהם: ארבע היציאות של ה-OPorts יוצאות החוצה, וארבע הכניסות מבחוץ נכנסות ל-IPorts.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_021__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_022",
+    "source_text": "בלב ה-PC0 יושב רגיסטר אחד. הוא זה שמחזיק את המספר, והיציאה שלו היא היציאה של הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_022__01-single",
+      "solutions-1_022__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_023",
+    "source_text": "המספר משתנה בכל פעם, ולכן הרגיסטר צריך להיות פתוח לכתיבה תמיד. כניסת הבקרה שלו מחוברת ישר למקור מתח.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_023__01-single",
+      "solutions-1_023__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_024",
+    "source_text": "ומה נכתב אליו? מה שיש בו ועוד 1. היציאה של הרגיסטר נכנסת לכרטיס ה-Inc, וזה כל מנגנון הספירה — הכרטיס מזין את עצמו דרך המחבר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_024__01-single",
+      "solutions-1_024__02-single",
+      "solutions-1_024__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_025",
+    "source_text": "נשאר הריסט. הכניסה של הרגיסטר היא לא תמיד \"מה שיש בו ועוד 1\" — כשהריסט דלוק היא צריכה להיות 0. MUX16 בוחר בין השניים, וכניסת הריסט של הכרטיס היא זו שבוחרת.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_025__01-single",
+      "solutions-1_025__02-single",
+      "solutions-1_025__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_026",
+    "source_text": "בכניסה הראשונה של ה-MUX16 יושבת התוצאה של ה-Inc, הכניסה השנייה שלו לא מחוברת לכלום — כלומר 0. ריסט כבוי מעביר את הספירה, ריסט דלוק מעביר 0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_026__01-single",
+      "solutions-1_026__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_027",
+    "source_text": "ה-PC הוא ה-PC0 שכבר בנית: רגיסטר אחד שמחזיק את המספר, פתוח לכתיבה תמיד, והיציאה שלו היא היציאה של הכרטיס.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_027__01-male"
+    ]
+  },
+  {
+    "id": "solutions-1_028",
+    "source_text": "וכמו קודם, מה שנכתב אליו הוא מה שיש בו ועוד 1: היציאה חוזרת דרך ה-Inc והמחברים אל תחילת השרשרת.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_028__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_029",
+    "source_text": "כל ההבדל הוא MUX16 נוסף, לפני זה של הריסט. הוא בוחר בין הספירה — היציאה ועוד 1 — ובין כניסת הדאטה של הכרטיס, המספר שאליו רוצים לקפוץ.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_029__01-single",
+      "solutions-1_029__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_030",
+    "source_text": "מי בוחר? כניסת הבקרה. כשהיא 0 ממשיכים לספור, וכשהיא 1 הכרטיס לוקח את כניסת הדאטה — זאת הקפיצה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_030__01-single",
+      "solutions-1_030__02-single",
+      "solutions-1_030__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_031",
+    "source_text": "והריסט נשאר האחרון שאומר את דברו. ה-MUX16 השני מקבל את התוצאה של הראשון בכניסה אחת, ולא כלום — כלומר 0 — בשנייה, וכניסת הריסט היא שבוחרת. לכן ריסט דלוק מאפס, לא חשוב מה קורה בבקרה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_031__01-single",
+      "solutions-1_031__02-single",
+      "solutions-1_031__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_032",
+    "source_text": "המחשב כולו הוא שלושה כרטיסים שכבר בנית: המעבד CPU — זה שיודע לקפוץ — זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו. אין כאן שום דבר נוסף, רק החיווט ביניהם.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_032__01-male",
+      "solutions-1_032__02-shared"
+    ]
+  },
+  {
+    "id": "solutions-1_033",
+    "source_text": "והחיווט הוא בדיוק זה של המחשב הפשוט: ה-PC של המעבד הוא כתובת הקריאה של זיכרון התוכנה, והפקודה שיוצאת ממנו חוזרת לכניסת הפקודה של המעבד. זה מחזור הפעולה שג'ון תיאר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_033__01-single",
+      "solutions-1_033__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_034",
+    "source_text": "רגיסטר A הוא הכתובת בזיכרון הדאטה, הפלט של המעבד הוא מה שנכתב לשם, וכבל הבקרה אומר האם לכתוב. מה שיוצא מהזיכרון חוזר לכניסת הקלט של המעבד — הבס *A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_034__01-single",
+      "solutions-1_034__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_035",
+    "source_text": "הפורטים של הזיכרון הם הכניסות והיציאות של המחשב, וכניסות התוכנה נכנסות ישר ל-Prg — עם הריסט ככניסת הבקרה שלו, ולכן אפשר לכתוב תוכנה רק כשהמחשב עצור.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_035__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_036",
+    "source_text": "כל ההבדל מהמחשב הפשוט הוא הכרטיס האמצעי: במקום CPU0 יושב כאן CPU. אף כבל לא זז — הכניסות והיציאות שלו זהות. מה שהשתנה הוא רק מה שקורה בפנים כשהפקודה אומרת לקפוץ.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_036__01-single",
+      "solutions-1_036__02-single",
+      "solutions-1_036__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_037",
+    "source_text": "הכניסות והיציאות של הכרטיס זהות לאלו של CPU0: אותה פקודה נכנסת, אותו קלט מהזיכרון, אותו ריסט, ואותן ארבע יציאות. גם הפנים כמעט זהה — ה-ALU עובד תמיד על אותן שלוש כניסות, ושני הרגיסטרים A ו-D יושבים במקומם.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_037__01-single",
+      "solutions-1_037__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_038",
+    "source_text": "ההבדל הראשון הוא בפיצול הפקודה. קודם הופרדו שני ביטי היעד מ-12 ביטי ההוראה; עכשיו ארבעת הביטים האחרונים יוצאים יחד — היעד ותנאי הקפיצה — כי כולם הולכים לאותו מקום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_038__01-single",
+      "solutions-1_038__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_039",
+    "source_text": "ההבדל השני: במקום Cont0 יושב כאן Cont, והוא מקבל את כל ארבעת הביטים. הוא צריך גם לדעת מה יצא בחישוב — ולכן zr ו-ng של ה-ALU4 נכנסים אליו. זאת הסיבה שכאן צריך ALU4 ולא ALU3.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_039__01-single",
+      "solutions-1_039__02-single",
+      "solutions-1_039__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_040",
+    "source_text": "שלוש היציאות הראשונות שלו עושות בדיוק מה שעשו קודם — אומרות לאן לרשום את התוצאה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_040__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_041",
+    "source_text": "וההבדל האחרון: במקום PC0 יושב PC, והיציאה הרביעית של ה-Cont — זו שאומרת האם לקפוץ — היא כניסת הבקרה שלו. כשהיא דלוקה הוא לא סופר הלאה אלא לוקח את מה שבכניסת הדאטה שלו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_041__01-single",
+      "solutions-1_041__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_042",
+    "source_text": "ולאן קופצים? לכתובת שבתוך A — בדיוק כמו שהסביר ג'ון. אז היציאה של רגיסטר A מגיעה גם לכניסת הדאטה של ה-PC. הריסט נשאר כפי שהיה, אם הוא מופעל הוא גובר גם על הקפיצה וגם על הספירה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_042__01-single",
+      "solutions-1_042__02-single",
+      "solutions-1_042__03-single",
+      "solutions-1_042__04-single"
+    ]
+  },
+  {
+    "id": "solutions-1_043",
+    "source_text": "ארבעת ביטי הבקרה מגיעים כבס אחד, אבל הם שני דברים שונים: שני הביטים הראשונים אומרים לאן לרשום, ושני האחרונים מתי לקפוץ. אז קודם כל מפצלים את הבס לשני חצאים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_043__01-single",
+      "solutions-1_043__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_044",
+    "source_text": "החצי הראשון — שני הביטים העליונים — הוא בדיוק מה שה-Cont0 שבנית כבר יודע לקרוא, והוא נותן את שלוש היציאות של הכתיבה: D, A ו-*A.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_044__01-male"
+    ]
+  },
+  {
+    "id": "solutions-1_045",
+    "source_text": "והחצי השני הוא בדיוק מה שה-JmpCnt יודע לקרוא. יחד איתו נכנסים גם zr ו-ng, שמגיעים ישר מכניסות הכרטיס.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_045__01-single",
+      "solutions-1_045__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_046",
+    "source_text": "היציאה שלו היא היציאה הרביעית של הכרטיס: האם לכתוב ל-PC — כלומר האם לקפוץ. שני הכרטיסים לא מדברים זה עם זה בכלל; כל אחד קורא את החצי שלו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_046__01-single",
+      "solutions-1_046__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_047",
+    "source_text": "שני ביטי התנאי מגיעים כבס אחד, אז קודם כל מפצלים אותו. הביט הראשון — העליון — הוא זה שאומר \"לקפוץ אם התוצאה 0\", והשני אומר \"לקפוץ אם היא שלילית\".",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_047__01-single",
+      "solutions-1_047__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_048",
+    "source_text": "האפשרות הראשונה דורשת ששני דברים יתקיימו יחד: שביקשו לקפוץ על 0, ושה-ALU באמת אומר zr. זה בדיוק And.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_048__01-single",
+      "solutions-1_048__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_049",
+    "source_text": "והאפשרות השנייה בדיוק אותו דבר, עם הביט השני ועם ng: And נוסף.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_049__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_050",
+    "source_text": "עכשיו יש שני ביטים, אחד לכל אפשרות, ומספיק שאחד מהם הוא 1 כדי לקפוץ. Or אחד מחבר ביניהם, והיציאה שלו היא היציאה של הכרטיס. כששני ביטי התנאי דלוקים, כל אחד מהמקרים לבדו מספיק — וזה יוצא מעצמו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_050__01-single",
+      "solutions-1_050__02-single",
+      "solutions-1_050__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_051",
+    "source_text": "כל יחידת הבקרה היא DMux4Way אחד. שני ביטי היעד של הפקודה נכנסים אליו בתור בס הבחירה שלו, והוא מעביר את מה שנכנס אליו בדיוק ליציאה אחת מארבע.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_051__01-single",
+      "solutions-1_051__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_052",
+    "source_text": "ומה נכנס אליו? 1 קבוע, ממקור מתח. כך היציאה שהוא בחר מקבלת 1 וכל השאר מקבלות 0 — בדיוק \"תרשום לכאן, ולא לשאר\".",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_052__01-single",
+      "solutions-1_052__02-single",
+      "solutions-1_052__03-single"
+    ]
+  },
+  {
+    "id": "solutions-1_053",
+    "source_text": "היציאה הראשונה של ה-DMux4Way, זו של יעד 0, לא מחוברת לכלום — יעד 0 זה \"אל תרשום לשום מקום\". השלוש שאחריה הן היציאות של הכרטיס: ל-D, ל-A ול-*A, לפי הסדר.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_053__01-male",
+      "solutions-1_053__02-shared"
+    ]
+  },
+  {
+    "id": "solutions-1_053_female",
+    "source_text": "היציאה הראשונה של ה-DMux4Way, זו של יעד 0, לא מחוברת לכלום — יעד 0 זה \"אל תרשמי לשום מקום\". השלוש שאחריה הן היציאות של הכרטיס: ל-D, ל-A ול-*A, לפי הסדר.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_053__01-female",
+      "solutions-1_053__02-shared"
+    ]
+  },
+  {
+    "id": "solutions-1_054",
+    "source_text": "הכול מתחיל מהפקודה. מפצל חותך את בס ה-16 לשלושה חלקים: 12 הביטים הראשונים הם ההוראה של ה-ALU, שני הביטים שאחריהם אומרים לאן לרשום, ושני האחרונים מיותרים ולא מחוברים לכלום.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_054__01-single",
+      "solutions-1_054__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_055",
+    "source_text": "12 הביטים של ההוראה הולכים לכניסת הבקרה של ה-ALU3. ALU3 ולא ALU4 — המעבד לא צריך את ng ואת zr, אז אין סיבה לכרטיס גדול יותר.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_055__01-single",
+      "solutions-1_055__02-single"
+    ]
+  },
+  {
+    "id": "solutions-1_056",
+    "source_text": "לשלוש הכניסות של ה-ALU3 נכנסים שלושת המספרים שהוא יודע לעבוד איתם: מה שיש ב-D, מה שיש ב-A, ומה שהגיע מהזיכרון - הבס *A.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_056__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_057",
+    "source_text": "שני ביטי היעד הולכים ל-Cont0, ושלוש היציאות שלו הן כניסות הבקרה: אחת אומרת ל-D לרשום, אחת אומרת ל-A לרשום, והשלישית יוצאת מהכרטיס ואומרת לזיכרון שרושמים אליו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_057__01-single"
+    ]
+  },
+  {
+    "id": "solutions-1_027_female",
+    "source_text": "ה-PC הוא ה-PC0 שכבר בנית: רגיסטר אחד שמחזיק את המספר, פתוח לכתיבה תמיד, והיציאה שלו היא היציאה של הכרטיס.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_027__01-female"
+    ]
+  },
+  {
+    "id": "solutions-1_032_female",
+    "source_text": "המחשב כולו הוא שלושה כרטיסים שכבר בנית: המעבד CPU — זה שיודע לקפוץ — זיכרון התוכנה Prg, וזיכרון הדאטה RAM עם הפורטים שלו. אין כאן שום דבר נוסף, רק החיווט ביניהם.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_032__01-female",
+      "solutions-1_032__02-shared"
+    ]
+  },
+  {
+    "id": "solutions-1_044_female",
+    "source_text": "החצי הראשון — שני הביטים העליונים — הוא בדיוק מה שה-Cont0 שבנית כבר יודע לקרוא, והוא נותן את שלוש היציאות של הכתיבה: D, A ו-*A.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "solutions-1_044__01-female"
+    ]
+  }
+]

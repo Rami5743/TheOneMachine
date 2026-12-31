@@ -1,0 +1,302 @@
+[
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_001__01-female.wav",
+    "duration": 6.83,
+    "cosine_to_robust_centroid": 0.82824
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_001__01-male.wav",
+    "duration": 7,
+    "cosine_to_robust_centroid": 0.84542
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_002__01-female.wav",
+    "duration": 6,
+    "cosine_to_robust_centroid": 0.81792
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_002__01-male.wav",
+    "duration": 4.76,
+    "cosine_to_robust_centroid": 0.72551
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_003__01-female.wav",
+    "duration": 6.71,
+    "cosine_to_robust_centroid": 0.77216
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_003__01-male.wav",
+    "duration": 6.89,
+    "cosine_to_robust_centroid": 0.81925
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_003__02-female.wav",
+    "duration": 7.35,
+    "cosine_to_robust_centroid": 0.76335
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_003__02-male.wav",
+    "duration": 7.18,
+    "cosine_to_robust_centroid": 0.75757
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_004__01-female.wav",
+    "duration": 10.59,
+    "cosine_to_robust_centroid": 0.8625
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_004__01-male.wav",
+    "duration": 10.17,
+    "cosine_to_robust_centroid": 0.8617
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_004__02-female.wav",
+    "duration": 2.96,
+    "cosine_to_robust_centroid": 0.65357
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_004__02-male.wav",
+    "duration": 3.14,
+    "cosine_to_robust_centroid": 0.74966
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_005__01-single.wav",
+    "duration": 4.59,
+    "cosine_to_robust_centroid": 0.77258
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_005__02-single.wav",
+    "duration": 3.63,
+    "cosine_to_robust_centroid": 0.64979
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_006__01-shared.wav",
+    "duration": 9.28,
+    "cosine_to_robust_centroid": 0.84794
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_007__01-female.wav",
+    "duration": 7.54,
+    "cosine_to_robust_centroid": 0.75185
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_007__01-male.wav",
+    "duration": 8.19,
+    "cosine_to_robust_centroid": 0.75891
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_008__01-shared.wav",
+    "duration": 10.79,
+    "cosine_to_robust_centroid": 0.84263
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_009__01-single.wav",
+    "duration": 3.38,
+    "cosine_to_robust_centroid": 0.7293
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_009__02-single.wav",
+    "duration": 7.26,
+    "cosine_to_robust_centroid": 0.80567
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_010__01-female.wav",
+    "duration": 5.5,
+    "cosine_to_robust_centroid": 0.80613
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_010__01-male.wav",
+    "duration": 4.95,
+    "cosine_to_robust_centroid": 0.84599
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_010__02-female.wav",
+    "duration": 5.57,
+    "cosine_to_robust_centroid": 0.75666
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_010__02-male.wav",
+    "duration": 6.25,
+    "cosine_to_robust_centroid": 0.80149
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_011__01-female.wav",
+    "duration": 2.38,
+    "cosine_to_robust_centroid": 0.68829
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_011__01-male.wav",
+    "duration": 2.23,
+    "cosine_to_robust_centroid": 0.65483
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_012__01-female.wav",
+    "duration": 3.5,
+    "cosine_to_robust_centroid": 0.74838
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_012__01-male.wav",
+    "duration": 3.65,
+    "cosine_to_robust_centroid": 0.81838
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_012__02-female.wav",
+    "duration": 7.29,
+    "cosine_to_robust_centroid": 0.84642
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_012__02-male.wav",
+    "duration": 7.64,
+    "cosine_to_robust_centroid": 0.76203
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_013__01-female.wav",
+    "duration": 4.17,
+    "cosine_to_robust_centroid": 0.53098
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_013__01-male.wav",
+    "duration": 4.37,
+    "cosine_to_robust_centroid": 0.76789
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_014__01-female.wav",
+    "duration": 18.48,
+    "cosine_to_robust_centroid": 0.81466
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_014__01-male.wav",
+    "duration": 19.83,
+    "cosine_to_robust_centroid": 0.83887
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_014__02-shared.wav",
+    "duration": 8.71,
+    "cosine_to_robust_centroid": 0.76173
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_015__01-female.wav",
+    "duration": 4.84,
+    "cosine_to_robust_centroid": 0.67143
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_015__01-male.wav",
+    "duration": 4.7545,
+    "cosine_to_robust_centroid": 0.83494
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_016__01-female.wav",
+    "duration": 3.06,
+    "cosine_to_robust_centroid": 0.68153
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_016__01-male.wav",
+    "duration": 3.48,
+    "cosine_to_robust_centroid": 0.69688
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_017__01-female.wav",
+    "duration": 3.66,
+    "cosine_to_robust_centroid": 0.77942
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_017__01-male.wav",
+    "duration": 3.72,
+    "cosine_to_robust_centroid": 0.76214
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_018__01-single.wav",
+    "duration": 3.46,
+    "cosine_to_robust_centroid": 0.72577
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_018__02-single.wav",
+    "duration": 2.58,
+    "cosine_to_robust_centroid": 0.70873
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_019__01-female.wav",
+    "duration": 6.32,
+    "cosine_to_robust_centroid": 0.78347
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_019__01-male.wav",
+    "duration": 6.764625,
+    "cosine_to_robust_centroid": 0.81446
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_020__01-female.wav",
+    "duration": 3.67,
+    "cosine_to_robust_centroid": 0.72035
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_020__01-male.wav",
+    "duration": 3.96,
+    "cosine_to_robust_centroid": 0.80414
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_020__02-female.wav",
+    "duration": 3.286125,
+    "cosine_to_robust_centroid": 0.59676
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_020__02-male.wav",
+    "duration": 3.02,
+    "cosine_to_robust_centroid": 0.77072
+  },
+  {
+    "batch": "hints-3-p01-p02",
+    "wav": "hints-3_021__01-male.wav",
+    "duration": 7.26,
+    "cosine_to_robust_centroid": 0.79371
+  }
+]

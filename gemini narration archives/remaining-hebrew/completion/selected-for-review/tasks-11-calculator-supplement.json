@@ -1,0 +1,37 @@
+{
+  "scope": "Provisional review selection only; not approved or installed. Evidence is independent ASR and acoustic screening, not human listening. All alternatives remain in original source archives.",
+  "group": "tasks-11-calculator-supplement",
+  "count": 3,
+  "wav": [
+    {
+      "wav": "tasks-11-calculator-supplement_heading__01-single.wav",
+      "source": "רשימת הפעולות:",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tasks-11-calculator-supplement-for-review/tasks-11-calculator-supplement-p01/",
+      "sha256": "27bcf6c56175b028da77877a5374a3ffe4e5b99e859c8a70041e93ecb203d78e",
+      "duration": 1.26,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tasks-11-calculator-supplement_op1__01-single.wav",
+      "source": "1 - חיסור (In0-In1)",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tasks-11-calculator-supplement-for-review/tasks-11-calculator-supplement-p01/",
+      "sha256": "1a04709831507ae261fec2a47543b21787e0f589a60607c7397f46019d5ac33e",
+      "duration": 3.95,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "tasks-11-calculator-supplement_op3__01-single.wav",
+      "source": "3 - חילוק (In0/In1)",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/tasks-11-calculator-supplement-for-review/tasks-11-calculator-supplement-p01/",
+      "sha256": "daf2d97de92ad30585c8c52baed476d7095aa5af45e6c9d387a8995b2502d94e",
+      "duration": 4.92,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    }
+  ]
+}

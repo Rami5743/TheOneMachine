@@ -1,0 +1,25 @@
+{
+  "batch": "solutions-4-tense-final",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "solutions-4_029__01-single.wav": {
+      "sha256": "869d9114858cf3b8f9a22cd3775d0034f40a14f70cd35c53d54f2238d9f244b8",
+      "bytes": 199244,
+      "duration": 4.15,
+      "peak": 0.895233154296875,
+      "rms": 0.16651460528373718
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "README.txt",
+    "solutions-4_029__01-single_pointed.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

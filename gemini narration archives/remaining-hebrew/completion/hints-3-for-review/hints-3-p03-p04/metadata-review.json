@@ -1,0 +1,311 @@
+{
+  "scope": "Comparing supplied vocalized-text metadata to source; does not prove the audio was spoken correctly. Terms and numbers expanded for comparison, punctuation stripped.",
+  "rows": [
+    {
+      "wav": "hints-3_021__01-female.wav",
+      "source": "כעת את יכולה לבצע PreperNum לכל אחת מהכניסות (לא הבקרה) עם החלק המתאים של כניסת הבקרה.",
+      "reported_vocalized_text": "כָּעֵת אַתְּ יְכוֹלָה לְבַצֵּעַ PreperNum לְכָל אַחַת מֵהַכְּנִיסוֹת (לֹא הַבַּקָּרָה) עִם הַחֵלֶק הַמַּתְאִים שֶׁל כְּנִיסַת הַבַּקָּרָה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_022__01-male.wav",
+      "source": "את התוצאה אתה יכול להכניס ל-ALU0 עם החלק המתאים של כניסת הבקרה.",
+      "reported_vocalized_text": "אֶת הַתּוֹצָאָה אַתָּה יָכוֹל לְהַכְנִיס לְ-אֵיי-אֶל-יוּ אֶפֶס עִם הַחֵלֶק הַמַּתְאִים שֶׁל כְּנִיסַת הַבַּקָּרָה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_022__01-female.wav",
+      "source": "את התוצאה את יכולה להכניס ל-ALU0 עם החלק המתאים של כניסת הבקרה.",
+      "reported_vocalized_text": "אֶת הַתּוֹצָאָה אַתְּ יְכוֹלָה לְהַכְנִיס לְ-אֵיי-אֶל-יוּ אֶפֶס עִם הַחֵלֶק הַמַּתְאִים שֶׁל כְּנִיסַת הַבַּקָּרָה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_023__01-male.wav",
+      "source": "בסוף אתה צריך לבצע נוֹט לפי הצורך.",
+      "reported_vocalized_text": "בַּסּוֹף אַתָּה צָרִיךְ לְבַצֵּעַ נוֹט לְפִי הַצֹּרֶךְ.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_023__02-male.wav",
+      "source": "אתה יכול לעשות זאת עם PreperNum (פשוט לא להשתמש בכל הביטים של כניסת הבקרה שלו) או עם מוּקְס16.",
+      "reported_vocalized_text": "אַתָּה יָכוֹל לַעֲשׂוֹת זֹאת עִם PreperNum (פָּשׁוּט לֹא לְהִשְׁתַּמֵּשׁ בְּכָל הַבִּיטִים שֶׁל כְּנִיסַת הַבַּקָּרָה שֶׁלּוֹ) אוֹ עִם מוּקְס שֵׁשׁ־עֶשְׂרֵה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_023__01-female.wav",
+      "source": "בסוף את צריכה לבצע נוֹט לפי הצורך.",
+      "reported_vocalized_text": "בַּסּוֹף אַתְּ צְרִיכָה לְבַצֵּעַ נוֹט לְפִי הַצֹּרֶךְ.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_023__02-female.wav",
+      "source": "את יכולה לעשות זאת עם PreperNum (פשוט לא להשתמש בכל הביטים של כניסת הבקרה שלו) או עם מוּקְס16.",
+      "reported_vocalized_text": "אַתְּ יְכוֹלָה לַעֲשׂוֹת זֹאת עִם PreperNum (פָּשׁוּט לֹא לְהִשְׁתַּמֵּשׁ בְּכָל הַבִּיטִים שֶׁל כְּנִיסַת הַבַּקָּרָה שֶׁלּוֹ) אוֹ עִם מוּקְס שֵׁשׁ־עֶשְׂרֵה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_024__01-male.wav",
+      "source": "אתה יכול להשתמש ב-ALU1.",
+      "reported_vocalized_text": "אַתָּה יָכוֹל לְהִשְׁתַּמֵּשׁ בְּ-אֵיי-אֶל-יוּ אַחַת.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_024__01-female.wav",
+      "source": "את יכולה להשתמש ב-ALU1.",
+      "reported_vocalized_text": "אַתְּ יְכוֹלָה לְהִשְׁתַּמֵּשׁ בְּ-אֵיי-אֶל-יוּ אַחַת.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_025__01-male.wav",
+      "source": "קודם כל תפצל את כניסת הבקרה ותרכיב ממנה את מה שאנחנו צריכים.",
+      "reported_vocalized_text": "קֹדֶם כֹּל תְּפַצֵּל אֶת כְּנִיסַת הַבַּקָּרָה וְתַרְכִּיב מִמֶּנָּה אֶת מָה שֶׁאֲנַחְנוּ צְרִיכִים.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_025__01-female.wav",
+      "source": "קודם כל תפצלי את כניסת הבקרה ותרכיבי ממנה את מה שאנחנו צריכים.",
+      "reported_vocalized_text": "קֹדֶם כֹּל תְּפַצְּלִי אֶת כְּנִיסַת הַבַּקָּרָה וְתַרְכִּיבִי מִמֶּנָּה אֶת מָה שֶׁאֲנַחְנוּ צְרִיכִים.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_026__01-male.wav",
+      "source": "אתה יודע מה צריכה להיות אחת מהכניסות של ה-ALU1 שאתה משתמש בו.",
+      "reported_vocalized_text": "אַתָּה יוֹדֵעַ מָה צְרִיכָה לִהְיוֹת אַחַת מֵהַכְּנִיסוֹת שֶׁל הָ-אֵיי-אֶל-יוּ אַחַת שֶׁאַתָּה מִשְׁתַּמֵּשׁ בּוֹ.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_026__02-male.wav",
+      "source": "תחבר אותה, ואז תחשוב מה צריכה להיות השנייה.",
+      "reported_vocalized_text": "תְּחַבֵּר אוֹתָהּ, וְאָז תַּחְשֹׁב מָה צְרִיכָה לִהְיוֹת הַשְּׁנִיָּה.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_026__01-female.wav",
+      "source": "את יודעת מה צריכה להיות אחת מהכניסות של ה-ALU1 שאת משתמשת בו.",
+      "reported_vocalized_text": "אַתְּ יוֹדַעַת מָה צְרִיכָה לִהְיוֹת אַחַת מֵהַכְּנִיסוֹת שֶׁל הָ-אֵיי-אֶל-יוּ אַחַת שֶׁאַתְּ מִשְׁתַּמֶּשֶׁת בּוֹ.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_026__02-female.wav",
+      "source": "תחברי אותה, ואז תחשבי מה צריכה להיות השנייה.",
+      "reported_vocalized_text": "תְּחַבְּרִי אוֹתָהּ, וְאָז תַּחְשְׁבִי מָה צְרִיכָה לִהְיוֹת הַשְּׁנִיָּה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_027__01-male.wav",
+      "source": "כרגיל, כשיש 2 אפשרויות, אתה יכול לבחור ביניהן בעזרת מוּקְס.",
+      "reported_vocalized_text": "כָּרָגִיל, כְּשֶׁיֵּשׁ שְׁתֵּי אֶפְשָׁרֻיּוֹת, אַתָּה יָכוֹל לִבְחֹר בֵּינֵיהֶן בְּעֶזְרַת מוּקְס.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_027__01-female.wav",
+      "source": "כרגיל, כשיש 2 אפשרויות, את יכולה לבחור ביניהן בעזרת מוּקְס.",
+      "reported_vocalized_text": "כָּרָגִיל, כְּשֶׁיֵּשׁ שְׁתֵּי אֶפְשָׁרֻיּוֹת, אַתְּ יְכוֹלָה לִבְחֹר בֵּינֵיהֶן בְּעֶזְרַת מוּקְס.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_028__01-male.wav",
+      "source": "ה-מוּקְס שאתה צריך כאן הוא מוּקְס16 (כי אתה בוחר בין 2 בַּסִים ברוחב 16).",
+      "reported_vocalized_text": "הַמּוּקְס שֶׁאַתָּה צָרִיךְ כָּאן הוּא מוּקְס שֵׁשׁ־עֶשְׂרֵה (כִּי אַתָּה בּוֹחֵר בֵּין שְׁנֵי בַּסִים בְּרֹחַב שֵׁשׁ־עֶשְׂרֵה).",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_028__01-female.wav",
+      "source": "ה-מוּקְס שאת צריכה כאן הוא מוּקְס16 (כי את בוחרת בין 2 בַּסִים ברוחב 16).",
+      "reported_vocalized_text": "הַמּוּקְס שֶׁאַתְּ צְרִיכָה כָּאן הוּא מוּקְס שֵׁשׁ־עֶשְׂרֵה (כִּי אַתְּ בּוֹחֶרֶת בֵּין שְׁנֵי בַּסִים בְּרֹחַב שֵׁשׁ־עֶשְׂרֵה).",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_029__01-male.wav",
+      "source": "אתה יכול להשתמש ב-ALU2.",
+      "reported_vocalized_text": "אַתָּה יָכוֹל לְהִשְׁתַּמֵּשׁ בְּ-אֵיי-אֶל-יוּ שְׁתַּיִם.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_029__01-female.wav",
+      "source": "את יכולה להשתמש ב-ALU2.",
+      "reported_vocalized_text": "אַתְּ יְכוֹלָה לְהִשְׁתַּמֵּשׁ בְּ-אֵיי-אֶל-יוּ שְׁתַּיִם.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_030__01-male.wav",
+      "source": "כרגיל, כשיש 2 אפשרויות, אתה מכין את שתיהן ומבצע מוּקְס שבוחר ביניהן.",
+      "reported_vocalized_text": "כָּרָגִיל, כְּשֶׁיֵּשׁ שְׁתֵּי אֶפְשָׁרֻיּוֹת, אַתָּה מֵכִין אֶת שְׁתֵּיהֶן וּמְבַצֵּעַ מוּקְס שֶׁבּוֹחֵר בֵּינֵיהֶן.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_030__01-female.wav",
+      "source": "כרגיל, כשיש 2 אפשרויות, את מכינה את שתיהן ומבצעת מוּקְס שבוחר ביניהן.",
+      "reported_vocalized_text": "כָּרָגִיל, כְּשֶׁיֵּשׁ שְׁתֵּי אֶפְשָׁרֻיּוֹת, אַתְּ מְכִינָה אֶת שְׁתֵּיהֶן וּמְבַצַּעַת מוּקְס שֶׁבּוֹחֵר בֵּינֵיהֶן.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_031__01-male.wav",
+      "source": "ה-מוּקְס שאתה צריך כאן הוא מוּקְס16 (כי היציאה היא בַּס ברוחב 16).",
+      "reported_vocalized_text": "הַמּוּקְס שֶׁאַתָּה צָרִיךְ כָּאן הוּא מוּקְס שֵׁשׁ־עֶשְׂרֵה (כִּי הַיְּצִיאָה הִיא בַּס בְּרֹחַב שֵׁשׁ־עֶשְׂרֵה).",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_032__01-male.wav",
+      "source": "אתה יכול להשתמש ב-≠0.",
+      "reported_vocalized_text": "אַתָּה יָכוֹל לְהִשְׁתַּמֵּשׁ בְּ-לֹא שָׁוֶה אֶפֶס.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_032__01-female.wav",
+      "source": "את יכולה להשתמש ב-≠0.",
+      "reported_vocalized_text": "אַתְּ יְכוֹלָה לְהִשְׁתַּמֵּשׁ בְּ-לֹא שָׁוֶה אֶפֶס.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_033__01-single.wav",
+      "source": "הביט הראשון של כניסת הבקרה בוחר מאיזה זוג כניסות תבחר הכניסה אותה צריך \"לחבר\" ליציאה.",
+      "reported_vocalized_text": "הַבִּיט הָרִאשׁוֹן שֶׁל כְּנִיסַת הַבַּקָּרָה בּוֹחֵר מֵאֵיזֶה זוּג כְּנִיסוֹת תִּבָּחֵר הַכְּנִיסָה אוֹתָהּ צָרִיךְ ״לְחַבֵּר״ לַיְּצִיאָה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_034__01-single.wav",
+      "source": "תניחו שהביט הראשון של כניסת הבקרה הוא 0.",
+      "reported_vocalized_text": "תַּנִּיחוּ שֶׁהַבִּיט הָרִאשׁוֹן שֶׁל כְּנִיסַת הַבַּקָּרָה הוּא אֶפֶס.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_034__02-single.wav",
+      "source": "תבנו רכיב שנותן את היציאה הנדרשת במקרה הזה.",
+      "reported_vocalized_text": "תִּבְנוּ רְכִיב שֶׁנּוֹתֵן אֶת הַיְּצִיאָה הַנִּדְרֶשֶׁת בַּמִּקְרֶה הַזֶּה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_034__03-single.wav",
+      "source": "אל תחברו אותו בינתיים ליציאה.",
+      "reported_vocalized_text": "אַל תְּחַבְּרוּ אוֹתוֹ בֵּינְתַיִם לַיְּצִיאָה.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_035__01-single.wav",
+      "source": "אתם מתקשים ליצור רכיב כזה?",
+      "reported_vocalized_text": "אַתֶּם מִתְקַשִּׁים לִיצֹר רְכִיב כָּזֶה?",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_035__02-single.wav",
+      "source": "אתם יכולים להשתמש ב-מוּקְס16.",
+      "reported_vocalized_text": "אַתֶּם יְכוֹלִים לְהִשְׁתַּמֵּשׁ בְּמוּקְס שֵׁשׁ־עֶשְׂרֵה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_036__01-single.wav",
+      "source": "תניחו שהביט הראשון של כניסת הבקרה הוא 1.",
+      "reported_vocalized_text": "תַּנִּיחוּ שֶׁהַבִּיט הָרִאשׁוֹן שֶׁל כְּנִיסַת הַבַּקָּרָה הוּא אַחַת.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_037__01-single.wav",
+      "source": "קיבלתם 2 אפשרויות ליציאה, אבל רק אחת מהן נכונה.",
+      "reported_vocalized_text": "קִבַּלְתֶּם שְׁתֵּי אֶפְשָׁרֻיּוֹת לַיְּצִיאָה, אֲבָל רַק אַחַת מֵהֶן נְכוֹנָה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_037__02-single.wav",
+      "source": "איך בוחרים ביניהן?",
+      "reported_vocalized_text": "אֵיךְ בּוֹחֲרִים בֵּינֵיהֶן?",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_038__01-single.wav",
+      "source": "אתם יכולים להשתמש שוב ב-מוּקְס16.",
+      "reported_vocalized_text": "אַתֶּם יְכוֹלִים לְהִשְׁתַּמֵּשׁ שׁוּב בְּמוּקְס שֵׁשׁ־עֶשְׂרֵה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_039__01-single.wav",
+      "source": "טבלת האמת של Xor מראה את כל האפשרויות לשתי הכניסות ואת היציאה המתאימה.",
+      "reported_vocalized_text": "טַבְלַת הָאֱמֶת שֶׁל אֶקְס־אוֹר מַרְאָה אֶת כָּל הָאֶפְשָׁרֻיּוֹת לִשְׁתֵּי הַכְּנִיסוֹת וְאֶת הַיְּצִיאָה הַמַּתְאִימָה.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_040__01-single.wav",
+      "source": "אלה שתי השורות שבהן Xor צריך להוציא 1: בדיוק כאשר אחת משתי הכניסות היא 1.",
+      "reported_vocalized_text": "אֵלֶּה שְׁתֵּי הַשּׁוּרוֹת שֶׁבָּהֶן אֶקְס־אוֹר צָרִיךְ לְהוֹצִיא אַחַת: בְּדִיּוּק כַּאֲשֶׁר אַחַת מִשְּׁתֵּי הַכְּנִיסוֹת הִיא אַחַת.",
+      "normalized_text_match": true,
+      "manual_metadata_review": "Matches after expected number/name expansion."
+    },
+    {
+      "wav": "hints-3_041__01-single.wav",
+      "source": "אפשר לחשוב על בניית הכרטיס דרך המקרים שבהם היציאה צריכה להיות 1.",
+      "reported_vocalized_text": "אֶפְשָׁר לַחְשֹׁב עַל בְּנִיַּת הַכַּרְטִיס דֶּרֶךְ הַמִּקְרִים שֶׁבָּהֶם הַיְּצִיאָה צְרִיכָה לִהְיוֹת אַחַת.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_042__01-single.wav",
+      "source": "כאן מסומן אחד מהמקרים האלה: הכניסה הראשונה היא 0 והכניסה השנייה היא 1, ולכן היציאה היא 1.",
+      "reported_vocalized_text": "כָּאן מְסֻמָּן אֶחָד מֵהַמִּקְרִים הָאֵלֶּה: הַכְּנִיסָה הָרִאשׁוֹנָה הִיא אֶפֶס וְהַכְּנִיסָה הַשְּׁנִיָּה הִיא אַחַת, וְלָכֵן הַיְּצִיאָה הִיא אַחַת.",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    },
+    {
+      "wav": "hints-3_031__01-female.wav",
+      "source": "ה-מוּקְס שאת צריכה כאן הוא מוּקְס16 (כי היציאה היא בַּס ברוחב 16).",
+      "reported_vocalized_text": "הַמּוּקְס שֶׁאַתְּ צְרִיכָה כָּאן הוּא מוּקְס שֵׁשׁ־עֶשְׂרֵה (כִּי הַיְּצִיאָה הִיא בַּס בְּרֹחַב שֵׁשׁ־עֶשְׂרֵה).",
+      "normalized_text_match": false,
+      "manual_metadata_review": "Same source words; pointed defective spelling or expected number/name expansion; no observed wording difference in metadata."
+    }
+  ],
+  "pace_flags": [
+    {
+      "male": "hints-3_029__01-male.wav",
+      "female": "hints-3_029__01-female.wav",
+      "male_duration": 2.79,
+      "female_duration": 2.03,
+      "relative_difference": 0.272,
+      "flag": "review pace and content; duration alone not a rejection"
+    },
+    {
+      "male": "hints-3_032__01-male.wav",
+      "female": "hints-3_032__01-female.wav",
+      "male_duration": 3.43,
+      "female_duration": 2.79,
+      "relative_difference": 0.187,
+      "flag": "review pace and content; duration alone not a rejection"
+    }
+  ],
+  "summary": "All 41 reported vocalized texts correspond to the source. Metadata does not verify pronunciation in the rendered audio. Two male/female duration differences flagged for ASR and pace review."
+}

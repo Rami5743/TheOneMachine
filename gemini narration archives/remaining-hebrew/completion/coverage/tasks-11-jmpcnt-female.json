@@ -1,0 +1,28 @@
+{
+  "group": "tasks-11-jmpcnt-female",
+  "scope": "Technical coverage only. Recorded candidates are not approved and are not verified for exact pronunciation.",
+  "expected": 1,
+  "available": 1,
+  "alternate_takes": 0,
+  "missing": [],
+  "unexpected": [],
+  "batch_audits": [
+    {
+      "batch": "tasks-11-jmpcnt-female-p01",
+      "technical_audit": "gemini narration archives/remaining-hebrew/completion/tasks-11-jmpcnt-female-for-review/tasks-11-jmpcnt-female-p01/technical-audit.json",
+      "available": 1,
+      "checksum_count": 1,
+      "checksum_mismatches": []
+    }
+  ],
+  "recorded": {
+    "tasks-11_026__02-female.wav": [
+      {
+        "archive_batch": "gemini narration archives/remaining-hebrew/completion/tasks-11-jmpcnt-female-for-review/tasks-11-jmpcnt-female-p01",
+        "sha256": "2fc9a1227cdc6ee0eb1bc991dd7ef02689f4844814b6df1971fcf0c0c3f1194c",
+        "duration": 4.98,
+        "bytes": 239084
+      }
+    ]
+  }
+}

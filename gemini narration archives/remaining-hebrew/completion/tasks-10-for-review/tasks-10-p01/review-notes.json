@@ -1,0 +1,16 @@
+{
+  "status": "candidate retakes queued, pending Gemini quota",
+  "technical_complete": 25,
+  "note": "Independent ASR was run on all 25. Unpointed ASR and preliminary LPC formants are not proof of phonetic correctness; there are suspicious or unresolved word boundaries and register vowels. The supplied vocalized text has the correct register pointing in all expected occurrences. Retake full sentences rather than isolated words.",
+  "retakes": {
+    "tasks-10_002__02-single.wav": "הקלט את היחיד הרגיסטר רֶגִיסְטֶר וברבים רֶגִיסְטֶרִים בהתאם לטקסט; אין להוסיף ה״א הידיעה לפני ריבוי בלתי מיודע. לשמור על תנועת e ברי״ש.",
+    "tasks-10_004__01-single.wav": "הקפד שהמילים לְאֵיזֶה רֶגִיסְטֶר ומֵאֵיזֶה רֶגִיסְטֶר יישמעו כשתי מילים נפרדות, ללא השמטת תנועה וללא הוספת ה״א הידיעה.",
+    "tasks-10_007__01-female.wav": "הקפד לומר לְבַּס הַכְּתֹבֶת, לא לתחתית הכתובת. טון וקצב כמו בקובץ הזכרי: טבעי, לא מרוח.",
+    "tasks-10_007__03-female.wav": "להפריד בבירור אֵיזוֹ כְּתֹבֶת, לְאֵיזֶה רֶגִיסְטֶר; רי״ש ראשונה נשמעת עם סגול. לא לחבר ל״איזר״.",
+    "tasks-10_008__02-single.wav": "אמור ברצף טבעי אך ברור אַרְבָּעָה כַּרְטִיסֵי רֶם אַרְבַּע. לא לבלוע את סוף אַרְבָּעָה או תחילת כַּרְטִיסֵי.",
+    "tasks-10_010__01-female.wav": "לְבַּס הַכְּתֹבֶת, בַּס חד הברתי, סמיכות רציפה, בלי עיצור ס׳ כפול. טון זהה לזכר.",
+    "tasks-10_011__02-male.wav": "כניסת הדאטה לְאַרְבַּעְתָּם; יש להשמיע את כל העיצורים, עם הפרדה טבעית בין שתי המילים.",
+    "tasks-10_011__02-female.wav": "כניסת הדאטה לְאַרְבַּעְתָּם; יש להשמיע את כל העיצורים, עם הפרדה טבעית בין שתי המילים. קצב וטון קרובים לזכר.",
+    "tasks-10_011__03-female.wav": "פנייה לנקבה: אַתְּ רַק צְרִיכָה, ובהמשך וְאָז אַתְּ תִּכְתְּבִי. השמע את התי״ו בסוף אַתְּ; לא עד. שמור על הרגיסטר והטון הזהה לזכר."
+  }
+}

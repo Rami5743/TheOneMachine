@@ -1,0 +1,184 @@
+[
+  {
+    "id": "tests_001",
+    "source_text": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שכתבת. התוכנה לא נגמרת.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_001__01-male",
+      "tests_001__02-shared"
+    ]
+  },
+  {
+    "id": "tests_002",
+    "source_text": "עדיין לא כתבת אף פקודה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_002__01-male"
+    ]
+  },
+  {
+    "id": "tests_003",
+    "source_text": "התוכנה נטענת לזיכרון התוכנה",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_003__01-single"
+    ]
+  },
+  {
+    "id": "tests_004",
+    "source_text": "בודקים אם המכונה עדיין בתוך הפקודות",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_004__01-single"
+    ]
+  },
+  {
+    "id": "tests_005",
+    "source_text": "המכונה איפסה את Out0 וספרה ממנו והלאה, מספר אחרי מספר, בלי לעצור.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_005__01-single"
+    ]
+  },
+  {
+    "id": "tests_006",
+    "source_text": "בודקים את סדרת המספרים שיצאה ב-Out0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_006__01-single"
+    ]
+  },
+  {
+    "id": "tests_007",
+    "source_text": "התוכנה ספרה מ-0 עד המספר שב-In0, הראתה את כל המספרים בדרך, ונעצרה עליו.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_007__01-single"
+    ]
+  },
+  {
+    "id": "tests_008",
+    "source_text": "בודקים על מה נעצר Out0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_008__01-single"
+    ]
+  },
+  {
+    "id": "tests_009",
+    "source_text": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המכפלה של In0 ב-In1 ונעצרה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_009__01-single"
+    ]
+  },
+  {
+    "id": "tests_010",
+    "source_text": "בודקים מה יצא ב-Out0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_010__01-single"
+    ]
+  },
+  {
+    "id": "tests_011",
+    "source_text": "בכל חמש הפעולות שנבדקו התוכנה כתבה ב-Out0 את התשובה הנכונה ונעצרה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_011__01-single"
+    ]
+  },
+  {
+    "id": "tests_012",
+    "source_text": "בכל המקרים שנבדקו התוכנה כתבה ב-Out0 את המנה השלמה של In0 ב-In1 ונעצרה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_012__01-single"
+    ]
+  },
+  {
+    "id": "tests_013",
+    "source_text": "התוכנה החזירה את התוצאה הנכונה בכל הבדיקות.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_013__01-single"
+    ]
+  },
+  {
+    "id": "tests_014",
+    "source_text": "הריסט מתנתק, והממירים מתחברים ל-In0 ול-Out0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_014__01-single"
+    ]
+  },
+  {
+    "id": "tests_015",
+    "source_text": "בודקים את Out0",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_015__01-single"
+    ]
+  },
+  {
+    "id": "tests_016",
+    "source_text": "הריסט מתחבר מחדש, והמספר בקלט מתחלף",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_016__01-single"
+    ]
+  },
+  {
+    "id": "tests_001_female",
+    "source_text": "המכונה רצה 50 מחזורי שעון והמשיכה לבצע את הפקודות שכתבת. התוכנה לא נגמרת.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_001__01-female",
+      "tests_001__02-shared"
+    ]
+  },
+  {
+    "id": "tests_002_female",
+    "source_text": "עדיין לא כתבת אף פקודה.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tests_002__01-female"
+    ]
+  }
+]

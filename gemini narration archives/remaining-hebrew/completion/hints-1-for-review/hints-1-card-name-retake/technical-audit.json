@@ -1,0 +1,25 @@
+{
+  "batch": "hints-1-card-name-retake",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "hints-1_040__01-female.wav": {
+      "sha256": "b19decaa8cd63d98f8d9757c005e0bf09096a94887fc5ca702a0caaba10e7ba2",
+      "bytes": 264524,
+      "duration": 5.51,
+      "peak": 0.88311767578125,
+      "rms": 0.17964720726013184
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "SHA256SUMS.txt",
+    "nikud_text_hints-1.txt",
+    "README.txt"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

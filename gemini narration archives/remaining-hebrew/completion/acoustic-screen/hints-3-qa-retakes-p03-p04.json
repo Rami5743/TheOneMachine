@@ -1,0 +1,110 @@
+[
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_021__01-female.wav",
+    "duration": 7.28,
+    "active_ratio": 0.8347107438016529,
+    "rms_active": 0.15374183654785156,
+    "voiced_ratio": 0.5676567656765676,
+    "median_periodicity": 0.6865705251693726,
+    "median_f0_hz": 182.5121443442054,
+    "f0_p10": 154.04595404595403,
+    "f0_p90": 263.7362637362637
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_023__01-female.wav",
+    "duration": 2.741125,
+    "active_ratio": 0.875,
+    "rms_active": 0.11966769397258759,
+    "voiced_ratio": 0.5462184873949579,
+    "median_periodicity": 0.684344470500946,
+    "median_f0_hz": 180.45112781954887,
+    "f0_p10": 159.7937686119383,
+    "f0_p90": 268.46441947565546
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_023__02-male.wav",
+    "duration": 7.21,
+    "active_ratio": 0.807799442896936,
+    "rms_active": 0.14469704031944275,
+    "voiced_ratio": 0.5862068965517241,
+    "median_periodicity": 0.6960073709487915,
+    "median_f0_hz": 195.1219512195122,
+    "f0_p10": 149.90683229813664,
+    "f0_p90": 293.4146341463414
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_026__01-male.wav",
+    "duration": 5.16,
+    "active_ratio": 0.9027237354085603,
+    "rms_active": 0.163231760263443,
+    "voiced_ratio": 0.6422413793103449,
+    "median_periodicity": 0.7484180927276611,
+    "median_f0_hz": 188.9763779527559,
+    "f0_p10": 162.16216216216216,
+    "f0_p90": 253.16909294512882
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_028__01-female.wav",
+    "duration": 5.53,
+    "active_ratio": 0.8909090909090909,
+    "rms_active": 0.1282641738653183,
+    "voiced_ratio": 0.5102040816326531,
+    "median_periodicity": 0.6418040990829468,
+    "median_f0_hz": 198.34710743801654,
+    "f0_p10": 170.2127659574468,
+    "f0_p90": 292.6829268292683
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_029__01-female.wav",
+    "duration": 2.45,
+    "active_ratio": 0.9256198347107438,
+    "rms_active": 0.16120177507400513,
+    "voiced_ratio": 0.6071428571428571,
+    "median_periodicity": 0.7238658666610718,
+    "median_f0_hz": 200,
+    "f0_p10": 172.29188078108942,
+    "f0_p90": 255.31914893617022
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_031__01-female.wav",
+    "duration": 5.55,
+    "active_ratio": 0.8478260869565217,
+    "rms_active": 0.1446256935596466,
+    "voiced_ratio": 0.44871794871794873,
+    "median_periodicity": 0.5403422713279724,
+    "median_f0_hz": 212.38938053097345,
+    "f0_p10": 173.91304347826087,
+    "f0_p90": 306.1343719571568
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_034__01-single.wav",
+    "duration": 3.87,
+    "active_ratio": 0.90625,
+    "rms_active": 0.12258424609899521,
+    "voiced_ratio": 0.5,
+    "median_periodicity": 0.6240710020065308,
+    "median_f0_hz": 190.47619047619048,
+    "f0_p10": 156.45530939648586,
+    "f0_p90": 330.5936073059361
+  },
+  {
+    "batch": "hints-3-qa-retakes-p03-p04",
+    "wav": "hints-3_036__01-single.wav",
+    "duration": 3.84,
+    "active_ratio": 0.8429319371727748,
+    "rms_active": 0.151222825050354,
+    "voiced_ratio": 0.5403726708074534,
+    "median_periodicity": 0.6677479147911072,
+    "median_f0_hz": 216.21621621621622,
+    "f0_p10": 166.90619725102485,
+    "f0_p90": 342.85714285714283
+  }
+]

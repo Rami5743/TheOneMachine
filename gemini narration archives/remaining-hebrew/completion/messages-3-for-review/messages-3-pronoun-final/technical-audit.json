@@ -1,0 +1,25 @@
+{
+  "batch": "messages-3-pronoun-final",
+  "expected": 1,
+  "available": 1,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "messages-3_061__02-male.wav": {
+      "sha256": "0ad8b6756cc30e6a3db23713a78f8e5921c68e0d747c98359263a30fa3f0e91c",
+      "bytes": 71564,
+      "duration": 1.49,
+      "peak": 0.770751953125,
+      "rms": 0.1642109751701355
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "messages-3_061__02-male_pointed.txt",
+    "SHA256SUMS.csv"
+  ],
+  "checksum_count": 1,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

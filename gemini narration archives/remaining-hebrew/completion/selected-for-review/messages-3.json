@@ -1,0 +1,1197 @@
+{
+  "scope": "Provisional review selection only; not approved or installed. Evidence is independent ASR and acoustic screening, not human listening. All alternatives remain in original source archives.",
+  "group": "messages-3",
+  "count": 119,
+  "wav": [
+    {
+      "wav": "messages-3_001__01-female.wav",
+      "source": "הדף שֶׁלָךְ ריק — אין מה לשמור.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "04f971fbe390f1d7c18584378c024cfafa05406f13616ab8ba56c79bbce261fb",
+      "duration": 2.21,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_001__01-male.wav",
+      "source": "הדף שֶׁלְךָ ריק — אין מה לשמור.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "c9238040fa6e22514c095d3dd2d4815bcbeebe7808c649904146f3e39751cde3",
+      "duration": 2.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_001__02-female.wav",
+      "source": "(מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שֶׁלָךְ.)",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "2182ff91b025d50e9325c4f1d51d26a8fe816fddddc40ae64e1278c43cad93cd",
+      "duration": 4.75,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_001__02-male.wav",
+      "source": "(מה שמוצג בזמן הצגת פתרון הוא הפתרון, לא התוכנה שֶׁלְךָ.)",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "1c4739e7e0b44403c175d0cd69fd352d84917c77827bea0e105a2393102cd534",
+      "duration": 4.46,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_002__01-female.wav",
+      "source": "לנקות את מה שֶׁכָּתַבְתְּ בדף?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "969d02f5892100bf1a01fa1f233fa4bac507e81a387ee02fd08124d9534c82b9",
+      "duration": 1.77,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_002__01-male.wav",
+      "source": "לנקות את מה שֶׁכָּתַבְתָּ בדף?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "f6e96202871b23308cfad8576abedf05eff20f12b66da9dd598d18f2afa71e18",
+      "duration": 1.85,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_003__01-female.wav",
+      "source": "הפעולה תמחק את כל התוכנה שֶׁכָּתַבְתְּ ותשאיר דף ריק.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "c72275dea679904f70cded7e40449dbf9004f90ddee0aa61a55164103175a3e1",
+      "duration": 4.374,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_003__01-male.wav",
+      "source": "הפעולה תמחק את כל התוכנה שֶׁכָּתַבְתָּ ותשאיר דף ריק.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "2ed920da586e9d98dde8b07f5870d233f8b27cc0467f62959e1a99c495e07988",
+      "duration": 4.09,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_004__01-single.wav",
+      "source": "אין עוד פקודות",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "60998b0137462aa760393a5ee5adfcd2411ee9fac5a0f22f2e1604df9ab5a0c1",
+      "duration": 0.95,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_005__01-single.wav",
+      "source": "שולחן העבודה עם המכונה",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "08e9e691b755f1b0b816e295a53cc5b2421f3ef080a45a71cd2e64a4c31d3aef",
+      "duration": 2.19,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_006__01-single.wav",
+      "source": "חזרה לתוכנות שלי",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "fbeaf87e4dc9341d2a00342562b9271d0329e35d85a6bbd749053912bdab9e30",
+      "duration": 1.506,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_007__01-female.wav",
+      "source": "השליכי את הכרטיס",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "eaaf05115128219bee5f87daeb3694051ff04da67b80e293b4f42dd1a27aedb2",
+      "duration": 1.55,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_007__01-male.wav",
+      "source": "השלך את הכרטיס",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "f8316b8510e6e1b6d65fdb11532bd09a963eff714541f0a3bcc483ddbdd55f99",
+      "duration": 1.37,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_008__01-female.wav",
+      "source": "הי, את יכולה ללחוץ עליי כדי ליצור כרטיס חדש, שתוכלי להשתמש בו בכרטיסים האחרים שאת בונה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "e00ccea6d5f4231b7e0e463e6e9196884cb001a548ae7b1f01628f90cae11e4c",
+      "duration": 6.25,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_008__01-male.wav",
+      "source": "הי, אתה יכול ללחוץ עליי כדי ליצור כרטיס חדש, שתוכל להשתמש בו בכרטיסים האחרים שאתה בונה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "94f48023a1c64cec0013ec5e55a3fd19997900d4a4889a6bd41707b2009722b5",
+      "duration": 7.08,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_009__01-shared.wav",
+      "source": "אני ממיר מבינרי לעשרוני.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "5415a22f7f2bd8b261c720f8d605bdab9425f03e02ec9532690a10179fec9f51",
+      "duration": 2.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_009__02-female.wav",
+      "source": "חברי אותי לבַּס, אני אציג לָךְ את הכתוב העשרוני של המספר שמקודד בבַּס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "397751f1525a82196c19c69daccf8638007eb09f69fbaa96494446fcd21a6ade",
+      "duration": 5.28,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_009__02-male.wav",
+      "source": "חבר אותי לבַּס, אני אציג לְךָ את הכתוב העשרוני של המספר שמקודד בבַּס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "bea1bb08283ba789187b5242d5eab6d26a03a2d65804f2442df75b15b77c551d",
+      "duration": 5.22,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_009__03-shared.wav",
+      "source": "בשולחן העבודה אני נראה כך:",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "7a7f5450fe81d3c110d772e01185bba1b6ec1abf0e1997c19a8497416912f027",
+      "duration": 2.687,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_010__01-shared.wav",
+      "source": "אני ממיר מעשרוני לבינרי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "dfd67c993923d2df2302a4efc54fbded935b90c39643faf2f2486e97a18e3699",
+      "duration": 2.77,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_010__02-female.wav",
+      "source": "התאימי את הספרות שעליי למספר שאת רוֹצָה, ואני אוציא בַּס עם הביטים שמתאימים למספר.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "7a057e16d3d7210892318d15f803af4962cea1226fb0a49bd02c06463434b4c3",
+      "duration": 6.62,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_010__02-male.wav",
+      "source": "התאם את הספרות שעליי למספר שאתה רוֹצֶה, ואני אוציא בַּס עם הביטים שמתאימים למספר.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "eccdeda36490f1a9f78ee96f39cfb4db6c1e7916d323fec0a0266de105716351",
+      "duration": 6.19,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_011__01-single.wav",
+      "source": "איזה מספר עשרוני להתאים על הגלגלים?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-wording-retake/",
+      "sha256": "91f309e85ff01f6a40fbc5e7624bee94b98ce6bd380f77ae2f20835f89831269",
+      "duration": 2.62,
+      "alternate_count": 1,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_012__01-shared.wav",
+      "source": "מומלץ לעשות את הלומדה במצב \"שלב אחר שלב\".",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "08e6bc5b5bfeed3d3ede44bfb2211c61ddf17d76979208488635fcea44e4f1db",
+      "duration": 3.52,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_012__02-female.wav",
+      "source": "אולם אם את כבר יודעת את החומר, או שאת מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לָךְ, את מוזמנת לעבור מצב.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "266ed021c012851b18fa0301c51d45473883132c0200c31799226d7d651e3489",
+      "duration": 9.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_012__02-male.wav",
+      "source": "אולם אם אתה כבר יודע את החומר, או שאתה מנחה מישהו בלומדה, או שעדיין לא גיבשת דעה האם הלומדה מתאימה לְךָ, אתה מוזמן לעבור מצב.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "b4a3696089cdcc247a26682273a59e6df75e20bd9d8d08cca2416e1b1f05c476",
+      "duration": 9.81,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_013__01-single.wav",
+      "source": "הפרק יינעל עד שתגיע אליו",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "898f9ec5129597421f1b495d84aa4864708624c22c4393c6006cc2e2966e12e7",
+      "duration": 2.48,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_014__01-single.wav",
+      "source": "דלג על המבוא",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "4476f875b77da01609b3df66ba525219fcf6a9f83d3bd90efb264af7d2a3c652",
+      "duration": 0.95,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_015__01-single.wav",
+      "source": "דלג על קטע מעבר",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "1ecfba5a68f2598837393b7c1b59999f796950d5894bc52792ff5b898a807659",
+      "duration": 1.42,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_016__01-single.wav",
+      "source": "דלג על הדוגמאות",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "98e77615d70fdb0074d0173b567527d6548470283df739bb8e798ae763f43467",
+      "duration": 1.22,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_017__01-single.wav",
+      "source": "אני לא חושב",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "75bfd3a0e6da38f460117b0ba62d4de76b709606e2dd4d3946382d7c24343723",
+      "duration": 1.29,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_018__01-single.wav",
+      "source": "אם בכניסה של ה־נוֹט יש מתח, הוא מגיע לשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand אין מתח.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "960fdcf3ecd2853649901872a5f925672fc08d067740c6b62c6c2ee23104579d",
+      "duration": 7.62,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_018__02-single.wav",
+      "source": "אם אין מתח בכניסה של ה־נוֹט, אין גם מתח בשתי הכניסות של ה־Nand, ולכן ביציאה של ה־Nand יש מתח.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "63d53cc2a40cb5255cbc10d2f157ef2f8ee30bb2aad37b7de9a825f9568f2ff0",
+      "duration": 7.91,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_019__01-single.wav",
+      "source": "מה זה ביט?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "209fb8c76b185d5ecd752eecd95d2340d172c4603d60dcd66f2e2474d620f72c",
+      "duration": 1.07,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_020__01-single.wav",
+      "source": "יצירת כרטיסים לפי טבלת אמת",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "db97a61a4cb539c2b84bcbf84614b7a2237f04e4fc261bb0be7e7c2d47e7ca6e",
+      "duration": 2.69,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_021__01-single.wav",
+      "source": "טבלת אמת של Xor",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "c7178503979df08ade440ffb05d55f0dfd85a917a1c5e33ea42c1e0fa3fd6dc3",
+      "duration": 1.76,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_022__01-female.wav",
+      "source": "את רוֹצָה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "c8ffc60b4510083df9a3c92e56e2fd58e0c14d6a69bd3517bdd78398c75620f8",
+      "duration": 4.38,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_022__01-male.wav",
+      "source": "אתה רוֹצֶה לנסות עוד או ללכת לחפש את נעמי לייבסיי?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "8166404b34884bb1dd8f13aa0f9528807152f58351b68fd65abd8c81ab4fb4bf",
+      "duration": 3.55,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_023__01-single.wav",
+      "source": "ללכת לחפש את נעמי לייבסיי",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "2b677dfc7f70e8c6c866415e802f240f5db4379bedd8cc3ecbafb6ac328c8215",
+      "duration": 2.04,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_024__01-single.wav",
+      "source": "הדלת לחדר הַמֶחַשְּׁבִים",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "9cb6168403f41fdaac21dac844dbaaac476a04d836519c09b0d2127ddb382ed2",
+      "duration": 1.7,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_025__01-single.wav",
+      "source": "חזרה לשולחן העבודה",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "503da0c98e457ee0c7189a793891a973df1036d8971dc237793d42487c743885",
+      "duration": 1.6,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_026__01-shared.wav",
+      "source": "חלק זה של המשחק עדיין בבנייה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "7be39d09be3dce98e027d8672ba91fd6702cdc49215c8d849a9e2c242bef9598",
+      "duration": 2.66,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_026__02-female.wav",
+      "source": "את יכולה בינתיים לשמוע על זה",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "c049805937af76c207976e29f33154f0eadb99bdc79a5c1f613ae99f98e02c4e",
+      "duration": 1.91,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_026__02-male.wav",
+      "source": "אתה יכול בינתיים לשמוע על זה",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "656d095fe2f36a12d87ea2abdf8991f8852ec569885f28765a4a71cbdac46c95",
+      "duration": 1.9,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_027__01-single.wav",
+      "source": "שקף את המפצל",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "c82d4cdd1aa54f55b7eaa3ac3f31e102936657612eda04dba1be2560f632fe4b",
+      "duration": 1.46,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_028__01-single.wav",
+      "source": "למה צריך את זה לעזאזל?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "5ec3a110b6a7b20e7629eaa9c8145adcc2ea9e9d951b8309a5e3467aaca79918",
+      "duration": 1.72,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_029__01-female.wav",
+      "source": "הציגי שוב את השקף",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "21b174a36647daf8ab056f2a9dd4a6e521f8cab2ab46a8e1d7ff661c55c08316",
+      "duration": 1.54,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_029__01-male.wav",
+      "source": "הצג שוב את השקף",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "2b3a1099d14be81ad55f28d9684f59ab2ca145570d09e41fb6f378e1e7999ae0",
+      "duration": 1.72,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_030__01-single.wav",
+      "source": "דלג לפרק הבא",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "da52ef31ca6bbfc075099131f461d723696ee4758e6a3e7186e8396fcb9e34e5",
+      "duration": 1.1,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_031__01-single.wav",
+      "source": "שולחן עבודה אלקטרוני",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "2785175bad1ec44f13ac8d8d5f188a681704d00a8beeb2cdfd49cf2fa654c56a",
+      "duration": 1.81,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_032__01-female.wav",
+      "source": "מעכשיו את יכולה להשתמש בכרטיס הזה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "b935fefe193c9592e128da351667bc603b21f4999d7b5f01df1793318323035e",
+      "duration": 2.21,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_032__01-male.wav",
+      "source": "מעכשיו אתה יכול להשתמש בכרטיס הזה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "c5ff4a970f4cb4ce7f844372c21dd70b6b8868ae9b7daa41cd0ecd4d3d276a3f",
+      "duration": 2.41,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_032__02-female.wav",
+      "source": "תוכלי גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\".",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "35645c98130d682270c5122e4d69003b51ab3333aa6c40921e7b493eeae8729b",
+      "duration": 3.44,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_032__02-male.wav",
+      "source": "תוכל גם לחזור ולערוך אותו מתוך תפריט \"הכרטיסים שלי\".",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "a3bd3b84e0cb5bcb079f67c53b08e29e7d6a0f0f24c68263de7926a81d30b965",
+      "duration": 4.01,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_032__03-female.wav",
+      "source": "שם גם תוכלי לשמור אותו במקום בטוח",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "f7804618480083e1917c463e58713977ae21cfe77119d8480be9edcacb3215c5",
+      "duration": 2.52,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_032__03-male.wav",
+      "source": "שם גם תוכל לשמור אותו במקום בטוח",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "746df9b14a614f9f64f0da6847d01016e75931bd55aee48b563f7d21f9f039d8",
+      "duration": 2.359,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_033__01-single.wav",
+      "source": "הסבר יצירת כרטיס",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "d198d5fb273afe433b44ce716a19dfbb662bcf5d996270304b74049659ddc052",
+      "duration": 1.84,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_034__01-female.wav",
+      "source": "את יכולה להוסיף כניסות ויציאות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "1c9d817d2b36123f73e787d8469263dde0ed70f4ce6f4cce336c0846a4e4d533",
+      "duration": 3.005,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_034__01-male.wav",
+      "source": "אתה יכול להוסיף כניסות ויציאות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p01-p02/",
+      "sha256": "046a1a4859149aea5cf59d7812d04205642f70113f89cb5c07db3d105477318c",
+      "duration": 3.19,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_034__02-female.wav",
+      "source": "לחיצה כפולה על כל אחת מהן מאפשרת לָךְ להפוך אותן לבַּס ברוחב שאת רוֹצָה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "ae0a24c4348a69c494518d7381a7a26862bf63fcfde05dc6e3afddbd59c802e7",
+      "duration": 5.28,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_034__02-male.wav",
+      "source": "לחיצה כפולה על כל אחת מהן מאפשרת לְךָ להפוך אותן לבַּס ברוחב שאתה רוֹצֶה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "0e9ac6e3c423ec0482bb28bd1dbee699cc695f5825c864a9b32b3bf0e8d7a7b5",
+      "duration": 5.73,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_035__01-female.wav",
+      "source": "(לחיצה על \"הפעל רמז\" תמחק את מה שֶׁעָשִׂיתְ)",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "4d7e17480b6e2ba832bc014d70e1dffb04cca51b3a0012e1ee4a598d6e5ce50b",
+      "duration": 3.11,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_035__01-male.wav",
+      "source": "(לחיצה על \"הפעל רמז\" תמחק את מה שֶׁעָשִׂיתָ)",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "58f62ee6730de47f36c7305222a5e27d26a7e8643ba76cea5941320555fdbb9e",
+      "duration": 3.16,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_036__01-single.wav",
+      "source": "לא קטנה מ-10",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "8d8cc0cb48dd409e568bba0aed5bed0fa13a8a82235cd9cdda73dd38946af571",
+      "duration": 1.434,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_037__01-female.wav",
+      "source": "רוֹצָה עוד רמז?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "8e1b252e81d06dee92590961816e1d0fd128854c649b15f7edd27bc99d88f918",
+      "duration": 1.05,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_037__01-male.wav",
+      "source": "רוֹצֶה עוד רמז?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "c54002da25950d12aab83bea5caa6cdacf9df858c1d49e778d601dc0a4d28da9",
+      "duration": 0.92,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_038__01-single.wav",
+      "source": "כל הכבוד!",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "3c394ddb74886a4d4492046db33d6015baabe51f49ee325f88584d2f491ec723",
+      "duration": 1.01,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_038__02-single.wav",
+      "source": "פתרת נכון.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "07fa73df75991684b50634787d9d84a7b312aa204a542733bbe3b1de749ade3b",
+      "duration": 0.87,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_038__03-single.wav",
+      "source": "עכשיו נעבור על הפתרון.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "ccc5db0257c8e624bf94d4f6c84c35929000bfe5e006bf805f2689578d097746",
+      "duration": 1.48,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_039__01-single.wav",
+      "source": "הפתרון עדיין שגוי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "961f2438822a54484f85ac06498409a8958ca90fe7c193706aa975dc95401376",
+      "duration": 1.76,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_040__01-single.wav",
+      "source": "שקף העלילה הבא יגיע בהמשך…",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "a5c19213d1b0a0243ae2250e88f09c7d421225947cd86e70e8c9b8f68f1b9a98",
+      "duration": 2.5,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_041__01-single.wav",
+      "source": "אפשר לראות את הפתרון המלא של התרגיל.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "083c8093563c2c7e0bb94a846bbf6c08685fa913b608a708bcfc8df97364429e",
+      "duration": 2.29,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_042__01-single.wav",
+      "source": "חזרה על חיבור מספרים עשרוניים",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "3c58280797854ad67ea69b96d47598dd30f9c5b49a3251cdec9490ba2a93746e",
+      "duration": 2.8,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_043__01-shared.wav",
+      "source": "אפשר לעשות חשבון עם מספרים הכתובים בשיטה הבינרית בדיוק כמו שעושים חשבון עם מספרים הכתובים בשיטה העשרונית.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "d0112fbf57fa2aefb0859bf79d14745cb9b6a0ad89b1ac75027d38a22a061d42",
+      "duration": 7.59,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_043__02-shared.wav",
+      "source": "זה אפילו יותר פשוט כי יש פחות ספרות.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "bb1300004c169cb96142f89fda08abd8f4c47f3c385986d4e44f21e2bdf89d3e",
+      "duration": 3.06,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_043__03-female.wav",
+      "source": "בואי תנסי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "daaa7d00d538317c99bb8a9a3b1d87f89d65fdcc5b1a49d05b773b92782f6386",
+      "duration": 1.57,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_043__03-male.wav",
+      "source": "בוא תנסה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "0a0f0ba00100be4b6603a3cab4db8a2038c7ac08354c928ed1c7f5b7583977b5",
+      "duration": 0.76,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_044__03-single.wav",
+      "source": "עכשיו נעבור על ההסבר.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "763fa95ee1deb9ebe5408a87859315d2a49774135ee263b741af6a1659415845",
+      "duration": 1.71,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_045__01-female.wav",
+      "source": "ג'ון לא אמר לָךְ את כל האמת.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "787d6dab788f6fbc7c28923c70f341acf68c85fb5281874b7dbe48b9d07674c8",
+      "duration": 1.93,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_045__01-male.wav",
+      "source": "ג'ון לא אמר לְךָ את כל האמת.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "46874b37ed6f1817f7f07bbc5f0a239a8e750a90edcb1993aa0089804d80d2d7",
+      "duration": 2.15,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_045__02-female.wav",
+      "source": "רוֹצָה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחצי כאן.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "647958a02a4a8721a9cf81b6fa8709a7e7b95245a2de7080cf3e0ab8c5cc7b71",
+      "duration": 4.33,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_045__02-male.wav",
+      "source": "רוֹצֶה לדעת איך גורמים לזה שבמחשב הכל יהיה מתוזמן, לחץ כאן.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "5a8bf12d62659628828f3a65838589d52b9639cd0b9405f4ae00ade1062aa2e1",
+      "duration": 5.22,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_046__01-single.wav",
+      "source": "צריך קודם לבנות את שאר הכרטיסים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "7d202196d6364426627c1f34a6230dc431f70c7666fd42927c16cf06bbfd9a45",
+      "duration": 2.43,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_047__01-female.wav",
+      "source": "קודם תבדקי את כל הציוד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "67440adc85f3cc00d3bc5d5654a82eb2704c421c38f6e112583d4218968747d8",
+      "duration": 1.6,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_047__01-male.wav",
+      "source": "קודם תבדוק את כל הציוד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "013ec359dd732c847ec6c9035a1ac331c207ec7df0fbbf7697f3e541e011d451",
+      "duration": 1.77,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_048__01-female.wav",
+      "source": "קודם כל תבדקי את כל הציוד החדש.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "f64cf7ec83773118cbe4fc8217441a3cf2e6487ccbc3880c10eec391b906dfa8",
+      "duration": 2.61,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_048__01-male.wav",
+      "source": "קודם כל תבדוק את כל הציוד החדש.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "297fc1a512f2750e2b079ab19d0f63dddcc27bb523291aa4de8c9f442ad430a4",
+      "duration": 3.05,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_049__01-single.wav",
+      "source": "לנקות את ההתקדמות בפתק המשימות הזה?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "bb8143974b930a228eff18ae4bf44c28726a6d0eae4d47b8795b6d3eaf2dbff1",
+      "duration": 2.56,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_050__01-female.wav",
+      "source": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרכי לבנות אותן מחדש.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "a6164738baeee7f881a1852b7568c307b1cec376743b0df6f777e29d98768160",
+      "duration": 5.92,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_050__01-male.wav",
+      "source": "הפעולה תמחק את כל המשימות שכבר השלמת בפתק הזה, ותצטרך לבנות אותן מחדש.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "0ef91f93004d25fd87182e628b4b354f0ee90cd48b08d23fe55a1d0ccbb7c953",
+      "duration": 5.67,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_051__01-single.wav",
+      "source": "כרגע המשחק נעצר כאן.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "67905b86fc8752595149c939b6f32ad04c3ffc9e7268840f058ca42aff0f16c5",
+      "duration": 2.09,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_051__02-single.wav",
+      "source": "המשך יבוא...",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "8cce55068de79b9d28192ea0c4f0c416cdbba4b65d3eb56da49d06bebff10401",
+      "duration": 0.83,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_052__01-single.wav",
+      "source": "המספר גדול מדי לרוחב הבַּס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "7d7f536a47894a86855ec873f5bbc5b084c1af21eb4c82f9d600275ef43c1634",
+      "duration": 2.34,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_053__01-single.wav",
+      "source": "צריך להקליד מספר שלם.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "c5da859d139124d7cfd75cee796fe1ba485f1fea7bb1f4a9f07d5d4dad8d5989",
+      "duration": 2.349,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_054__01-single.wav",
+      "source": "לא הצלחתי לקרוא את הקובץ.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "af79152432ae443537c09af3fed92a7abbdb2f264ee49981eea8eee2acf3aa15",
+      "duration": 1.84,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_055__01-shared.wav",
+      "source": "הכינוי הזה כבר תפוס.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "91981f6185f46536fbf6782d9020ab82d8d9a99ead2a0e3d3e293650e56453c5",
+      "duration": 1.82,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_055__02-female.wav",
+      "source": "בחרי כינוי אחר.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "7184afc8bee2f02a5e105d40b664a9b80247ffe3a14807e07c7b801e9c8415ea",
+      "duration": 1.08,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_055__02-male.wav",
+      "source": "בחר כינוי אחר.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "dbb6754d657e4a431eb69f60dba62f926ab9d90ad2601d8914f39208cce25192",
+      "duration": 1.17,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_056__01-female.wav",
+      "source": "האם את מסכימה לעזור",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "81c34f9ae6289273bcd4ce65eff773c373fb25859796a24bd51b2ebcc4961887",
+      "duration": 1.49,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_056__01-male.wav",
+      "source": "האם אתה מסכים לעזור",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "4daf66b892a1e1cb8276f622db06949a0722ea5dce7c0d98f6970dea145cd298",
+      "duration": 1.73,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_057__01-single.wav",
+      "source": "חבל מאוד.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "960a606348164444ae29c1ba0fc7949ff9124ed95179ba5c0827891754302c44",
+      "duration": 1,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_057__02-single.wav",
+      "source": "פון-נוימן לא יצליח לבנות את המחשב לבד בזמן הפרויקט.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "94a0f4cf030069682927bc1af5ee3407634220f28dae0b33ef457cef2d35845e",
+      "duration": 4.16,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_057__03-single.wav",
+      "source": "את הפצצה הגרעינית הם יצליחו לבנות, אבל מאוחר מדי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "98f68af146fa400d4526746bb1a56c2a29b724ff4e3f1d745866ce3d84d54eff",
+      "duration": 3.96,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_057__04-single.wav",
+      "source": "גרמניה הנאצית תיכנע כמה חודשים קודם לכן, אבל לא לפני שהיא תהרוס את אירופה ותרצח כמעט את כל היהודים בה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "b8d07af483b868d62c3abf4e8038a97172c4c9132879aa502ff9d7743c9944ea",
+      "duration": 7.93,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_057__05-single.wav",
+      "source": "חלק גדול מהיהודים נרצחו ממש בחודשים האחרונים של המלחמה.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "367696cfc741ef702feebd3140511bd66337ecd1dba4d1ddbde0624d6fec1c83",
+      "duration": 4.6,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_057__06-single.wav",
+      "source": "אם הפצצה הייתה מוכנה שנה קודם לכן, מותם היה נמנע.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "d25a400a74674f53cafc7b849adbed1f44f02f4b9a1aa93a2b3a2cac97258c37",
+      "duration": 4.13,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_058__01-single.wav",
+      "source": "בסופו של דבר הצליח פון-נוימן לממש את החזון של בַּבִּיג׳, טיורינג ושלו, ובנה מחשב אלקטרוני.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "5e483b27f379de75d8b53f0369bb4cac99f179c626953bdb44dfa3e2806f1d5e",
+      "duration": 7.41,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_058__02-single.wav",
+      "source": "אבל זה לקח עוד 10 שנים.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "97e0ade41fc7de1f58e407b2b1fb88273e8a7d1f899a739866a699b181228035",
+      "duration": 1.88,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_058__03-single.wav",
+      "source": "המחשבים האלקטרוניים לא רק החליפו את הַמֶחַשְּׁבִים האנושיים, הם הפכו לאחד הכלים המרכזיים בעולם המודרני.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "263019302213b5f6fc674acff3e5f8475eaaf8e481d1079da649595da5d75cf4",
+      "duration": 8.58,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_058__04-single.wav",
+      "source": "מלבד המחשבים האישיים המקיפים אותנו, היום יש מחשבים כמעט בכל מכשיר אלקטרוני.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "2d9527bc661f2c8ce8606fef39568b4bd31761287a00ff553b4d1d604347fe4c",
+      "duration": 5.76,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_058__05-single.wav",
+      "source": "אפשר רק לדמיין איפה היינו היום אם המהפכה הזאת הייתה קורה 10 שנים קודם.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "e8475eb570cb8644f079395f4ac6aca5b321f2b7ce6d52e2dbd9adf171d9549b",
+      "duration": 5.48,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_059__01-female.wav",
+      "source": "אבל הי, כנראה שיש לָךְ דברים יותר חשובים לעשות...",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "9132f3e5123af42d25f847a713effacb5b40f68e3d2b451a4ed0ae214dc0e25b",
+      "duration": 3.67,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_059__01-male.wav",
+      "source": "אבל הי, כנראה שיש לְךָ דברים יותר חשובים לעשות...",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "0e22c7e2a0542898f2399da1ddba2af9f830b3195c6a2359ebb70c5c47894a6d",
+      "duration": 3.129,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_060__01-female.wav",
+      "source": "או שאולי לא..., האם תרצי לשנות את דַּעְתֵּךְ?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "755c9301d2512ddd7ba7615408b5349c0060b350a58a78d07543e600f4e84934",
+      "duration": 3.87,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_060__01-male.wav",
+      "source": "או שאולי לא..., האם תרצה לשנות את דַּעְתְּךָ?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "0baf49eff34a4982298d8d96665ce652fb74a55307026594985554dbadffe683",
+      "duration": 3.82,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_061__01-female.wav",
+      "source": "היי, את כבר מכירה אותי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "04e4b2bc7cf8b8621ed2594b52623ed7cdcc657b35564784e3e7b3eeb7252832",
+      "duration": 1.72,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_061__01-male.wav",
+      "source": "היי, אתה כבר מכיר אותי.",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "dad8739bbafb183fc48bb8843965b1236c4de1699e548313fcf96e65fbb4bc80",
+      "duration": 1.85,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_061__02-female.wav",
+      "source": "רוֹצָה לשמוע עליי שוב?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-p03-p05/",
+      "sha256": "0dd9e287f445822cbbe3a5d8b4775245a559ccb8018b06a2f9a801f5bb10a3dd",
+      "duration": 1.56,
+      "alternate_count": 0,
+      "provisional": true,
+      "review_note": null
+    },
+    {
+      "wav": "messages-3_061__02-male.wav",
+      "source": "רוֹצֶה לשמוע עליי שוב?",
+      "selected_archive": "gemini narration archives/remaining-hebrew/completion/messages-3-for-review/messages-3-pronoun-final/",
+      "sha256": "0ad8b6756cc30e6a3db23713a78f8e5921c68e0d747c98359263a30fa3f0e91c",
+      "duration": 1.49,
+      "alternate_count": 2,
+      "provisional": true,
+      "review_note": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tasks-11-calculator-supplement_heading__01-single",
+    "wav": "tasks-11-calculator-supplement_heading__01-single.wav",
+    "original": "רשימת הפעולות:",
+    "spoken_text": "רשימת הפעולות:",
+    "gender": "single",
+    "source_group": "tasks-11-calculator-supplement",
+    "source_id": "tasks-11-calculator-supplement_heading"
+  },
+  {
+    "id": "tasks-11-calculator-supplement_op1__01-single",
+    "wav": "tasks-11-calculator-supplement_op1__01-single.wav",
+    "original": "1 - חיסור (In0-In1)",
+    "spoken_text": "1 - חיסור (In0-In1)",
+    "gender": "single",
+    "source_group": "tasks-11-calculator-supplement",
+    "source_id": "tasks-11-calculator-supplement_op1"
+  },
+  {
+    "id": "tasks-11-calculator-supplement_op3__01-single",
+    "wav": "tasks-11-calculator-supplement_op3__01-single.wav",
+    "original": "3 - חילוק (In0/In1)",
+    "spoken_text": "3 - חילוק (In0/In1)",
+    "gender": "single",
+    "source_group": "tasks-11-calculator-supplement",
+    "source_id": "tasks-11-calculator-supplement_op3"
+  }
+]

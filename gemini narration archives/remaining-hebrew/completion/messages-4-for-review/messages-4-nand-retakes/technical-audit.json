@@ -1,0 +1,32 @@
+{
+  "batch": "messages-4-nand-retakes",
+  "expected": 2,
+  "available": 2,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "messages-4_059__01-female.wav": {
+      "sha256": "e075c589bf7116700f6efc520ad3d064e5106fd471d8fbcd6d1f49ebb8100be6",
+      "bytes": 71084,
+      "duration": 1.48,
+      "peak": 0.856048583984375,
+      "rms": 0.1788720190525055
+    },
+    "messages-4_059__01-male.wav": {
+      "sha256": "883c6bbe98172eb03ee29a96d185eed4cfd95adae4440972c965895ee7753c57",
+      "bytes": 68204,
+      "duration": 1.42,
+      "peak": 0.8973388671875,
+      "rms": 0.19785411655902863
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "SHA256SUMS.txt",
+    "text_nikud.txt"
+  ],
+  "checksum_count": 2,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

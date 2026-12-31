@@ -186,3 +186,98 @@ Some Hebrew texts are spelled the same for a boy and a girl but said differently
 banit). The manifest holds the boy's take under the text and the girl's under "♀" + the text;
 `js/voice-audio.js` plays the "♀" take when the player is a girl (app.js calls
 `VoiceAudio.setFemale()` on every render) and falls back to the plain key otherwise.
+
+
+### Approved remaining Hebrew narration
+
+Installed 2026-12-31 on the development branch: 1,694 narrator versions in the Erinome voice, assembled from 2,464 selected source WAVs. Source archives, per-sentence hashes and output filenames are recorded in `tools/voice/gemini/narrator-installed-map.json`. The narrator selection includes the final consistency replacement takes, approved imperative retakes, earlier retained originals and register-vowel retakes. MP3: mono 24 kHz, 40 kb/s; -16 LUFS, guard for quiet opening consonants and a 0.35-second gap between assembled sentences. Existing character audio and English audio are preserved. The 21 additional female route aliases reference the same approved female files; no new audio is generated for the aliases.
+
+## When Azure answers 401 (the key is rejected)
+
+The key is a network secret of the cloud environment (host
+`westeurope.tts.speech.microsoft.com`, header `Ocp-Apim-Subscription-Key`).
+A 401 means Azure no longer accepts it: the key was regenerated, or the
+subscription (a trial ends after its credit or 30 days) was disabled.
+
+**1. The link**
+
+https://portal.azure.com/#browse/Microsoft.CognitiveServices%2Faccounts
+
+**2. What to click**
+
+1. התחבר לחשבון Azure שבו נוצר משאב ההקראה.
+2. ברשימה שבמרכז הדף לחץ על שם משאב ה־Speech (האזור שלו westeurope).
+3. בתפריט הצד, בצד שמאל, תחת "Resource Management", לחץ על "Keys and Endpoint".
+4. ליד "KEY 1" לחץ על סמל ההעתקה שמימין לתיבה.
+5. אם הדף מודיע שהמנוי מושבת או שהמשאב לא נמצא — המנוי (למשל ניסיון חינמי) הסתיים; צריך להפעיל אותו מחדש או ליצור משאב Speech חדש באזור westeurope.
+6. בשיחה עם Claude ייפתח טופס מאובטח "Azure Speech key"; הדבק את המפתח לתיבת המפתח שבטופס ולחץ שמור. לעולם לא בצ'אט.
+
+לבסוף תראה בטופס הודעה שהמפתח נשמר, ו־Claude יוכל להקליט שוב.
+
+### If the Speech list is empty
+
+**1. The link**
+
+https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBlade
+
+**2. What to click**
+
+1. בטבלה שבמרכז הדף מופיעים המנויים שלך. בעמודה "Status" בדוק את המצב של המנוי.
+2. אם המצב הוא "Disabled" או "Expired": המנוי הסתיים, ולכן המשאב והמפתח שלו כבר לא פעילים. לחץ על שם המנוי, ובראש הדף שנפתח לחץ על הכפתור "Upgrade" או "Reactivate".
+3. אם המצב הוא "Active": בתפריט העליון, בשורת החיפוש שבמרכז העליון של הדף, הקלד speech ולחץ על "Speech services" תחת "Services". אם הרשימה ריקה, לחץ על הכפתור "+ Create" שבצד ימין למעלה מעל הרשימה, בחר את המנוי, ב־"Region" בחר "West Europe", ב־"Pricing tier" בחר "Free F0", תן שם ולחץ "Review + create" ואז "Create".
+4. אחרי שהמשאב נוצר, לחץ "Go to resource", ובתפריט הצד, בצד שמאל, תחת "Resource Management", לחץ "Keys and Endpoint" והעתק את "KEY 1".
+
+לבסוף תראה בטופס המאובטח בשיחה הודעה שהמפתח נשמר.
+
+### "ReadOnlyDisabledSubscription" (found 31/12)
+
+The Azure subscription that holds the Speech resource was disabled (a free
+trial ends when its credit or its 30 days run out). The resource and its key
+are kept for a while but answer 401 until the subscription is re-enabled.
+
+**1. The link**
+
+https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBlade
+
+**2. What to click**
+
+1. בטבלה שבמרכז הדף לחץ על שם המנוי שבעמודה "Status" שלו כתוב "Disabled".
+2. בראש הדף שנפתח, מעל פרטי המנוי, לחץ על הכפתור "Upgrade" (במנוי ניסיון) או "Reactivate".
+3. עבור את השלבים שנפתחים (פרטי תשלום, אישור) עד הכפתור "Upgrade" או "Reactivate" שבתחתית.
+
+לבסוף תראה בטבלת המנויים שבעמודה "Status" כתוב "Active". המפתח הישן חוזר לעבוד; אם לא, העתק את "KEY 1" מ־"Keys and Endpoint" של משאב ה־Speech.
+
+### Keeping the upgraded subscription free
+
+The Speech resource on the "Free F0" tier is the guard: past its monthly
+quota Azure answers with an error instead of billing. A budget only warns.
+
+**Check that the Speech resource is on F0**
+
+**1. The link**
+
+https://portal.azure.com/#browse/all
+
+**2. What to click**
+
+1. בטבלה שבמרכז הדף לחץ על השורה של משאב ה־Speech (בעמודה "Type" כתוב "Speech service" או "Azure AI services").
+2. בתפריט הצד, בצד שמאל, תחת "Resource Management", לחץ "Pricing tier".
+3. אם מסומן "Free F0" אל תשנה כלום. אם מסומן "Standard S0", בחר "Free F0" ולחץ על הכפתור "Select" שבתחתית.
+4. חזור לטבלה של כל המשאבים: כל משאב שאינו ה־Speech (מכונה, מסד נתונים, אחסון) עולה כסף — סמן אותו ולחץ "Delete" בסרגל שמעל הטבלה.
+
+לבסוף תראה בדף "Pricing tier" של משאב ה־Speech שמסומן "Free F0".
+
+**A budget alert (a warning by email, not a block)**
+
+**1. The link**
+
+https://portal.azure.com/#view/Microsoft_Azure_CostManagement/Menu/~/budgets
+
+**2. What to click**
+
+1. לחץ על הכפתור "+ Add" שבסרגל העליון, מעל הטבלה.
+2. בתיבה "Name" הקלד שם, בתיבה "Amount" הקלד 1, ולחץ "Next" שבתחתית.
+3. בטבלת "Alert conditions" בעמודה "% of budget" הקלד 1, ובתיבה "Alert recipients (email)" הקלד את כתובת המייל שלך.
+4. לחץ "Create" שבתחתית.
+
+לבסוף תראה בטבלת התקציבים שורה עם השם שנתת והסכום 1.

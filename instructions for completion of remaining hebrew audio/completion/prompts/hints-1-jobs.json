@@ -1,0 +1,938 @@
+[
+  {
+    "id": "hints-1_001__01-single",
+    "wav": "hints-1_001__01-single.wav",
+    "original": "הקבוצה הבאה: Add4 שמחבר את שתי הקבוצות הבאות יחד עם הנשיאה שקיבלנו מקבוצת האחדות (דרך כניסת הנשיאה שלו).",
+    "spoken_text": "הקבוצה הבאה: Add4 שמחבר את שתי הקבוצות הבאות יחד עם הנשיאה שקיבלנו מקבוצת האחדות (דרך כניסת הנשיאה שלו).",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_001"
+  },
+  {
+    "id": "hints-1_001__02-single",
+    "wav": "hints-1_001__02-single.wav",
+    "original": "הסכום שלו הוא הקבוצה הבאה של התוצאה, והנשיאה שלו ממשיכה כלפי מעלה.",
+    "spoken_text": "הסכום שלו הוא הקבוצה הבאה של התוצאה, והנשיאה שלו ממשיכה כלפי מעלה.",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_001"
+  },
+  {
+    "id": "hints-1_002__01-male",
+    "wav": "hints-1_002__01-male.wav",
+    "original": "נסה להשתמש ב־Nand.",
+    "spoken_text": "נסה להשתמש ב־Nand.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_002"
+  },
+  {
+    "id": "hints-1_002__01-female",
+    "wav": "hints-1_002__01-female.wav",
+    "original": "נסי להשתמש ב־Nand.",
+    "spoken_text": "נסי להשתמש ב־Nand.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_002_female"
+  },
+  {
+    "id": "hints-1_003__01-male",
+    "wav": "hints-1_003__01-male.wav",
+    "original": "אתה יכול לחבר את הכניסה של ה־Not לשתי רגלי ה־Nand.",
+    "spoken_text": "אתה יכול לחבר את הכניסה של ה־נוֹט לשתי רגלי ה־Nand.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_003"
+  },
+  {
+    "id": "hints-1_003__01-female",
+    "wav": "hints-1_003__01-female.wav",
+    "original": "את יכולה לחבר את הכניסה של ה־Not לשתי רגלי ה־Nand.",
+    "spoken_text": "את יכולה לחבר את הכניסה של ה־נוֹט לשתי רגלי ה־Nand.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_003_female"
+  },
+  {
+    "id": "hints-1_004__01-male",
+    "wav": "hints-1_004__01-male.wav",
+    "original": "חשוב על הקשר בין And ל־Nand.",
+    "spoken_text": "חשוב על הקשר בין And ל־Nand.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_004"
+  },
+  {
+    "id": "hints-1_004__01-female",
+    "wav": "hints-1_004__01-female.wav",
+    "original": "חשבי על הקשר בין And ל־Nand.",
+    "spoken_text": "חשבי על הקשר בין And ל־Nand.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_004_female"
+  },
+  {
+    "id": "hints-1_005__01-single",
+    "wav": "hints-1_005__01-single.wav",
+    "original": "אם Nand נותן תשובה הפוכה מ־And, אז גם And נותן תשובה הפוכה מ־Nand.",
+    "spoken_text": "אם Nand נותן תשובה הפוכה מ־And, אז גם And נותן תשובה הפוכה מ־Nand.",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_005"
+  },
+  {
+    "id": "hints-1_006__01-male",
+    "wav": "hints-1_006__01-male.wav",
+    "original": "אתה יכול קודם לבצע Nand על שתי הכניסות ואז לראות איך אתה מטפל בתוצאה.",
+    "spoken_text": "אתה יכול קודם לבצע Nand על שתי הכניסות ואז לראות איך אתה מטפל בתוצאה.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_006"
+  },
+  {
+    "id": "hints-1_006__01-female",
+    "wav": "hints-1_006__01-female.wav",
+    "original": "את יכולה קודם לבצע Nand על שתי הכניסות ואז לראות איך את מטפלת בתוצאה.",
+    "spoken_text": "את יכולה קודם לבצע Nand על שתי הכניסות ואז לראות איך את מטפלת בתוצאה.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_006_female"
+  },
+  {
+    "id": "hints-1_007__01-male",
+    "wav": "hints-1_007__01-male.wav",
+    "original": "זה נותן תוצאה הפוכה ממה שאתה צריך, עכשיו נותר רק להפוך אותה.",
+    "spoken_text": "זה נותן תוצאה הפוכה ממה שאתה צריך, עכשיו נותר רק להפוך אותה.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_007"
+  },
+  {
+    "id": "hints-1_008__01-shared",
+    "wav": "hints-1_008__01-shared.wav",
+    "original": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד.",
+    "spoken_text": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד.",
+    "gender": "shared",
+    "source_group": "hints-1",
+    "source_id": "hints-1_008"
+  },
+  {
+    "id": "hints-1_008__02-shared",
+    "wav": "hints-1_008__02-shared.wav",
+    "original": "גם Nand מוציא 0 רק במקרה אחד.",
+    "spoken_text": "גם Nand מוציא 0 רק במקרה אחד.",
+    "gender": "shared",
+    "source_group": "hints-1",
+    "source_id": "hints-1_008"
+  },
+  {
+    "id": "hints-1_008__03-male",
+    "wav": "hints-1_008__03-male.wav",
+    "original": "אולי תשתמש ב־Nand כדי לבנות את Or.",
+    "spoken_text": "אולי תשתמש ב־Nand כדי לבנות את Or.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_008"
+  },
+  {
+    "id": "hints-1_008__04-shared",
+    "wav": "hints-1_008__04-shared.wav",
+    "original": "כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה.",
+    "spoken_text": "כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה.",
+    "gender": "shared",
+    "source_group": "hints-1",
+    "source_id": "hints-1_008"
+  },
+  {
+    "id": "hints-1_008__03-female",
+    "wav": "hints-1_008__03-female.wav",
+    "original": "אולי תשתמשי ב־Nand כדי לבנות את Or.",
+    "spoken_text": "אולי תשתמשי ב־Nand כדי לבנות את Or.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_008_female"
+  },
+  {
+    "id": "hints-1_009__01-male",
+    "wav": "hints-1_009__01-male.wav",
+    "original": "כיוון מחשבה 1: חשוב מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0.",
+    "spoken_text": "כיוון מחשבה 1: חשוב מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_009"
+  },
+  {
+    "id": "hints-1_009__02-shared",
+    "wav": "hints-1_009__02-shared.wav",
+    "original": "מה הקשר בין המקרים?",
+    "spoken_text": "מה הקשר בין המקרים?",
+    "gender": "shared",
+    "source_group": "hints-1",
+    "source_id": "hints-1_009"
+  },
+  {
+    "id": "hints-1_009__01-female",
+    "wav": "hints-1_009__01-female.wav",
+    "original": "כיוון מחשבה 1: חשבי מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0.",
+    "spoken_text": "כיוון מחשבה 1: חשבי מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_009_female"
+  },
+  {
+    "id": "hints-1_010__01-single",
+    "wav": "hints-1_010__01-single.wav",
+    "original": "כיוון מחשבה 1: מה צריך להכניס ל־Nand כדי שהוא ייתן את התוצאה שה־Or צריך לתת?",
+    "spoken_text": "כיוון מחשבה 1: מה צריך להכניס ל־Nand כדי שהוא ייתן את התוצאה שה־Or צריך לתת?",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_010"
+  },
+  {
+    "id": "hints-1_011__01-male",
+    "wav": "hints-1_011__01-male.wav",
+    "original": "אולי יהיה לך יותר נוח אם תבצע Not לכל אחת מהכניסות.",
+    "spoken_text": "אולי יהיה לְךָ יותר נוח אם תבצע נוֹט לכל אחת מהכניסות.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_011"
+  },
+  {
+    "id": "hints-1_011__02-male",
+    "wav": "hints-1_011__02-male.wav",
+    "original": "ככה תוכל לבדוק מתי שתיהן 0.",
+    "spoken_text": "ככה תוכל לבדוק מתי שתיהן 0.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_011"
+  },
+  {
+    "id": "hints-1_011__01-female",
+    "wav": "hints-1_011__01-female.wav",
+    "original": "אולי יהיה לך יותר נוח אם תבצעי Not לכל אחת מהכניסות.",
+    "spoken_text": "אולי יהיה לָךְ יותר נוח אם תבצעי נוֹט לכל אחת מהכניסות.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_011_female"
+  },
+  {
+    "id": "hints-1_011__02-female",
+    "wav": "hints-1_011__02-female.wav",
+    "original": "ככה תוכלי לבדוק מתי שתיהן 0.",
+    "spoken_text": "ככה תוכלי לבדוק מתי שתיהן 0.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_011_female"
+  },
+  {
+    "id": "hints-1_012__01-male",
+    "wav": "hints-1_012__01-male.wav",
+    "original": "כיוון מחשבה 1: אתה כבר יודע לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1.",
+    "spoken_text": "כיוון מחשבה 1: אתה כבר יודע לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012"
+  },
+  {
+    "id": "hints-1_012__02-male",
+    "wav": "hints-1_012__02-male.wav",
+    "original": "ואתה יודע איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1.",
+    "spoken_text": "ואתה יודע איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012"
+  },
+  {
+    "id": "hints-1_012__03-male",
+    "wav": "hints-1_012__03-male.wav",
+    "original": "נסה לשלב את הדברים.",
+    "spoken_text": "נסה לשלב את הדברים.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012"
+  },
+  {
+    "id": "hints-1_012__04-male",
+    "wav": "hints-1_012__04-male.wav",
+    "original": "כיוון מחשבה 2: נסה להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד.",
+    "spoken_text": "כיוון מחשבה 2: נסה להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012"
+  },
+  {
+    "id": "hints-1_012__05-male",
+    "wav": "hints-1_012__05-male.wav",
+    "original": "בסוף אתה צריך להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "spoken_text": "בסוף אתה צריך להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012"
+  },
+  {
+    "id": "hints-1_012__01-female",
+    "wav": "hints-1_012__01-female.wav",
+    "original": "כיוון מחשבה 1: את כבר יודעת לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1.",
+    "spoken_text": "כיוון מחשבה 1: את כבר יודעת לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012_female"
+  },
+  {
+    "id": "hints-1_012__02-female",
+    "wav": "hints-1_012__02-female.wav",
+    "original": "ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1.",
+    "spoken_text": "ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012_female"
+  },
+  {
+    "id": "hints-1_012__03-female",
+    "wav": "hints-1_012__03-female.wav",
+    "original": "נסי לשלב את הדברים.",
+    "spoken_text": "נסי לשלב את הדברים.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012_female"
+  },
+  {
+    "id": "hints-1_012__04-female",
+    "wav": "hints-1_012__04-female.wav",
+    "original": "כיוון מחשבה 2: נסי להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד.",
+    "spoken_text": "כיוון מחשבה 2: נסי להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012_female"
+  },
+  {
+    "id": "hints-1_012__05-female",
+    "wav": "hints-1_012__05-female.wav",
+    "original": "בסוף את צריכה להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "spoken_text": "בסוף את צריכה להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_012_female"
+  },
+  {
+    "id": "hints-1_013__01-male",
+    "wav": "hints-1_013__01-male.wav",
+    "original": "נסה להשתמש ב־And.",
+    "spoken_text": "נסה להשתמש ב־And.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_013"
+  },
+  {
+    "id": "hints-1_013__01-female",
+    "wav": "hints-1_013__01-female.wav",
+    "original": "נסי להשתמש ב־And.",
+    "spoken_text": "נסי להשתמש ב־And.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_013_female"
+  },
+  {
+    "id": "hints-1_014__01-male",
+    "wav": "hints-1_014__01-male.wav",
+    "original": "אתה יכול לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+    "spoken_text": "אתה יכול לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_014"
+  },
+  {
+    "id": "hints-1_014__01-female",
+    "wav": "hints-1_014__01-female.wav",
+    "original": "את יכולה לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+    "spoken_text": "את יכולה לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_014_female"
+  },
+  {
+    "id": "hints-1_015__01-male",
+    "wav": "hints-1_015__01-male.wav",
+    "original": "אתה צריך ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+    "spoken_text": "אתה צריך ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_015"
+  },
+  {
+    "id": "hints-1_015__01-female",
+    "wav": "hints-1_015__01-female.wav",
+    "original": "את צריכה ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+    "spoken_text": "את צריכה ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_015_female"
+  },
+  {
+    "id": "hints-1_016__01-male",
+    "wav": "hints-1_016__01-male.wav",
+    "original": "עשית כבר את And3Way.",
+    "spoken_text": "עָשִׂיתָ כבר את And3Way.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_016"
+  },
+  {
+    "id": "hints-1_016__02-shared",
+    "wav": "hints-1_016__02-shared.wav",
+    "original": "זה ממש דומה, רק עם Or במקום And ו־4 במקום 3.",
+    "spoken_text": "זה ממש דומה, רק עם Or במקום And ו־4 במקום 3.",
+    "gender": "shared",
+    "source_group": "hints-1",
+    "source_id": "hints-1_016"
+  },
+  {
+    "id": "hints-1_017__01-male",
+    "wav": "hints-1_017__01-male.wav",
+    "original": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא ראית קודם.",
+    "spoken_text": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא רָאִיתָ קודם.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_017"
+  },
+  {
+    "id": "hints-1_017__02-male",
+    "wav": "hints-1_017__02-male.wav",
+    "original": "אבל למעשה אתה יכול לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+    "spoken_text": "אבל למעשה אתה יכול לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_017"
+  },
+  {
+    "id": "hints-1_017__01-female",
+    "wav": "hints-1_017__01-female.wav",
+    "original": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא ראית קודם.",
+    "spoken_text": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא רָאִיתְ קודם.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_017_female"
+  },
+  {
+    "id": "hints-1_017__02-female",
+    "wav": "hints-1_017__02-female.wav",
+    "original": "אבל למעשה את יכולה לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+    "spoken_text": "אבל למעשה את יכולה לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_017_female"
+  },
+  {
+    "id": "hints-1_018__01-male",
+    "wav": "hints-1_018__01-male.wav",
+    "original": "רוצה להכין לכרטיס טבלת אמת?",
+    "spoken_text": "רוֹצֶה להכין לכרטיס טבלת אמת?",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_018"
+  },
+  {
+    "id": "hints-1_018__02-male",
+    "wav": "hints-1_018__02-male.wav",
+    "original": "שים לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה.",
+    "spoken_text": "שים לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_018"
+  },
+  {
+    "id": "hints-1_018__03-shared",
+    "wav": "hints-1_018__03-shared.wav",
+    "original": "אבל עדיין יש רק 4 שורות, כי יש 4 אפשרויות בכניסה.",
+    "spoken_text": "אבל עדיין יש רק 4 שורות, כי יש 4 אפשרויות בכניסה.",
+    "gender": "shared",
+    "source_group": "hints-1",
+    "source_id": "hints-1_018"
+  },
+  {
+    "id": "hints-1_018__01-female",
+    "wav": "hints-1_018__01-female.wav",
+    "original": "רוצה להכין לכרטיס טבלת אמת?",
+    "spoken_text": "רוֹצָה להכין לכרטיס טבלת אמת?",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_018_female"
+  },
+  {
+    "id": "hints-1_018__02-female",
+    "wav": "hints-1_018__02-female.wav",
+    "original": "שימי לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה.",
+    "spoken_text": "שימי לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_018_female"
+  },
+  {
+    "id": "hints-1_019__01-male",
+    "wav": "hints-1_019__01-male.wav",
+    "original": "אתה צריך עזרה בהכנת טבלת האמת?",
+    "spoken_text": "אתה צריך עזרה בהכנת טבלת האמת?",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_019"
+  },
+  {
+    "id": "hints-1_019__02-male",
+    "wav": "hints-1_019__02-male.wav",
+    "original": "(אם תלחץ על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "spoken_text": "(אם תלחץ על כן זה ימחק את כל מה שֶׁכָּתַבְתָּ בטבלה).",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_019"
+  },
+  {
+    "id": "hints-1_019__01-female",
+    "wav": "hints-1_019__01-female.wav",
+    "original": "את צריכה עזרה בהכנת טבלת האמת?",
+    "spoken_text": "את צריכה עזרה בהכנת טבלת האמת?",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_019_female"
+  },
+  {
+    "id": "hints-1_019__02-female",
+    "wav": "hints-1_019__02-female.wav",
+    "original": "(אם תלחצי על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "spoken_text": "(אם תלחצי על כן זה ימחק את כל מה שֶׁכָּתַבְתְּ בטבלה).",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_019_female"
+  },
+  {
+    "id": "hints-1_020__01-male",
+    "wav": "hints-1_020__01-male.wav",
+    "original": "אתה צריך עוד עזרה עם טבלת האמת?",
+    "spoken_text": "אתה צריך עוד עזרה עם טבלת האמת?",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_020"
+  },
+  {
+    "id": "hints-1_020__01-female",
+    "wav": "hints-1_020__01-female.wav",
+    "original": "את צריכה עוד עזרה עם טבלת האמת?",
+    "spoken_text": "את צריכה עוד עזרה עם טבלת האמת?",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_020_female"
+  },
+  {
+    "id": "hints-1_021__01-male",
+    "wav": "hints-1_021__01-male.wav",
+    "original": "תפצל את הכניסה ל-4 כבלים נפרדים, תפעיל את ה-Notים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "spoken_text": "תפצל את הכניסה ל-4 קַבֶּלִים נפרדים, תפעיל את ה-Notים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_021"
+  },
+  {
+    "id": "hints-1_021__01-female",
+    "wav": "hints-1_021__01-female.wav",
+    "original": "תפצלי את הכניסה ל-4 כבלים נפרדים, תפעילי את ה-Notים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "spoken_text": "תפצלי את הכניסה ל-4 קַבֶּלִים נפרדים, תפעילי את ה-Notים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_021_female"
+  },
+  {
+    "id": "hints-1_022__01-male",
+    "wav": "hints-1_022__01-male.wav",
+    "original": "אתה יכול להשתמש ב-Not4.",
+    "spoken_text": "אתה יכול להשתמש ב-נוֹט4.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_022"
+  },
+  {
+    "id": "hints-1_022__01-female",
+    "wav": "hints-1_022__01-female.wav",
+    "original": "את יכולה להשתמש ב-Not4.",
+    "spoken_text": "את יכולה להשתמש ב-נוֹט4.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_022_female"
+  },
+  {
+    "id": "hints-1_023__01-male",
+    "wav": "hints-1_023__01-male.wav",
+    "original": "אתה יכול לפצל את הכניסה ל-4 בסים ברוחב 4 כל אחד.",
+    "spoken_text": "אתה יכול לפצל את הכניסה ל-4 בַּסִים ברוחב 4 כל אחד.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_023"
+  },
+  {
+    "id": "hints-1_023__02-male",
+    "wav": "hints-1_023__02-male.wav",
+    "original": "אחר כך זה ממש דומה ל-Not4 רק שאתה משתמש ב-Not4 במקום ב-Not.",
+    "spoken_text": "אחר כך זה ממש דומה ל-נוֹט4 רק שאתה משתמש ב-נוֹט4 במקום ב-נוֹט.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_023"
+  },
+  {
+    "id": "hints-1_023__01-female",
+    "wav": "hints-1_023__01-female.wav",
+    "original": "את יכולה לפצל את הכניסה ל-4 בסים ברוחב 4 כל אחד.",
+    "spoken_text": "את יכולה לפצל את הכניסה ל-4 בַּסִים ברוחב 4 כל אחד.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_023_female"
+  },
+  {
+    "id": "hints-1_023__02-female",
+    "wav": "hints-1_023__02-female.wav",
+    "original": "אחר כך זה ממש דומה ל-Not4 רק שאת משתמשת ב-Not4 במקום ב-Not.",
+    "spoken_text": "אחר כך זה ממש דומה ל-נוֹט4 רק שאת משתמשת ב-נוֹט4 במקום ב-נוֹט.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_023_female"
+  },
+  {
+    "id": "hints-1_024__01-single",
+    "wav": "hints-1_024__01-single.wav",
+    "original": "זה דומה ל-Not4 רק שצריך להשתמש ב-And במקום ב-Not.",
+    "spoken_text": "זה דומה ל-נוֹט4 רק שצריך להשתמש ב-And במקום ב-נוֹט.",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_024"
+  },
+  {
+    "id": "hints-1_025__01-male",
+    "wav": "hints-1_025__01-male.wav",
+    "original": "שים לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "spoken_text": "שים לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_025"
+  },
+  {
+    "id": "hints-1_025__01-female",
+    "wav": "hints-1_025__01-female.wav",
+    "original": "שימי לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "spoken_text": "שימי לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_025_female"
+  },
+  {
+    "id": "hints-1_026__01-male",
+    "wav": "hints-1_026__01-male.wav",
+    "original": "תפצל את הכניסות ל-4 כבלים נפרדים, תפעיל את ה-Andים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "spoken_text": "תפצל את הכניסות ל-4 קַבֶּלִים נפרדים, תפעיל את ה-Andים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_026"
+  },
+  {
+    "id": "hints-1_026__01-female",
+    "wav": "hints-1_026__01-female.wav",
+    "original": "תפצלי את הכניסות ל-4 כבלים נפרדים, תפעילי את ה-Andים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "spoken_text": "תפצלי את הכניסות ל-4 קַבֶּלִים נפרדים, תפעילי את ה-Andים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_026_female"
+  },
+  {
+    "id": "hints-1_027__01-male",
+    "wav": "hints-1_027__01-male.wav",
+    "original": "אתה יכול להשתמש ב-And4.",
+    "spoken_text": "אתה יכול להשתמש ב-And4.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_027"
+  },
+  {
+    "id": "hints-1_027__01-female",
+    "wav": "hints-1_027__01-female.wav",
+    "original": "את יכולה להשתמש ב-And4.",
+    "spoken_text": "את יכולה להשתמש ב-And4.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_027_female"
+  },
+  {
+    "id": "hints-1_028__01-male",
+    "wav": "hints-1_028__01-male.wav",
+    "original": "אתה יכול לפצל כל אחת מהכניסות ל-4 בסים ברוחב 4 כל אחד.",
+    "spoken_text": "אתה יכול לפצל כל אחת מהכניסות ל-4 בַּסִים ברוחב 4 כל אחד.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_028"
+  },
+  {
+    "id": "hints-1_028__02-male",
+    "wav": "hints-1_028__02-male.wav",
+    "original": "אחר כך זה ממש דומה ל-And4 רק שאתה משתמש ב-And4 במקום ב-And.",
+    "spoken_text": "אחר כך זה ממש דומה ל-And4 רק שאתה משתמש ב-And4 במקום ב-And.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_028"
+  },
+  {
+    "id": "hints-1_028__01-female",
+    "wav": "hints-1_028__01-female.wav",
+    "original": "את יכולה לפצל כל אחת מהכניסות ל-4 בסים ברוחב 4 כל אחד.",
+    "spoken_text": "את יכולה לפצל כל אחת מהכניסות ל-4 בַּסִים ברוחב 4 כל אחד.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_028_female"
+  },
+  {
+    "id": "hints-1_028__02-female",
+    "wav": "hints-1_028__02-female.wav",
+    "original": "אחר כך זה ממש דומה ל-And4 רק שאת משתמשת ב-And4 במקום ב-And.",
+    "spoken_text": "אחר כך זה ממש דומה ל-And4 רק שאת משתמשת ב-And4 במקום ב-And.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_028_female"
+  },
+  {
+    "id": "hints-1_029__01-single",
+    "wav": "hints-1_029__01-single.wav",
+    "original": "זה דומה ל-And4 רק שצריך להשתמש ב-Or במקום ב-And.",
+    "spoken_text": "זה דומה ל-And4 רק שצריך להשתמש ב-Or במקום ב-And.",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_029"
+  },
+  {
+    "id": "hints-1_030__01-male",
+    "wav": "hints-1_030__01-male.wav",
+    "original": "שים לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "spoken_text": "שים לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_030"
+  },
+  {
+    "id": "hints-1_030__01-female",
+    "wav": "hints-1_030__01-female.wav",
+    "original": "שימי לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "spoken_text": "שימי לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני קַבֶּלִים מתאימים.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_030_female"
+  },
+  {
+    "id": "hints-1_031__01-male",
+    "wav": "hints-1_031__01-male.wav",
+    "original": "תפצל את הכניסות ל-4 כבלים נפרדים, תפעיל את ה-Orים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "spoken_text": "תפצל את הכניסות ל-4 קַבֶּלִים נפרדים, תפעיל את ה-Orים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_031"
+  },
+  {
+    "id": "hints-1_031__01-female",
+    "wav": "hints-1_031__01-female.wav",
+    "original": "תפצלי את הכניסות ל-4 כבלים נפרדים, תפעילי את ה-Orים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "spoken_text": "תפצלי את הכניסות ל-4 קַבֶּלִים נפרדים, תפעילי את ה-Orים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_031_female"
+  },
+  {
+    "id": "hints-1_032__01-shared",
+    "wav": "hints-1_032__01-shared.wav",
+    "original": "היציאה צריכה להיות 1 אם לפחות ביט אחד דלוק.",
+    "spoken_text": "היציאה צריכה להיות 1 אם לפחות ביט אחד דלוק.",
+    "gender": "shared",
+    "source_group": "hints-1",
+    "source_id": "hints-1_032"
+  },
+  {
+    "id": "hints-1_032__02-male",
+    "wav": "hints-1_032__02-male.wav",
+    "original": "האם בנית כרטיס שעושה משהו דומה בעבר?",
+    "spoken_text": "האם בָּנִיתָ כרטיס שעושה משהו דומה בעבר?",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_032"
+  },
+  {
+    "id": "hints-1_033__01-single",
+    "wav": "hints-1_033__01-single.wav",
+    "original": "אם עושים OR לכל הביטים, מקבלים 1 בדיוק כשלפחות אחד מהם דלוק — כלומר בדיוק כשהבס שונה מ-0.",
+    "spoken_text": "אם עושים OR לכל הביטים, מקַבֶּלִים 1 בדיוק כשלפחות אחד מהם דלוק — כלומר בדיוק כשהבַּס שונה מ-0.",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_033"
+  },
+  {
+    "id": "hints-1_034__01-male",
+    "wav": "hints-1_034__01-male.wav",
+    "original": "פצל את הבס ל-4 כבלים בודדים.",
+    "spoken_text": "פצל את הבַּס ל-4 קַבֶּלִים בודדים.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_034"
+  },
+  {
+    "id": "hints-1_034__02-male",
+    "wav": "hints-1_034__02-male.wav",
+    "original": "זה יכול לעזור לך להשתמש ב-OR",
+    "spoken_text": "זה יכול לעזור לְךָ להשתמש ב-OR",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_034"
+  },
+  {
+    "id": "hints-1_034__01-female",
+    "wav": "hints-1_034__01-female.wav",
+    "original": "פצלי את הבס ל-4 כבלים בודדים.",
+    "spoken_text": "פצלי את הבַּס ל-4 קַבֶּלִים בודדים.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_034_female"
+  },
+  {
+    "id": "hints-1_034__02-female",
+    "wav": "hints-1_034__02-female.wav",
+    "original": "זה יכול לעזור לך להשתמש ב-OR",
+    "spoken_text": "זה יכול לעזור לָךְ להשתמש ב-OR",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_034_female"
+  },
+  {
+    "id": "hints-1_035__01-single",
+    "wav": "hints-1_035__01-single.wav",
+    "original": "לפצל את הבס ל-4 כבלים בודדים.",
+    "spoken_text": "לפצל את הבַּס ל-4 קַבֶּלִים בודדים.",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_035"
+  },
+  {
+    "id": "hints-1_036__01-male",
+    "wav": "hints-1_036__01-male.wav",
+    "original": "אתה יכול להשתמש ב-Or4way",
+    "spoken_text": "אתה יכול להשתמש ב-Or4way",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_036"
+  },
+  {
+    "id": "hints-1_036__01-female",
+    "wav": "hints-1_036__01-female.wav",
+    "original": "את יכולה להשתמש ב-Or4way",
+    "spoken_text": "את יכולה להשתמש ב-Or4way",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_036_female"
+  },
+  {
+    "id": "hints-1_037__01-male",
+    "wav": "hints-1_037__01-male.wav",
+    "original": "אתה יכול להשתמש ב-≠0_4 שכבר בנית.",
+    "spoken_text": "אתה יכול להשתמש ב-≠0_4 שכבר בָּנִיתָ.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_037"
+  },
+  {
+    "id": "hints-1_037__01-female",
+    "wav": "hints-1_037__01-female.wav",
+    "original": "את יכולה להשתמש ב-≠0_4 שכבר בנית.",
+    "spoken_text": "את יכולה להשתמש ב-≠0_4 שכבר בָּנִיתְ.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_037_female"
+  },
+  {
+    "id": "hints-1_038__01-male",
+    "wav": "hints-1_038__01-male.wav",
+    "original": "פצל את הכניסה ל-4 בסים ברוחב 4, כך תוכל להשתמש ב-≠0_4",
+    "spoken_text": "פצל את הכניסה ל-4 בַּסִים ברוחב 4, כך תוכל להשתמש ב-≠0_4",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_038"
+  },
+  {
+    "id": "hints-1_038__01-female",
+    "wav": "hints-1_038__01-female.wav",
+    "original": "פצלי את הכניסה ל-4 בסים ברוחב 4, כך תוכלי להשתמש ב-≠0_4",
+    "spoken_text": "פצלי את הכניסה ל-4 בַּסִים ברוחב 4, כך תוכלי להשתמש ב-≠0_4",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_038_female"
+  },
+  {
+    "id": "hints-1_039__01-single",
+    "wav": "hints-1_039__01-single.wav",
+    "original": "לפצל את הכניסה ל-4 בסים ברוחב 4",
+    "spoken_text": "לפצל את הכניסה ל-4 בַּסִים ברוחב 4",
+    "gender": "single",
+    "source_group": "hints-1",
+    "source_id": "hints-1_039"
+  },
+  {
+    "id": "hints-1_040__01-male",
+    "wav": "hints-1_040__01-male.wav",
+    "original": "אתה יכול להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+    "spoken_text": "אתה יכול להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_040"
+  },
+  {
+    "id": "hints-1_040__01-female",
+    "wav": "hints-1_040__01-female.wav",
+    "original": "את יכולה להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+    "spoken_text": "את יכולה להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_040_female"
+  },
+  {
+    "id": "hints-1_041__01-male",
+    "wav": "hints-1_041__01-male.wav",
+    "original": "הפעל ≠0_4 על כל אחת מהיציאות של המפצל",
+    "spoken_text": "הפעל ≠0_4 על כל אחת מהיציאות של המפצל",
+    "gender": "male",
+    "source_group": "hints-1",
+    "source_id": "hints-1_041"
+  },
+  {
+    "id": "hints-1_007__01-female",
+    "wav": "hints-1_007__01-female.wav",
+    "original": "זה נותן תוצאה הפוכה ממה שאת צריכה, עכשיו נותר רק להפוך אותה.",
+    "spoken_text": "זה נותן תוצאה הפוכה ממה שאת צריכה, עכשיו נותר רק להפוך אותה.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_007_female"
+  },
+  {
+    "id": "hints-1_016__01-female",
+    "wav": "hints-1_016__01-female.wav",
+    "original": "עשית כבר את And3Way.",
+    "spoken_text": "עָשִׂיתְ כבר את And3Way.",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_016_female"
+  },
+  {
+    "id": "hints-1_032__02-female",
+    "wav": "hints-1_032__02-female.wav",
+    "original": "האם בנית כרטיס שעושה משהו דומה בעבר?",
+    "spoken_text": "האם בָּנִיתְ כרטיס שעושה משהו דומה בעבר?",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_032_female"
+  },
+  {
+    "id": "hints-1_041__01-female",
+    "wav": "hints-1_041__01-female.wav",
+    "original": "הפעילי ≠0_4 על כל אחת מהיציאות של המפצל",
+    "spoken_text": "הפעילי ≠0_4 על כל אחת מהיציאות של המפצל",
+    "gender": "female",
+    "source_group": "hints-1",
+    "source_id": "hints-1_041_female"
+  }
+]

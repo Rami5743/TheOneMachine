@@ -1,0 +1,29 @@
+remaining_tasks-10-qa2-retakes
+Voice: Gemini TTS Erinome
+Language: he-IL
+Format: WAV mono PCM16 24000Hz
+Total WAV files: 17 (16 retakes + 1 additional female sentence)
+
+Notes:
+- All files generated as full sentences with exact vowelization (nikkud) and pronunciation instructions from tasks-10-qa2-retakes.txt.
+- Flat standalone ZIP archive structure (no subdirectories).
+- Accompanying files inside each ZIP: README.txt, SHA256SUMS, tasks-10-qa2-retakes_nikkud.txt.
+
+SHA256SUMS:
+871b042f88202233cbfde17f75ed1a6a37a30ce479498e5dc980138f82f59783  tasks-10_014__01-single.wav
+fb2d3e5c449dd5e04f00dab94b3d4e9197b3443356b85fa3935a1661f2a89bda  tasks-10_017__01-single.wav
+cba09fafdeff4bf1ec689a39714fd7b7d9624e681163a8dd0deab996bebfe9f1  tasks-10_020__01-single.wav
+0e1079d35d358e8f6318df2dd078b9a2e968a6ebd6199ed72530315cbf2b75ae  tasks-10_015__01-male.wav
+1c1126e9de3186d868d3f70b35ac4e81d37e67b0135b6dcd9dceece0c89f3302  tasks-10_015__01-female.wav
+44fa42786f8de220ac8c55b648821458f4f4d85c640c94f244ef0e5666ee9ff3  tasks-10_018__01-male.wav
+1189bcb2bb7ba558d6b4cf5bbc39d97d64dca8b64fe60a503be009b20f5a12c8  tasks-10_018__01-female.wav
+64cc7328dbc2ca22d8e17e28285dcba1bb5f041a85b7f952c1cd5525262af913  tasks-10_021__01-male.wav
+b1f52415c14b87db7fa0daf0e5248e10aa5cd3c4dd010b0536f9b27f44f5a7fc  tasks-10_021__01-female.wav
+a91dec0b9aa5ccbf84bbc1341b01921b2e6b696f057047fce2a817c45eda264f  tasks-10_027__01-single.wav
+b52f3a212f484560f18d1de08d646b32dc6f66896989b7295b559055c99bfea6  tasks-10_032__01-single.wav
+6e87d0ac1a907a0d966d951e0c4d2c83ad05967a1fff9c5688fbdd3e11e62ba5  tasks-10_037__02-male.wav
+0d1db70fe38874e14fa3b82a75c100b2f1d151fa298920922cc4ee3594bb6337  tasks-10_037__02-female.wav
+3ac6d387553ec2f2a948089d7314d335e1932fde382528f3f2053958dc6f241f  tasks-10_044__03-female.wav
+9bed1ff77147efe75a548c564119a2bd2474822557163889a363b5430598b60b  tasks-10_042__01-single.wav
+0f481790ff807ddd88b96cec8b95215eeec79c400492e35ebc800ebdb37726db  tasks-10_048__02-female.wav
+daa6d752d46081213a66c9c925e881528c682225ac9a46797554b7fbf5b19ae4  tasks-10_037__01-female.wav

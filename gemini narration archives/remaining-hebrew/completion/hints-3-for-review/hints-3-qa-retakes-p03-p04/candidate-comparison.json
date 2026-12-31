@@ -1,0 +1,18 @@
+{
+  "scope": "Preference based on independent ASR and duration comparison, not a claim of audible approval; originals remain intact.",
+  "preferred_alternate_candidates": [
+    "hints-3_021__01-female.wav",
+    "hints-3_023__01-female.wav",
+    "hints-3_023__02-male.wav",
+    "hints-3_026__01-male.wav",
+    "hints-3_029__01-female.wav"
+  ],
+  "reason": "021 initial כעת now recognizable; 023 NOT and PreperNum more clearly recognized; 026 מה צריכה and ALU1 correctly recognized; 029 female duration 2.45 s closer to original male 2.79 s than prior female 2.03 s.",
+  "unresolved": [
+    "hints-3_028__01-female.wav",
+    "hints-3_031__01-female.wav",
+    "hints-3_034__01-single.wav",
+    "hints-3_036__01-single.wav"
+  ],
+  "notes": "028/031 fused שֶׁאַתְּ צְרִיכָה remains ambiguous, 031 possible missing הוא; 034/036 both transcribe בית despite בִּיט in both metadata. This is not proof of wrong pronunciation; compare candidates at alternate speeds."
+}

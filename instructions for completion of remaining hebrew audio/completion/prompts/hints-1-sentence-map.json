@@ -1,0 +1,779 @@
+[
+  {
+    "id": "hints-1_001",
+    "source_text": "הקבוצה הבאה: Add4 שמחבר את שתי הקבוצות הבאות יחד עם הנשיאה שקיבלנו מקבוצת האחדות (דרך כניסת הנשיאה שלו). הסכום שלו הוא הקבוצה הבאה של התוצאה, והנשיאה שלו ממשיכה כלפי מעלה.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_001__01-single",
+      "hints-1_001__02-single"
+    ]
+  },
+  {
+    "id": "hints-1_002",
+    "source_text": "נסה להשתמש ב־Nand.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_002__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_002_female",
+    "source_text": "נסי להשתמש ב־Nand.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_002__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_003",
+    "source_text": "אתה יכול לחבר את הכניסה של ה־Not לשתי רגלי ה־Nand.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_003__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_003_female",
+    "source_text": "את יכולה לחבר את הכניסה של ה־Not לשתי רגלי ה־Nand.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_003__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_004",
+    "source_text": "חשוב על הקשר בין And ל־Nand.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_004__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_004_female",
+    "source_text": "חשבי על הקשר בין And ל־Nand.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_004__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_005",
+    "source_text": "אם Nand נותן תשובה הפוכה מ־And, אז גם And נותן תשובה הפוכה מ־Nand.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_005__01-single"
+    ]
+  },
+  {
+    "id": "hints-1_006",
+    "source_text": "אתה יכול קודם לבצע Nand על שתי הכניסות ואז לראות איך אתה מטפל בתוצאה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_006__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_006_female",
+    "source_text": "את יכולה קודם לבצע Nand על שתי הכניסות ואז לראות איך את מטפלת בתוצאה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_006__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_007",
+    "source_text": "זה נותן תוצאה הפוכה ממה שאתה צריך, עכשיו נותר רק להפוך אותה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_007__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_008",
+    "source_text": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד. גם Nand מוציא 0 רק במקרה אחד. אולי תשתמש ב־Nand כדי לבנות את Or. כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_008__01-shared",
+      "hints-1_008__02-shared",
+      "hints-1_008__03-male",
+      "hints-1_008__04-shared"
+    ]
+  },
+  {
+    "id": "hints-1_008_female",
+    "source_text": "כיוון מחשבה 1: Or מוציא 0 רק במקרה אחד. גם Nand מוציא 0 רק במקרה אחד. אולי תשתמשי ב־Nand כדי לבנות את Or. כיוון מחשבה 2: להגיד שאחד משני דברים קורה זה כמו להגיד שזה לא נכון שאף אחד מהם לא קורה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_008__01-shared",
+      "hints-1_008__02-shared",
+      "hints-1_008__03-female",
+      "hints-1_008__04-shared"
+    ]
+  },
+  {
+    "id": "hints-1_009",
+    "source_text": "כיוון מחשבה 1: חשוב מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0. מה הקשר בין המקרים?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_009__01-male",
+      "hints-1_009__02-shared"
+    ]
+  },
+  {
+    "id": "hints-1_009_female",
+    "source_text": "כיוון מחשבה 1: חשבי מתי ה־Nand מוציא 0 ומתי ה־Or מוציא 0. מה הקשר בין המקרים?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_009__01-female",
+      "hints-1_009__02-shared"
+    ]
+  },
+  {
+    "id": "hints-1_010",
+    "source_text": "כיוון מחשבה 1: מה צריך להכניס ל־Nand כדי שהוא ייתן את התוצאה שה־Or צריך לתת?",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_010__01-single"
+    ]
+  },
+  {
+    "id": "hints-1_011",
+    "source_text": "אולי יהיה לך יותר נוח אם תבצע Not לכל אחת מהכניסות. ככה תוכל לבדוק מתי שתיהן 0.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_011__01-male",
+      "hints-1_011__02-male"
+    ]
+  },
+  {
+    "id": "hints-1_011_female",
+    "source_text": "אולי יהיה לך יותר נוח אם תבצעי Not לכל אחת מהכניסות. ככה תוכלי לבדוק מתי שתיהן 0.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_011__01-female",
+      "hints-1_011__02-female"
+    ]
+  },
+  {
+    "id": "hints-1_012",
+    "source_text": "כיוון מחשבה 1: אתה כבר יודע לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1. ואתה יודע איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1. נסה לשלב את הדברים. כיוון מחשבה 2: נסה להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד. בסוף אתה צריך להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_012__01-male",
+      "hints-1_012__02-male",
+      "hints-1_012__03-male",
+      "hints-1_012__04-male",
+      "hints-1_012__05-male"
+    ]
+  },
+  {
+    "id": "hints-1_012_female",
+    "source_text": "כיוון מחשבה 1: את כבר יודעת לדאוג לכך שהכרטיס יוציא 1 רק כאשר לפחות אחת מהכניסות היא 1. ואת יודעת איך לבנות כרטיס שבודק שלא שתי הכניסות הן 1. נסי לשלב את הדברים. כיוון מחשבה 2: נסי להבין מתי Xor צריך לתת 1 ולבנות כרטיס שמטפל בכל אחד מהמקרים האלה בנפרד. בסוף את צריכה להוציא 1 כאשר אחד מהמקרים מתקיים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_012__01-female",
+      "hints-1_012__02-female",
+      "hints-1_012__03-female",
+      "hints-1_012__04-female",
+      "hints-1_012__05-female"
+    ]
+  },
+  {
+    "id": "hints-1_013",
+    "source_text": "נסה להשתמש ב־And.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_013__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_013_female",
+    "source_text": "נסי להשתמש ב־And.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_013__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_014",
+    "source_text": "אתה יכול לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_014__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_014_female",
+    "source_text": "את יכולה לבדוק האם שתי הכניסות הראשונות הן 1 על ידי And.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_014__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_015",
+    "source_text": "אתה צריך ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_015__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_015_female",
+    "source_text": "את צריכה ששתי הכניסות הראשונות יהיו 1 וגם הכניסה השלישית תהיה 1.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_015__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_016",
+    "source_text": "עשית כבר את And3Way. זה ממש דומה, רק עם Or במקום And ו־4 במקום 3.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_016__01-male",
+      "hints-1_016__02-shared"
+    ]
+  },
+  {
+    "id": "hints-1_017",
+    "source_text": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא ראית קודם. אבל למעשה אתה יכול לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_017__01-male",
+      "hints-1_017__02-male"
+    ]
+  },
+  {
+    "id": "hints-1_017_female",
+    "source_text": "לכרטיס הזה יש 2 יציאות, זה משהו שעוד לא ראית קודם. אבל למעשה את יכולה לטפל בכל יציאה בנפרד כאילו מדובר בשני כרטיסים שונים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_017__01-female",
+      "hints-1_017__02-female"
+    ]
+  },
+  {
+    "id": "hints-1_018",
+    "source_text": "רוצה להכין לכרטיס טבלת אמת? שים לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה. אבל עדיין יש רק 4 שורות, כי יש 4 אפשרויות בכניסה.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_018__01-male",
+      "hints-1_018__02-male",
+      "hints-1_018__03-shared"
+    ]
+  },
+  {
+    "id": "hints-1_018_female",
+    "source_text": "רוצה להכין לכרטיס טבלת אמת? שימי לב, יש בטבלה 2 עמודות ליציאה, אחת לכל יציאה. אבל עדיין יש רק 4 שורות, כי יש 4 אפשרויות בכניסה.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_018__01-female",
+      "hints-1_018__02-female",
+      "hints-1_018__03-shared"
+    ]
+  },
+  {
+    "id": "hints-1_019",
+    "source_text": "אתה צריך עזרה בהכנת טבלת האמת? (אם תלחץ על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_019__01-male",
+      "hints-1_019__02-male"
+    ]
+  },
+  {
+    "id": "hints-1_019_female",
+    "source_text": "את צריכה עזרה בהכנת טבלת האמת? (אם תלחצי על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_019__01-female",
+      "hints-1_019__02-female"
+    ]
+  },
+  {
+    "id": "hints-1_020",
+    "source_text": "אתה צריך עוד עזרה עם טבלת האמת?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_020__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_020_female",
+    "source_text": "את צריכה עוד עזרה עם טבלת האמת?",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_020__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_021",
+    "source_text": "תפצל את הכניסה ל-4 כבלים נפרדים, תפעיל את ה-Notים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_021__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_021_female",
+    "source_text": "תפצלי את הכניסה ל-4 כבלים נפרדים, תפעילי את ה-Notים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_021__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_022",
+    "source_text": "אתה יכול להשתמש ב-Not4.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_022__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_022_female",
+    "source_text": "את יכולה להשתמש ב-Not4.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_022__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_023",
+    "source_text": "אתה יכול לפצל את הכניסה ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-Not4 רק שאתה משתמש ב-Not4 במקום ב-Not.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_023__01-male",
+      "hints-1_023__02-male"
+    ]
+  },
+  {
+    "id": "hints-1_023_female",
+    "source_text": "את יכולה לפצל את הכניסה ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-Not4 רק שאת משתמשת ב-Not4 במקום ב-Not.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_023__01-female",
+      "hints-1_023__02-female"
+    ]
+  },
+  {
+    "id": "hints-1_024",
+    "source_text": "זה דומה ל-Not4 רק שצריך להשתמש ב-And במקום ב-Not.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_024__01-single"
+    ]
+  },
+  {
+    "id": "hints-1_025",
+    "source_text": "שים לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_025__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_025_female",
+    "source_text": "שימי לב, ל-And יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_025__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_026",
+    "source_text": "תפצל את הכניסות ל-4 כבלים נפרדים, תפעיל את ה-Andים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_026__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_026_female",
+    "source_text": "תפצלי את הכניסות ל-4 כבלים נפרדים, תפעילי את ה-Andים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_026__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_027",
+    "source_text": "אתה יכול להשתמש ב-And4.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_027__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_027_female",
+    "source_text": "את יכולה להשתמש ב-And4.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_027__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_028",
+    "source_text": "אתה יכול לפצל כל אחת מהכניסות ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-And4 רק שאתה משתמש ב-And4 במקום ב-And.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_028__01-male",
+      "hints-1_028__02-male"
+    ]
+  },
+  {
+    "id": "hints-1_028_female",
+    "source_text": "את יכולה לפצל כל אחת מהכניסות ל-4 בסים ברוחב 4 כל אחד. אחר כך זה ממש דומה ל-And4 רק שאת משתמשת ב-And4 במקום ב-And.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_028__01-female",
+      "hints-1_028__02-female"
+    ]
+  },
+  {
+    "id": "hints-1_029",
+    "source_text": "זה דומה ל-And4 רק שצריך להשתמש ב-Or במקום ב-And.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_029__01-single"
+    ]
+  },
+  {
+    "id": "hints-1_030",
+    "source_text": "שים לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_030__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_030_female",
+    "source_text": "שימי לב, ל-Or יש שתי כניסות, אז צריך לחבר כל פעם שני כבלים מתאימים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_030__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_031",
+    "source_text": "תפצל את הכניסות ל-4 כבלים נפרדים, תפעיל את ה-Orים הנדרשים ותצרף את הכניסות חזרה ע\"י מפצל נוסף.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_031__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_031_female",
+    "source_text": "תפצלי את הכניסות ל-4 כבלים נפרדים, תפעילי את ה-Orים הנדרשים ותצרפי את הכניסות חזרה ע\"י מפצל נוסף.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_031__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_032",
+    "source_text": "היציאה צריכה להיות 1 אם לפחות ביט אחד דלוק. האם בנית כרטיס שעושה משהו דומה בעבר?",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_032__01-shared",
+      "hints-1_032__02-male"
+    ]
+  },
+  {
+    "id": "hints-1_033",
+    "source_text": "אם עושים OR לכל הביטים, מקבלים 1 בדיוק כשלפחות אחד מהם דלוק — כלומר בדיוק כשהבס שונה מ-0.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_033__01-single"
+    ]
+  },
+  {
+    "id": "hints-1_034",
+    "source_text": "פצל את הבס ל-4 כבלים בודדים. זה יכול לעזור לך להשתמש ב-OR",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_034__01-male",
+      "hints-1_034__02-male"
+    ]
+  },
+  {
+    "id": "hints-1_034_female",
+    "source_text": "פצלי את הבס ל-4 כבלים בודדים. זה יכול לעזור לך להשתמש ב-OR",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_034__01-female",
+      "hints-1_034__02-female"
+    ]
+  },
+  {
+    "id": "hints-1_035",
+    "source_text": "לפצל את הבס ל-4 כבלים בודדים.",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_035__01-single"
+    ]
+  },
+  {
+    "id": "hints-1_036",
+    "source_text": "אתה יכול להשתמש ב-Or4way",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_036__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_036_female",
+    "source_text": "את יכולה להשתמש ב-Or4way",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_036__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_037",
+    "source_text": "אתה יכול להשתמש ב-≠0_4 שכבר בנית.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_037__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_037_female",
+    "source_text": "את יכולה להשתמש ב-≠0_4 שכבר בנית.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_037__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_038",
+    "source_text": "פצל את הכניסה ל-4 בסים ברוחב 4, כך תוכל להשתמש ב-≠0_4",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_038__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_038_female",
+    "source_text": "פצלי את הכניסה ל-4 בסים ברוחב 4, כך תוכלי להשתמש ב-≠0_4",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_038__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_039",
+    "source_text": "לפצל את הכניסה ל-4 בסים ברוחב 4",
+    "to": "",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_039__01-single"
+    ]
+  },
+  {
+    "id": "hints-1_040",
+    "source_text": "אתה יכול להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_040__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_040_female",
+    "source_text": "את יכולה להשתמש ב-≠0_4 על כל אחת מהיציאות של המפצל.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_040__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_041",
+    "source_text": "הפעל ≠0_4 על כל אחת מהיציאות של המפצל",
+    "to": "שחקן",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_041__01-male"
+    ]
+  },
+  {
+    "id": "hints-1_007_female",
+    "source_text": "זה נותן תוצאה הפוכה ממה שאת צריכה, עכשיו נותר רק להפוך אותה.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "hints-1_007__01-female"
+    ]
+  },
+  {
+    "id": "hints-1_016_female",
+    "source_text": "עשית כבר את And3Way. זה ממש דומה, רק עם Or במקום And ו־4 במקום 3.",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_016__01-female",
+      "hints-1_016__02-shared"
+    ]
+  },
+  {
+    "id": "hints-1_032_female",
+    "source_text": "היציאה צריכה להיות 1 אם לפחות ביט אחד דלוק. האם בנית כרטיס שעושה משהו דומה בעבר?",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": false,
+    "sentences": [
+      "hints-1_032__01-shared",
+      "hints-1_032__02-female"
+    ]
+  },
+  {
+    "id": "hints-1_041_female",
+    "source_text": "הפעילי ≠0_4 על כל אחת מהיציאות של המפצל",
+    "to": "שחקנית",
+    "supplemental_gender": true,
+    "requires_display_form_check": true,
+    "sentences": [
+      "hints-1_041__01-female"
+    ]
+  }
+]

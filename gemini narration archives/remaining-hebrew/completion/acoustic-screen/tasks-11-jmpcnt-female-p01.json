@@ -1,0 +1,14 @@
+[
+  {
+    "batch": "tasks-11-jmpcnt-female-p01",
+    "wav": "tasks-11_026__02-female.wav",
+    "duration": 4.98,
+    "active_ratio": 0.8467741935483871,
+    "rms_active": 0.12138933688402176,
+    "voiced_ratio": 0.6142857142857143,
+    "median_periodicity": 0.7537338733673096,
+    "median_f0_hz": 205.12820512820514,
+    "f0_p10": 155.248573082968,
+    "f0_p90": 293.4056007226739
+  }
+]

@@ -1,0 +1,93 @@
+remaining_solutions-1-p03-p05 — README
+======================================
+Voice: Gemini TTS Erinome
+Language: he-IL
+Format: WAV PCM16 mono 24000Hz
+File count: 68 WAV files
+Archive format: Flat independent ZIP parts (no subdirectories), each <= 2.5 MB
+
+ZIP Parts:
+- remaining_solutions-1-p03-p05_part01.zip: 10 WAV files (2,398,825 bytes / 2.29 MB)
+- remaining_solutions-1-p03-p05_part02.zip: 8 WAV files (2,468,982 bytes / 2.35 MB)
+- remaining_solutions-1-p03-p05_part03.zip: 7 WAV files (2,112,081 bytes / 2.01 MB)
+- remaining_solutions-1-p03-p05_part04.zip: 9 WAV files (2,436,193 bytes / 2.32 MB)
+- remaining_solutions-1-p03-p05_part05.zip: 9 WAV files (2,332,858 bytes / 2.22 MB)
+- remaining_solutions-1-p03-p05_part06.zip: 9 WAV files (2,151,243 bytes / 2.05 MB)
+- remaining_solutions-1-p03-p05_part07.zip: 8 WAV files (1,954,683 bytes / 1.86 MB)
+- remaining_solutions-1-p03-p05_part08.zip: 5 WAV files (2,232,234 bytes / 2.13 MB)
+- remaining_solutions-1-p03-p05_part09.zip: 3 WAV files (1,465,998 bytes / 1.40 MB)
+
+Additional metadata files:
+- README.txt
+- SHA256SUMS.txt
+- niqqud_solutions-1-p03-p05.txt
+
+SHA256 Checksums (68 WAV files):
+f416f93d627899e5d089a64c62f343b703bd2d716fa029235fa1a82838354414  solutions-1_026__01-single.wav
+06d615fddb931f1929c2290811532ae2a5fe6e5db99bb9e8b9e9d9bb61a289b8  solutions-1_026__02-single.wav
+eee4a53d705c79956d5c36220730c197be034db31da2376769d1fc6cade64bee  solutions-1_027__01-male.wav
+7de076ed1efcc65f5d8942ac4c86ea935a0ba29b1d25d4a9854875692578e81d  solutions-1_028__01-single.wav
+ad4ea82877b7d02c10a052354dc2b45f11bfc5f1525302f1f44361b5e00db676  solutions-1_029__01-single.wav
+00e8e5f8984f8cf04017350d0e74a46d6c84f2c24b98617a71c0c9ebdb182476  solutions-1_029__02-single.wav
+757ed91d15f6fafb45f93d2cb24bbd9e106074171062c6242a2f63ef151c8c3a  solutions-1_030__01-single.wav
+4543863430d92d2461b65b780ea314c62eac20cf1dd53e9f1da154bc0f688bbc  solutions-1_030__02-single.wav
+6639fcd18b5e584cd99e6561315d39d5d9edf403223a6a03a4f374c3b4e5c4d8  solutions-1_030__03-single.wav
+67650825b1333062af4370fea0b9d1e1efe7ee25e359477e1c46c10bbf6f9e38  solutions-1_031__01-single.wav
+ec2064206c8d8572c54de7681f959de166c2d38f18872f50c8183c2738597d6e  solutions-1_031__02-single.wav
+93c2e220853a14324eef750578643d734305efeeaebc1a3944d4f39472fac349  solutions-1_031__03-single.wav
+1a1e6279a4d5521fac5e7011f07956e1c4ca55b2b496381fdb3e5c73e9bbcc22  solutions-1_032__01-male.wav
+99a3abb9039bc9338636b634161ceb7abad466ba0821c01fae0024376eb273fa  solutions-1_032__02-shared.wav
+5ee23401010093523db59ba8214b5d9e2beae3d829618322af05bd7d0bf4b771  solutions-1_033__01-single.wav
+10aac2fd42f5cf9008c11058b350dce62f90f9a1ccdbeec9d09d552d7c629626  solutions-1_033__02-single.wav
+d1fb93379acb87681e40decdca940f32cf41df13410a2abde6cff41ed8c35518  solutions-1_034__01-single.wav
+d85a75ff1ce9389bf3735a619e572b6c908e4a317b8e63660fe11093e49db9b7  solutions-1_034__02-single.wav
+f4b348bf0b9c21ce708735e9697a5d627bfbd7768921d0597a3eefa9bad2348d  solutions-1_035__01-single.wav
+eedd6e5bbfb6a462eee7b18c6d7aa7a36571d301a68abad22e49a1f715cc0822  solutions-1_036__01-single.wav
+4f6f0f20c0391d22d1d6cf98695f2ce73bfa6d27f3552223c918f882b2589828  solutions-1_036__02-single.wav
+339323b0eed2e7212c4b889c9a00a61287ebd6ef36b33a8cca20063666697ee2  solutions-1_036__03-single.wav
+a5523e626f8bb51785f5c7f51201d05def7d92755af9bac2339d33eb850e76a6  solutions-1_037__01-single.wav
+089800b1ca8fd82ac0a62f2696db2201bfef2faa0e1b5dda9105b707a045d090  solutions-1_037__02-single.wav
+b278c5e33f00076b710aac87a4bb5130c3a341f952123d0a857b1b5ce0caa47b  solutions-1_038__01-single.wav
+419a84b7ba38046849d26b856cf727fdcf492cc4692648cc16b28b0a8d0995d3  solutions-1_038__02-single.wav
+5b29afa35ac9b245f089dd7f5bea6c00a1c3f838e06bc3a6920e4ebcc044befa  solutions-1_039__01-single.wav
+f1eb18adfc673a7f444b9f41f6a42e986afc0d94abe33f835a090799e1adc517  solutions-1_039__02-single.wav
+9b09fb8a81d31eb44c53f18cc33bb576bd69a8e551f04c3fb8a5cf0c186a8421  solutions-1_039__03-single.wav
+b75b815266bf33ce82db09a7464accc1a01d02b82d5ee28ba2f5b5b08fe3b45d  solutions-1_040__01-single.wav
+78407a59c4aafc474de77a80b35f39eaa3578726c4dd4ee4ffa30d411b480178  solutions-1_041__01-single.wav
+ea9040625e221f1315d67d3a257f05bf656bd0525791097a8badf182eb3a8ed1  solutions-1_041__02-single.wav
+a6132efa136916fcdf1aa784d8f79b7ab7bfb346c554787e337b7f0329d9b5c3  solutions-1_042__01-single.wav
+1d157734dfbdbb2e34958d2e809058b89219727eff7c18c983d83fcf1b150d6d  solutions-1_042__02-single.wav
+9465c6f512684cf66da3c80f6e5b819383141369c2bfdfb51789a098be182b32  solutions-1_042__03-single.wav
+451327c2f9cc3446565e1f8ea2656c01c40768a3538940802ef2d218584b58a9  solutions-1_042__04-single.wav
+32eed6dd340081c2a173fed5d6fd583d5ad083aa09551cc390f8f41a165d6e2a  solutions-1_043__01-single.wav
+9a2f54b28f5261023ff705ad91b3476a3c5b833c545a89c2dc1be2dd247d2046  solutions-1_043__02-single.wav
+825c2ffea974277d4150cbe576ee858e9cf5c6635bca7fc9ee2693eb68973071  solutions-1_044__01-male.wav
+68449c470181c1b348c54e054d2bf7caee495f5cfdc6e19e3d05befa1fac05d7  solutions-1_045__01-single.wav
+478f1b23c369af3d7f9da3ecc080c2c0756323ea0b506fb6dffb50c48a264ba0  solutions-1_045__02-single.wav
+6e66c62aab82bb9be041592bbe3e84521cb7ff4f38c018694eed3bdb57be7235  solutions-1_046__01-single.wav
+af537aab89ae2f3bd3809aaa4bde1fc702d2451cde734a976442ccdbb754d125  solutions-1_046__02-single.wav
+9950982b21d10dc3b2d292e98edde4d5eee90f0806ce046e4286a539933209d5  solutions-1_047__01-single.wav
+1a8ed8cf4b147b9592ef40e67a5dec86cfdc36f56a2c9dbf476a476884384830  solutions-1_047__02-single.wav
+f6ee789c20e27a459d0313817dedf8c876d414f67530188465be717380631793  solutions-1_048__01-single.wav
+c32a5ff00039ac48f5cb3c651e072375578915e658ef25e15a3e0fadf9704d45  solutions-1_048__02-single.wav
+d00f81561baabc5f1c0891dcf5559fd96ab299da6069540f7c90530d9f3c4d11  solutions-1_049__01-single.wav
+87d0e4ef8f5c14c4d218b55a81504c3fc62591c4d8e08d8307d9ef2b260154ea  solutions-1_050__01-single.wav
+14ab9b5d48b4368a376025237fa969b8bc3e3bc2814f0e00d623fd558b1fc944  solutions-1_050__02-single.wav
+bf3a148a3def97f18beeab13f36f12530eb5ef97b7ce2403a4e45954e319f39c  solutions-1_050__03-single.wav
+07f2f462dd26bd0eff52b483cb05d761c7fdf6e556515680be069376ae81ceff  solutions-1_051__01-single.wav
+63ff52362cb0062b433468cf4d02e18b4555eddf0a9456b3ff1cd5f085504443  solutions-1_051__02-single.wav
+91c401360b105c0f7c6bb8b788cb5fcab0d24fc6b46768795b84a80fad220bea  solutions-1_052__01-single.wav
+651baecfb7a25f95e02d5dd1501b46a95618bed88914f76f16d8c38a0bfb9485  solutions-1_052__02-single.wav
+950942fb4d1b119828caf728b2606a76a54a6f3eca9fd7c87e3588d3cd270fbd  solutions-1_052__03-single.wav
+380156b7ba9169055d97b47001d0c3c29e3ec7f84b705d1cc72bbc817bac47c6  solutions-1_053__01-male.wav
+0ce811e5c26575d82dbee9a3845ab9853a8f45d38d4df5f52be1209a3f98bc07  solutions-1_053__02-shared.wav
+0ef5fa61f947d43a1483163e60e2b35919dc9516e735fbebb9ecc12994c556cf  solutions-1_053__01-female.wav
+82556fb0732e9e7575ad6696211207081166a958c3ebc32079b39863acc063e9  solutions-1_054__01-single.wav
+246853068fdc7f951c04a80ddcf450a0f881b878fb41315ac8373fcd3f60758f  solutions-1_054__02-single.wav
+ac9ee322b8f021a8099c5ace7776c00232c506790753fb47ac519a967bdbae84  solutions-1_055__01-single.wav
+2fa7bce27c853eaefe73989f630912c8335d82c9beec8a3bd6838c818f8a3d82  solutions-1_055__02-single.wav
+22ed1e6ea54a46179228da23e444a9bea65e7a8e3ae888a0abb1a948b53ba982  solutions-1_056__01-single.wav
+2a5e6894f9fcdce2c3fbe81b9162bae4d43667cc4714dea187ee9348664ef5b9  solutions-1_057__01-single.wav
+6aa892ddabed25ff78f8989d4cd7665925f25d298b4877bc46468dd4e04bfd20  solutions-1_027__01-female.wav
+50e22c5c1fe2dff09b23b44257a69c1bf7060de407bbfcc6160d99377ab789e5  solutions-1_032__01-female.wav
+2cd0c8c6ba65f268a033e1a23e349221323014bcde277911f25245c312ce180b  solutions-1_044__01-female.wav

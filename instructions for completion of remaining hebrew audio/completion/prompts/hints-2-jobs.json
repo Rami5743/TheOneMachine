@@ -1,0 +1,839 @@
+[
+  {
+    "id": "hints-2_001__01-shared",
+    "wav": "hints-2_001__01-shared.wav",
+    "original": "כל אחת מהיציאות של ה-≠0_4 בודקת האם רבע מהבס שונה מ-0.",
+    "spoken_text": "כל אחת מהיציאות של ה-≠0_4 בודקת האם רבע מהבַּס שונה מ-0.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_001"
+  },
+  {
+    "id": "hints-2_001__02-male",
+    "wav": "hints-2_001__02-male.wav",
+    "original": "מה אתה צריך לבדוק על היציאות האלה?",
+    "spoken_text": "מה אתה צריך לבדוק על היציאות האלה?",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_001"
+  },
+  {
+    "id": "hints-2_001__02-female",
+    "wav": "hints-2_001__02-female.wav",
+    "original": "מה את צריכה לבדוק על היציאות האלה?",
+    "spoken_text": "מה את צריכה לבדוק על היציאות האלה?",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_001_female"
+  },
+  {
+    "id": "hints-2_002__01-male",
+    "wav": "hints-2_002__01-male.wav",
+    "original": "היציאה של כל הכרטיס צריכה להיות 1 אם לפחות אחת מהיציאות שקיבלת היא 1.",
+    "spoken_text": "היציאה של כל הכרטיס צריכה להיות 1 אם לפחות אחת מהיציאות שֶׁקִבַּלְתָּ היא 1.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_002"
+  },
+  {
+    "id": "hints-2_002__02-male",
+    "wav": "hints-2_002__02-male.wav",
+    "original": "איך אתה יכול לבדוק את זה?",
+    "spoken_text": "איך אתה יכול לבדוק את זה?",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_002"
+  },
+  {
+    "id": "hints-2_002__01-female",
+    "wav": "hints-2_002__01-female.wav",
+    "original": "היציאה של כל הכרטיס צריכה להיות 1 אם לפחות אחת מהיציאות שקיבלת היא 1.",
+    "spoken_text": "היציאה של כל הכרטיס צריכה להיות 1 אם לפחות אחת מהיציאות שֶׁקִבַּלְתְּ היא 1.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_002_female"
+  },
+  {
+    "id": "hints-2_002__02-female",
+    "wav": "hints-2_002__02-female.wav",
+    "original": "איך את יכולה לבדוק את זה?",
+    "spoken_text": "איך את יכולה לבדוק את זה?",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_002_female"
+  },
+  {
+    "id": "hints-2_003__01-single",
+    "wav": "hints-2_003__01-single.wav",
+    "original": "זה דומה ל-And4 רק שצריך להשתמש ב-Mux במקום ב-And.",
+    "spoken_text": "זה דומה ל-And4 רק שצריך להשתמש ב-מוּקְס במקום ב-And.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_003"
+  },
+  {
+    "id": "hints-2_004__01-male",
+    "wav": "hints-2_004__01-male.wav",
+    "original": "שים לב, כניסת הבקרה בוחרת בין שתי האפשרויות, לכן אתה צריך להשתמש בה בכל אחד מ-Mux-ים.",
+    "spoken_text": "שים לב, כניסת הבקרה בוחרת בין שתי האפשרויות, לכן אתה צריך להשתמש בה בכל אחד מ-מוּקְס-ים.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_004"
+  },
+  {
+    "id": "hints-2_004__01-female",
+    "wav": "hints-2_004__01-female.wav",
+    "original": "שימי לב, כניסת הבקרה בוחרת בין שתי האפשרויות, לכן את צריכה להשתמש בה בכל אחד מ-Mux-ים.",
+    "spoken_text": "שימי לב, כניסת הבקרה בוחרת בין שתי האפשרויות, לכן את צריכה להשתמש בה בכל אחד מ-מוּקְס-ים.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_004_female"
+  },
+  {
+    "id": "hints-2_005__01-single",
+    "wav": "hints-2_005__01-single.wav",
+    "original": "זה בדיוק כמו Mux4 רק שצריך להשתמש ב-Mux4 במקום ב-Mux.",
+    "spoken_text": "זה בדיוק כמו מוּקְס4 רק שצריך להשתמש ב-מוּקְס4 במקום ב-מוּקְס.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_005"
+  },
+  {
+    "id": "hints-2_006__01-male",
+    "wav": "hints-2_006__01-male.wav",
+    "original": "זכור שמדובר בחישוב, הבן באילו אפשרויות יוצא 1 וטפל בהן.",
+    "spoken_text": "זכור שמדובר בחישוב, הבן באילו אפשרויות יוצא 1 וטפל בהן.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_006"
+  },
+  {
+    "id": "hints-2_006__01-female",
+    "wav": "hints-2_006__01-female.wav",
+    "original": "זכרי שמדובר בחישוב, הביני באילו אפשרויות יוצא 1 וטפלי בהן.",
+    "spoken_text": "זכרי שמדובר בחישוב, הביני באילו אפשרויות יוצא 1 וטפלי בהן.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_006_female"
+  },
+  {
+    "id": "hints-2_007__01-male",
+    "wav": "hints-2_007__01-male.wav",
+    "original": "אתה יכול להשתמש בשיטה שג'ון סיפר לך.",
+    "spoken_text": "אתה יכול להשתמש בשיטה שג'ון סיפר לְךָ.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_007"
+  },
+  {
+    "id": "hints-2_007__02-shared",
+    "wav": "hints-2_007__02-shared.wav",
+    "original": "אם זאת, אפשר קצת לפשט אותה במקרה זה.",
+    "spoken_text": "אם זאת, אפשר קצת לפשט אותה במקרה זה.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_007"
+  },
+  {
+    "id": "hints-2_007__01-female",
+    "wav": "hints-2_007__01-female.wav",
+    "original": "את יכולה להשתמש בשיטה שג'ון סיפר לך.",
+    "spoken_text": "את יכולה להשתמש בשיטה שג'ון סיפר לָךְ.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_007_female"
+  },
+  {
+    "id": "hints-2_008__01-male",
+    "wav": "hints-2_008__01-male.wav",
+    "original": "נסה להכין טבלת אמת.",
+    "spoken_text": "נסה להכין טבלת אמת.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_008"
+  },
+  {
+    "id": "hints-2_008__02-shared",
+    "wav": "hints-2_008__02-shared.wav",
+    "original": "יש סה\"כ שלוש כניסות, לכן יש 8 אפשרויות (4 אם כניסת הבקרה היא 0 ועוד 4 אם כניסת הבקרה היא 1).",
+    "spoken_text": "יש סה\"כ שלוש כניסות, לכן יש 8 אפשרויות (4 אם כניסת הבקרה היא 0 ועוד 4 אם כניסת הבקרה היא 1).",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_008"
+  },
+  {
+    "id": "hints-2_008__03-male",
+    "wav": "hints-2_008__03-male.wav",
+    "original": "נסה לרשום את כולן, ומכל אחת מהן לרשום מה היציאה.",
+    "spoken_text": "נסה לרשום את כולן, ומכל אחת מהן לרשום מה היציאה.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_008"
+  },
+  {
+    "id": "hints-2_008__01-female",
+    "wav": "hints-2_008__01-female.wav",
+    "original": "נסי להכין טבלת אמת.",
+    "spoken_text": "נסי להכין טבלת אמת.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_008_female"
+  },
+  {
+    "id": "hints-2_008__03-female",
+    "wav": "hints-2_008__03-female.wav",
+    "original": "נסי לרשום את כולן, ומכל אחת מהן לרשום מה היציאה.",
+    "spoken_text": "נסי לרשום את כולן, ומכל אחת מהן לרשום מה היציאה.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_008_female"
+  },
+  {
+    "id": "hints-2_009__01-male",
+    "wav": "hints-2_009__01-male.wav",
+    "original": "תתחיל מלפצל את בס הבקרה לשני הביטים שלו.",
+    "spoken_text": "תתחיל מלפצל את בַּס הבקרה לשני הביטים שלו.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_009"
+  },
+  {
+    "id": "hints-2_009__01-female",
+    "wav": "hints-2_009__01-female.wav",
+    "original": "תתחילי מלפצל את בס הבקרה לשני הביטים שלו.",
+    "spoken_text": "תתחילי מלפצל את בַּס הבקרה לשני הביטים שלו.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_009_female"
+  },
+  {
+    "id": "hints-2_010__01-single",
+    "wav": "hints-2_010__01-single.wav",
+    "original": "הביט הראשון של כניסת הבקרה בוחר לאיזה זוג יציאות צריך \"לחבר\" את הכניסה.",
+    "spoken_text": "הביט הראשון של כניסת הבקרה בוחר לאיזה זוג יציאות צריך \"לחבר\" את הכניסה.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_010"
+  },
+  {
+    "id": "hints-2_011__01-male",
+    "wav": "hints-2_011__01-male.wav",
+    "original": "תנסה להשתמש ב-DMux כדי לשלוח את הכניסה לכיוון זוג היציאות שמתוך אחת מהן היא תצטרך לצאת.",
+    "spoken_text": "תנסה להשתמש ב-דִי־מוּקְס כדי לשלוח את הכניסה לכיוון זוג היציאות שמתוך אחת מהן היא תצטרך לצאת.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_011"
+  },
+  {
+    "id": "hints-2_011__02-male",
+    "wav": "hints-2_011__02-male.wav",
+    "original": "תחשוב באיזה ביט בקרה אתה משתמש בשביל זה.",
+    "spoken_text": "תחשוב באיזה ביט בקרה אתה משתמש בשביל זה.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_011"
+  },
+  {
+    "id": "hints-2_011__01-female",
+    "wav": "hints-2_011__01-female.wav",
+    "original": "תנסי להשתמש ב-DMux כדי לשלוח את הכניסה לכיוון זוג היציאות שמתוך אחת מהן היא תצטרך לצאת.",
+    "spoken_text": "תנסי להשתמש ב-דִי־מוּקְס כדי לשלוח את הכניסה לכיוון זוג היציאות שמתוך אחת מהן היא תצטרך לצאת.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_011_female"
+  },
+  {
+    "id": "hints-2_011__02-female",
+    "wav": "hints-2_011__02-female.wav",
+    "original": "תחשבי באיזה ביט בקרה את משתמשת בשביל זה.",
+    "spoken_text": "תחשבי באיזה ביט בקרה את משתמשת בשביל זה.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_011_female"
+  },
+  {
+    "id": "hints-2_012__01-single",
+    "wav": "hints-2_012__01-single.wav",
+    "original": "מחברים את ה-DMux הראשון.",
+    "spoken_text": "מחברים את ה-דִי־מוּקְס הראשון.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_012"
+  },
+  {
+    "id": "hints-2_013__01-shared",
+    "wav": "hints-2_013__01-shared.wav",
+    "original": "נניח שה-DMux בחר בזוג הראשון.",
+    "spoken_text": "נניח שה-דִי־מוּקְס בחר בזוג הראשון.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_013"
+  },
+  {
+    "id": "hints-2_013__02-shared",
+    "wav": "hints-2_013__02-shared.wav",
+    "original": "איך מחליטים לאן לשלוח את הכניסה?",
+    "spoken_text": "איך מחליטים לאן לשלוח את הכניסה?",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_013"
+  },
+  {
+    "id": "hints-2_013__03-male",
+    "wav": "hints-2_013__03-male.wav",
+    "original": "אולי תשתמש בעוד DMux?",
+    "spoken_text": "אולי תשתמש בעוד דִי־מוּקְס?",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_013"
+  },
+  {
+    "id": "hints-2_013__03-female",
+    "wav": "hints-2_013__03-female.wav",
+    "original": "אולי תשתמשי בעוד DMux?",
+    "spoken_text": "אולי תשתמשי בעוד דִי־מוּקְס?",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_013_female"
+  },
+  {
+    "id": "hints-2_014__01-male",
+    "wav": "hints-2_014__01-male.wav",
+    "original": "תחשוב על כל ספרה בנפרד.",
+    "spoken_text": "תחשוב על כל ספרה בנפרד.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_014"
+  },
+  {
+    "id": "hints-2_014__01-female",
+    "wav": "hints-2_014__01-female.wav",
+    "original": "תחשבי על כל ספרה בנפרד.",
+    "spoken_text": "תחשבי על כל ספרה בנפרד.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_014_female"
+  },
+  {
+    "id": "hints-2_015__01-male",
+    "wav": "hints-2_015__01-male.wav",
+    "original": "תנסה להרכיב טבלת אמת.",
+    "spoken_text": "תנסה להרכיב טבלת אמת.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_015"
+  },
+  {
+    "id": "hints-2_015__01-female",
+    "wav": "hints-2_015__01-female.wav",
+    "original": "תנסי להרכיב טבלת אמת.",
+    "spoken_text": "תנסי להרכיב טבלת אמת.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_015_female"
+  },
+  {
+    "id": "hints-2_016__01-single",
+    "wav": "hints-2_016__01-single.wav",
+    "original": "בשביל לכתוב טבלת אמת אפשר לעבור על כל ארבעת האפשרויות ולכתוב את התוצאה בשיטה הבינרית.",
+    "spoken_text": "בשביל לכתוב טבלת אמת אפשר לעבור על כל ארבעת האפשרויות ולכתוב את התוצאה בשיטה הבינרית.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_016"
+  },
+  {
+    "id": "hints-2_017__01-male",
+    "wav": "hints-2_017__01-male.wav",
+    "original": "אתה צריך עוד עזרה עם טבלת האמת?",
+    "spoken_text": "אתה צריך עוד עזרה עם טבלת האמת?",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_017"
+  },
+  {
+    "id": "hints-2_017__02-male",
+    "wav": "hints-2_017__02-male.wav",
+    "original": "(אם תלחץ על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "spoken_text": "(אם תלחץ על כן זה ימחק את כל מה שֶׁכָּתַבְתָּ בטבלה).",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_017"
+  },
+  {
+    "id": "hints-2_017__01-female",
+    "wav": "hints-2_017__01-female.wav",
+    "original": "את צריכה עוד עזרה עם טבלת האמת?",
+    "spoken_text": "את צריכה עוד עזרה עם טבלת האמת?",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_017_female"
+  },
+  {
+    "id": "hints-2_017__02-female",
+    "wav": "hints-2_017__02-female.wav",
+    "original": "(אם תלחצי על כן זה ימחק את כל מה שכתבת בטבלה).",
+    "spoken_text": "(אם תלחצי על כן זה ימחק את כל מה שֶׁכָּתַבְתְּ בטבלה).",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_017_female"
+  },
+  {
+    "id": "hints-2_018__01-male",
+    "wav": "hints-2_018__01-male.wav",
+    "original": "שים לב, לכל אחת מהיציאות יש טבלת אמת שכבר ראית פעם.",
+    "spoken_text": "שים לב, לכל אחת מהיציאות יש טבלת אמת שכבר רָאִיתָ פעם.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_018"
+  },
+  {
+    "id": "hints-2_018__01-female",
+    "wav": "hints-2_018__01-female.wav",
+    "original": "שימי לב, לכל אחת מהיציאות יש טבלת אמת שכבר ראית פעם.",
+    "spoken_text": "שימי לב, לכל אחת מהיציאות יש טבלת אמת שכבר רָאִיתְ פעם.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_018_female"
+  },
+  {
+    "id": "hints-2_019__01-single",
+    "wav": "hints-2_019__01-single.wav",
+    "original": "בשביל לחבר שלושה מספרים אפשר לחבר קודם את השניים הראשונים ואז לחבר את השלישי לתוצאה.",
+    "spoken_text": "בשביל לחבר שלושה מספרים אפשר לחבר קודם את השניים הראשונים ואז לחבר את השלישי לתוצאה.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_019"
+  },
+  {
+    "id": "hints-2_020__01-male",
+    "wav": "hints-2_020__01-male.wav",
+    "original": "אתה יכול לחבר את השניים הראשונים עם halfAdder.",
+    "spoken_text": "אתה יכול לחבר את השניים הראשונים עם halfAdder.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_020"
+  },
+  {
+    "id": "hints-2_020__02-male",
+    "wav": "hints-2_020__02-male.wav",
+    "original": "שים לב, התוצאה היא דו-ספרתית.",
+    "spoken_text": "שים לב, התוצאה היא דו-ספרתית.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_020"
+  },
+  {
+    "id": "hints-2_020__01-female",
+    "wav": "hints-2_020__01-female.wav",
+    "original": "את יכולה לחבר את השניים הראשונים עם halfAdder.",
+    "spoken_text": "את יכולה לחבר את השניים הראשונים עם halfAdder.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_020_female"
+  },
+  {
+    "id": "hints-2_020__02-female",
+    "wav": "hints-2_020__02-female.wav",
+    "original": "שימי לב, התוצאה היא דו-ספרתית.",
+    "spoken_text": "שימי לב, התוצאה היא דו-ספרתית.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_020_female"
+  },
+  {
+    "id": "hints-2_021__01-male",
+    "wav": "hints-2_021__01-male.wav",
+    "original": "אניח בשבילך את ה-halfAdder הראשון ואחבר אליו את שתי הכניסות הראשונות.",
+    "spoken_text": "אניח בִּשְׁבִילְךָ את ה-halfAdder הראשון ואחבר אליו את שתי הכניסות הראשונות.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_021"
+  },
+  {
+    "id": "hints-2_021__02-male",
+    "wav": "hints-2_021__02-male.wav",
+    "original": "(שים לב: זה ימחק את מה שבנית עד עכשיו).",
+    "spoken_text": "(שים לב: זה ימחק את מה שֶׁבָּנִיתָ עד עכשיו).",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_021"
+  },
+  {
+    "id": "hints-2_021__01-female",
+    "wav": "hints-2_021__01-female.wav",
+    "original": "אניח בשבילך את ה-halfAdder הראשון ואחבר אליו את שתי הכניסות הראשונות.",
+    "spoken_text": "אניח בִּשְׁבִילֵךְ את ה-halfAdder הראשון ואחבר אליו את שתי הכניסות הראשונות.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_021_female"
+  },
+  {
+    "id": "hints-2_021__02-female",
+    "wav": "hints-2_021__02-female.wav",
+    "original": "(שימי לב: זה ימחק את מה שבנית עד עכשיו).",
+    "spoken_text": "(שימי לב: זה ימחק את מה שֶׁבָּנִיתְ עד עכשיו).",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_021_female"
+  },
+  {
+    "id": "hints-2_022__01-male",
+    "wav": "hints-2_022__01-male.wav",
+    "original": "כדי לחבר את השלישי לתוצאה אתה יכול לחבר אותו לספרת האחדות.",
+    "spoken_text": "כדי לחבר את השלישי לתוצאה אתה יכול לחבר אותו לספרת האחדות.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_022"
+  },
+  {
+    "id": "hints-2_022__01-female",
+    "wav": "hints-2_022__01-female.wav",
+    "original": "כדי לחבר את השלישי לתוצאה את יכולה לחבר אותו לספרת האחדות.",
+    "spoken_text": "כדי לחבר את השלישי לתוצאה את יכולה לחבר אותו לספרת האחדות.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_022_female"
+  },
+  {
+    "id": "hints-2_023__01-shared",
+    "wav": "hints-2_023__01-shared.wav",
+    "original": "אניח את ה-halfAdder השני ואחבר אליו את ספרת האחדות של הסכום הקודם ואת הכניסה השלישית.",
+    "spoken_text": "אניח את ה-halfAdder השני ואחבר אליו את ספרת האחדות של הסכום הקודם ואת הכניסה השלישית.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_023"
+  },
+  {
+    "id": "hints-2_024__01-male",
+    "wav": "hints-2_024__01-male.wav",
+    "original": "עכשיו אתה יודע כבר את ספרת האחדות של הסכום של כל השלושה.",
+    "spoken_text": "עכשיו אתה יודע כבר את ספרת האחדות של הסכום של כל השלושה.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_024"
+  },
+  {
+    "id": "hints-2_024__01-female",
+    "wav": "hints-2_024__01-female.wav",
+    "original": "עכשיו את יודעת כבר את ספרת האחדות של הסכום של כל השלושה.",
+    "spoken_text": "עכשיו את יודעת כבר את ספרת האחדות של הסכום של כל השלושה.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_024_female"
+  },
+  {
+    "id": "hints-2_025__01-shared",
+    "wav": "hints-2_025__01-shared.wav",
+    "original": "אחבר את היציאה sum של ה-halfAdder השני ליציאת ה-sum של הכרטיס.",
+    "spoken_text": "אחבר את היציאה sum של ה-halfAdder השני ליציאת ה-sum של הכרטיס.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_025"
+  },
+  {
+    "id": "hints-2_026__01-shared",
+    "wav": "hints-2_026__01-shared.wav",
+    "original": "עכשיו יש שני דברים שתורמים לספרת ה-2.",
+    "spoken_text": "עכשיו יש שני דברים שתורמים לספרת ה-2.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_026"
+  },
+  {
+    "id": "hints-2_026__02-male",
+    "wav": "hints-2_026__02-male.wav",
+    "original": "תנסה לאתר אותם.",
+    "spoken_text": "תנסה לאתר אותם.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_026"
+  },
+  {
+    "id": "hints-2_026__02-female",
+    "wav": "hints-2_026__02-female.wav",
+    "original": "תנסי לאתר אותם.",
+    "spoken_text": "תנסי לאתר אותם.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_026_female"
+  },
+  {
+    "id": "hints-2_027__01-shared",
+    "wav": "hints-2_027__01-shared.wav",
+    "original": "שני התורמים לספרת ה-2 הם היציאה carry של ה-halfAdder הראשון והיציאה carry של ה-halfAdder השני.",
+    "spoken_text": "שני התורמים לספרת ה-2 הם היציאה carry של ה-halfAdder הראשון והיציאה carry של ה-halfAdder השני.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_027"
+  },
+  {
+    "id": "hints-2_027__02-shared",
+    "wav": "hints-2_027__02-shared.wav",
+    "original": "אחזיר את המעגל למצב שבו רואים אותם.",
+    "spoken_text": "אחזיר את המעגל למצב שבו רואים אותם.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_027"
+  },
+  {
+    "id": "hints-2_028__01-male",
+    "wav": "hints-2_028__01-male.wav",
+    "original": "מה לדעתך צריך לעשות להם?",
+    "spoken_text": "מה לְדַעְתְּךָ צריך לעשות להם?",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_028"
+  },
+  {
+    "id": "hints-2_029__01-shared",
+    "wav": "hints-2_029__01-shared.wav",
+    "original": "אניח halfAdder שמחבר את שתי היציאות carry.",
+    "spoken_text": "אניח halfAdder שמחבר את שתי היציאות carry.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_029"
+  },
+  {
+    "id": "hints-2_029__02-male",
+    "wav": "hints-2_029__02-male.wav",
+    "original": "ה-sum שלו הוא ספרת ה-2 של התוצאה — נותר לך רק לחבר אותו ליציאת ה-carry של הכרטיס.",
+    "spoken_text": "ה-sum שלו הוא ספרת ה-2 של התוצאה — נותר לְךָ רק לחבר אותו ליציאת ה-carry של הכרטיס.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_029"
+  },
+  {
+    "id": "hints-2_029__02-female",
+    "wav": "hints-2_029__02-female.wav",
+    "original": "ה-sum שלו הוא ספרת ה-2 של התוצאה — נותר לך רק לחבר אותו ליציאת ה-carry של הכרטיס.",
+    "spoken_text": "ה-sum שלו הוא ספרת ה-2 של התוצאה — נותר לָךְ רק לחבר אותו ליציאת ה-carry של הכרטיס.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_029_female"
+  },
+  {
+    "id": "hints-2_030__01-male",
+    "wav": "hints-2_030__01-male.wav",
+    "original": "שים לב, קיבלנו 2 ספרות, אבל התוצאה צריכה להיות ספרת ה-2 של הסכום של שלושת המספרים, ולכן היא צריכה להיות חד-ספרתית — אחרת הסכום המקורי היה תלת-ספרתי.",
+    "spoken_text": "שים לב, קיבלנו 2 ספרות, אבל התוצאה צריכה להיות ספרת ה-2 של הסכום של שלושת המספרים, ולכן היא צריכה להיות חד-ספרתית — אחרת הסכום המקורי היה תלת-ספרתי.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_030"
+  },
+  {
+    "id": "hints-2_030__02-shared",
+    "wav": "hints-2_030__02-shared.wav",
+    "original": "הספרה הנוספת (ספרת ה-4) תמיד 0, ולכן מתעלמים ממנה.",
+    "spoken_text": "הספרה הנוספת (ספרת ה-4) תמיד 0, ולכן מתעלמים ממנה.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_030"
+  },
+  {
+    "id": "hints-2_030__01-female",
+    "wav": "hints-2_030__01-female.wav",
+    "original": "שימי לב, קיבלנו 2 ספרות, אבל התוצאה צריכה להיות ספרת ה-2 של הסכום של שלושת המספרים, ולכן היא צריכה להיות חד-ספרתית — אחרת הסכום המקורי היה תלת-ספרתי.",
+    "spoken_text": "שימי לב, קיבלנו 2 ספרות, אבל התוצאה צריכה להיות ספרת ה-2 של הסכום של שלושת המספרים, ולכן היא צריכה להיות חד-ספרתית — אחרת הסכום המקורי היה תלת-ספרתי.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_030_female"
+  },
+  {
+    "id": "hints-2_031__01-male",
+    "wav": "hints-2_031__01-male.wav",
+    "original": "תחבר את המספרים כמו שעשית בתרגילי החיבור בטור.",
+    "spoken_text": "תחבר את המספרים כמו שֶׁעָשִׂיתָ בתרגילי החיבור בטור.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_031"
+  },
+  {
+    "id": "hints-2_031__01-female",
+    "wav": "hints-2_031__01-female.wav",
+    "original": "תחברי את המספרים כמו שעשית בתרגילי החיבור בטור.",
+    "spoken_text": "תחברי את המספרים כמו שֶׁעָשִׂיתְ בתרגילי החיבור בטור.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_031_female"
+  },
+  {
+    "id": "hints-2_032__01-male",
+    "wav": "hints-2_032__01-male.wav",
+    "original": "תתחיל מלפצל את הכניסות לכל הספרות שלהן.",
+    "spoken_text": "תתחיל מלפצל את הכניסות לכל הספרות שלהן.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_032"
+  },
+  {
+    "id": "hints-2_032__01-female",
+    "wav": "hints-2_032__01-female.wav",
+    "original": "תתחילי מלפצל את הכניסות לכל הספרות שלהן.",
+    "spoken_text": "תתחילי מלפצל את הכניסות לכל הספרות שלהן.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_032_female"
+  },
+  {
+    "id": "hints-2_033__01-male",
+    "wav": "hints-2_033__01-male.wav",
+    "original": "אתה יכול לחבר את ספרות האחדות אחת לשנייה בעזרת fullAdder.",
+    "spoken_text": "אתה יכול לחבר את ספרות האחדות אחת לשנייה בעזרת fullAdder.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_033"
+  },
+  {
+    "id": "hints-2_033__02-male",
+    "wav": "hints-2_033__02-male.wav",
+    "original": "אל תשכח את הכניסה הנוספת (הנשיאה הקודמת).",
+    "spoken_text": "אל תשכח את הכניסה הנוספת (הנשיאה הקודמת).",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_033"
+  },
+  {
+    "id": "hints-2_033__01-female",
+    "wav": "hints-2_033__01-female.wav",
+    "original": "את יכולה לחבר את ספרות האחדות אחת לשנייה בעזרת fullAdder.",
+    "spoken_text": "את יכולה לחבר את ספרות האחדות אחת לשנייה בעזרת fullAdder.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_033_female"
+  },
+  {
+    "id": "hints-2_033__02-female",
+    "wav": "hints-2_033__02-female.wav",
+    "original": "אל תשכחי את הכניסה הנוספת (הנשיאה הקודמת).",
+    "spoken_text": "אל תשכחי את הכניסה הנוספת (הנשיאה הקודמת).",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_033_female"
+  },
+  {
+    "id": "hints-2_034__01-male",
+    "wav": "hints-2_034__01-male.wav",
+    "original": "אדגים בשבילך: אפצל את שני המספרים לספרות, ואחבר את שתי ספרות האחדות יחד עם הנשיאה הנכנסת בעזרת fullAdder.",
+    "spoken_text": "אדגים בִּשְׁבִילְךָ: אפצל את שני המספרים לספרות, ואחבר את שתי ספרות האחדות יחד עם הנשיאה הנכנסת בעזרת fullAdder.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_034"
+  },
+  {
+    "id": "hints-2_034__01-female",
+    "wav": "hints-2_034__01-female.wav",
+    "original": "אדגים בשבילך: אפצל את שני המספרים לספרות, ואחבר את שתי ספרות האחדות יחד עם הנשיאה הנכנסת בעזרת fullAdder.",
+    "spoken_text": "אדגים בִּשְׁבִילֵךְ: אפצל את שני המספרים לספרות, ואחבר את שתי ספרות האחדות יחד עם הנשיאה הנכנסת בעזרת fullAdder.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_034_female"
+  },
+  {
+    "id": "hints-2_035__01-shared",
+    "wav": "hints-2_035__01-shared.wav",
+    "original": "כמו בחיבור בטור, ספרת האחדות של הסכום היא כבר ספרת האחדות של התוצאה.",
+    "spoken_text": "כמו בחיבור בטור, ספרת האחדות של הסכום היא כבר ספרת האחדות של התוצאה.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_035"
+  },
+  {
+    "id": "hints-2_035__02-male",
+    "wav": "hints-2_035__02-male.wav",
+    "original": "את ספרת ה-2 (הנשיאה) אתה צריך לשמור בשביל הפעולה הבאה.",
+    "spoken_text": "את ספרת ה-2 (הנשיאה) אתה צריך לשמור בשביל הפעולה הבאה.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_035"
+  },
+  {
+    "id": "hints-2_035__02-female",
+    "wav": "hints-2_035__02-female.wav",
+    "original": "את ספרת ה-2 (הנשיאה) את צריכה לשמור בשביל הפעולה הבאה.",
+    "spoken_text": "את ספרת ה-2 (הנשיאה) את צריכה לשמור בשביל הפעולה הבאה.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_035_female"
+  },
+  {
+    "id": "hints-2_036__01-shared",
+    "wav": "hints-2_036__01-shared.wav",
+    "original": "אוציא את ספרת האחדות של הסכום ליציאה: אחבר את יציאת ה-sum של ה-fullAdder לספרת האחדות של בס הסכום (דרך מאחד).",
+    "spoken_text": "אוציא את ספרת האחדות של הסכום ליציאה: אחבר את יציאת ה-sum של ה-fullAdder לספרת האחדות של בַּס הסכום (דרך מאחד).",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_036"
+  },
+  {
+    "id": "hints-2_037__01-male",
+    "wav": "hints-2_037__01-male.wav",
+    "original": "עכשיו אתה צריך לחשב את הספרה הבאה.",
+    "spoken_text": "עכשיו אתה צריך לחשב את הספרה הבאה.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_037"
+  },
+  {
+    "id": "hints-2_037__02-male",
+    "wav": "hints-2_037__02-male.wav",
+    "original": "חבר את שתי הספרות הבאות של המספרים, אבל אל תשכח להוסיף עליהן את הנשיאה מהפעולה הקודמת — שוב בעזרת fullAdder.",
+    "spoken_text": "חבר את שתי הספרות הבאות של המספרים, אבל אל תשכח להוסיף עליהן את הנשיאה מהפעולה הקודמת — שוב בעזרת fullAdder.",
+    "gender": "male",
+    "source_group": "hints-2",
+    "source_id": "hints-2_037"
+  },
+  {
+    "id": "hints-2_037__01-female",
+    "wav": "hints-2_037__01-female.wav",
+    "original": "עכשיו את צריכה לחשב את הספרה הבאה.",
+    "spoken_text": "עכשיו את צריכה לחשב את הספרה הבאה.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_037_female"
+  },
+  {
+    "id": "hints-2_037__02-female",
+    "wav": "hints-2_037__02-female.wav",
+    "original": "חברי את שתי הספרות הבאות של המספרים, אבל אל תשכחי להוסיף עליהן את הנשיאה מהפעולה הקודמת — שוב בעזרת fullAdder.",
+    "spoken_text": "חברי את שתי הספרות הבאות של המספרים, אבל אל תשכחי להוסיף עליהן את הנשיאה מהפעולה הקודמת — שוב בעזרת fullAdder.",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_037_female"
+  },
+  {
+    "id": "hints-2_038__01-shared",
+    "wav": "hints-2_038__01-shared.wav",
+    "original": "אבצע את החיבור של הספרה הבאה: fullAdder שמחבר את שתי הספרות הבאות עם הנשיאה מהקודם, ואוציא את ה-sum שלו לספרה הבאה של בס הסכום.",
+    "spoken_text": "אבצע את החיבור של הספרה הבאה: fullAdder שמחבר את שתי הספרות הבאות עם הנשיאה מהקודם, ואוציא את ה-sum שלו לספרה הבאה של בַּס הסכום.",
+    "gender": "shared",
+    "source_group": "hints-2",
+    "source_id": "hints-2_038"
+  },
+  {
+    "id": "hints-2_039__01-single",
+    "wav": "hints-2_039__01-single.wav",
+    "original": "מכאן ממשיכים הלאה באותו אופן עד הספרה האחרונה.",
+    "spoken_text": "מכאן ממשיכים הלאה באותו אופן עד הספרה האחרונה.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_039"
+  },
+  {
+    "id": "hints-2_039__02-single",
+    "wav": "hints-2_039__02-single.wav",
+    "original": "הנשיאה האחרונה היא הספרה המובילה של הסכום.",
+    "spoken_text": "הנשיאה האחרונה היא הספרה המובילה של הסכום.",
+    "gender": "single",
+    "source_group": "hints-2",
+    "source_id": "hints-2_039"
+  },
+  {
+    "id": "hints-2_028__01-female",
+    "wav": "hints-2_028__01-female.wav",
+    "original": "מה לדעתך צריך לעשות להם?",
+    "spoken_text": "מה לְדַעְתֵּךְ צריך לעשות להם?",
+    "gender": "female",
+    "source_group": "hints-2",
+    "source_id": "hints-2_028_female"
+  }
+]

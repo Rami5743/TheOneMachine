@@ -1,0 +1,191 @@
+{
+  "batch": "tasks-10-p01",
+  "expected": 25,
+  "available": 25,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "tasks-10_011__02-male.wav": {
+      "sha256": "500f37a222a11b61025f0e48c0b7edab0f118783aef955e183dd2a652ba5eb17",
+      "bytes": 176684,
+      "duration": 3.68,
+      "peak": 0.889892578125,
+      "rms": 0.15145426988601685
+    },
+    "tasks-10_011__03-male.wav": {
+      "sha256": "03d9cf91a5b8138a645ee741ca03b91c5588a3499a5be6f7f240309210f662a8",
+      "bytes": 389324,
+      "duration": 8.11,
+      "peak": 0.910369873046875,
+      "rms": 0.1460307091474533
+    },
+    "tasks-10_011__04-male.wav": {
+      "sha256": "ca07f63e947ee728069373283e49a9f929f846a1f4269bb218308d7c46199cfe",
+      "bytes": 417164,
+      "duration": 8.69,
+      "peak": 0.836669921875,
+      "rms": 0.11930416524410248
+    },
+    "tasks-10_011__01-female.wav": {
+      "sha256": "5712697c7f2dfe22eba67f089dd540795e5a97758d2b1f3c19b3cfcb75a27a67",
+      "bytes": 313964,
+      "duration": 6.54,
+      "peak": 0.896270751953125,
+      "rms": 0.16423693299293518
+    },
+    "tasks-10_011__02-female.wav": {
+      "sha256": "d5e8001cec8aed7741262f427ff4cc5412e6eca12fb78d56c90b9b8efb81b5b8",
+      "bytes": 169484,
+      "duration": 3.53,
+      "peak": 0.854827880859375,
+      "rms": 0.1572791188955307
+    },
+    "tasks-10_011__03-female.wav": {
+      "sha256": "519c5ed74031654dcb16d8bee4a3fa642754c134a023cb756f11ad75568a4927",
+      "bytes": 375884,
+      "duration": 7.83,
+      "peak": 0.887054443359375,
+      "rms": 0.1456715166568756
+    },
+    "tasks-10_006__01-single.wav": {
+      "sha256": "97f38dbe91313674ef29555634e34cd573c8e831f4997a3d0b79b7f722cd07b7",
+      "bytes": 228044,
+      "duration": 4.75,
+      "peak": 0.894134521484375,
+      "rms": 0.11451234668493271
+    },
+    "tasks-10_007__01-male.wav": {
+      "sha256": "a6164023e34e129fc1573376adbe7a11bc0b3ecbf6b869c02c289143035fe78c",
+      "bytes": 161324,
+      "duration": 3.36,
+      "peak": 0.87847900390625,
+      "rms": 0.17625504732131958
+    },
+    "tasks-10_007__02-shared.wav": {
+      "sha256": "af5624afe34833a26e912759fd95c1834cc040c0434962195f30b6b0202ee5a5",
+      "bytes": 121964,
+      "duration": 2.54,
+      "peak": 0.88226318359375,
+      "rms": 0.17207162082195282
+    },
+    "tasks-10_007__03-male.wav": {
+      "sha256": "c3c72d8ee3e35a8da4a155e191c0d48cfc5c5babb894878a8550799b458cba0a",
+      "bytes": 178124,
+      "duration": 3.71,
+      "peak": 0.836212158203125,
+      "rms": 0.16657812893390656
+    },
+    "tasks-10_007__01-female.wav": {
+      "sha256": "e24bb55db8a706fa6a68da7668c11d21ed0b939deb24f4baf21819f0319bb900",
+      "bytes": 169004,
+      "duration": 3.52,
+      "peak": 0.861572265625,
+      "rms": 0.16848118603229523
+    },
+    "tasks-10_007__03-female.wav": {
+      "sha256": "861658be7c90586776811fd7c66c9969ff3df693c459c5b89c119e7bf21770a1",
+      "bytes": 203084,
+      "duration": 4.23,
+      "peak": 0.818603515625,
+      "rms": 0.16698403656482697
+    },
+    "tasks-10_008__01-single.wav": {
+      "sha256": "9d544e81e702fd6d443ccbfff689e315402be90a443409b9cb1700f53948623c",
+      "bytes": 240044,
+      "duration": 5.0,
+      "peak": 0.81170654296875,
+      "rms": 0.1626029908657074
+    },
+    "tasks-10_008__02-single.wav": {
+      "sha256": "0e69e17e907ca107fca3e8008164847cc31b3fc1480bfb6e185bf29cc58ba3f8",
+      "bytes": 169484,
+      "duration": 3.53,
+      "peak": 0.83087158203125,
+      "rms": 0.15069711208343506
+    },
+    "tasks-10_009__01-single.wav": {
+      "sha256": "8e2f7a83cd094e7fa66573bd6532d6c36256cb35924bba7d43e04be60b5b8b32",
+      "bytes": 527084,
+      "duration": 10.98,
+      "peak": 0.97528076171875,
+      "rms": 0.1556738317012787
+    },
+    "tasks-10_010__01-male.wav": {
+      "sha256": "5a543469570e5abceca75a01249da0adfaf9a9eb5fb3cc1669b4f74e8c52b5a0",
+      "bytes": 178124,
+      "duration": 3.71,
+      "peak": 0.763427734375,
+      "rms": 0.12891215085983276
+    },
+    "tasks-10_010__01-female.wav": {
+      "sha256": "662ecb73bdc50dc99f1d6713f9e887e2cffc49655c4592e5be6e7587542fb5f1",
+      "bytes": 200204,
+      "duration": 4.17,
+      "peak": 0.75640869140625,
+      "rms": 0.14413487911224365
+    },
+    "tasks-10_011__01-male.wav": {
+      "sha256": "cb51f0453e4ba581f340a72b3d80a65a11e2b51e3acae7450a95c793832166ef",
+      "bytes": 336044,
+      "duration": 7.0,
+      "peak": 0.829559326171875,
+      "rms": 0.14571352303028107
+    },
+    "tasks-10_001__01-single.wav": {
+      "sha256": "985c3cc1857f4d45cda75e4099d3f806050d5b58e0e94831f5d06cebfdcb9716",
+      "bytes": 224684,
+      "duration": 4.68,
+      "peak": 0.839141845703125,
+      "rms": 0.18756161630153656
+    },
+    "tasks-10_001__02-single.wav": {
+      "sha256": "b1b934fe50d912684357c1ee5c2d84a6af91cd110d4ac9d9a2d3ba64d3635ea1",
+      "bytes": 966764,
+      "duration": 20.14,
+      "peak": 0.870361328125,
+      "rms": 0.1608736217021942
+    },
+    "tasks-10_002__01-single.wav": {
+      "sha256": "eb2c337fa3bbf1c1a60da2bde20eade4dbb12da3ed902988e0fe9921f1c05ac4",
+      "bytes": 219404,
+      "duration": 4.57,
+      "peak": 0.88702392578125,
+      "rms": 0.18365883827209473
+    },
+    "tasks-10_002__02-single.wav": {
+      "sha256": "0cde34179738f6cd552f71852c997d81e37b181bd90034dcd6d6a4ff0358e255",
+      "bytes": 140204,
+      "duration": 2.92,
+      "peak": 0.80487060546875,
+      "rms": 0.13925698399543762
+    },
+    "tasks-10_003__01-single.wav": {
+      "sha256": "73aa4898773c753e8996bd7d7c4f772044dfc5423fb4d486bdc334c80e977116",
+      "bytes": 359564,
+      "duration": 7.49,
+      "peak": 0.88690185546875,
+      "rms": 0.13703086972236633
+    },
+    "tasks-10_004__01-single.wav": {
+      "sha256": "7d75115303813d772500db1512111c2667c8dc33e9f3338172e31b56ab7f8002",
+      "bytes": 571244,
+      "duration": 11.9,
+      "peak": 0.8336181640625,
+      "rms": 0.14363905787467957
+    },
+    "tasks-10_005__01-single.wav": {
+      "sha256": "f9f3ae8ad82c8dadf10d24b5f1ed2f00a46548fc2b5fa98afa45dd26b5ac4fb1",
+      "bytes": 363404,
+      "duration": 7.57,
+      "peak": 0.9306640625,
+      "rms": 0.17453159391880035
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "SHA256SUMS.txt",
+    "vocalized_texts.txt"
+  ],
+  "status": "complete technical inventory; pronunciation review pending"
+}

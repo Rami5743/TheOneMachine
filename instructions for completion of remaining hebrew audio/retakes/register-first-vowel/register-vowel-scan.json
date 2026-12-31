@@ -1,0 +1,2261 @@
+[
+  {
+    "id": "explain-1_009",
+    "text": "כאן אנחנו רואים את החשיבות שלרגיסטר יש כניסת בקרה שאם היא אינה מופעלת אנחנו לא יכולים לשנות אותו. אפשר היה לחשוב שלא צריך את זה, הרי אם אנחנו לא רוצים לשנות את מה שכתוב ברגיסטר אנחנו יכולים פשוט לא לשנות את הכניסה. אבל, כניסת הבקרה הזאת היא בדיוק מה שמאפשר לנו לרשום לרגיסטר אחד ולא לגעת באחרים.",
+    "expected_occurrences": 3,
+    "items": [
+      {
+        "word": " שלרגיסטר",
+        "s": 1.68,
+        "e": 2.92,
+        "result": "uncertain",
+        "f1": 497,
+        "f2": 1952,
+        "closure": 2.296,
+        "i_start": 2.38,
+        "frames": 9
+      },
+      {
+        "word": " ברגיסטר,",
+        "s": 12.8,
+        "e": 13.54,
+        "result": "probable_e",
+        "f1": 431,
+        "f2": 1847,
+        "closure": 13.092,
+        "i_start": 13.128,
+        "frames": 7
+      },
+      {
+        "word": " לרגיסטר",
+        "s": 20.36,
+        "e": 21.0,
+        "result": "probable_e",
+        "f1": 424,
+        "f2": 1816,
+        "closure": 20.688,
+        "i_start": 20.724,
+        "frames": 9
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_009.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-1_010",
+    "text": "באופן כללי, מה שהופך את הרגיסטר לזיכרון הוא העובדה שאנחנו יכולים לנעול אותו לשינויים, וכך הוא זוכר מה שהיה בו. מה שהופך אותו לזיכרון ניתן לעריכה היא העובדה שאנחנו גם יכולים לפתוח אותו לשינויים כשאנחנו רוצים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 1.92,
+        "e": 2.5,
+        "result": "probable_e",
+        "f1": 446,
+        "f2": 1958,
+        "closure": 2.152,
+        "i_start": 2.164,
+        "frames": 6
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_010.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-1_011",
+    "text": "שים לב: בס הכתובת של RAM16 הוא ברוחב 4. זה אומר שיש לו 16 אפשרויות. זה מתאים ל-16 הרגיסטרים שיש ב-RAM16.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 8.5,
+        "e": 9.32,
+        "result": "uncertain",
+        "f1": 486,
+        "f2": 1862,
+        "closure": 8.924,
+        "i_start": 8.96,
+        "frames": 6
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_011.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-1_011_female",
+    "text": "שימי לב: בס הכתובת של RAM16 הוא ברוחב 4. זה אומר שיש לו 16 אפשרויות. זה מתאים ל-16 הרגיסטרים שיש ב-RAM16.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 8.18,
+        "e": 8.82,
+        "result": "uncertain",
+        "f1": 486,
+        "f2": 1850,
+        "closure": 8.448,
+        "i_start": 8.484,
+        "frames": 6
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_011_female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-1_012",
+    "text": "אפשר לחשוב על רצף של 4 ביטים כמספר שהכתיב הבינרי שלו הוא (עד) 4 ספרתי. יש בדיוק 16 מספרים כאלו. אלו הם המספרים מ-0 עד 15. כך שאנחנו יכולים לחשוב על הכתובת כמספר מ-0 עד 15 שמתאר את מספר הרגיסטר אליו אנחנו פונים (זאת אומרת קוראים או כותבים). בכרטיסים הבאים נבנה זיכרונות גדולים יותר והכתובת תוכל להיות מספר גדול יותר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 19.36,
+        "e": 20.12,
+        "result": "probable_e",
+        "f1": 457,
+        "f2": 2060,
+        "closure": 19.64,
+        "i_start": 19.76,
+        "frames": 5
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_012.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-1_016",
+    "text": "אבל, אם נעשה את זה, ייווצר בלגן גדול. חלקים שונים ב-Inc פועלים במהירות שונה, וחלק מהביטים מחושבים לפני האחרים. בדרך כלל זאת לא בעיה בשבילנו, אנחנו פשוט מחכים עד שהכל יגמור לעבוד, אבל כאן, זה יגרום לכך שחלק מהיציאות של ה-Inc ישתנו לפני האחרות ובכך ישפיעו על הכניסות. החישוב ימשיך באופן מוזר כשחלק מהביטים מעודכנים יותר וחלק פחות. בפועל לא נקבל ספירה, אלא רצף מוזר של מספרים שקשה לצפות מראש, והוא תלוי בדרך הספציפית בה פועל כרטיס ה-Inc. בנוסף הם ישתנו מהר מדי, כך שגם יתר רכיבי המחשב שמשתמשים ברגיסטר PC לא יוכלו לעמוד בקצב.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 41.78,
+        "e": 42.32,
+        "result": "probable_e",
+        "f1": 451,
+        "f2": 1966,
+        "closure": 42.036,
+        "i_start": 42.06,
+        "frames": 6
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_016.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-1_017",
+    "text": "לכן, בכל שלב אנחנו מעבירים את התוצאה לרגיסטר שממתין עם רישום התוצאה עד שכל החישובים של השלב יסתיימו. בשביל שזה יקרה בפועל, הפליפ-פלופים של הרגיסטרים צריכים להיות בנויים באופן שונה ממה שבנינו אותם. במשחק לא הסברנו איך בדיוק עושים את זה, אבל אתה יכול לקרוא על זה בתפריט הסברי ההעשרה.",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 3.26,
+        "e": 4.04,
+        "result": "probable_e",
+        "f1": 428,
+        "f2": 1955,
+        "closure": 3.696,
+        "i_start": 3.708,
+        "frames": 5
+      },
+      {
+        "word": " הרגיסטרים",
+        "s": 11.68,
+        "e": 12.4,
+        "result": "suspect_a",
+        "f1": 604,
+        "f2": 1735,
+        "closure": 11.792,
+        "i_start": 11.852,
+        "frames": 9
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_017.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-1_017_female",
+    "text": "לכן, בכל שלב אנחנו מעבירים את התוצאה לרגיסטר שממתין עם רישום התוצאה עד שכל החישובים של השלב יסתיימו. בשביל שזה יקרה בפועל, הפליפ-פלופים של הרגיסטרים צריכים להיות בנויים באופן שונה ממה שבנינו אותם. במשחק לא הסברנו איך בדיוק עושים את זה, אבל את יכולה לקרוא על זה בתפריט הסברי ההעשרה.",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 3.28,
+        "e": 4.04,
+        "result": "probable_e",
+        "f1": 418,
+        "f2": 1949,
+        "closure": 3.692,
+        "i_start": 3.704,
+        "frames": 6
+      },
+      {
+        "word": " הרגיסטרים",
+        "s": 11.68,
+        "e": 12.4,
+        "result": "suspect_a",
+        "f1": 604,
+        "f2": 1735,
+        "closure": 11.792,
+        "i_start": 11.852,
+        "frames": 9
+      }
+    ],
+    "audio": "explain-1-qa-audio/explain-1_017_female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-2_017",
+    "text": "הכתובת בזיכרון — היא קובעת לאיזה רגיסטר קוראים או כותבים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 2.2,
+        "e": 2.84,
+        "result": "uncertain",
+        "f1": 484,
+        "f2": 2155,
+        "closure": 2.432,
+        "i_start": 2.468,
+        "frames": 6
+      }
+    ],
+    "audio": "explain-2-a-qa-audio/explain-2_017.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-2_018",
+    "text": "הבס שיוצא מהזיכרון — התוכן של הרגיסטר שכתובתו מופיעה ב-ADR.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 3.06,
+        "e": 3.68,
+        "result": "probable_e",
+        "f1": 453,
+        "f2": 2169,
+        "closure": 3.304,
+        "i_start": 3.364,
+        "frames": 7
+      }
+    ],
+    "audio": "explain-2-a-qa-audio/explain-2_018.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-2_042",
+    "text": "אל תשכח שבהתחלה כל הרגיסטרים הם 0.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.8,
+        "e": 2.54,
+        "result": "probable_e",
+        "f1": 329,
+        "f2": 1952,
+        "closure": 2.044,
+        "i_start": 2.08,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_042.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-2_042_female",
+    "text": "אל תשכחי שבהתחלה כל הרגיסטרים הם 0.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.66,
+        "e": 2.34,
+        "result": "probable_e",
+        "f1": 433,
+        "f2": 1917,
+        "closure": 1.94,
+        "i_start": 1.952,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_042_female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-2_043",
+    "text": "למלא לך את הרגיסטרים שלא השתנו ב-0?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 0.66,
+        "e": 1.22,
+        "result": "uncertain",
+        "f1": 503,
+        "f2": 1496,
+        "closure": 0.832,
+        "i_start": 0.892,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_043.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-2_043_female",
+    "text": "למלא לך את הרגיסטרים שלא השתנו ב-0?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 0.64,
+        "e": 1.32,
+        "result": "suspect_a",
+        "f1": 629,
+        "f2": 1498,
+        "closure": 0.836,
+        "i_start": 0.896,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_043_female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-2_045",
+    "text": "הביטים האלה אומרים שהיציאה של ה-ALU נרשמת ל-*A — הרגיסטר בזיכרון שכתובתו היא התוכן של A.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 5.06,
+        "e": 5.6,
+        "result": "uncertain",
+        "f1": 472,
+        "f2": 1546,
+        "closure": 5.364,
+        "i_start": 5.424,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_045.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-2_046",
+    "text": "חוץ מהרגיסטר *A שאר הרגיסטרים הם באותו המצב בדיוק.",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " מהרגיסטר",
+        "s": 0.28,
+        "e": 0.98,
+        "result": "suspect_a",
+        "f1": 516,
+        "f2": 1775,
+        "closure": 0.644,
+        "i_start": 0.68,
+        "frames": 7
+      },
+      {
+        "word": " הרגיסטרים",
+        "s": 2.42,
+        "e": 3.08,
+        "result": "uncertain",
+        "f1": 474,
+        "f2": 1779,
+        "closure": 2.64,
+        "i_start": 2.676,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_046.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-2_047",
+    "text": "רוצה שאעתיק את המצב של הרגיסטרים שלא השתנו?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.4,
+        "e": 2.04,
+        "result": "probable_e",
+        "f1": 447,
+        "f2": 2118,
+        "closure": 1.644,
+        "i_start": 1.668,
+        "frames": 5
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_047.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-2_047_female",
+    "text": "רוצה שאעתיק את המצב של הרגיסטרים שלא השתנו?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.66,
+        "e": 2.22,
+        "result": "probable_e",
+        "f1": 458,
+        "f2": 1947,
+        "closure": 1.856,
+        "i_start": 1.904,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_047_female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "explain-2_050",
+    "text": "רוצה שאעתיק לך את המצב של כל הרגיסטרים שלא השתנו?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 2.14,
+        "e": 2.82,
+        "result": "unresolved"
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_050.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "explain-2_050_female",
+    "text": "רוצה שאעתיק לך את המצב של כל הרגיסטרים שלא השתנו?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.92,
+        "e": 2.56,
+        "result": "probable_e",
+        "f1": 444,
+        "f2": 1922,
+        "closure": 2.164,
+        "i_start": 2.2,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/explain-2_050_female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_011__01-single",
+    "text": "ל-Register4 יש 2 כניסות: אחת בס ברוחב 4 והשנייה כניסה בודדת שהיא כניסת הבקרה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": "-Register",
+        "s": 0.16,
+        "e": 0.72,
+        "result": "uncertain",
+        "f1": 493,
+        "f2": 1977,
+        "closure": 0.416,
+        "i_start": 0.44,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_011__01-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_015__01-single",
+    "text": "ל-Register יש 2 כניסות: אחת בס ברוחב 16 והשנייה כניסה בודדת שהיא כניסת הבקרה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": "-Register",
+        "s": 0.1,
+        "e": 0.7,
+        "result": "probable_e",
+        "f1": 363,
+        "f2": 2099,
+        "closure": 0.38,
+        "i_start": 0.392,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_015__01-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_016__01-female",
+    "text": "את יכולה להשתמש ב-Register4, או לעשות את הכרטיס כמו שעשית את Register4, רק עם 16 פליפ-פלופים במקום 4.",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 0.84,
+        "e": 1.5,
+        "result": "uncertain",
+        "f1": 492,
+        "f2": 1977,
+        "closure": 1.168,
+        "i_start": 1.192,
+        "frames": 5
+      },
+      {
+        "word": " רגיסטר",
+        "s": 4.2,
+        "e": 4.7,
+        "result": "probable_e",
+        "f1": 456,
+        "f2": 1817,
+        "closure": 4.384,
+        "i_start": 4.42,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_016__01-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_016__01-male",
+    "text": "אתה יכול להשתמש ב-Register4, או לעשות את הכרטיס כמו שעשית את Register4, רק עם 16 פליפ-פלופים במקום 4.",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " ברג'יסטר",
+        "s": 0.94,
+        "e": 1.68,
+        "result": "uncertain",
+        "f1": 498,
+        "f2": 1654,
+        "closure": 1.316,
+        "i_start": 1.352,
+        "frames": 8
+      },
+      {
+        "word": " רג'יסטר",
+        "s": 4.62,
+        "e": 5.16,
+        "result": "unresolved"
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_016__01-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_018__02-shared",
+    "text": "ה-RAM4 מכיל 4 רגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.78,
+        "e": 2.48,
+        "result": "uncertain",
+        "f1": 480,
+        "f2": 1993,
+        "closure": 2.12,
+        "i_start": 2.144,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_018__02-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_018__05-shared",
+    "text": "2. כניסת הכתובת - בס של 2 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "expected_occurrences": 2,
+    "items": [],
+    "audio": "production-qa-audio/tasks-2_018__05-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_018__06-shared",
+    "text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 12.44,
+        "e": 13.04,
+        "result": "uncertain",
+        "f1": 444,
+        "f2": 1472,
+        "closure": 12.732,
+        "i_start": 12.78,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_018__06-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_018__08-shared",
+    "text": "כך שזה מתאים למספר הרגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.4,
+        "e": 2.1,
+        "result": "uncertain",
+        "f1": 447,
+        "f2": 1622,
+        "closure": 1.644,
+        "i_start": 1.704,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_018__08-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_018__09-female",
+    "text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-2_018__09-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_018__09-male",
+    "text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-2_018__09-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_019__01-shared",
+    "text": "הכרטיס צריך להכיל 4 רגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ריגיסטרים.",
+        "s": 2.04,
+        "e": 2.64,
+        "result": "probable_e",
+        "f1": 403,
+        "f2": 2146,
+        "closure": 2.236,
+        "i_start": 2.26,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_019__01-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_020__01-female",
+    "text": "אניח בשבילך את 4 הרגיסטרים בתוך המסגרת.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.48,
+        "e": 2.18,
+        "result": "probable_e",
+        "f1": 452,
+        "f2": 2203,
+        "closure": 1.712,
+        "i_start": 1.748,
+        "frames": 4
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_020__01-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_020__01-male",
+    "text": "אניח בשבילך את 4 הרגיסטרים בתוך המסגרת.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.52,
+        "e": 2.12,
+        "result": "probable_e",
+        "f1": 464,
+        "f2": 1837,
+        "closure": 1.704,
+        "i_start": 1.728,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_020__01-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_021__01-single",
+    "text": "כניסת הבקרה צריכה להגיע רק לרגיסטר אחד — זה שהכתובת מצביעה עליו.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-2_021__01-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_021__02-single",
+    "text": "כל שאר הרגיסטרים צריכים לקבל 0 בכניסת הבקרה שלהם, כדי שהמידע ששמור בהם לא ישתנה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 0.56,
+        "e": 1.28,
+        "result": "probable_e",
+        "f1": 440,
+        "f2": 1759,
+        "closure": 0.768,
+        "i_start": 0.84,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_021__02-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_022__01-single",
+    "text": "כניסת הדאטה יכולה להתחבר לכל ארבעת הרגיסטרים במקביל.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 2.78,
+        "e": 3.34,
+        "result": "suspect_a",
+        "f1": 648,
+        "f2": 1540,
+        "closure": 2.844,
+        "i_start": 2.964,
+        "frames": 5
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_022__01-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_022__02-single",
+    "text": "זה לא מפריע, כי רק הרגיסטר שכניסת הבקרה שלו היא 1 באמת ישמור את המידע.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 1.74,
+        "e": 2.32,
+        "result": "uncertain",
+        "f1": 470,
+        "f2": 1771,
+        "closure": 1.996,
+        "i_start": 2.02,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_022__02-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_024__02-female",
+    "text": "חברי אליו את היציאות של ארבעת הרגיסטרים, ואת אותו בס כתובת.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.98,
+        "e": 2.68,
+        "result": "probable_e",
+        "f1": 460,
+        "f2": 1668,
+        "closure": 2.176,
+        "i_start": 2.224,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_024__02-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_024__02-male",
+    "text": "חבר אליו את היציאות של ארבעת הרגיסטרים, ואת אותו בס כתובת.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " תרגיסטרים",
+        "s": 1.78,
+        "e": 2.6,
+        "result": "uncertain",
+        "f1": 479,
+        "f2": 2113,
+        "closure": 2.12,
+        "i_start": 2.156,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_024__02-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_025__05-shared",
+    "text": "2. כניסת הכתובת - בס של 4 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "expected_occurrences": 2,
+    "items": [],
+    "audio": "production-qa-audio/tasks-2_025__05-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_025__06-shared",
+    "text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 11.66,
+        "e": 12.32,
+        "result": "uncertain",
+        "f1": 454,
+        "f2": 1431,
+        "closure": 11.952,
+        "i_start": 11.964,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_025__06-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-2_025__08-shared",
+    "text": "כך שזה מתאים למספר הרגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים.",
+        "s": 1.52,
+        "e": 2.22,
+        "result": "probable_e",
+        "f1": 454,
+        "f2": 2083,
+        "closure": 1.788,
+        "i_start": 1.848,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_025__08-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_025__09-female",
+    "text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 2.82,
+        "e": 3.46,
+        "result": "probable_e",
+        "f1": 385,
+        "f2": 2175,
+        "closure": 3.052,
+        "i_start": 3.076,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_025__09-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-2_025__09-male",
+    "text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לאזרגיסטר",
+        "s": 2.9,
+        "e": 4.02,
+        "result": "uncertain",
+        "f1": 532,
+        "f2": 2177,
+        "closure": 3.156,
+        "i_start": 3.204,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-2_025__09-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_001__01-single",
+    "text": "ה-RAM16 הוא בדיוק אותו רעיון כמו ה-RAM4, רק שבמקום 4 רגיסטרים יש בתוכו 4 כרטיסי RAM4.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטרים",
+        "s": 4.84,
+        "e": 5.68,
+        "result": "uncertain",
+        "f1": 494,
+        "f2": 1940,
+        "closure": 5.204,
+        "i_start": 5.324,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_001__01-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_004__01-female",
+    "text": "את יכולה להחליט ששני הביטים הראשונים יקבעו את הקבוצה, ושני הביטים האחרונים יקבעו את הרגיסטר בתוך הקבוצה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 5.8,
+        "e": 6.44,
+        "result": "probable_e",
+        "f1": 457,
+        "f2": 1855,
+        "closure": 6.056,
+        "i_start": 6.104,
+        "frames": 4
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_004__01-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-3_004__01-male",
+    "text": "אתה יכול להחליט ששני הביטים הראשונים יקבעו את הקבוצה, ושני הביטים האחרונים יקבעו את הרגיסטר בתוך הקבוצה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 5.96,
+        "e": 6.54,
+        "result": "probable_e",
+        "f1": 456,
+        "f2": 1960,
+        "closure": 6.18,
+        "i_start": 6.204,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_004__01-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-3_006__03-female",
+    "text": "את רק צריכה להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז את תכתבי רק לרגיסטר שאת רוצה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 5.94,
+        "e": 6.52,
+        "result": "suspect_a",
+        "f1": 557,
+        "f2": 1632,
+        "closure": 6.124,
+        "i_start": 6.244,
+        "frames": 9
+      }
+    ],
+    "audio": "qa-round2-retakes-qa-audio/tasks-3_006__03-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_006__03-male",
+    "text": "אתה רק צריך להקפיד שביט הבקרה יהיה 0 אצל כולם חוץ מאחד ואז אתה תכתוב רק לרגיסטר שאתה רוצה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 6.3,
+        "e": 6.86,
+        "result": "uncertain",
+        "f1": 475,
+        "f2": 1605,
+        "closure": 6.58,
+        "i_start": 6.592,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_006__03-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_006__04-female",
+    "text": "בסוף את גם צריכה להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבלי את התוכן של הרגיסטר שבחרת.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 6.98,
+        "e": 7.5,
+        "result": "uncertain",
+        "f1": 468,
+        "f2": 1799,
+        "closure": 7.176,
+        "i_start": 7.212,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_006__04-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_006__04-male",
+    "text": "בסוף אתה גם צריך להתעלם ביציאות של כל כרטיסי ה-RAM4 חוץ מאחד, כך שתקבל את התוכן של הרגיסטר שבחרת.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 6.72,
+        "e": 7.46,
+        "result": "uncertain",
+        "f1": 507,
+        "f2": 2213,
+        "closure": 7.12,
+        "i_start": 7.144,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_006__04-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_007__05-shared",
+    "text": "2. כניסת הכתובת - בס של 6 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "expected_occurrences": 2,
+    "items": [],
+    "audio": "production-qa-audio/tasks-3_007__05-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_007__06-shared",
+    "text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 10.86,
+        "e": 11.46,
+        "result": "probable_e",
+        "f1": 452,
+        "f2": 1908,
+        "closure": 11.14,
+        "i_start": 11.188,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_007__06-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-3_007__08-shared",
+    "text": "כך שזה מתאים למספר הרגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.4,
+        "e": 2.08,
+        "result": "probable_e",
+        "f1": 455,
+        "f2": 2123,
+        "closure": 1.668,
+        "i_start": 1.704,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_007__08-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-3_007__09-female",
+    "text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-3_007__09-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_007__09-male",
+    "text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר.",
+        "s": 2.52,
+        "e": 3.14,
+        "result": "uncertain",
+        "f1": 466,
+        "f2": 2053,
+        "closure": 2.764,
+        "i_start": 2.8,
+        "frames": 5
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_007__09-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_009__05-shared",
+    "text": "2. כניסת הכתובת - בס של 8 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 5.28,
+        "e": 5.8,
+        "result": "uncertain",
+        "f1": 520,
+        "f2": 2017,
+        "closure": 5.512,
+        "i_start": 5.548,
+        "frames": 6
+      },
+      {
+        "word": " הרגיסטר",
+        "s": 7.68,
+        "e": 8.22,
+        "result": "unresolved"
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_009__05-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_009__06-shared",
+    "text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 11.88,
+        "e": 12.48,
+        "result": "uncertain",
+        "f1": 475,
+        "f2": 1720,
+        "closure": 12.16,
+        "i_start": 12.196,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_009__06-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_009__08-shared",
+    "text": "כך שזה מתאים למספר הרגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 1.38,
+        "e": 2.04,
+        "result": "uncertain",
+        "f1": 494,
+        "f2": 1731,
+        "closure": 1.588,
+        "i_start": 1.66,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_009__08-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_009__09-female",
+    "text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לאזרגיסטר.",
+        "s": 2.46,
+        "e": 3.48,
+        "result": "uncertain",
+        "f1": 510,
+        "f2": 2092,
+        "closure": 2.692,
+        "i_start": 2.74,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_009__09-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_009__09-male",
+    "text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר.",
+        "s": 2.66,
+        "e": 3.18,
+        "result": "probable_e",
+        "f1": 435,
+        "f2": 2064,
+        "closure": 2.772,
+        "i_start": 2.808,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_009__09-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-3_010__05-shared",
+    "text": "2. כניסת הכתובת - בס של 10 ביטים שאומר לאיזה רגיסטר אנחנו רוצים לכתוב או מאיזה רגיסטר נרצה לקרוא (לקבל את מה שכתוב שם)",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 5.22,
+        "e": 5.76,
+        "result": "probable_e",
+        "f1": 445,
+        "f2": 1871,
+        "closure": 5.44,
+        "i_start": 5.452,
+        "frames": 5
+      },
+      {
+        "word": " הרגיסטר",
+        "s": 7.84,
+        "e": 8.34,
+        "result": "uncertain",
+        "f1": 505,
+        "f2": 1569,
+        "closure": 7.928,
+        "i_start": 8.048,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_010__05-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_010__06-shared",
+    "text": "3. כניסת בקרה - כבל בודד שנכנס מלמעלה ואומר האם אנחנו רוצים לכתוב משהו היציאה: בס של 16 ביטים שמוציא את מה שכתוב ברגיסטר שבחרנו.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-3_010__06-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_010__08-shared",
+    "text": "כך שזה מתאים למספר הרגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים.",
+        "s": 1.12,
+        "e": 1.72,
+        "result": "uncertain",
+        "f1": 468,
+        "f2": 1635,
+        "closure": 1.34,
+        "i_start": 1.352,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_010__08-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_010__09-female",
+    "text": "את יכולה לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-3_010__09-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_010__09-male",
+    "text": "אתה יכול לבחור איזו כתובת מתאימה לאיזה רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר.",
+        "s": 3.08,
+        "e": 3.64,
+        "result": "uncertain",
+        "f1": 486,
+        "f2": 2164,
+        "closure": 3.264,
+        "i_start": 3.288,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_010__09-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_011__01-single",
+    "text": "זהו כרטיס זהה ל-RAM4 רק יש לו בנוסף עוד 4 יציאות המראות את התוכן של הרגיסטרים לכל מי שרוצה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 5.68,
+        "e": 6.3,
+        "result": "probable_e",
+        "f1": 450,
+        "f2": 2118,
+        "closure": 5.912,
+        "i_start": 5.936,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_011__01-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-3_011__02-single",
+    "text": "היציאות ממוספרות בשיטה הבינרית בין 00 עד 11 והן משקפות את הרגיסטרים עם הכתובות האלו.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 5.72,
+        "e": 6.36,
+        "result": "uncertain",
+        "f1": 489,
+        "f2": 1988,
+        "closure": 5.952,
+        "i_start": 6.012,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_011__02-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_014__01-female",
+    "text": "עכשיו נשאר לך להוציא את היציאות של כל הרגיסטרים ליציאות הנוספות.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 2.66,
+        "e": 3.4,
+        "result": "uncertain",
+        "f1": 467,
+        "f2": 1827,
+        "closure": 2.892,
+        "i_start": 2.916,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_014__01-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_014__01-male",
+    "text": "עכשיו נשאר לך להוציא את היציאות של כל הרגיסטרים ליציאות הנוספות.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 2.74,
+        "e": 3.44,
+        "result": "probable_e",
+        "f1": 408,
+        "f2": 2099,
+        "closure": 2.984,
+        "i_start": 3.02,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_014__01-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-3_015__01-single",
+    "text": "כרטיס זה לא מכיל רגיסטרים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטרים.",
+        "s": 1.5,
+        "e": 2.12,
+        "result": "uncertain",
+        "f1": 481,
+        "f2": 1905,
+        "closure": 1.708,
+        "i_start": 1.732,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_015__01-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-3_019__03-single",
+    "text": "1. הכתובות 000 עד 011 הן ארבעת הרגיסטרים של ה-OPorts.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 5.86,
+        "e": 6.56,
+        "result": "probable_e",
+        "f1": 443,
+        "f2": 2027,
+        "closure": 6.092,
+        "i_start": 6.14,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-3_019__03-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-4_001__04-shared",
+    "text": "1. הכתובות 0 עד 1023, הן הכתובות שהביט הראשון מבין אחד עשר הביטים האלה הוא 0, אלו הן הכתובות של הרגיסטרים הרגילים של ה-RAM1024.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטרים",
+        "s": 10.54,
+        "e": 11.12,
+        "result": "probable_e",
+        "f1": 453,
+        "f2": 1933,
+        "closure": 10.748,
+        "i_start": 10.784,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-4_001__04-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-4_005__05-single",
+    "text": "אם כניסת הבקרה היא 0, הוא מתעלם מכתובת הכתיבה ומוציא את הערך של הרגיסטר שנמצא בכתובת הקריאה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 4.92,
+        "e": 5.5,
+        "result": "probable_e",
+        "f1": 432,
+        "f2": 2059,
+        "closure": 5.14,
+        "i_start": 5.164,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-4_005__05-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-4_005__06-single",
+    "text": "אם כניסת הבקרה היא 1 הוא מתעלם מכתובת הקריאה וכותב לרגיסטר שנמצא בכתובת הכתיבה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 4.24,
+        "e": 4.82,
+        "result": "unresolved"
+      }
+    ],
+    "audio": "production-qa-audio/tasks-4_005__06-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-4_013__02-female",
+    "text": "את זוכרת שפקודת קפיצה לא יכולה להגיד למחשב לאן לקפוץ, הוא תמיד קופץ למה שכתוב לו ברגיסטר A.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 5.72,
+        "e": 6.34,
+        "result": "uncertain",
+        "f1": 481,
+        "f2": 1887,
+        "closure": 6.0,
+        "i_start": 6.048,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-4_013__02-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-4_013__02-male",
+    "text": "אתה זוכר שפקודת קפיצה לא יכולה להגיד למחשב לאן לקפוץ, הוא תמיד קופץ למה שכתוב לו ברגיסטר A.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 5.78,
+        "e": 6.36,
+        "result": "probable_e",
+        "f1": 451,
+        "f2": 1679,
+        "closure": 6.036,
+        "i_start": 6.06,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-4_013__02-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-4_014__01-female",
+    "text": "את צריכה לכתוב ברגיסטר A את מספר הפקודה אליה את רוצה לקפוץ.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 0.86,
+        "e": 1.54,
+        "result": "probable_e",
+        "f1": 461,
+        "f2": 1988,
+        "closure": 1.152,
+        "i_start": 1.164,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-4_014__01-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-4_014__01-male",
+    "text": "אתה צריך לכתוב ברגיסטר A את מספר הפקודה אליה אתה רוצה לקפוץ.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-4_014__01-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-4_014__02-shared",
+    "text": "למשל זו פקודה 1 כי התחלנו לתכנת ברגיסטר מספר 1.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 2.6,
+        "e": 3.18,
+        "result": "suspect_a",
+        "f1": 523,
+        "f2": 1307,
+        "closure": 2.748,
+        "i_start": 2.832,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-4_014__02-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-4_018__01-single",
+    "text": "פקודת קפיצה לא נושאת איתה לאן לקפוץ — המחשב תמיד קופץ למה שכתוב ברגיסטר A.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 5.46,
+        "e": 6.12,
+        "result": "probable_e",
+        "f1": 423,
+        "f2": 2105,
+        "closure": 5.776,
+        "i_start": 5.788,
+        "frames": 7
+      }
+    ],
+    "audio": "qa-round2-retakes-qa-audio/tasks-4_018__01-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-5_001__01-female",
+    "text": "את זוכרת, את צריכה קודם לקבוע את רגיסטר A כך שיכיל את הכתובת של Out0 ואז לשנות את הערך של Out0.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ריגיסטר",
+        "s": 2.56,
+        "e": 3.12,
+        "result": "uncertain",
+        "f1": 473,
+        "f2": 2049,
+        "closure": 2.612,
+        "i_start": 2.732,
+        "frames": 4
+      }
+    ],
+    "audio": "production-qa-audio/tasks-5_001__01-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-5_001__01-male",
+    "text": "אתה זוכר, אתה צריך קודם לקבוע את רגיסטר A כך שיכיל את הכתובת של Out0 ואז לשנות את הערך של Out0.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 2.52,
+        "e": 3.14,
+        "result": "probable_e",
+        "f1": 423,
+        "f2": 2066,
+        "closure": 2.74,
+        "i_start": 2.764,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-5_001__01-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-5_001__02-female",
+    "text": "את לא יכולה לבנות על זה שהתוכן ברגיסטר A כבר נכון, כי המחשב יכול להגיע לשורה הזאת מספר פעמים, וכל פעם במצב אחר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 2.0,
+        "e": 2.62,
+        "result": "probable_e",
+        "f1": 440,
+        "f2": 1808,
+        "closure": 2.256,
+        "i_start": 2.304,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-5_001__02-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-5_001__02-male",
+    "text": "אתה לא יכול לבנות על זה שהתוכן ברגיסטר A כבר נכון, כי המחשב יכול להגיע לשורה הזאת מספר פעמים, וכל פעם במצב אחר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " ברגיסטר",
+        "s": 2.28,
+        "e": 3.0,
+        "result": "probable_e",
+        "f1": 449,
+        "f2": 2010,
+        "closure": 2.584,
+        "i_start": 2.656,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-5_001__02-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-5_002__01-female",
+    "text": "את יכולה לשנות את הערך של Out0 בפקודה אחת, אבל אם את מסתבכת עם זה, את יכולה קודם להעביר את הערך של Out0 לרגיסטר D ואז לטפל בו שם, ובסוף להחזיר אותו חזרה ל-Out0.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 8.48,
+        "e": 9.18,
+        "result": "probable_e",
+        "f1": 431,
+        "f2": 1779,
+        "closure": 8.832,
+        "i_start": 8.844,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-5_002__01-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-5_002__01-male",
+    "text": "אתה יכול לשנות את הערך של Out0 בפקודה אחת, אבל אם אתה מסתבך עם זה, אתה יכול קודם להעביר את הערך של Out0 לרגיסטר D ואז לטפל בו שם, ובסוף להחזיר אותו חזרה ל-Out0.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 8.32,
+        "e": 9.1,
+        "result": "probable_e",
+        "f1": 423,
+        "f2": 1783,
+        "closure": 8.72,
+        "i_start": 8.768,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-5_002__01-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-7_038__01-female",
+    "text": "תחשבי על הכניסה של הרגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 1.12,
+        "e": 1.74,
+        "result": "uncertain",
+        "f1": 532,
+        "f2": 2019,
+        "closure": 1.352,
+        "i_start": 1.376,
+        "frames": 9
+      }
+    ],
+    "audio": "qa-round2-retakes-qa-audio/tasks-7_038__01-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-7_038__01-male",
+    "text": "תחשוב על הכניסה של הרגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר.",
+        "s": 1.14,
+        "e": 1.82,
+        "result": "probable_e",
+        "f1": 465,
+        "f2": 2027,
+        "closure": 1.396,
+        "i_start": 1.42,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-7_038__01-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-7_042__01-single",
+    "text": "אחת האפשרויות היא ריקה (רגיסטר של אפסים), זה מה שקורה אם הריסט הוא 1.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטרי",
+        "s": 1.8,
+        "e": 2.2,
+        "result": "probable_e",
+        "f1": 432,
+        "f2": 1768,
+        "closure": 1.936,
+        "i_start": 1.984,
+        "frames": 7
+      }
+    ],
+    "audio": "qa-round2-retakes-qa-audio/tasks-7_042__01-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_001__11-shared",
+    "text": "1. התוכן של רגיסטר A - בס של 16 ביטים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 1.84,
+        "e": 2.38,
+        "result": "probable_e",
+        "f1": 450,
+        "f2": 1669,
+        "closure": 2.0,
+        "i_start": 2.012,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_001__11-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_001__13-shared",
+    "text": "2. התוכן של רגיסטר PC - בס של 16 ביטים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 1.5,
+        "e": 2.24,
+        "result": "probable_e",
+        "f1": 464,
+        "f2": 1996,
+        "closure": 1.84,
+        "i_start": 1.876,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_001__13-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_009__06-single",
+    "text": "אלו הם הפורטים של הזיכרון, שמאפשרים לנו לכתוב ולקרוא לרגיסטרים המיוחדים בזיכרון.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטרים",
+        "s": 4.04,
+        "e": 4.7,
+        "result": "probable_e",
+        "f1": 419,
+        "f2": 1992,
+        "closure": 4.32,
+        "i_start": 4.356,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_009__06-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_009__07-single",
+    "text": "יש לו גם כניסת reset שמאפשרת לנו לאפס את הרגיסטר PC ובכך לגרום למחשב להתחיל לבצע את רשימת הפקודות מהתחלה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 3.2,
+        "e": 3.72,
+        "result": "suspect_a",
+        "f1": 612,
+        "f2": 1704,
+        "closure": 3.288,
+        "i_start": 3.348,
+        "frames": 4
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_009__07-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-8_012__01-single",
+    "text": "ה-PC0 הוא רגיסטר שמכיל בכל רגע את הכתובת בזיכרון התוכנה בה נמצאת הפקודה שאנחנו מבצעים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 1.52,
+        "e": 2.04,
+        "result": "probable_e",
+        "f1": 437,
+        "f2": 1832,
+        "closure": 1.704,
+        "i_start": 1.74,
+        "frames": 5
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_012__01-single.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_016__01-shared",
+    "text": "ה-PC0 הוא קודם כל רגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 2.12,
+        "e": 2.74,
+        "result": "probable_e",
+        "f1": 403,
+        "f2": 2068,
+        "closure": 2.352,
+        "i_start": 2.376,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_016__01-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_016__02-female",
+    "text": "הכניסי לתוכו רגיסטר ואז תחשבי איך את מפעילה אותו נכון.",
+    "expected_occurrences": 1,
+    "items": [],
+    "audio": "production-qa-audio/tasks-8_016__02-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-8_016__02-male",
+    "text": "הכנס לתוכו רגיסטר ואז תחשוב איך אתה מפעיל אותו נכון.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 0.96,
+        "e": 1.68,
+        "result": "probable_e",
+        "f1": 388,
+        "f2": 1863,
+        "closure": 1.132,
+        "i_start": 1.156,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_016__02-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_017__01-shared",
+    "text": "ה-PC0 כל הזמן משתנה, לכן אנחנו צריכים כל הזמן לכתוב משהו לרגיסטר.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר.",
+        "s": 4.72,
+        "e": 5.38,
+        "result": "uncertain",
+        "f1": 488,
+        "f2": 1591,
+        "closure": 4.964,
+        "i_start": 5.024,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_017__01-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-8_018__02-female",
+    "text": "תחשבי מה את צריכה להכניס לרגיסטר?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר?",
+        "s": 1.58,
+        "e": 2.22,
+        "result": "probable_e",
+        "f1": 458,
+        "f2": 1882,
+        "closure": 1.824,
+        "i_start": 1.836,
+        "frames": 8
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_018__02-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_018__02-male",
+    "text": "תחשוב מה אתה צריך להכניס לרגיסטר?",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר",
+        "s": 1.52,
+        "e": 2.16,
+        "result": "probable_e",
+        "f1": 450,
+        "f2": 1724,
+        "closure": 1.764,
+        "i_start": 1.8,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_018__02-male.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_020__01-female",
+    "text": "אם טיפלת בהוספת 1 לרגיסטר עכשיו צריך לטפל בריסט.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר,",
+        "s": 1.44,
+        "e": 2.3,
+        "result": "suspect_a",
+        "f1": 537,
+        "f2": 1919,
+        "closure": 1.816,
+        "i_start": 1.864,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_020__01-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-8_020__01-male",
+    "text": "אם טיפלת בהוספת 1 לרגיסטר עכשיו צריך לטפל בריסט.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטר,",
+        "s": 1.64,
+        "e": 2.4,
+        "result": "suspect_a",
+        "f1": 628,
+        "f2": 1639,
+        "closure": 1.776,
+        "i_start": 1.884,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_020__01-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-8_020__02-shared",
+    "text": "הכניסה של הרגיסטר היא לא תמיד היציאה שלו ועוד 1.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 0.8,
+        "e": 1.68,
+        "result": "probable_e",
+        "f1": 457,
+        "f2": 2381,
+        "closure": 1.056,
+        "i_start": 1.08,
+        "frames": 5
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_020__02-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-8_027__10-shared",
+    "text": "1. התוכן של רגיסטר A - בס של 16 ביטים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 1.6,
+        "e": 2.12,
+        "result": "unresolved"
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_027__10-shared.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-8_027__12-shared",
+    "text": "2. התוכן של רגיסטר PC - בס של 16 ביטים.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 1.64,
+        "e": 2.2,
+        "result": "probable_e",
+        "f1": 458,
+        "f2": 1828,
+        "closure": 1.836,
+        "i_start": 1.86,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-8_027__12-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-9_001__01-shared",
+    "text": "ה-CPU0 מורכב מ-3 חלקים: ה-ALU, הרגיסטרים ויחידת הבקרה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הריגיסטרים",
+        "s": 4.28,
+        "e": 5.12,
+        "result": "probable_e",
+        "f1": 406,
+        "f2": 2043,
+        "closure": 4.644,
+        "i_start": 4.692,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_001__01-shared.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-9_002__01-female",
+    "text": "את צריכה 2 רגיסטרים רגילים ואת הרגיסטר PC.",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " רגיסטרים",
+        "s": 0.8,
+        "e": 1.4,
+        "result": "probable_e",
+        "f1": 434,
+        "f2": 2215,
+        "closure": 1.02,
+        "i_start": 1.044,
+        "frames": 5
+      },
+      {
+        "word": " הרגיסטר",
+        "s": 2.54,
+        "e": 3.06,
+        "result": "probable_e",
+        "f1": 443,
+        "f2": 1829,
+        "closure": 2.736,
+        "i_start": 2.76,
+        "frames": 7
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_002__01-female.wav",
+    "needs_retake": false
+  },
+  {
+    "id": "tasks-9_002__01-male",
+    "text": "אתה צריך 2 רגיסטרים רגילים ואת הרגיסטר PC.",
+    "expected_occurrences": 2,
+    "items": [
+      {
+        "word": " רגיסטרים",
+        "s": 0.9,
+        "e": 1.44,
+        "result": "probable_e",
+        "f1": 435,
+        "f2": 1793,
+        "closure": 1.06,
+        "i_start": 1.096,
+        "frames": 9
+      },
+      {
+        "word": " הרגיסטר",
+        "s": 2.66,
+        "e": 3.14,
+        "result": "unresolved"
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_002__01-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-9_007__01-female",
+    "text": "שימי לב: הרגיסטר העליון הוא D והתחתון הוא A.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 1.08,
+        "e": 1.68,
+        "result": "suspect_a",
+        "f1": 1141,
+        "f2": 1776,
+        "closure": 1.204,
+        "i_start": 1.276,
+        "frames": 4
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_007__01-female.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-9_007__01-male",
+    "text": "שים לב: הרגיסטר העליון הוא D והתחתון הוא A.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 1.14,
+        "e": 1.82,
+        "result": "suspect_a",
+        "f1": 973,
+        "f2": 1637,
+        "closure": 1.348,
+        "i_start": 1.432,
+        "frames": 4
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_007__01-male.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-9_015__03-single",
+    "text": "אלו הם הפורטים של הזיכרון, שמאפשרים לנו לכתוב ולקרוא לרגיסטרים המיוחדים בזיכרון.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " לרגיסטרים",
+        "s": 4.24,
+        "e": 4.98,
+        "result": "suspect_a",
+        "f1": 603,
+        "f2": 1851,
+        "closure": 4.676,
+        "i_start": 4.712,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_015__03-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-9_015__04-single",
+    "text": "יש לו גם כניסת reset שמאפשרת לנו לאפס את הרגיסטר PC0 ובכך לגרום למחשב להתחיל לבצע את רשימת הפקודות מהתחלה.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 3.22,
+        "e": 3.72,
+        "result": "uncertain",
+        "f1": 469,
+        "f2": 1920,
+        "closure": 3.404,
+        "i_start": 3.428,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_015__04-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-9_019__02-single",
+    "text": "הוא גם צריך את התוכן של הרגיסטר בזיכרון שהוא עובד עליו.",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " הרגיסטר",
+        "s": 1.54,
+        "e": 2.16,
+        "result": "suspect_a",
+        "f1": 555,
+        "f2": 1504,
+        "closure": 1.652,
+        "i_start": 1.76,
+        "frames": 9
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_019__02-single.wav",
+    "needs_retake": true
+  },
+  {
+    "id": "tasks-9_029__01-single",
+    "text": "D הוא הכניסה הראשונה של ה-ALU (כי היא תמיד תהיה התוכן של רגיסטר D).",
+    "expected_occurrences": 1,
+    "items": [
+      {
+        "word": " רגיסטר",
+        "s": 4.38,
+        "e": 4.88,
+        "result": "probable_e",
+        "f1": 401,
+        "f2": 1853,
+        "closure": 4.576,
+        "i_start": 4.6,
+        "frames": 6
+      }
+    ],
+    "audio": "production-qa-audio/tasks-9_029__01-single.wav",
+    "needs_retake": false
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "scope": "Candidate alternatives, not yet accepted; preserve originals and compare",
+  "total": 40,
+  "groups": [
+    {
+      "group": "solutions-1",
+      "batch": "solutions-1-qa-retakes-p03-p05",
+      "count": 5,
+      "names": [
+        "solutions-1_026__01-single.wav",
+        "solutions-1_035__01-single.wav",
+        "solutions-1_048__02-single.wav",
+        "solutions-1_049__01-single.wav",
+        "solutions-1_051__01-single.wav"
+      ]
+    },
+    {
+      "group": "hints-2",
+      "batch": "hints-2-final-qa-retakes",
+      "count": 3,
+      "names": [
+        "hints-2_033__02-male.wav",
+        "hints-2_008__03-male.wav",
+        "hints-2_027__01-shared.wav"
+      ]
+    },
+    {
+      "group": "hints-4",
+      "batch": "hints-4-final-qa-retakes",
+      "count": 3,
+      "names": [
+        "hints-4_007__01-male.wav",
+        "hints-4_014__03-male.wav",
+        "hints-4_003__01-male.wav"
+      ]
+    },
+    {
+      "group": "tasks-10",
+      "batch": "tasks-10-bus-retake",
+      "count": 1,
+      "names": [
+        "tasks-10_015__01-male.wav"
+      ]
+    },
+    {
+      "group": "hints-1",
+      "batch": "hints-1-card-name-retake",
+      "count": 1,
+      "names": [
+        "hints-1_040__01-female.wav"
+      ]
+    },
+    {
+      "group": "solutions-2",
+      "batch": "solutions-2-final-qa-retakes",
+      "count": 5,
+      "names": [
+        "solutions-2_003__02-shared.wav",
+        "solutions-2_004__02-single.wav",
+        "solutions-2_006__01-single.wav",
+        "solutions-2_007__01-single.wav",
+        "solutions-2_043__02-single.wav"
+      ]
+    },
+    {
+      "group": "hints-3",
+      "batch": "hints-3-wording-retakes",
+      "count": 2,
+      "names": [
+        "hints-3_006__01-shared.wav",
+        "hints-3_017__01-female.wav"
+      ]
+    },
+    {
+      "group": "tasks-11",
+      "batch": "tasks-11-number-retake",
+      "count": 1,
+      "names": [
+        "tasks-11_040__01-single.wav"
+      ]
+    },
+    {
+      "group": "solutions-3",
+      "batch": "solutions-3-final-qa-retakes",
+      "count": 3,
+      "names": [
+        "solutions-3_012__01-single.wav",
+        "solutions-3_031__02-single.wav",
+        "solutions-3_047__02-single.wav"
+      ]
+    },
+    {
+      "group": "solutions-4",
+      "batch": "solutions-4-final-qa-retakes",
+      "count": 3,
+      "names": [
+        "solutions-4_029__01-single.wav",
+        "solutions-4_038__02-single.wav",
+        "solutions-4_039__03-single.wav"
+      ]
+    },
+    {
+      "group": "solutions-5",
+      "batch": "solutions-5-wording-retakes",
+      "count": 3,
+      "names": [
+        "solutions-5_006__01-single.wav",
+        "solutions-5_023__01-single.wav",
+        "solutions-5_025__01-single.wav"
+      ]
+    },
+    {
+      "group": "tests",
+      "batch": "tests-port-retakes",
+      "count": 2,
+      "names": [
+        "tests_005__01-single.wav",
+        "tests_007__01-single.wav"
+      ]
+    },
+    {
+      "group": "messages-1",
+      "batch": "messages-1-label-retakes",
+      "count": 5,
+      "names": [
+        "messages-1_019__01-single.wav",
+        "messages-1_026__01-single.wav",
+        "messages-1_033__01-single.wav",
+        "messages-1_042__01-single.wav",
+        "messages-1_062__01-single.wav"
+      ]
+    },
+    {
+      "group": "messages-2",
+      "batch": "messages-2-wording-retakes",
+      "count": 3,
+      "names": [
+        "messages-2_063__01-single.wav",
+        "messages-2_065__01-male.wav",
+        "messages-2_065__01-female.wav"
+      ]
+    }
+  ]
+}

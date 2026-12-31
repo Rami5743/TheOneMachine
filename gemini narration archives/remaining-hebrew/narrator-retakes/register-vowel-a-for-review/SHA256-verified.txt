@@ -1,0 +1,3 @@
+fe712b89862b858c2b2771851fdfd053ff231d26c1991ca14e30cb2a6b7eb9a3  register-vowel-a-part03.zip
+a1f750b5f693253dc0e248ffe3fe42fa9823ee6004cda107c779da24a62abded  register-vowel-a-part01.zip
+46132d3800b9b32f95e873fc0941b6d23d917ae5257211b7ccd393292c114cd3  register-vowel-a-part02.zip

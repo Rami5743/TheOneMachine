@@ -1,0 +1,13 @@
+[
+  {
+    "id": "tasks-11_026_female",
+    "source_text": "כל אחת מהאפשרויות האלה אומרת ששני דברים שונים צריכים להתקיים. יש לך כרטיס שבודק האם שני דברים שונים מתקיימים.",
+    "to": "שחקנית",
+    "supplemental_gender": false,
+    "requires_display_form_check": false,
+    "sentences": [
+      "tasks-11_026__01-male",
+      "tasks-11_026__02-female"
+    ]
+  }
+]

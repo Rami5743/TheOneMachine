@@ -348,6 +348,8 @@ window.I18N_EN = {
 "הבנת?": "Got it?",
 "הקודם": "Previous",
 "השתק סאונד": "Mute sound",
+"נגן": "Play",
+"הפסק": "Pause",
 "הפעל סאונד": "Unmute sound",
 "חזרה לתפריט ההסברים": "Back to the Explanations menu",
 "שערים פשוטים": "Simple gates",

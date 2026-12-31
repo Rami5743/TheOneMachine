@@ -1,0 +1,20 @@
+[
+  {
+    "batch": "tasks-11-calculator-supplement-p01",
+    "wav": "tasks-11-calculator-supplement_heading__01-single.wav",
+    "duration": 1.26,
+    "cosine_to_robust_centroid": 0.41907
+  },
+  {
+    "batch": "tasks-11-calculator-supplement-p01",
+    "wav": "tasks-11-calculator-supplement_op1__01-single.wav",
+    "duration": 3.95,
+    "cosine_to_robust_centroid": 0.73256
+  },
+  {
+    "batch": "tasks-11-calculator-supplement-p01",
+    "wav": "tasks-11-calculator-supplement_op3__01-single.wav",
+    "duration": 4.92,
+    "cosine_to_robust_centroid": 0.64968
+  }
+]

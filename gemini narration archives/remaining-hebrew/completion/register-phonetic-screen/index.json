@@ -1,0 +1,250 @@
+{
+  "scope": "Approximate context-based acoustic tracks, ASR word boundaries do not identify first vowel precisely; no automatic vowel/stress verdict. Only transcribed tokens tracked, other register occurrences may not be recognized by ASR.",
+  "count": 63,
+  "unprefixed_initial_region_summary": [
+    {
+      "batch": "solutions-1-p01-p02",
+      "wav": "solutions-1_014__01-single.wav",
+      "token": " רגיסטר",
+      "start": 0.72,
+      "frames": 5,
+      "f1_median": 457,
+      "f2_median": 1475
+    },
+    {
+      "batch": "solutions-1-p01-p02",
+      "wav": "solutions-1_014__01-single.wav",
+      "token": " רגיסטר",
+      "start": 2.42,
+      "frames": 6,
+      "f1_median": 432,
+      "f2_median": 1794.5
+    },
+    {
+      "batch": "solutions-1-p01-p02",
+      "wav": "solutions-1_022__01-single.wav",
+      "token": " רגיסטר",
+      "start": 1.9,
+      "frames": 7,
+      "f1_median": 484,
+      "f2_median": 2017
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_034__01-single.wav",
+      "token": " רגיסטר",
+      "start": 0,
+      "frames": 5,
+      "f1_median": 420,
+      "f2_median": 1795
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_037__02-single.wav",
+      "token": " רגיסטרים",
+      "start": 5.9,
+      "frames": 7,
+      "f1_median": 498,
+      "f2_median": 1787
+    },
+    {
+      "batch": "solutions-1-p03-p05",
+      "wav": "solutions-1_042__03-single.wav",
+      "token": " רגיסטר",
+      "start": 1.06,
+      "frames": 7,
+      "f1_median": 417,
+      "f2_median": 1697
+    },
+    {
+      "batch": "solutions-1-qa-retakes-p01-p02",
+      "wav": "solutions-1_015__02-single.wav",
+      "token": " רגיסטר",
+      "start": 1,
+      "frames": 6,
+      "f1_median": 475,
+      "f2_median": 1960.5
+    },
+    {
+      "batch": "solutions-2-p01-p02",
+      "wav": "solutions-2_020__01-single.wav",
+      "token": " רגיסטר",
+      "start": 2.84,
+      "frames": 7,
+      "f1_median": 454,
+      "f2_median": 1481
+    },
+    {
+      "batch": "solutions-2-p01-p02",
+      "wav": "solutions-2_021__01-single.wav",
+      "token": " רגיסטרים.",
+      "start": 1.18,
+      "frames": 7,
+      "f1_median": 498,
+      "f2_median": 1584
+    },
+    {
+      "batch": "solutions-2-p01-p02",
+      "wav": "solutions-2_024__01-single.wav",
+      "token": " רגיסטר",
+      "start": 4,
+      "frames": 7,
+      "f1_median": 425,
+      "f2_median": 1759
+    },
+    {
+      "batch": "solutions-2-p03-p04",
+      "wav": "solutions-2_026__01-single.wav",
+      "token": " רגיסטרים",
+      "start": 4.8,
+      "frames": 3,
+      "f1_median": 473,
+      "f2_median": 1316
+    },
+    {
+      "batch": "tasks-10-p01",
+      "wav": "tasks-10_007__03-male.wav",
+      "token": " רגיסטר",
+      "start": 3.06,
+      "frames": 6,
+      "f1_median": 408,
+      "f2_median": 1996
+    },
+    {
+      "batch": "tasks-10-p01",
+      "wav": "tasks-10_009__01-single.wav",
+      "token": " רגיסטר",
+      "start": 5.42,
+      "frames": 5,
+      "f1_median": 452,
+      "f2_median": 1820
+    },
+    {
+      "batch": "tasks-10-p01",
+      "wav": "tasks-10_009__01-single.wav",
+      "token": " רגיסטר",
+      "start": 7.84,
+      "frames": 5,
+      "f1_median": 466,
+      "f2_median": 2110
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "wav": "tasks-10_014__01-single.wav",
+      "token": " רגיסטר",
+      "start": 8.26,
+      "frames": 7,
+      "f1_median": 496,
+      "f2_median": 1871
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "wav": "tasks-10_020__01-single.wav",
+      "token": " רגיסטר",
+      "start": 5.3,
+      "frames": 7,
+      "f1_median": 467,
+      "f2_median": 1900
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "wav": "tasks-10_020__01-single.wav",
+      "token": " רגיסטר",
+      "start": 7.88,
+      "frames": 7,
+      "f1_median": 501,
+      "f2_median": 2240
+    },
+    {
+      "batch": "tasks-10-p02-p03",
+      "wav": "tasks-10_022__01-single.wav",
+      "token": " רגיסטרים",
+      "start": 1.8,
+      "frames": 7,
+      "f1_median": 388,
+      "f2_median": 1604
+    },
+    {
+      "batch": "tasks-10-p04-and-retakes",
+      "wav": "tasks-10_007__03-female.wav",
+      "token": " רגיסטר.",
+      "start": 3.32,
+      "frames": 7,
+      "f1_median": 469,
+      "f2_median": 2336
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_014__01-single.wav",
+      "token": " רגיסטר",
+      "start": 5.1,
+      "frames": 7,
+      "f1_median": 506,
+      "f2_median": 1800
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_014__01-single.wav",
+      "token": " רגיסטר",
+      "start": 7.94,
+      "frames": 6,
+      "f1_median": 469.5,
+      "f2_median": 1832
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_017__01-single.wav",
+      "token": " רגיסטר",
+      "start": 4.92,
+      "frames": 7,
+      "f1_median": 449,
+      "f2_median": 2150
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_017__01-single.wav",
+      "token": " רגיסטר",
+      "start": 7.6,
+      "frames": 6,
+      "f1_median": 388.5,
+      "f2_median": 2113.5
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_020__01-single.wav",
+      "token": " רגיסטר",
+      "start": 4.98,
+      "frames": 5,
+      "f1_median": 404,
+      "f2_median": 2123
+    },
+    {
+      "batch": "tasks-10-qa2-retakes",
+      "wav": "tasks-10_020__01-single.wav",
+      "token": " רגיסטר",
+      "start": 7.66,
+      "frames": 6,
+      "f1_median": 458,
+      "f2_median": 2118
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "wav": "tasks-11_040__01-single.wav",
+      "token": " רגיסטר",
+      "start": 1.72,
+      "frames": 7,
+      "f1_median": 424,
+      "f2_median": 1762
+    },
+    {
+      "batch": "tasks-11-p03-p05",
+      "wav": "tasks-11_041__01-single.wav",
+      "token": " רגיסטר",
+      "start": 2.14,
+      "frames": 7,
+      "f1_median": 461,
+      "f2_median": 1643
+    }
+  ],
+  "interpretation": "27 measured unprefixed register-token initial regions have F1 medians in the approximate mid-vowel range 388–506 Hz. Compatible with an e-like vowel; not proof of correct pronunciation: ASR token boundaries, adjacent consonants and narrator-specific vowel space may alter values. No assessment of unrecognized tokens, prefixed forms, stress or hard/soft g from these values."
+}

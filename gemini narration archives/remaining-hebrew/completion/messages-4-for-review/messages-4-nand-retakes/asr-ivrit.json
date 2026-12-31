@@ -1,0 +1,52 @@
+[
+  {
+    "wav": "messages-4_059__01-female.wav",
+    "text": "לחצי על ננד.",
+    "words": [
+      {
+        "word": " לחצי",
+        "start": 0,
+        "end": 0.56,
+        "prob": 0.942115306854248
+      },
+      {
+        "word": " על",
+        "start": 0.56,
+        "end": 0.84,
+        "prob": 0.9238479733467102
+      },
+      {
+        "word": " ננד.",
+        "start": 0.84,
+        "end": 1.28,
+        "prob": 0.9931207696596781
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  },
+  {
+    "wav": "messages-4_059__01-male.wav",
+    "text": "‫לחץ על ננד.",
+    "words": [
+      {
+        "word": " ‫לחץ",
+        "start": 0,
+        "end": 0.54,
+        "prob": 0.8007657490670681
+      },
+      {
+        "word": " על",
+        "start": 0.54,
+        "end": 0.78,
+        "prob": 0.9991723299026489
+      },
+      {
+        "word": " ננד.",
+        "start": 0.78,
+        "end": 1.24,
+        "prob": 0.9852805534998575
+      }
+    ],
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2"
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "batch": "messages-4-p01-p02",
+  "expected": 51,
+  "available": 51,
+  "missing": [],
+  "unexpected": [],
+  "wav": {
+    "messages-4_038__03-single.wav": {
+      "sha256": "50db933f6b3574b2ce49bbdd5b1632b46b60a0cf0b3b91e92b2e05993a5ea69d",
+      "bytes": 266924,
+      "duration": 5.56,
+      "peak": 0.83245849609375,
+      "rms": 0.15473802387714386
+    },
+    "messages-4_038__04-single.wav": {
+      "sha256": "023d7b3b0e8670d17e31a9642bdd0d973898d8f8eeea0d3408fe5b6d0ed0bfe5",
+      "bytes": 700364,
+      "duration": 14.59,
+      "peak": 0.884735107421875,
+      "rms": 0.15279945731163025
+    },
+    "messages-4_039__01-single.wav": {
+      "sha256": "2f91a4d1b6d0d70c40b48771b1ec2b168a0ca19ba8218d0a2d0534b5d488fa2f",
+      "bytes": 463244,
+      "duration": 9.65,
+      "peak": 0.8330078125,
+      "rms": 0.14026525616645813
+    },
+    "messages-4_029__01-single.wav": {
+      "sha256": "5ef27c4b77ce017d4e996f839a1b73ac72f24e5a8ce40688244440c1d99a5ccb",
+      "bytes": 98924,
+      "duration": 2.06,
+      "peak": 0.826324462890625,
+      "rms": 0.14760634303092957
+    },
+    "messages-4_030__01-single.wav": {
+      "sha256": "39b76fa981aaeb946d44e4ef1fbe8d21df3af5410fcec4a971bbb684e3caf5b1",
+      "bytes": 105164,
+      "duration": 2.19,
+      "peak": 0.8145751953125,
+      "rms": 0.13670825958251953
+    },
+    "messages-4_031__01-single.wav": {
+      "sha256": "cef0a1dbd8fe9049a2ad3756dc585d8e642c78ebc36ce00737e6c8a0dc553d3b",
+      "bytes": 485804,
+      "duration": 10.12,
+      "peak": 0.81072998046875,
+      "rms": 0.14664694666862488
+    },
+    "messages-4_032__01-single.wav": {
+      "sha256": "29a72a8e0c3c5ea11045ccc024ac6876f47e92bfc6fd24e1302457ff9a90860a",
+      "bytes": 251564,
+      "duration": 5.24,
+      "peak": 0.816253662109375,
+      "rms": 0.15596723556518555
+    },
+    "messages-4_033__01-single.wav": {
+      "sha256": "880be25fb4baa770dda3945b5bad8b26bf10279cc07af316e187f71fb2701b76",
+      "bytes": 521804,
+      "duration": 10.87,
+      "peak": 0.865570068359375,
+      "rms": 0.13395802676677704
+    },
+    "messages-4_034__01-single.wav": {
+      "sha256": "c213092e4830ea0235c52a1b081d310f13925a9692143e6bdcfea291ec008fc5",
+      "bytes": 219884,
+      "duration": 4.58,
+      "peak": 0.845855712890625,
+      "rms": 0.12722280621528625
+    },
+    "messages-4_034__02-single.wav": {
+      "sha256": "2a24b44c2b32883ab60e8bf65ba074800789f5468aa844720eef665974d663c0",
+      "bytes": 322124,
+      "duration": 6.71,
+      "peak": 0.878082275390625,
+      "rms": 0.15021120011806488
+    },
+    "messages-4_018__01-single.wav": {
+      "sha256": "d95714890e48cfe4ed8c224a4e67014c47503296a82ba89c6ca44b53e1600e8c",
+      "bytes": 233804,
+      "duration": 4.87,
+      "peak": 0.89263916015625,
+      "rms": 0.17489378154277802
+    },
+    "messages-4_019__01-single.wav": {
+      "sha256": "45b244382f21f3f513cfe5354526803c66f4c9d7bdea65df460076e44bf7c484",
+      "bytes": 387884,
+      "duration": 8.08,
+      "peak": 0.876190185546875,
+      "rms": 0.15898746252059937
+    },
+    "messages-4_020__01-single.wav": {
+      "sha256": "7918f4b408552048845d8fde6983e4582c30666042d4c92acd7e9e9dfbcfb6ab",
+      "bytes": 75404,
+      "duration": 1.57,
+      "peak": 0.86614990234375,
+      "rms": 0.16238969564437866
+    },
+    "messages-4_020__02-single.wav": {
+      "sha256": "7a2a610dba966bb29335a62a1b3c01e3746ecec0a7b4433062bb8a0d8264c709",
+      "bytes": 149804,
+      "duration": 3.12,
+      "peak": 0.832183837890625,
+      "rms": 0.17013397812843323
+    },
+    "messages-4_021__01-single.wav": {
+      "sha256": "7c74a7a3a872fea564f935ef29598e4e24795a31909e9b3fd10457ce1bbdad91",
+      "bytes": 81644,
+      "duration": 1.7,
+      "peak": 0.813018798828125,
+      "rms": 0.13528652489185333
+    },
+    "messages-4_022__01-single.wav": {
+      "sha256": "fb03cd9f2e921beba55ef2706cffe7b93de0040ac5a7c6a1accab711dd2d04a5",
+      "bytes": 78284,
+      "duration": 1.63,
+      "peak": 0.802520751953125,
+      "rms": 0.17585498094558716
+    },
+    "messages-4_023__01-single.wav": {
+      "sha256": "ae04e9aef4b93dc742f3812efa9a03256a598218fed13f9ae9370483b364bf66",
+      "bytes": 75884,
+      "duration": 1.58,
+      "peak": 0.867645263671875,
+      "rms": 0.21362897753715515
+    },
+    "messages-4_024__01-single.wav": {
+      "sha256": "4db788798c29d8a2b1911548039a0d9ef89f19ace2f22abddc140f417a5a3068",
+      "bytes": 102284,
+      "duration": 2.13,
+      "peak": 0.820068359375,
+      "rms": 0.16364127397537231
+    },
+    "messages-4_025__01-single.wav": {
+      "sha256": "81888e1f35a2bbc2b9042b241457c738dcb6376a67ccff380f086d0b97a24575",
+      "bytes": 146924,
+      "duration": 3.06,
+      "peak": 0.8748779296875,
+      "rms": 0.14866113662719727
+    },
+    "messages-4_025__02-single.wav": {
+      "sha256": "c543b7283017bde08960042edb68010a3c08b0b116ca540c3dfeb967ea6664a6",
+      "bytes": 482444,
+      "duration": 10.05,
+      "peak": 0.833404541015625,
+      "rms": 0.123415008187294
+    },
+    "messages-4_026__02-single.wav": {
+      "sha256": "64710aba861f4e938c39c59828a6671a013bc21d8b03e256d2db7c8215f4639a",
+      "bytes": 403724,
+      "duration": 8.41,
+      "peak": 0.86602783203125,
+      "rms": 0.14118070900440216
+    },
+    "messages-4_027__01-single.wav": {
+      "sha256": "d2249be2dd370ca038291e86e2ac487868b510b2675fe2f29c2322b6253836c1",
+      "bytes": 102764,
+      "duration": 2.14,
+      "peak": 0.87078857421875,
+      "rms": 0.18625180423259735
+    },
+    "messages-4_028__01-single.wav": {
+      "sha256": "571c58cb41803606429f0bba826b7fd709fa025c3d506f1497530e19a76f4293",
+      "bytes": 109004,
+      "duration": 2.27,
+      "peak": 0.83599853515625,
+      "rms": 0.17953768372535706
+    },
+    "messages-4_009__04-single.wav": {
+      "sha256": "6a0670917cb0f278663f07e9090c1f635743f514e946f1f05927bdb3d2c01572",
+      "bytes": 530444,
+      "duration": 11.05,
+      "peak": 0.88201904296875,
+      "rms": 0.15580055117607117
+    },
+    "messages-4_010__01-single.wav": {
+      "sha256": "e3b10998f72ef250255516ebd79c74e35ce0525354519537fba6c0c2ead698c7",
+      "bytes": 216044,
+      "duration": 4.5,
+      "peak": 0.858123779296875,
+      "rms": 0.14161793887615204
+    },
+    "messages-4_011__01-single.wav": {
+      "sha256": "c494fce758c32978bf9f33f81e27ee90715fccd43959a2102de978148dda50e9",
+      "bytes": 95564,
+      "duration": 1.99,
+      "peak": 0.839111328125,
+      "rms": 0.19587856531143188
+    },
+    "messages-4_012__01-single.wav": {
+      "sha256": "bf2ac5cb3036c638028914891fd75ae62518d9ad1794e14401c0868e3370aa3d",
+      "bytes": 131564,
+      "duration": 2.74,
+      "peak": 0.871734619140625,
+      "rms": 0.17541666328907013
+    },
+    "messages-4_013__01-single.wav": {
+      "sha256": "591200c1d207199933c2c3c3bc533aa532473dabd8bac3a2a864c79f1575937c",
+      "bytes": 137804,
+      "duration": 2.87,
+      "peak": 0.79681396484375,
+      "rms": 0.142687126994133
+    },
+    "messages-4_014__01-single.wav": {
+      "sha256": "693f51dd2b249b92b2bf4dc1c75be4e23dabbe6553eb7a7b44cc78b7e902d7db",
+      "bytes": 182444,
+      "duration": 3.8,
+      "peak": 0.850830078125,
+      "rms": 0.16473349928855896
+    },
+    "messages-4_015__01-single.wav": {
+      "sha256": "373730bca692f287815ea58ae81f8367e061c2cf5f64b4d55386ecb473abb917",
+      "bytes": 502604,
+      "duration": 10.47,
+      "peak": 0.863311767578125,
+      "rms": 0.11757355183362961
+    },
+    "messages-4_016__01-single.wav": {
+      "sha256": "7afe9ab10ff71d75699ce2319641964586f1ff9bf7ccdf3e52c77d83aa676977",
+      "bytes": 268844,
+      "duration": 5.6,
+      "peak": 0.82330322265625,
+      "rms": 0.13780727982521057
+    },
+    "messages-4_017__01-single.wav": {
+      "sha256": "3a10d010a1f96e971bcbfd310302e645ebf3e60b49620bc066687f358c893179",
+      "bytes": 377804,
+      "duration": 7.87,
+      "peak": 0.866302490234375,
+      "rms": 0.13865354657173157
+    },
+    "messages-4_035__02-single.wav": {
+      "sha256": "85671baf48f2d374df12727d14c023355d9940d3867909f71a12d52c91113563",
+      "bytes": 741644,
+      "duration": 15.45,
+      "peak": 0.902923583984375,
+      "rms": 0.14521516859531403
+    },
+    "messages-4_036__02-single.wav": {
+      "sha256": "4b8bcc23a76fef1180acbbd90f2948f454a2a3dca479cfe3e4a09ea5af5657a2",
+      "bytes": 401324,
+      "duration": 8.36,
+      "peak": 0.8477783203125,
+      "rms": 0.16131258010864258
+    },
+    "messages-4_036__03-single.wav": {
+      "sha256": "8cb49fefa15e7e72d5b5607c7a9b857bbebd82afa3a191665b25a1e8150e0898",
+      "bytes": 126764,
+      "duration": 2.64,
+      "peak": 0.826263427734375,
+      "rms": 0.16772305965423584
+    },
+    "messages-4_037__01-single.wav": {
+      "sha256": "12c0f585ee789992276973288c808f5ca52fbc03ee89cdc84d09370136160410",
+      "bytes": 435884,
+      "duration": 9.08,
+      "peak": 0.858734130859375,
+      "rms": 0.13794542849063873
+    },
+    "messages-4_037__02-single.wav": {
+      "sha256": "7b22077594955789aedcc52c5f644797e0fbf1ab46f54b1f2645379a65fa29fc",
+      "bytes": 295244,
+      "duration": 6.15,
+      "peak": 0.881591796875,
+      "rms": 0.17135998606681824
+    },
+    "messages-4_038__02-single.wav": {
+      "sha256": "ef9b49a6f8c709d085a622be6dad9fe7d94ac6ea21015b40d116dce6c6736be3",
+      "bytes": 342284,
+      "duration": 7.13,
+      "peak": 0.885101318359375,
+      "rms": 0.18710152804851532
+    },
+    "messages-4_001__01-single.wav": {
+      "sha256": "10b94d02dd3530ecfa092b6bd71c90839fddfb8e92ead641eb287e8306952f46",
+      "bytes": 99404,
+      "duration": 2.07,
+      "peak": 0.84698486328125,
+      "rms": 0.1816156953573227
+    },
+    "messages-4_002__01-male.wav": {
+      "sha256": "5344fcdb79c676d907c9644ff5727ae49c096d8058a4ae959344892c50814a76",
+      "bytes": 192524,
+      "duration": 4.01,
+      "peak": 0.872283935546875,
+      "rms": 0.19946853816509247
+    },
+    "messages-4_002__01-female.wav": {
+      "sha256": "2c29b16d7d42e045b26bcfad49883f0daf8e6ac18f583663551f6c3573416081",
+      "bytes": 202604,
+      "duration": 4.22,
+      "peak": 0.829193115234375,
+      "rms": 0.17657922208309174
+    },
+    "messages-4_002__02-single.wav": {
+      "sha256": "0476e54db48a667c8c781cc9b405b91fee84040e418d9375d6cc79564c5dcc0c",
+      "bytes": 45164,
+      "duration": 0.94,
+      "peak": 0.85003662109375,
+      "rms": 0.1880338191986084
+    },
+    "messages-4_003__01-single.wav": {
+      "sha256": "3ce6f1ea760ca721af45af8dafdd3fa7d865303af654419ae079f33821989227",
+      "bytes": 115724,
+      "duration": 2.41,
+      "peak": 0.85540771484375,
+      "rms": 0.17593355476856232
+    },
+    "messages-4_004__01-single.wav": {
+      "sha256": "fcf86b37ca7cc49600465a1e2b37a0236bc7362d9e0ecc70ac76344ec93c9c05",
+      "bytes": 63404,
+      "duration": 1.32,
+      "peak": 0.705291748046875,
+      "rms": 0.1564130187034607
+    },
+    "messages-4_005__01-single.wav": {
+      "sha256": "15b017dded2058e725ec5cf3fd293a6722dd1376999b33647e22ff8089afefae",
+      "bytes": 189644,
+      "duration": 3.95,
+      "peak": 0.816314697265625,
+      "rms": 0.14848315715789795
+    },
+    "messages-4_006__01-single.wav": {
+      "sha256": "685523182ee58787b910ef13292c90fe134459a5a6ed3e830d7509bab823e8da",
+      "bytes": 157004,
+      "duration": 3.27,
+      "peak": 0.868896484375,
+      "rms": 0.17970484495162964
+    },
+    "messages-4_007__01-single.wav": {
+      "sha256": "1be251c4ba80efb4d1ebfdeee4786a21b3f57a2366da0b1e8cb44c59751213c7",
+      "bytes": 143564,
+      "duration": 2.99,
+      "peak": 0.870513916015625,
+      "rms": 0.1829257756471634
+    },
+    "messages-4_008__01-single.wav": {
+      "sha256": "71debbdb80c8595ccc970613d1fe4f3ab5848c7f20b6fe4daf8c7555798146bc",
+      "bytes": 165644,
+      "duration": 3.45,
+      "peak": 0.91387939453125,
+      "rms": 0.19044199585914612
+    },
+    "messages-4_009__01-single.wav": {
+      "sha256": "17b7043ffe36b69e56cfaf299a4984d91bb05cffbb6515ebf6bb0ed9f2a89698",
+      "bytes": 172844,
+      "duration": 3.6,
+      "peak": 0.820281982421875,
+      "rms": 0.18743886053562164
+    },
+    "messages-4_009__02-single.wav": {
+      "sha256": "b2c63710b16aea8f2becc61327b54e07efa6697660de0edca5ecc2f2541e02c8",
+      "bytes": 243884,
+      "duration": 5.08,
+      "peak": 0.88226318359375,
+      "rms": 0.19487054646015167
+    },
+    "messages-4_009__03-single.wav": {
+      "sha256": "7a231db4a8f9e8ea26490baeed4fe34db691096b26fc7c9df4e3dfbc8a7f953f",
+      "bytes": 425324,
+      "duration": 8.86,
+      "peak": 0.83868408203125,
+      "rms": 0.16181877255439758
+    }
+  },
+  "comments": [],
+  "metadata_files": [
+    "README.txt",
+    "SHA256SUMS.txt",
+    "messages-4-p01-p02_niqqud.txt"
+  ],
+  "checksum_count": 51,
+  "checksum_mismatches": [],
+  "status": "complete technical inventory; pronunciation review pending"
+}

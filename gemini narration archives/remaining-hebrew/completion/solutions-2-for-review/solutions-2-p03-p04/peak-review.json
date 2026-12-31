@@ -1,0 +1,12 @@
+{
+  "wav": "solutions-2_026__01-single.wav",
+  "duration": 11.88,
+  "full_scale_samples": 2,
+  "fraction": 7.014590347923681e-06,
+  "max_consecutive": 1,
+  "first_positions_seconds": [
+    7.694833333333333,
+    7.694958333333333
+  ],
+  "assessment": "Full-scale sample count is a technical signal; audible QA pending."
+}
