@@ -228,3 +228,21 @@ https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBlade
 4. אחרי שהמשאב נוצר, לחץ "Go to resource", ובתפריט הצד, בצד שמאל, תחת "Resource Management", לחץ "Keys and Endpoint" והעתק את "KEY 1".
 
 לבסוף תראה בטופס המאובטח בשיחה הודעה שהמפתח נשמר.
+
+### "ReadOnlyDisabledSubscription" (found 31/12)
+
+The Azure subscription that holds the Speech resource was disabled (a free
+trial ends when its credit or its 30 days run out). The resource and its key
+are kept for a while but answer 401 until the subscription is re-enabled.
+
+**1. The link**
+
+https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBlade
+
+**2. What to click**
+
+1. בטבלה שבמרכז הדף לחץ על שם המנוי שבעמודה "Status" שלו כתוב "Disabled".
+2. בראש הדף שנפתח, מעל פרטי המנוי, לחץ על הכפתור "Upgrade" (במנוי ניסיון) או "Reactivate".
+3. עבור את השלבים שנפתחים (פרטי תשלום, אישור) עד הכפתור "Upgrade" או "Reactivate" שבתחתית.
+
+לבסוף תראה בטבלת המנויים שבעמודה "Status" כתוב "Active". המפתח הישן חוזר לעבוד; אם לא, העתק את "KEY 1" מ־"Keys and Endpoint" של משאב ה־Speech.
