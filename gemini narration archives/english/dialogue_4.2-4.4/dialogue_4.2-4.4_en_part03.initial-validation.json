@@ -1,0 +1,202 @@
+[
+  {
+    "filename": "256_4.4_jump-bits__01-single.wav",
+    "text": "We'll use two of the instruction's bits to tell the computer whether to jump: The first of them will say whether to jump when the calculation comes out 0.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5c2437402a2ce41598fb2ff80714215fd85874f7f9353a3df891f2d32eb33a33",
+    "duration_seconds": 9.73
+  },
+  {
+    "filename": "256_4.4_jump-bits__02-single.wav",
+    "text": "The second will say whether to jump when the calculation comes out a negative number.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "19d70d423ae66053ed8e753ba7003e2ea0398155397f64787dabbcabc2ba7a3b",
+    "duration_seconds": 5.1
+  },
+  {
+    "filename": "257_4.4_ng-and-zr__01-single.wav",
+    "text": "You remember that, as far as we're concerned, a number is negative if its first bit is 1.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ec9866f5c4073eb9149088dcf49bfb5163148ec4f6c56d8ce37badb3fda9cea5",
+    "duration_seconds": 6.35
+  },
+  {
+    "filename": "257_4.4_ng-and-zr__02-single.wav",
+    "text": "You also surely remember that the ALU4 outputs exactly 2 wires that tell us whether the calculation came out 0 and whether it came out negative, so you can use it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fa1bda24127094efa6c95312282334a210d82ba81fb20c7fa6fa29f159dbad03",
+    "duration_seconds": 11.87
+  },
+  {
+    "filename": "258_4.4_pc-and-control__01-single.wav",
+    "text": "The ability to do a conditional jump will make our machine much more powerful, but it isn't hard to add: the main difference is in the PC and the control unit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bc72b75d1fa6349b999730956f2113581c53ba822703edd5a8ff99380777d94f",
+    "duration_seconds": 9.37
+  },
+  {
+    "filename": "258_4.4_pc-and-control__02-single.wav",
+    "text": "We need to add an input to the PC that lets us write into it, instead of it just going up by 1.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "269447fc4d8ebd1435df5268d4c97f226d76c9d32d58fbf3d3d47b5a83a13e7f",
+    "duration_seconds": 7.21
+  },
+  {
+    "filename": "258_4.4_pc-and-control__03-single.wav",
+    "text": "That will let us jump.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "53f5a7fd3ffb483ba728cd72f5c395f95571131082790b622f2ba05146df161c",
+    "duration_seconds": 1.42
+  },
+  {
+    "filename": "258_4.4_pc-and-control__04-single.wav",
+    "text": "We also need to extend the control unit so that it can open the PC for writing whenever needed.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "06b60d5931d6666d51ed583186e04ab567697634fe25008c1bc898e6f2e165ab",
+    "duration_seconds": 6.26
+  },
+  {
+    "filename": "259_4.4_why-direct-access__01-single.wav",
+    "text": "The reason it's so simple is that we made sure from the start that program memory had direct access and that we'd get to it through a register.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "31a2d3eef8d1fac600c9f12265128cb75ab95ee4034c33fafd85b23bcc826991",
+    "duration_seconds": 8.67
+  },
+  {
+    "filename": "259_4.4_why-direct-access__02-single.wav",
+    "text": "In fact, the main reason we did that was to allow conditional jumps.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0a2f19f8c2c6d028977d45899008163e02f2754c0f710e1d1f5e545604214ec8",
+    "duration_seconds": 4.78
+  },
+  {
+    "filename": "259_4.4_why-direct-access__03-single.wav",
+    "text": "Otherwise we could have used a punched tape with the instructions and carried them out one by one.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "dbbdd792f3c5eabbc8c2a34375f144d4f73a1eea4247beae3a0198a8420dfc7a",
+    "duration_seconds": 6.14
+  },
+  {
+    "filename": "261_4.4_here-are-the-tasks__01-single.wav",
+    "text": "That's it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "acceb29c557c31127a07cab15242537354b621e6ad6bca383377c4e5bc34a511",
+    "duration_seconds": 0.91
+  },
+  {
+    "filename": "261_4.4_here-are-the-tasks__02-single.wav",
+    "text": "These are your tasks.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9ec2a58e2d30a3b24b14560852d46c755d61dce849d9278f5f64bf461e1ed174",
+    "duration_seconds": 1.15
+  },
+  {
+    "filename": "261_4.4_here-are-the-tasks__03-single.wav",
+    "text": "Looks like we're close to finishing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ff33a3b232108d41cbe4f1deb4d339090253ab44f40c25cd0b6a7b41e453d32e",
+    "duration_seconds": 1.83
+  },
+  {
+    "filename": "263_4.4_we-did-it__01-single.wav",
+    "text": "We did it!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7ef548faf7a43646dc66260f0708b6e6ef8d45a3bd126b121d1e4b7f10bf0842",
+    "duration_seconds": 1.8
+  },
+  {
+    "filename": "263_4.4_we-did-it__02-single.wav",
+    "text": "We have a machine that can do any calculation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9e8c77d45bb8ecc27fc591b3d113b0aa5cd03f0adde87e6c58907ec89b7a854a",
+    "duration_seconds": 3.87
+  },
+  {
+    "filename": "263_4.4_we-did-it__03-single.wav",
+    "text": "In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a2a777615ec75abc4af4c7712df6bcb64e73b52c82544a927d66fa19795c7482",
+    "duration_seconds": 7.16
+  },
+  {
+    "filename": "264_4.4_world-changing__01-single.wav",
+    "text": "This machine will change the world.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c6fe64fb39b4be5d5dfad93c36564111189f121832f76c305dff7836648ccd89",
+    "duration_seconds": 2.9
+  },
+  {
+    "filename": "264_4.4_world-changing__02-single.wav",
+    "text": "Maybe it's even more important than the project we're working on now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bbedcbb86de4fe329f77bc172827e048948b128f1789073e769628bc9a9ad78d",
+    "duration_seconds": 5.75
+  },
+  {
+    "filename": "265_4.4_more-resources__01-single.wav",
+    "text": "You and I understand that.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a10c628a15a4e0799e47675e4a91c37a5e93ea901d5e7683aa77476bdcfb72e6",
+    "duration_seconds": 1.63
+  },
+  {
+    "filename": "265_4.4_more-resources__02-single.wav",
+    "text": "But we need to convince the rest of the world.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "369f99e9287d7dfd9666f135d8b5c75a028b21dac340a8b7999d3ed3a28adcf7",
+    "duration_seconds": 3.1
+  },
+  {
+    "filename": "265_4.4_more-resources__03-single.wav",
+    "text": "Or at least Robert.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9fc750fd151ded81aa2633d526f8e80cbe6d3523cea426060ff02a29294d1879",
+    "duration_seconds": 1.64
+  },
+  {
+    "filename": "265_4.4_more-resources__04-single.wav",
+    "text": "We need more resources.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0f7f64a1cec46152c9f9d2949c41531131006ed330b0cfba5a0348e5acd800f3",
+    "duration_seconds": 1.52
+  },
+  {
+    "filename": "265_4.4_more-resources__05-single.wav",
+    "text": "More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "48d2b869f787bc2d0be9e4258babdc7078c2dd0bba1a3ca1182346b7c93fd8db",
+    "duration_seconds": 12.17
+  },
+  {
+    "filename": "265_4.4_more-resources__06-single.wav",
+    "text": "Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fbba1be0d8637be9191521fcd839310560e9a766f868f1f463ed3f3b11c80ec5",
+    "duration_seconds": 13.44
+  }
+]
