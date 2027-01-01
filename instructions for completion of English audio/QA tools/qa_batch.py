@@ -164,7 +164,7 @@ def main():
  if missing or extra or dup or z.testzip():raise ValueError(f'Invalid archive missing {missing} extra {extra} dup {dup}')
  models={};errors={}
  for k in (['base.en'] if a.vosk else ['base.en','tiny.en']):
-  try:models[k]=WhisperModel(k,device='cpu',compute_type='int8',download_root=os.environ.get('ENGLISH_MODELS','english-models'),local_files_only=bool(a.vosk),cpu_threads=3)
+  try:models[k]=WhisperModel(str(P('english-models/models--Systran--faster-whisper-'+k).resolve()) if (P('english-models/models--Systran--faster-whisper-'+k)/'model.bin').is_file() else k,device='cpu',compute_type='int8',download_root=os.environ.get('ENGLISH_MODELS','english-models'),local_files_only=bool(a.vosk),cpu_threads=3)
   except Exception as e:errors[k]=str(e)
  if a.vosk:
   from vosk import Model,KaldiRecognizer,SetLogLevel

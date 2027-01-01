@@ -1,0 +1,37 @@
+Generate 9 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes33.zip in existing private narrator_en folder. Exact synthesis script is only text spoken; directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+solutions-5_021__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. Say the number one thousand twenty-four in natural cardinal form; then say out zero, two clearly separated words, never euro.
+Exact synthesis script: This time the number is 1024 — the address of out zero.
+
+solutions-5_030__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The first uh-DISH-un.
+
+solutions-5_031__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The second uh-DISH-un.
+
+solutions-5_032__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The third uh-DISH-un.
+
+solutions-5_033__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The fourth uh-DISH-un.
+
+solutions-5_034__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The fifth uh-DISH-un.
+
+solutions-5_035__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The sixth uh-DISH-un.
+
+solutions-5_036__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The seventh uh-DISH-un.
+
+solutions-5_037__01-single-retake-focused-33-a.wav (Erinome)
+Unspoken direction: Neutral, ordinary informative speech, Erinome en-US, no breath, whisper, exaggerated acting or extra words. The mathematical word addition begins with schwa /ə/ as in above, not the short i /ɪ/ of edition. Stress DISH, then unstressed un. Soft natural tempo, no exaggerated pause or exclamation; phonetic hyphens are not spoken.
+Exact synthesis script: The eighth uh-DISH-un.
