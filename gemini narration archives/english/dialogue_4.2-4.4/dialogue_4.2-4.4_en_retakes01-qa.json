@@ -1,0 +1,3048 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_4.2-4.4_en_retakes01.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_retakes01.zip",
+  "archive_sha256": "884ff503c685233908e567e644b5c07a15c7582c42074bf884a301aa373fdfb8",
+  "spec": "dialogue_4.2-4.4_en_retakes01-generation.json",
+  "spec_sha256": "9fe961c38032e2692e3c1418aa40ddc1190eb2433023359d237b0aac68597ac1",
+  "expected_count": 12,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "235_4.2_checked-it__01-single-retake-a.wav",
+      "text": "Very good.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "235_4.2_checked-it"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.9 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "high_short_reaction_pitch",
+          "detail": "Short reaction has pitch proxy p90 333 Hz and broad contour; check natural tone, octave errors possible."
+        }
+      ],
+      "sha256": "39e321bee3d282c79e1dff9704e70707987a76d611005632a4d43662c6efe77a",
+      "bytes": 30284,
+      "metrics": {
+        "duration_seconds": 0.63,
+        "active_span_seconds": 0.41,
+        "active_seconds": 0.4,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0,
+        "interior_silences": [],
+        "peak_dbfs": -4.499,
+        "rms_dbfs": -18.9477,
+        "speech_span_rms_dbfs": -17.0822,
+        "activity_threshold_dbfs": -41.6799,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 118.4294,
+          "median": 181.8182,
+          "p90": 333.3333,
+          "p90_p10_semitones": 17.9153,
+          "frames": 19,
+          "contour_approx": [
+            [
+              0.1,
+              228.5714
+            ],
+            [
+              0.12,
+              84.2105
+            ],
+            [
+              0.14,
+              84.2105
+            ],
+            [
+              0.16,
+              173.913
+            ],
+            [
+              0.18,
+              177.7778
+            ],
+            [
+              0.2,
+              181.8182
+            ],
+            [
+              0.22,
+              173.913
+            ],
+            [
+              0.24,
+              177.7778
+            ],
+            [
+              0.26,
+              205.1282
+            ],
+            [
+              0.28,
+              222.2222
+            ],
+            [
+              0.3,
+              242.4242
+            ],
+            [
+              0.32,
+              140.3509
+            ],
+            [
+              0.34,
+              333.3333
+            ],
+            [
+              0.36,
+              347.8261
+            ],
+            [
+              0.38,
+              333.3333
+            ],
+            [
+              0.4,
+              275.8621
+            ],
+            [
+              0.42,
+              186.0465
+            ],
+            [
+              0.44,
+              153.8462
+            ],
+            [
+              0.46,
+              126.9841
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.95,
+        "approx_words_per_second": 4.878
+      },
+      "context_review_markers": [
+        "very_short"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "very",
+            "good"
+          ],
+          "asr_tokens": [
+            "very",
+            "good"
+          ],
+          "differences": [],
+          "transcript": "Very good.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 0.84,
+              "avg_logprob": -0.6605,
+              "no_speech_prob": 0.006
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "very",
+            "good"
+          ],
+          "asr_tokens": [
+            "very",
+            "good"
+          ],
+          "differences": [],
+          "transcript": "Very good.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.4678,
+              "no_speech_prob": 0.0368
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "235_4.2_checked-it__01-single-retake-b.wav",
+      "text": "Very good.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "235_4.2_checked-it"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "high_short_reaction_pitch",
+          "detail": "Short reaction has pitch proxy p90 421 Hz and broad contour; check natural tone, octave errors possible."
+        }
+      ],
+      "sha256": "829122a8d5f09e7dcb59ff55a95df299cfae31ee5b71ce2974902a8c17f29ec1",
+      "bytes": 38444,
+      "metrics": {
+        "duration_seconds": 0.8,
+        "active_span_seconds": 0.45,
+        "active_seconds": 0.44,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0,
+        "interior_silences": [],
+        "peak_dbfs": -1.8362,
+        "rms_dbfs": -16.3588,
+        "speech_span_rms_dbfs": -13.8627,
+        "activity_threshold_dbfs": -35.9938,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 144.4684,
+          "median": 183.9323,
+          "p90": 421.0526,
+          "p90_p10_semitones": 18.519,
+          "frames": 20,
+          "contour_approx": [
+            [
+              0.1,
+              163.2653
+            ],
+            [
+              0.12,
+              145.4545
+            ],
+            [
+              0.14,
+              150.9434
+            ],
+            [
+              0.16,
+              160.0
+            ],
+            [
+              0.18,
+              170.2128
+            ],
+            [
+              0.2,
+              186.0465
+            ],
+            [
+              0.22,
+              200.0
+            ],
+            [
+              0.24,
+              222.2222
+            ],
+            [
+              0.26,
+              222.2222
+            ],
+            [
+              0.28,
+              190.4762
+            ],
+            [
+              0.3,
+              156.8627
+            ],
+            [
+              0.32,
+              135.5932
+            ],
+            [
+              0.36,
+              177.7778
+            ],
+            [
+              0.38,
+              181.8182
+            ],
+            [
+              0.4,
+              400.0
+            ],
+            [
+              0.42,
+              421.0526
+            ],
+            [
+              0.44,
+              228.5714
+            ],
+            [
+              0.46,
+              444.4444
+            ],
+            [
+              0.5,
+              421.0526
+            ],
+            [
+              0.52,
+              112.6761
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.9091,
+        "approx_words_per_second": 4.4444
+      },
+      "context_review_markers": [
+        "very_short"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "very",
+            "good"
+          ],
+          "asr_tokens": [
+            "very",
+            "good"
+          ],
+          "differences": [],
+          "transcript": "Very good.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.7539,
+              "no_speech_prob": 0.0161
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "very",
+            "good"
+          ],
+          "asr_tokens": [
+            "very",
+            "good"
+          ],
+          "differences": [],
+          "transcript": "Very good.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.6223,
+              "no_speech_prob": 0.0549
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "237_4.2_here-are-the-tasks__01-single-retake-a.wav",
+      "text": "Here are the tasks for building the simple computer.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "237_4.2_here-are-the-tasks"
+      ],
+      "flags": [],
+      "sha256": "4ee8be9aa497aba5de8183dca0c2883581cd79b1f5d36e4f3eaab69bdc706b89",
+      "bytes": 111404,
+      "metrics": {
+        "duration_seconds": 2.32,
+        "active_span_seconds": 2.04,
+        "active_seconds": 1.94,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.19,
+        "longest_interior_silence_seconds": 0.02,
+        "interior_silences": [
+          {
+            "start": 0.76,
+            "duration": 0.02
+          },
+          {
+            "start": 1.56,
+            "duration": 0.02
+          },
+          {
+            "start": 1.98,
+            "duration": 0.02
+          },
+          {
+            "start": 1.68,
+            "duration": 0.01
+          },
+          {
+            "start": 1.74,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -0.9486,
+        "rms_dbfs": -16.9259,
+        "speech_span_rms_dbfs": -16.3674,
+        "activity_threshold_dbfs": -39.1013,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 90.9091,
+          "median": 125.0,
+          "p90": 216.2162,
+          "p90_p10_semitones": 14.9997,
+          "frames": 61,
+          "contour_approx": [
+            [
+              0.14,
+              148.1481
+            ],
+            [
+              0.16,
+              156.8627
+            ],
+            [
+              0.18,
+              177.7778
+            ],
+            [
+              0.2,
+              181.8182
+            ],
+            [
+              0.22,
+              186.0465
+            ],
+            [
+              0.24,
+              195.122
+            ],
+            [
+              0.26,
+              200.0
+            ],
+            [
+              0.28,
+              210.5263
+            ],
+            [
+              0.3,
+              216.2162
+            ],
+            [
+              0.32,
+              421.0526
+            ],
+            [
+              0.34,
+              195.122
+            ],
+            [
+              0.36,
+              186.0465
+            ],
+            [
+              0.38,
+              200.0
+            ],
+            [
+              0.4,
+              195.122
+            ],
+            [
+              0.52,
+              148.1481
+            ],
+            [
+              0.54,
+              145.4545
+            ],
+            [
+              0.56,
+              142.8571
+            ],
+            [
+              0.58,
+              140.3509
+            ],
+            [
+              0.6,
+              142.8571
+            ],
+            [
+              0.62,
+              142.8571
+            ],
+            [
+              0.64,
+              140.3509
+            ],
+            [
+              0.9,
+              145.4545
+            ],
+            [
+              0.92,
+              131.1475
+            ],
+            [
+              0.94,
+              123.0769
+            ],
+            [
+              0.96,
+              117.6471
+            ],
+            [
+              0.98,
+              109.589
+            ],
+            [
+              1.0,
+              101.2658
+            ],
+            [
+              1.02,
+              95.2381
+            ],
+            [
+              1.06,
+              129.0323
+            ],
+            [
+              1.08,
+              125.0
+            ],
+            [
+              1.1,
+              242.4242
+            ],
+            [
+              1.12,
+              112.6761
+            ],
+            [
+              1.14,
+              115.942
+            ],
+            [
+              1.16,
+              108.1081
+            ],
+            [
+              1.18,
+              102.5641
+            ],
+            [
+              1.2,
+              121.2121
+            ],
+            [
+              1.22,
+              121.2121
+            ],
+            [
+              1.24,
+              119.403
+            ],
+            [
+              1.26,
+              119.403
+            ],
+            [
+              1.28,
+              115.942
+            ],
+            [
+              1.3,
+              112.6761
+            ],
+            [
+              1.32,
+              106.6667
+            ],
+            [
+              1.34,
+              101.2658
+            ],
+            [
+              1.46,
+              133.3333
+            ],
+            [
+              1.48,
+              117.6471
+            ],
+            [
+              1.5,
+              106.6667
+            ],
+            [
+              1.52,
+              98.7654
+            ],
+            [
+              1.54,
+              86.0215
+            ],
+            [
+              1.58,
+              114.2857
+            ],
+            [
+              1.6,
+              103.8961
+            ],
+            [
+              1.62,
+              96.3855
+            ],
+            [
+              1.72,
+              400.0
+            ],
+            [
+              1.76,
+              90.9091
+            ],
+            [
+              1.78,
+              86.0215
+            ],
+            [
+              1.8,
+              80.8081
+            ],
+            [
+              1.86,
+              84.2105
+            ],
+            [
+              1.88,
+              88.8889
+            ],
+            [
+              1.9,
+              86.0215
+            ],
+            [
+              1.92,
+              380.9524
+            ],
+            [
+              1.94,
+              380.9524
+            ],
+            [
+              1.96,
+              421.0526
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7349,
+        "approx_words_per_second": 4.4118
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "asr_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "differences": [],
+          "transcript": "Here are the tasks for building the simple computer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2921,
+              "no_speech_prob": 0.0007
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "asr_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "differences": [],
+          "transcript": "Here are the tasks for building the simple computer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3055,
+              "no_speech_prob": 0.012
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "237_4.2_here-are-the-tasks__01-single-retake-b.wav",
+      "text": "Here are the tasks for building the simple computer.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "237_4.2_here-are-the-tasks"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "22fa0a17be0b6636e893a77c4ed611f471a5061c4699ef800f1ddb9e4521ac4e",
+      "bytes": 129644,
+      "metrics": {
+        "duration_seconds": 2.7,
+        "active_span_seconds": 2.27,
+        "active_seconds": 2.13,
+        "lead_seconds": 0.27,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.04,
+        "interior_silences": [
+          {
+            "start": 0.59,
+            "duration": 0.04
+          },
+          {
+            "start": 1.0,
+            "duration": 0.03
+          },
+          {
+            "start": 2.04,
+            "duration": 0.03
+          },
+          {
+            "start": 1.17,
+            "duration": 0.01
+          },
+          {
+            "start": 1.3,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.5692,
+        "rms_dbfs": -17.7367,
+        "speech_span_rms_dbfs": -16.9837,
+        "activity_threshold_dbfs": -39.8578,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 96.3855,
+          "median": 133.3333,
+          "p90": 268.5315,
+          "p90_p10_semitones": 17.7384,
+          "frames": 67,
+          "contour_approx": [
+            [
+              0.28,
+              163.2653
+            ],
+            [
+              0.3,
+              142.8571
+            ],
+            [
+              0.32,
+              145.4545
+            ],
+            [
+              0.34,
+              150.9434
+            ],
+            [
+              0.36,
+              153.8462
+            ],
+            [
+              0.38,
+              160.0
+            ],
+            [
+              0.4,
+              173.913
+            ],
+            [
+              0.42,
+              181.8182
+            ],
+            [
+              0.44,
+              195.122
+            ],
+            [
+              0.46,
+              205.1282
+            ],
+            [
+              0.48,
+              200.0
+            ],
+            [
+              0.5,
+              235.2941
+            ],
+            [
+              0.52,
+              242.4242
+            ],
+            [
+              0.54,
+              242.4242
+            ],
+            [
+              0.56,
+              235.2941
+            ],
+            [
+              0.66,
+              142.8571
+            ],
+            [
+              0.68,
+              114.2857
+            ],
+            [
+              0.72,
+              96.3855
+            ],
+            [
+              0.74,
+              94.1176
+            ],
+            [
+              0.76,
+              97.561
+            ],
+            [
+              0.78,
+              98.7654
+            ],
+            [
+              0.8,
+              103.8961
+            ],
+            [
+              0.86,
+              123.0769
+            ],
+            [
+              0.88,
+              126.9841
+            ],
+            [
+              1.2,
+              421.0526
+            ],
+            [
+              1.22,
+              400.0
+            ],
+            [
+              1.24,
+              91.954
+            ],
+            [
+              1.26,
+              86.9565
+            ],
+            [
+              1.28,
+              85.1064
+            ],
+            [
+              1.32,
+              125.0
+            ],
+            [
+              1.34,
+              125.0
+            ],
+            [
+              1.36,
+              129.0323
+            ],
+            [
+              1.38,
+              131.1475
+            ],
+            [
+              1.4,
+              133.3333
+            ],
+            [
+              1.42,
+              131.1475
+            ],
+            [
+              1.44,
+              228.5714
+            ],
+            [
+              1.48,
+              156.8627
+            ],
+            [
+              1.5,
+              153.8462
+            ],
+            [
+              1.52,
+              150.9434
+            ],
+            [
+              1.54,
+              148.1481
+            ],
+            [
+              1.56,
+              140.3509
+            ],
+            [
+              1.58,
+              133.3333
+            ],
+            [
+              1.6,
+              129.0323
+            ],
+            [
+              1.62,
+              125.0
+            ],
+            [
+              1.64,
+              115.942
+            ],
+            [
+              1.66,
+              96.3855
+            ],
+            [
+              1.8,
+              135.5932
+            ],
+            [
+              1.82,
+              133.3333
+            ],
+            [
+              1.84,
+              129.0323
+            ],
+            [
+              1.86,
+              126.9841
+            ],
+            [
+              1.88,
+              115.942
+            ],
+            [
+              1.9,
+              102.5641
+            ],
+            [
+              1.94,
+              145.4545
+            ],
+            [
+              1.96,
+              133.3333
+            ],
+            [
+              1.98,
+              125.0
+            ],
+            [
+              2.0,
+              114.2857
+            ],
+            [
+              2.02,
+              89.8876
+            ],
+            [
+              2.12,
+              111.1111
+            ],
+            [
+              2.14,
+              101.2658
+            ],
+            [
+              2.16,
+              90.9091
+            ],
+            [
+              2.22,
+              307.6923
+            ],
+            [
+              2.26,
+              126.9841
+            ],
+            [
+              2.28,
+              97.561
+            ],
+            [
+              2.3,
+              347.8261
+            ],
+            [
+              2.32,
+              363.6364
+            ],
+            [
+              2.34,
+              400.0
+            ],
+            [
+              2.5,
+              400.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7204,
+        "approx_words_per_second": 3.9648
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "asr_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "differences": [],
+          "transcript": "Here are the tasks for building the simple computer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.6,
+              "avg_logprob": -0.3127,
+              "no_speech_prob": 0.0013
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "asr_tokens": [
+            "here",
+            "are",
+            "the",
+            "tasks",
+            "for",
+            "building",
+            "the",
+            "simple",
+            "computer"
+          ],
+          "differences": [],
+          "transcript": "Here are the tasks for building the simple computer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.2622,
+              "no_speech_prob": 0.014
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "244_4.3_release-the-reset__01-single-retake-a.wav",
+      "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "244_4.3_release-the-reset"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "a4a99f8470989e92f8a434120e0b73ea432e5ad1fc3a34c68673a1922c0e3542",
+      "bytes": 273164,
+      "metrics": {
+        "duration_seconds": 5.69,
+        "active_span_seconds": 5.35,
+        "active_seconds": 4.46,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.3,
+        "interior_silences": [
+          {
+            "start": 2.12,
+            "duration": 0.3
+          },
+          {
+            "start": 0.61,
+            "duration": 0.26
+          },
+          {
+            "start": 4.06,
+            "duration": 0.16
+          },
+          {
+            "start": 4.26,
+            "duration": 0.05
+          },
+          {
+            "start": 2.04,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.6692,
+        "rms_dbfs": -18.1812,
+        "speech_span_rms_dbfs": -17.9137,
+        "activity_threshold_dbfs": -40.8216,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 92.6407,
+          "median": 156.8627,
+          "p90": 307.6923,
+          "p90_p10_semitones": 20.7812,
+          "frames": 145,
+          "contour_approx": [
+            [
+              0.2,
+              173.913
+            ],
+            [
+              0.26,
+              421.0526
+            ],
+            [
+              0.32,
+              242.4242
+            ],
+            [
+              0.4,
+              266.6667
+            ],
+            [
+              0.46,
+              131.1475
+            ],
+            [
+              0.52,
+              177.7778
+            ],
+            [
+              0.58,
+              173.913
+            ],
+            [
+              0.92,
+              117.6471
+            ],
+            [
+              0.98,
+              103.8961
+            ],
+            [
+              1.04,
+              86.9565
+            ],
+            [
+              1.1,
+              84.2105
+            ],
+            [
+              1.2,
+              82.4742
+            ],
+            [
+              1.26,
+              98.7654
+            ],
+            [
+              1.32,
+              296.2963
+            ],
+            [
+              1.38,
+              205.1282
+            ],
+            [
+              1.44,
+              200.0
+            ],
+            [
+              1.62,
+              112.6761
+            ],
+            [
+              1.68,
+              126.9841
+            ],
+            [
+              1.74,
+              235.2941
+            ],
+            [
+              2.0,
+              121.2121
+            ],
+            [
+              2.46,
+              114.2857
+            ],
+            [
+              2.52,
+              228.5714
+            ],
+            [
+              2.58,
+              117.6471
+            ],
+            [
+              2.64,
+              135.5932
+            ],
+            [
+              2.7,
+              117.6471
+            ],
+            [
+              2.92,
+              140.3509
+            ],
+            [
+              2.98,
+              123.0769
+            ],
+            [
+              3.04,
+              250.0
+            ],
+            [
+              3.1,
+              222.2222
+            ],
+            [
+              3.32,
+              166.6667
+            ],
+            [
+              3.38,
+              160.0
+            ],
+            [
+              3.44,
+              153.8462
+            ],
+            [
+              3.58,
+              123.0769
+            ],
+            [
+              3.64,
+              101.2658
+            ],
+            [
+              3.8,
+              228.5714
+            ],
+            [
+              3.86,
+              200.0
+            ],
+            [
+              3.92,
+              307.6923
+            ],
+            [
+              3.98,
+              307.6923
+            ],
+            [
+              4.36,
+              205.1282
+            ],
+            [
+              4.42,
+              444.4444
+            ],
+            [
+              4.54,
+              242.4242
+            ],
+            [
+              4.6,
+              148.1481
+            ],
+            [
+              4.72,
+              109.589
+            ],
+            [
+              4.78,
+              90.9091
+            ],
+            [
+              4.84,
+              114.2857
+            ],
+            [
+              4.9,
+              133.3333
+            ],
+            [
+              5.04,
+              421.0526
+            ],
+            [
+              5.12,
+              177.7778
+            ],
+            [
+              5.34,
+              250.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7039,
+        "approx_words_per_second": 2.9907
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "we",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "asr_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "we",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "differences": [],
+          "transcript": "Finally, you'll release reset and we'll see the machine compute according to the instructions.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.6,
+              "avg_logprob": -0.2107,
+              "no_speech_prob": 0.0026
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "we",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "asr_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "we",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "differences": [],
+          "transcript": "Finally, you'll release reset and we'll see the machine compute according to the instructions.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.6,
+              "avg_logprob": -0.2961,
+              "no_speech_prob": 0.0042
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "244_4.3_release-the-reset__01-single-retake-b.wav",
+      "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "244_4.3_release-the-reset"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.3 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: base.en"
+        }
+      ],
+      "sha256": "4ebc87c90f3a5de87e9d26e8cd9958654364e5e821e8439719157cc4941e64ef",
+      "bytes": 283244,
+      "metrics": {
+        "duration_seconds": 5.9,
+        "active_span_seconds": 5.63,
+        "active_seconds": 4.43,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.37,
+        "interior_silences": [
+          {
+            "start": 2.15,
+            "duration": 0.37
+          },
+          {
+            "start": 0.63,
+            "duration": 0.23
+          },
+          {
+            "start": 4.22,
+            "duration": 0.14
+          },
+          {
+            "start": 4.42,
+            "duration": 0.11
+          },
+          {
+            "start": 3.76,
+            "duration": 0.07
+          }
+        ],
+        "peak_dbfs": -2.5392,
+        "rms_dbfs": -20.388,
+        "speech_span_rms_dbfs": -20.1847,
+        "activity_threshold_dbfs": -43.0432,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 94.5658,
+          "median": 150.9434,
+          "p90": 272.1839,
+          "p90_p10_semitones": 18.3023,
+          "frames": 145,
+          "contour_approx": [
+            [
+              0.24,
+              88.8889
+            ],
+            [
+              0.32,
+              102.5641
+            ],
+            [
+              0.38,
+              125.0
+            ],
+            [
+              0.44,
+              166.6667
+            ],
+            [
+              0.5,
+              222.2222
+            ],
+            [
+              0.56,
+              266.6667
+            ],
+            [
+              0.88,
+              210.5263
+            ],
+            [
+              0.94,
+              106.6667
+            ],
+            [
+              1.0,
+              95.2381
+            ],
+            [
+              1.06,
+              86.9565
+            ],
+            [
+              1.12,
+              181.8182
+            ],
+            [
+              1.18,
+              228.5714
+            ],
+            [
+              1.24,
+              90.9091
+            ],
+            [
+              1.3,
+              94.1176
+            ],
+            [
+              1.36,
+              150.9434
+            ],
+            [
+              1.42,
+              222.2222
+            ],
+            [
+              1.64,
+              200.0
+            ],
+            [
+              1.7,
+              186.0465
+            ],
+            [
+              1.76,
+              186.0465
+            ],
+            [
+              2.0,
+              87.9121
+            ],
+            [
+              2.54,
+              109.589
+            ],
+            [
+              2.6,
+              114.2857
+            ],
+            [
+              2.66,
+              111.1111
+            ],
+            [
+              2.72,
+              112.6761
+            ],
+            [
+              2.92,
+              186.0465
+            ],
+            [
+              2.98,
+              210.5263
+            ],
+            [
+              3.04,
+              210.5263
+            ],
+            [
+              3.1,
+              205.1282
+            ],
+            [
+              3.16,
+              177.7778
+            ],
+            [
+              3.36,
+              153.8462
+            ],
+            [
+              3.42,
+              156.8627
+            ],
+            [
+              3.48,
+              156.8627
+            ],
+            [
+              3.62,
+              444.4444
+            ],
+            [
+              3.68,
+              250.0
+            ],
+            [
+              3.74,
+              105.2632
+            ],
+            [
+              3.96,
+              275.8621
+            ],
+            [
+              4.02,
+              333.3333
+            ],
+            [
+              4.08,
+              103.8961
+            ],
+            [
+              4.2,
+              363.6364
+            ],
+            [
+              4.4,
+              112.6761
+            ],
+            [
+              4.56,
+              363.6364
+            ],
+            [
+              4.64,
+              150.9434
+            ],
+            [
+              4.7,
+              145.4545
+            ],
+            [
+              4.78,
+              145.4545
+            ],
+            [
+              4.84,
+              137.931
+            ],
+            [
+              4.96,
+              119.403
+            ],
+            [
+              5.02,
+              121.2121
+            ],
+            [
+              5.08,
+              112.6761
+            ],
+            [
+              5.14,
+              210.5263
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7108,
+        "approx_words_per_second": 2.8419
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9375,
+          "word_error_rate": 0.0625,
+          "expected_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "we",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "asr_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "we",
+              "asr": null,
+              "pos": 6
+            }
+          ],
+          "transcript": "Finally, you'll release reset and will see the machine compute according to the instructions.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.84,
+              "avg_logprob": -0.2306,
+              "no_speech_prob": 0.0028
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "we",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "asr_tokens": [
+            "finally",
+            "you",
+            "will",
+            "release",
+            "reset",
+            "and",
+            "we",
+            "will",
+            "see",
+            "the",
+            "machine",
+            "compute",
+            "according",
+            "to",
+            "the",
+            "instructions"
+          ],
+          "differences": [],
+          "transcript": "Finally, you'll release reset and we'll see the machine compute according to the instructions.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.0,
+              "avg_logprob": -0.2728,
+              "no_speech_prob": 0.0061
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "246_4.3_here-is-the-description__03-single-retake-a.wav",
+      "text": "Good luck!",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "246_4.3_here-is-the-description"
+      ],
+      "flags": [],
+      "sha256": "1a7374e616aa3d17eeb93bf31660794e97ef253c2a018c42260fd603395ec960",
+      "bytes": 34604,
+      "metrics": {
+        "duration_seconds": 0.72,
+        "active_span_seconds": 0.42,
+        "active_seconds": 0.35,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.38,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.3225,
+        "rms_dbfs": -16.9141,
+        "speech_span_rms_dbfs": -14.574,
+        "activity_threshold_dbfs": -37.2906,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 153.8462,
+          "median": 222.2222,
+          "p90": 307.6923,
+          "p90_p10_semitones": 12.0,
+          "frames": 11,
+          "contour_approx": [
+            [
+              0.12,
+              137.931
+            ],
+            [
+              0.14,
+              153.8462
+            ],
+            [
+              0.16,
+              166.6667
+            ],
+            [
+              0.18,
+              190.4762
+            ],
+            [
+              0.2,
+              222.2222
+            ],
+            [
+              0.22,
+              250.0
+            ],
+            [
+              0.24,
+              275.8621
+            ],
+            [
+              0.26,
+              285.7143
+            ],
+            [
+              0.28,
+              307.6923
+            ],
+            [
+              0.3,
+              333.3333
+            ],
+            [
+              0.32,
+              166.6667
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6111,
+        "approx_words_per_second": 4.7619
+      },
+      "context_review_markers": [
+        "very_short",
+        "question/reaction"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "luck"
+          ],
+          "asr_tokens": [
+            "good",
+            "luck"
+          ],
+          "differences": [],
+          "transcript": "Good luck!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.7385,
+              "no_speech_prob": 0.01
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "luck"
+          ],
+          "asr_tokens": [
+            "good",
+            "luck"
+          ],
+          "differences": [],
+          "transcript": "Good luck!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.6007,
+              "no_speech_prob": 0.0787
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "246_4.3_here-is-the-description__03-single-retake-b.wav",
+      "text": "Good luck!",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "246_4.3_here-is-the-description"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "high_short_reaction_pitch",
+          "detail": "Short reaction has pitch proxy p90 326 Hz and broad contour; check natural tone, octave errors possible."
+        }
+      ],
+      "sha256": "1a61a84540784b2c77ed5967d679460e7313a44a11cb6f1cc71f1be73ac169d7",
+      "bytes": 32204,
+      "metrics": {
+        "duration_seconds": 0.67,
+        "active_span_seconds": 0.42,
+        "active_seconds": 0.38,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.03,
+        "interior_silences": [
+          {
+            "start": 0.4,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.6901,
+        "rms_dbfs": -18.2217,
+        "speech_span_rms_dbfs": -16.1937,
+        "activity_threshold_dbfs": -39.5216,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 153.8462,
+          "median": 177.7778,
+          "p90": 325.641,
+          "p90_p10_semitones": 12.9815,
+          "frames": 14,
+          "contour_approx": [
+            [
+              0.08,
+              421.0526
+            ],
+            [
+              0.12,
+              153.8462
+            ],
+            [
+              0.14,
+              153.8462
+            ],
+            [
+              0.16,
+              258.0645
+            ],
+            [
+              0.18,
+              285.7143
+            ],
+            [
+              0.2,
+              307.6923
+            ],
+            [
+              0.22,
+              333.3333
+            ],
+            [
+              0.24,
+              177.7778
+            ],
+            [
+              0.26,
+              177.7778
+            ],
+            [
+              0.28,
+              181.8182
+            ],
+            [
+              0.3,
+              177.7778
+            ],
+            [
+              0.32,
+              170.2128
+            ],
+            [
+              0.34,
+              160.0
+            ],
+            [
+              0.36,
+              140.3509
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7368,
+        "approx_words_per_second": 4.7619
+      },
+      "context_review_markers": [
+        "very_short",
+        "question/reaction"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "luck"
+          ],
+          "asr_tokens": [
+            "good",
+            "luck"
+          ],
+          "differences": [],
+          "transcript": "Good luck.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6846,
+              "no_speech_prob": 0.0222
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "luck"
+          ],
+          "asr_tokens": [
+            "good",
+            "luck"
+          ],
+          "differences": [],
+          "transcript": "Good luck.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.585,
+              "no_speech_prob": 0.0606
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "248_4.3_groves-message__01-single-retake-a.wav",
+      "text": "Great!",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "248_4.3_groves-message"
+      ],
+      "flags": [],
+      "sha256": "b87682863c6f9649bfd924c06d052bd070448af5a11e5264d1f69175f1c55780",
+      "bytes": 35084,
+      "metrics": {
+        "duration_seconds": 0.73,
+        "active_span_seconds": 0.28,
+        "active_seconds": 0.27,
+        "lead_seconds": 0.11,
+        "tail_seconds": 0.34,
+        "longest_interior_silence_seconds": 0,
+        "interior_silences": [],
+        "peak_dbfs": -1.2212,
+        "rms_dbfs": -17.6744,
+        "speech_span_rms_dbfs": -13.513,
+        "activity_threshold_dbfs": -37.9642,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 122.2826,
+          "median": 223.7762,
+          "p90": 278.8177,
+          "p90_p10_semitones": 14.2692,
+          "frames": 8,
+          "contour_approx": [
+            [
+              0.14,
+              115.942
+            ],
+            [
+              0.16,
+              125.0
+            ],
+            [
+              0.22,
+              200.0
+            ],
+            [
+              0.24,
+              242.4242
+            ],
+            [
+              0.26,
+              275.8621
+            ],
+            [
+              0.28,
+              285.7143
+            ],
+            [
+              0.3,
+              250.0
+            ],
+            [
+              0.32,
+              205.1282
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6154,
+        "approx_words_per_second": 3.5714
+      },
+      "context_review_markers": [
+        "very_short",
+        "question/reaction",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "great"
+          ],
+          "asr_tokens": [
+            "great"
+          ],
+          "differences": [],
+          "transcript": "Great!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.8584,
+              "no_speech_prob": 0.0134
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "great"
+          ],
+          "asr_tokens": [
+            "great"
+          ],
+          "differences": [],
+          "transcript": "Great!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.6953,
+              "no_speech_prob": 0.0872
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "248_4.3_groves-message__01-single-retake-b.wav",
+      "text": "Great!",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "248_4.3_groves-message"
+      ],
+      "flags": [],
+      "sha256": "024b0dba31ca822eae99d7666364d47348d628d2d6b2590091446dabc00aabc9",
+      "bytes": 36044,
+      "metrics": {
+        "duration_seconds": 0.75,
+        "active_span_seconds": 0.44,
+        "active_seconds": 0.34,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.04,
+        "interior_silences": [
+          {
+            "start": 0.44,
+            "duration": 0.04
+          },
+          {
+            "start": 0.14,
+            "duration": 0.03
+          },
+          {
+            "start": 0.11,
+            "duration": 0.01
+          },
+          {
+            "start": 0.5,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.9181,
+        "rms_dbfs": -21.047,
+        "speech_span_rms_dbfs": -18.7313,
+        "activity_threshold_dbfs": -42.7202,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 114.3752,
+          "median": 228.5714,
+          "p90": 275.8621,
+          "p90_p10_semitones": 15.2421,
+          "frames": 9,
+          "contour_approx": [
+            [
+              0.22,
+              108.1081
+            ],
+            [
+              0.24,
+              115.942
+            ],
+            [
+              0.28,
+              173.913
+            ],
+            [
+              0.3,
+              250.0
+            ],
+            [
+              0.32,
+              275.8621
+            ],
+            [
+              0.34,
+              275.8621
+            ],
+            [
+              0.36,
+              250.0
+            ],
+            [
+              0.38,
+              210.5263
+            ],
+            [
+              0.42,
+              228.5714
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5625,
+        "approx_words_per_second": 2.2727
+      },
+      "context_review_markers": [
+        "very_short",
+        "question/reaction",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "great"
+          ],
+          "asr_tokens": [
+            "great"
+          ],
+          "differences": [],
+          "transcript": "Great.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.6449,
+              "no_speech_prob": 0.007
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "great"
+          ],
+          "asr_tokens": [
+            "great"
+          ],
+          "differences": [],
+          "transcript": "Great.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.709,
+              "no_speech_prob": 0.0769
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "248_4.3_groves-message__02-single-retake-a.wav",
+      "text": "It all worked.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "248_4.3_groves-message"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "pitch_voice_outlier",
+          "detail": "Pitch proxy 9.2 semitones from same-character baseline; octave errors possible."
+        }
+      ],
+      "sha256": "898f9bbcc4a15397de2e770de82647330c132ef1c769b72266276e804af7822c",
+      "bytes": 52844,
+      "metrics": {
+        "duration_seconds": 1.1,
+        "active_span_seconds": 0.74,
+        "active_seconds": 0.67,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.26,
+        "longest_interior_silence_seconds": 0.03,
+        "interior_silences": [
+          {
+            "start": 0.65,
+            "duration": 0.03
+          },
+          {
+            "start": 0.7,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -6.718,
+        "rms_dbfs": -24.7384,
+        "speech_span_rms_dbfs": -23.0171,
+        "activity_threshold_dbfs": -46.6361,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 90.5076,
+          "median": 104.5796,
+          "p90": 113.8028,
+          "p90_p10_semitones": 3.9651,
+          "frames": 24,
+          "contour_approx": [
+            [
+              0.12,
+              102.5641
+            ],
+            [
+              0.14,
+              105.2632
+            ],
+            [
+              0.16,
+              98.7654
+            ],
+            [
+              0.18,
+              95.2381
+            ],
+            [
+              0.22,
+              94.1176
+            ],
+            [
+              0.24,
+              89.8876
+            ],
+            [
+              0.26,
+              91.954
+            ],
+            [
+              0.28,
+              95.2381
+            ],
+            [
+              0.3,
+              102.5641
+            ],
+            [
+              0.32,
+              109.589
+            ],
+            [
+              0.34,
+              112.6761
+            ],
+            [
+              0.36,
+              114.2857
+            ],
+            [
+              0.38,
+              112.6761
+            ],
+            [
+              0.4,
+              111.1111
+            ],
+            [
+              0.42,
+              108.1081
+            ],
+            [
+              0.44,
+              108.1081
+            ],
+            [
+              0.46,
+              112.6761
+            ],
+            [
+              0.48,
+              115.942
+            ],
+            [
+              0.5,
+              115.942
+            ],
+            [
+              0.52,
+              111.1111
+            ],
+            [
+              0.54,
+              103.8961
+            ],
+            [
+              0.56,
+              94.1176
+            ],
+            [
+              0.58,
+              88.8889
+            ],
+            [
+              0.6,
+              80.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8571,
+        "approx_words_per_second": 4.0541
+      },
+      "context_review_markers": [
+        "very_short",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "asr_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "differences": [],
+          "transcript": "It all worked.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 0.96,
+              "avg_logprob": -0.5371,
+              "no_speech_prob": 0.0213
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "asr_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "differences": [],
+          "transcript": "It all worked.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.5325,
+              "no_speech_prob": 0.0794
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "248_4.3_groves-message__02-single-retake-b.wav",
+      "text": "It all worked.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "248_4.3_groves-message"
+      ],
+      "flags": [],
+      "sha256": "144dd01debc05a4f74e46b11c23a6e44a533927285974080c4e5b75856d1fb1f",
+      "bytes": 47084,
+      "metrics": {
+        "duration_seconds": 0.98,
+        "active_span_seconds": 0.73,
+        "active_seconds": 0.62,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.09,
+        "interior_silences": [
+          {
+            "start": 0.61,
+            "duration": 0.09
+          },
+          {
+            "start": 0.79,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -6.0164,
+        "rms_dbfs": -22.5775,
+        "speech_span_rms_dbfs": -21.2987,
+        "activity_threshold_dbfs": -44.7295,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 109.3093,
+          "median": 177.7778,
+          "p90": 254.8387,
+          "p90_p10_semitones": 14.654,
+          "frames": 25,
+          "contour_approx": [
+            [
+              0.08,
+              148.1481
+            ],
+            [
+              0.1,
+              108.1081
+            ],
+            [
+              0.12,
+              100.0
+            ],
+            [
+              0.14,
+              97.561
+            ],
+            [
+              0.2,
+              111.1111
+            ],
+            [
+              0.22,
+              117.6471
+            ],
+            [
+              0.24,
+              129.0323
+            ],
+            [
+              0.26,
+              140.3509
+            ],
+            [
+              0.28,
+              153.8462
+            ],
+            [
+              0.3,
+              166.6667
+            ],
+            [
+              0.32,
+              177.7778
+            ],
+            [
+              0.34,
+              181.8182
+            ],
+            [
+              0.36,
+              186.0465
+            ],
+            [
+              0.38,
+              190.4762
+            ],
+            [
+              0.4,
+              200.0
+            ],
+            [
+              0.42,
+              216.2162
+            ],
+            [
+              0.44,
+              228.5714
+            ],
+            [
+              0.46,
+              250.0
+            ],
+            [
+              0.48,
+              266.6667
+            ],
+            [
+              0.5,
+              275.8621
+            ],
+            [
+              0.52,
+              258.0645
+            ],
+            [
+              0.54,
+              216.2162
+            ],
+            [
+              0.56,
+              173.913
+            ],
+            [
+              0.58,
+              137.931
+            ],
+            [
+              0.72,
+              242.4242
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8065,
+        "approx_words_per_second": 4.1096
+      },
+      "context_review_markers": [
+        "very_short",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "asr_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "differences": [],
+          "transcript": "It all worked.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6073,
+              "no_speech_prob": 0.0207
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "asr_tokens": [
+            "it",
+            "all",
+            "worked"
+          ],
+          "differences": [],
+          "transcript": "It all worked.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.614,
+              "no_speech_prob": 0.0511
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 12,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 11,
+      "median_pitch_proxy_hz": 177.7778,
+      "median_rms_dbfs": -17.0822
+    }
+  },
+  "summary": {
+    "uncertain": 7,
+    "screened": 5
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    {
+      "filename": "235_4.2_checked-it__01-single-retake-a.wav",
+      "text": "Very good.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.9 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "high_short_reaction_pitch",
+          "detail": "Short reaction has pitch proxy p90 333 Hz and broad contour; check natural tone, octave errors possible."
+        }
+      ]
+    },
+    {
+      "filename": "235_4.2_checked-it__01-single-retake-b.wav",
+      "text": "Very good.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "high_short_reaction_pitch",
+          "detail": "Short reaction has pitch proxy p90 421 Hz and broad contour; check natural tone, octave errors possible."
+        }
+      ]
+    },
+    {
+      "filename": "237_4.2_here-are-the-tasks__01-single-retake-b.wav",
+      "text": "Here are the tasks for building the simple computer.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "244_4.3_release-the-reset__01-single-retake-a.wav",
+      "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "244_4.3_release-the-reset__01-single-retake-b.wav",
+      "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.3 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: base.en"
+        }
+      ]
+    },
+    {
+      "filename": "246_4.3_here-is-the-description__03-single-retake-b.wav",
+      "text": "Good luck!",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "high_short_reaction_pitch",
+          "detail": "Short reaction has pitch proxy p90 326 Hz and broad contour; check natural tone, octave errors possible."
+        }
+      ]
+    },
+    {
+      "filename": "248_4.3_groves-message__02-single-retake-a.wav",
+      "text": "It all worked.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "pitch_voice_outlier",
+          "detail": "Pitch proxy 9.2 semitones from same-character baseline; octave errors possible."
+        }
+      ]
+    }
+  ]
+}

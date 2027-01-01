@@ -1,0 +1,128 @@
+[
+  {
+    "id": "251_4.4_normandy__08-single-retake-r2-a",
+    "filename": "251_4.4_normandy__08-single-retake-r2-a.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "251_4.4_normandy"
+    ],
+    "direction": "Determined humane conclusion, no heroic speech. Articulate these expected words distinctly in their ordinary connected phrase: we. Independent natural first take. Keep the we vowel in we’ll clear, lightly stress the pronoun, with no inserted extra word.",
+    "whole_utterance": "Good morning, have you heard the news? Our forces have landed in Normandy. That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win. But that doesn't make our project unnecessary. On the contrary, it's only more urgent. In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet. Every day, many thousands of people are killed. The sooner we finish, the more people we'll save.",
+    "preceding_context": "Von Neumann: See you tomorrow at 07:00",
+    "following_context": "Von Neumann: A few months ago the Nazis occupied Hungary. I've lost contact with my family there. I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all. Talking about it won't help. The only thing we can do for them now is to keep working with all our might.",
+    "sentence_before": "Every day, many thousands of people are killed.",
+    "sentence_after": null,
+    "sentence_direction": "Determined humane conclusion, no heroic speech.",
+    "original_filename": "251_4.4_normandy__08-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['we']; recognized []. base.en: 'The sooner we finish, the more people will save.'; tiny.en: 'The sooner we finish, the more people will save.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "251_4.4_normandy__08-single-retake-r2-b",
+    "filename": "251_4.4_normandy__08-single-retake-r2-b.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "251_4.4_normandy"
+    ],
+    "direction": "Determined humane conclusion, no heroic speech. Articulate these expected words distinctly in their ordinary connected phrase: we. Independent second take, slightly different natural timing. Keep the we vowel in we’ll clear, lightly stress the pronoun, with no inserted extra word.",
+    "whole_utterance": "Good morning, have you heard the news? Our forces have landed in Normandy. That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win. But that doesn't make our project unnecessary. On the contrary, it's only more urgent. In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet. Every day, many thousands of people are killed. The sooner we finish, the more people we'll save.",
+    "preceding_context": "Von Neumann: See you tomorrow at 07:00",
+    "following_context": "Von Neumann: A few months ago the Nazis occupied Hungary. I've lost contact with my family there. I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all. Talking about it won't help. The only thing we can do for them now is to keep working with all our might.",
+    "sentence_before": "Every day, many thousands of people are killed.",
+    "sentence_after": null,
+    "sentence_direction": "Determined humane conclusion, no heroic speech.",
+    "original_filename": "251_4.4_normandy__08-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['we']; recognized []. base.en: 'The sooner we finish, the more people will save.'; tiny.en: 'The sooner we finish, the more people will save.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "248_4.3_groves-message__01-single-retake-r2-a",
+    "filename": "248_4.3_groves-message__01-single-retake-r2-a.wav",
+    "text": "Great!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "248_4.3_groves-message"
+    ],
+    "direction": "“Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take a.",
+    "whole_utterance": "Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "preceding_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "following_context": "Von Neumann: See you tomorrow at 07:00",
+    "sentence_before": null,
+    "sentence_after": "It all worked.",
+    "sentence_direction": "Quick positive “Great!” normal volume, no stretched sound.",
+    "original_filename": "248_4.3_groves-message__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Prior attempts still unusually high F0, overly excited."
+  },
+  {
+    "id": "248_4.3_groves-message__01-single-retake-r2-b",
+    "filename": "248_4.3_groves-message__01-single-retake-r2-b.wav",
+    "text": "Great!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "248_4.3_groves-message"
+    ],
+    "direction": "“Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take b.",
+    "whole_utterance": "Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "preceding_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "following_context": "Von Neumann: See you tomorrow at 07:00",
+    "sentence_before": null,
+    "sentence_after": "It all worked.",
+    "sentence_direction": "Quick positive “Great!” normal volume, no stretched sound.",
+    "original_filename": "248_4.3_groves-message__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Prior attempts still unusually high F0, overly excited."
+  },
+  {
+    "id": "263_4.4_we-did-it__01-single-retake-r2-a",
+    "filename": "263_4.4_we-did-it__01-single-retake-r2-a.wav",
+    "text": "We did it!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "263_4.4_we-did-it"
+    ],
+    "direction": "“We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take a.",
+    "whole_utterance": "We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "preceding_context": "Von Neumann: That's it. These are your tasks. Looks like we're close to finishing.",
+    "following_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "sentence_before": null,
+    "sentence_after": "We have a machine that can do any calculation.",
+    "sentence_direction": "Genuine moderate delight, neither flat nor a shout; short.",
+    "original_filename": "263_4.4_we-did-it__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Prior attempts still unusually high F0, overly excited."
+  },
+  {
+    "id": "263_4.4_we-did-it__01-single-retake-r2-b",
+    "filename": "263_4.4_we-did-it__01-single-retake-r2-b.wav",
+    "text": "We did it!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "263_4.4_we-did-it"
+    ],
+    "direction": "“We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take b.",
+    "whole_utterance": "We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "preceding_context": "Von Neumann: That's it. These are your tasks. Looks like we're close to finishing.",
+    "following_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "sentence_before": null,
+    "sentence_after": "We have a machine that can do any calculation.",
+    "sentence_direction": "Genuine moderate delight, neither flat nor a shout; short.",
+    "original_filename": "263_4.4_we-did-it__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Prior attempts still unusually high F0, overly excited."
+  }
+]

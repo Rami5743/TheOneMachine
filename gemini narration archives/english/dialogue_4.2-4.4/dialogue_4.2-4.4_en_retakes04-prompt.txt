@@ -1,0 +1,31 @@
+Produce exactly 6 actual English Gemini TTS WAV recordings using Puck, independent whole-sentence retakes. Read only exact text, natural normal conversation, no whisper, added words, overacting or effects. Mono PCM16 24000Hz. Save flat ZIP dialogue_4.2-4.4_en_retakes04.zip in existing private dialogue_4.2-4.4_en folder, no permission change or overwrite. Verify all WAV, return real link, separate README and SHA256SUMS.
+
+251_4.4_normandy__08-single-retake-r2-a.wav (Puck)
+Unspoken context: Good morning, have you heard the news? Our forces have landed in Normandy. That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win. But that doesn't make our project unnecessary. On the contrary, it's only more urgent. In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet. Every day, many thousands of people are killed. The sooner we finish, the more people we'll save.
+Unspoken direction: Determined humane conclusion, no heroic speech. Articulate these expected words distinctly in their ordinary connected phrase: we. Independent natural first take. Keep the we vowel in we’ll clear, lightly stress the pronoun, with no inserted extra word.
+Exact English text: The sooner we finish, the more people we'll save.
+
+251_4.4_normandy__08-single-retake-r2-b.wav (Puck)
+Unspoken context: Good morning, have you heard the news? Our forces have landed in Normandy. That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win. But that doesn't make our project unnecessary. On the contrary, it's only more urgent. In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet. Every day, many thousands of people are killed. The sooner we finish, the more people we'll save.
+Unspoken direction: Determined humane conclusion, no heroic speech. Articulate these expected words distinctly in their ordinary connected phrase: we. Independent second take, slightly different natural timing. Keep the we vowel in we’ll clear, lightly stress the pronoun, with no inserted extra word.
+Exact English text: The sooner we finish, the more people we'll save.
+
+248_4.3_groves-message__01-single-retake-r2-a.wav (Puck)
+Unspoken context: Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.
+Unspoken direction: “Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take a.
+Exact English text: Great!
+
+248_4.3_groves-message__01-single-retake-r2-b.wav (Puck)
+Unspoken context: Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.
+Unspoken direction: “Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take b.
+Exact English text: Great!
+
+263_4.4_we-did-it__01-single-retake-r2-a.wav (Puck)
+Unspoken context: We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.
+Unspoken direction: “We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take a.
+Exact English text: We did it!
+
+263_4.4_we-did-it__01-single-retake-r2-b.wav (Puck)
+Unspoken context: We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.
+Unspoken direction: “We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Speak as if to a colleague nearby, fully voiced normal lower-middle register rather than elevated pitch. A dry quick satisfied remark; no theatrical crescendo, squealing or elongated syllable. Independent take b.
+Exact English text: We did it!

@@ -1,0 +1,913 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_4.2-4.4_en_retakes02.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_retakes02.zip",
+  "archive_sha256": "9685166fbe6398160e3c459984bbbb5a759013b50779b9b82a668d2d7ca9e2bc",
+  "spec": "dialogue_4.2-4.4_en_retakes02-generation.json",
+  "spec_sha256": "9d6e19369ae68d46b7f406e14cf7d50c507cac22332190ca4dc8ea08f8d2fa87",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "251_4.4_normandy__08-single-retake-a.wav",
+      "text": "The sooner we finish, the more people we'll save.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The sooner we finish, the more people will save.'. Expected: \"The sooner we finish, the more people we'll save.\". Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "eff596c99441b7c7e82deb8b8d352fbcc84679447d8c12e642f7d51cb7557dfa",
+      "bytes": 157964,
+      "metrics": {
+        "duration_seconds": 3.29,
+        "active_span_seconds": 3.05,
+        "active_seconds": 2.54,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.34,
+        "interior_silences": [
+          {
+            "start": 1.23,
+            "duration": 0.34
+          },
+          {
+            "start": 1.94,
+            "duration": 0.09
+          },
+          {
+            "start": 2.24,
+            "duration": 0.05
+          },
+          {
+            "start": 3.03,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -3.5586,
+        "rms_dbfs": -19.9931,
+        "speech_span_rms_dbfs": -19.6643,
+        "activity_threshold_dbfs": -42.4844,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 103.1169,
+          "median": 145.4545,
+          "p90": 201.0256,
+          "p90_p10_semitones": 11.5572,
+          "frames": 79,
+          "contour_approx": [
+            [
+              0.1,
+              121.2121
+            ],
+            [
+              0.12,
+              115.942
+            ],
+            [
+              0.14,
+              108.1081
+            ],
+            [
+              0.16,
+              114.2857
+            ],
+            [
+              0.18,
+              444.4444
+            ],
+            [
+              0.32,
+              177.7778
+            ],
+            [
+              0.34,
+              153.8462
+            ],
+            [
+              0.36,
+              153.8462
+            ],
+            [
+              0.38,
+              156.8627
+            ],
+            [
+              0.4,
+              160.0
+            ],
+            [
+              0.42,
+              160.0
+            ],
+            [
+              0.44,
+              166.6667
+            ],
+            [
+              0.46,
+              166.6667
+            ],
+            [
+              0.48,
+              166.6667
+            ],
+            [
+              0.5,
+              160.0
+            ],
+            [
+              0.52,
+              156.8627
+            ],
+            [
+              0.54,
+              153.8462
+            ],
+            [
+              0.56,
+              148.1481
+            ],
+            [
+              0.58,
+              145.4545
+            ],
+            [
+              0.6,
+              153.8462
+            ],
+            [
+              0.62,
+              166.6667
+            ],
+            [
+              0.64,
+              173.913
+            ],
+            [
+              0.66,
+              170.2128
+            ],
+            [
+              0.68,
+              166.6667
+            ],
+            [
+              0.7,
+              150.9434
+            ],
+            [
+              0.72,
+              142.8571
+            ],
+            [
+              0.84,
+              190.4762
+            ],
+            [
+              0.86,
+              153.8462
+            ],
+            [
+              0.88,
+              142.8571
+            ],
+            [
+              0.9,
+              121.2121
+            ],
+            [
+              0.92,
+              216.2162
+            ],
+            [
+              0.94,
+              95.2381
+            ],
+            [
+              0.96,
+              94.1176
+            ],
+            [
+              1.56,
+              133.3333
+            ],
+            [
+              1.58,
+              222.2222
+            ],
+            [
+              1.6,
+              210.5263
+            ],
+            [
+              1.62,
+              200.0
+            ],
+            [
+              1.64,
+              195.122
+            ],
+            [
+              1.66,
+              190.4762
+            ],
+            [
+              1.68,
+              190.4762
+            ],
+            [
+              1.7,
+              195.122
+            ],
+            [
+              1.72,
+              195.122
+            ],
+            [
+              1.74,
+              205.1282
+            ],
+            [
+              1.76,
+              210.5263
+            ],
+            [
+              1.78,
+              108.1081
+            ],
+            [
+              1.8,
+              112.6761
+            ],
+            [
+              1.82,
+              119.403
+            ],
+            [
+              1.84,
+              129.0323
+            ],
+            [
+              1.86,
+              135.5932
+            ],
+            [
+              1.88,
+              140.3509
+            ],
+            [
+              1.9,
+              135.5932
+            ],
+            [
+              2.0,
+              242.4242
+            ],
+            [
+              2.16,
+              173.913
+            ],
+            [
+              2.18,
+              156.8627
+            ],
+            [
+              2.2,
+              148.1481
+            ],
+            [
+              2.22,
+              320.0
+            ],
+            [
+              2.32,
+              96.3855
+            ],
+            [
+              2.34,
+              96.3855
+            ],
+            [
+              2.36,
+              98.7654
+            ],
+            [
+              2.38,
+              100.0
+            ],
+            [
+              2.4,
+              103.8961
+            ],
+            [
+              2.42,
+              111.1111
+            ],
+            [
+              2.44,
+              114.2857
+            ],
+            [
+              2.46,
+              117.6471
+            ],
+            [
+              2.48,
+              125.0
+            ],
+            [
+              2.5,
+              131.1475
+            ],
+            [
+              2.52,
+              129.0323
+            ],
+            [
+              2.54,
+              125.0
+            ],
+            [
+              2.56,
+              119.403
+            ],
+            [
+              2.76,
+              156.8627
+            ],
+            [
+              2.78,
+              140.3509
+            ],
+            [
+              2.8,
+              133.3333
+            ],
+            [
+              2.82,
+              133.3333
+            ],
+            [
+              2.84,
+              137.931
+            ],
+            [
+              2.86,
+              129.0323
+            ],
+            [
+              2.88,
+              121.2121
+            ],
+            [
+              2.9,
+              111.1111
+            ],
+            [
+              2.92,
+              97.561
+            ],
+            [
+              2.94,
+              83.3333
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6991,
+        "approx_words_per_second": 3.2787
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "will",
+            "save"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "we",
+              "asr": null,
+              "pos": 7
+            }
+          ],
+          "transcript": "The sooner we finish, the more people will save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2,
+              "avg_logprob": -0.2658,
+              "no_speech_prob": 0.0024
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "will",
+            "save"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "we",
+              "asr": null,
+              "pos": 7
+            }
+          ],
+          "transcript": "The sooner we finish, the more people will save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2,
+              "avg_logprob": -0.2863,
+              "no_speech_prob": 0.0219
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "254_4.4_conditional-jump__03-single-retake-a.wav",
+      "text": "What's more, we need to let the machine decide whether it does this, based on the result of the calculation.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "254_4.4_conditional-jump"
+      ],
+      "flags": [],
+      "sha256": "5d9baceb2c6710c67a6be66d9251a9d4e80df1ced2bd27c1e92f3986d4918b7b",
+      "bytes": 299564,
+      "metrics": {
+        "duration_seconds": 6.24,
+        "active_span_seconds": 6.01,
+        "active_seconds": 5.06,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 0.39,
+        "interior_silences": [
+          {
+            "start": 0.74,
+            "duration": 0.39
+          },
+          {
+            "start": 4.11,
+            "duration": 0.25
+          },
+          {
+            "start": 1.77,
+            "duration": 0.08
+          },
+          {
+            "start": 3.48,
+            "duration": 0.06
+          },
+          {
+            "start": 1.47,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -2.3083,
+        "rms_dbfs": -19.8543,
+        "speech_span_rms_dbfs": -19.6912,
+        "activity_threshold_dbfs": -42.5237,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 97.3259,
+          "median": 140.3509,
+          "p90": 250.0,
+          "p90_p10_semitones": 16.3324,
+          "frames": 199,
+          "contour_approx": [
+            [
+              0.06,
+              250.0
+            ],
+            [
+              0.14,
+              166.6667
+            ],
+            [
+              0.34,
+              166.6667
+            ],
+            [
+              0.42,
+              205.1282
+            ],
+            [
+              0.5,
+              222.2222
+            ],
+            [
+              0.64,
+              86.9565
+            ],
+            [
+              0.72,
+              86.0215
+            ],
+            [
+              1.18,
+              156.8627
+            ],
+            [
+              1.26,
+              163.2653
+            ],
+            [
+              1.34,
+              205.1282
+            ],
+            [
+              1.42,
+              275.8621
+            ],
+            [
+              1.58,
+              250.0
+            ],
+            [
+              1.66,
+              200.0
+            ],
+            [
+              1.74,
+              153.8462
+            ],
+            [
+              1.9,
+              125.0
+            ],
+            [
+              1.98,
+              115.942
+            ],
+            [
+              2.06,
+              421.0526
+            ],
+            [
+              2.16,
+              380.9524
+            ],
+            [
+              2.24,
+              216.2162
+            ],
+            [
+              2.32,
+              228.5714
+            ],
+            [
+              2.4,
+              186.0465
+            ],
+            [
+              2.48,
+              129.0323
+            ],
+            [
+              2.68,
+              140.3509
+            ],
+            [
+              2.78,
+              102.5641
+            ],
+            [
+              2.86,
+              95.2381
+            ],
+            [
+              2.94,
+              88.8889
+            ],
+            [
+              3.02,
+              186.0465
+            ],
+            [
+              3.1,
+              131.1475
+            ],
+            [
+              3.18,
+              173.913
+            ],
+            [
+              3.26,
+              190.4762
+            ],
+            [
+              3.34,
+              163.2653
+            ],
+            [
+              3.42,
+              400.0
+            ],
+            [
+              3.6,
+              133.3333
+            ],
+            [
+              3.68,
+              129.0323
+            ],
+            [
+              3.76,
+              109.589
+            ],
+            [
+              3.86,
+              421.0526
+            ],
+            [
+              4.4,
+              126.9841
+            ],
+            [
+              4.6,
+              135.5932
+            ],
+            [
+              4.68,
+              117.6471
+            ],
+            [
+              4.76,
+              105.2632
+            ],
+            [
+              4.84,
+              109.589
+            ],
+            [
+              4.96,
+              153.8462
+            ],
+            [
+              5.04,
+              121.2121
+            ],
+            [
+              5.18,
+              135.5932
+            ],
+            [
+              5.26,
+              177.7778
+            ],
+            [
+              5.42,
+              131.1475
+            ],
+            [
+              5.54,
+              102.5641
+            ],
+            [
+              5.68,
+              123.0769
+            ],
+            [
+              5.76,
+              142.8571
+            ],
+            [
+              5.84,
+              153.8462
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8156,
+        "approx_words_per_second": 3.4942
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "result",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "asr_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "result",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "differences": [],
+          "transcript": "What's more, we need to let the machine decide whether it does this based on the result of the calculation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.24,
+              "avg_logprob": -0.1851,
+              "no_speech_prob": 0.0023
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "result",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "asr_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "result",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "differences": [],
+          "transcript": "What's more, we need to let the machine decide whether it does this based on the result of the calculation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.3,
+              "avg_logprob": -0.202,
+              "no_speech_prob": 0.0148
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 2,
+      "median_pitch_proxy_hz": 142.9027,
+      "median_rms_dbfs": -19.6777
+    }
+  },
+  "summary": {
+    "candidate": 1,
+    "screened": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "251_4.4_normandy__08-single-retake-a.wav",
+      "text": "The sooner we finish, the more people we'll save.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The sooner we finish, the more people will save.'. Expected: \"The sooner we finish, the more people we'll save.\". Inspect differences / retake if justified."
+        }
+      ]
+    }
+  ],
+  "uncertain": []
+}

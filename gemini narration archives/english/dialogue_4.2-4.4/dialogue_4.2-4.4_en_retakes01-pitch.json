@@ -1,0 +1,100 @@
+{
+  "english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_retakes01.zip": {
+    "235_4.2_checked-it__01-single-retake-a.wav": {
+      "frames": 14,
+      "p10": 106.8,
+      "median": 180.2,
+      "p90": 335.5,
+      "range_semitones": 19.8,
+      "voiced_high_ratio": 0.357
+    },
+    "235_4.2_checked-it__01-single-retake-b.wav": {
+      "frames": 9,
+      "p10": 149.0,
+      "median": 220.3,
+      "p90": 224.9,
+      "range_semitones": 7.1,
+      "voiced_high_ratio": 0.556
+    },
+    "237_4.2_here-are-the-tasks__01-single-retake-a.wav": {
+      "frames": 37,
+      "p10": 111.8,
+      "median": 141.8,
+      "p90": 203.5,
+      "range_semitones": 10.4,
+      "voiced_high_ratio": 0.0
+    },
+    "237_4.2_here-are-the-tasks__01-single-retake-b.wav": {
+      "frames": 37,
+      "p10": 124.4,
+      "median": 134.2,
+      "p90": 239.7,
+      "range_semitones": 11.4,
+      "voiced_high_ratio": 0.135
+    },
+    "244_4.3_release-the-reset__01-single-retake-a.wav": {
+      "frames": 100,
+      "p10": 97.2,
+      "median": 139.0,
+      "p90": 238.5,
+      "range_semitones": 15.5,
+      "voiced_high_ratio": 0.18
+    },
+    "244_4.3_release-the-reset__01-single-retake-b.wav": {
+      "frames": 125,
+      "p10": 92.5,
+      "median": 144.5,
+      "p90": 222.1,
+      "range_semitones": 15.2,
+      "voiced_high_ratio": 0.112
+    },
+    "246_4.3_here-is-the-description__03-single-retake-a.wav": {
+      "frames": 5,
+      "p10": 183.0,
+      "median": 272.2,
+      "p90": 283.6,
+      "range_semitones": 7.6,
+      "voiced_high_ratio": 0.6
+    },
+    "246_4.3_here-is-the-description__03-single-retake-b.wav": {
+      "frames": 9,
+      "p10": 153.3,
+      "median": 178.2,
+      "p90": 292.9,
+      "range_semitones": 11.2,
+      "voiced_high_ratio": 0.222
+    },
+    "248_4.3_groves-message__01-single-retake-a.wav": {
+      "frames": 2,
+      "p10": 274.9,
+      "median": 276.3,
+      "p90": 277.8,
+      "range_semitones": 0.2,
+      "voiced_high_ratio": 1.0
+    },
+    "248_4.3_groves-message__01-single-retake-b.wav": {
+      "frames": 4,
+      "p10": 257.4,
+      "median": 265.7,
+      "p90": 271.0,
+      "range_semitones": 0.9,
+      "voiced_high_ratio": 1.0
+    },
+    "248_4.3_groves-message__02-single-retake-a.wav": {
+      "frames": 14,
+      "p10": 101.1,
+      "median": 110.7,
+      "p90": 113.9,
+      "range_semitones": 2.1,
+      "voiced_high_ratio": 0.0
+    },
+    "248_4.3_groves-message__02-single-retake-b.wav": {
+      "frames": 11,
+      "p10": 178.6,
+      "median": 198.5,
+      "p90": 268.1,
+      "range_semitones": 7.0,
+      "voiced_high_ratio": 0.273
+    }
+  }
+}

@@ -232,5 +232,77 @@
     "selected_member": "268_5.1_babbage-lovelace__01-single.wav",
     "sha256": "2279e3739a00ae3a9aaa7fb4028ae22c881ddb380ce68dc8e28ceb30e8e65230",
     "reason": "ASRs serialize a hundred as 100, not evidence of added or missing article. Both exact Babbage and Ada Lovelace; YIN middle 127.0, ordinary RMS."
+  },
+  "206_4.1_dest-field__04-single.wav": {
+    "status": "pass",
+    "selected_member": "206_4.1_dest-field__04-single-retake-r2-b.wav",
+    "sha256": "200a520fdfc27cd5006ddd850d0af640c54807ef31d3dd2c4e72b883c0171f17",
+    "reason": "Both ASRs now exact An unnecessary; YIN median 116.6 and ordinary volume."
+  },
+  "259_4.4_why-direct-access__03-single.wav": {
+    "status": "pass",
+    "selected_member": "259_4.4_why-direct-access__03-single-retake-a.wav",
+    "sha256": "e3b5736f7e7059d3b82a4dde3a041ad788e45fe03a654703131a9c11b659bba2",
+    "reason": "Both ASRs now exact punched tape; YIN median 144.2."
+  },
+  "263_4.4_we-did-it__02-single.wav": {
+    "status": "pass",
+    "selected_member": "263_4.4_we-did-it__02-single-retake-b.wav",
+    "sha256": "cba288503211de128a4521f9b3e99c4ad1c26e2aa561e3a4fbd003f260d518da",
+    "reason": "Both exact, median F0 143.3, virtually no high pitch frames, natural 3.06 s."
+  },
+  "265_4.4_more-resources__01-single.wav": {
+    "status": "pass",
+    "selected_member": "265_4.4_more-resources__01-single-retake-b.wav",
+    "sha256": "eca8b307ce0c23108920c8348370b6e18f1382036744865046ecec0e4b82fad0",
+    "reason": "Both exact, lower high pitch proportion, ordinary level and compact duration."
+  },
+  "265_4.4_more-resources__03-single.wav": {
+    "status": "pass",
+    "selected_member": "265_4.4_more-resources__03-single-retake-a.wav",
+    "sha256": "ed6f140151c4027390ded1cf90e594a48f24e01fde370f084d3bf62dc496d999",
+    "reason": "Both ASR exact Robert and normal voiced level, median 116.8."
+  },
+  "265_4.4_more-resources__05-single.wav": {
+    "status": "pass",
+    "selected_member": "265_4.4_more-resources__05-single-retake-b.wav",
+    "sha256": "89119b48c3469e3373ccc38e14701bc57e3b0dcef2d787573958019d0f2e51c9",
+    "reason": "Both ASRs exact, natural list with punctuation pause shorter than original, median 122.6."
+  },
+  "235_4.2_checked-it__01-single.wav": {
+    "status": "pass",
+    "selected_member": "235_4.2_checked-it__01-single-retake-a.wav",
+    "sha256": "39e321bee3d282c79e1dff9704e70707987a76d611005632a4d43662c6efe77a",
+    "reason": "Both exact; 0.63 s compact; F0 median 180.2 versus original 347.7. Lower pitch than take B."
+  },
+  "237_4.2_here-are-the-tasks__01-single.wav": {
+    "status": "pass",
+    "selected_member": "237_4.2_here-are-the-tasks__01-single-retake-a.wav",
+    "sha256": "4ee8be9aa497aba5de8183dca0c2883581cd79b1f5d36e4f3eaab69bdc706b89",
+    "reason": "Both ASR exact the simple computer; no flags, YIN median 141.8."
+  },
+  "244_4.3_release-the-reset__01-single.wav": {
+    "status": "pass",
+    "selected_member": "244_4.3_release-the-reset__01-single-retake-a.wav",
+    "sha256": "a4a99f8470989e92f8a434120e0b73ea432e5ad1fc3a34c68673a1922c0e3542",
+    "reason": "Both ASR exactly distinguish you’ll and we’ll; YIN median 139.0."
+  },
+  "246_4.3_here-is-the-description__03-single.wav": {
+    "status": "pass",
+    "selected_member": "246_4.3_here-is-the-description__03-single-retake-b.wav",
+    "sha256": "1a61a84540784b2c77ed5967d679460e7313a44a11cb6f1cc71f1be73ac169d7",
+    "reason": "Both exact, 0.67 s, 178 Hz median vs take A 272.2; restrained."
+  },
+  "254_4.4_conditional-jump__03-single.wav": {
+    "status": "pass",
+    "selected_member": "254_4.4_conditional-jump__03-single-retake-a.wav",
+    "sha256": "5d9baceb2c6710c67a6be66d9251a9d4e80df1ced2bd27c1e92f3986d4918b7b",
+    "reason": "Both ASR now exactly result singular; no flags."
+  },
+  "248_4.3_groves-message__02-single.wav": {
+    "status": "pass",
+    "selected_member": "248_4.3_groves-message__02-single.wav",
+    "sha256": "ecb9f02646aa218d5d03a217c652ea6aca238d76ea83745b843265f8e048f6d6",
+    "reason": "Both ASRs exact; original 166.5 Hz median and 1.23 s, less extreme than retake A very low/quiet and B high."
   }
 }

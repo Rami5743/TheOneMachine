@@ -1,0 +1,92 @@
+{
+  "english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_retakes03.zip": {
+    "259_4.4_why-direct-access__03-single-retake-a.wav": {
+      "frames": 95,
+      "p10": 106.4,
+      "median": 144.2,
+      "p90": 225.5,
+      "range_semitones": 13.0,
+      "voiced_high_ratio": 0.105
+    },
+    "263_4.4_we-did-it__01-single-retake-a.wav": {
+      "frames": 13,
+      "p10": 191.4,
+      "median": 209.4,
+      "p90": 231.4,
+      "range_semitones": 3.3,
+      "voiced_high_ratio": 0.385
+    },
+    "263_4.4_we-did-it__01-single-retake-b.wav": {
+      "frames": 37,
+      "p10": 233.0,
+      "median": 249.4,
+      "p90": 326.2,
+      "range_semitones": 5.8,
+      "voiced_high_ratio": 1.0
+    },
+    "263_4.4_we-did-it__02-single-retake-a.wav": {
+      "frames": 76,
+      "p10": 114.4,
+      "median": 157.1,
+      "p90": 273.7,
+      "range_semitones": 15.1,
+      "voiced_high_ratio": 0.211
+    },
+    "263_4.4_we-did-it__02-single-retake-b.wav": {
+      "frames": 66,
+      "p10": 85.9,
+      "median": 143.3,
+      "p90": 176.1,
+      "range_semitones": 12.4,
+      "voiced_high_ratio": 0.015
+    },
+    "265_4.4_more-resources__01-single-retake-a.wav": {
+      "frames": 44,
+      "p10": 112.5,
+      "median": 162.9,
+      "p90": 256.7,
+      "range_semitones": 14.3,
+      "voiced_high_ratio": 0.273
+    },
+    "265_4.4_more-resources__01-single-retake-b.wav": {
+      "frames": 41,
+      "p10": 141.7,
+      "median": 169.6,
+      "p90": 276.2,
+      "range_semitones": 11.6,
+      "voiced_high_ratio": 0.122
+    },
+    "265_4.4_more-resources__03-single-retake-a.wav": {
+      "frames": 51,
+      "p10": 93.6,
+      "median": 116.8,
+      "p90": 147.8,
+      "range_semitones": 7.9,
+      "voiced_high_ratio": 0.0
+    },
+    "265_4.4_more-resources__03-single-retake-b.wav": {
+      "frames": 19,
+      "p10": 106.4,
+      "median": 116.0,
+      "p90": 136.6,
+      "range_semitones": 4.3,
+      "voiced_high_ratio": 0.0
+    },
+    "265_4.4_more-resources__05-single-retake-a.wav": {
+      "frames": 257,
+      "p10": 110.7,
+      "median": 158.3,
+      "p90": 195.3,
+      "range_semitones": 9.8,
+      "voiced_high_ratio": 0.012
+    },
+    "265_4.4_more-resources__05-single-retake-b.wav": {
+      "frames": 216,
+      "p10": 96.7,
+      "median": 122.6,
+      "p90": 183.0,
+      "range_semitones": 11.1,
+      "voiced_high_ratio": 0.032
+    }
+  }
+}
