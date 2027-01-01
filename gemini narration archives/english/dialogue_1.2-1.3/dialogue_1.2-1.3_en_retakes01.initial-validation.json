@@ -1,0 +1,114 @@
+[
+  {
+    "filename": "021_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Hello, this is the President's office calling.",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "2ce33139faecdc02aac392c8148af27cdbd81d23a4e68f0df0b6dd1c16fabd44",
+    "duration_seconds": 2.66
+  },
+  {
+    "filename": "021_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Hello, this is the President's office calling.",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "c3c814bb85f8eb7ac367bd8fa0784063fe477e3a1deca35fc9465301298b2185",
+    "duration_seconds": 2.77
+  },
+  {
+    "filename": "026_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Ahh... uh... sorry.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "81ced0f767cf51f4e42a5222262c3cca00e3301df62b67571434ee82ea61f008",
+    "duration_seconds": 2.73
+  },
+  {
+    "filename": "026_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Ahh... uh... sorry.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "51dbe553fd3f06dfe10703fd69c2352a57e59b92003617ee74dd04da90d222b8",
+    "duration_seconds": 2.51
+  },
+  {
+    "filename": "030_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "What?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "23a6257005f17ad46287b8924f749890b7f0efdb0debab3fff70af3e18b041cc",
+    "duration_seconds": 1.0
+  },
+  {
+    "filename": "030_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "What?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "81a9253341b44da1e993ac98380b4b848b45f81dbdfc92835d028c4d374a6a69",
+    "duration_seconds": 1.07
+  },
+  {
+    "filename": "032_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Yes...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "97b039c1837fad12b5cdfdad8e762907c7609ef6c2318c5292056c5ec27938ac",
+    "duration_seconds": 1.01
+  },
+  {
+    "filename": "032_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Yes...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "3d445871f7441009846c26853e17bf01ab977f7e0d986c0b4ccb1080b54db69d",
+    "duration_seconds": 0.85
+  },
+  {
+    "filename": "050_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "a8b630afccafa01bc8a074d9085f621cea8ae36cb81f31e3ba53be9c9649b9f2",
+    "duration_seconds": 6.0
+  },
+  {
+    "filename": "050_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "39d6568f98b60479924c10ba0303ae696ba738464420a8cac7437a4a7e2bbe7d",
+    "duration_seconds": 4.81
+  },
+  {
+    "filename": "051_1.2_berkeley-1942__01-shared-retake-a.wav",
+    "text": "To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "f42cfa40be906c18bb30f958ef2450dc805b7945af377fd0fb94549f9c259f6e",
+    "duration_seconds": 6.43
+  },
+  {
+    "filename": "051_1.2_berkeley-1942__01-shared-retake-b.wav",
+    "text": "To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "0d6788774a9b34b2f88a8c6dc7a30df1973d7efa35cca5ce38f0deec568a0ec0",
+    "duration_seconds": 6.14
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__05-single-retake-a.wav",
+    "text": "You people and your pacifist attitude got us into this mess.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e1820cdf38557bf8afc3776a4f32f8cc710417289ab4172ee1bfc112b7dc132b",
+    "duration_seconds": 4.08
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__05-single-retake-b.wav",
+    "text": "You people and your pacifist attitude got us into this mess.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "78087d135bf108b7b612657d587add54891dae933385a2cb04fa7359bb2e7a6d",
+    "duration_seconds": 3.89
+  }
+]
