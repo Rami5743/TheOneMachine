@@ -1,0 +1,12 @@
+{
+  "english-production/archives/dialogue_2.5_en/dialogue_2.5_en_retakes08.zip": {
+    "136_2.5_farewell__05-single-retake-final-pronunciation-a.wav": {
+      "frames": 59,
+      "p10": 100.5,
+      "median": 131.1,
+      "p90": 181.8,
+      "range_semitones": 10.3,
+      "voiced_high_ratio": 0.0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "english-production/archives/dialogue_1.2-1.3_en/dialogue_1.2-1.3_en_retakes03.zip": {
+    "026_1.2_berkeley-1942__01-single-retake-final-pronunciation-a.wav": {
+      "frames": 24,
+      "p10": 181.8,
+      "median": 192.8,
+      "p90": 208.9,
+      "range_semitones": 2.4,
+      "voiced_high_ratio": 0.0
+    }
+  }
+}

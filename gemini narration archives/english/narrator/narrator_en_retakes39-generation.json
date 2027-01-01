@@ -1,0 +1,54 @@
+[
+  {
+    "id": "messages-1_010__01-single-retake-focused-39-a",
+    "wav": "messages-1_010__01-single.wav",
+    "filename": "messages-1_010__01-single-retake-focused-39-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Internal DMux input",
+    "source_text": "Internal DMux input",
+    "spoken_text": "Internal DMux input",
+    "group": "messages-1",
+    "batch": "messages-1",
+    "route_id": "messages-1_010",
+    "route_ids": [
+      "messages-1_010"
+    ],
+    "whole_utterance": "Internal DMux input",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Neutral, natural, fully voiced Erinome en-US. No whisper or overacting. DMux is dee then mucks, /di m\u028cks/, with short central /\u028c/ not max/marks, final /ks/ clear. It is not a possessive, no extra syllable.",
+    "sentence_direction": "Neutral UI narration, natural ordinary voice. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Short line: normal brisk pace, no theatrical stretch or heightened pitch. Complete the /ks/ consonant ending of MUX, like \u201cmucks\u201d; when followed by a numeral finish /ks/ before that numeral, not \u201cmuck\u201d or \u201cmax\u201d; DMUX starts with \u201cdee\u201d.",
+    "original_filename": "messages-1_010__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"internal DMOC's input.\"; vosk-en-us: 'internal d marks input'",
+    "synthesis_text": "Internal dee-mucks input"
+  },
+  {
+    "id": "tests_011__01-single-retake-focused-39-a",
+    "wav": "tests_011__01-single.wav",
+    "filename": "tests_011__01-single-retake-focused-39-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "In all five operations tested, the program wrote the right answer to Out0 and stopped.",
+    "source_text": "In all five operations tested, the program wrote the right answer to Out0 and stopped.",
+    "spoken_text": "In all five operations tested, the program wrote the right answer to Out0 and stopped.",
+    "group": "tests",
+    "batch": "tests",
+    "route_id": "tests_011",
+    "route_ids": [
+      "tests_011"
+    ],
+    "whole_utterance": "In all five operations tested, the program wrote the right answer to Out0 and stopped.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Neutral, natural, fully voiced Erinome en-US. No whisper or overacting. Read Out0 as two clearly separate words out zero, with audible final T before zero. Tiny natural boundary, no dramatic pause.",
+    "sentence_direction": "Neutral UI narration, natural ordinary voice. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as \u201cin\u201d or \u201cout\u201d plus its exact number, with the vowel and final consonant audible; do not say the letter N alone.",
+    "original_filename": "tests_011__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'In all five operations tested, the program wrote the right answer to outzero and stopped.'; vosk-en-us: 'in all five operations tested the program wrote the right answer to our zero and stopped'",
+    "synthesis_text": "In all five operations tested, the program wrote the right answer to out, zero and stopped."
+  }
+]

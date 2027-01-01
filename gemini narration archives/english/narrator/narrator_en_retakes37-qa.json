@@ -1,0 +1,866 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "narrator_en_retakes37.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/narrator_en/narrator_en_retakes37.zip",
+  "archive_sha256": "697cdf7c799d507398097de94ddf5c6a45c0efe63e41b525e10ea5a3cf957140",
+  "spec": "narrator_en_retakes37-generation.json",
+  "spec_sha256": "cb69081db3010a7fdbedcb386a8d4469008a280be8e4f62ad9a1b1dc4ae00d7a",
+  "expected_count": 1,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "explain-2_039__01-single-retake-focused-37-a.wav",
+      "text": "Should I write the meaning of the ALU instruction above the bits of its instruction?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "explain-2",
+      "route_ids": [
+        "explain-2_039"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "00d003e65d170d23c912666f07e16fd56f82fa8c9f52a17fec24ec0ce32d561b",
+      "bytes": 215084,
+      "metrics": {
+        "duration_seconds": 4.48,
+        "active_span_seconds": 4.2,
+        "active_seconds": 3.84,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 0.62,
+            "duration": 0.08
+          },
+          {
+            "start": 2.6,
+            "duration": 0.06
+          },
+          {
+            "start": 2.8,
+            "duration": 0.06
+          },
+          {
+            "start": 3.44,
+            "duration": 0.04
+          },
+          {
+            "start": 3.7,
+            "duration": 0.04
+          },
+          {
+            "start": 4.06,
+            "duration": 0.04
+          },
+          {
+            "start": 0.46,
+            "duration": 0.02
+          },
+          {
+            "start": 2.32,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.1792,
+        "rms_dbfs": -16.3613,
+        "speech_span_rms_dbfs": -16.081,
+        "activity_threshold_dbfs": -36.3874,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.27,
+          "median": 200.0,
+          "p90": 328.0,
+          "p90_p10_semitones": 12.08,
+          "frames": 135,
+          "contour_approx": [
+            [
+              0.22,
+              275.86
+            ],
+            [
+              0.24,
+              275.86
+            ],
+            [
+              0.28,
+              285.71
+            ],
+            [
+              0.3,
+              285.71
+            ],
+            [
+              0.32,
+              285.71
+            ],
+            [
+              0.34,
+              296.3
+            ],
+            [
+              0.36,
+              320.0
+            ],
+            [
+              0.38,
+              333.33
+            ],
+            [
+              0.4,
+              363.64
+            ],
+            [
+              0.42,
+              363.64
+            ],
+            [
+              0.44,
+              400.0
+            ],
+            [
+              0.46,
+              444.44
+            ],
+            [
+              0.48,
+              444.44
+            ],
+            [
+              0.5,
+              444.44
+            ],
+            [
+              0.52,
+              444.44
+            ],
+            [
+              0.54,
+              444.44
+            ],
+            [
+              0.7,
+              400.0
+            ],
+            [
+              0.72,
+              380.95
+            ],
+            [
+              0.74,
+              296.3
+            ],
+            [
+              0.76,
+              275.86
+            ],
+            [
+              0.78,
+              258.06
+            ],
+            [
+              0.8,
+              250.0
+            ],
+            [
+              0.82,
+              242.42
+            ],
+            [
+              0.84,
+              235.29
+            ],
+            [
+              0.86,
+              235.29
+            ],
+            [
+              0.88,
+              235.29
+            ],
+            [
+              0.9,
+              242.42
+            ],
+            [
+              0.92,
+              242.42
+            ],
+            [
+              0.94,
+              242.42
+            ],
+            [
+              0.96,
+              250.0
+            ],
+            [
+              0.98,
+              250.0
+            ],
+            [
+              1.0,
+              258.06
+            ],
+            [
+              1.02,
+              258.06
+            ],
+            [
+              1.04,
+              258.06
+            ],
+            [
+              1.06,
+              266.67
+            ],
+            [
+              1.08,
+              266.67
+            ],
+            [
+              1.1,
+              266.67
+            ],
+            [
+              1.12,
+              266.67
+            ],
+            [
+              1.14,
+              258.06
+            ],
+            [
+              1.16,
+              258.06
+            ],
+            [
+              1.18,
+              250.0
+            ],
+            [
+              1.2,
+              250.0
+            ],
+            [
+              1.22,
+              242.42
+            ],
+            [
+              1.24,
+              242.42
+            ],
+            [
+              1.26,
+              235.29
+            ],
+            [
+              1.28,
+              228.57
+            ],
+            [
+              1.3,
+              216.22
+            ],
+            [
+              1.32,
+              205.13
+            ],
+            [
+              1.34,
+              195.12
+            ],
+            [
+              1.36,
+              186.05
+            ],
+            [
+              1.38,
+              200.0
+            ],
+            [
+              1.4,
+              210.53
+            ],
+            [
+              1.42,
+              210.53
+            ],
+            [
+              1.44,
+              205.13
+            ],
+            [
+              1.46,
+              205.13
+            ],
+            [
+              1.48,
+              200.0
+            ],
+            [
+              1.64,
+              186.05
+            ],
+            [
+              1.66,
+              186.05
+            ],
+            [
+              1.68,
+              190.48
+            ],
+            [
+              1.7,
+              190.48
+            ],
+            [
+              1.72,
+              195.12
+            ],
+            [
+              1.74,
+              200.0
+            ],
+            [
+              1.76,
+              200.0
+            ],
+            [
+              1.78,
+              200.0
+            ],
+            [
+              1.8,
+              200.0
+            ],
+            [
+              1.82,
+              200.0
+            ],
+            [
+              1.84,
+              190.48
+            ],
+            [
+              1.86,
+              190.48
+            ],
+            [
+              1.88,
+              186.05
+            ],
+            [
+              1.9,
+              186.05
+            ],
+            [
+              1.92,
+              190.48
+            ],
+            [
+              1.94,
+              190.48
+            ],
+            [
+              1.96,
+              190.48
+            ],
+            [
+              1.98,
+              190.48
+            ],
+            [
+              2.0,
+              195.12
+            ],
+            [
+              2.02,
+              200.0
+            ],
+            [
+              2.04,
+              200.0
+            ],
+            [
+              2.06,
+              195.12
+            ],
+            [
+              2.08,
+              195.12
+            ],
+            [
+              2.1,
+              190.48
+            ],
+            [
+              2.24,
+              195.12
+            ],
+            [
+              2.26,
+              190.48
+            ],
+            [
+              2.28,
+              190.48
+            ],
+            [
+              2.46,
+              190.48
+            ],
+            [
+              2.48,
+              190.48
+            ],
+            [
+              2.5,
+              186.05
+            ],
+            [
+              2.52,
+              186.05
+            ],
+            [
+              2.68,
+              163.27
+            ],
+            [
+              2.72,
+              160.0
+            ],
+            [
+              2.74,
+              150.94
+            ],
+            [
+              2.76,
+              140.35
+            ],
+            [
+              2.78,
+              133.33
+            ],
+            [
+              2.88,
+              160.0
+            ],
+            [
+              2.9,
+              160.0
+            ],
+            [
+              2.92,
+              163.27
+            ],
+            [
+              2.94,
+              163.27
+            ],
+            [
+              2.96,
+              166.67
+            ],
+            [
+              2.98,
+              173.91
+            ],
+            [
+              3.0,
+              177.78
+            ],
+            [
+              3.02,
+              177.78
+            ],
+            [
+              3.04,
+              173.91
+            ],
+            [
+              3.06,
+              173.91
+            ],
+            [
+              3.08,
+              170.21
+            ],
+            [
+              3.1,
+              163.27
+            ],
+            [
+              3.12,
+              160.0
+            ],
+            [
+              3.14,
+              160.0
+            ],
+            [
+              3.16,
+              160.0
+            ],
+            [
+              3.2,
+              166.67
+            ],
+            [
+              3.22,
+              166.67
+            ],
+            [
+              3.24,
+              163.27
+            ],
+            [
+              3.34,
+              145.45
+            ],
+            [
+              3.36,
+              148.15
+            ],
+            [
+              3.4,
+              163.27
+            ],
+            [
+              3.42,
+              163.27
+            ],
+            [
+              3.56,
+              195.12
+            ],
+            [
+              3.58,
+              181.82
+            ],
+            [
+              3.6,
+              186.05
+            ],
+            [
+              3.62,
+              190.48
+            ],
+            [
+              3.64,
+              190.48
+            ],
+            [
+              3.66,
+              190.48
+            ],
+            [
+              3.78,
+              210.53
+            ],
+            [
+              3.8,
+              210.53
+            ],
+            [
+              3.82,
+              216.22
+            ],
+            [
+              3.84,
+              210.53
+            ],
+            [
+              3.86,
+              210.53
+            ],
+            [
+              3.98,
+              200.0
+            ],
+            [
+              4.0,
+              205.13
+            ],
+            [
+              4.02,
+              210.53
+            ],
+            [
+              4.16,
+              275.86
+            ],
+            [
+              4.18,
+              275.86
+            ],
+            [
+              4.2,
+              285.71
+            ],
+            [
+              4.22,
+              307.69
+            ],
+            [
+              4.24,
+              333.33
+            ],
+            [
+              4.26,
+              333.33
+            ],
+            [
+              4.28,
+              333.33
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.703125,
+        "approx_words_per_second": 3.571
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "should",
+            "i",
+            "write",
+            "the",
+            "meaning",
+            "of",
+            "the",
+            "alu",
+            "instruction",
+            "above",
+            "the",
+            "bits",
+            "of",
+            "its",
+            "instruction"
+          ],
+          "asr_tokens": [
+            "should",
+            "i",
+            "write",
+            "the",
+            "meaning",
+            "of",
+            "the",
+            "alu",
+            "instruction",
+            "above",
+            "the",
+            "bits",
+            "of",
+            "its",
+            "instruction"
+          ],
+          "differences": [],
+          "transcript": "Should I write the meaning of the ALU instruction above the bits of its instruction?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.4,
+              "avg_logprob": -0.1809917524456978,
+              "no_speech_prob": 0.0024884336162358522
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.8125,
+          "word_error_rate": 0.2,
+          "expected_tokens": [
+            "should",
+            "i",
+            "write",
+            "the",
+            "meaning",
+            "of",
+            "the",
+            "alu",
+            "instruction",
+            "above",
+            "the",
+            "bits",
+            "of",
+            "its",
+            "instruction"
+          ],
+          "asr_tokens": [
+            "should",
+            "i",
+            "write",
+            "the",
+            "meaning",
+            "of",
+            "the",
+            "ale",
+            "you",
+            "instruction",
+            "above",
+            "the",
+            "bits",
+            "of",
+            "it's",
+            "instruction"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "ale",
+              "pos": 7
+            },
+            {
+              "kind": "substitute",
+              "expected": "alu",
+              "asr": "you",
+              "pos": 7
+            },
+            {
+              "kind": "substitute",
+              "expected": "its",
+              "asr": "it's",
+              "pos": 13
+            }
+          ],
+          "transcript": "should i write the meaning of the ale you instruction above the bits of it's instruction",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.33,
+              "start": 0.116417,
+              "word": "should"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.42,
+              "start": 0.33,
+              "word": "i"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.69,
+              "start": 0.42,
+              "word": "write"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.78,
+              "start": 0.69,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.29,
+              "start": 0.78,
+              "word": "meaning"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.38,
+              "start": 1.29,
+              "word": "of"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.59,
+              "start": 1.38,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.89,
+              "start": 1.59,
+              "word": "ale"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.04,
+              "start": 1.89,
+              "word": "you"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.61,
+              "start": 2.04,
+              "word": "instruction"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.18,
+              "start": 2.64,
+              "word": "above"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.3,
+              "start": 3.18,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.57,
+              "start": 3.3,
+              "word": "bits"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.66,
+              "start": 3.57,
+              "word": "of"
+            },
+            {
+              "conf": 0.752077,
+              "end": 3.81,
+              "start": 3.66,
+              "word": "it's"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.35,
+              "start": 3.81,
+              "word": "instruction"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 1,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    "explain-2_039__01-single-retake-focused-37-a.wav"
+  ]
+}

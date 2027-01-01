@@ -1,0 +1,20 @@
+{
+  "english-production/archives/dialogue_2.1-2.4_en/dialogue_2.1-2.4_en_retakes05.zip": {
+    "095_2.3_feynman-meeting__03-shared-retake-final-pronunciation-a.wav": {
+      "frames": 37,
+      "p10": 92.0,
+      "median": 135.6,
+      "p90": 289.9,
+      "range_semitones": 19.9,
+      "voiced_high_ratio": 0.324
+    },
+    "104_2.4_vn-done__01-single-retake-final-pronunciation-a.wav": {
+      "frames": 37,
+      "p10": 105.0,
+      "median": 258.1,
+      "p90": 444.4,
+      "range_semitones": 25.0,
+      "voiced_high_ratio": 0.649
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "english-production/archives/narrator_en/narrator_en_part52.zip": {
+    "tests_008__01-single.wav": {
+      "frames": 34,
+      "p10": 168.8,
+      "median": 186.0,
+      "p90": 205.1,
+      "range_semitones": 3.4,
+      "voiced_high_ratio": 0.059
+    },
+    "tests_009__01-single.wav": {
+      "frames": 148,
+      "p10": 150.1,
+      "median": 195.1,
+      "p90": 266.7,
+      "range_semitones": 9.9,
+      "voiced_high_ratio": 0.331
+    },
+    "tests_010__01-single.wav": {
+      "frames": 34,
+      "p10": 177.8,
+      "median": 225.4,
+      "p90": 363.6,
+      "range_semitones": 12.4,
+      "voiced_high_ratio": 0.441
+    },
+    "tests_011__01-single.wav": {
+      "frames": 119,
+      "p10": 156.9,
+      "median": 195.1,
+      "p90": 275.9,
+      "range_semitones": 9.8,
+      "voiced_high_ratio": 0.193
+    },
+    "tests_012__01-single.wav": {
+      "frames": 198,
+      "p10": 144.7,
+      "median": 207.8,
+      "p90": 285.7,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.308
+    },
+    "tests_013__01-single.wav": {
+      "frames": 72,
+      "p10": 163.3,
+      "median": 186.0,
+      "p90": 234.6,
+      "range_semitones": 6.3,
+      "voiced_high_ratio": 0.111
+    },
+    "tests_014__01-single.wav": {
+      "frames": 85,
+      "p10": 163.3,
+      "median": 186.0,
+      "p90": 263.2,
+      "range_semitones": 8.3,
+      "voiced_high_ratio": 0.2
+    },
+    "tests_015__01-single.wav": {
+      "frames": 27,
+      "p10": 142.2,
+      "median": 200.0,
+      "p90": 296.3,
+      "range_semitones": 12.7,
+      "voiced_high_ratio": 0.407
+    },
+    "tests_016__01-single.wav": {
+      "frames": 75,
+      "p10": 145.5,
+      "median": 200.0,
+      "p90": 285.7,
+      "range_semitones": 11.7,
+      "voiced_high_ratio": 0.293
+    },
+    "messages-1_001__01-single.wav": {
+      "frames": 36,
+      "p10": 142.9,
+      "median": 182.2,
+      "p90": 262.4,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.361
+    },
+    "messages-1_002__01-single.wav": {
+      "frames": 46,
+      "p10": 166.7,
+      "median": 210.5,
+      "p90": 307.7,
+      "range_semitones": 10.6,
+      "voiced_high_ratio": 0.37
+    },
+    "messages-1_003__01-single.wav": {
+      "frames": 31,
+      "p10": 181.8,
+      "median": 205.1,
+      "p90": 222.2,
+      "range_semitones": 3.5,
+      "voiced_high_ratio": 0.0
+    },
+    "messages-1_004__01-single.wav": {
+      "frames": 42,
+      "p10": 160.3,
+      "median": 242.6,
+      "p90": 285.7,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.524
+    },
+    "messages-1_005__01-single.wav": {
+      "frames": 34,
+      "p10": 151.7,
+      "median": 222.4,
+      "p90": 247.7,
+      "range_semitones": 8.5,
+      "voiced_high_ratio": 0.441
+    },
+    "messages-1_006__01-single.wav": {
+      "frames": 35,
+      "p10": 168.1,
+      "median": 228.6,
+      "p90": 303.1,
+      "range_semitones": 10.2,
+      "voiced_high_ratio": 0.457
+    },
+    "messages-1_007__01-single.wav": {
+      "frames": 25,
+      "p10": 157.6,
+      "median": 242.4,
+      "p90": 250.0,
+      "range_semitones": 8.0,
+      "voiced_high_ratio": 0.6
+    },
+    "messages-1_008__01-single.wav": {
+      "frames": 22,
+      "p10": 187.4,
+      "median": 258.1,
+      "p90": 266.7,
+      "range_semitones": 6.1,
+      "voiced_high_ratio": 0.682
+    },
+    "messages-1_009__01-single.wav": {
+      "frames": 29,
+      "p10": 142.9,
+      "median": 228.6,
+      "p90": 258.1,
+      "range_semitones": 10.2,
+      "voiced_high_ratio": 0.379
+    },
+    "messages-1_010__01-single.wav": {
+      "frames": 37,
+      "p10": 164.9,
+      "median": 205.1,
+      "p90": 242.4,
+      "range_semitones": 6.7,
+      "voiced_high_ratio": 0.27
+    },
+    "messages-1_011__01-single.wav": {
+      "frames": 51,
+      "p10": 160.0,
+      "median": 205.1,
+      "p90": 296.3,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.255
+    },
+    "messages-1_012__01-single.wav": {
+      "frames": 42,
+      "p10": 163.3,
+      "median": 190.5,
+      "p90": 242.4,
+      "range_semitones": 6.8,
+      "voiced_high_ratio": 0.286
+    },
+    "messages-1_013__01-single.wav": {
+      "frames": 44,
+      "p10": 206.7,
+      "median": 228.6,
+      "p90": 275.9,
+      "range_semitones": 5.0,
+      "voiced_high_ratio": 0.477
+    },
+    "messages-1_014__01-single.wav": {
+      "frames": 37,
+      "p10": 167.4,
+      "median": 200.0,
+      "p90": 210.5,
+      "range_semitones": 4.0,
+      "voiced_high_ratio": 0.0
+    },
+    "messages-1_015__01-single.wav": {
+      "frames": 22,
+      "p10": 117.5,
+      "median": 200.0,
+      "p90": 266.7,
+      "range_semitones": 14.2,
+      "voiced_high_ratio": 0.318
+    },
+    "messages-1_016__01-single.wav": {
+      "frames": 29,
+      "p10": 128.2,
+      "median": 216.2,
+      "p90": 307.7,
+      "range_semitones": 15.2,
+      "voiced_high_ratio": 0.379
+    },
+    "messages-1_017__01-single.wav": {
+      "frames": 35,
+      "p10": 192.3,
+      "median": 210.5,
+      "p90": 242.4,
+      "range_semitones": 4.0,
+      "voiced_high_ratio": 0.286
+    },
+    "messages-1_018__01-single.wav": {
+      "frames": 25,
+      "p10": 190.5,
+      "median": 250.0,
+      "p90": 296.3,
+      "range_semitones": 7.6,
+      "voiced_high_ratio": 0.52
+    },
+    "messages-1_019__01-single.wav": {
+      "frames": 22,
+      "p10": 182.2,
+      "median": 250.0,
+      "p90": 284.7,
+      "range_semitones": 7.7,
+      "voiced_high_ratio": 0.818
+    },
+    "messages-1_020__01-single.wav": {
+      "frames": 24,
+      "p10": 165.6,
+      "median": 242.4,
+      "p90": 285.7,
+      "range_semitones": 9.4,
+      "voiced_high_ratio": 0.542
+    },
+    "messages-1_021__01-single.wav": {
+      "frames": 31,
+      "p10": 153.8,
+      "median": 228.6,
+      "p90": 285.7,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.484
+    },
+    "messages-1_022__01-single.wav": {
+      "frames": 47,
+      "p10": 138.4,
+      "median": 222.2,
+      "p90": 253.2,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.255
+    },
+    "messages-1_023__01-single.wav": {
+      "frames": 48,
+      "p10": 159.1,
+      "median": 213.4,
+      "p90": 278.8,
+      "range_semitones": 9.7,
+      "voiced_high_ratio": 0.375
+    },
+    "messages-1_024__01-single.wav": {
+      "frames": 35,
+      "p10": 133.3,
+      "median": 173.9,
+      "p90": 278.1,
+      "range_semitones": 12.7,
+      "voiced_high_ratio": 0.143
+    },
+    "messages-1_025__01-single.wav": {
+      "frames": 26,
+      "p10": 168.4,
+      "median": 228.6,
+      "p90": 246.2,
+      "range_semitones": 6.6,
+      "voiced_high_ratio": 0.231
+    },
+    "messages-1_026__01-single.wav": {
+      "frames": 36,
+      "p10": 149.5,
+      "median": 219.2,
+      "p90": 271.3,
+      "range_semitones": 10.3,
+      "voiced_high_ratio": 0.389
+    },
+    "messages-1_027__01-single.wav": {
+      "frames": 38,
+      "p10": 190.5,
+      "median": 216.2,
+      "p90": 307.7,
+      "range_semitones": 8.3,
+      "voiced_high_ratio": 0.421
+    },
+    "messages-1_028__01-single.wav": {
+      "frames": 40,
+      "p10": 177.8,
+      "median": 205.1,
+      "p90": 266.7,
+      "range_semitones": 7.0,
+      "voiced_high_ratio": 0.425
+    },
+    "messages-1_031__01-single.wav": {
+      "frames": 22,
+      "p10": 133.8,
+      "median": 173.9,
+      "p90": 249.2,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.227
+    },
+    "messages-1_032__01-single.wav": {
+      "frames": 26,
+      "p10": 152.4,
+      "median": 205.1,
+      "p90": 302.0,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.462
+    },
+    "messages-1_033__01-single.wav": {
+      "frames": 30,
+      "p10": 153.0,
+      "median": 228.6,
+      "p90": 250.0,
+      "range_semitones": 8.5,
+      "voiced_high_ratio": 0.367
+    },
+    "messages-1_034__01-single.wav": {
+      "frames": 40,
+      "p10": 145.2,
+      "median": 216.2,
+      "p90": 307.7,
+      "range_semitones": 13.0,
+      "voiced_high_ratio": 0.45
+    },
+    "messages-1_035__01-single.wav": {
+      "frames": 27,
+      "p10": 198.3,
+      "median": 307.7,
+      "p90": 347.8,
+      "range_semitones": 9.7,
+      "voiced_high_ratio": 0.889
+    },
+    "messages-1_036__01-single.wav": {
+      "frames": 28,
+      "p10": 171.5,
+      "median": 200.0,
+      "p90": 232.7,
+      "range_semitones": 5.3,
+      "voiced_high_ratio": 0.107
+    },
+    "messages-1_039__01-single.wav": {
+      "frames": 19,
+      "p10": 166.0,
+      "median": 205.1,
+      "p90": 275.9,
+      "range_semitones": 8.8,
+      "voiced_high_ratio": 0.316
+    }
+  }
+}

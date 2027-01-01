@@ -1,0 +1,12 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes37.zip": {
+    "explain-2_039__01-single-retake-focused-37-a.wav": {
+      "frames": 135,
+      "p10": 163.3,
+      "median": 200.0,
+      "p90": 328.0,
+      "range_semitones": 12.1,
+      "voiced_high_ratio": 0.385
+    }
+  }
+}

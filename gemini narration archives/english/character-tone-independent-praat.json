@@ -1,0 +1,40 @@
+[
+  {
+    "canonical": "095_2.3_feynman-meeting__03-shared.wav",
+    "selected": "095_2.3_feynman-meeting__03-shared-retake-r2-b.wav",
+    "selected_sha256": "732ede3626fd6b1f49feb33afee8fa567a719bb39edeebce5ca6c7ac28e615c3",
+    "alternative": "095_2.3_feynman-meeting__03-shared-retake-final-pronunciation-a.wav",
+    "alternative_sha256": "459b3f6998088ed64c3fdce1c47ea54d80b5e2eea75b9780eaa7cd23e474866b",
+    "method": "Praat autocorrelation pitch, 65\u2013450 Hz, voiced frames only; p10/median/p90 in Hz",
+    "selected_pitch_percentiles": [
+      82.3,
+      144.2,
+      287.95
+    ],
+    "alternative_pitch_percentiles": [
+      81.83,
+      122.16,
+      284.12
+    ],
+    "decision": "Retain prior selection; both have broad pitch range, new take not decisively improved. Tone uncertainty remains."
+  },
+  {
+    "canonical": "104_2.4_vn-done__01-single.wav",
+    "selected": "104_2.4_vn-done__01-single-retake-r2-b.wav",
+    "selected_sha256": "22bcb1ae4871e8bc077d989f5523187dc113b31944e5d7a69ab6f805dba683ca",
+    "alternative": "104_2.4_vn-done__01-single-retake-final-pronunciation-a.wav",
+    "alternative_sha256": "0c18b2b47bd099a36e216e0d50efc4424e4387f21714c70907b5a8f63ed304c5",
+    "method": "Praat autocorrelation pitch, 65\u2013450 Hz, voiced frames only; p10/median/p90 in Hz",
+    "selected_pitch_percentiles": [
+      88.95,
+      158.26,
+      353.45
+    ],
+    "alternative_pitch_percentiles": [
+      108.45,
+      250.72,
+      430.28
+    ],
+    "decision": "Retain prior selection; both have broad pitch range, new take not decisively improved. Tone uncertainty remains."
+  }
+]

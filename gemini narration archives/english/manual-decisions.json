@@ -66,10 +66,10 @@
     "reason": "Both ASRs recognize the same digits and surrounding words. The competing transcription 032 vs 0.32 recurs across takes in leading-zero context, without recognition of a spoken extra point; this is number serialization ambiguity rather than evidence of a wrong number. Original has no pitch flags."
   },
   "136_2.5_farewell__05-single.wav": {
-    "status": "uncertain",
-    "selected_member": "136_2.5_farewell__05-single-retake-r2-b.wav",
-    "sha256": "13ba9e6d4e5079a855dbbb284a8aed36006f1a16541e1e1c51ad46ab91aec990",
-    "reason": "Explicit NEELS in two second-round alternatives; both ASRs preserved context but produced nails or needles. This take avoids the intrusive consonant transcription and has no acoustic flags; vowel of proper name remains uncertain."
+    "status": "pass",
+    "selected_member": "136_2.5_farewell__05-single-retake-final-pronunciation-a.wav",
+    "sha256": "15fbfb6256955326f17735a43d91aba66f91734d0b4fa802c279419b8520d8bc",
+    "reason": "Explicit Neels synthesis; Vosk hears Neil\u2019s /ni\u02d0lz/, exact name phonetics, unlike all prior nails transcripts. Word at 2.73\u20133.45 s has sustained high-front vowel transitioning to lateral, with no separate stop closure or second syllable; Whisper needles is a lexical mismatch. Pitch median 131 Hz and spread 10.26 semitones, no corroborating signal concern."
   },
   "170_3.4_ports-part-of-memory__01-single.wav": {
     "status": "pass",

@@ -1,0 +1,9 @@
+Generate 2 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes39.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+messages-1_010__01-single-retake-focused-39-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper or overacting. DMux is dee then mucks, /di mʌks/, with short central /ʌ/ not max/marks, final /ks/ clear. It is not a possessive, no extra syllable.
+Exact synthesis script: Internal dee-mucks input
+
+tests_011__01-single-retake-focused-39-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper or overacting. Read Out0 as two clearly separate words out zero, with audible final T before zero. Tiny natural boundary, no dramatic pause.
+Exact synthesis script: In all five operations tested, the program wrote the right answer to out, zero and stopped.

@@ -1,0 +1,269 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_1.2-1.3_en_retakes03.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_1.2-1.3_en/dialogue_1.2-1.3_en_retakes03.zip",
+  "archive_sha256": "c1c54cba504c52077f8c69659e1904233e1f35ecf3db02e7f2b83f60be62599e",
+  "spec": "dialogue_1.2-1.3_en_retakes03-generation.json",
+  "spec_sha256": "59bfd7142efe27b20765d73e44ca505907d329721a3efd739a5fd78120034290",
+  "expected_count": 1,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "026_1.2_berkeley-1942__01-single-retake-final-pronunciation-a.wav",
+      "text": "Ahh... uh... sorry.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "026_1.2_berkeley-1942"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "edge_silence",
+          "detail": "Excessive leading or trailing silence"
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "68fc05acea1b60c773fe71fd60b946972f2fffec91bf36b062c29f05240190c9",
+      "bytes": 108044,
+      "metrics": {
+        "duration_seconds": 2.25,
+        "active_span_seconds": 1.34,
+        "active_seconds": 1.0,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.81,
+        "longest_interior_silence_seconds": 0.22,
+        "interior_silences": [
+          {
+            "start": 0.38,
+            "duration": 0.22
+          },
+          {
+            "start": 0.78,
+            "duration": 0.12
+          }
+        ],
+        "peak_dbfs": -1.364,
+        "rms_dbfs": -17.3007,
+        "speech_span_rms_dbfs": -15.0507,
+        "activity_threshold_dbfs": -36.8949,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 181.82,
+          "median": 192.8,
+          "p90": 208.91,
+          "p90_p10_semitones": 2.4,
+          "frames": 24,
+          "contour_approx": [
+            [
+              0.12,
+              216.22
+            ],
+            [
+              0.14,
+              210.53
+            ],
+            [
+              0.16,
+              210.53
+            ],
+            [
+              0.18,
+              205.13
+            ],
+            [
+              0.2,
+              200.0
+            ],
+            [
+              0.22,
+              200.0
+            ],
+            [
+              0.24,
+              195.12
+            ],
+            [
+              0.26,
+              195.12
+            ],
+            [
+              0.28,
+              190.48
+            ],
+            [
+              0.3,
+              190.48
+            ],
+            [
+              1.1,
+              186.05
+            ],
+            [
+              1.12,
+              181.82
+            ],
+            [
+              1.14,
+              181.82
+            ],
+            [
+              1.16,
+              181.82
+            ],
+            [
+              1.18,
+              181.82
+            ],
+            [
+              1.2,
+              186.05
+            ],
+            [
+              1.22,
+              190.48
+            ],
+            [
+              1.24,
+              195.12
+            ],
+            [
+              1.26,
+              195.12
+            ],
+            [
+              1.28,
+              195.12
+            ],
+            [
+              1.3,
+              195.12
+            ],
+            [
+              1.32,
+              190.48
+            ],
+            [
+              1.34,
+              177.78
+            ],
+            [
+              1.36,
+              166.67
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.48,
+        "approx_words_per_second": 2.239
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "ahh",
+            "uh",
+            "sorry"
+          ],
+          "asr_tokens": [
+            "uh",
+            "sorry"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "ahh",
+              "asr": null,
+              "pos": 0
+            }
+          ],
+          "transcript": "Uh, sorry.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6160747494016375,
+              "no_speech_prob": 0.01472748164087534
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.3333,
+          "word_error_rate": 0.6667,
+          "expected_tokens": [
+            "ahh",
+            "uh",
+            "sorry"
+          ],
+          "asr_tokens": [
+            "ah",
+            "sorry"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "ahh",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "uh",
+              "asr": "ah",
+              "pos": 1
+            }
+          ],
+          "transcript": "ah sorry",
+          "segments": [
+            {
+              "conf": 0.754807,
+              "end": 0.39,
+              "start": 0.09,
+              "word": "ah"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.47,
+              "start": 0.84,
+              "word": "sorry"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 1,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "candidate": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "026_1.2_berkeley-1942__01-single-retake-final-pronunciation-a.wav"
+  ],
+  "uncertain": []
+}

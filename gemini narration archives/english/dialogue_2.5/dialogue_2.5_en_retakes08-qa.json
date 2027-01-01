@@ -1,0 +1,478 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.5_en_retakes08.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.5_en/dialogue_2.5_en_retakes08.zip",
+  "archive_sha256": "94f30836b1509a6bf4cd2a308c12e437f0e33b64dfb8a953cec80a29453db1c7",
+  "spec": "dialogue_2.5_en_retakes08-generation.json",
+  "spec_sha256": "8f48d0a1123dd51b3ff21da5ad987b5bef0a1c89a392f78c9e0a7dd278f4f8ca",
+  "expected_count": 1,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "136_2.5_farewell__05-single-retake-final-pronunciation-a.wav",
+      "text": "On the other hand, it's hard to judge Niels.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "136_2.5_farewell"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "15fbfb6256955326f17735a43d91aba66f91734d0b4fa802c279419b8520d8bc",
+      "bytes": 171884,
+      "metrics": {
+        "duration_seconds": 3.58,
+        "active_span_seconds": 3.28,
+        "active_seconds": 2.88,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.26,
+        "interior_silences": [
+          {
+            "start": 1.18,
+            "duration": 0.26
+          },
+          {
+            "start": 1.52,
+            "duration": 0.06
+          },
+          {
+            "start": 2.12,
+            "duration": 0.06
+          },
+          {
+            "start": 1.66,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.7557,
+        "rms_dbfs": -21.2546,
+        "speech_span_rms_dbfs": -20.8746,
+        "activity_threshold_dbfs": -39.5861,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 100.52,
+          "median": 131.15,
+          "p90": 181.82,
+          "p90_p10_semitones": 10.26,
+          "frames": 59,
+          "contour_approx": [
+            [
+              0.18,
+              117.65
+            ],
+            [
+              0.2,
+              121.21
+            ],
+            [
+              0.22,
+              121.21
+            ],
+            [
+              0.24,
+              119.4
+            ],
+            [
+              0.26,
+              121.21
+            ],
+            [
+              0.28,
+              121.21
+            ],
+            [
+              0.3,
+              121.21
+            ],
+            [
+              0.32,
+              125.0
+            ],
+            [
+              0.34,
+              129.03
+            ],
+            [
+              0.36,
+              135.59
+            ],
+            [
+              0.38,
+              142.86
+            ],
+            [
+              0.44,
+              166.67
+            ],
+            [
+              0.46,
+              166.67
+            ],
+            [
+              0.48,
+              163.27
+            ],
+            [
+              0.5,
+              163.27
+            ],
+            [
+              0.52,
+              160.0
+            ],
+            [
+              0.76,
+              112.68
+            ],
+            [
+              0.78,
+              111.11
+            ],
+            [
+              0.8,
+              112.68
+            ],
+            [
+              0.84,
+              121.21
+            ],
+            [
+              0.86,
+              123.08
+            ],
+            [
+              0.9,
+              129.03
+            ],
+            [
+              0.92,
+              131.15
+            ],
+            [
+              0.94,
+              133.33
+            ],
+            [
+              0.96,
+              135.59
+            ],
+            [
+              0.98,
+              140.35
+            ],
+            [
+              1.0,
+              142.86
+            ],
+            [
+              1.02,
+              148.15
+            ],
+            [
+              1.44,
+              150.94
+            ],
+            [
+              1.46,
+              148.15
+            ],
+            [
+              1.86,
+              173.91
+            ],
+            [
+              1.88,
+              181.82
+            ],
+            [
+              1.9,
+              181.82
+            ],
+            [
+              1.92,
+              181.82
+            ],
+            [
+              1.96,
+              186.05
+            ],
+            [
+              1.98,
+              181.82
+            ],
+            [
+              2.0,
+              170.21
+            ],
+            [
+              2.02,
+              145.45
+            ],
+            [
+              2.04,
+              133.33
+            ],
+            [
+              2.42,
+              222.22
+            ],
+            [
+              2.44,
+              222.22
+            ],
+            [
+              2.56,
+              101.27
+            ],
+            [
+              2.58,
+              96.39
+            ],
+            [
+              2.72,
+              91.95
+            ],
+            [
+              2.74,
+              89.89
+            ],
+            [
+              2.76,
+              89.89
+            ],
+            [
+              2.78,
+              91.95
+            ],
+            [
+              2.8,
+              97.56
+            ],
+            [
+              2.84,
+              115.94
+            ],
+            [
+              2.88,
+              137.93
+            ],
+            [
+              2.9,
+              145.45
+            ],
+            [
+              2.92,
+              153.85
+            ],
+            [
+              2.94,
+              153.85
+            ],
+            [
+              3.02,
+              111.11
+            ],
+            [
+              3.04,
+              111.11
+            ],
+            [
+              3.06,
+              114.29
+            ],
+            [
+              3.08,
+              119.4
+            ],
+            [
+              3.1,
+              123.08
+            ],
+            [
+              3.12,
+              131.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4097222222222222,
+        "approx_words_per_second": 3.049
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "needles"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "needles",
+              "pos": 9
+            }
+          ],
+          "transcript": "On the other hand, it's hard to judge needles.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.33722606499989827,
+              "no_speech_prob": 0.0005050089093856514
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "neil's"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "neil's",
+              "pos": 9
+            }
+          ],
+          "transcript": "on the other hand it's hard to judge neil's",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.27,
+              "start": 0.09,
+              "word": "on"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.39,
+              "start": 0.27,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.63,
+              "start": 0.39,
+              "word": "other"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.23,
+              "start": 0.63,
+              "word": "hand"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.68,
+              "start": 1.47,
+              "word": "it's"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.95,
+              "start": 1.68,
+              "word": "hard"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.07,
+              "start": 1.95,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.73,
+              "start": 2.07,
+              "word": "judge"
+            },
+            {
+              "conf": 0.269649,
+              "end": 3.45,
+              "start": 2.73,
+              "word": "neil's"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 1,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    "136_2.5_farewell__05-single-retake-final-pronunciation-a.wav"
+  ]
+}
