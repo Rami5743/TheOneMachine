@@ -1,0 +1,266 @@
+[
+  {
+    "filename": "ui_bus_001__01-single.wav",
+    "text": "Hi, I'm a bus.",
+    "voice": "Alnilam",
+    "speaker": "Bus",
+    "sha256": "0433c8234813e0756ebae5c95ffbeb1027dfd5b4e14426fd590dbe1f2dd6cafc",
+    "duration_seconds": 1.35
+  },
+  {
+    "filename": "ui_bus_001__02-single.wav",
+    "text": "I'm a wide wire that bundles several wires together.",
+    "voice": "Alnilam",
+    "speaker": "Bus",
+    "sha256": "d6bbb48bff0fa9b05d84a2e80b2968a4b2a265db985f182544e35dbd0b70a923",
+    "duration_seconds": 4.41
+  },
+  {
+    "filename": "ui_bus_001__03-single.wav",
+    "text": "On the worktable I look like this:",
+    "voice": "Alnilam",
+    "speaker": "Bus",
+    "sha256": "b2fcfb9a95e01e461f0b53e1d91721026acc129a301e08ed32e4b1dad73ca3e7",
+    "duration_seconds": 2.84
+  },
+  {
+    "filename": "ui_bus_002__01-single.wav",
+    "text": "The number tells how many wires I'm made of.",
+    "voice": "Alnilam",
+    "speaker": "Bus",
+    "sha256": "4279c3c67d28d3ab02f8efe6855d61641270fc910a3b8ad73397f9db75995aa5",
+    "duration_seconds": 3.16
+  },
+  {
+    "filename": "ui_bus_002__02-single.wav",
+    "text": "I can be split into single wires or smaller buses with a splitter.",
+    "voice": "Alnilam",
+    "speaker": "Bus",
+    "sha256": "8c45c87a27be5d424d2541ea804c8ad3e5793a4a258cfe92d18b502b10530ba3",
+    "duration_seconds": 5.49
+  },
+  {
+    "filename": "ui_splitter_001__01-single.wav",
+    "text": "Hi, I'm a splitter.",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "39e0250cc9920d79280ca07c8751ad4034cc80ecb9c70be90b0f0c9c3f6ea22f",
+    "duration_seconds": 2.06
+  },
+  {
+    "filename": "ui_splitter_001__02-single.wav",
+    "text": "I'm here to split buses.",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "723fb879698459342d5e3c25cc122fd3c5bf41ef16abfcc12e08c88a09cebffb",
+    "duration_seconds": 1.85
+  },
+  {
+    "filename": "ui_splitter_001__03-single.wav",
+    "text": "On the worktable I look like this:",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "519bd3c8d93b75161a42630305cda8c30897395b72ad34454b386941e8567635",
+    "duration_seconds": 2.52
+  },
+  {
+    "filename": "ui_splitter_002__01-single.wav",
+    "text": "I have two sides.",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "1fec784e96ef481d7d39f4c0ecea71a69a2126332114f3a531c67549b5689dc2",
+    "duration_seconds": 2.12
+  },
+  {
+    "filename": "ui_splitter_002__02-single.wav",
+    "text": "A bus connects to one side, and several wires or buses come out of the other side.",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "e86f11d85c6b9f33c4968326e67af64e62ea74060f7e557a8e1717f90366aeab",
+    "duration_seconds": 6.05
+  },
+  {
+    "filename": "ui_splitter_002__03-single.wav",
+    "text": "You can change the number of buses (or wires), and they don't have to be equal \u2014 each leg can have its own width, as long as together they add up to the width of the incoming bus.",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "af29d776ef59b3ffe49634059e01ee87a9b52bb43a80dc51dfa0d99caa0f9d4c",
+    "duration_seconds": 11.72
+  },
+  {
+    "filename": "ui_splitter_002__04-single.wav",
+    "text": "If you flip me, I can be used the other way \u2014 I join several buses (or single wires) into one wider bus.",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "dc3df2e900dd84131a894082fc98b83efe7b02eb283ffd02aa34dc6973ce61aa",
+    "duration_seconds": 8.65
+  },
+  {
+    "filename": "ui_nails_001__01-single.wav",
+    "text": "Hi, we're pins.",
+    "voice": "Umbriel",
+    "speaker": "Pins",
+    "sha256": "eaa13a10eb79551d8bfaad0e3e7ed4990061ecc19333d087c5b5686f5d7651b0",
+    "duration_seconds": 1.34
+  },
+  {
+    "filename": "ui_nails_001__02-single.wav",
+    "text": "On the worktable we look like this:",
+    "voice": "Umbriel",
+    "speaker": "Pins",
+    "sha256": "0fb102c78fd50b9bdfa25dabcdfe1183501eed16bddc11b952870fa1eaf3127e",
+    "duration_seconds": 2.33
+  },
+  {
+    "filename": "ui_nails_002__01-single.wav",
+    "text": "We can help you lay out the wires.",
+    "voice": "Umbriel",
+    "speaker": "Pins",
+    "sha256": "50fc48b43b0fd5f3d907eafd839e3421cb904945274333492afb810fad45adbf",
+    "duration_seconds": 1.9
+  },
+  {
+    "filename": "ui_nails_002__02-single.wav",
+    "text": "Several identical wires or buses can come out of the same pin \u2014 and in that case the pin's input goes to each of them separately.",
+    "voice": "Umbriel",
+    "speaker": "Pins",
+    "sha256": "74f59e99cc55b348e15d2c54dbdecd14f2297d77860159001aa9c42f6c10d023",
+    "duration_seconds": 7.88
+  },
+  {
+    "filename": "ui_gnome_001__01-single.wav",
+    "text": "Hello, my name is Assembler.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "3de2f4209574661f7b07747a2893a80cf67c70b3ba55b7dcbce96eb6d9dc84a4",
+    "duration_seconds": 2.02
+  },
+  {
+    "filename": "ui_gnome_001__02-single.wav",
+    "text": "I can help you write the instructions in bits.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "0c9987f10703a19d9d6e5dc11e2050a4e23c5c761ff7867608cac6a5ba37de0a",
+    "duration_seconds": 2.08
+  },
+  {
+    "filename": "ui_gnome_002__01-single.wav",
+    "text": "If you want the ALU to perform a calculation, write 1 at the start of the instruction; then you can choose the calculation you want, and I'll fill in the matching bits.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "1935d601c17bd0dda9f9d62c3d3816291510e70313439b059ad1911720b8d1bf",
+    "duration_seconds": 11.29
+  },
+  {
+    "filename": "ui_gnome_003__01-single.wav",
+    "text": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "d27baa997b53739ce751b525fdf944861a90a2c2d0635380ee6dcdd1c72572fa",
+    "duration_seconds": 13.52
+  },
+  {
+    "filename": "ui_gnome_004__01-single.wav",
+    "text": "I can also help you choose what the ALU calculates on (besides D).",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "f69828702bd6a0de983dd033f052bbff86270b3e7ff97ca8c8d198c4929c2e38",
+    "duration_seconds": 4.13
+  },
+  {
+    "filename": "ui_gnome_005__01-single.wav",
+    "text": "You can also choose the ALU's destination, and I'll fill in the matching bits in the instruction.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "a3875c7fb9905dc05873cfc346c3b1e09090d8085f33f5fef1bf67bf12622640",
+    "duration_seconds": 5.22
+  },
+  {
+    "filename": "ui_gnome_006__01-single.wav",
+    "text": "I'll also make sure to fill the bits that don't affect anything with zeros",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "07792d1387054015080b3f292f8f66d61b9371d7ed977470ce292afeb2490d1c",
+    "duration_seconds": 4.21
+  },
+  {
+    "filename": "ui_gnome_007__01-single.wav",
+    "text": "I can also help you with jumps.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "d951171ee4ebe566105f70191e431d18c22d7630293ba05767431e08c68e13fc",
+    "duration_seconds": 1.63
+  },
+  {
+    "filename": "ui_gnome_007__02-single.wav",
+    "text": "Choose the jump condition, and I'll fill in the matching bits for you.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "94bcc36cf65f087d12072c8b3df509d5eff787f91e038ea6b6f20e8ff561ed6d",
+    "duration_seconds": 3.12
+  },
+  {
+    "filename": "ui_gnome_008__01-single.wav",
+    "text": "I can also write the jump destination for you.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "62a70362a52d862066e68d2fe630ebaabafb358d9421a938340f994b2afbb662",
+    "duration_seconds": 2.57
+  },
+  {
+    "filename": "ui_gnome_008__02-single.wav",
+    "text": "Notice that to the left of your instructions there's room for labels.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "d63c74d221a4cbcc7297243e0db8f16d7b510b5aefeead9a978ddd158b1f4edd",
+    "duration_seconds": 3.9
+  },
+  {
+    "filename": "ui_gnome_008__03-single.wav",
+    "text": "You can put a label next to any line, and when you want to write the line number in your instructions, you can write the label's name instead, and I'll take care of filling in the right number.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "35c4ea775756a72aee73c6f9c5568ce54ee6cf1d4fa72609bfff9a97546e5e4b",
+    "duration_seconds": 11.51
+  },
+  {
+    "filename": "ui_gnome_008__04-single.wav",
+    "text": "It's always better to use labels and not line numbers.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "fede50920e6cacd7f32e7a8d30003b0eaf85e148568c49566b21400569024dac",
+    "duration_seconds": 3.48
+  },
+  {
+    "filename": "ui_gnome_008__05-single.wav",
+    "text": "That way, when you move the line somewhere else, I'll go over every place you use the label and change the numbers.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "2e27bd91fe70e1180a4fb66cc809f94948d208625baafa0f47af7139b0b30ecc",
+    "duration_seconds": 7.57
+  },
+  {
+    "filename": "ui_gnome_009__01-single.wav",
+    "text": "Just don't tell John I'm helping you.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "a587888e57107df39334eb249fac0eb10b21802228632fc8b79836cc6c1ba3d9",
+    "duration_seconds": 2.52
+  },
+  {
+    "filename": "ui_gnome_009__02-single.wav",
+    "text": "He doesn't like people being lazy.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "4432b926b5031b4c6ef03db5c8eae9975a0ed69e3c305b4147b4d2a208727c37",
+    "duration_seconds": 2.03
+  },
+  {
+    "filename": "ui_gnome_009__03-single.wav",
+    "text": "He wants people to write the bits themselves",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "94655a86237bc49a1b7bd238fb5f2ba11eda9b099d74e2c2c7aa8c4a8f43042a",
+    "duration_seconds": 2.21
+  }
+]
