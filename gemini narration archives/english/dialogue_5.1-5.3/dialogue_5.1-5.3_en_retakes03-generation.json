@@ -1,0 +1,317 @@
+[
+  {
+    "id": "303_5.3_interesting__01-single-retake-a",
+    "filename": "303_5.3_interesting__01-single-retake-a.wav",
+    "text": "Interesting...",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "303_5.3_interesting"
+    ],
+    "direction": "Thoughtful genuine curiosity; short and ordinary, headroom for more explanation, not overplayed. Do not substitute the mistranscribed words hmm. Both automated transcriptions disagreed with source; preserve every source word including written hesitations, repetitions, numbers and exact technical labels. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.",
+    "whole_utterance": "Interesting...",
+    "preceding_context": "Von Neumann: Look, here we can do division too.",
+    "following_context": "Von Neumann: But that's not the main thing. We can do anything that we can explain in an orderly way.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Thoughtful genuine curiosity; short and ordinary, headroom for more explanation, not overplayed.",
+    "original_filename": "303_5.3_interesting__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['hmm']. base.en: 'Hmm, interesting.'; tiny.en: 'Hmm. Interesting.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "303_5.3_interesting__01-single-retake-b",
+    "filename": "303_5.3_interesting__01-single-retake-b.wav",
+    "text": "Interesting...",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "303_5.3_interesting"
+    ],
+    "direction": "Thoughtful genuine curiosity; short and ordinary, headroom for more explanation, not overplayed. Do not substitute the mistranscribed words hmm. Both automated transcriptions disagreed with source; preserve every source word including written hesitations, repetitions, numbers and exact technical labels. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent second take, slightly different natural timing.",
+    "whole_utterance": "Interesting...",
+    "preceding_context": "Von Neumann: Look, here we can do division too.",
+    "following_context": "Von Neumann: But that's not the main thing. We can do anything that we can explain in an orderly way.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Thoughtful genuine curiosity; short and ordinary, headroom for more explanation, not overplayed.",
+    "original_filename": "303_5.3_interesting__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['hmm']. base.en: 'Hmm, interesting.'; tiny.en: 'Hmm. Interesting.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "308_5.3_inefficient__02-single-retake-a",
+    "filename": "308_5.3_inefficient__02-single-retake-a.wav",
+    "text": "In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "308_5.3_inefficient"
+    ],
+    "direction": "Brisk familiar boast, lightly dry, no laugh or theatrical drawl. Articulate these expected words distinctly in their ordinary connected phrase: can. Do not substitute the mistranscribed words could. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.",
+    "whole_utterance": "A fantastic machine, but why did you write such inefficient instructions? In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...",
+    "preceding_context": "Oppenheimer: Wow, this really is an amazing machine. It could change the world. It's just a shame we won't be able to see it from prison...",
+    "following_context": "Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like.",
+    "sentence_before": "A fantastic machine, but why did you write such inefficient instructions?",
+    "sentence_after": null,
+    "sentence_direction": "Brisk familiar boast, lightly dry, no laugh or theatrical drawl.",
+    "original_filename": "308_5.3_inefficient__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['can']; recognized ['could']. base.en: 'In the time it takes to multiply two three-digit numbers, I could do it three times in my head.'; tiny.en: 'In the time it takes to multiply two three digit numbers, I could do it three times in my head.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "310_5.3_want-livesay__01-single-retake-a",
+    "filename": "310_5.3_want-livesay__01-single-retake-a.wav",
+    "text": "Um... uh... I'd be glad to.",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "310_5.3_want-livesay"
+    ],
+    "direction": "Short written hesitations, caught off guard, then ordinary interested acceptance. Articulate these expected words distinctly in their ordinary connected phrase: um. Do not substitute the mistranscribed words oh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.",
+    "whole_utterance": "Um... uh... I'd be glad to. But I want Naomi Livesay with me.",
+    "preceding_context": "Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like.",
+    "following_context": "Feynman: I told Robert long ago that a brilliant girl like that shouldn't have wasted her time on a math degree; she should have been a physicist.",
+    "sentence_before": null,
+    "sentence_after": "But I want Naomi Livesay with me.",
+    "sentence_direction": "Short written hesitations, caught off guard, then ordinary interested acceptance.",
+    "original_filename": "310_5.3_want-livesay__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['um']; recognized ['oh']. base.en: \"Oh, uh, I'd be glad to.\"; tiny.en: \"Oh, uh, I'd be glad to.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "310_5.3_want-livesay__02-single-retake-a",
+    "filename": "310_5.3_want-livesay__02-single-retake-a.wav",
+    "text": "But I want Naomi Livesay with me.",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "310_5.3_want-livesay"
+    ],
+    "direction": "Direct confident request. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words lissa. Independent natural first take. Treat Naomi Livesay as one name, with a clearly audible final syllable; do not drop the final y sound.",
+    "whole_utterance": "Um... uh... I'd be glad to. But I want Naomi Livesay with me.",
+    "preceding_context": "Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like.",
+    "following_context": "Feynman: I told Robert long ago that a brilliant girl like that shouldn't have wasted her time on a math degree; she should have been a physicist.",
+    "sentence_before": "Um... uh... I'd be glad to.",
+    "sentence_after": null,
+    "sentence_direction": "Direct confident request.",
+    "original_filename": "310_5.3_want-livesay__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['livesay']; recognized ['lissa']. base.en: 'But I want Naomi Lissa with me.'; tiny.en: 'But I want Naomi Lissa with me.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "314_5.3_you-dont-count__01-single-retake-a",
+    "filename": "314_5.3_you-dont-count__01-single-retake-a.wav",
+    "text": "Aha-a, well, you don't count...",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "314_5.3_you-dont-count"
+    ],
+    "direction": "Feynman realizes his earlier claim implicated John; momentarily embarrassed, not laughing or dismissively mocking. “Aha-a, well” brief hesitation then softened excuse, fully voiced and compact ending. Clearly include the written \"Aha-a\" as a brief embarrassed hesitation before well; the hyphen represents a hesitation, not the word minus. No laughter.",
+    "whole_utterance": "Aha-a, well, you don't count...",
+    "preceding_context": "Von Neumann: You know that I studied math too?",
+    "following_context": "Oppenheimer: Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending.",
+    "original_filename": "314_5.3_you-dont-count__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['a', 'aha', 'minus']; recognized []. base.en: \"Well, you don't count.\"; tiny.en: \"Well, you don't count.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "315_5.3_focus__02-single-retake-a",
+    "filename": "315_5.3_focus__02-single-retake-a.wav",
+    "text": "Dick, you'll work with Livesay on the programs for this amazing machine.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "315_5.3_focus"
+    ],
+    "direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words live, say. Independent natural first take. Treat Naomi Livesay as one name, with a clearly audible final syllable; do not drop the final y sound.",
+    "whole_utterance": "Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "preceding_context": "Feynman: Aha-a, well, you don't count...",
+    "following_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "sentence_before": "Folks, let's focus.",
+    "sentence_after": "I assume Julius Ashkin can take over from you as head of team 4.",
+    "sentence_direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain.",
+    "original_filename": "315_5.3_focus__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['livesay']; recognized ['live', 'say']. base.en: \"Dick, you'll work with Live Say on the programs for this amazing machine.\"; tiny.en: \"Dick, you'll work with live say on the programs for this amazing machine.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "315_5.3_focus__03-single-retake-a",
+    "filename": "315_5.3_focus__03-single-retake-a.wav",
+    "text": "I assume Julius Ashkin can take over from you as head of team 4.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "315_5.3_focus"
+    ],
+    "direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: ashkin. Do not substitute the mistranscribed words ashken. Independent natural first take. Ashkin has an audible short i before n.",
+    "whole_utterance": "Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "preceding_context": "Feynman: Aha-a, well, you don't count...",
+    "following_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "sentence_before": "Dick, you'll work with Livesay on the programs for this amazing machine.",
+    "sentence_after": "But I need someone to replace Livesay.",
+    "sentence_direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain.",
+    "original_filename": "315_5.3_focus__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['ashkin']; recognized ['ashken']. base.en: 'I assume Julius Ashken can take over from you as Head of Team 4.'; tiny.en: 'I assume Julius Ashken can take over from you as Head of Team 4.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "315_5.3_focus__04-single-retake-a",
+    "filename": "315_5.3_focus__04-single-retake-a.wav",
+    "text": "But I need someone to replace Livesay.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "315_5.3_focus"
+    ],
+    "direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words c, live, minus, say. Independent natural first take. Treat Naomi Livesay as one name, with a clearly audible final syllable; do not drop the final y sound.",
+    "whole_utterance": "Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "preceding_context": "Feynman: Aha-a, well, you don't count...",
+    "following_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "sentence_before": "I assume Julius Ashkin can take over from you as head of team 4.",
+    "sentence_after": null,
+    "sentence_direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain.",
+    "original_filename": "315_5.3_focus__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['livesay']; recognized ['c', 'live', 'minus', 'say']. base.en: 'But I need someone to replace Live Say.'; tiny.en: 'But I need someone to replace live-c.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "320_5.3_deal__01-single-retake-a",
+    "filename": "320_5.3_deal__01-single-retake-a.wav",
+    "text": "You got it.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "320_5.3_deal"
+    ],
+    "direction": "Short natural friendly agreement, no long exclamation. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent natural first take.",
+    "whole_utterance": "You got it.",
+    "preceding_context": "Oppenheimer: John, it's your decision.",
+    "following_context": "Several months later the story moves to its closing images.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Short natural friendly agreement, no long exclamation.",
+    "original_filename": "320_5.3_deal__01-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Exact normalized English text in all available ASRs. About 7.7 words/s; possible missing or rushed words."
+  },
+  {
+    "id": "320_5.3_deal__01-single-retake-b",
+    "filename": "320_5.3_deal__01-single-retake-b.wav",
+    "text": "You got it.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "320_5.3_deal"
+    ],
+    "direction": "Short natural friendly agreement, no long exclamation. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent second take, slightly different natural timing.",
+    "whole_utterance": "You got it.",
+    "preceding_context": "Oppenheimer: John, it's your decision.",
+    "following_context": "Several months later the story moves to its closing images.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Short natural friendly agreement, no long exclamation.",
+    "original_filename": "320_5.3_deal__01-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Exact normalized English text in all available ASRs. About 7.7 words/s; possible missing or rushed words."
+  },
+  {
+    "id": "308_5.3_inefficient__01-single-retake-a",
+    "filename": "308_5.3_inefficient__01-single-retake-a.wav",
+    "text": "A fantastic machine, but why did you write such inefficient instructions?",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "308_5.3_inefficient"
+    ],
+    "direction": "Feynman is impressed but characteristically cheeky and competitive; “fantastic” modest, criticism direct and brisk. Final boast in familiar dry tone, not mean laughter. Curious and impressed, but speak normally in a relaxed register, without a high-pitched theatrical emphasis on fantastic or inefficient.",
+    "whole_utterance": "A fantastic machine, but why did you write such inefficient instructions? In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...",
+    "preceding_context": "Oppenheimer: Wow, this really is an amazing machine. It could change the world. It's just a shame we won't be able to see it from prison...",
+    "following_context": "Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like.",
+    "sentence_before": null,
+    "sentence_after": "In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...",
+    "sentence_direction": "Impressed but direct and slightly cheeky criticism. No exaggerated voice.",
+    "original_filename": "308_5.3_inefficient__01-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Independent pitch screening found unusually sustained high pitch"
+  },
+  {
+    "id": "315_5.3_focus__01-single-retake-a",
+    "filename": "315_5.3_focus__01-single-retake-a.wav",
+    "text": "Folks, let's focus.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "315_5.3_focus"
+    ],
+    "direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Robert is confident and mildly stern, not squeaky or embarrassed; use the ordinary lower conversational voice, with a clear k in focus.",
+    "whole_utterance": "Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "preceding_context": "Feynman: Aha-a, well, you don't count...",
+    "following_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "sentence_before": null,
+    "sentence_after": "Dick, you'll work with Livesay on the programs for this amazing machine.",
+    "sentence_direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain.",
+    "original_filename": "315_5.3_focus__01-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "High median pitch for this short directive"
+  },
+  {
+    "id": "317_5.3_approved__01-single-retake-a",
+    "filename": "317_5.3_approved__01-single-retake-a.wav",
+    "text": "Excellent.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "317_5.3_approved"
+    ],
+    "direction": "Brief approval from director. “Excellent” not elongated or jubilant, “I approve” decisive ordinary cadence. Brief but fully voiced and articulate, approving in an ordinary matter-of-fact tone.",
+    "whole_utterance": "Excellent. I approve.",
+    "preceding_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "following_context": "Feynman: I have one more request. I want the guy who built the machine on my new team.",
+    "sentence_before": null,
+    "sentence_after": "I approve.",
+    "sentence_direction": "Quick routine director approval, no enthusiastic stretch.",
+    "original_filename": "317_5.3_approved__01-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Very short take with insufficient tracked voiced frames"
+  },
+  {
+    "id": "317_5.3_approved__02-single-retake-a",
+    "filename": "317_5.3_approved__02-single-retake-a.wav",
+    "text": "I approve.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "317_5.3_approved"
+    ],
+    "direction": "Brief approval from director. “Excellent” not elongated or jubilant, “I approve” decisive ordinary cadence. Brief but fully voiced ordinary decisive approval, moderate pace, no overreaction or whisper.",
+    "whole_utterance": "Excellent. I approve.",
+    "preceding_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "following_context": "Feynman: I have one more request. I want the guy who built the machine on my new team.",
+    "sentence_before": "Excellent.",
+    "sentence_after": null,
+    "sentence_direction": "Ordinary decisive cadence.",
+    "original_filename": "317_5.3_approved__02-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Very few tracked voiced frames and high reaction flag"
+  }
+]

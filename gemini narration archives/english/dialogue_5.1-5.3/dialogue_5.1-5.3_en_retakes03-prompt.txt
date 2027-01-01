@@ -1,0 +1,76 @@
+Produce exactly 15 actual English Gemini TTS WAV recordings, as independent whole-sentence retakes in the same named voices. Read only exact source text, not filename, context or directions. Normal conversational speech; no whisper, theatrical acting, stretched words, additions, music or effects. One WAV per filename, 24kHz mono PCM16. Save in the existing private Drive folder dialogue_5.1-5.3_en as flat ZIP dialogue_5.1-5.3_en_retakes03.zip, separate README and SHA256SUMS; do not change permissions or existing files. Verify real 15 WAVs and return the download link. Do not provide code instead of audio.
+
+303_5.3_interesting__01-single-retake-a.wav (Orus)
+Unspoken context: Von Neumann: Look, here we can do division too.  Interesting...  Von Neumann: But that's not the main thing. We can do anything that we can explain in an orderly way.
+Unspoken direction: Thoughtful genuine curiosity; short and ordinary, headroom for more explanation, not overplayed. Do not substitute the mistranscribed words hmm. Both automated transcriptions disagreed with source; preserve every source word including written hesitations, repetitions, numbers and exact technical labels. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.
+Exact English text: Interesting...
+
+303_5.3_interesting__01-single-retake-b.wav (Orus)
+Unspoken context: Von Neumann: Look, here we can do division too.  Interesting...  Von Neumann: But that's not the main thing. We can do anything that we can explain in an orderly way.
+Unspoken direction: Thoughtful genuine curiosity; short and ordinary, headroom for more explanation, not overplayed. Do not substitute the mistranscribed words hmm. Both automated transcriptions disagreed with source; preserve every source word including written hesitations, repetitions, numbers and exact technical labels. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent second take, slightly different natural timing.
+Exact English text: Interesting...
+
+308_5.3_inefficient__02-single-retake-a.wav (Sadachbia)
+Unspoken context: Oppenheimer: Wow, this really is an amazing machine. It could change the world. It's just a shame we won't be able to see it from prison... A fantastic machine, but why did you write such inefficient instructions? A fantastic machine, but why did you write such inefficient instructions? In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...  Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like.
+Unspoken direction: Brisk familiar boast, lightly dry, no laugh or theatrical drawl. Articulate these expected words distinctly in their ordinary connected phrase: can. Do not substitute the mistranscribed words could. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.
+Exact English text: In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...
+
+310_5.3_want-livesay__01-single-retake-a.wav (Sadachbia)
+Unspoken context: Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like.  Um... uh... I'd be glad to. But I want Naomi Livesay with me. But I want Naomi Livesay with me. Feynman: I told Robert long ago that a brilliant girl like that shouldn't have wasted her time on a math degree; she should have been a physicist.
+Unspoken direction: Short written hesitations, caught off guard, then ordinary interested acceptance. Articulate these expected words distinctly in their ordinary connected phrase: um. Do not substitute the mistranscribed words oh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.
+Exact English text: Um... uh... I'd be glad to.
+
+310_5.3_want-livesay__02-single-retake-a.wav (Sadachbia)
+Unspoken context: Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like. Um... uh... I'd be glad to. Um... uh... I'd be glad to. But I want Naomi Livesay with me.  Feynman: I told Robert long ago that a brilliant girl like that shouldn't have wasted her time on a math degree; she should have been a physicist.
+Unspoken direction: Direct confident request. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words lissa. Independent natural first take. Treat Naomi Livesay as one name, with a clearly audible final syllable; do not drop the final y sound.
+Exact English text: But I want Naomi Livesay with me.
+
+314_5.3_you-dont-count__01-single-retake-a.wav (Sadachbia)
+Unspoken context: Von Neumann: You know that I studied math too?  Aha-a, well, you don't count...  Oppenheimer: Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.
+Unspoken direction: Feynman realizes his earlier claim implicated John; momentarily embarrassed, not laughing or dismissively mocking. “Aha-a, well” brief hesitation then softened excuse, fully voiced and compact ending. Clearly include the written "Aha-a" as a brief embarrassed hesitation before well; the hyphen represents a hesitation, not the word minus. No laughter.
+Exact English text: Aha-a, well, you don't count...
+
+315_5.3_focus__02-single-retake-a.wav (Orus)
+Unspoken context: Feynman: Aha-a, well, you don't count... Folks, let's focus. Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay. I assume Julius Ashkin can take over from you as head of team 4. Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.
+Unspoken direction: Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words live, say. Independent natural first take. Treat Naomi Livesay as one name, with a clearly audible final syllable; do not drop the final y sound.
+Exact English text: Dick, you'll work with Livesay on the programs for this amazing machine.
+
+315_5.3_focus__03-single-retake-a.wav (Orus)
+Unspoken context: Feynman: Aha-a, well, you don't count... Dick, you'll work with Livesay on the programs for this amazing machine. Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay. But I need someone to replace Livesay. Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.
+Unspoken direction: Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: ashkin. Do not substitute the mistranscribed words ashken. Independent natural first take. Ashkin has an audible short i before n.
+Exact English text: I assume Julius Ashkin can take over from you as head of team 4.
+
+315_5.3_focus__04-single-retake-a.wav (Orus)
+Unspoken context: Feynman: Aha-a, well, you don't count... I assume Julius Ashkin can take over from you as head of team 4. Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.  Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.
+Unspoken direction: Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words c, live, minus, say. Independent natural first take. Treat Naomi Livesay as one name, with a clearly audible final syllable; do not drop the final y sound.
+Exact English text: But I need someone to replace Livesay.
+
+320_5.3_deal__01-single-retake-a.wav (Puck)
+Unspoken context: Oppenheimer: John, it's your decision.  You got it.  Several months later the story moves to its closing images.
+Unspoken direction: Short natural friendly agreement, no long exclamation. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent natural first take.
+Exact English text: You got it.
+
+320_5.3_deal__01-single-retake-b.wav (Puck)
+Unspoken context: Oppenheimer: John, it's your decision.  You got it.  Several months later the story moves to its closing images.
+Unspoken direction: Short natural friendly agreement, no long exclamation. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent second take, slightly different natural timing.
+Exact English text: You got it.
+
+308_5.3_inefficient__01-single-retake-a.wav (Sadachbia)
+Unspoken context: Oppenheimer: Wow, this really is an amazing machine. It could change the world. It's just a shame we won't be able to see it from prison...  A fantastic machine, but why did you write such inefficient instructions? In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head... In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head... Von Neumann: I'm very glad you say that. How about leading the machine's programming team? You'll be able to give it the most efficient instructions you like.
+Unspoken direction: Feynman is impressed but characteristically cheeky and competitive; “fantastic” modest, criticism direct and brisk. Final boast in familiar dry tone, not mean laughter. Curious and impressed, but speak normally in a relaxed register, without a high-pitched theatrical emphasis on fantastic or inefficient.
+Exact English text: A fantastic machine, but why did you write such inefficient instructions?
+
+315_5.3_focus__01-single-retake-a.wav (Orus)
+Unspoken context: Feynman: Aha-a, well, you don't count...  Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay. Dick, you'll work with Livesay on the programs for this amazing machine. Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.
+Unspoken direction: Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Robert is confident and mildly stern, not squeaky or embarrassed; use the ordinary lower conversational voice, with a clear k in focus.
+Exact English text: Folks, let's focus.
+
+317_5.3_approved__01-single-retake-a.wav (Orus)
+Unspoken context: Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.  Excellent. I approve. I approve. Feynman: I have one more request. I want the guy who built the machine on my new team.
+Unspoken direction: Brief approval from director. “Excellent” not elongated or jubilant, “I approve” decisive ordinary cadence. Brief but fully voiced and articulate, approving in an ordinary matter-of-fact tone.
+Exact English text: Excellent.
+
+317_5.3_approved__02-single-retake-a.wav (Orus)
+Unspoken context: Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team. Excellent. Excellent. I approve.  Feynman: I have one more request. I want the guy who built the machine on my new team.
+Unspoken direction: Brief approval from director. “Excellent” not elongated or jubilant, “I approve” decisive ordinary cadence. Brief but fully voiced ordinary decisive approval, moderate pace, no overreaction or whisper.
+Exact English text: I approve.
