@@ -1,0 +1,220 @@
+{
+  "archive": "narrator_en_part41.zip",
+  "sha256": "a6c18cdc78ec0798cf55bf0726057ae2a2ea49d3e68adcd0917870c85608d7ea",
+  "bytes": 6862292,
+  "expected_count": 35,
+  "actual_count": 35,
+  "entries": [
+    {
+      "filename": "solutions-3_045__01-single.wav",
+      "sha256": "4d35880c154d2012a207d1caf19724b42e64a1d3f3dbf7f2a7bb6d4c79b2b27f",
+      "bytes": 392684,
+      "duration_seconds": 8.18
+    },
+    {
+      "filename": "solutions-3_046__01-single.wav",
+      "sha256": "a484a8e35b77c710a8bc3b051bab24cc4ef2cbe4af090a12d833b03faf3ccc03",
+      "bytes": 283724,
+      "duration_seconds": 5.91
+    },
+    {
+      "filename": "solutions-3_047__01-single.wav",
+      "sha256": "3145531aafb5423b8f6cd18d2ba536b8cc7a0849d40dfdbbd276caea847f98b8",
+      "bytes": 160364,
+      "duration_seconds": 3.34
+    },
+    {
+      "filename": "solutions-3_047__02-single.wav",
+      "sha256": "ddf1702ced11d36a12b02a930c4ef89cd56cce6e53e62137b4efcc93acb96422",
+      "bytes": 301964,
+      "duration_seconds": 6.29
+    },
+    {
+      "filename": "solutions-3_048__02-single.wav",
+      "sha256": "237c77d868481b3f9aee204effaef82555ec79564fcc4dd6ad63a9a9ce04af14",
+      "bytes": 131084,
+      "duration_seconds": 2.73
+    },
+    {
+      "filename": "solutions-3_049__01-single.wav",
+      "sha256": "1af95b40d7fd0875110a1578fc017f1aee86e54c7af998530f1e19374e08411b",
+      "bytes": 583244,
+      "duration_seconds": 12.15
+    },
+    {
+      "filename": "solutions-3_050__01-single.wav",
+      "sha256": "985082ca8c25c0b9bd6372b59eb4ed43dc09ec9cdfb1f0b2dce40da921514f86",
+      "bytes": 432524,
+      "duration_seconds": 9.01
+    },
+    {
+      "filename": "solutions-3_051__01-single.wav",
+      "sha256": "236073698491ebdb46e6c11d09244375b6fc537ffc36efec67e5c0e915fff219",
+      "bytes": 241964,
+      "duration_seconds": 5.04
+    },
+    {
+      "filename": "solutions-3_052__01-single.wav",
+      "sha256": "1303af2b7d1bab3d515cc3cc7e55cd522f5d921ae4966c83642d577040f506e3",
+      "bytes": 365324,
+      "duration_seconds": 7.61
+    },
+    {
+      "filename": "solutions-3_053__01-single.wav",
+      "sha256": "c2343967fb5236d100b9f06d701cf1e0cb2badf44d3f3bbc4d3a03e15bd61365",
+      "bytes": 262124,
+      "duration_seconds": 5.46
+    },
+    {
+      "filename": "solutions-3_054__01-single.wav",
+      "sha256": "5a08c20ef890b5756983b20c8ecd53b51ee2b542d09b8f43066e6b37b31d6019",
+      "bytes": 256844,
+      "duration_seconds": 5.35
+    },
+    {
+      "filename": "solutions-3_054__02-single.wav",
+      "sha256": "1149e7320aa1d3c3fc5febe9407ab055b85518da61f09f61b29138eb1f073f11",
+      "bytes": 243404,
+      "duration_seconds": 5.07
+    },
+    {
+      "filename": "solutions-3_055__01-single.wav",
+      "sha256": "100677abe5de4d6bb993619f4acd867ea536a8724c21e95551087d0321540114",
+      "bytes": 255884,
+      "duration_seconds": 5.33
+    },
+    {
+      "filename": "solutions-3_055__02-single.wav",
+      "sha256": "2ef83a4bc14f56023b992512e5218fb5a5591794fa137533473e90982f7f1675",
+      "bytes": 237644,
+      "duration_seconds": 4.95
+    },
+    {
+      "filename": "solutions-3_056__01-single.wav",
+      "sha256": "47125d40ed81a5dbc8f96eae841209c2f53f6e7757e4eb393f814ca53d6d6683",
+      "bytes": 224204,
+      "duration_seconds": 4.67
+    },
+    {
+      "filename": "solutions-3_058__01-single.wav",
+      "sha256": "202d5da47615bea6436a80ecd0e410dc5b9fd1d77df97bbfbdcd4065ba5cdd14",
+      "bytes": 576524,
+      "duration_seconds": 12.01
+    },
+    {
+      "filename": "solutions-3_059__01-single.wav",
+      "sha256": "e5d6f79aeb25cac20875012e01bf970f6efa4ae623d1098c70ebafe35df13f4a",
+      "bytes": 577484,
+      "duration_seconds": 12.03
+    },
+    {
+      "filename": "solutions-3_059__02-single.wav",
+      "sha256": "b09782fd7d0b52fac0e1c0981ec07fed7795bad05d2db8be02495a735aafc778",
+      "bytes": 250604,
+      "duration_seconds": 5.22
+    },
+    {
+      "filename": "solutions-3_060__01-single.wav",
+      "sha256": "4b5367b285e2c2bcc265c555174c187524f5b275ca72157ba989f2a09c1a4378",
+      "bytes": 155564,
+      "duration_seconds": 3.24
+    },
+    {
+      "filename": "solutions-3_061__01-single.wav",
+      "sha256": "7b3c6205e4ef4478e0c4071d057e0baaeaf596c2196e42773a5a51fe16ceb7ba",
+      "bytes": 288524,
+      "duration_seconds": 6.01
+    },
+    {
+      "filename": "solutions-3_061__02-single.wav",
+      "sha256": "5546c6549b1410c37ec354a28c8ae76edf529b1dd72f616c28a0cc095eabf2bf",
+      "bytes": 227084,
+      "duration_seconds": 4.73
+    },
+    {
+      "filename": "solutions-3_062__01-single.wav",
+      "sha256": "97b39d1c7b17fd8c6a88302a2cc21b5d260b681152964e96866a34f8775a1e53",
+      "bytes": 180044,
+      "duration_seconds": 3.75
+    },
+    {
+      "filename": "solutions-3_063__01-single.wav",
+      "sha256": "5055f4ef4a39da8e29f88551c263700f002f33b3c614031f266c8c52b487e338",
+      "bytes": 140684,
+      "duration_seconds": 2.93
+    },
+    {
+      "filename": "solutions-3_063__02-single.wav",
+      "sha256": "ed070c8e341a19584beaa4bac89b0996f46a1abf1d3742129ebc4ced3ab4f7e5",
+      "bytes": 179084,
+      "duration_seconds": 3.73
+    },
+    {
+      "filename": "solutions-3_064__01-single.wav",
+      "sha256": "cca9e61a648a6ad4f6ed0385dd2acb0116f547a6938ff4fa65bf309a6f51908a",
+      "bytes": 267404,
+      "duration_seconds": 5.57
+    },
+    {
+      "filename": "solutions-3_064__02-single.wav",
+      "sha256": "535402abc5f75f8074f5edaf404d1d823005cbedf857cabb3d185bae4f09abd2",
+      "bytes": 377324,
+      "duration_seconds": 7.86
+    },
+    {
+      "filename": "solutions-3_065__01-single.wav",
+      "sha256": "cbbec35180762af06d0d7b8c821503b5531b6ffb2e085dffb7f98efb71767cbf",
+      "bytes": 199724,
+      "duration_seconds": 4.16
+    },
+    {
+      "filename": "solutions-3_066__01-single.wav",
+      "sha256": "dd3a974afa7e62be703248fd393152d00116318131f37c54360cb4babd86dcdb",
+      "bytes": 120044,
+      "duration_seconds": 2.5
+    },
+    {
+      "filename": "solutions-3_067__01-single.wav",
+      "sha256": "60d450c09a3763d218212ec5225959f996cf038feaf52ff88a55dd5f8267c756",
+      "bytes": 263084,
+      "duration_seconds": 5.48
+    },
+    {
+      "filename": "solutions-3_068__01-single.wav",
+      "sha256": "5eecb522ccb821ad4a228f6027520a58ac4d6c9e6676f14857fc762e7fc513ae",
+      "bytes": 182444,
+      "duration_seconds": 3.8
+    },
+    {
+      "filename": "solutions-3_069__01-single.wav",
+      "sha256": "1324784b22fb861aae0ea2dce9be6f4c69236ecb591d5e8c67e1751eead6cd0f",
+      "bytes": 84524,
+      "duration_seconds": 1.76
+    },
+    {
+      "filename": "solutions-3_070__01-single.wav",
+      "sha256": "5916f5903d9190880dff0c12345d3e89357fb759af14b7a0e9978762410d863d",
+      "bytes": 297164,
+      "duration_seconds": 6.19
+    },
+    {
+      "filename": "solutions-4_001__01-single.wav",
+      "sha256": "75d9d9c500fe5d05142dd4a0932fb247e9297713643ff8d8b8db4e4860f5dd03",
+      "bytes": 160364,
+      "duration_seconds": 3.34
+    },
+    {
+      "filename": "solutions-4_002__01-single.wav",
+      "sha256": "fb019e3307da4e119f73dc65d220dd0650693230b289d6792c256c1ac6c3b0e5",
+      "bytes": 98924,
+      "duration_seconds": 2.06
+    },
+    {
+      "filename": "solutions-4_003__01-single.wav",
+      "sha256": "79735f4d1f4b44ccaa64100ac3ec727b9036e68cdd5582b32049b4e797de1c47",
+      "bytes": 338924,
+      "duration_seconds": 7.06
+    }
+  ],
+  "archive_structurally_valid": true
+}

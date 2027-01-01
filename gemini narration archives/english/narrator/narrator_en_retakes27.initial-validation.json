@@ -1,0 +1,112 @@
+{
+  "archive": "narrator_en_retakes27.zip",
+  "sha256": "84ee4d01205a81c1594de4a59cbca25bbb2b72dd7c4b73ad12fc639ccb28c510",
+  "bytes": 5553061,
+  "expected_count": 17,
+  "actual_count": 17,
+  "entries": [
+    {
+      "filename": "solutions-1_044__01-single-retake-focused-27-a.wav",
+      "sha256": "a8063676b82f7aaf355f3d74a9917761e6f11cf0bb22cd9da8988e06c3a53b40",
+      "bytes": 509324,
+      "duration_seconds": 10.61
+    },
+    {
+      "filename": "solutions-1_044__01-single-retake-focused-27-b.wav",
+      "sha256": "553644926a9e1c5a415771bf11d931962ad102510a4b65ade0b1a1eaf5041107",
+      "bytes": 522764,
+      "duration_seconds": 10.89
+    },
+    {
+      "filename": "solutions-1_045__02-single-retake-focused-27-a.wav",
+      "sha256": "f3fba4eada77acf1fe222dc9511f2b3b25a77a2bd5c064157605c11fe40c33e6",
+      "bytes": 280364,
+      "duration_seconds": 5.84
+    },
+    {
+      "filename": "solutions-1_052__03-single-retake-focused-27-a.wav",
+      "sha256": "3d2d5f0095916f61e7c6cb240d0d03bac703eb816133aa083e93811a291311ae",
+      "bytes": 384044,
+      "duration_seconds": 8.0
+    },
+    {
+      "filename": "solutions-1_052__03-single-retake-focused-27-b.wav",
+      "sha256": "23d078043a1211c6b819c096e834d5b80e641f967060f7dcd3d7ff54430686e9",
+      "bytes": 414284,
+      "duration_seconds": 8.63
+    },
+    {
+      "filename": "solutions-1_057__01-single-retake-focused-27-a.wav",
+      "sha256": "e25d8d0556cf29ae478c1489410a52c8fb5f58de1b744ab285f984982b02ca89",
+      "bytes": 712364,
+      "duration_seconds": 14.84
+    },
+    {
+      "filename": "solutions-1_057__01-single-retake-focused-27-b.wav",
+      "sha256": "8ac1de2f30a57b47aeca8ea634bc9198e401d3c4359fe39cc3a621f2713a87bf",
+      "bytes": 718604,
+      "duration_seconds": 14.97
+    },
+    {
+      "filename": "solutions-2_036__01-single-retake-focused-27-a.wav",
+      "sha256": "a3ab90ebffb0e9cf3ceb9936d3be9d455e4b0623611eb7cb4e3c24930bdc8a4b",
+      "bytes": 171404,
+      "duration_seconds": 3.57
+    },
+    {
+      "filename": "solutions-2_043__03-single-retake-focused-27-a.wav",
+      "sha256": "480a9fc46c8e744fcb3b0c60659943a15850c3ca0dc3e0c74160e44df8531766",
+      "bytes": 389324,
+      "duration_seconds": 8.11
+    },
+    {
+      "filename": "solutions-3_006__03-single-retake-focused-27-a.wav",
+      "sha256": "c436bb155179c2e611c697e3d7f3a20630a6411b528af7355c10f5914044bd01",
+      "bytes": 194444,
+      "duration_seconds": 4.05
+    },
+    {
+      "filename": "solutions-3_006__03-single-retake-focused-27-b.wav",
+      "sha256": "fe518f658e66a32197fea023d887f1a2b7bbf31cbdbe92ae78fdb000c47c4145",
+      "bytes": 193964,
+      "duration_seconds": 4.04
+    },
+    {
+      "filename": "solutions-3_008__01-single-retake-focused-27-a.wav",
+      "sha256": "5d8139a385b1d5c77e5e0ab082276a4594b01ca325e85dce43810a6ea4a43d28",
+      "bytes": 517004,
+      "duration_seconds": 10.77
+    },
+    {
+      "filename": "solutions-3_008__02-single-retake-focused-27-a.wav",
+      "sha256": "70f93e393174a89bfacee83e7f5f58c7bb8d6f519103be687df4573023bc493a",
+      "bytes": 290924,
+      "duration_seconds": 6.06
+    },
+    {
+      "filename": "solutions-3_009__01-single-retake-focused-27-a.wav",
+      "sha256": "07dcaa077d71fc71de499391edfabb5d8fc45a28f136e1f12ff4d4bd0f467d1b",
+      "bytes": 479084,
+      "duration_seconds": 9.98
+    },
+    {
+      "filename": "solutions-3_010__01-single-retake-focused-27-a.wav",
+      "sha256": "fa12e439dc6b384b7f7b7cc70fe901df5367a373c5ffc209ce058df60ef8f491",
+      "bytes": 555884,
+      "duration_seconds": 11.58
+    },
+    {
+      "filename": "tasks-11_056__01-single-retake-focused-27-a.wav",
+      "sha256": "47abac3c761abc192b30cbf2da85bf8bebaacb315c629bbe44d5a35f0e851704",
+      "bytes": 134444,
+      "duration_seconds": 2.8
+    },
+    {
+      "filename": "tasks-11_056__01-single-retake-focused-27-b.wav",
+      "sha256": "05b10356cfc971716d8d12312816cb11c2de6b65e04e416a8b4b1fb9b4b788ea",
+      "bytes": 176204,
+      "duration_seconds": 3.67
+    }
+  ],
+  "archive_structurally_valid": true
+}
