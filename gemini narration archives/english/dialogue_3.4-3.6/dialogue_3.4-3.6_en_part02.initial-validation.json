@@ -1,0 +1,266 @@
+[
+  {
+    "filename": "175_3.5_program-memory-design__09-single.wav",
+    "text": "Here too, we'll make do with a memory of 1024 registers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "76f5fa83cb9a015a800936f9ba9da208619c335bbbf1139ea4a5e57f27b05d8a",
+    "duration_seconds": 4.48
+  },
+  {
+    "filename": "177_3.5_program-memory-good-luck__01-single.wav",
+    "text": "Good luck",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "98023b91637cda821db20db2ed7e17981da5a502c43e3ed30050e672846cbba8",
+    "duration_seconds": 0.79
+  },
+  {
+    "filename": "179_3.6_production-intro__01-single.wav",
+    "text": "Excellent, now we have all the memory we need, together with the ports.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b215807b348f9a20d92395f9b01ac81ab6ca43ed77a70a6eedbf692a93fbc9fb",
+    "duration_seconds": 4.0
+  },
+  {
+    "filename": "179_3.6_production-intro__02-single.wav",
+    "text": "There's just one problem: we don't have it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e82cfd04de21241ec99406df56704aa9703ac507b10b8b25b691bf174a583fec",
+    "duration_seconds": 2.96
+  },
+  {
+    "filename": "179_3.6_production-intro__03-single.wav",
+    "text": "We only have a design.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "47470c25752377eb7bf92e6f1a19beb33247dac3c0220e1603639b69e4357d60",
+    "duration_seconds": 1.64
+  },
+  {
+    "filename": "179_3.6_production-intro__04-single.wav",
+    "text": "Every time you use a card you've already built, you only mark it, and someone has to assemble it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6ab5d196272c9a589f926433850e9d1deca641175706a06c7db7c37d0cd9b9bf",
+    "duration_seconds": 7.06
+  },
+  {
+    "filename": "179_3.6_production-intro__05-single.wav",
+    "text": "Before, you could slip it to the people who build calculating machines without them noticing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d5230d6010a81f37755e694f38768b31871a7bafbcffe756ef80f24235595478",
+    "duration_seconds": 4.61
+  },
+  {
+    "filename": "179_3.6_production-intro__06-single.wav",
+    "text": "But here we're talking about an enormous card.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a46c524fd537ba84a1876d98a439ca961efc43836d2df677aaa9fd28b733d7b4",
+    "duration_seconds": 3.52
+  },
+  {
+    "filename": "179_3.6_production-intro__07-single.wav",
+    "text": "They'll notice...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4e198adca9e9de135f40a08c8d16482b770dc667ab344d260bde29e648878a46",
+    "duration_seconds": 1.12
+  },
+  {
+    "filename": "180_3.6_production-move__01-single.wav",
+    "text": "There's no choice; you'll have to do it yourself.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "07d52effaaa4fdb1ad0eb358e5bd15822921a048d6d8dca3f3ab01cf545ebf0c",
+    "duration_seconds": 2.6
+  },
+  {
+    "filename": "180_3.6_production-move__02-single.wav",
+    "text": "You won't be able to keep working here.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d2db27bbd95e101b0765aea737ab27486d10ed69a19ac22c103cb033cc7579d2",
+    "duration_seconds": 1.93
+  },
+  {
+    "filename": "180_3.6_production-move__03-single.wav",
+    "text": "There isn't enough room here.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5dee517724170f06f7aef6013acd9d3b4fd4e6c56905d7dc6c1f30f6df30685c",
+    "duration_seconds": 1.3
+  },
+  {
+    "filename": "180_3.6_production-move__04-single.wav",
+    "text": "I found a big, spacious place for you.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e445c45bc3e79a1f8c8947efcd322711c49923e6e82366cd74f26437a84c0e01",
+    "duration_seconds": 2.45
+  },
+  {
+    "filename": "180_3.6_production-move__05-single.wav",
+    "text": "Hardly anyone goes there, so you can work in peace without anyone asking you unnecessary questions.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9c22af998202a71d99d2217be790fa80b87e5bf52f8df3a4ff6035cc6958c411",
+    "duration_seconds": 6.86
+  },
+  {
+    "filename": "180_3.6_production-move__06-single.wav",
+    "text": "There's just one problem.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d59f928468bde981dcd88f55964d214a5176ce7b4fa8cb370aae21d5de64bee8",
+    "duration_seconds": 1.99
+  },
+  {
+    "filename": "180_3.6_production-move__07-single.wav",
+    "text": "There's a good reason why hardly anyone goes there, so we'll need to be careful.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a02f19de7435e82b003c50048b89a3de8b36f0267480c500e5dfbb0d0d1d62f4",
+    "duration_seconds": 5.22
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__01-single.wav",
+    "text": "Take this.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "aa4592ea5489c52ce49ee21c9070652258469114f8cd2fcbc17ffaa9427d3cc2",
+    "duration_seconds": 0.87
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__02-single.wav",
+    "text": "Every few minutes you'll need to peek through the eyepiece and check the gauge.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d84427541c9565dd005596d2519fe63c04b87928e78b258934771afb7f6c8171",
+    "duration_seconds": 3.93
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__03-single.wav",
+    "text": "If the number there is over 100, stop everything immediately and go home until the next day.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "70f363f1ada0d3f4a1c0192fce8e5a81090b142142d7899c0112e3f9c9b861f0",
+    "duration_seconds": 6.38
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__04-single.wav",
+    "text": "If for some reason it reaches the maximum (200), drop everything and run straight to me.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f182369c94f563e3213e3cd3cef02c4a5055751eff152da641273763752fafc1",
+    "duration_seconds": 6.36
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__05-single.wav",
+    "text": "If I'm not in the office, come to my quarters.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "19ab8ae47eb11b1a239ae34796d2d13df1b3ed3f213529585c4b92406d1e0a09",
+    "duration_seconds": 2.83
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__06-single.wav",
+    "text": "It doesn't matter what time it is.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2c172e574b1f014fab0e95a1a7ca800fe1b56e9461853af42f7feb0c6f838177",
+    "duration_seconds": 2.11
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__07-single.wav",
+    "text": "Wake me up if you have to.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a8dfc9b817e2282dec22a3a8eb96d010a6d4a356450279a2c6c665dc0927285f",
+    "duration_seconds": 1.72
+  },
+  {
+    "filename": "182_3.6_dosimeter-brief__08-single.wav",
+    "text": "Let's hope it doesn't happen.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d63926cfe9b1dd483cc35b17d0534ee5e73ba0e16915c1ef0c132479a98bcb9e",
+    "duration_seconds": 1.63
+  },
+  {
+    "filename": "184_3.6_lets-go__01-single.wav",
+    "text": "Let's go.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "dcfb49c84b7511ea156a287dde555769ef2f6877ae9a34930ee61f84f92fa8c4",
+    "duration_seconds": 0.8
+  },
+  {
+    "filename": "186_3.6_hangar-space__01-single.wav",
+    "text": "As you can see, there's a lot of room here.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4e67415cd1ff1609104fe2e44ee8c99478004fe2a57341a4b6956d06aa6a9a7a",
+    "duration_seconds": 2.75
+  },
+  {
+    "filename": "186_3.6_hangar-space__02-single.wav",
+    "text": "You can build the memory here at your leisure.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1eca60b6380afb2704fc557577d563d70535648889da6509894afee9b7c277e3",
+    "duration_seconds": 3.0
+  },
+  {
+    "filename": "186_3.6_hangar-space__03-single.wav",
+    "text": "I'll try to bring you ready-made registers from time to time.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "57a071890eaacefb1732f2dd5cb82e975d740a541046de885dc138ee24ff0db9",
+    "duration_seconds": 3.27
+  },
+  {
+    "filename": "186_3.6_hangar-space__04-single.wav",
+    "text": "I'll also bring you some shelving units you can arrange what you build on.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "77a3fb7598884b82ae00406f07b19bfe01ba4c7b474e9d3a3d3709e2a0999c74",
+    "duration_seconds": 3.89
+  },
+  {
+    "filename": "186_3.6_hangar-space__05-single.wav",
+    "text": "Start by building the ports and the overall frame, and then fill it with registers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9f54de0fe5bd9fd46dda368f6c546c36a2850a9e63788c3b5f9a00378593f04e",
+    "duration_seconds": 5.0
+  },
+  {
+    "filename": "186_3.6_hangar-space__06-single.wav",
+    "text": "Start from address 0 and work your way up from there, so that if it looks like we can't build everything in a reasonable time, we'll have a smaller working memory that we can use for demonstrations, and later on, when we get more people, we'll be able to complete it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5b240899ef858b84ca0150e4d1cad28abf549d0fe6ae80e946916422063f8d07",
+    "duration_seconds": 14.27
+  },
+  {
+    "filename": "187_3.6_popy-warning__01-single.wav",
+    "text": "One last thing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cd8b8dbd58018bc38188c1cc67401b98dcac58bdaec83b4e6923f1a5b405298f",
+    "duration_seconds": 1.03
+  },
+  {
+    "filename": "187_3.6_popy-warning__02-single.wav",
+    "text": "If you hear loud noises from the Popy, stop what you're doing and come to me immediately.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a9cec12b30b87957d052d639b693f989607443eea7d9fd9b4632fa9f0960858d",
+    "duration_seconds": 5.32
+  }
+]
