@@ -1,0 +1,27 @@
+[
+  {
+    "id": "tasks-8_022__03-single-retake-a",
+    "wav": "tasks-8_022__03-single.wav",
+    "filename": "tasks-8_022__03-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A Cont0 has 3 outputs that say:",
+    "source_text": "They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A Cont0 has 3 outputs that say:",
+    "spoken_text": "They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A Cont0 has 3 outputs that say:",
+    "group": "tasks-8",
+    "batch": "tasks-8",
+    "route_id": "tasks-8_022",
+    "route_ids": [
+      "tasks-8_022"
+    ],
+    "whole_utterance": "This is the control unit of the simple computer. It has an input that is a bus 2 bits wide, which receives the 2 bits that say where to write the ALU output. They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A Cont0 has 3 outputs that say: 1. Whether to write to D 2. Whether to write to A 3. Whether to write to *A",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "It has an input that is a bus 2 bits wide, which receives the 2 bits that say where to write the ALU output.",
+    "sentence_after": "1. Whether to write to D",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. For synthesis input only, use the exact labels as spoken: Cont is “kont” (one syllable, clear n before final t, never control); Cont0 is “kont zero”; ng is N G (two separate letters, never and G), zr is Z R. Exact pronunciation rendering (same intended words): They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A kont zero has 3 outputs that say: Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"They represent a binary number from 0 to 3, meaning 0, don't write anywhere, 1, write to D, 2, write to A, 3, write to star A. Conte zero has three outputs that say\"; tiny.en: \"They represent a binary number from zero to three, meaning zero, don't write anywhere, one, write to D, two, write to A, three, write to star A. Kant Zero has three outputs, that's a.\"",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. For synthesis input only, use the exact labels as spoken: Cont is “kont” (one syllable, clear n before final t, never control); Cont0 is “kont zero”; ng is N G (two separate letters, never and G), zr is Z R. Exact pronunciation rendering (same intended words): They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A kont zero has 3 outputs that say:",
+    "original_filename": "tasks-8_022__03-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"They represent a binary number from 0 to 3, meaning 0, don't write anywhere, 1, write to D, 2, write to A, 3, write to star A. Conte zero has three outputs that say\"; tiny.en: \"They represent a binary number from zero to three, meaning zero, don't write anywhere, one, write to D, two, write to A, three, write to star A. Kant Zero has three outputs, that's a.\""
+  }
+]

@@ -13,6 +13,9 @@ def ortho(s,expected):
  # ASR typography and exact homophones in named game labels do not establish an audio error.
  if re.search(r'\bits beginning\b',expected,re.I):s=re.sub(r"\bit['’]s beginning\b",'its beginning',s)
  if re.search(r"\bquotient['’]s\b",expected,re.I):s=re.sub(r'\bquotients\b',"quotient's",s)
+ # In a numbered port description a typographic dash is not subtraction; address ranges use “to”.
+ if re.search(r'^\s*\d+\.\s*(?:input|output)\s*[-–—]\s+a\b',expected,re.I):s=re.sub(r'\b(input|output)\s*[-–—]\s+a\b',r'\1 a',s)
+ if re.search(r'^\s*addresses\s+\d+[-–—]\d+\s*[-–—]+\s*(?:input|output)\s*$',expected,re.I):s=re.sub(r'\b(\d+)[-–—](\d+)\b',r'\1 to \2',s)
  if re.search(r'\bbetween writes\b',expected,re.I):s=re.sub(r'\bbetween rights\b','between writes',s)
  if re.search(r'\bprg-adr\b',expected,re.I):s=re.sub(r'\bp[ -]?r[ -]?g[ -]?a[ -]?d[ -]?r\b','prgadr',s)
  if re.search(r'\boverwrote\b',expected,re.I):s=re.sub(r'\bover[ -]wrote\b','overwrote',s)
