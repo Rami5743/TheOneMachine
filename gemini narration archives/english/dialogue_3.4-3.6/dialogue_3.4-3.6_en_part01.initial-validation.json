@@ -1,0 +1,194 @@
+[
+  {
+    "filename": "167_3.4_ports-intro__01-single.wav",
+    "text": "There's one more matter we need to take care of.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5fd03e1c514a0075fa7e3364d6ddc777e65246cfe72fd3fc2a46ecf0956e604d",
+    "duration_seconds": 2.58
+  },
+  {
+    "filename": "167_3.4_ports-intro__02-single.wav",
+    "text": "We want to be able to connect devices to our computer to get information from it and pass information to it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d2fceac54589d5f56f1265d12722d1252f1789b2b7e00eb9a11fa58d5184f3ef",
+    "duration_seconds": 7.03
+  },
+  {
+    "filename": "167_3.4_ports-intro__03-single.wav",
+    "text": "Otherwise, we won't really be able to use it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8fa2ba064b03443e40b87255801ef21317b0b2181614db3c37f734f56a704afd",
+    "duration_seconds": 2.47
+  },
+  {
+    "filename": "168_3.4_ports-memory__01-single.wav",
+    "text": "There are all kinds of ways to do that; we'll use its memory for this purpose.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c0e4c239f5d9d89a5c372f4716a174ae920ef01fccf1def7662e8611cddcd524",
+    "duration_seconds": 4.44
+  },
+  {
+    "filename": "169_3.4_ports-eight-registers__01-single.wav",
+    "text": "We'll add 8 more registers to the memory, which we can connect devices outside the computer to, so they can write information to them and read it from them.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d16feef6135a8ba43905878a217b89aee0c96c48afc719fcc34ff00dfe2aee8d",
+    "duration_seconds": 10.8
+  },
+  {
+    "filename": "169_3.4_ports-eight-registers__02-single.wav",
+    "text": "They'll be similar to regular memory cards, except that in addition to the regular inputs and outputs, they'll have more inputs and outputs that allow direct access to the registers, without addresses - each register has its own bus.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "edbd78a9f1a5939db60bf8bdfb2c3cf58847411a409969e6e0f125c5f3419a26",
+    "duration_seconds": 16.33
+  },
+  {
+    "filename": "170_3.4_ports-part-of-memory__01-single.wav",
+    "text": "As far as our computer is concerned, they'll be an inseparable part of the memory, and it will be able to reach them with addresses, just as it reaches the other registers, but they'll let it communicate with the outside world, because other devices can also read and write there.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2dc07645cccc6ddf5620650452d0fd8ae8645f038ede01a5f82edac8ae0302f6",
+    "duration_seconds": 17.84
+  },
+  {
+    "filename": "171_3.4_ports-read-only__01-single.wav",
+    "text": "Actually, even from our computer's point of view there will be a small difference.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6e1e86780150954f751b45d90760c0ae5dd9faafb981f77aa1c66c371d5e778e",
+    "duration_seconds": 4.79
+  },
+  {
+    "filename": "171_3.4_ports-read-only__02-single.wav",
+    "text": "Some of these registers we won't be able to write to, only read from, because we don't want to allow two parties to write to the same register at the same time.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "20333d7c913f5b4e9c9f40b231948396002d7a89dd9ebda4b1aca7ef2728dbf8",
+    "duration_seconds": 9.73
+  },
+  {
+    "filename": "171_3.4_ports-read-only__03-single.wav",
+    "text": "That would make a mess.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "05e3cd22ce35659476fe1bedebedf099fa4661b85a8e274e3ac3ba602650d25f",
+    "duration_seconds": 1.42
+  },
+  {
+    "filename": "171_3.4_ports-read-only__04-single.wav",
+    "text": "But that shouldn't worry you: if the computer tries to write to an address it's not allowed to, then simply nothing will happen.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d166a7a1e114a2ec28755d555388b925870ba791d0cc3f4139d169aba9603b95",
+    "duration_seconds": 6.8
+  },
+  {
+    "filename": "174_3.5_program-memory-intro__01-single.wav",
+    "text": "Excellent, now we have a memory in which we can store all the information our computer will need for its calculations (this is called information memory, or data memory).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "87fe8ac29174d4a6e8f1857d4171b14c7347502b8f428d46d548dd776bb7a6b7",
+    "duration_seconds": 10.97
+  },
+  {
+    "filename": "174_3.5_program-memory-intro__02-single.wav",
+    "text": "We still need a memory that will store the instructions we give the computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c54fde816bded5ad590c1a78e080f8712d58b6d8ed2234b17842411fa9db35c8",
+    "duration_seconds": 4.42
+  },
+  {
+    "filename": "174_3.5_program-memory-intro__03-single.wav",
+    "text": "In the end, for the computer to do the calculations we want, it has to carry out a sequence of steps (which are called instructions), and we need a convenient place to store them so that it can read them.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e623f62409d5cb7b83c16779e74dbefe3511827690208299e694970452f6fec8",
+    "duration_seconds": 11.59
+  },
+  {
+    "filename": "174_3.5_program-memory-intro__04-single.wav",
+    "text": "Maybe someday we'll learn to use the RAM for this purpose too.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5d8d9d589968368e89840421ec235b977e5542d7f49d91036008147dd79b2db8",
+    "duration_seconds": 3.41
+  },
+  {
+    "filename": "174_3.5_program-memory-intro__05-single.wav",
+    "text": "For now, it's simpler for us to keep program memory separate from data memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0465a714596268f963f207f5cc89c973cfe54df193935e60645ee4c9bfb8e208",
+    "duration_seconds": 4.62
+  },
+  {
+    "filename": "175_3.5_program-memory-design__01-single.wav",
+    "text": "This memory is called program memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d90bc44e76a26ecaa70313f67da3f0b7392c0c8eaddd2cdb1e052f1ea8d9202d",
+    "duration_seconds": 2.78
+  },
+  {
+    "filename": "175_3.5_program-memory-design__02-single.wav",
+    "text": "It will be almost identical to the RAM, but with a few small differences.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0774865ba6942e2a2c1050ee0673197c86762e51504a97382aee7e018fe4ba65",
+    "duration_seconds": 5.18
+  },
+  {
+    "filename": "175_3.5_program-memory-design__03-single.wav",
+    "text": "We won't need any ports, and we won't need to let our computer write into it, only read from it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d3a961d4386b4004edce896b6ff9f748f5e3bb1ae836ba166ef22a989e9dafd9",
+    "duration_seconds": 5.43
+  },
+  {
+    "filename": "175_3.5_program-memory-design__04-single.wav",
+    "text": "However, we do want to write into it from somewhere else.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f1032df644e2fb5f9dd481198942d898fe83fde12c0bb7d8311f3f4d4a991587",
+    "duration_seconds": 3.74
+  },
+  {
+    "filename": "175_3.5_program-memory-design__05-single.wav",
+    "text": "So we won't give up the memory's data input.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "54dadcb1848f2c255db79258ebfc6b3507bb759f2500736ec62e020796aeea15",
+    "duration_seconds": 3.31
+  },
+  {
+    "filename": "175_3.5_program-memory-design__06-single.wav",
+    "text": "We don't want to disconnect it every time we want to write into it, so we'll give it another address input and use it for writing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "43c7c74181282f8284768eb871e9e3b4bd5932c0935be4854a99f26e1e6b8447",
+    "duration_seconds": 7.49
+  },
+  {
+    "filename": "175_3.5_program-memory-design__07-single.wav",
+    "text": "Since our memories don't actually allow writing and reading at different addresses, when the memory's control input opens it for writing, we'll have to make the memory ignore its usual read address and use only the write address.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7f8db00c512f9a6b02d4cf99d98f7361ec5a2aaf16fcc5a51c6d4cd765a1d80f",
+    "duration_seconds": 14.82
+  },
+  {
+    "filename": "175_3.5_program-memory-design__08-single.wav",
+    "text": "Usually it will be locked for writing, and then we'll ignore the write address.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a5874b34692ed7e8fa4917017fa34bbd72af4b984df47e11d8fe2aafcbac3fa3",
+    "duration_seconds": 4.87
+  }
+]
