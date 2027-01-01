@@ -1,0 +1,27 @@
+[
+  {
+    "id": "tasks-1_022__01-single-retake-a",
+    "wav": "tasks-1_022__01-single.wav",
+    "filename": "tasks-1_022__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "The Mux16 is a card with 3 inputs: one of the inputs is a control input (on top), and the other two are buses 16 bits wide.",
+    "source_text": "The Mux16 is a card with 3 inputs: one of the inputs is a control input (on top), and the other two are buses 16 bits wide.",
+    "spoken_text": "The Mux16 is a card with 3 inputs: one of the inputs is a control input (on top), and the other two are buses 16 bits wide.",
+    "group": "tasks-1",
+    "batch": "tasks-1",
+    "route_id": "tasks-1_022",
+    "route_ids": [
+      "tasks-1_022"
+    ],
+    "whole_utterance": "The Mux16 is a card with 3 inputs: one of the inputs is a control input (on top), and the other two are buses 16 bits wide. And one output, which is a bus 16 bits wide. If the control input is 0, the output is the same as the first input. If the control input is 1, the output is the same as the second input.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "And one output, which is a bus 16 bits wide.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'The MUC 16 is a card with three inputs. One of the inputs is a control input on top, and the other two are buses, 16 bits wide.'; tiny.en: 'The MUC 16 is a card with three inputs. One of the inputs is a control input on top, and the other two are buses, 16 bits wide.'",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible.",
+    "original_filename": "tasks-1_022__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'The MUC 16 is a card with three inputs. One of the inputs is a control input on top, and the other two are buses, 16 bits wide.'; tiny.en: 'The MUC 16 is a card with three inputs. One of the inputs is a control input on top, and the other two are buses, 16 bits wide.'"
+  }
+]
