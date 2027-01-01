@@ -1,0 +1,5 @@
+Generate 1 actual whole-sentence WAV using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes37.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+explain-2_039__01-single-retake-focused-37-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. Read the word write /raɪt/ (rhymes with light), not rate /reɪt/. A L U as three letters. Ordinary question intonation, no whisper, overacting, extra words or unnecessary pauses.
+Exact synthesis script: Should I write the meaning of the A L U instruction above the bits of its instruction?

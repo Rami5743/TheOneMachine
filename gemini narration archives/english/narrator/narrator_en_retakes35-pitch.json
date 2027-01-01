@@ -1,0 +1,44 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes35.zip": {
+    "explain-1_016__01-single-retake-focused-35-a.wav": {
+      "frames": 63,
+      "p10": 146.6,
+      "median": 222.2,
+      "p90": 285.7,
+      "range_semitones": 11.6,
+      "voiced_high_ratio": 0.381
+    },
+    "explain-1_016__02-single-retake-focused-35-a.wav": {
+      "frames": 118,
+      "p10": 160.0,
+      "median": 200.0,
+      "p90": 288.9,
+      "range_semitones": 10.2,
+      "voiced_high_ratio": 0.271
+    },
+    "explain-1_016__04-single-retake-focused-35-a.wav": {
+      "frames": 112,
+      "p10": 170.2,
+      "median": 200.0,
+      "p90": 296.3,
+      "range_semitones": 9.6,
+      "voiced_high_ratio": 0.259
+    },
+    "explain-1_016__07-single-retake-focused-35-a.wav": {
+      "frames": 131,
+      "p10": 166.7,
+      "median": 190.5,
+      "p90": 228.6,
+      "range_semitones": 5.5,
+      "voiced_high_ratio": 0.084
+    },
+    "explain-1_031__10-single-retake-focused-35-a.wav": {
+      "frames": 61,
+      "p10": 150.9,
+      "median": 186.0,
+      "p90": 266.7,
+      "range_semitones": 9.9,
+      "voiced_high_ratio": 0.148
+    }
+  }
+}

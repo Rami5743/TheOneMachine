@@ -1,0 +1,28 @@
+[
+  {
+    "id": "explain-2_039__01-single-retake-focused-37-a",
+    "wav": "explain-2_039__01-single.wav",
+    "filename": "explain-2_039__01-single-retake-focused-37-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Should I write the meaning of the ALU instruction above the bits of its instruction?",
+    "source_text": "Should I write the meaning of the ALU instruction above the bits of its instruction?",
+    "spoken_text": "Should I write the meaning of the ALU instruction above the bits of its instruction?",
+    "group": "explain-2",
+    "batch": "explain-2",
+    "route_id": "explain-2_039",
+    "route_ids": [
+      "explain-2_039"
+    ],
+    "whole_utterance": "Should I write the meaning of the ALU instruction above the bits of its instruction?",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Neutral, natural, fully voiced Erinome en-US. Read the word write /ra\u026at/ (rhymes with light), not rate /re\u026at/. A L U as three letters. Ordinary question intonation, no whisper, overacting, extra words or unnecessary pauses.",
+    "sentence_direction": "A genuine question or learner prompt; natural modest question inflection, no forced dramatic rise. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible.",
+    "original_filename": "explain-2_039__01-single.wav",
+    "retake_reason": "Different recognizer discrepancies; actual error not established. base.en: 'Should I rate the meaning of the ALU instruction above the bits of its instruction?'; vosk-en-us: \"should i write the meaning of the ale you instruction above the bits of it's instruction\"",
+    "synthesis_text": "Should I write the meaning of the A L U instruction above the bits of its instruction?"
+  }
+]
