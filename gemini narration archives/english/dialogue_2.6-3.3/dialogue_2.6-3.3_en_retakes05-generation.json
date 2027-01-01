@@ -1,0 +1,23 @@
+[
+  {
+    "id": "150_3.1_feedback__02-single-retake-final-technical-38-a",
+    "filename": "150_3.1_feedback__02-single-retake-final-technical-38-a.wav",
+    "text": "Note, the NANDs in the various components don't react immediately.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "150_3.1_feedback"
+    ],
+    "direction": "Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /n\u00e6nd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.",
+    "whole_utterance": "The way to do it is to connect outputs back to inputs, so that a kind of loop is formed. Note, the NANDs in the various components don't react immediately. If you change the input, it takes a little while until the output changes accordingly.",
+    "preceding_context": "Von Neumann: Okay, let's stop babbling and get back to work. For our computer to be able to do complicated calculations, it needs a way to remember what it's doing. For that it needs memory. Until now, all the cards we built knew how to do a calculation but didn't know how to store anything. We need to build cards that can store something. That means that besides inputs and outputs, they'll also be able to be in different states, and we'll be able to move them from state to state by changing the inputs.",
+    "following_context": "Von Neumann: Here, try connecting the NOT in a loop.",
+    "sentence_before": "The way to do it is to connect outputs back to inputs, so that a kind of loop is formed.",
+    "sentence_after": "If you change the input, it takes a little while until the output changes accordingly.",
+    "sentence_direction": "Calm explanation of loop and delay, avoid dramatic emphasis on \u201cNote\u201d; keep temporal relation clear.",
+    "original_filename": "150_3.1_feedback__02-single.wav",
+    "synthesis_text": "Note, the NAND's in the various components don't react immediately.",
+    "retake_reason": "Focused technical pronunciation or exact text, prompted by independent QA."
+  }
+]

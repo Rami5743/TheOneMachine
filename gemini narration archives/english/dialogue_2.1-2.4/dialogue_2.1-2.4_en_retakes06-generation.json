@@ -1,0 +1,65 @@
+[
+  {
+    "id": "086_2.2_simple-gates-01__04-single-retake-final-technical-38-a",
+    "filename": "086_2.2_simple-gates-01__04-single-retake-final-technical-38-a.wav",
+    "text": "The cards are made of several Nands wired together to perform a certain operation.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "086_2.2_simple-gates-01"
+    ],
+    "direction": "Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /n\u00e6nd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.",
+    "whole_utterance": "I see you two are having fun, but we don't have time for this nonsense. We need to make cards. Lots of cards. The cards are made of several Nands wired together to perform a certain operation. You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me. You can connect the same output to more than one wire, but don't put 2 wires into the same input. Each card has its own inputs and outputs that connect to the Nands inside. You can use as many Nands as you need. We have enough in the storeroom. Just not a word to anyone. When you finish a card, you can use it in other cards you make, just like you use a Nand. You don't need to make it all over again every time; just mark which card you're using. I have people who will take care of that, only they don't need to know it came from you.",
+    "preceding_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "following_context": "Von Neumann: Start with this list.",
+    "sentence_before": "Lots of cards.",
+    "sentence_after": "You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me.",
+    "sentence_direction": "Mild redirect from play to work; \u201cLots of cards\u201d compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations.",
+    "original_filename": "086_2.2_simple-gates-01__04-single.wav",
+    "synthesis_text": "The cards are made of several NAND's wired together to perform a certain operation.",
+    "retake_reason": "Focused technical pronunciation or exact text, prompted by independent QA."
+  },
+  {
+    "id": "086_2.2_simple-gates-01__07-single-retake-final-technical-38-a",
+    "filename": "086_2.2_simple-gates-01__07-single-retake-final-technical-38-a.wav",
+    "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "086_2.2_simple-gates-01"
+    ],
+    "direction": "Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /n\u00e6nd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.",
+    "whole_utterance": "I see you two are having fun, but we don't have time for this nonsense. We need to make cards. Lots of cards. The cards are made of several Nands wired together to perform a certain operation. You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me. You can connect the same output to more than one wire, but don't put 2 wires into the same input. Each card has its own inputs and outputs that connect to the Nands inside. You can use as many Nands as you need. We have enough in the storeroom. Just not a word to anyone. When you finish a card, you can use it in other cards you make, just like you use a Nand. You don't need to make it all over again every time; just mark which card you're using. I have people who will take care of that, only they don't need to know it came from you.",
+    "preceding_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "following_context": "Von Neumann: Start with this list.",
+    "sentence_before": "You can connect the same output to more than one wire, but don't put 2 wires into the same input.",
+    "sentence_after": "You can use as many Nands as you need.",
+    "sentence_direction": "Mild redirect from play to work; \u201cLots of cards\u201d compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations.",
+    "original_filename": "086_2.2_simple-gates-01__07-single.wav",
+    "synthesis_text": "Each card has its own inputs and outputs that connect to the NAND's inside.",
+    "retake_reason": "Focused technical pronunciation or exact text, prompted by independent QA."
+  },
+  {
+    "id": "086_2.2_simple-gates-01__08-single-retake-final-technical-38-a",
+    "filename": "086_2.2_simple-gates-01__08-single-retake-final-technical-38-a.wav",
+    "text": "You can use as many Nands as you need.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "086_2.2_simple-gates-01"
+    ],
+    "direction": "Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /n\u00e6nd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.",
+    "whole_utterance": "I see you two are having fun, but we don't have time for this nonsense. We need to make cards. Lots of cards. The cards are made of several Nands wired together to perform a certain operation. You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me. You can connect the same output to more than one wire, but don't put 2 wires into the same input. Each card has its own inputs and outputs that connect to the Nands inside. You can use as many Nands as you need. We have enough in the storeroom. Just not a word to anyone. When you finish a card, you can use it in other cards you make, just like you use a Nand. You don't need to make it all over again every time; just mark which card you're using. I have people who will take care of that, only they don't need to know it came from you.",
+    "preceding_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "following_context": "Von Neumann: Start with this list.",
+    "sentence_before": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "sentence_after": "We have enough in the storeroom.",
+    "sentence_direction": "Mild redirect from play to work; \u201cLots of cards\u201d compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations.",
+    "original_filename": "086_2.2_simple-gates-01__08-single.wav",
+    "synthesis_text": "You can use as many NAND's as you need.",
+    "retake_reason": "Focused technical pronunciation or exact text, prompted by independent QA."
+  }
+]

@@ -808,5 +808,35 @@
     "selected_member": "solutions-4_046__01-single-retake-focused-34-a.wav",
     "sha256": "381187a12b5eaff50e947fac5ecb90a0ed7d8ea6d4aea49de76c04a7ac738388",
     "reason": "Whisper recovers exact D-muxes and full text; Vosk has max\u2019s because uncommon component label. Acoustic formant at stressed vowel (0.09\u20130.16 s within Vosk max\u2019s token) F2 1371\u20131523 Hz, F1 649\u2013750 Hz, consistent with central/back /\u028c/ not strongly fronted /\u00e6/. Subsequent unstressed plural vowel present and both ASRs identify final ks. No other signal defect."
+  },
+  "solutions-1_044__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_044__01-single-retake-focused-36-a.wav",
+    "sha256": "e5dd6f3560500a207bd180ef190cba8e32b7e5a6d849718e5b621fb967738e3f",
+    "reason": "Reference-guided Erinome whole-sentence retake. F2 1169 Hz on back vowel, nasal energy 83% at +0.26s, closure to -60 dBFS +0.28, then high-frequency transition into /z/; one syllable. Vosk identifies n/t as can\u2019t but acoustic vowel is back and matches selected reference. Whisper preserves exact rest including star A. No evidence of additional word or inappropriate tone."
+  },
+  "solutions-1_057__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_057__01-single-retake-focused-36-a.wav",
+    "sha256": "fd0f1c92c025648da3eb2e433b35766344e19e68b83746c3cf62200332fe3f87",
+    "reason": "Reference-guided Erinome whole-sentence retake. F2 1142 Hz, back rather than front vowel or count diphthong; nasal-dominant energy at +0.24\u20130.30 s and attenuation -39 dBFS before next /z/. One syllable and Vosk recognises nasal/T as can\u2019t. Whisper caunt zero and complete remaining wording. This matches reference Erinome Cont0 shape; T can be unreleased before /z/. No evidence of additional word or inappropriate tone."
+  },
+  "tasks-11_056__01-single.wav": {
+    "status": "pass",
+    "selected_member": "tasks-11_056__01-single-retake-focused-36-a.wav",
+    "sha256": "d67c2363a57ba9896571671b4d4503760d93976f65fa68bbf11e728b5b94ef66",
+    "reason": "Reference-guided Erinome whole-sentence retake. F2 1377 Hz, central-back /\u0251/ matching reference 1318 Hz; nasal energy 90% at +0.28, closure -55 dBFS at boundary and high-frequency transition into /z/, no second vowel. Both recognizers recover full remainder, Vosk writes can\u2019t due unavailable label. No evidence of additional word or inappropriate tone."
+  },
+  "tasks-8_007__01-single.wav": {
+    "status": "pass",
+    "selected_member": "tasks-8_007__01-single-retake-focused-36-a.wav",
+    "sha256": "73935db9a9188acb6632aa65407d669dd19950cb38d95fa511261fc42e5a6180",
+    "reason": "Reference-guided Erinome whole-sentence retake. Whisper exact both Cont / Cont zero and rest. Vosk can\u2019t is lexical ambiguity: LPC F2 1066/1379 Hz, low-frequency nasal energy >90% in both, first clear stop release and final closure before following sounds. One-syllable back vowel pronunciation consistent with accepted reference. No evidence of additional word or inappropriate tone."
+  },
+  "tests_005__01-single.wav": {
+    "status": "pass",
+    "selected_member": "tests_005__01-single.wav",
+    "sha256": "cf56dcfc0fa7d75a6080dcd54c18d05757246c28a3c2baa19f370292f4fb0bac",
+    "reason": "Complementary independent ASR: Whisper clearly hears machine reset Out0, Vosk clearly hears counted up from it. Both agree on the rest. In American connected speech machine reset/machinery set and counted/count it are adjacent boundary ambiguities; no corroborating signal defect."
   }
 }

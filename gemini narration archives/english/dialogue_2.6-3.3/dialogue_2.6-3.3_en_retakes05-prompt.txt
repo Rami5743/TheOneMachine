@@ -1,0 +1,5 @@
+Generate 1 actual whole-sentence WAV files using Gemini TTS only, each specified voice, en-US, mono PCM16 24 kHz, exact named flat dialogue_2.6-3.3_en_retakes05.zip in existing private dialogue_2.6-3.3_en folder. Exact synthesis script only spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+150_3.1_feedback__02-single-retake-final-technical-38-a.wav (Puck)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /nænd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.
+Exact synthesis script: Note, the NAND's in the various components don't react immediately.

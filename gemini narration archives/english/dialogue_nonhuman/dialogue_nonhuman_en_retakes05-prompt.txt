@@ -1,0 +1,5 @@
+Generate 1 actual whole-sentence WAV files using Gemini TTS only, each specified voice, en-US, mono PCM16 24 kHz, exact named flat dialogue_nonhuman_en_retakes05.zip in existing private dialogue_nonhuman_en folder. Exact synthesis script only spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+ui_nand_003__04-single-retake-final-technical-38-a.wav (Achird)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. AND's is name of the AND gate pronounced /ændz/, with D and voiced Z both clear, not Ann's. One syllable, no spelling letters. Preserve gentle character voice.
+Exact synthesis script: So my output is high only if AND's output would be low in the same state.

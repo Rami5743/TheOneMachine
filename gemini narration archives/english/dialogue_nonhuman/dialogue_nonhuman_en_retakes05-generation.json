@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ui_nand_003__04-single-retake-final-technical-38-a",
+    "filename": "ui_nand_003__04-single-retake-final-technical-38-a.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_nand_003"
+    ],
+    "direction": "Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. AND's is name of the AND gate pronounced /\u00e6ndz/, with D and voiced Z both clear, not Ann's. One syllable, no spelling letters. Preserve gentle character voice.",
+    "whole_utterance": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high \u2014 just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And's output would be low in the same state.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "The N in my name is short for the word Not.",
+    "sentence_after": null,
+    "sentence_direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation.",
+    "original_filename": "ui_nand_003__04-single.wav",
+    "synthesis_text": "So my output is high only if AND's output would be low in the same state.",
+    "retake_reason": "Focused technical pronunciation or exact text, prompted by independent QA."
+  }
+]

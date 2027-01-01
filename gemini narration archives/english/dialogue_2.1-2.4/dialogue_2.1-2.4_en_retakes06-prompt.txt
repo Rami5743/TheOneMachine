@@ -1,0 +1,13 @@
+Generate 3 actual whole-sentence WAV files using Gemini TTS only, each specified voice, en-US, mono PCM16 24 kHz, exact named flat dialogue_2.1-2.4_en_retakes06.zip in existing private dialogue_2.1-2.4_en folder. Exact synthesis script only spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+086_2.2_simple-gates-01__04-single-retake-final-technical-38-a.wav (Puck)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /nænd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.
+Exact synthesis script: The cards are made of several NAND's wired together to perform a certain operation.
+
+086_2.2_simple-gates-01__07-single-retake-final-technical-38-a.wav (Puck)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /nænd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.
+Exact synthesis script: Each card has its own inputs and outputs that connect to the NAND's inside.
+
+086_2.2_simple-gates-01__08-single-retake-final-technical-38-a.wav (Puck)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /nænd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.
+Exact synthesis script: You can use as many NAND's as you need.

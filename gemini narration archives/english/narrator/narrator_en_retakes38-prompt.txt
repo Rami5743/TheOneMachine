@@ -1,0 +1,21 @@
+Generate 5 actual whole-sentence WAV files using Gemini TTS only, each specified voice, en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes38.zip in existing private narrator_en folder. Exact synthesis script only spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+explain-1_005__07-single-retake-final-technical-38-a.wav (Erinome)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /nænd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.
+Exact synthesis script: You could also try to build it with the general method for building a card from a truth table, but that would take billions of NAND's.
+
+explain-2_003__05-single-retake-final-technical-38-a.wav (Erinome)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /nænd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.
+Exact synthesis script: You'll see that any calculation can be done with the right combination of NAND's.
+
+explain-2_053__01-single-retake-final-technical-38-a.wav (Erinome)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Say want to as two clear words, do not contract to wanna. Natural question; only pronounce the actual text.
+Exact synthesis script: Want to check on the worktable what these six bits do?
+
+explain-2_059__01-single-retake-final-technical-38-a.wav (Erinome)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. The component versions are three slash four, NOT three-quarter. A L U as three letters. Read short technical label clearly and normally.
+Exact synthesis script: A L U three slash four instruction format
+
+tasks-2_007__03-single-retake-final-technical-38-a.wav (Erinome)
+Unspoken direction: Natural fully voiced speech, same voice named in entry. Clear articulation, no theatrical emphasis or whisper. Pronounce NAND as a word, /nænd/, then plural voiced Z with the D stop and release before Z. Rhyme with hands. No added syllable, no spelling A-N-D or letter Z. Apostrophe is synthesis guidance only.
+Exact synthesis script: That's tedious and wastes a lot of NAND's.
