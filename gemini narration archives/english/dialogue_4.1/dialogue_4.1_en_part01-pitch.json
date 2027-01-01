@@ -1,0 +1,252 @@
+{
+  "english-production/archives/dialogue_4.1_en/dialogue_4.1_en_part01.zip": {
+    "190_4.1_memory-works__01-single.wav": {
+      "frames": 14,
+      "p10": 146.0,
+      "median": 166.5,
+      "p90": 178.5,
+      "range_semitones": 3.5,
+      "voiced_high_ratio": 0.0
+    },
+    "190_4.1_memory-works__02-single.wav": {
+      "frames": 43,
+      "p10": 100.9,
+      "median": 123.5,
+      "p90": 151.8,
+      "range_semitones": 7.1,
+      "voiced_high_ratio": 0.0
+    },
+    "190_4.1_memory-works__03-single.wav": {
+      "frames": 124,
+      "p10": 110.6,
+      "median": 143.4,
+      "p90": 294.8,
+      "range_semitones": 17.0,
+      "voiced_high_ratio": 0.202
+    },
+    "190_4.1_memory-works__04-single.wav": {
+      "frames": 55,
+      "p10": 100.6,
+      "median": 114.5,
+      "p90": 143.9,
+      "range_semitones": 6.2,
+      "voiced_high_ratio": 0.0
+    },
+    "191_4.1_alu-to-cpu__01-single.wav": {
+      "frames": 66,
+      "p10": 87.2,
+      "median": 114.9,
+      "p90": 177.4,
+      "range_semitones": 12.3,
+      "voiced_high_ratio": 0.061
+    },
+    "191_4.1_alu-to-cpu__02-single.wav": {
+      "frames": 66,
+      "p10": 95.8,
+      "median": 110.1,
+      "p90": 229.4,
+      "range_semitones": 15.1,
+      "voiced_high_ratio": 0.121
+    },
+    "191_4.1_alu-to-cpu__03-single.wav": {
+      "frames": 210,
+      "p10": 95.0,
+      "median": 129.6,
+      "p90": 228.7,
+      "range_semitones": 15.2,
+      "voiced_high_ratio": 0.133
+    },
+    "192_4.1_fetch-execute__01-single.wav": {
+      "frames": 105,
+      "p10": 114.4,
+      "median": 142.0,
+      "p90": 204.2,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.038
+    },
+    "192_4.1_fetch-execute__02-single.wav": {
+      "frames": 47,
+      "p10": 107.9,
+      "median": 150.4,
+      "p90": 251.1,
+      "range_semitones": 14.6,
+      "voiced_high_ratio": 0.17
+    },
+    "192_4.1_fetch-execute__03-single.wav": {
+      "frames": 135,
+      "p10": 85.7,
+      "median": 135.1,
+      "p90": 193.9,
+      "range_semitones": 14.1,
+      "voiced_high_ratio": 0.067
+    },
+    "192_4.1_fetch-execute__04-single.wav": {
+      "frames": 136,
+      "p10": 91.1,
+      "median": 137.0,
+      "p90": 201.8,
+      "range_semitones": 13.8,
+      "voiced_high_ratio": 0.051
+    },
+    "193_4.1_instructions-are-bits__01-single.wav": {
+      "frames": 7,
+      "p10": 157.1,
+      "median": 189.8,
+      "p90": 199.9,
+      "range_semitones": 4.2,
+      "voiced_high_ratio": 0.0
+    },
+    "193_4.1_instructions-are-bits__02-single.wav": {
+      "frames": 87,
+      "p10": 96.8,
+      "median": 127.8,
+      "p90": 209.2,
+      "range_semitones": 13.3,
+      "voiced_high_ratio": 0.011
+    },
+    "193_4.1_instructions-are-bits__03-single.wav": {
+      "frames": 64,
+      "p10": 106.9,
+      "median": 124.5,
+      "p90": 174.7,
+      "range_semitones": 8.5,
+      "voiced_high_ratio": 0.0
+    },
+    "193_4.1_instructions-are-bits__04-single.wav": {
+      "frames": 130,
+      "p10": 85.7,
+      "median": 119.6,
+      "p90": 204.4,
+      "range_semitones": 15.0,
+      "voiced_high_ratio": 0.077
+    },
+    "194_4.1_two-memories__01-single.wav": {
+      "frames": 82,
+      "p10": 91.3,
+      "median": 113.2,
+      "p90": 158.4,
+      "range_semitones": 9.5,
+      "voiced_high_ratio": 0.024
+    },
+    "194_4.1_two-memories__02-single.wav": {
+      "frames": 186,
+      "p10": 84.1,
+      "median": 128.0,
+      "p90": 185.9,
+      "range_semitones": 13.7,
+      "voiced_high_ratio": 0.054
+    },
+    "194_4.1_two-memories__03-single.wav": {
+      "frames": 113,
+      "p10": 92.6,
+      "median": 123.0,
+      "p90": 187.7,
+      "range_semitones": 12.2,
+      "voiced_high_ratio": 0.027
+    },
+    "195_4.1_program-memory-readonly__01-single.wav": {
+      "frames": 101,
+      "p10": 89.1,
+      "median": 127.6,
+      "p90": 146.7,
+      "range_semitones": 8.6,
+      "voiced_high_ratio": 0.04
+    },
+    "195_4.1_program-memory-readonly__02-single.wav": {
+      "frames": 227,
+      "p10": 88.5,
+      "median": 125.4,
+      "p90": 184.5,
+      "range_semitones": 12.7,
+      "voiced_high_ratio": 0.009
+    },
+    "195_4.1_program-memory-readonly__03-single.wav": {
+      "frames": 212,
+      "p10": 107.4,
+      "median": 142.8,
+      "p90": 208.9,
+      "range_semitones": 11.5,
+      "voiced_high_ratio": 0.094
+    },
+    "196_4.1_cpu-name__01-single.wav": {
+      "frames": 88,
+      "p10": 81.9,
+      "median": 120.2,
+      "p90": 221.9,
+      "range_semitones": 17.3,
+      "voiced_high_ratio": 0.148
+    },
+    "196_4.1_cpu-name__02-single.wav": {
+      "frames": 74,
+      "p10": 74.4,
+      "median": 80.0,
+      "p90": 107.0,
+      "range_semitones": 6.3,
+      "voiced_high_ratio": 0.0
+    },
+    "197_4.1_cpu-parts__01-single.wav": {
+      "frames": 94,
+      "p10": 84.7,
+      "median": 116.8,
+      "p90": 185.2,
+      "range_semitones": 13.5,
+      "voiced_high_ratio": 0.032
+    },
+    "198_4.1_cpu-registers__01-single.wav": {
+      "frames": 72,
+      "p10": 91.7,
+      "median": 129.8,
+      "p90": 175.1,
+      "range_semitones": 11.2,
+      "voiced_high_ratio": 0.097
+    },
+    "199_4.1_why-registers__01-single.wav": {
+      "frames": 144,
+      "p10": 99.1,
+      "median": 122.6,
+      "p90": 227.0,
+      "range_semitones": 14.4,
+      "voiced_high_ratio": 0.118
+    },
+    "199_4.1_why-registers__02-single.wav": {
+      "frames": 116,
+      "p10": 105.0,
+      "median": 146.2,
+      "p90": 233.9,
+      "range_semitones": 13.9,
+      "voiced_high_ratio": 0.112
+    },
+    "199_4.1_why-registers__03-single.wav": {
+      "frames": 147,
+      "p10": 106.2,
+      "median": 123.0,
+      "p90": 197.4,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.082
+    },
+    "200_4.1_where-is-the-data__01-single.wav": {
+      "frames": 99,
+      "p10": 92.5,
+      "median": 114.1,
+      "p90": 188.8,
+      "range_semitones": 12.3,
+      "voiced_high_ratio": 0.091
+    },
+    "200_4.1_where-is-the-data__02-single.wav": {
+      "frames": 80,
+      "p10": 95.0,
+      "median": 120.3,
+      "p90": 205.0,
+      "range_semitones": 13.3,
+      "voiced_high_ratio": 0.075
+    },
+    "200_4.1_where-is-the-data__03-single.wav": {
+      "frames": 132,
+      "p10": 89.4,
+      "median": 101.6,
+      "p90": 162.5,
+      "range_semitones": 10.3,
+      "voiced_high_ratio": 0.008
+    }
+  }
+}

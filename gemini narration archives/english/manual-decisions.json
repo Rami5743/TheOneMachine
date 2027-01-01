@@ -76,5 +76,35 @@
     "selected_member": "170_3.4_ports-part-of-memory__01-single.wav",
     "sha256": "2dc07645cccc6ddf5620650452d0fd8ae8645f038ede01a5f82edac8ae0302f6",
     "reason": "Tiny ASR exact; base interpreted natural is contraction as computers, acoustically compatible with computer is. The 0.81-second pause is between registers and but, at the major clause boundary (base segment ends 10.0, next starts 10.8). 17.84 seconds for a 52-token explanation is reasonable, no inside-word gap."
+  },
+  "193_4.1_instructions-are-bits__01-single.wav": {
+    "status": "pass",
+    "selected_member": "193_4.1_instructions-are-bits__01-single.wav",
+    "sha256": "26082b73e63ac9d044cc30226bb8040753537d318df13c5d0c161762861a8a81",
+    "reason": "Both ASRs exact. Independent pitch estimator gives median 190 Hz and p90 200 Hz, no high voiced frames, so initial 400 Hz octave ambiguity is not corroborated."
+  },
+  "194_4.1_two-memories__03-single.wav": {
+    "status": "pass",
+    "selected_member": "194_4.1_two-memories__03-single.wav",
+    "sha256": "803a19f4d8110705ecf1c6d26f5e4f500c5e7a27395fb052e7061f48e567d453",
+    "reason": "P R G was written as PRG by both models, same three letter label in the game. No text omissions or additional acoustic flags; this is an abbreviation orthography difference."
+  },
+  "199_4.1_why-registers__01-single.wav": {
+    "status": "pass",
+    "selected_member": "199_4.1_why-registers__01-single.wav",
+    "sha256": "4f4e86b67df5df7caba4eb68ee3d5a5ce2e8702f42afe2ca424e67ff402f26b9",
+    "reason": "Both models recognize a thousand, the same number 1000 in natural English. No change in numerical meaning or other words."
+  },
+  "196_4.1_cpu-name__02-single.wav": {
+    "status": "pass",
+    "selected_member": "196_4.1_cpu-name__02-single.wav",
+    "sha256": "338fd5e558c22ee183ebe5c1473beb89940957ae98daf613bfad095b169e9b05",
+    "reason": "Both ASRs match exact words. 0.84 s pause corresponds to main clause boundary before but (base segments 0–4.72 and 5.52–7.44); not an internal-word pause."
+  },
+  "200_4.1_where-is-the-data__03-single.wav": {
+    "status": "pass",
+    "selected_member": "200_4.1_where-is-the-data__03-single.wav",
+    "sha256": "3b7761c0787f253811b41e16ef872f6ce00f80a2fa208ad9c9dbab048e4203d0",
+    "reason": "Both ASRs match exact words; pause around 4.4–5.2 s between main clauses somewhere, and if (base segment boundary 5.16). Natural pause, no corroborated defect."
   }
 }
