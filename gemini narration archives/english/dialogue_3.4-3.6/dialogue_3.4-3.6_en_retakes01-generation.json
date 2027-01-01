@@ -1,0 +1,23 @@
+[
+  {
+    "id": "175_3.5_program-memory-design__08-single-retake-a",
+    "filename": "175_3.5_program-memory-design__08-single-retake-a.wav",
+    "text": "Usually it will be locked for writing, and then we'll ignore the write address.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "3.4-3.6",
+    "route_ids": [
+      "175_3.5_program-memory-design"
+    ],
+    "direction": "Patient technical explanation, readable phrases; pay attention to clause before “Usually,” don't add dramatic pauses in the middle of words or logical units. Articulate these expected words distinctly in their ordinary connected phrase: we. Independent natural first take.",
+    "whole_utterance": "This memory is called program memory. It will be almost identical to the RAM, but with a few small differences. We won't need any ports, and we won't need to let our computer write into it, only read from it. However, we do want to write into it from somewhere else. So we won't give up the memory's data input. We don't want to disconnect it every time we want to write into it, so we'll give it another address input and use it for writing. Since our memories don't actually allow writing and reading at different addresses, when the memory's control input opens it for writing, we'll have to make the memory ignore its usual read address and use only the write address. Usually it will be locked for writing, and then we'll ignore the write address. Here too, we'll make do with a memory of 1024 registers.",
+    "preceding_context": "Von Neumann: Excellent, now we have a memory in which we can store all the information our computer will need for its calculations (this is called information memory, or data memory). We still need a memory that will store the instructions we give the computer. In the end, for the computer to do the calculations we want, it has to carry out a sequence of steps (which are called instructions), and we need a convenient place to store them so that it can read them. Maybe someday we'll learn to use the RAM for this purpose too. For now, it's simpler for us to keep program memory separate from data memory.",
+    "following_context": "Von Neumann: Good luck",
+    "sentence_before": "Since our memories don't actually allow writing and reading at different addresses, when the memory's control input opens it for writing, we'll have to make the memory ignore its usual read address and use only the write address.",
+    "sentence_after": "Here too, we'll make do with a memory of 1024 registers.",
+    "sentence_direction": "Patient technical explanation, readable phrases; pay attention to clause before “Usually,” don't add dramatic pauses in the middle of words or logical units.",
+    "original_filename": "175_3.5_program-memory-design__08-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['we']; recognized []. base.en: 'Usually, it will be locked for writing, and then will ignore the write address.'; tiny.en: 'Usually, it will be locked for writing, and then will ignore the write address.' No corroborated signal/timing defect."
+  }
+]

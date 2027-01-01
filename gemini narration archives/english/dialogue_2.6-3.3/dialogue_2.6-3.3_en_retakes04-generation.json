@@ -1,0 +1,86 @@
+[
+  {
+    "id": "139_2.6_alu-2__04-single-retake-r2-a",
+    "filename": "139_2.6_alu-2__04-single-retake-r2-a.wav",
+    "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "139_2.6_alu-2"
+    ],
+    "direction": "Clarifying teacher explanation; quoted “choose” and “tell” get only subtle distinction, not air-quote drama. Contrast calculator with goal clearly. Articulate these expected words distinctly in their ordinary connected phrase: ones. Do not substitute the mistranscribed words once, one. Independent natural first take.",
+    "whole_utterance": "Remember, in practice the machine doesn't really choose anything. It does all the calculations, and in the end only one of them comes out. As you remember, we have a card that can \"choose\" between options. This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones. And we have to \"tell\" it to do each calculation separately. It's more like a calculator. But it's an important step in building the computer. In the end, every complex calculation is made up of many simple steps.",
+    "preceding_context": "Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "following_context": "Von Neumann: We'll call it the A L U, which stands for \"Arithmetic Logic Unit.\" It will be able to do arithmetic operations like addition, and logical operations like AND.",
+    "sentence_before": "As you remember, we have a card that can \"choose\" between options.",
+    "sentence_after": "And we have to \"tell\" it to do each calculation separately.",
+    "sentence_direction": "Clarifying teacher explanation; quoted “choose” and “tell” get only subtle distinction, not air-quote drama. Contrast calculator with goal clearly.",
+    "original_filename": "139_2.6_alu-2__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['ones']; recognized ['once', 'one']. base.en: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.\"; tiny.en: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "139_2.6_alu-2__04-single-retake-r2-b",
+    "filename": "139_2.6_alu-2__04-single-retake-r2-b.wav",
+    "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "139_2.6_alu-2"
+    ],
+    "direction": "Clarifying teacher explanation; quoted “choose” and “tell” get only subtle distinction, not air-quote drama. Contrast calculator with goal clearly. Articulate these expected words distinctly in their ordinary connected phrase: ones. Do not substitute the mistranscribed words once, one. Independent second take, slightly different natural timing.",
+    "whole_utterance": "Remember, in practice the machine doesn't really choose anything. It does all the calculations, and in the end only one of them comes out. As you remember, we have a card that can \"choose\" between options. This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones. And we have to \"tell\" it to do each calculation separately. It's more like a calculator. But it's an important step in building the computer. In the end, every complex calculation is made up of many simple steps.",
+    "preceding_context": "Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "following_context": "Von Neumann: We'll call it the A L U, which stands for \"Arithmetic Logic Unit.\" It will be able to do arithmetic operations like addition, and logical operations like AND.",
+    "sentence_before": "As you remember, we have a card that can \"choose\" between options.",
+    "sentence_after": "And we have to \"tell\" it to do each calculation separately.",
+    "sentence_direction": "Clarifying teacher explanation; quoted “choose” and “tell” get only subtle distinction, not air-quote drama. Contrast calculator with goal clearly.",
+    "original_filename": "139_2.6_alu-2__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['ones']; recognized ['once', 'one']. base.en: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.\"; tiny.en: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "150_3.1_feedback__02-single-retake-r2-a",
+    "filename": "150_3.1_feedback__02-single-retake-r2-a.wav",
+    "text": "Note, the NANDs in the various components don't react immediately.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "150_3.1_feedback"
+    ],
+    "direction": "Calm explanation of loop and delay, avoid dramatic emphasis on “Note”; keep temporal relation clear. Articulate these expected words distinctly in their ordinary connected phrase: nands. Do not substitute the mistranscribed words nans. Independent natural first take.",
+    "whole_utterance": "The way to do it is to connect outputs back to inputs, so that a kind of loop is formed. Note, the NANDs in the various components don't react immediately. If you change the input, it takes a little while until the output changes accordingly.",
+    "preceding_context": "Von Neumann: Okay, let's stop babbling and get back to work. For our computer to be able to do complicated calculations, it needs a way to remember what it's doing. For that it needs memory. Until now, all the cards we built knew how to do a calculation but didn't know how to store anything. We need to build cards that can store something. That means that besides inputs and outputs, they'll also be able to be in different states, and we'll be able to move them from state to state by changing the inputs.",
+    "following_context": "Von Neumann: Here, try connecting the NOT in a loop.",
+    "sentence_before": "The way to do it is to connect outputs back to inputs, so that a kind of loop is formed.",
+    "sentence_after": "If you change the input, it takes a little while until the output changes accordingly.",
+    "sentence_direction": "Calm explanation of loop and delay, avoid dramatic emphasis on “Note”; keep temporal relation clear.",
+    "original_filename": "150_3.1_feedback__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['nands']; recognized ['nans']. base.en: \"Note, the nans in the various components don't react immediately.\"; tiny.en: \"Note, the nans in the various components don't react immediately.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "150_3.1_feedback__02-single-retake-r2-b",
+    "filename": "150_3.1_feedback__02-single-retake-r2-b.wav",
+    "text": "Note, the NANDs in the various components don't react immediately.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "150_3.1_feedback"
+    ],
+    "direction": "Calm explanation of loop and delay, avoid dramatic emphasis on “Note”; keep temporal relation clear. Articulate these expected words distinctly in their ordinary connected phrase: nands. Do not substitute the mistranscribed words nans. Independent second take, slightly different natural timing.",
+    "whole_utterance": "The way to do it is to connect outputs back to inputs, so that a kind of loop is formed. Note, the NANDs in the various components don't react immediately. If you change the input, it takes a little while until the output changes accordingly.",
+    "preceding_context": "Von Neumann: Okay, let's stop babbling and get back to work. For our computer to be able to do complicated calculations, it needs a way to remember what it's doing. For that it needs memory. Until now, all the cards we built knew how to do a calculation but didn't know how to store anything. We need to build cards that can store something. That means that besides inputs and outputs, they'll also be able to be in different states, and we'll be able to move them from state to state by changing the inputs.",
+    "following_context": "Von Neumann: Here, try connecting the NOT in a loop.",
+    "sentence_before": "The way to do it is to connect outputs back to inputs, so that a kind of loop is formed.",
+    "sentence_after": "If you change the input, it takes a little while until the output changes accordingly.",
+    "sentence_direction": "Calm explanation of loop and delay, avoid dramatic emphasis on “Note”; keep temporal relation clear.",
+    "original_filename": "150_3.1_feedback__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['nands']; recognized ['nans']. base.en: \"Note, the nans in the various components don't react immediately.\"; tiny.en: \"Note, the nans in the various components don't react immediately.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  }
+]

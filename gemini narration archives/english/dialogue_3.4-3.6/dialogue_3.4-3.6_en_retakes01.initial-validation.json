@@ -1,0 +1,10 @@
+[
+  {
+    "filename": "175_3.5_program-memory-design__08-single-retake-a.wav",
+    "text": "Usually it will be locked for writing, and then we'll ignore the write address.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e2e05662c9ca8015ed36f9606ad6d168bc14c1d0640ea8ce0bfefb8564dc72e7",
+    "duration_seconds": 4.56
+  }
+]

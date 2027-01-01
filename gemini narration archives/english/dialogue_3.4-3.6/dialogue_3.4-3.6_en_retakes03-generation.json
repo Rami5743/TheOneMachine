@@ -1,0 +1,23 @@
+[
+  {
+    "id": "177_3.5_program-memory-good-luck__01-single-retake-a",
+    "filename": "177_3.5_program-memory-good-luck__01-single-retake-a.wav",
+    "text": "Good luck",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "3.4-3.6",
+    "route_ids": [
+      "177_3.5_program-memory-good-luck"
+    ],
+    "direction": "Brief, warmly encouraging “Good luck,” normal speaking volume, not extremely soft or prolonged. This ends a task explanation, not a farewell from a stage. Brief ordinary good wishes, not soft or whispered, no high-pitched enthusiasm; relaxed low-mid speaking pitch with natural consonants and normal speed.",
+    "whole_utterance": "Good luck",
+    "preceding_context": "Von Neumann: This memory is called program memory. It will be almost identical to the RAM, but with a few small differences. We won't need any ports, and we won't need to let our computer write into it, only read from it. However, we do want to write into it from somewhere else. So we won't give up the memory's data input. We don't want to disconnect it every time we want to write into it, so we'll give it another address input and use it for writing. Since our memories don't actually allow writing and reading at different addresses, when the memory's control input opens it for writing, we'll have to make the memory ignore its usual read address and use only the write address. Usually it will be locked for writing, and then we'll ignore the write address. Here too, we'll make do with a memory of 1024 registers.",
+    "following_context": "Von Neumann: Excellent, now we have all the memory we need, together with the ports. There's just one problem: we don't have it. We only have a design. Every time you use a card you've already built, you only mark it, and someone has to assemble it. Before, you could slip it to the people who build calculating machines without them noticing. But here we're talking about an enormous card. They'll notice...",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Warm, compact, fully voiced, not overly soft.",
+    "original_filename": "177_3.5_program-memory-good-luck__01-single.wav",
+    "retake_type": "tone",
+    "retake_reason": "Independent pitch estimate indicates a high short reaction (median F0 213 Hz, p90 269 Hz), possible overacting. User has noted this recurring issue."
+  }
+]

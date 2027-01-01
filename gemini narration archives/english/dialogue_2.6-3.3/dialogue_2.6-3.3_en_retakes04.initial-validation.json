@@ -1,0 +1,34 @@
+[
+  {
+    "filename": "139_2.6_alu-2__04-single-retake-r2-a.wav",
+    "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ad8367a88cf954b6724ff58f80ca921bec4558fb6c96f167ab53397a1e376efe",
+    "duration_seconds": 8.53
+  },
+  {
+    "filename": "139_2.6_alu-2__04-single-retake-r2-b.wav",
+    "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7992e4e08c157287af3d73fc34897ccdfd2fbb32d2b1222a9589e1d1daf4e350",
+    "duration_seconds": 8.48
+  },
+  {
+    "filename": "150_3.1_feedback__02-single-retake-r2-a.wav",
+    "text": "Note, the NANDs in the various components don't react immediately.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5cb8df249bb2ab5e8b51481b5ee38161e9dd80558842d3a6a07c820a24ea20e7",
+    "duration_seconds": 4.41
+  },
+  {
+    "filename": "150_3.1_feedback__02-single-retake-r2-b.wav",
+    "text": "Note, the NANDs in the various components don't react immediately.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "eb34fff90ff0a04596a66f7e13a9f00f271d1cb2f03cf5f925206d5854695694",
+    "duration_seconds": 4.93
+  }
+]

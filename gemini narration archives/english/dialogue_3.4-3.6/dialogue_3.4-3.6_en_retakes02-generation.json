@@ -1,0 +1,86 @@
+[
+  {
+    "id": "175_3.5_program-memory-design__09-single-retake-a",
+    "filename": "175_3.5_program-memory-design__09-single-retake-a.wav",
+    "text": "Here too, we'll make do with a memory of 1024 registers.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "3.4-3.6",
+    "route_ids": [
+      "175_3.5_program-memory-design"
+    ],
+    "direction": "Patient technical explanation, readable phrases; pay attention to clause before “Usually,” don't add dramatic pauses in the middle of words or logical units. Articulate these expected words distinctly in their ordinary connected phrase: do, we. Do not substitute the mistranscribed words due. Independent natural first take.",
+    "whole_utterance": "This memory is called program memory. It will be almost identical to the RAM, but with a few small differences. We won't need any ports, and we won't need to let our computer write into it, only read from it. However, we do want to write into it from somewhere else. So we won't give up the memory's data input. We don't want to disconnect it every time we want to write into it, so we'll give it another address input and use it for writing. Since our memories don't actually allow writing and reading at different addresses, when the memory's control input opens it for writing, we'll have to make the memory ignore its usual read address and use only the write address. Usually it will be locked for writing, and then we'll ignore the write address. Here too, we'll make do with a memory of 1024 registers.",
+    "preceding_context": "Von Neumann: Excellent, now we have a memory in which we can store all the information our computer will need for its calculations (this is called information memory, or data memory). We still need a memory that will store the instructions we give the computer. In the end, for the computer to do the calculations we want, it has to carry out a sequence of steps (which are called instructions), and we need a convenient place to store them so that it can read them. Maybe someday we'll learn to use the RAM for this purpose too. For now, it's simpler for us to keep program memory separate from data memory.",
+    "following_context": "Von Neumann: Good luck",
+    "sentence_before": "Usually it will be locked for writing, and then we'll ignore the write address.",
+    "sentence_after": null,
+    "sentence_direction": "Patient technical explanation, readable phrases; pay attention to clause before “Usually,” don't add dramatic pauses in the middle of words or logical units.",
+    "original_filename": "175_3.5_program-memory-design__09-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['do', 'we']; recognized ['due']. base.en: \"Here, too, we'll make due with a memory of 1024 registers.\"; tiny.en: 'Here, too, will make due with a memory of 1,024 registers.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "179_3.6_production-intro__07-single-retake-a",
+    "filename": "179_3.6_production-intro__07-single-retake-a.wav",
+    "text": "They'll notice...",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "3.4-3.6",
+    "route_ids": [
+      "179_3.6_production-intro"
+    ],
+    "direction": "Short practical concern, natural ellipsis, no whisper. Articulate these expected words distinctly in their ordinary connected phrase: they'll. Do not substitute the mistranscribed words don't. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.",
+    "whole_utterance": "Excellent, now we have all the memory we need, together with the ports. There's just one problem: we don't have it. We only have a design. Every time you use a card you've already built, you only mark it, and someone has to assemble it. Before, you could slip it to the people who build calculating machines without them noticing. But here we're talking about an enormous card. They'll notice...",
+    "preceding_context": "Von Neumann: Good luck",
+    "following_context": "Von Neumann: There's no choice; you'll have to do it yourself. You won't be able to keep working here. There isn't enough room here. I found a big, spacious place for you. Hardly anyone goes there, so you can work in peace without anyone asking you unnecessary questions. There's just one problem. There's a good reason why hardly anyone goes there, so we'll need to be careful.",
+    "sentence_before": "But here we're talking about an enormous card.",
+    "sentence_after": null,
+    "sentence_direction": "Short practical concern, natural ellipsis, no whisper.",
+    "original_filename": "179_3.6_production-intro__07-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words [\"they'll\"]; recognized [\"don't\"]. base.en: \"Don't notice.\"; tiny.en: \"Don't notice.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "179_3.6_production-intro__07-single-retake-b",
+    "filename": "179_3.6_production-intro__07-single-retake-b.wav",
+    "text": "They'll notice...",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "3.4-3.6",
+    "route_ids": [
+      "179_3.6_production-intro"
+    ],
+    "direction": "Short practical concern, natural ellipsis, no whisper. Articulate these expected words distinctly in their ordinary connected phrase: they'll. Do not substitute the mistranscribed words don't. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent second take, slightly different natural timing.",
+    "whole_utterance": "Excellent, now we have all the memory we need, together with the ports. There's just one problem: we don't have it. We only have a design. Every time you use a card you've already built, you only mark it, and someone has to assemble it. Before, you could slip it to the people who build calculating machines without them noticing. But here we're talking about an enormous card. They'll notice...",
+    "preceding_context": "Von Neumann: Good luck",
+    "following_context": "Von Neumann: There's no choice; you'll have to do it yourself. You won't be able to keep working here. There isn't enough room here. I found a big, spacious place for you. Hardly anyone goes there, so you can work in peace without anyone asking you unnecessary questions. There's just one problem. There's a good reason why hardly anyone goes there, so we'll need to be careful.",
+    "sentence_before": "But here we're talking about an enormous card.",
+    "sentence_after": null,
+    "sentence_direction": "Short practical concern, natural ellipsis, no whisper.",
+    "original_filename": "179_3.6_production-intro__07-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words [\"they'll\"]; recognized [\"don't\"]. base.en: \"Don't notice.\"; tiny.en: \"Don't notice.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "187_3.6_popy-warning__02-single-retake-a",
+    "filename": "187_3.6_popy-warning__02-single-retake-a.wav",
+    "text": "If you hear loud noises from the Popy, stop what you're doing and come to me immediately.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "3.4-3.6",
+    "route_ids": [
+      "187_3.6_popy-warning"
+    ],
+    "direction": "One concise, serious safety reminder with normal volume and firm ending, not an ominous whisper. Articulate these expected words distinctly in their ordinary connected phrase: popy. Do not substitute the mistranscribed words potpourri. Independent natural first take.",
+    "whole_utterance": "One last thing. If you hear loud noises from the Popy, stop what you're doing and come to me immediately.",
+    "preceding_context": "Von Neumann: As you can see, there's a lot of room here. You can build the memory here at your leisure. I'll try to bring you ready-made registers from time to time. I'll also bring you some shelving units you can arrange what you build on. Start by building the ports and the overall frame, and then fill it with registers. Start from address 0 and work your way up from there, so that if it looks like we can't build everything in a reasonable time, we'll have a smaller working memory that we can use for demonstrations, and later on, when we get more people, we'll be able to complete it.",
+    "following_context": "Von Neumann: Wonderful! We have a working memory. It's fine that you didn't build all the registers; this will be enough for us to demonstrate what it can do. After that, it will be much easier for us to finish the job.",
+    "sentence_before": "One last thing.",
+    "sentence_after": null,
+    "sentence_direction": "One concise, serious safety reminder with normal volume and firm ending, not an ominous whisper.",
+    "original_filename": "187_3.6_popy-warning__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['popy']; recognized ['potpourri']. base.en: \"If you hear loud noises from the potpourri, stop what you're doing and come to me immediately.\"; tiny.en: \"If you hear loud noises from the potpourri, stop what you're doing and come to me immediately.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  }
+]

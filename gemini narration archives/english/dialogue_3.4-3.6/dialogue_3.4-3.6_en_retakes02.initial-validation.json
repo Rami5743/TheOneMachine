@@ -1,0 +1,34 @@
+[
+  {
+    "filename": "175_3.5_program-memory-design__09-single-retake-a.wav",
+    "text": "Here too, we'll make do with a memory of 1024 registers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9f2a05a7acf0a676a0c3fe144a650de788d96880ae1cad77a5507a787f4e20b5",
+    "duration_seconds": 4.97
+  },
+  {
+    "filename": "179_3.6_production-intro__07-single-retake-a.wav",
+    "text": "They'll notice...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "82289a094f952d47f16f088e347139522d3d9c28dcbc3627557e38c850dad2c9",
+    "duration_seconds": 1.25
+  },
+  {
+    "filename": "179_3.6_production-intro__07-single-retake-b.wav",
+    "text": "They'll notice...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a315d3f50b4f759001499618f60fce4d119d2cdb589d4f3518e5cdc388585962",
+    "duration_seconds": 1.36
+  },
+  {
+    "filename": "187_3.6_popy-warning__02-single-retake-a.wav",
+    "text": "If you hear loud noises from the Popy, stop what you're doing and come to me immediately.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b2b16ebc062d1ceb160d13f6a47d35e7b7c212085b6e3533ddda4cb2a53d102c",
+    "duration_seconds": 4.85
+  }
+]

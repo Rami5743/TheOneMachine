@@ -1,0 +1,5 @@
+Produce exactly one actual Gemini TTS WAV, mono PCM16 24000 Hz, in the established Puck voice. Read exactly the source text, no labels or directions, with ordinary natural delivery, no exaggerated emotion, whispering, music, or effects. In the existing private dialogue_3.4-3.6_en folder, save flat ZIP dialogue_3.4-3.6_en_retakes03.zip containing exactly one WAV. Preserve all files and permissions; verify the archive and return the real link.
+
+177_3.5_program-memory-good-luck__01-single-retake-a.wav
+Unspoken direction: Brief, warmly encouraging “Good luck,” normal speaking volume, not extremely soft or prolonged. This ends a task explanation, not a farewell from a stage. Brief ordinary good wishes, not soft or whispered, no high-pitched enthusiasm; relaxed low-mid speaking pitch with natural consonants and normal speed.
+Exact text: Good luck
