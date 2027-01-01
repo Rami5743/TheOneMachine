@@ -1,0 +1,41 @@
+Generate 10 actual whole-sentence WAV files using Gemini TTS only, Erinome in English, mono PCM16 24 kHz. Save narrator_en_retakes25.zip in the private narrator_en folder. Use Exact synthesis script only for speech, not contextual label spelling or directions. No change to permissions or existing files; verify exact count, real link and SHA-256.
+
+solutions-1_044__01-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Read the phonetic script exactly; no extra words. Clear final consonants and component names.
+Exact synthesis script: The first half — the two top bits — is exactly what the kahnt zero you built already knows how to read, and it gives the three write outputs: D, A and star A.
+
+solutions-1_045__01-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Read the six separate letter names J M P C N T, never a fused phrase.
+Exact synthesis script: And the second half is exactly what the J M P C N T knows how to read.
+
+solutions-1_045__02-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Read come and arrive without added s; zee ar and en gee two letter names each.
+Exact synthesis script: Along with it come zee ar and en gee, which arrive straight from the card's inputs.
+
+solutions-1_048__01-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Read asked with final consonant, then zee ar (not C R).
+Exact synthesis script: The first option requires two things to be true together: that we asked to jump on 0, and that the A L U really says zee ar.
+
+solutions-1_051__01-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Dee-mucks four way, every sound and word clear.
+Exact synthesis script: The whole control unit is a single dee-mucks four way.
+
+solutions-1_052__03-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Chose begins ch /tʃ/, not shows /ʃ/. Output it chose gets one; rest get zero, plural verb.
+Exact synthesis script: That way the output it chose gets 1 and all the rest get 0 — exactly "store here, and not in the others".
+
+solutions-1_057__01-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Read the phonetic script exactly; no extra words. Clear final consonants and component names.
+Exact synthesis script: The two destination bits go to the kahnt zero, and its three outputs are control inputs: one tells D to store, one tells A to store, and the third goes out of the card and tells the memory it is being written to.
+
+solutions-2_011__02-single-retake-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Read the phonetic script exactly; no extra words. Clear final consonants and component names.
+Exact synthesis script: A mucks sixteen solves that: the read address goes into its first input, the write address into the second, and the card's control input is what chooses.
+
+tasks-11_056__01-single-retake-r2-a.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Kahnt has a short ah vowel /ɑ/, not count /aʊ/. N and t both clear. End with that say, no added word.
+Exact synthesis script: kahnt zero has 3 outputs that say:
+
+tasks-11_056__01-single-retake-r2-b.wav (Erinome)
+Unspoken direction: Read with normal natural ordinary voice, precise technical syllables, no whisper or overly emphatic delivery. Kahnt has a short ah vowel /ɑ/, not count /aʊ/. N and t both clear. End with that say, no added word.
+Exact synthesis script: kahnt zero has 3 outputs that say:

@@ -442,5 +442,35 @@
     "selected_member": "solutions-1_034__02-single.wav",
     "sha256": "bb5d6e75cd7a7e7b91d8dbc2fae8ff77ee79b80d3cbce214001fa30cc45e9009",
     "reason": "Both independent recognizers recover the full sentence, including spoken star A and bus. Vosk writes star a bus separately; Whisper joins ABUS typographically. Data-in is the same spoken wording. No corroborating signal defect."
+  },
+  "solutions-1_051__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_051__02-single.wav",
+    "sha256": "728f0a6faa03a3d03541de8d8b746832ef136eee459c419c93c7ae8d507455ba",
+    "reason": "The instruction’s two and instructions to are exact spoken homophones; its/it’s also homophones. Whisper base recovers select bus (Vosk has boss) and both recover all remaining words and four outputs. No signal problem."
+  },
+  "solutions-1_053__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_053__02-single.wav",
+    "sha256": "415f706c62dd6d5e389d88af4ea52062132503b94004de88c17c9f9cf4b6dbd3",
+    "reason": "Whisper base recognizes complete sentence including star A, while Vosk independently preserves the list and all words but writes start A. The base transcript is exact spoken wording including ordinary possessive punctuation. No signal risk."
+  },
+  "solutions-2_002__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_002__01-single.wav",
+    "sha256": "ed95876d8e2471f7da657dea904305569c5a0e89b6d6054528a75b553956b879",
+    "reason": "Whisper base exact wording including PC zero, card’s reset and its count; Vosk independently recovers PC zero and the full content, with transcription variants go/goes and address is/addresses. No signal risk."
+  },
+  "solutions-2_008__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_008__02-single.wav",
+    "sha256": "7f5ceda45e3c8df263db77831be5318d526673a5a2ce9bee547b02d10ac5dff1",
+    "reason": "Both recognizers hear the spoken contraction computer’s, which is the ordinary connected pronunciation of computer is in this clause. Vosk rights/writes and hear/here are sound-identical; all remaining wording exact."
+  },
+  "solutions-2_009__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_009__01-single.wav",
+    "sha256": "1d410d85c56c0f432b856f3d64daaef2af9fd24e6054dc98b5502ee05041e798",
+    "reason": "Whisper base recovers in zero to in three, out zero to out three, and all input/output words. Vosk independently confirms ordinary in/out labels and range structure (writes siro for zero); its/it’s are homophones. No signal risk."
   }
 }
