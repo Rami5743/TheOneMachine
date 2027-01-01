@@ -1,0 +1,314 @@
+[
+  {
+    "filename": "298_5.3_show-numbers__01-single.wav",
+    "text": "And here, the numbers we want to do the operation on.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0d649a20bcd5c2d60b677bc42a0343cf467dd7df21abe5d7d8dfaa744da615af",
+    "duration_seconds": 3.51
+  },
+  {
+    "filename": "299_5.3_show-result__01-single.wav",
+    "text": "This is where the result comes out.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "21753f01508845df22f4377c6792239de339997c0ba280a23eaf8f793c66ed1d",
+    "duration_seconds": 2.19
+  },
+  {
+    "filename": "300_5.3_ibm-multiplier__01-single.wav",
+    "text": "That's nice, but we just bought a multiplying machine from IBM.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "1f7ecd376e628ddae74986fda94fab91c4cb2006f5a366dad142f6a8c118db10",
+    "duration_seconds": 4.71
+  },
+  {
+    "filename": "300_5.3_ibm-multiplier__02-single.wav",
+    "text": "What do we need another one for?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "e35bfdf1cc87fabfd442c1b7cc2297fd65e5dc3f19e42967358172020db7978c",
+    "duration_seconds": 2.01
+  },
+  {
+    "filename": "301_5.3_not-only-multiply__01-single.wav",
+    "text": "It doesn't just do multiplication.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b78e65625427659a098313231d99fa69c3cd240436b93d6115fde36377c76472",
+    "duration_seconds": 2.84
+  },
+  {
+    "filename": "302_5.3_show-divide__01-single.wav",
+    "text": "Look, here we can do division too.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0547b428a5645a2c0bbc0ba20e423dd8b8dc73955ffc328b63d0fd4693a195e7",
+    "duration_seconds": 2.56
+  },
+  {
+    "filename": "303_5.3_interesting__01-single.wav",
+    "text": "Interesting...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "7c36d06cc4419e27fc3bc2ce140c1db85afd95c4bdfcffd529cab0d6a4cc6e08",
+    "duration_seconds": 2.47
+  },
+  {
+    "filename": "304_5.3_anything-explained__01-single.wav",
+    "text": "But that's not the main thing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "241dfb5c532acdb76b4c859d87766998c4554dc3d273e1ed483150a224ab5258",
+    "duration_seconds": 1.88
+  },
+  {
+    "filename": "304_5.3_anything-explained__02-single.wav",
+    "text": "We can do anything that we can explain in an orderly way.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "424700de95983ccdf5d608c66c0e0ffd15b8ae0e6f5c5603607427972dc0edb3",
+    "duration_seconds": 4.48
+  },
+  {
+    "filename": "305_5.3_instructions-for-it__01-single.wav",
+    "text": "That's what we have the instructions for.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6e7e2e69749ae89a3e028f281ba37f4ae6535ff65ed540bfda3c6afd8c021ed4",
+    "duration_seconds": 2.23
+  },
+  {
+    "filename": "306_5.3_one-machine__01-single.wav",
+    "text": "It can do anything we tell it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7d574b7fbec2bf667904d829a914ff2e1ebf127dc13b78f15b2b7d331c3a0d99",
+    "duration_seconds": 1.94
+  },
+  {
+    "filename": "306_5.3_one-machine__02-single.wav",
+    "text": "This is one machine that will replace all the calculating machines.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "10bb16990199e3012bb143c4920577f7659bb7795aefc522d9c0e9005b49d799",
+    "duration_seconds": 4.22
+  },
+  {
+    "filename": "307_5.3_from-prison__01-single.wav",
+    "text": "Wow, this really is an amazing machine.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "2fe1dff7a8529fb81308aaddcb5dd955302544bc07c9d9e9f000fae715fb6f5e",
+    "duration_seconds": 4.03
+  },
+  {
+    "filename": "307_5.3_from-prison__02-single.wav",
+    "text": "It could change the world.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "bdff5b68f0798e40757034161bacbe2d584c73eced1f6095e84bcd3c17a3dd4d",
+    "duration_seconds": 1.69
+  },
+  {
+    "filename": "307_5.3_from-prison__03-single.wav",
+    "text": "It's just a shame we won't be able to see it from prison...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "08838522d0061799dd39be92a59bfff9469efb6ff7857f6ca063b6244359ee69",
+    "duration_seconds": 3.38
+  },
+  {
+    "filename": "308_5.3_inefficient__01-single.wav",
+    "text": "A fantastic machine, but why did you write such inefficient instructions?",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "602498851cc13ac3e920b01c222dc002481d0aeaabee356f7954ee2f58c72f22",
+    "duration_seconds": 5.68
+  },
+  {
+    "filename": "308_5.3_inefficient__02-single.wav",
+    "text": "In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "2dfcad9c9356fab3e3c324de1004f44f6139f0d93a3f1587a976d60df3ac6c8f",
+    "duration_seconds": 4.97
+  },
+  {
+    "filename": "309_5.3_lead-programming__01-single.wav",
+    "text": "I'm very glad you say that.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0dad72552ad70b6ea82c565405a7b6517df2bc3d2c9e52a8768facc23ac464dc",
+    "duration_seconds": 1.75
+  },
+  {
+    "filename": "309_5.3_lead-programming__02-single.wav",
+    "text": "How about leading the machine's programming team?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0775340a012b64bbae33bcb758ef4e4d462d115b4c93315c012b686b6b02e08e",
+    "duration_seconds": 3.08
+  },
+  {
+    "filename": "309_5.3_lead-programming__03-single.wav",
+    "text": "You'll be able to give it the most efficient instructions you like.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "15a931ea0941aece42c501a51a2cacc21f783f77f3fc41296cf2688ba3e9b63b",
+    "duration_seconds": 3.97
+  },
+  {
+    "filename": "310_5.3_want-livesay__01-single.wav",
+    "text": "Um... uh... I'd be glad to.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "4186f10b7518606b819493e519f7868954bd564b97dd302993fc18e641a1b460",
+    "duration_seconds": 3.17
+  },
+  {
+    "filename": "310_5.3_want-livesay__02-single.wav",
+    "text": "But I want Naomi Livesay with me.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "70115f225e046f710826bfbaa3c7f796d66114a8dcbbff8572ff60b21e8d1057",
+    "duration_seconds": 1.88
+  },
+  {
+    "filename": "311_5.3_brilliant__01-single.wav",
+    "text": "I told Robert long ago that a brilliant girl like that shouldn't have wasted her time on a math degree; she should have been a physicist.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "75a24161d951ef37c46032cceec7387cfdd967dae29fe2b14e34f4aed7126c76",
+    "duration_seconds": 7.23
+  },
+  {
+    "filename": "312_5.3_revolution__01-single.wav",
+    "text": "But with her skills, here she'll be able to start a real revolution.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "d7910f8376a067f7019dd2c3638bd37ba9c0ce70eed98f4eb0fa9ee0f9cb38e5",
+    "duration_seconds": 4.54
+  },
+  {
+    "filename": "313_5.3_me-too-math__01-single.wav",
+    "text": "You know that I studied math too?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ee31ea76d8708a5a5523465ab09ba8c1e01ffbf6c6f8ffeefbdc8b9c5831a7c0",
+    "duration_seconds": 2.76
+  },
+  {
+    "filename": "314_5.3_you-dont-count__01-single.wav",
+    "text": "Aha-a, well, you don't count...",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "f186687e7034c29868f01488abff9ef33a6bfa583fce86a10bb6f3db410557e7",
+    "duration_seconds": 2.93
+  },
+  {
+    "filename": "315_5.3_focus__01-single.wav",
+    "text": "Folks, let's focus.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "448f7c171c8237144cae890eb779f00cc1c63949596024c36afa21761f32c2de",
+    "duration_seconds": 1.81
+  },
+  {
+    "filename": "315_5.3_focus__02-single.wav",
+    "text": "Dick, you'll work with Livesay on the programs for this amazing machine.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "14b019f0af8303edf215da80590159f659c9a7d783fc82da4d2a31442c70c4dc",
+    "duration_seconds": 4.26
+  },
+  {
+    "filename": "315_5.3_focus__03-single.wav",
+    "text": "I assume Julius Ashkin can take over from you as head of team 4.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "126451cb52d631bc5cdcba4d2ded1005f0824739a8b6017547508e23b7ccb000",
+    "duration_seconds": 4.25
+  },
+  {
+    "filename": "315_5.3_focus__04-single.wav",
+    "text": "But I need someone to replace Livesay.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "65700ec4c71b9f66855c88245d50c60ff66c0d27665b0943d3449a89cb99d3de",
+    "duration_seconds": 2.19
+  },
+  {
+    "filename": "316_5.3_ewing__01-single.wav",
+    "text": "Professor Oppenheimer, I think Eleanor Ewing could do an excellent job.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "4cb92f867d04f0b7f4881545c8ca1679a1e5b6166ed5821409247a0fb0819c5c",
+    "duration_seconds": 5.07
+  },
+  {
+    "filename": "316_5.3_ewing__02-single.wav",
+    "text": "She's new, it's true, but she's the strongest person on my team.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "8fc09c8896be4a6e9d4b9f6278c304c863ba65c867a3c249aafea7acc03a749e",
+    "duration_seconds": 4.21
+  },
+  {
+    "filename": "317_5.3_approved__01-single.wav",
+    "text": "Excellent.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "0b253eb4c1895802b20917e0b976aa4a9935c6b8716d008eaa52f798a5f41103",
+    "duration_seconds": 0.85
+  },
+  {
+    "filename": "317_5.3_approved__02-single.wav",
+    "text": "I approve.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "08d565328f5fc183de839b5189489de55f193c5c6716a148908a74d4e1d5ea8e",
+    "duration_seconds": 1.05
+  },
+  {
+    "filename": "318_5.3_one-more-request__01-shared.wav",
+    "text": "I have one more request.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "3427821b19ecd4174c9791645c164f9f82a793e635b807059235e858cc93ecde",
+    "duration_seconds": 1.72
+  },
+  {
+    "filename": "318_5.3_one-more-request__02-male.wav",
+    "text": "I want the guy who built the machine on my new team.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "87cf2b94a1637f20d8641143b3c132593d06ec21c6591f0b8575ee382aacbff5",
+    "duration_seconds": 2.91
+  },
+  {
+    "filename": "318_5.3_one-more-request__02-female.wav",
+    "text": "I want the girl who built the machine on my new team.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "f8c4142bf4621db53ec7177bbc563e5b76a09e9c33041fd080bd3756aa09f48c",
+    "duration_seconds": 2.99
+  },
+  {
+    "filename": "319_5.3_your-call__01-single.wav",
+    "text": "John, it's your decision.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "e9428946edc3253de1ce519d9c3233592cd69201f30ea7b969265396feb8a740",
+    "duration_seconds": 2.05
+  },
+  {
+    "filename": "320_5.3_deal__01-single.wav",
+    "text": "You got it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2af29eedf514616d8a98ffc1a7347725e7d0921e73e11595f5324418438f1d70",
+    "duration_seconds": 0.77
+  }
+]
