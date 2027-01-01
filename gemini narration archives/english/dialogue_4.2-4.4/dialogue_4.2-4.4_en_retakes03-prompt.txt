@@ -1,0 +1,56 @@
+Produce exactly 11 actual English Gemini TTS WAV recordings using Puck, independent whole-sentence retakes. Read only exact text, natural ordinary speech, no added words or whisper/overacting/effects. Mono PCM16 24000Hz. Save flat ZIP dialogue_4.2-4.4_en_retakes03.zip in existing private dialogue_4.2-4.4_en Drive folder, no permission change or overwrite. Verify WAVs and return real link, separate README and SHA256SUMS.
+
+259_4.4_why-direct-access__03-single-retake-a.wav (Puck)
+Unspoken context: The reason it's so simple is that we made sure from the start that program memory had direct access and that we'd get to it through a register. In fact, the main reason we did that was to allow conditional jumps. Otherwise we could have used a punched tape with the instructions and carried them out one by one.
+Unspoken direction: “The reason it's so simple” not heavily emphasized. Explain prior design decision as reason, calmly and logically. No actor's eureka moment. Articulate these expected words distinctly in their ordinary connected phrase: punched. Do not substitute the mistranscribed words punch. Independent natural first take.
+Exact English text: Otherwise we could have used a punched tape with the instructions and carried them out one by one.
+
+263_4.4_we-did-it__01-single-retake-a.wav (Puck)
+Unspoken context: We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.
+Unspoken direction: “We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Celebrate sincerely but normally voiced, compact We did it, in ordinary mid-register, not highly pitched, stretched, yelled or stage acted. Independent natural take a.
+Exact English text: We did it!
+
+263_4.4_we-did-it__01-single-retake-b.wav (Puck)
+Unspoken context: We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.
+Unspoken direction: “We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Celebrate sincerely but normally voiced, compact We did it, in ordinary mid-register, not highly pitched, stretched, yelled or stage acted. Independent natural take b.
+Exact English text: We did it!
+
+263_4.4_we-did-it__02-single-retake-a.wav (Puck)
+Unspoken context: We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.
+Unspoken direction: “We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Genuine and measured pride, a little enthusiasm but ordinary speech. Continuous phrase, no inserted pause after machine, do not stress every word. Independent natural take a.
+Exact English text: We have a machine that can do any calculation.
+
+263_4.4_we-did-it__02-single-retake-b.wav (Puck)
+Unspoken context: We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.
+Unspoken direction: “We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Genuine and measured pride, a little enthusiasm but ordinary speech. Continuous phrase, no inserted pause after machine, do not stress every word. Independent natural take b.
+Exact English text: We have a machine that can do any calculation.
+
+265_4.4_more-resources__01-single-retake-a.wav (Puck)
+Unspoken context: You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.
+Unspoken direction: Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Ordinary conversational statement, no exaggerated high pitch, no breathy or theatrical delivery. Independent natural take a.
+Exact English text: You and I understand that.
+
+265_4.4_more-resources__01-single-retake-b.wav (Puck)
+Unspoken context: You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.
+Unspoken direction: Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Ordinary conversational statement, no exaggerated high pitch, no breathy or theatrical delivery. Independent natural take b.
+Exact English text: You and I understand that.
+
+265_4.4_more-resources__03-single-retake-a.wav (Puck)
+Unspoken context: You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.
+Unspoken direction: Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Clearly pronounce the name Robert, RAH-bert, not rob it; ordinary speaking volume and voiced, no mumble. Independent natural take a.
+Exact English text: Or at least Robert.
+
+265_4.4_more-resources__03-single-retake-b.wav (Puck)
+Unspoken context: You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.
+Unspoken direction: Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Clearly pronounce the name Robert, RAH-bert, not rob it; ordinary speaking volume and voiced, no mumble. Independent natural take b.
+Exact English text: Or at least Robert.
+
+265_4.4_more-resources__05-single-retake-a.wav (Puck)
+Unspoken context: You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.
+Unspoken direction: Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. List naturally, brief pause after memory and after heat, no pause longer than half a second; emphasize most important of all moderately. Independent natural take a.
+Exact English text: More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it.
+
+265_4.4_more-resources__05-single-retake-b.wav (Puck)
+Unspoken context: You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.
+Unspoken direction: Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. List naturally, brief pause after memory and after heat, no pause longer than half a second; emphasize most important of all moderately. Independent natural take b.
+Exact English text: More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it.

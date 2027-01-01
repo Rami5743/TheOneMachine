@@ -1,0 +1,233 @@
+[
+  {
+    "id": "259_4.4_why-direct-access__03-single-retake-a",
+    "filename": "259_4.4_why-direct-access__03-single-retake-a.wav",
+    "text": "Otherwise we could have used a punched tape with the instructions and carried them out one by one.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "259_4.4_why-direct-access"
+    ],
+    "direction": "“The reason it's so simple” not heavily emphasized. Explain prior design decision as reason, calmly and logically. No actor's eureka moment. Articulate these expected words distinctly in their ordinary connected phrase: punched. Do not substitute the mistranscribed words punch. Independent natural first take.",
+    "whole_utterance": "The reason it's so simple is that we made sure from the start that program memory had direct access and that we'd get to it through a register. In fact, the main reason we did that was to allow conditional jumps. Otherwise we could have used a punched tape with the instructions and carried them out one by one.",
+    "preceding_context": "Von Neumann: The ability to do a conditional jump will make our machine much more powerful, but it isn't hard to add: the main difference is in the PC and the control unit. We need to add an input to the PC that lets us write into it, instead of it just going up by 1. That will let us jump. We also need to extend the control unit so that it can open the PC for writing whenever needed.",
+    "following_context": "Von Neumann: That's it. These are your tasks. Looks like we're close to finishing.",
+    "sentence_before": "In fact, the main reason we did that was to allow conditional jumps.",
+    "sentence_after": null,
+    "sentence_direction": "“The reason it's so simple” not heavily emphasized. Explain prior design decision as reason, calmly and logically. No actor's eureka moment.",
+    "original_filename": "259_4.4_why-direct-access__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['punched']; recognized ['punch']. base.en: 'Otherwise, we could have used a punch tape with the instructions and carried them out one by one.'; tiny.en: 'Otherwise, we could have used a punch tape with the instructions and carried them out one by one.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "263_4.4_we-did-it__01-single-retake-a",
+    "filename": "263_4.4_we-did-it__01-single-retake-a.wav",
+    "text": "We did it!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "263_4.4_we-did-it"
+    ],
+    "direction": "“We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Celebrate sincerely but normally voiced, compact We did it, in ordinary mid-register, not highly pitched, stretched, yelled or stage acted. Independent natural take a.",
+    "whole_utterance": "We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "preceding_context": "Von Neumann: That's it. These are your tasks. Looks like we're close to finishing.",
+    "following_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "sentence_before": null,
+    "sentence_after": "We have a machine that can do any calculation.",
+    "sentence_direction": "Genuine moderate delight, neither flat nor a shout; short.",
+    "original_filename": "263_4.4_we-did-it__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Celebrate sincerely but normally voiced, compact We did it, in ordinary mid-register, not highly pitched, stretched, yelled or stage acted."
+  },
+  {
+    "id": "263_4.4_we-did-it__01-single-retake-b",
+    "filename": "263_4.4_we-did-it__01-single-retake-b.wav",
+    "text": "We did it!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "263_4.4_we-did-it"
+    ],
+    "direction": "“We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Celebrate sincerely but normally voiced, compact We did it, in ordinary mid-register, not highly pitched, stretched, yelled or stage acted. Independent natural take b.",
+    "whole_utterance": "We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "preceding_context": "Von Neumann: That's it. These are your tasks. Looks like we're close to finishing.",
+    "following_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "sentence_before": null,
+    "sentence_after": "We have a machine that can do any calculation.",
+    "sentence_direction": "Genuine moderate delight, neither flat nor a shout; short.",
+    "original_filename": "263_4.4_we-did-it__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Celebrate sincerely but normally voiced, compact We did it, in ordinary mid-register, not highly pitched, stretched, yelled or stage acted."
+  },
+  {
+    "id": "263_4.4_we-did-it__02-single-retake-a",
+    "filename": "263_4.4_we-did-it__02-single-retake-a.wav",
+    "text": "We have a machine that can do any calculation.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "263_4.4_we-did-it"
+    ],
+    "direction": "“We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Genuine and measured pride, a little enthusiasm but ordinary speech. Continuous phrase, no inserted pause after machine, do not stress every word. Independent natural take a.",
+    "whole_utterance": "We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "preceding_context": "Von Neumann: That's it. These are your tasks. Looks like we're close to finishing.",
+    "following_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "sentence_before": "We did it!",
+    "sentence_after": "In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "sentence_direction": "Measured confident outcome, no overacting.",
+    "original_filename": "263_4.4_we-did-it__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Genuine and measured pride, a little enthusiasm but ordinary speech. Continuous phrase, no inserted pause after machine, do not stress every word."
+  },
+  {
+    "id": "263_4.4_we-did-it__02-single-retake-b",
+    "filename": "263_4.4_we-did-it__02-single-retake-b.wav",
+    "text": "We have a machine that can do any calculation.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "263_4.4_we-did-it"
+    ],
+    "direction": "“We did it!” genuine moderate enthusiasm, shorter and less emphatic than a theatrical celebration; not flat. Next two sentences are measured confidence, with only small conceptual emphasis. Genuine and measured pride, a little enthusiasm but ordinary speech. Continuous phrase, no inserted pause after machine, do not stress every word. Independent natural take b.",
+    "whole_utterance": "We did it! We have a machine that can do any calculation. In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "preceding_context": "Von Neumann: That's it. These are your tasks. Looks like we're close to finishing.",
+    "following_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "sentence_before": "We did it!",
+    "sentence_after": "In fact, it can carry out any sequence of instructions, as long as it's precise and deals only with information.",
+    "sentence_direction": "Measured confident outcome, no overacting.",
+    "original_filename": "263_4.4_we-did-it__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Genuine and measured pride, a little enthusiasm but ordinary speech. Continuous phrase, no inserted pause after machine, do not stress every word."
+  },
+  {
+    "id": "265_4.4_more-resources__01-single-retake-a",
+    "filename": "265_4.4_more-resources__01-single-retake-a.wav",
+    "text": "You and I understand that.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "265_4.4_more-resources"
+    ],
+    "direction": "Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Ordinary conversational statement, no exaggerated high pitch, no breathy or theatrical delivery. Independent natural take a.",
+    "whole_utterance": "You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "preceding_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "following_context": "Von Neumann: We'll need to demonstrate what our machine can do. You'll program it. That means you'll write a sequence of instructions that lets this machine do all sorts of things.",
+    "sentence_before": null,
+    "sentence_after": "But we need to convince the rest of the world.",
+    "sentence_direction": "Normal direct acknowledgment.",
+    "original_filename": "265_4.4_more-resources__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Ordinary conversational statement, no exaggerated high pitch, no breathy or theatrical delivery."
+  },
+  {
+    "id": "265_4.4_more-resources__01-single-retake-b",
+    "filename": "265_4.4_more-resources__01-single-retake-b.wav",
+    "text": "You and I understand that.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "265_4.4_more-resources"
+    ],
+    "direction": "Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Ordinary conversational statement, no exaggerated high pitch, no breathy or theatrical delivery. Independent natural take b.",
+    "whole_utterance": "You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "preceding_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "following_context": "Von Neumann: We'll need to demonstrate what our machine can do. You'll program it. That means you'll write a sequence of instructions that lets this machine do all sorts of things.",
+    "sentence_before": null,
+    "sentence_after": "But we need to convince the rest of the world.",
+    "sentence_direction": "Normal direct acknowledgment.",
+    "original_filename": "265_4.4_more-resources__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Ordinary conversational statement, no exaggerated high pitch, no breathy or theatrical delivery."
+  },
+  {
+    "id": "265_4.4_more-resources__03-single-retake-a",
+    "filename": "265_4.4_more-resources__03-single-retake-a.wav",
+    "text": "Or at least Robert.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "265_4.4_more-resources"
+    ],
+    "direction": "Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Clearly pronounce the name Robert, RAH-bert, not rob it; ordinary speaking volume and voiced, no mumble. Independent natural take a.",
+    "whole_utterance": "You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "preceding_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "following_context": "Von Neumann: We'll need to demonstrate what our machine can do. You'll program it. That means you'll write a sequence of instructions that lets this machine do all sorts of things.",
+    "sentence_before": "But we need to convince the rest of the world.",
+    "sentence_after": "We need more resources.",
+    "sentence_direction": "Dry light quip, matter-of-fact timing.",
+    "original_filename": "265_4.4_more-resources__03-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Clearly pronounce the name Robert, RAH-bert, not rob it; ordinary speaking volume and voiced, no mumble."
+  },
+  {
+    "id": "265_4.4_more-resources__03-single-retake-b",
+    "filename": "265_4.4_more-resources__03-single-retake-b.wav",
+    "text": "Or at least Robert.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "265_4.4_more-resources"
+    ],
+    "direction": "Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. Clearly pronounce the name Robert, RAH-bert, not rob it; ordinary speaking volume and voiced, no mumble. Independent natural take b.",
+    "whole_utterance": "You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "preceding_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "following_context": "Von Neumann: We'll need to demonstrate what our machine can do. You'll program it. That means you'll write a sequence of instructions that lets this machine do all sorts of things.",
+    "sentence_before": "But we need to convince the rest of the world.",
+    "sentence_after": "We need more resources.",
+    "sentence_direction": "Dry light quip, matter-of-fact timing.",
+    "original_filename": "265_4.4_more-resources__03-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Clearly pronounce the name Robert, RAH-bert, not rob it; ordinary speaking volume and voiced, no mumble."
+  },
+  {
+    "id": "265_4.4_more-resources__05-single-retake-a",
+    "filename": "265_4.4_more-resources__05-single-retake-a.wav",
+    "text": "More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "265_4.4_more-resources"
+    ],
+    "direction": "Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. List naturally, brief pause after memory and after heat, no pause longer than half a second; emphasize most important of all moderately. Independent natural take a.",
+    "whole_utterance": "You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "preceding_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "following_context": "Von Neumann: We'll need to demonstrate what our machine can do. You'll program it. That means you'll write a sequence of instructions that lets this machine do all sorts of things.",
+    "sentence_before": "We need more resources.",
+    "sentence_after": "Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "sentence_direction": "Matter-of-fact list with clear structure.",
+    "original_filename": "265_4.4_more-resources__05-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "List naturally, brief pause after memory and after heat, no pause longer than half a second; emphasize most important of all moderately."
+  },
+  {
+    "id": "265_4.4_more-resources__05-single-retake-b",
+    "filename": "265_4.4_more-resources__05-single-retake-b.wav",
+    "text": "More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "265_4.4_more-resources"
+    ],
+    "direction": "Direct shared understanding; “Or at least Robert” dry small joke. Resource request practical, confident, not overplayed; maintain same delivery across player routes. List naturally, brief pause after memory and after heat, no pause longer than half a second; emphasize most important of all moderately. Independent natural take b.",
+    "whole_utterance": "You and I understand that. But we need to convince the rest of the world. Or at least Robert. We need more resources. More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it. Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "preceding_context": "Von Neumann: This machine will change the world. Maybe it's even more important than the project we're working on now.",
+    "following_context": "Von Neumann: We'll need to demonstrate what our machine can do. You'll program it. That means you'll write a sequence of instructions that lets this machine do all sorts of things.",
+    "sentence_before": "We need more resources.",
+    "sentence_after": "Writing instructions with zeros and ones is much easier than building machines all over again every time, but it's still not easy, certainly not if we want the machine to be able to do complicated calculations.",
+    "sentence_direction": "Matter-of-fact list with clear structure.",
+    "original_filename": "265_4.4_more-resources__05-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "List naturally, brief pause after memory and after heat, no pause longer than half a second; emphasize most important of all moderately."
+  }
+]

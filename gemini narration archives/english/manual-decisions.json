@@ -214,5 +214,17 @@
     "selected_member": "249_4.3_see-you-tomorrow__01-single.wav",
     "sha256": "769e3d9d5e7751b13ce3aedb525c56348cd47513568350e145300c70852b2f12",
     "reason": "07:00 spoken seven o'clock; both ASRs exact audio meaning, no issue."
+  },
+  "256_4.4_jump-bits__01-single.wav": {
+    "status": "pass",
+    "selected_member": "256_4.4_jump-bits__01-single.wav",
+    "sha256": "5c2437402a2ce41598fb2ff80714215fd85874f7f9353a3df891f2d32eb33a33",
+    "reason": "instructions/instruction's identical spoken phonemes; both ASR exact apart from apostrophe. YIN 119.5."
+  },
+  "258_4.4_pc-and-control__02-single.wav": {
+    "status": "pass",
+    "selected_member": "258_4.4_pc-and-control__02-single.wav",
+    "sha256": "269447fc4d8ebd1435df5268d4c97f226d76c9d32d58fbf3d3d47b5a83a13e7f",
+    "reason": "write/right homophones, no actual difference, YIN median 129.6."
   }
 }
