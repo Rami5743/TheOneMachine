@@ -1,0 +1,14 @@
+{
+  "026_1.2_berkeley-1942__01-single.wav": {
+    "status": "uncertain",
+    "selected_member": "026_1.2_berkeley-1942__01-single-retake-r2-b.wav",
+    "sha256": "7a6f34a87a60cfaaefa16f226a58347bd6041533846095252739535f46107ed1",
+    "reason": "Two rerecording rounds did not settle exact vowel/filler identity. This take has brief natural timing and base.en recognized two interjections and sorry; tiny.en suppressed one. Exact Ahh vs Oh and uh remain uncertain."
+  },
+  "050_1.2_berkeley-1942__01-single.wav": {
+    "status": "uncertain",
+    "selected_member": "050_1.2_berkeley-1942__01-single-retake-a.wav",
+    "sha256": "a8b630afccafa01bc8a074d9085f621cea8ae36cb81f31e3ba53be9c9649b9f2",
+    "reason": "After two rerecording rounds, all content words are consistently recognized. This take has base.en recognition of Uh, yes and the full proposition; tiny.en suppresses Uh; neither confirms the written repeated they. Select as residual uncertainty pending sample review."
+  }
+}

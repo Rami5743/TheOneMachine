@@ -1,0 +1,34 @@
+[
+  {
+    "filename": "026_1.2_berkeley-1942__01-single-retake-r2-a.wav",
+    "text": "Ahh... uh... sorry.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "0d4a98715ecc752116dcc5e61f8d8b896100aec384cbaed9f0dcba8e231e0c55",
+    "duration_seconds": 1.79
+  },
+  {
+    "filename": "026_1.2_berkeley-1942__01-single-retake-r2-b.wav",
+    "text": "Ahh... uh... sorry.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "7a6f34a87a60cfaaefa16f226a58347bd6041533846095252739535f46107ed1",
+    "duration_seconds": 1.65
+  },
+  {
+    "filename": "050_1.2_berkeley-1942__01-single-retake-r2-a.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "30cb663ba2c10651b332f611b74c18aa567f06755bad0e839ba21bcaa0174df8",
+    "duration_seconds": 6.74
+  },
+  {
+    "filename": "050_1.2_berkeley-1942__01-single-retake-r2-b.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "b6941e1e2307082a36373ed08d06cebfa5e0f4ea33e1237f307656c39c49382c",
+    "duration_seconds": 5.53
+  }
+]
