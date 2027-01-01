@@ -1,0 +1,114 @@
+[
+  {
+    "filename": "020_1.2_berkeley-1942__01-single.wav",
+    "text": "Physics Department, University of California, Berkeley.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "c0f95794fb833381897d77bb759b39e9a2c50d83b72c4e4467919e00a1e3dc29",
+    "duration_seconds": 3.12
+  },
+  {
+    "filename": "021_1.2_berkeley-1942__01-single.wav",
+    "text": "Hello, this is the President's office calling.",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "e8837429c6af7b225aafcb345f2d8aea9f0aeb7daf4feaa7d272f426a3e81c2e",
+    "duration_seconds": 3.01
+  },
+  {
+    "filename": "022_1.2_berkeley-1942__01-single.wav",
+    "text": "What can I do for Professor Sproul?",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "d8f0bd632341c1d5329808fdd1fd0882754157990374aa2f95cd3e308d77605a",
+    "duration_seconds": 2.29
+  },
+  {
+    "filename": "023_1.2_berkeley-1942__01-single.wav",
+    "text": "For whom?",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "ee3a43eb6c52d84016e4d08efe378195bd71fd8f3388281f35803ace74b8fe96",
+    "duration_seconds": 1.19
+  },
+  {
+    "filename": "024_1.2_berkeley-1942__01-single.wav",
+    "text": "For Professor Sproul, the president of the university.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "f0ad3cc74d3bbee850488960ce893848d4cc1de9dee6bb9f96f983dba92ecc49",
+    "duration_seconds": 3.33
+  },
+  {
+    "filename": "025_1.2_berkeley-1942__01-single.wav",
+    "text": "This is the office of the President of the United States calling.",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "a2ce0dfcd92e6fcd0f2c0b8a0e5e36f591332ede7d6b3aac00f1424f9174a4a2",
+    "duration_seconds": 3.83
+  },
+  {
+    "filename": "026_1.2_berkeley-1942__01-single.wav",
+    "text": "Ahh... uh... sorry.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "e1bcd3d67cfebc570527a7575bff81385724c00ea59c9c29f7f1675c502e2204",
+    "duration_seconds": 1.92
+  },
+  {
+    "filename": "026_1.2_berkeley-1942__02-single.wav",
+    "text": "How can I help?",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "6e011b314aac360731ad46a93963959ecb31b7ac0275f4074e676ed3a5377380",
+    "duration_seconds": 1.11
+  },
+  {
+    "filename": "027_1.2_berkeley-1942__01-single.wav",
+    "text": "The President wants to speak with Professor Oppenheimer.",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "c0b1ef03aee59fc09e4c0a43986c133713801fa1c131dbe4cf9402ba82155251",
+    "duration_seconds": 3.33
+  },
+  {
+    "filename": "028_1.2_berkeley-1942__01-single.wav",
+    "text": "Right away.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "26f3bdeb27043aeeea63f1d0db68cc1b2aa674a2b9da043821ac8efec7921009",
+    "duration_seconds": 1.04
+  },
+  {
+    "filename": "029_1.2_berkeley-1942__01-single.wav",
+    "text": "Professor Oppenheimer, the President of the United States wants to speak with you.",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "50c2a1884124a0aabec6128a6797c226d21c1e1e54e0617641d772a782f91cbe",
+    "duration_seconds": 4.21
+  },
+  {
+    "filename": "030_1.2_berkeley-1942__01-single.wav",
+    "text": "What?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "7f00a604b1037db2494b81d69b1207283c7c91f024b354dee7ee76877b1bac48",
+    "duration_seconds": 0.77
+  },
+  {
+    "filename": "031_1.2_berkeley-1942__01-single.wav",
+    "text": "Can you talk to him?",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "691181a568dc905c4548b78b8216ade9d749fa60cc3c98f0fbf6f2c0b920126b",
+    "duration_seconds": 2.0
+  },
+  {
+    "filename": "032_1.2_berkeley-1942__01-single.wav",
+    "text": "Yes...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "3793ade6cb30567f63174d49f91003d8a3b6fb8f9a3ba7701957adb90d89af15",
+    "duration_seconds": 1.34
+  }
+]

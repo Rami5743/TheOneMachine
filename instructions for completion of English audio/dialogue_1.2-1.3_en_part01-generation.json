@@ -1,0 +1,254 @@
+[
+  {
+    "id": "020_1.2_berkeley-1942__01-single",
+    "filename": "020_1.2_berkeley-1942__01-single.wav",
+    "text": "Physics Department, University of California, Berkeley.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "020_1.2_berkeley-1942"
+    ],
+    "direction": "Routine telephone greeting: professionally friendly, unhurried, one natural descending phrase.",
+    "whole_utterance": "Physics Department, University of California, Berkeley.",
+    "preceding_context": "Szilard and Einstein's earlier scene ends; three years later, a routine telephone call begins at Berkeley.",
+    "following_context": "White House caller: Hello, this is the President's office calling.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Routine telephone greeting: professionally friendly, unhurried, one natural descending phrase."
+  },
+  {
+    "id": "021_1.2_berkeley-1942__01-single",
+    "filename": "021_1.2_berkeley-1942__01-single.wav",
+    "text": "Hello, this is the President's office calling.",
+    "speaker": "White House caller",
+    "voice": "Kore",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "021_1.2_berkeley-1942"
+    ],
+    "direction": "Formal, politely matter-of-fact White House caller, not a mysterious announcement; no telephone effect.",
+    "whole_utterance": "Hello, this is the President's office calling.",
+    "preceding_context": "Berkeley secretary: Physics Department, University of California, Berkeley.",
+    "following_context": "Berkeley secretary: What can I do for Professor Sproul?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Formal, politely matter-of-fact White House caller, not a mysterious announcement; no telephone effect."
+  },
+  {
+    "id": "022_1.2_berkeley-1942__01-single",
+    "filename": "022_1.2_berkeley-1942__01-single.wav",
+    "text": "What can I do for Professor Sproul?",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "022_1.2_berkeley-1942"
+    ],
+    "direction": "The secretary genuinely assumes the university president is calling; helpful, ordinary question, no nervousness yet.",
+    "whole_utterance": "What can I do for Professor Sproul?",
+    "preceding_context": "White House caller: Hello, this is the President's office calling.",
+    "following_context": "White House caller: For whom?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "The secretary genuinely assumes the university president is calling; helpful, ordinary question, no nervousness yet."
+  },
+  {
+    "id": "023_1.2_berkeley-1942__01-single",
+    "filename": "023_1.2_berkeley-1942__01-single.wav",
+    "text": "For whom?",
+    "speaker": "White House caller",
+    "voice": "Kore",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "023_1.2_berkeley-1942"
+    ],
+    "direction": "A brief clarification after the unexpected name; mild puzzled rise, not disbelief or mockery.",
+    "whole_utterance": "For whom?",
+    "preceding_context": "Berkeley secretary: What can I do for Professor Sproul?",
+    "following_context": "Berkeley secretary: For Professor Sproul, the president of the university.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "A brief clarification after the unexpected name; mild puzzled rise, not disbelief or mockery."
+  },
+  {
+    "id": "024_1.2_berkeley-1942__01-single",
+    "filename": "024_1.2_berkeley-1942__01-single.wav",
+    "text": "For Professor Sproul, the president of the university.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "024_1.2_berkeley-1942"
+    ],
+    "direction": "Businesslike clarification; she still thinks the identity is obvious, but no exaggerated condescension.",
+    "whole_utterance": "For Professor Sproul, the president of the university.",
+    "preceding_context": "White House caller: For whom?",
+    "following_context": "White House caller: This is the office of the President of the United States calling.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Businesslike clarification; she still thinks the identity is obvious, but no exaggerated condescension."
+  },
+  {
+    "id": "025_1.2_berkeley-1942__01-single",
+    "filename": "025_1.2_berkeley-1942__01-single.wav",
+    "text": "This is the office of the President of the United States calling.",
+    "speaker": "White House caller",
+    "voice": "Kore",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "025_1.2_berkeley-1942"
+    ],
+    "direction": "Clear correction of the misunderstanding; understated contrast on “United States”, not an irritated reprimand.",
+    "whole_utterance": "This is the office of the President of the United States calling.",
+    "preceding_context": "Berkeley secretary: For Professor Sproul, the president of the university.",
+    "following_context": "Berkeley secretary: Ahh... uh... sorry. How can I help?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Clear correction of the misunderstanding; understated contrast on “United States”, not an irritated reprimand."
+  },
+  {
+    "id": "026_1.2_berkeley-1942__01-single",
+    "filename": "026_1.2_berkeley-1942__01-single.wav",
+    "text": "Ahh... uh... sorry.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "026_1.2_berkeley-1942"
+    ],
+    "direction": "Momentary embarrassment, then returns to professional service: the written Ahh/uh are short, distinct, ordinary hesitations; sorry is genuine and quick; normal voiced “How can I help?”",
+    "whole_utterance": "Ahh... uh... sorry. How can I help?",
+    "preceding_context": "White House caller: This is the office of the President of the United States calling.",
+    "following_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "How can I help?",
+    "sentence_direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic."
+  },
+  {
+    "id": "026_1.2_berkeley-1942__02-single",
+    "filename": "026_1.2_berkeley-1942__02-single.wav",
+    "text": "How can I help?",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "026_1.2_berkeley-1942"
+    ],
+    "direction": "Momentary embarrassment, then returns to professional service: the written Ahh/uh are short, distinct, ordinary hesitations; sorry is genuine and quick; normal voiced “How can I help?”",
+    "whole_utterance": "Ahh... uh... sorry. How can I help?",
+    "preceding_context": "White House caller: This is the office of the President of the United States calling.",
+    "following_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "sentence_before": "Ahh... uh... sorry.",
+    "sentence_after": null,
+    "sentence_direction": "Recover professional demeanor; genuine helpful question, normal volume."
+  },
+  {
+    "id": "027_1.2_berkeley-1942__01-single",
+    "filename": "027_1.2_berkeley-1942__01-single.wav",
+    "text": "The President wants to speak with Professor Oppenheimer.",
+    "speaker": "White House caller",
+    "voice": "Kore",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "027_1.2_berkeley-1942"
+    ],
+    "direction": "Continuing official telephone business; straightforward request, no added drama or portentous stress.",
+    "whole_utterance": "The President wants to speak with Professor Oppenheimer.",
+    "preceding_context": "Berkeley secretary: Ahh... uh... sorry. How can I help?",
+    "following_context": "Berkeley secretary: Right away.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Continuing official telephone business; straightforward request, no added drama or portentous stress."
+  },
+  {
+    "id": "028_1.2_berkeley-1942__01-single",
+    "filename": "028_1.2_berkeley-1942__01-single.wav",
+    "text": "Right away.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "028_1.2_berkeley-1942"
+    ],
+    "direction": "Prompt, efficient response after embarrassment; no stretched syllables or excited exclamation.",
+    "whole_utterance": "Right away.",
+    "preceding_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "following_context": "Berkeley secretary: Professor Oppenheimer, the President of the United States wants to speak with you.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Prompt, efficient response after embarrassment; no stretched syllables or excited exclamation."
+  },
+  {
+    "id": "029_1.2_berkeley-1942__01-single",
+    "filename": "029_1.2_berkeley-1942__01-single.wav",
+    "text": "Professor Oppenheimer, the President of the United States wants to speak with you.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "029_1.2_berkeley-1942"
+    ],
+    "direction": "She is slightly excited by the unexpected call, but clearly and professionally conveys the message; not yelling across a room.",
+    "whole_utterance": "Professor Oppenheimer, the President of the United States wants to speak with you.",
+    "preceding_context": "Berkeley secretary: Right away.",
+    "following_context": "Oppenheimer: What?!",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "She is slightly excited by the unexpected call, but clearly and professionally conveys the message; not yelling across a room."
+  },
+  {
+    "id": "030_1.2_berkeley-1942__01-single",
+    "filename": "030_1.2_berkeley-1942__01-single.wav",
+    "text": "What?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "030_1.2_berkeley-1942"
+    ],
+    "direction": "Sudden genuine surprise; a quick upward reaction, not shrieking, dragging the vowel, or comical disbelief.",
+    "whole_utterance": "What?!",
+    "preceding_context": "Berkeley secretary: Professor Oppenheimer, the President of the United States wants to speak with you.",
+    "following_context": "Berkeley secretary: Can you talk to him?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Sudden genuine surprise; a quick upward reaction, not shrieking, dragging the vowel, or comical disbelief."
+  },
+  {
+    "id": "031_1.2_berkeley-1942__01-single",
+    "filename": "031_1.2_berkeley-1942__01-single.wav",
+    "text": "Can you talk to him?",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "031_1.2_berkeley-1942"
+    ],
+    "direction": "A straightforward practical question to Professor Oppenheimer; slightly expectant, no panic.",
+    "whole_utterance": "Can you talk to him?",
+    "preceding_context": "Oppenheimer: What?!",
+    "following_context": "Oppenheimer: Yes...",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "A straightforward practical question to Professor Oppenheimer; slightly expectant, no panic."
+  },
+  {
+    "id": "032_1.2_berkeley-1942__01-single",
+    "filename": "032_1.2_berkeley-1942__01-single.wav",
+    "text": "Yes...",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "032_1.2_berkeley-1942"
+    ],
+    "direction": "Hesitant assent while absorbing the news; speak “Yes” briefly and fully, trailing openness rather than a long breath or whispered ending.",
+    "whole_utterance": "Yes...",
+    "preceding_context": "Berkeley secretary: Can you talk to him?",
+    "following_context": "Oppenheimer: Hello?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Hesitant assent while absorbing the news; speak “Yes” briefly and fully, trailing openness rather than a long breath or whispered ending."
+  }
+]
