@@ -1,0 +1,65 @@
+Generate 16 actual whole-sentence WAVs using Gemini TTS only, English Erinome, mono PCM16 24 kHz. Save flat narrator_en_retakes26.zip in private narrator_en folder. Use exact synthesis script only, never directions or contextual label spelling. No earlier files or permissions change; verify count, real link and SHA256.
+
+solutions-1_020__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Mucks sixteen; make the /ks/ cluster unambiguous, complete both eye and oh ports. Read fluidly, no added word.
+Exact synthesis script: Reading is exactly the opposite: a mucks sixteen chooses between the output of the oh ports and the output of the eye ports, based on that same first bit.
+
+solutions-1_020__01-single-retake-focused-26-b.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Mucks sixteen; make the /ks/ cluster unambiguous, complete both eye and oh ports. Independent alternate with slightly deliberate articulation, no added word.
+Exact synthesis script: Reading is exactly the opposite: a mucks sixteen chooses between the output of the oh ports and the output of the eye ports, based on that same first bit.
+
+solutions-1_039__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Both occurrences of kahnt: one syllable /kɑnt/, no diphthong, audible n then t; zero separately. Read fluidly, no added word.
+Exact synthesis script: The second difference: instead of kahnt zero, a kahnt sits here, and it gets all four bits.
+
+solutions-1_039__01-single-retake-focused-26-b.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Both occurrences of kahnt: one syllable /kɑnt/, no diphthong, audible n then t; zero separately. Independent alternate with slightly deliberate articulation, no added word.
+Exact synthesis script: The second difference: instead of kahnt zero, a kahnt sits here, and it gets all four bits.
+
+solutions-1_041__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. P C and P C zero as letter names. Kahnt one syllable /kɑnt/, no extra vowel at end. Read fluidly, no added word.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the kahnt — the one that says whether to jump — is its control input.
+
+solutions-2_014__03-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Both clauses use outputs, with a clear final /ts/; zero both times. Read fluidly, no added word.
+Exact synthesis script: Control 0 outputs what we read, control 1 outputs 0.
+
+solutions-2_027__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. RAM4s means ram fours, not ram cores: clear f and plural z. Read fluidly, no added word.
+Exact synthesis script: The 2 inner address bits go to all four ram fours in parallel.
+
+tasks-11_029__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Kahnt with short ah sound /ɑ/ and clear n and t. That say, not let’s say. Read fluidly, no added word.
+Exact synthesis script: kahnt has 4 outputs that say:
+
+tasks-11_029__01-single-retake-focused-26-b.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Kahnt with short ah sound /ɑ/ and clear n and t. That say, not let’s say. Independent alternate with slightly deliberate articulation, no added word.
+Exact synthesis script: kahnt has 4 outputs that say:
+
+tasks-10_027__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Say Addresses explicitly after the numeral one. Only oh ports, no eye. Read each binary digit in order. Read fluidly, no added word.
+Exact synthesis script: 1. Addresses zero zero zero to zero one one are the four registers of oh ports.
+
+tasks-10_027__01-single-retake-focused-26-b.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Say Addresses explicitly after the numeral one. Only oh ports, no eye. Read each binary digit in order. Independent alternate with slightly deliberate articulation, no added word.
+Exact synthesis script: 1. Addresses zero zero zero to zero one one are the four registers of oh ports.
+
+tasks-8_022__03-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Speak each enumerated digit with a short pause, then star A, kahnt zero, and that say. No long stall. Read fluidly, no added word.
+Exact synthesis script: They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to star A kahnt zero has 3 outputs that say:
+
+tasks-7_043__05-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Use a brief natural separation between “en” and “gee” as distinct letter names, not the phrase and G. Result singular. No lengthy pauses. Read fluidly, no added word.
+Exact synthesis script: The J M P C N T also receives the two bits from the A L U that give the relevant information about the result of the computation: zee ar - did it come out 0 en, gee - did it come out negative The card's output is one bit that says whether to jump.
+
+tasks-7_043__05-single-retake-focused-26-b.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Use a brief natural separation between “en” and “gee” as distinct letter names, not the phrase and G. Result singular. No lengthy pauses. Independent alternate with slightly deliberate articulation, no added word.
+Exact synthesis script: The J M P C N T also receives the two bits from the A L U that give the relevant information about the result of the computation: zee ar - did it come out 0 en, gee - did it come out negative The card's output is one bit that says whether to jump.
+
+tasks-8_007__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Kahnt twice, ah monophthong, audible n before final t, without count vowel or an extra syllable. Read fluidly, no added word.
+Exact synthesis script: Notice that the kahnt needs more information than the kahnt zero needed.
+
+hints-2_038__01-single-retake-focused-26-a.wav (Erinome)
+Unspoken direction: Ordinary natural English Erinome, not a performance. Its sum: clear /ts/ at end of its and distinct sum, no swallowed consonants; sum bus as two words. Read fluidly, no added word.
+Exact synthesis script: I'll do the addition for the next digit: a full adder that adds the next two digits with the previous carry, and I'll send its sum to the next digit of the sum bus.

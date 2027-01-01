@@ -472,5 +472,53 @@
     "selected_member": "solutions-2_009__01-single.wav",
     "sha256": "1d410d85c56c0f432b856f3d64daaef2af9fd24e6054dc98b5502ee05041e798",
     "reason": "Whisper base recovers in zero to in three, out zero to out three, and all input/output words. Vosk independently confirms ordinary in/out labels and range structure (writes siro for zero); its/it’s are homophones. No signal risk."
+  },
+  "solutions-1_031__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_031__02-single-retake-focused-24-a.wav",
+    "sha256": "a6c7a07ce672ccf962d26b21fd1fdaf7ab874f6399062e9c8fbeee235323642f",
+    "reason": "Vosk independently recognizes mucks sixteen and complete sentence; Whisper equivalent MUC16 orthography with exact remaining words. No signal defect."
+  },
+  "solutions-1_037__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_037__01-single-retake-focused-24-a.wav",
+    "sha256": "5a339aee9328aad3ce18dd7050735136efd778f218220c0d5ab988014f8e21e6",
+    "reason": "Both recognizers now recover input from memory exactly, and Whisper recognizes CPU zero. Both render four as the sound-identical for. The previous “is put” fault is absent; no risk flag."
+  },
+  "solutions-1_037__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_037__02-single-retake-focused-24-a.wav",
+    "sha256": "71c82a0ead606a2b8f1350813175970ae8852e167435a3bdf9cde20ac5badb24",
+    "reason": "Both unconstrained decoders now recognize the whole sentence once with no repetition, the three inputs and the two registers A and D. To/too/two are phonetic spelling variants."
+  },
+  "tasks-10_028__01-single.wav": {
+    "status": "pass",
+    "selected_member": "tasks-10_028__01-single-retake-focused-24-b.wav",
+    "sha256": "8d48044b03bf9a73d7fc17ba6d59833841541b437af1eb4afff1a56e045eff15",
+    "reason": "Both independent transcriptions confirm Addresses, the complete separate digits one zero zero to one one one and eye ports (I, not IO). Both write to/two as homophones, appropriate for address range. No material signal risk."
+  },
+  "solutions-2_013__03-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_013__03-single.wav",
+    "sha256": "fba1988da5e653bac158e9c261ee75a69f3f0eba06040d2484019e81d8aa5e21",
+    "reason": "Both independent ASRs recover exact spoken sentence; write and right have identical pronunciation."
+  },
+  "solutions-2_014__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_014__02-single.wav",
+    "sha256": "88541faa1a763a6eb1350026880bd6a584b5e90e08e153503ac8263353b56b64",
+    "reason": "Whisper base recovers sixteen and all wording; Vosk independently recovers mucks with audible final /ks/ and every other word, including zero twice; its “six teams” is a lexical segmentation of sixteen. Complementary recognition, no signal risk."
+  },
+  "solutions-2_023__03-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_023__03-single.wav",
+    "sha256": "fbefeb658e31165772b2a28a16434f5d74223c7558e2b9a580843fc3dceda0f7",
+    "reason": "Vosk recovers the exact plural get and correct zero, and Whisper recovers the rest of the phrase with exact output quantity. All other differences are identical homophones including its/it’s and four/for. No signal risk."
+  },
+  "solutions-2_026__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_026__02-single.wav",
+    "sha256": "29e2ccf29ec2b3c0122faea9dd598f660c82a7f96d5fcb1f1abe44bc4454c49c",
+    "reason": "Both decoders write into for the spoken in two, but both recover the four bits, two lower bits, two upper bits and four cards. In two and into have identical connected phonemes here; the pause before the lower-bits list is appropriate. No signal risk."
   }
 }
