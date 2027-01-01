@@ -370,5 +370,11 @@
     "selected_member": "hints-4_011__01-single-retake-r3-b.wav",
     "sha256": "f0eca280a3aefdee32c9e5e387d0ab8be1cd37d016d37eb7db92a6d9a565e676",
     "reason": "Three retake rounds still transcribed the spoken port label In0 as N0 in both recognizers. Third-round B has clear level, moderate pace and edge timing; exact vowel remains unverified. Include for review."
+  },
+  "tasks-2_007__03-single.wav": {
+    "status": "uncertain",
+    "selected_member": "tasks-2_007__03-single-retake-r4-a.wav",
+    "sha256": "c96cfe0dc90c5f064dbbd80409f6e01dc0ce632523e60a40a2d48b27cf91d118",
+    "reason": "Four whole-sentence retake rounds still yielded ASR “nans” rather than Nands. Fourth round A uses explicit Nandz synthesis input and has ordinary timing and clear level, but the final d is not independently verified; include for sample review."
   }
 }
