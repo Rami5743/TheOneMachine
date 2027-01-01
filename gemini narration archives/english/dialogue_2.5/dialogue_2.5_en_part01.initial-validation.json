@@ -1,0 +1,234 @@
+[
+  {
+    "filename": "115_2.5_library-vn__01-single.wav",
+    "text": "I hope you went over the material properly.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "89a7b1353f4e88b7433562b58ef4ffbf66344f883b925a428dc9a55d05571150",
+    "duration_seconds": 2.15
+  },
+  {
+    "filename": "115_2.5_library-vn__02-single.wav",
+    "text": "Come on, we have a lot of work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a70671e1e48ad4d0d1b804fb6b0ffd59e3556f8468175343c30b9d6dd7e7f657",
+    "duration_seconds": 1.55
+  },
+  {
+    "filename": "116_2.5_binary-1__01-single.wav",
+    "text": "I need to tell you how calculating machines work with numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "95b78725a5ab5b3026d515afa49186b339bb344da8764dd7a167c95c661f9900",
+    "duration_seconds": 3.53
+  },
+  {
+    "filename": "116_2.5_binary-1__02-single.wav",
+    "text": "It's not convenient to work with digits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7cf06af9cb6083779bc285ca57c1661c2dc73b6c5743108311fc0782e9e20282",
+    "duration_seconds": 2.44
+  },
+  {
+    "filename": "116_2.5_binary-1__03-single.wav",
+    "text": "We prefer to work with bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "27fd43dea5a5338af3e2641e014be5853cfde6900655e13b6821e71e7e4a816c",
+    "duration_seconds": 2.11
+  },
+  {
+    "filename": "116_2.5_binary-1__04-single.wav",
+    "text": "A bit has only two options: 0 and 1.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8ddcd07aa8905e3d1e88922d7e4ee72284a2bcc023a37a9e14d09d5e71c664dd",
+    "duration_seconds": 3.94
+  },
+  {
+    "filename": "116_2.5_binary-1__05-single.wav",
+    "text": "So with one bit you can only write those numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0a12fe580ac8afb4087f1eaf658c3ba505d668914b98dbab8df2cc82ed60ea87",
+    "duration_seconds": 3.51
+  },
+  {
+    "filename": "116_2.5_binary-1__06-single.wav",
+    "text": "If we want to write 2, we'll need another bit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2b2a160b6690b9497d63871aece86db0c89e50a1dd87c023c2cc6d4dcdb4eeae",
+    "duration_seconds": 2.68
+  },
+  {
+    "filename": "116_2.5_binary-1__07-single.wav",
+    "text": "Just like when we use digits, we need another digit for numbers bigger than 9.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ef867face889e7dfcf1f84cdc215502b82e6adb396044549e6e4a55e9aae17a8",
+    "duration_seconds": 5.01
+  },
+  {
+    "filename": "117_2.5_binary-2__01-single.wav",
+    "text": "The way of writing numbers with bits is called the binary system: writing in base 2.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "eb9c54d403090cbf2bd6212261956bdcceeb8c8c25b24015e83156c4dd336261",
+    "duration_seconds": 6.26
+  },
+  {
+    "filename": "117_2.5_binary-2__02-single.wav",
+    "text": "It's similar to the decimal system you know, but the base is 2 instead of 10.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "62139f4c094b62b96010bc07fa1715b7974f4a922dba974ec487d722ed374c62",
+    "duration_seconds": 5.08
+  },
+  {
+    "filename": "117_2.5_binary-2__03-single.wav",
+    "text": "When you write in binary, the rightmost digit is the ones digit (just like in decimal).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "15ab8db284275e8e7393adad2d24e34023f72d9a0193da59dd275dbde726f1be",
+    "duration_seconds": 4.91
+  },
+  {
+    "filename": "117_2.5_binary-2__04-single.wav",
+    "text": "The next digit from the right is the twos digit, after it the fours digit, then the eights digit, and so on (doubling each time).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0730f560e4cf6b800867f09528571deec2898725dd07f5df6790a1d3655ee2c7",
+    "duration_seconds": 8.85
+  },
+  {
+    "filename": "117_2.5_binary-2__05-single.wav",
+    "text": "Each digit is really a bit (it can only be 0 or 1).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3f6b399ba14fc195ff0ad095cba6661c553f0a03cc3915365a9d971607143dbe",
+    "duration_seconds": 4.64
+  },
+  {
+    "filename": "117_2.5_binary-2__06-single.wav",
+    "text": "For example, the number one-zero-one in binary is 5: the rightmost 1 stands for 1, the 0 after it stands for 0 times 2 (which is 0), and the 1 after that stands for 4.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "41674f08a658224608d8cb677a92d8e025e144ef09f6a952d77182e70351e467",
+    "duration_seconds": 15.46
+  },
+  {
+    "filename": "117_2.5_binary-2__07-single.wav",
+    "text": "Another example is the number one-one-one, which is the largest three-digit number in binary.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "468ca834d7b04eba473a1a0938643dc492d18666d1a3768bb4260a714458e6cb",
+    "duration_seconds": 6.87
+  },
+  {
+    "filename": "117_2.5_binary-2__08-single.wav",
+    "text": "It's actually the number 1 plus 2 plus 4, which equals 7.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1f8e257675c10d84ba76926be15d151c32c7494985455199adc93fd2e19c3214",
+    "duration_seconds": 5.54
+  },
+  {
+    "filename": "117_2.5_binary-2__09-single.wav",
+    "text": "To write 8 you need another digit: one-zero-zero-zero.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "23575b7038172110de39b2b7c4338aee4318a5ae71cb7ad0915945d74985bfe0",
+    "duration_seconds": 4.91
+  },
+  {
+    "filename": "117_2.5_binary-2__10-single.wav",
+    "text": "In general, each digit counts 2 times as much as the digit before it, just as in decimal each digit counts 10 times as much as the digit before it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "77628df710fa66800fd78fb3da999a627bc58af3f0f708c01a1813692a177c9b",
+    "duration_seconds": 10.54
+  },
+  {
+    "filename": "118_2.5_binary-3__01-single.wav",
+    "text": "To show that we're writing a number in binary, we add a small 2 at the bottom of the number.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d63b4dca02186bf08200d99d89a65ecaa18e79b5e15c3bdc0a8f693fc9b93797",
+    "duration_seconds": 5.35
+  },
+  {
+    "filename": "118_2.5_binary-3__02-single.wav",
+    "text": "For example, one-one-zero in binary equals 6.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "747d5ed90e82c2e7072dab48ae4f58308e0c20c832a8a0ed4abb63aced1d2cc4",
+    "duration_seconds": 4.09
+  },
+  {
+    "filename": "119_2.5_workshop-vn__01-single.wav",
+    "text": "Here are some exercises on the binary system.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "00ad5979fed8083f29175dc21b916eb2f66466a61d010ce23eb3ebe0a557eab8",
+    "duration_seconds": 2.57
+  },
+  {
+    "filename": "119_2.5_workshop-vn__02-single.wav",
+    "text": "Before you teach the computer to work with the binary system, you'd better get to know it well yourself.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9cb8a10ff15ff1a571a60fbf509225eeb69a46041a502536dba0c1b8cc8f1b46",
+    "duration_seconds": 5.85
+  },
+  {
+    "filename": "119_2.5_workshop-vn__03-single.wav",
+    "text": "I'm going to meet Niels Bohr now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1390f1188e33d335f0a21c9638748e9a2110eee5a816c5af45fb437df7353c53",
+    "duration_seconds": 1.7
+  },
+  {
+    "filename": "119_2.5_workshop-vn__04-single.wav",
+    "text": "He came from England.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9702807c6711d7f60f5ab5d633a4df099b04a36182246f17d034cf8cbf747b0b",
+    "duration_seconds": 1.16
+  },
+  {
+    "filename": "119_2.5_workshop-vn__05-single.wav",
+    "text": "Lucky he managed to get out of Denmark at the last minute.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b01bbbe2ffa47e310ed4131e364b3cc2dd3c4d92a48dc6cef792d94c55bd5bf0",
+    "duration_seconds": 3.67
+  },
+  {
+    "filename": "120_2.5_naomi-help__01-single.wav",
+    "text": "If you get stuck, you can go to Naomi Livesay in the next room.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "402fd9bd0276ce712ce236e12fcec67eb02034fd18cdf013efb333cf93d50518",
+    "duration_seconds": 3.47
+  },
+  {
+    "filename": "120_2.5_naomi-help__02-single.wav",
+    "text": "She's in charge of training our computers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "70fa6cca122f62665c143e7fcc69eba050c482a9444839055531e688f7541eb5",
+    "duration_seconds": 2.19
+  },
+  {
+    "filename": "120_2.5_naomi-help__03-single.wav",
+    "text": "She'll be able to help you.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "35d6010f2bec33b1f6e144550a70733a113989d35634124b0229af4856164038",
+    "duration_seconds": 1.38
+  }
+]
