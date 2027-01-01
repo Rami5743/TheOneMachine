@@ -1,0 +1,22 @@
+{
+  "archive": "narrator_en_retakes08.zip",
+  "sha256": "03ffa831c09b176ea5d5b2a7ffc2ceb64fa07d9196cd3aac8bd55cc8a1ca5a41",
+  "bytes": 543421,
+  "expected_count": 2,
+  "actual_count": 2,
+  "entries": [
+    {
+      "filename": "tasks-4_014__04-single-retake-a.wav",
+      "sha256": "aa2e2ab5bf8305575c92e6c0523e2f74f692a273ea1fc1647fcc7742d50556ef",
+      "bytes": 266924,
+      "duration_seconds": 5.56
+    },
+    {
+      "filename": "tasks-5_006__01-single-retake-a.wav",
+      "sha256": "001134d225b38d2c9a8b2590ac718be3fd74f552791ee0f942958ac76476f692",
+      "bytes": 381644,
+      "duration_seconds": 7.95
+    }
+  ],
+  "archive_structurally_valid": true
+}

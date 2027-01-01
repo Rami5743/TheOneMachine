@@ -1,0 +1,22 @@
+{
+  "archive": "dialogue_nonhuman_en_retakes04.zip",
+  "sha256": "92d1115c52af3cc2ac455b7caab08608d058fad3297deec229d93dd1a56d4f7a",
+  "bytes": 418609,
+  "expected_count": 2,
+  "actual_count": 2,
+  "entries": [
+    {
+      "filename": "ui_nand_003__04-single-retake-r3-a.wav",
+      "sha256": "b4ea3a6c1c3f58aa0488cf23b8e29e9e0f77731a55585bd08b3e1f6373a10cd0",
+      "bytes": 260204,
+      "duration_seconds": 5.42
+    },
+    {
+      "filename": "ui_nand_003__04-single-retake-r3-b.wav",
+      "sha256": "9efa519bb46937f8d5c1633b17ece4e428fa1d4c27ee759e9e4eda0e1b90c1e7",
+      "bytes": 228044,
+      "duration_seconds": 4.75
+    }
+  ],
+  "archive_structurally_valid": true
+}

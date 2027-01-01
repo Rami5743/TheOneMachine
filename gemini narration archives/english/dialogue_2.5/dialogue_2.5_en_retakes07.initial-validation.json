@@ -1,0 +1,22 @@
+{
+  "archive": "dialogue_2.5_en_retakes07.zip",
+  "sha256": "9c8b02723b3fd7e9c2007676341e4844e6034df93386da27f4d039480247e961",
+  "bytes": 711190,
+  "expected_count": 2,
+  "actual_count": 2,
+  "entries": [
+    {
+      "filename": "125_2.5_bits-2__02-single-retake-finalcheck-a.wav",
+      "sha256": "571c25eaccd1028ca7effcb86b892092b98f8104f0fb068ed2f91a1d16fa3d38",
+      "bytes": 407084,
+      "duration_seconds": 8.48
+    },
+    {
+      "filename": "125_2.5_bits-2__02-single-retake-finalcheck-b.wav",
+      "sha256": "f524347ac65a789228d584a9257b26105be7319bdb28ffc39deebebae47b5153",
+      "bytes": 468044,
+      "duration_seconds": 9.75
+    }
+  ],
+  "archive_structurally_valid": true
+}

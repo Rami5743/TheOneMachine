@@ -1,0 +1,22 @@
+{
+  "archive": "dialogue_5.1-5.3_en_retakes05.zip",
+  "sha256": "9da853f2abfd287a3b6a9dffbca5747b95a994f2979c9f55353c3595eb72004d",
+  "bytes": 189848,
+  "expected_count": 2,
+  "actual_count": 2,
+  "entries": [
+    {
+      "filename": "314_5.3_you-dont-count__01-single-retake-r3-a.wav",
+      "sha256": "adcc95c7f2986c24115e9685f5b7a2615aa5f7c7f9d3dc4b7dc1a77f31aae1be",
+      "bytes": 139244,
+      "duration_seconds": 2.9
+    },
+    {
+      "filename": "314_5.3_you-dont-count__01-single-retake-r3-b.wav",
+      "sha256": "efafd96e6d40419aa821cb673eab7f650619052bb910cf3cefa5c902f115e1db",
+      "bytes": 119564,
+      "duration_seconds": 2.49
+    }
+  ],
+  "archive_structurally_valid": true
+}
