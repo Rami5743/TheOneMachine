@@ -1,0 +1,242 @@
+[
+  {
+    "filename": "266_5.1_we-will-demonstrate__01-single.wav",
+    "text": "We'll need to demonstrate what our machine can do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b897f41788fed27a6d17f5894c3877379aa9c497c2a726eb84de72b3b9e0b414",
+    "duration_seconds": 2.52
+  },
+  {
+    "filename": "266_5.1_we-will-demonstrate__02-single.wav",
+    "text": "You'll program it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cc38dc40ad1ca4ecd925435fb47700d20699a6a962add34474bb251f4425c8e8",
+    "duration_seconds": 1.46
+  },
+  {
+    "filename": "266_5.1_we-will-demonstrate__03-single.wav",
+    "text": "That means you'll write a sequence of instructions that lets this machine do all sorts of things.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "df16f0a2f0a03dcbc71177c30f34525ca5777718936a5570823ca6d3380775a2",
+    "duration_seconds": 5.55
+  },
+  {
+    "filename": "267_5.1_ibm-machines__01-single.wav",
+    "text": "A few months ago, IBM calculating machines arrived here.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a02a1cc90c1b20d8ca7e8b7aee2693b686f45daacc57e7f03354286c7edd6307",
+    "duration_seconds": 3.42
+  },
+  {
+    "filename": "267_5.1_ibm-machines__02-single.wav",
+    "text": "We'll show that our machine can do the same things, and more.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "09cc29b1f056a7a8e967a91cae320bde9d5a6651b064eed77a94b1366d28cd22",
+    "duration_seconds": 3.71
+  },
+  {
+    "filename": "268_5.1_babbage-lovelace__01-single.wav",
+    "text": "More than a hundred years ago, Charles Babbage and Ada Lovelace imagined a machine like ours.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2279e3739a00ae3a9aaa7fb4028ae22c881ddb380ce68dc8e28ceb30e8e65230",
+    "duration_seconds": 7.24
+  },
+  {
+    "filename": "268_5.1_babbage-lovelace__02-single.wav",
+    "text": "They couldn't build it back then, but they could write programs for it and imagine how they would work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6c070d9d81f141c79cc7ee9f760ff36ed2e1671a29983dc931f3a67aa0ae3937",
+    "duration_seconds": 5.35
+  },
+  {
+    "filename": "268_5.1_babbage-lovelace__03-single.wav",
+    "text": "They understood that one of the great advantages of a machine over a person is that the machine can do the same operation over and over again without getting tired and without making mistakes.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3feafd518466018f4d77cfac26b91f943111a55d3c5b77f51f22f121f7ef165d",
+    "duration_seconds": 12.91
+  },
+  {
+    "filename": "269_5.1_jump-back-loop__01-single.wav",
+    "text": "For us, the way to make the machine carry out the same sequence of instructions over and over is to jump, at the end of the sequence, back to the start of the sequence.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "715c11df6fba8f85454c24ddab5c8dec77ba1eaf668fa073c7458cf4e1dad71c",
+    "duration_seconds": 12.06
+  },
+  {
+    "filename": "269_5.1_jump-back-loop__02-single.wav",
+    "text": "Then the machine will repeat the same instructions over and over, forever.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "36414ff6469747403410c27cae00cb886600d7f4defbf5da21ac0d223032f618",
+    "duration_seconds": 7.11
+  },
+  {
+    "filename": "269_5.1_jump-back-loop__03-single.wav",
+    "text": "Ada Lovelace called this a cycle.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f02de0b7fa6b832b63b82e3ccac331b7ed5ef38f93f2f7f6a3d9af2afd9fd4e1",
+    "duration_seconds": 3.0
+  },
+  {
+    "filename": "269_5.1_jump-back-loop__04-single.wav",
+    "text": "We'll call it a loop.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7f195a36ef6da521418bd53b2f1533a116576bd65089f947819eeb28f403fd13",
+    "duration_seconds": 1.85
+  },
+  {
+    "filename": "270_5.1_memory-changes__01-single.wav",
+    "text": "A lot of the time we don't really want the loop to do exactly the same thing every time, but rather a similar operation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "23e786e2ea2240aad01191eafcde45c99d0b83c8a68b1995ae4726f0a1b06d0f",
+    "duration_seconds": 8.96
+  },
+  {
+    "filename": "270_5.1_memory-changes__02-single.wav",
+    "text": "That's a bit of a problem, because we can't change the instructions we gave the computer after we've run it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "66266bd77bdd46cd4dd2cdb3675a1636c96c3684f4806351c14707aaa9978ae8",
+    "duration_seconds": 7.53
+  },
+  {
+    "filename": "270_5.1_memory-changes__03-single.wav",
+    "text": "But the computer's operations change what's in its memory, and so each time the instructions act on different things and can lead to different results, so in practice we can get something new every time the loop goes around.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c359ba4af96cde34e1ff6a91593db3f3df0c9e43fa18355b32ae4399c7642a65",
+    "duration_seconds": 15.04
+  },
+  {
+    "filename": "271_5.1_conditional-jump__01-single.wav",
+    "text": "A lot of the time we don't really want the loop to go on forever.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bffed28cc2a6701aeb0ff601249dec2bec57c3db8fd397fec83d8ed0cd69931a",
+    "duration_seconds": 4.13
+  },
+  {
+    "filename": "271_5.1_conditional-jump__02-single.wav",
+    "text": "So instead of jumping from the end of the loop back to its start, we can do a conditional jump.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d7de3736c689750828dd029e566a2dccd4e2190fdecb28a758aefa135826b6da",
+    "duration_seconds": 6.49
+  },
+  {
+    "filename": "271_5.1_conditional-jump__03-single.wav",
+    "text": "We'll check a certain condition and jump to the start of the loop only if it holds.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8555224810a27c4c30503a35a36dea647961cfad2c9e42d3ce4f8959cea602b9",
+    "duration_seconds": 5.11
+  },
+  {
+    "filename": "271_5.1_conditional-jump__04-single.wav",
+    "text": "If not, we'll move on, and that way we'll end the loop.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f45026ed14e7364e5e3ef33c53c686974e3c48ca903623129a616d334e3a61c5",
+    "duration_seconds": 4.23
+  },
+  {
+    "filename": "271_5.1_conditional-jump__05-single.wav",
+    "text": "That means the loop will actually run a certain number of times, and then the program will continue.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "713590a1d68086e22061bcd60b2a4240e7d655f17ba1c5ffdc1a29f6721c5e47",
+    "duration_seconds": 6.26
+  },
+  {
+    "filename": "272_5.1_why-loops__01-single.wav",
+    "text": "You'll see that with loops you can do quite a few calculations that would otherwise be much harder to do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e804a5845697de01174a5a9d7fcee38c4e430d70f41af2c143b1fc46208eae87",
+    "duration_seconds": 7.01
+  },
+  {
+    "filename": "272_5.1_why-loops__02-single.wav",
+    "text": "For example, you already wrote a program that multiplies a number by 8.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "442a0ec1748fdf7c2393ce76237b50e7c5d98588250bf90c3b0a892d5b0e9a6e",
+    "duration_seconds": 5.06
+  },
+  {
+    "filename": "272_5.1_why-loops__03-single.wav",
+    "text": "For that, you had to repeat the same instruction 8 times.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "676f20d74f2b627f23bae874ab40c225a59b9e3b164e37fe0c27f8fa637267b3",
+    "duration_seconds": 4.8
+  },
+  {
+    "filename": "272_5.1_why-loops__04-single.wav",
+    "text": "But what if you had to multiply by a bigger number, say 1017?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a68949be93dd61d9fb92fb0e1e3ef22c72d8583f8101e682c8049ada5316325c",
+    "duration_seconds": 5.67
+  },
+  {
+    "filename": "272_5.1_why-loops__05-single.wav",
+    "text": "Would you have to write a program with 1017 identical lines?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "38e95c6ac49d978a173fc335f3c7d87955036747099d23802484580d0c5273b7",
+    "duration_seconds": 4.72
+  },
+  {
+    "filename": "272_5.1_why-loops__06-single.wav",
+    "text": "What if you didn't know in advance what you had to multiply by, and instead it was another piece of data that someone feeds into the computer?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b1b10d2951d386352c21481fbc6c11ae3de9396592d85b4cf5573fc97382ed2b",
+    "duration_seconds": 8.33
+  },
+  {
+    "filename": "272_5.1_why-loops__07-single.wav",
+    "text": "After all, you don't want to change the program every time the data changes.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bf9155ff85ddc2a3f59a9ebde0262830d8d37114a27305b93d85da53212f5e7b",
+    "duration_seconds": 4.87
+  },
+  {
+    "filename": "272_5.1_why-loops__08-single.wav",
+    "text": "That's exactly where loops can help you.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8faa3a26c2a3d53812c19f7412a9bb766cbca46fb3c0540c5e8689d91047a979",
+    "duration_seconds": 2.23
+  },
+  {
+    "filename": "273_5.1_reset-keeps-memory__01-single.wav",
+    "text": "One last thing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3ceefbf5b2afd349d9f4d3a756898137efb3e58f727e9bb69d1fe60501a7c591",
+    "duration_seconds": 1.08
+  },
+  {
+    "filename": "273_5.1_reset-keeps-memory__02-single.wav",
+    "text": "Notice that when we connect the reset, the memory and the registers aren't erased.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "94d31864dbfa1cfbc5a13455682c9ed8948d33f11a7efb5cac65010c752b8348",
+    "duration_seconds": 4.67
+  }
+]
