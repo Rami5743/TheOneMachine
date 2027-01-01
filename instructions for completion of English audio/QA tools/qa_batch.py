@@ -158,19 +158,33 @@ def assess(m,asr,text):
   add('candidate' if same else 'uncertain','both_asr_same_mismatch' if same else 'both_asr_mismatch','Independent transcriptions do not match source')
  return flags
 def main():
- p=argparse.ArgumentParser();p.add_argument('archive');p.add_argument('spec');p.add_argument('out');p.add_argument('--prior',action='append',default=[]);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('archive');p.add_argument('spec');p.add_argument('out');p.add_argument('--prior',action='append',default=[]);p.add_argument('--vosk',help='Local Vosk model directory; use offline Whisper base.en + unconstrained Vosk instead of Whisper base.en + tiny.en');a=p.parse_args()
  from faster_whisper import WhisperModel
  zpath=P(a.archive);spec=expected_map(a.spec);z=zipfile.ZipFile(zpath);names=z.namelist();missing=set(spec)-set(names);extra=set(names)-set(spec);dup=[n for n,c in collections.Counter(names).items() if c>1]
  if missing or extra or dup or z.testzip():raise ValueError(f'Invalid archive missing {missing} extra {extra} dup {dup}')
  models={};errors={}
- for k in ['base.en','tiny.en']:
-  try:models[k]=WhisperModel(k,device='cpu',compute_type='int8',download_root=os.environ.get('ENGLISH_MODELS','english-models'),cpu_threads=3)
+ for k in (['base.en'] if a.vosk else ['base.en','tiny.en']):
+  try:models[k]=WhisperModel(k,device='cpu',compute_type='int8',download_root=os.environ.get('ENGLISH_MODELS','english-models'),local_files_only=bool(a.vosk),cpu_threads=3)
   except Exception as e:errors[k]=str(e)
+ if a.vosk:
+  from vosk import Model,KaldiRecognizer,SetLogLevel
+  from scipy.signal import resample_poly
+  SetLogLevel(-1)
+  models['vosk-en-us']=Model(a.vosk)
  if len(models)<2:raise RuntimeError('Dual ASR not available: '+str(errors))
  entries=[]
  for fn,row in spec.items():
   b=z.read(fn);x,sr=wav_read(b);m=metrics(x,sr,row['text']);asr={}
   for name,model in models.items():
+   if name=='vosk-en-us':
+    rec=KaldiRecognizer(model,16000);rec.SetWords(True);parts=[]
+    pcm=np.clip(np.round(resample_poly(x.astype(np.float64)*32768,2,3)),-32768,32767).astype('<i2')
+    for j in range(0,len(pcm),4000):
+     if rec.AcceptWaveform(pcm[j:j+4000].tobytes()):parts.append(json.loads(rec.Result()))
+    parts.append(json.loads(rec.FinalResult()))
+    transcript=' '.join(v.get('text','') for v in parts).strip()
+    asr[name]=dict(compare_row(row,transcript),transcript=transcript,segments=[w for v in parts for w in v.get('result',[])])
+    continue
    # resample for direct 16k audio; preserve waveform and punctuation; no prompt leakage.
    samples=np.interp(np.arange(0,len(x),sr/16000),np.arange(len(x)),x).astype(np.float32)
    segments,_=model.transcribe(samples,language='en',beam_size=3,temperature=0,condition_on_previous_text=False,vad_filter=False)
