@@ -1,0 +1,33 @@
+Generate 8 actual independent whole-sentence WAV takes with Gemini TTS Erinome only, 24 kHz PCM16 mono, flat ZIP narrator_en_retakes22.zip in existing private narrator_en folder; no overwrite or permission change. Natural conversational voice. Verify count, real link, SHA-256. Read only the exact source content below or its pronunciation-equivalent explicit rendering. Do not read directions.
+
+tasks-10_027__01-single-retake-r2-a.wav
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Pronounce these binary codes digit by digit: 000 = zero zero zero, 011 = zero one one. Read the leading list item number naturally before its own item, not as part of the previous sentence. Exact binary-code reading overrides general decimal guidance: 000 = zero zero zero, 011 = zero one one; all other quantities keep natural decimal pronunciation. Use synthesis text “One. Addresses zero zero zero to zero one one are the four registers of oh ports.” Only the word oh before ports, no I sound. Independent take a. Read exact source meaning only; no additional words.
+Exact English source: 1. Addresses 000 to 011 are the four registers of OPorts.
+
+tasks-10_027__01-single-retake-r2-b.wav
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Pronounce these binary codes digit by digit: 000 = zero zero zero, 011 = zero one one. Read the leading list item number naturally before its own item, not as part of the previous sentence. Exact binary-code reading overrides general decimal guidance: 000 = zero zero zero, 011 = zero one one; all other quantities keep natural decimal pronunciation. Use synthesis text “One. Addresses zero zero zero to zero one one are the four registers of oh ports.” Only the word oh before ports, no I sound. Independent take b. Read exact source meaning only; no additional words.
+Exact English source: 1. Addresses 000 to 011 are the four registers of OPorts.
+
+tasks-7_043__05-single-retake-r4-a.wav
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Use letter names “Z R” and “en gee” in synthesis input only, clearly distinct, not the words and G. Keep result singular; use ordinary short pauses around labels, max 0.7 seconds. Independent take a. Read exact source meaning only; no additional words.
+Exact English source: The JmpCnt also receives the two bits from the ALU that give the relevant information about the result of the computation: zr - did it come out 0 ng - did it come out negative The card's output is one bit that says whether to jump.
+
+tasks-7_043__05-single-retake-r4-b.wav
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Use letter names “Z R” and “en gee” in synthesis input only, clearly distinct, not the words and G. Keep result singular; use ordinary short pauses around labels, max 0.7 seconds. Independent take b. Read exact source meaning only; no additional words.
+Exact English source: The JmpCnt also receives the two bits from the ALU that give the relevant information about the result of the computation: zr - did it come out 0 ng - did it come out negative The card's output is one bit that says whether to jump.
+
+tasks-8_007__01-single-retake-r4-a.wav
+Unspoken direction: Clear matter-of-fact clarification/warning; do not whisper or dramatize. Use phonetic synthesis spellings “kahnt” and “kahnt zero” for Cont and Cont0; short vowel, one syllable, nasal n before final t, no additional vowel or spelling letters. Independent take a. Read exact source meaning only; no additional words.
+Exact English source: Notice that the Cont needs more information than the Cont0 needed.
+
+tasks-8_007__01-single-retake-r4-b.wav
+Unspoken direction: Clear matter-of-fact clarification/warning; do not whisper or dramatize. Use phonetic synthesis spellings “kahnt” and “kahnt zero” for Cont and Cont0; short vowel, one syllable, nasal n before final t, no additional vowel or spelling letters. Independent take b. Read exact source meaning only; no additional words.
+Exact English source: Notice that the Cont needs more information than the Cont0 needed.
+
+hints-2_038__01-single-retake-r2-a.wav
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Keep fullAdder as “full adder”. Read “I’ll send its sum” as three separate words, an audible /ts/ at the end of its and /m/ at end of sum; “sum bus” are two separate words. No artificial gap. Independent take a. Read exact source meaning only; no additional words.
+Exact English source: I'll do the addition for the next digit: a fullAdder that adds the next two digits with the previous carry, and I'll send its sum to the next digit of the sum bus.
+
+hints-2_038__01-single-retake-r2-b.wav
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Keep fullAdder as “full adder”. Read “I’ll send its sum” as three separate words, an audible /ts/ at the end of its and /m/ at end of sum; “sum bus” are two separate words. No artificial gap. Independent take b. Read exact source meaning only; no additional words.
+Exact English source: I'll do the addition for the next digit: a fullAdder that adds the next two digits with the previous carry, and I'll send its sum to the next digit of the sum bus.

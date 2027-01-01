@@ -1,0 +1,84 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes19.zip": {
+    "tasks-7_043__05-single-retake-r3-a.wav": {
+      "frames": 346,
+      "p10": 135.6,
+      "median": 163.3,
+      "p90": 222.2,
+      "range_semitones": 8.6,
+      "voiced_high_ratio": 0.058
+    },
+    "tasks-7_043__05-single-retake-r3-b.wav": {
+      "frames": 331,
+      "p10": 140.4,
+      "median": 170.2,
+      "p90": 266.7,
+      "range_semitones": 11.1,
+      "voiced_high_ratio": 0.202
+    },
+    "tasks-7_051__01-single-retake-r3-a.wav": {
+      "frames": 185,
+      "p10": 135.6,
+      "median": 163.3,
+      "p90": 266.7,
+      "range_semitones": 11.7,
+      "voiced_high_ratio": 0.189
+    },
+    "tasks-7_051__01-single-retake-r3-b.wav": {
+      "frames": 168,
+      "p10": 153.8,
+      "median": 200.0,
+      "p90": 266.7,
+      "range_semitones": 9.5,
+      "voiced_high_ratio": 0.232
+    },
+    "tasks-8_005__01-single-retake-r3-a.wav": {
+      "frames": 205,
+      "p10": 148.1,
+      "median": 170.2,
+      "p90": 219.8,
+      "range_semitones": 6.8,
+      "voiced_high_ratio": 0.088
+    },
+    "tasks-8_005__01-single-retake-r3-b.wav": {
+      "frames": 207,
+      "p10": 163.3,
+      "median": 205.1,
+      "p90": 285.7,
+      "range_semitones": 9.7,
+      "voiced_high_ratio": 0.314
+    },
+    "tasks-8_007__01-single-retake-r3-a.wav": {
+      "frames": 88,
+      "p10": 132.7,
+      "median": 181.8,
+      "p90": 263.4,
+      "range_semitones": 11.9,
+      "voiced_high_ratio": 0.148
+    },
+    "tasks-8_007__01-single-retake-r3-b.wav": {
+      "frames": 104,
+      "p10": 150.9,
+      "median": 222.2,
+      "p90": 296.3,
+      "range_semitones": 11.7,
+      "voiced_high_ratio": 0.413
+    },
+    "tasks-8_022__03-single-retake-r2-a.wav": {
+      "frames": 265,
+      "p10": 135.6,
+      "median": 181.8,
+      "p90": 285.7,
+      "range_semitones": 12.9,
+      "voiced_high_ratio": 0.264
+    },
+    "tasks-8_022__03-single-retake-r2-b.wav": {
+      "frames": 287,
+      "p10": 140.4,
+      "median": 186.0,
+      "p90": 261.5,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.226
+    }
+  }
+}
