@@ -46,5 +46,29 @@
     "selected_member": "104_2.4_vn-done__01-single-retake-r2-b.wav",
     "sha256": "22bcb1ae4871e8bc077d989f5523187dc113b31944e5d7a69ab6f805dba683ca",
     "reason": "Both ASRs recognized Ah and exact content after two retake rounds. Independent pitch screen still flags elevated delivery, especially the interjection, so mark tone uncertain rather than reading text failure."
+  },
+  "119_2.5_workshop-vn__03-single.wav": {
+    "status": "uncertain",
+    "selected_member": "119_2.5_workshop-vn__03-single.wav",
+    "sha256": "1390f1188e33d335f0a21c9638748e9a2110eee5a816c5af45fb437df7353c53",
+    "reason": "Original has full going to recognized by base and no acoustic flags. Both ASRs vary on Bohr (boy/bore); later takes retain the same mismatch after explicit phonetic guidance. Name pronunciation remains uncertain."
+  },
+  "127_2.5_bits-4__04-single.wav": {
+    "status": "uncertain",
+    "selected_member": "127_2.5_bits-4__04-single.wav",
+    "sha256": "8e9e28dadce8d4cc75367eabe74f1e94c85309fa63e82ccc1e56586ad42d6227",
+    "reason": "All versions recognize correct number and other words. ASR repeatedly hears which we'll instead of which will; reduced vowel ambiguity persists after two explicit retake rounds. Original has the smallest pitch spread of the compared versions."
+  },
+  "128_2.5_bits-5__03-single.wav": {
+    "status": "pass",
+    "selected_member": "128_2.5_bits-5__03-single.wav",
+    "sha256": "2ba6ad7923f634a062c7c332c7fb43847eb1d9f230366ad3cfd26d88cd9b1aa9",
+    "reason": "Both ASRs recognize the same digits and surrounding words. The competing transcription 032 vs 0.32 recurs across takes in leading-zero context, without recognition of a spoken extra point; this is number serialization ambiguity rather than evidence of a wrong number. Original has no pitch flags."
+  },
+  "136_2.5_farewell__05-single.wav": {
+    "status": "uncertain",
+    "selected_member": "136_2.5_farewell__05-single-retake-r2-b.wav",
+    "sha256": "13ba9e6d4e5079a855dbbb284a8aed36006f1a16541e1e1c51ad46ab91aec990",
+    "reason": "Explicit NEELS in two second-round alternatives; both ASRs preserved context but produced nails or needles. This take avoids the intrusive consonant transcription and has no acoustic flags; vowel of proper name remains uncertain."
   }
 }

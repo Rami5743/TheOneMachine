@@ -1,0 +1,3304 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.5_en_retakes06.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.5_en/dialogue_2.5_en_retakes06.zip",
+  "archive_sha256": "f3e10f7ff6c356ac5e9072b2fe826ae54232608e4d30da3df442caeb91cb95fb",
+  "spec": "dialogue_2.5_en_retakes06-generation.json",
+  "spec_sha256": "f3eb0d12af7c98204815b2bc2227ea939b2d5ef9ae19c36797caeb50da74e446",
+  "expected_count": 8,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "119_2.5_workshop-vn__03-single-retake-r2-a.wav",
+      "text": "I'm going to meet Niels Bohr now.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "119_2.5_workshop-vn"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"I'm gonna meet Neil's boy now.\"; tiny: \"I'm gonna meet Neil's bore now.\". Expected: \"I'm going to meet Niels Bohr now.\"."
+        }
+      ],
+      "sha256": "ba3697f6c224d95f94e91fadcf1d56b024d6624512c72cb8f92c50125f75d5fd",
+      "bytes": 102764,
+      "metrics": {
+        "duration_seconds": 2.14,
+        "active_span_seconds": 1.84,
+        "active_seconds": 1.63,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.12,
+        "interior_silences": [
+          {
+            "start": 0.49,
+            "duration": 0.12
+          },
+          {
+            "start": 1.33,
+            "duration": 0.07
+          },
+          {
+            "start": 1.86,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -4.1552,
+        "rms_dbfs": -19.0654,
+        "speech_span_rms_dbfs": -18.4095,
+        "activity_threshold_dbfs": -41.4949,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 106.9589,
+          "median": 153.8462,
+          "p90": 241.7112,
+          "p90_p10_semitones": 14.1147,
+          "frames": 72,
+          "contour_approx": [
+            [
+              0.1,
+              115.942
+            ],
+            [
+              0.12,
+              125.0
+            ],
+            [
+              0.14,
+              137.931
+            ],
+            [
+              0.16,
+              148.1481
+            ],
+            [
+              0.18,
+              160.0
+            ],
+            [
+              0.2,
+              170.2128
+            ],
+            [
+              0.22,
+              181.8182
+            ],
+            [
+              0.24,
+              190.4762
+            ],
+            [
+              0.26,
+              200.0
+            ],
+            [
+              0.28,
+              210.5263
+            ],
+            [
+              0.3,
+              216.2162
+            ],
+            [
+              0.32,
+              222.2222
+            ],
+            [
+              0.34,
+              222.2222
+            ],
+            [
+              0.36,
+              228.5714
+            ],
+            [
+              0.38,
+              228.5714
+            ],
+            [
+              0.4,
+              228.5714
+            ],
+            [
+              0.42,
+              222.2222
+            ],
+            [
+              0.44,
+              216.2162
+            ],
+            [
+              0.46,
+              205.1282
+            ],
+            [
+              0.62,
+              186.0465
+            ],
+            [
+              0.64,
+              186.0465
+            ],
+            [
+              0.66,
+              200.0
+            ],
+            [
+              0.68,
+              216.2162
+            ],
+            [
+              0.7,
+              235.2941
+            ],
+            [
+              0.72,
+              250.0
+            ],
+            [
+              0.74,
+              266.6667
+            ],
+            [
+              0.76,
+              275.8621
+            ],
+            [
+              0.78,
+              266.6667
+            ],
+            [
+              0.8,
+              258.0645
+            ],
+            [
+              0.82,
+              250.0
+            ],
+            [
+              0.84,
+              242.4242
+            ],
+            [
+              0.86,
+              242.4242
+            ],
+            [
+              0.88,
+              235.2941
+            ],
+            [
+              0.9,
+              228.5714
+            ],
+            [
+              0.92,
+              222.2222
+            ],
+            [
+              0.94,
+              216.2162
+            ],
+            [
+              0.96,
+              190.4762
+            ],
+            [
+              0.98,
+              166.6667
+            ],
+            [
+              1.0,
+              129.0323
+            ],
+            [
+              1.02,
+              106.6667
+            ],
+            [
+              1.06,
+              137.931
+            ],
+            [
+              1.08,
+              148.1481
+            ],
+            [
+              1.1,
+              145.4545
+            ],
+            [
+              1.12,
+              148.1481
+            ],
+            [
+              1.14,
+              153.8462
+            ],
+            [
+              1.16,
+              153.8462
+            ],
+            [
+              1.18,
+              150.9434
+            ],
+            [
+              1.2,
+              150.9434
+            ],
+            [
+              1.22,
+              153.8462
+            ],
+            [
+              1.24,
+              148.1481
+            ],
+            [
+              1.26,
+              140.3509
+            ],
+            [
+              1.28,
+              126.9841
+            ],
+            [
+              1.3,
+              109.589
+            ],
+            [
+              1.42,
+              119.403
+            ],
+            [
+              1.44,
+              117.6471
+            ],
+            [
+              1.46,
+              119.403
+            ],
+            [
+              1.48,
+              123.0769
+            ],
+            [
+              1.5,
+              131.1475
+            ],
+            [
+              1.52,
+              137.931
+            ],
+            [
+              1.54,
+              137.931
+            ],
+            [
+              1.56,
+              135.5932
+            ],
+            [
+              1.58,
+              131.1475
+            ],
+            [
+              1.6,
+              125.0
+            ],
+            [
+              1.62,
+              117.6471
+            ],
+            [
+              1.64,
+              103.8961
+            ],
+            [
+              1.66,
+              98.7654
+            ],
+            [
+              1.68,
+              93.0233
+            ],
+            [
+              1.7,
+              82.4742
+            ],
+            [
+              1.74,
+              80.0
+            ],
+            [
+              1.76,
+              75.4717
+            ],
+            [
+              1.8,
+              76.9231
+            ],
+            [
+              1.9,
+              216.2162
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8675,
+        "approx_words_per_second": 4.3478
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 4,
+          "similarity": 0.5,
+          "word_error_rate": 0.5,
+          "expected_tokens": [
+            "i",
+            "am",
+            "going",
+            "to",
+            "meet",
+            "niels",
+            "bohr",
+            "now"
+          ],
+          "asr_tokens": [
+            "i",
+            "am",
+            "gonna",
+            "meet",
+            "neil's",
+            "boy",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "going",
+              "asr": null,
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "gonna",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "neil's",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "bohr",
+              "asr": "boy",
+              "pos": 6
+            }
+          ],
+          "transcript": "I'm gonna meet Neil's boy now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.4028,
+              "no_speech_prob": 0.0045
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 4,
+          "similarity": 0.5,
+          "word_error_rate": 0.5,
+          "expected_tokens": [
+            "i",
+            "am",
+            "going",
+            "to",
+            "meet",
+            "niels",
+            "bohr",
+            "now"
+          ],
+          "asr_tokens": [
+            "i",
+            "am",
+            "gonna",
+            "meet",
+            "neil's",
+            "bore",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "going",
+              "asr": null,
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "gonna",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "neil's",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "bohr",
+              "asr": "bore",
+              "pos": 6
+            }
+          ],
+          "transcript": "I'm gonna meet Neil's bore now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.4515,
+              "no_speech_prob": 0.0451
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "119_2.5_workshop-vn__03-single-retake-r2-b.wav",
+      "text": "I'm going to meet Niels Bohr now.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "119_2.5_workshop-vn"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"I'm gonna meet Neil's boy now.\"; tiny: \"I'm gonna meet Neil's bore now.\". Expected: \"I'm going to meet Niels Bohr now.\"."
+        }
+      ],
+      "sha256": "bf6150c9f823d502e3a01266b286d2922341bc2eb3b00266ca0a76443711f3e2",
+      "bytes": 93164,
+      "metrics": {
+        "duration_seconds": 1.94,
+        "active_span_seconds": 1.68,
+        "active_seconds": 1.54,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 1.15,
+            "duration": 0.08
+          },
+          {
+            "start": 0.73,
+            "duration": 0.04
+          },
+          {
+            "start": 0.11,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -4.0039,
+        "rms_dbfs": -19.6189,
+        "speech_span_rms_dbfs": -18.994,
+        "activity_threshold_dbfs": -42.2374,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 74.351,
+          "median": 91.954,
+          "p90": 108.1081,
+          "p90_p10_semitones": 6.4806,
+          "frames": 55,
+          "contour_approx": [
+            [
+              0.14,
+              90.9091
+            ],
+            [
+              0.16,
+              95.2381
+            ],
+            [
+              0.18,
+              97.561
+            ],
+            [
+              0.2,
+              97.561
+            ],
+            [
+              0.22,
+              101.2658
+            ],
+            [
+              0.24,
+              101.2658
+            ],
+            [
+              0.26,
+              101.2658
+            ],
+            [
+              0.28,
+              106.6667
+            ],
+            [
+              0.3,
+              108.1081
+            ],
+            [
+              0.32,
+              108.1081
+            ],
+            [
+              0.34,
+              103.8961
+            ],
+            [
+              0.36,
+              96.3855
+            ],
+            [
+              0.38,
+              103.8961
+            ],
+            [
+              0.4,
+              106.6667
+            ],
+            [
+              0.42,
+              102.5641
+            ],
+            [
+              0.44,
+              97.561
+            ],
+            [
+              0.46,
+              103.8961
+            ],
+            [
+              0.48,
+              100.0
+            ],
+            [
+              0.5,
+              91.954
+            ],
+            [
+              0.52,
+              95.2381
+            ],
+            [
+              0.54,
+              95.2381
+            ],
+            [
+              0.56,
+              96.3855
+            ],
+            [
+              0.58,
+              93.0233
+            ],
+            [
+              0.6,
+              89.8876
+            ],
+            [
+              0.62,
+              88.8889
+            ],
+            [
+              0.64,
+              89.8876
+            ],
+            [
+              0.66,
+              91.954
+            ],
+            [
+              0.68,
+              81.6327
+            ],
+            [
+              0.7,
+              258.0645
+            ],
+            [
+              0.8,
+              81.6327
+            ],
+            [
+              0.82,
+              82.4742
+            ],
+            [
+              0.84,
+              82.4742
+            ],
+            [
+              0.86,
+              83.3333
+            ],
+            [
+              0.88,
+              83.3333
+            ],
+            [
+              0.9,
+              83.3333
+            ],
+            [
+              0.92,
+              83.3333
+            ],
+            [
+              0.94,
+              81.6327
+            ],
+            [
+              0.96,
+              79.2079
+            ],
+            [
+              0.98,
+              79.2079
+            ],
+            [
+              1.0,
+              79.2079
+            ],
+            [
+              1.02,
+              79.2079
+            ],
+            [
+              1.04,
+              76.1905
+            ],
+            [
+              1.06,
+              74.0741
+            ],
+            [
+              1.08,
+              77.6699
+            ],
+            [
+              1.1,
+              74.7664
+            ],
+            [
+              1.26,
+              75.4717
+            ],
+            [
+              1.28,
+              347.8261
+            ],
+            [
+              1.3,
+              68.9655
+            ],
+            [
+              1.32,
+              69.5652
+            ],
+            [
+              1.34,
+              421.0526
+            ],
+            [
+              1.46,
+              65.0407
+            ],
+            [
+              1.48,
+              63.4921
+            ],
+            [
+              1.5,
+              64.0
+            ],
+            [
+              1.72,
+              400.0
+            ],
+            [
+              1.74,
+              380.9524
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6962,
+        "approx_words_per_second": 4.7619
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 4,
+          "similarity": 0.5,
+          "word_error_rate": 0.5,
+          "expected_tokens": [
+            "i",
+            "am",
+            "going",
+            "to",
+            "meet",
+            "niels",
+            "bohr",
+            "now"
+          ],
+          "asr_tokens": [
+            "i",
+            "am",
+            "gonna",
+            "meet",
+            "neil's",
+            "boy",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "going",
+              "asr": null,
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "gonna",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "neil's",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "bohr",
+              "asr": "boy",
+              "pos": 6
+            }
+          ],
+          "transcript": "I'm gonna meet Neil's boy now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.4449,
+              "no_speech_prob": 0.004
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 4,
+          "similarity": 0.5,
+          "word_error_rate": 0.5,
+          "expected_tokens": [
+            "i",
+            "am",
+            "going",
+            "to",
+            "meet",
+            "niels",
+            "bohr",
+            "now"
+          ],
+          "asr_tokens": [
+            "i",
+            "am",
+            "gonna",
+            "meet",
+            "neil's",
+            "bore",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "going",
+              "asr": null,
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "gonna",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "neil's",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "bohr",
+              "asr": "bore",
+              "pos": 6
+            }
+          ],
+          "transcript": "I'm gonna meet Neil's bore now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.4128,
+              "no_speech_prob": 0.0203
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "127_2.5_bits-4__04-single-retake-r2-a.wav",
+      "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "127_2.5_bits-4"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 19.1 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\". Expected: 'But with 16 bits you can represent 64,000 numbers, which will do just fine for now.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "27cf3e05ee36f543c6861555e9731cb144fddce995ce14abb29c0d3b32c529c7",
+      "bytes": 311564,
+      "metrics": {
+        "duration_seconds": 6.49,
+        "active_span_seconds": 6.27,
+        "active_seconds": 5.38,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.2,
+        "interior_silences": [
+          {
+            "start": 4.72,
+            "duration": 0.2
+          },
+          {
+            "start": 1.68,
+            "duration": 0.19
+          },
+          {
+            "start": 0.11,
+            "duration": 0.08
+          },
+          {
+            "start": 5.03,
+            "duration": 0.06
+          },
+          {
+            "start": 1.46,
+            "duration": 0.05
+          }
+        ],
+        "peak_dbfs": -2.0323,
+        "rms_dbfs": -20.1357,
+        "speech_span_rms_dbfs": -19.9859,
+        "activity_threshold_dbfs": -42.7166,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 94.902,
+          "median": 135.5932,
+          "p90": 285.7143,
+          "p90_p10_semitones": 19.0808,
+          "frames": 168,
+          "contour_approx": [
+            [
+              0.16,
+              88.8889
+            ],
+            [
+              0.26,
+              380.9524
+            ],
+            [
+              0.34,
+              421.0526
+            ],
+            [
+              0.6,
+              186.0465
+            ],
+            [
+              0.68,
+              133.3333
+            ],
+            [
+              0.98,
+              166.6667
+            ],
+            [
+              1.06,
+              145.4545
+            ],
+            [
+              1.14,
+              112.6761
+            ],
+            [
+              1.26,
+              235.2941
+            ],
+            [
+              1.36,
+              275.8621
+            ],
+            [
+              1.9,
+              195.122
+            ],
+            [
+              1.98,
+              153.8462
+            ],
+            [
+              2.12,
+              190.4762
+            ],
+            [
+              2.2,
+              170.2128
+            ],
+            [
+              2.32,
+              205.1282
+            ],
+            [
+              2.4,
+              140.3509
+            ],
+            [
+              2.48,
+              133.3333
+            ],
+            [
+              2.56,
+              133.3333
+            ],
+            [
+              2.9,
+              145.4545
+            ],
+            [
+              3.12,
+              148.1481
+            ],
+            [
+              3.2,
+              123.0769
+            ],
+            [
+              3.4,
+              123.0769
+            ],
+            [
+              3.48,
+              117.6471
+            ],
+            [
+              3.56,
+              112.6761
+            ],
+            [
+              3.8,
+              106.6667
+            ],
+            [
+              3.88,
+              108.1081
+            ],
+            [
+              3.96,
+              94.1176
+            ],
+            [
+              4.06,
+              186.0465
+            ],
+            [
+              4.14,
+              190.4762
+            ],
+            [
+              4.22,
+              119.403
+            ],
+            [
+              4.3,
+              148.1481
+            ],
+            [
+              4.38,
+              153.8462
+            ],
+            [
+              4.92,
+              125.0
+            ],
+            [
+              5.0,
+              125.0
+            ],
+            [
+              5.36,
+              142.8571
+            ],
+            [
+              5.48,
+              296.2963
+            ],
+            [
+              5.56,
+              195.122
+            ],
+            [
+              5.64,
+              380.9524
+            ],
+            [
+              5.82,
+              131.1475
+            ],
+            [
+              5.9,
+              95.2381
+            ],
+            [
+              6.08,
+              86.0215
+            ],
+            [
+              6.16,
+              85.1064
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.75,
+        "approx_words_per_second": 2.8708
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9545,
+          "word_error_rate": 0.0476,
+          "expected_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "asr_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "we",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "we",
+              "pos": 15
+            }
+          ],
+          "transcript": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.8,
+              "avg_logprob": -0.2329,
+              "no_speech_prob": 0.0024
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9545,
+          "word_error_rate": 0.0476,
+          "expected_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "asr_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "we",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "we",
+              "pos": 15
+            }
+          ],
+          "transcript": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.4,
+              "avg_logprob": -0.264,
+              "no_speech_prob": 0.014
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "127_2.5_bits-4__04-single-retake-r2-b.wav",
+      "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "127_2.5_bits-4"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 21.4 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\". Expected: 'But with 16 bits you can represent 64,000 numbers, which will do just fine for now.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "1ef7ac28f728bea9b76c19b0b2449ae7ea67b2d8a8a1ee3b4e50d31b2323f62b",
+      "bytes": 288524,
+      "metrics": {
+        "duration_seconds": 6.01,
+        "active_span_seconds": 5.75,
+        "active_seconds": 5.06,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.25,
+        "interior_silences": [
+          {
+            "start": 4.3,
+            "duration": 0.25
+          },
+          {
+            "start": 1.51,
+            "duration": 0.13
+          },
+          {
+            "start": 2.14,
+            "duration": 0.05
+          },
+          {
+            "start": 3.03,
+            "duration": 0.05
+          },
+          {
+            "start": 1.29,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -1.1553,
+        "rms_dbfs": -17.431,
+        "speech_span_rms_dbfs": -17.239,
+        "activity_threshold_dbfs": -39.8103,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 96.6206,
+          "median": 160.0,
+          "p90": 333.3333,
+          "p90_p10_semitones": 21.4387,
+          "frames": 163,
+          "contour_approx": [
+            [
+              0.08,
+              166.6667
+            ],
+            [
+              0.16,
+              421.0526
+            ],
+            [
+              0.24,
+              126.9841
+            ],
+            [
+              0.5,
+              333.3333
+            ],
+            [
+              0.8,
+              205.1282
+            ],
+            [
+              0.88,
+              173.913
+            ],
+            [
+              0.96,
+              109.589
+            ],
+            [
+              1.04,
+              148.1481
+            ],
+            [
+              1.12,
+              242.4242
+            ],
+            [
+              1.24,
+              90.9091
+            ],
+            [
+              1.7,
+              242.4242
+            ],
+            [
+              1.78,
+              228.5714
+            ],
+            [
+              1.9,
+              347.8261
+            ],
+            [
+              1.98,
+              296.2963
+            ],
+            [
+              2.06,
+              133.3333
+            ],
+            [
+              2.22,
+              195.122
+            ],
+            [
+              2.3,
+              170.2128
+            ],
+            [
+              2.38,
+              186.0465
+            ],
+            [
+              2.46,
+              140.3509
+            ],
+            [
+              2.76,
+              166.6667
+            ],
+            [
+              2.96,
+              166.6667
+            ],
+            [
+              3.12,
+              153.8462
+            ],
+            [
+              3.2,
+              148.1481
+            ],
+            [
+              3.42,
+              133.3333
+            ],
+            [
+              3.52,
+              126.9841
+            ],
+            [
+              3.6,
+              137.931
+            ],
+            [
+              3.68,
+              123.0769
+            ],
+            [
+              3.76,
+              117.6471
+            ],
+            [
+              3.84,
+              108.1081
+            ],
+            [
+              3.92,
+              98.7654
+            ],
+            [
+              4.0,
+              86.0215
+            ],
+            [
+              4.58,
+              89.8876
+            ],
+            [
+              4.66,
+              242.4242
+            ],
+            [
+              4.8,
+              156.8627
+            ],
+            [
+              4.88,
+              275.8621
+            ],
+            [
+              4.96,
+              216.2162
+            ],
+            [
+              5.04,
+              156.8627
+            ],
+            [
+              5.12,
+              173.913
+            ],
+            [
+              5.38,
+              102.5641
+            ],
+            [
+              5.46,
+              91.954
+            ],
+            [
+              5.66,
+              83.3333
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7874,
+        "approx_words_per_second": 3.1304
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9545,
+          "word_error_rate": 0.0476,
+          "expected_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "asr_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "we",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "we",
+              "pos": 15
+            }
+          ],
+          "transcript": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.0,
+              "avg_logprob": -0.1982,
+              "no_speech_prob": 0.002
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9545,
+          "word_error_rate": 0.0476,
+          "expected_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "asr_tokens": [
+            "but",
+            "with",
+            "one",
+            "six",
+            "bits",
+            "you",
+            "can",
+            "represent",
+            "six",
+            "four",
+            "zero",
+            "zero",
+            "zero",
+            "numbers",
+            "which",
+            "we",
+            "will",
+            "do",
+            "just",
+            "fine",
+            "for",
+            "now"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "we",
+              "pos": 15
+            }
+          ],
+          "transcript": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.0,
+              "avg_logprob": -0.2286,
+              "no_speech_prob": 0.0135
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "128_2.5_bits-5__03-single-retake-r2-a.wav",
+      "text": "For example, writing zero thirty-two instead of thirty-two.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "128_2.5_bits-5"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'For example, writing 032 instead of 32.'; tiny: 'For example, writing 0.32 instead of 32.'. Expected: 'For example, writing zero thirty-two instead of thirty-two.'."
+        }
+      ],
+      "sha256": "b4f86913321df2716ed387b40773578c051ad9e15df319e81302f8158dd8d8d3",
+      "bytes": 219404,
+      "metrics": {
+        "duration_seconds": 4.57,
+        "active_span_seconds": 4.3,
+        "active_seconds": 3.57,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.34,
+        "interior_silences": [
+          {
+            "start": 0.81,
+            "duration": 0.34
+          },
+          {
+            "start": 2.98,
+            "duration": 0.26
+          },
+          {
+            "start": 2.54,
+            "duration": 0.05
+          },
+          {
+            "start": 3.82,
+            "duration": 0.03
+          },
+          {
+            "start": 4.11,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.9695,
+        "rms_dbfs": -19.1869,
+        "speech_span_rms_dbfs": -18.9225,
+        "activity_threshold_dbfs": -42.0094,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 100.1266,
+          "median": 160.0,
+          "p90": 274.9425,
+          "p90_p10_semitones": 17.4877,
+          "frames": 132,
+          "contour_approx": [
+            [
+              0.2,
+              258.0645
+            ],
+            [
+              0.26,
+              129.0323
+            ],
+            [
+              0.32,
+              266.6667
+            ],
+            [
+              0.38,
+              190.4762
+            ],
+            [
+              0.44,
+              115.942
+            ],
+            [
+              0.52,
+              90.9091
+            ],
+            [
+              0.7,
+              83.3333
+            ],
+            [
+              1.16,
+              126.9841
+            ],
+            [
+              1.24,
+              108.1081
+            ],
+            [
+              1.3,
+              115.942
+            ],
+            [
+              1.36,
+              125.0
+            ],
+            [
+              1.42,
+              121.2121
+            ],
+            [
+              1.48,
+              228.5714
+            ],
+            [
+              1.54,
+              102.5641
+            ],
+            [
+              1.6,
+              98.7654
+            ],
+            [
+              1.66,
+              119.403
+            ],
+            [
+              1.72,
+              285.7143
+            ],
+            [
+              1.78,
+              170.2128
+            ],
+            [
+              1.84,
+              177.7778
+            ],
+            [
+              1.9,
+              181.8182
+            ],
+            [
+              1.96,
+              190.4762
+            ],
+            [
+              2.02,
+              195.122
+            ],
+            [
+              2.08,
+              186.0465
+            ],
+            [
+              2.28,
+              156.8627
+            ],
+            [
+              2.34,
+              145.4545
+            ],
+            [
+              2.4,
+              133.3333
+            ],
+            [
+              2.46,
+              228.5714
+            ],
+            [
+              2.52,
+              186.0465
+            ],
+            [
+              2.72,
+              190.4762
+            ],
+            [
+              2.78,
+              142.8571
+            ],
+            [
+              2.84,
+              86.9565
+            ],
+            [
+              2.92,
+              84.2105
+            ],
+            [
+              3.26,
+              140.3509
+            ],
+            [
+              3.32,
+              148.1481
+            ],
+            [
+              3.52,
+              307.6923
+            ],
+            [
+              3.6,
+              181.8182
+            ],
+            [
+              3.66,
+              87.9121
+            ],
+            [
+              3.72,
+              145.4545
+            ],
+            [
+              3.88,
+              235.2941
+            ],
+            [
+              3.94,
+              160.0
+            ],
+            [
+              4.0,
+              153.8462
+            ],
+            [
+              4.06,
+              170.2128
+            ],
+            [
+              4.2,
+              210.5263
+            ],
+            [
+              4.26,
+              242.4242
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8148,
+        "approx_words_per_second": 2.3256
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "thirty",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "asr_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "three",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "thirty",
+              "asr": "three",
+              "pos": 4
+            }
+          ],
+          "transcript": "For example, writing 032 instead of 32.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.48,
+              "avg_logprob": -0.3655,
+              "no_speech_prob": 0.0063
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8182,
+          "word_error_rate": 0.2,
+          "expected_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "thirty",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "asr_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "point",
+            "three",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "point",
+              "pos": 4
+            },
+            {
+              "kind": "substitute",
+              "expected": "thirty",
+              "asr": "three",
+              "pos": 4
+            }
+          ],
+          "transcript": "For example, writing 0.32 instead of 32.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.56,
+              "avg_logprob": -0.4074,
+              "no_speech_prob": 0.0499
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "128_2.5_bits-5__03-single-retake-r2-b.wav",
+      "text": "For example, writing zero thirty-two instead of thirty-two.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "128_2.5_bits-5"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'For example, writing 0.32 instead of 32.'; tiny: 'For example, writing 032 instead of 32.'. Expected: 'For example, writing zero thirty-two instead of thirty-two.'."
+        }
+      ],
+      "sha256": "3d5766c1b35e5a5c5c7f9705daa6b0833de6d457e281349920f2505d6299e6da",
+      "bytes": 233324,
+      "metrics": {
+        "duration_seconds": 4.86,
+        "active_span_seconds": 4.6,
+        "active_seconds": 3.74,
+        "lead_seconds": 0.11,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.31,
+        "interior_silences": [
+          {
+            "start": 3.15,
+            "duration": 0.31
+          },
+          {
+            "start": 0.8,
+            "duration": 0.24
+          },
+          {
+            "start": 1.46,
+            "duration": 0.12
+          },
+          {
+            "start": 0.69,
+            "duration": 0.1
+          },
+          {
+            "start": 2.61,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -1.3957,
+        "rms_dbfs": -19.729,
+        "speech_span_rms_dbfs": -19.4903,
+        "activity_threshold_dbfs": -42.4121,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 96.6206,
+          "median": 140.3509,
+          "p90": 242.4242,
+          "p90_p10_semitones": 15.9256,
+          "frames": 133,
+          "contour_approx": [
+            [
+              0.2,
+              190.4762
+            ],
+            [
+              0.26,
+              177.7778
+            ],
+            [
+              0.32,
+              163.2653
+            ],
+            [
+              0.38,
+              222.2222
+            ],
+            [
+              0.44,
+              258.0645
+            ],
+            [
+              0.5,
+              275.8621
+            ],
+            [
+              0.6,
+              97.561
+            ],
+            [
+              1.06,
+              102.5641
+            ],
+            [
+              1.12,
+              133.3333
+            ],
+            [
+              1.18,
+              148.1481
+            ],
+            [
+              1.24,
+              137.931
+            ],
+            [
+              1.3,
+              153.8462
+            ],
+            [
+              1.36,
+              137.931
+            ],
+            [
+              1.44,
+              250.0
+            ],
+            [
+              1.64,
+              98.7654
+            ],
+            [
+              1.7,
+              95.2381
+            ],
+            [
+              1.76,
+              111.1111
+            ],
+            [
+              1.82,
+              275.8621
+            ],
+            [
+              1.88,
+              166.6667
+            ],
+            [
+              1.94,
+              177.7778
+            ],
+            [
+              2.0,
+              181.8182
+            ],
+            [
+              2.06,
+              186.0465
+            ],
+            [
+              2.12,
+              181.8182
+            ],
+            [
+              2.36,
+              109.589
+            ],
+            [
+              2.42,
+              121.2121
+            ],
+            [
+              2.48,
+              250.0
+            ],
+            [
+              2.54,
+              111.1111
+            ],
+            [
+              2.68,
+              421.0526
+            ],
+            [
+              2.82,
+              181.8182
+            ],
+            [
+              2.88,
+              123.0769
+            ],
+            [
+              2.94,
+              80.0
+            ],
+            [
+              3.0,
+              82.4742
+            ],
+            [
+              3.06,
+              135.5932
+            ],
+            [
+              3.12,
+              156.8627
+            ],
+            [
+              3.5,
+              222.2222
+            ],
+            [
+              3.7,
+              266.6667
+            ],
+            [
+              3.76,
+              86.9565
+            ],
+            [
+              3.82,
+              96.3855
+            ],
+            [
+              3.88,
+              111.1111
+            ],
+            [
+              3.94,
+              109.589
+            ],
+            [
+              4.26,
+              114.2857
+            ],
+            [
+              4.32,
+              115.942
+            ],
+            [
+              4.38,
+              133.3333
+            ],
+            [
+              4.52,
+              228.5714
+            ],
+            [
+              4.58,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.811,
+        "approx_words_per_second": 2.1739
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8182,
+          "word_error_rate": 0.2,
+          "expected_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "thirty",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "asr_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "point",
+            "three",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "point",
+              "pos": 4
+            },
+            {
+              "kind": "substitute",
+              "expected": "thirty",
+              "asr": "three",
+              "pos": 4
+            }
+          ],
+          "transcript": "For example, writing 0.32 instead of 32.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.8,
+              "avg_logprob": -0.3364,
+              "no_speech_prob": 0.0063
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "thirty",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "asr_tokens": [
+            "for",
+            "example",
+            "writing",
+            "zero",
+            "three",
+            "two",
+            "instead",
+            "of",
+            "thirty",
+            "two"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "thirty",
+              "asr": "three",
+              "pos": 4
+            }
+          ],
+          "transcript": "For example, writing 032 instead of 32.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.8,
+              "avg_logprob": -0.3665,
+              "no_speech_prob": 0.0281
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "136_2.5_farewell__05-single-retake-r2-a.wav",
+      "text": "On the other hand, it's hard to judge Niels.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "136_2.5_farewell"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"On the other hand, it's hard to judge needles.\"; tiny: \"On the other hand, it's hard to judge nails.\". Expected: \"On the other hand, it's hard to judge Niels.\"."
+        }
+      ],
+      "sha256": "5c7404f80ff9d769d6111d66cdc350d26ad4011ea0a1bc5c75b4449a69ef129c",
+      "bytes": 156044,
+      "metrics": {
+        "duration_seconds": 3.25,
+        "active_span_seconds": 3.05,
+        "active_seconds": 2.5,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.11,
+        "longest_interior_silence_seconds": 0.45,
+        "interior_silences": [
+          {
+            "start": 1.15,
+            "duration": 0.45
+          },
+          {
+            "start": 1.62,
+            "duration": 0.04
+          },
+          {
+            "start": 1.74,
+            "duration": 0.02
+          },
+          {
+            "start": 2.25,
+            "duration": 0.02
+          },
+          {
+            "start": 2.12,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -6.6089,
+        "rms_dbfs": -23.7577,
+        "speech_span_rms_dbfs": -23.4819,
+        "activity_threshold_dbfs": -45.9141,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 111.5806,
+          "median": 166.6667,
+          "p90": 277.4194,
+          "p90_p10_semitones": 15.7678,
+          "frames": 84,
+          "contour_approx": [
+            [
+              0.12,
+              115.942
+            ],
+            [
+              0.16,
+              129.0323
+            ],
+            [
+              0.2,
+              150.9434
+            ],
+            [
+              0.24,
+              166.6667
+            ],
+            [
+              0.28,
+              170.2128
+            ],
+            [
+              0.32,
+              153.8462
+            ],
+            [
+              0.36,
+              125.0
+            ],
+            [
+              0.4,
+              101.2658
+            ],
+            [
+              0.44,
+              296.2963
+            ],
+            [
+              0.52,
+              137.931
+            ],
+            [
+              0.58,
+              160.0
+            ],
+            [
+              0.62,
+              166.6667
+            ],
+            [
+              0.66,
+              153.8462
+            ],
+            [
+              0.7,
+              163.2653
+            ],
+            [
+              0.74,
+              170.2128
+            ],
+            [
+              0.78,
+              177.7778
+            ],
+            [
+              0.82,
+              181.8182
+            ],
+            [
+              0.86,
+              186.0465
+            ],
+            [
+              0.9,
+              190.4762
+            ],
+            [
+              0.94,
+              195.122
+            ],
+            [
+              0.98,
+              186.0465
+            ],
+            [
+              1.04,
+              181.8182
+            ],
+            [
+              1.08,
+              163.2653
+            ],
+            [
+              1.68,
+              125.0
+            ],
+            [
+              1.98,
+              181.8182
+            ],
+            [
+              2.02,
+              228.5714
+            ],
+            [
+              2.06,
+              320.0
+            ],
+            [
+              2.1,
+              380.9524
+            ],
+            [
+              2.16,
+              258.0645
+            ],
+            [
+              2.2,
+              145.4545
+            ],
+            [
+              2.34,
+              117.6471
+            ],
+            [
+              2.38,
+              129.0323
+            ],
+            [
+              2.42,
+              163.2653
+            ],
+            [
+              2.46,
+              190.4762
+            ],
+            [
+              2.5,
+              148.1481
+            ],
+            [
+              2.54,
+              112.6761
+            ],
+            [
+              2.64,
+              108.1081
+            ],
+            [
+              2.68,
+              102.5641
+            ],
+            [
+              2.72,
+              106.6667
+            ],
+            [
+              2.76,
+              125.0
+            ],
+            [
+              2.8,
+              133.3333
+            ],
+            [
+              2.84,
+              117.6471
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7434,
+        "approx_words_per_second": 3.2787
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "needles"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "needles",
+              "pos": 9
+            }
+          ],
+          "transcript": "On the other hand, it's hard to judge needles.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.04,
+              "avg_logprob": -0.3665,
+              "no_speech_prob": 0.0011
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "nails"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "nails",
+              "pos": 9
+            }
+          ],
+          "transcript": "On the other hand, it's hard to judge nails.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2,
+              "avg_logprob": -0.3457,
+              "no_speech_prob": 0.0082
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "136_2.5_farewell__05-single-retake-r2-b.wav",
+      "text": "On the other hand, it's hard to judge Niels.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "136_2.5_farewell"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"On the other hand, it's hard to judge nails.\". Expected: \"On the other hand, it's hard to judge Niels.\". Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "13ba9e6d4e5079a855dbbb284a8aed36006f1a16541e1e1c51ad46ab91aec990",
+      "bytes": 154124,
+      "metrics": {
+        "duration_seconds": 3.21,
+        "active_span_seconds": 2.84,
+        "active_seconds": 2.24,
+        "lead_seconds": 0.15,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.49,
+        "interior_silences": [
+          {
+            "start": 1.01,
+            "duration": 0.49
+          },
+          {
+            "start": 1.59,
+            "duration": 0.03
+          },
+          {
+            "start": 1.96,
+            "duration": 0.02
+          },
+          {
+            "start": 2.79,
+            "duration": 0.02
+          },
+          {
+            "start": 0.9,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -3.1002,
+        "rms_dbfs": -20.4477,
+        "speech_span_rms_dbfs": -19.9161,
+        "activity_threshold_dbfs": -42.3784,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 96.1561,
+          "median": 156.8627,
+          "p90": 211.6643,
+          "p90_p10_semitones": 13.6599,
+          "frames": 79,
+          "contour_approx": [
+            [
+              0.14,
+              105.2632
+            ],
+            [
+              0.16,
+              103.8961
+            ],
+            [
+              0.18,
+              106.6667
+            ],
+            [
+              0.2,
+              105.2632
+            ],
+            [
+              0.22,
+              210.5263
+            ],
+            [
+              0.24,
+              216.2162
+            ],
+            [
+              0.26,
+              216.2162
+            ],
+            [
+              0.28,
+              222.2222
+            ],
+            [
+              0.3,
+              111.1111
+            ],
+            [
+              0.32,
+              115.942
+            ],
+            [
+              0.34,
+              123.0769
+            ],
+            [
+              0.36,
+              125.0
+            ],
+            [
+              0.38,
+              126.9841
+            ],
+            [
+              0.4,
+              129.0323
+            ],
+            [
+              0.42,
+              131.1475
+            ],
+            [
+              0.44,
+              145.4545
+            ],
+            [
+              0.46,
+              163.2653
+            ],
+            [
+              0.48,
+              166.6667
+            ],
+            [
+              0.5,
+              170.2128
+            ],
+            [
+              0.52,
+              170.2128
+            ],
+            [
+              0.54,
+              160.0
+            ],
+            [
+              0.56,
+              160.0
+            ],
+            [
+              0.58,
+              170.2128
+            ],
+            [
+              0.6,
+              173.913
+            ],
+            [
+              0.62,
+              173.913
+            ],
+            [
+              0.64,
+              173.913
+            ],
+            [
+              0.66,
+              170.2128
+            ],
+            [
+              0.68,
+              170.2128
+            ],
+            [
+              0.7,
+              170.2128
+            ],
+            [
+              0.72,
+              170.2128
+            ],
+            [
+              0.74,
+              170.2128
+            ],
+            [
+              0.76,
+              173.913
+            ],
+            [
+              0.78,
+              173.913
+            ],
+            [
+              0.8,
+              173.913
+            ],
+            [
+              0.82,
+              173.913
+            ],
+            [
+              0.84,
+              173.913
+            ],
+            [
+              0.86,
+              170.2128
+            ],
+            [
+              0.88,
+              173.913
+            ],
+            [
+              0.92,
+              296.2963
+            ],
+            [
+              1.54,
+              112.6761
+            ],
+            [
+              1.56,
+              108.1081
+            ],
+            [
+              1.68,
+              421.0526
+            ],
+            [
+              1.7,
+              296.2963
+            ],
+            [
+              1.76,
+              123.0769
+            ],
+            [
+              1.78,
+              125.0
+            ],
+            [
+              1.8,
+              131.1475
+            ],
+            [
+              1.82,
+              142.8571
+            ],
+            [
+              1.84,
+              153.8462
+            ],
+            [
+              1.86,
+              166.6667
+            ],
+            [
+              1.88,
+              170.2128
+            ],
+            [
+              1.9,
+              166.6667
+            ],
+            [
+              1.92,
+              156.8627
+            ],
+            [
+              1.94,
+              125.0
+            ],
+            [
+              2.0,
+              216.2162
+            ],
+            [
+              2.02,
+              200.0
+            ],
+            [
+              2.04,
+              166.6667
+            ],
+            [
+              2.06,
+              142.8571
+            ],
+            [
+              2.08,
+              126.9841
+            ],
+            [
+              2.1,
+              114.2857
+            ],
+            [
+              2.12,
+              103.8961
+            ],
+            [
+              2.14,
+              95.2381
+            ],
+            [
+              2.22,
+              109.589
+            ],
+            [
+              2.24,
+              101.2658
+            ],
+            [
+              2.26,
+              101.2658
+            ],
+            [
+              2.28,
+              103.8961
+            ],
+            [
+              2.3,
+              106.6667
+            ],
+            [
+              2.32,
+              108.1081
+            ],
+            [
+              2.36,
+              200.0
+            ],
+            [
+              2.38,
+              186.0465
+            ],
+            [
+              2.54,
+              173.913
+            ],
+            [
+              2.56,
+              87.9121
+            ],
+            [
+              2.58,
+              89.8876
+            ],
+            [
+              2.6,
+              94.1176
+            ],
+            [
+              2.62,
+              96.3855
+            ],
+            [
+              2.64,
+              95.2381
+            ],
+            [
+              2.66,
+              91.954
+            ],
+            [
+              2.68,
+              86.9565
+            ],
+            [
+              2.7,
+              82.4742
+            ],
+            [
+              2.74,
+              285.7143
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7745,
+        "approx_words_per_second": 3.5211
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "nails"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "nails",
+              "pos": 9
+            }
+          ],
+          "transcript": "On the other hand, it's hard to judge nails.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.3357,
+              "no_speech_prob": 0.0009
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "nails"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "nails",
+              "pos": 9
+            }
+          ],
+          "transcript": "On the other hand, it's hard to judge nails.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2,
+              "avg_logprob": -0.2858,
+              "no_speech_prob": 0.0038
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 8,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 35,
+      "median_pitch_proxy_hz": 140.3509,
+      "median_rms_dbfs": -19.2956
+    }
+  },
+  "summary": {
+    "candidate": 5,
+    "uncertain": 3
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "119_2.5_workshop-vn__03-single-retake-r2-a.wav",
+      "text": "I'm going to meet Niels Bohr now.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"I'm gonna meet Neil's boy now.\"; tiny: \"I'm gonna meet Neil's bore now.\". Expected: \"I'm going to meet Niels Bohr now.\"."
+        }
+      ]
+    },
+    {
+      "filename": "119_2.5_workshop-vn__03-single-retake-r2-b.wav",
+      "text": "I'm going to meet Niels Bohr now.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"I'm gonna meet Neil's boy now.\"; tiny: \"I'm gonna meet Neil's bore now.\". Expected: \"I'm going to meet Niels Bohr now.\"."
+        }
+      ]
+    },
+    {
+      "filename": "127_2.5_bits-4__04-single-retake-r2-a.wav",
+      "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\". Expected: 'But with 16 bits you can represent 64,000 numbers, which will do just fine for now.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "127_2.5_bits-4__04-single-retake-r2-b.wav",
+      "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\". Expected: 'But with 16 bits you can represent 64,000 numbers, which will do just fine for now.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "136_2.5_farewell__05-single-retake-r2-b.wav",
+      "text": "On the other hand, it's hard to judge Niels.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"On the other hand, it's hard to judge nails.\". Expected: \"On the other hand, it's hard to judge Niels.\". Inspect differences / retake if justified."
+        }
+      ]
+    }
+  ],
+  "uncertain": [
+    {
+      "filename": "128_2.5_bits-5__03-single-retake-r2-a.wav",
+      "text": "For example, writing zero thirty-two instead of thirty-two.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'For example, writing 032 instead of 32.'; tiny: 'For example, writing 0.32 instead of 32.'. Expected: 'For example, writing zero thirty-two instead of thirty-two.'."
+        }
+      ]
+    },
+    {
+      "filename": "128_2.5_bits-5__03-single-retake-r2-b.wav",
+      "text": "For example, writing zero thirty-two instead of thirty-two.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'For example, writing 0.32 instead of 32.'; tiny: 'For example, writing 032 instead of 32.'. Expected: 'For example, writing zero thirty-two instead of thirty-two.'."
+        }
+      ]
+    },
+    {
+      "filename": "136_2.5_farewell__05-single-retake-r2-a.wav",
+      "text": "On the other hand, it's hard to judge Niels.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"On the other hand, it's hard to judge needles.\"; tiny: \"On the other hand, it's hard to judge nails.\". Expected: \"On the other hand, it's hard to judge Niels.\"."
+        }
+      ]
+    }
+  ]
+}
