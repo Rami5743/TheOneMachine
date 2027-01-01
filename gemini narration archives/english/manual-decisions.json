@@ -124,5 +124,23 @@
     "selected_member": "187_3.6_popy-warning__02-single-retake-a.wav",
     "sha256": "b2b16ebc062d1ceb160d13f6a47d35e7b7c212085b6e3533ddda4cb2a53d102c",
     "reason": "Both models now recognize two-syllable poppy instead of potpourri; the other words match exactly. Spelling Popy does not settle intended vowel; mark name pronunciation for review, not a content defect."
+  },
+  "201_4.1_register-roles__01-single.wav": {
+    "status": "pass",
+    "selected_member": "201_4.1_register-roles__01-single.wav",
+    "sha256": "4ede4fd5975f4233d72302e558fac2d45c5f0bedd9173dbb779fc93f9f3173e4",
+    "reason": "Base ASR exact. 0.84-second gap maps to the colon after role before register A. Tiny ASR in/and ambiguous, not corroborated; other words and register names correct."
+  },
+  "205_4.1_alu-field__03-single.wav": {
+    "status": "pass",
+    "selected_member": "205_4.1_alu-field__03-single.wav",
+    "sha256": "20fb7307fab090a61c26cb8a0fd56713c11fdafd26afb4ff5168fdcc89640ee6",
+    "reason": "Base ASR exact including D, A, star A. Tiny ASR market is connected mark it. 0.88-second pause 7.44–8.32 at the first list-item semicolon, likewise 4.02 after following before list. Both are legitimate list boundaries."
+  },
+  "206_4.1_dest-field__05-single.wav": {
+    "status": "pass",
+    "selected_member": "206_4.1_dest-field__05-single.wav",
+    "sha256": "8b50560f308b437e025595b193f3c5fde6f8102f97fad86b3bbcffecd0485d54",
+    "reason": "Both ASRs exact number and letter. 0.82-second gap is at the specified colon, list-label separation, no inside-word issue."
   }
 }
