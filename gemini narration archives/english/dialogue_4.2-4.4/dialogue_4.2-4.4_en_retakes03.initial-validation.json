@@ -1,0 +1,90 @@
+[
+  {
+    "filename": "259_4.4_why-direct-access__03-single-retake-a.wav",
+    "text": "Otherwise we could have used a punched tape with the instructions and carried them out one by one.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e3b5736f7e7059d3b82a4dde3a041ad788e45fe03a654703131a9c11b659bba2",
+    "duration_seconds": 5.73
+  },
+  {
+    "filename": "263_4.4_we-did-it__01-single-retake-a.wav",
+    "text": "We did it!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d9592eb68bc3ad479ed0401b401dc403476d16fb6a715062a074af38cc354b59",
+    "duration_seconds": 1.05
+  },
+  {
+    "filename": "263_4.4_we-did-it__01-single-retake-b.wav",
+    "text": "We did it!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9670a3864b44984581806b15ccab59f7b6e2a55298e8abb69198caca1757996b",
+    "duration_seconds": 1.45
+  },
+  {
+    "filename": "263_4.4_we-did-it__02-single-retake-a.wav",
+    "text": "We have a machine that can do any calculation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b8ae10ffd1355b683baf21ef906400203a40e50fe2422c68cdf36669245e1f79",
+    "duration_seconds": 3.27
+  },
+  {
+    "filename": "263_4.4_we-did-it__02-single-retake-b.wav",
+    "text": "We have a machine that can do any calculation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cba288503211de128a4521f9b3e99c4ad1c26e2aa561e3a4fbd003f260d518da",
+    "duration_seconds": 3.06
+  },
+  {
+    "filename": "265_4.4_more-resources__01-single-retake-a.wav",
+    "text": "You and I understand that.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9c181b6cc67b0215eced65842c18909eefa2384c2007835eb3aa4a77a239225d",
+    "duration_seconds": 1.96
+  },
+  {
+    "filename": "265_4.4_more-resources__01-single-retake-b.wav",
+    "text": "You and I understand that.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "eca8b307ce0c23108920c8348370b6e18f1382036744865046ecec0e4b82fad0",
+    "duration_seconds": 1.47
+  },
+  {
+    "filename": "265_4.4_more-resources__03-single-retake-a.wav",
+    "text": "Or at least Robert.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ed6f140151c4027390ded1cf90e594a48f24e01fde370f084d3bf62dc496d999",
+    "duration_seconds": 2.21
+  },
+  {
+    "filename": "265_4.4_more-resources__03-single-retake-b.wav",
+    "text": "Or at least Robert.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "21061669bb1d420e9849e3160ad5314bc3a3d469041851d55d7b97f0b18b8257",
+    "duration_seconds": 1.54
+  },
+  {
+    "filename": "265_4.4_more-resources__05-single-retake-a.wav",
+    "text": "More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9ade24c4919dc2a1a877a48b4e1659746392a43f27cbe9e8cf1f95b80a10eaf5",
+    "duration_seconds": 11.53
+  },
+  {
+    "filename": "265_4.4_more-resources__05-single-retake-b.wav",
+    "text": "More working hands to expand the memory, a cooling system so we can raise the machine's speed without it destroying itself with heat, and most important of all, more people to program it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "89119b48c3469e3373ccc38e14701bc57e3b0dcef2d787573958019d0f2e51c9",
+    "duration_seconds": 11.79
+  }
+]

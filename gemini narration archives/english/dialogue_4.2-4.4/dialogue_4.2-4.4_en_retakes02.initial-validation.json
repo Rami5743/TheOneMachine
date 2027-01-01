@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "251_4.4_normandy__08-single-retake-a.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "eff596c99441b7c7e82deb8b8d352fbcc84679447d8c12e642f7d51cb7557dfa",
+    "duration_seconds": 3.29
+  },
+  {
+    "filename": "254_4.4_conditional-jump__03-single-retake-a.wav",
+    "text": "What's more, we need to let the machine decide whether it does this, based on the result of the calculation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5d9baceb2c6710c67a6be66d9251a9d4e80df1ced2bd27c1e92f3986d4918b7b",
+    "duration_seconds": 6.24
+  }
+]

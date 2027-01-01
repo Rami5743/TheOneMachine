@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "206_4.1_dest-field__04-single-retake-r2-a.wav",
+    "text": "An unnecessary instruction, but a possible one.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "77a08626eb452508f5ea731c7248bed128dc56edc67bd7866b771dcf56fd1bdb",
+    "duration_seconds": 3.6
+  },
+  {
+    "filename": "206_4.1_dest-field__04-single-retake-r2-b.wav",
+    "text": "An unnecessary instruction, but a possible one.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "200a520fdfc27cd5006ddd850d0af640c54807ef31d3dd2c4e72b883c0171f17",
+    "duration_seconds": 3.48
+  }
+]

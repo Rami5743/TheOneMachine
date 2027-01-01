@@ -1,0 +1,98 @@
+[
+  {
+    "filename": "235_4.2_checked-it__01-single-retake-a.wav",
+    "text": "Very good.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "39e321bee3d282c79e1dff9704e70707987a76d611005632a4d43662c6efe77a",
+    "duration_seconds": 0.63
+  },
+  {
+    "filename": "235_4.2_checked-it__01-single-retake-b.wav",
+    "text": "Very good.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "829122a8d5f09e7dcb59ff55a95df299cfae31ee5b71ce2974902a8c17f29ec1",
+    "duration_seconds": 0.8
+  },
+  {
+    "filename": "237_4.2_here-are-the-tasks__01-single-retake-a.wav",
+    "text": "Here are the tasks for building the simple computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4ee8be9aa497aba5de8183dca0c2883581cd79b1f5d36e4f3eaab69bdc706b89",
+    "duration_seconds": 2.32
+  },
+  {
+    "filename": "237_4.2_here-are-the-tasks__01-single-retake-b.wav",
+    "text": "Here are the tasks for building the simple computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "22fa0a17be0b6636e893a77c4ed611f471a5061c4699ef800f1ddb9e4521ac4e",
+    "duration_seconds": 2.7
+  },
+  {
+    "filename": "244_4.3_release-the-reset__01-single-retake-a.wav",
+    "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a4a99f8470989e92f8a434120e0b73ea432e5ad1fc3a34c68673a1922c0e3542",
+    "duration_seconds": 5.69
+  },
+  {
+    "filename": "244_4.3_release-the-reset__01-single-retake-b.wav",
+    "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4ebc87c90f3a5de87e9d26e8cd9958654364e5e821e8439719157cc4941e64ef",
+    "duration_seconds": 5.9
+  },
+  {
+    "filename": "246_4.3_here-is-the-description__03-single-retake-a.wav",
+    "text": "Good luck!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1a7374e616aa3d17eeb93bf31660794e97ef253c2a018c42260fd603395ec960",
+    "duration_seconds": 0.72
+  },
+  {
+    "filename": "246_4.3_here-is-the-description__03-single-retake-b.wav",
+    "text": "Good luck!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1a61a84540784b2c77ed5967d679460e7313a44a11cb6f1cc71f1be73ac169d7",
+    "duration_seconds": 0.67
+  },
+  {
+    "filename": "248_4.3_groves-message__01-single-retake-a.wav",
+    "text": "Great!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b87682863c6f9649bfd924c06d052bd070448af5a11e5264d1f69175f1c55780",
+    "duration_seconds": 0.73
+  },
+  {
+    "filename": "248_4.3_groves-message__01-single-retake-b.wav",
+    "text": "Great!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "024b0dba31ca822eae99d7666364d47348d628d2d6b2590091446dabc00aabc9",
+    "duration_seconds": 0.75
+  },
+  {
+    "filename": "248_4.3_groves-message__02-single-retake-a.wav",
+    "text": "It all worked.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "898f9bbcc4a15397de2e770de82647330c132ef1c769b72266276e804af7822c",
+    "duration_seconds": 1.1
+  },
+  {
+    "filename": "248_4.3_groves-message__02-single-retake-b.wav",
+    "text": "It all worked.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "144dd01debc05a4f74e46b11c23a6e44a533927285974080c4e5b75856d1fb1f",
+    "duration_seconds": 0.98
+  }
+]
