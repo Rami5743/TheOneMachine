@@ -1,0 +1,16 @@
+{
+  "archive": "dialogue_2.5_en_retakes08.zip",
+  "sha256": "94f30836b1509a6bf4cd2a308c12e437f0e33b64dfb8a953cec80a29453db1c7",
+  "bytes": 141288,
+  "expected_count": 1,
+  "actual_count": 1,
+  "entries": [
+    {
+      "filename": "136_2.5_farewell__05-single-retake-final-pronunciation-a.wav",
+      "sha256": "15fbfb6256955326f17735a43d91aba66f91734d0b4fa802c279419b8520d8bc",
+      "bytes": 171884,
+      "duration_seconds": 3.58
+    }
+  ],
+  "archive_structurally_valid": true
+}

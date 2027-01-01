@@ -1,0 +1,16 @@
+{
+  "archive": "narrator_en_retakes37.zip",
+  "sha256": "697cdf7c799d507398097de94ddf5c6a45c0efe63e41b525e10ea5a3cf957140",
+  "bytes": 189321,
+  "expected_count": 1,
+  "actual_count": 1,
+  "entries": [
+    {
+      "filename": "explain-2_039__01-single-retake-focused-37-a.wav",
+      "sha256": "00d003e65d170d23c912666f07e16fd56f82fa8c9f52a17fec24ec0ce32d561b",
+      "bytes": 215084,
+      "duration_seconds": 4.48
+    }
+  ],
+  "archive_structurally_valid": true
+}

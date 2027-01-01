@@ -1,0 +1,16 @@
+{
+  "archive": "dialogue_1.2-1.3_en_retakes03.zip",
+  "sha256": "c1c54cba504c52077f8c69659e1904233e1f35ecf3db02e7f2b83f60be62599e",
+  "bytes": 79217,
+  "expected_count": 1,
+  "actual_count": 1,
+  "entries": [
+    {
+      "filename": "026_1.2_berkeley-1942__01-single-retake-final-pronunciation-a.wav",
+      "sha256": "68fc05acea1b60c773fe71fd60b946972f2fffec91bf36b062c29f05240190c9",
+      "bytes": 108044,
+      "duration_seconds": 2.25
+    }
+  ],
+  "archive_structurally_valid": true
+}
