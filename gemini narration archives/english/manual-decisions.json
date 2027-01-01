@@ -328,5 +328,17 @@
     "selected_member": "ui_nails_001__02-single.wav",
     "sha256": "0fb102c78fd50b9bdfa25dabcdfe1183501eed16bddc11b952870fa1eaf3127e",
     "reason": "Both transcripts match all spoken words; worktable versus work table is an orthographic spacing convention, not an audible error. No corroborated performance defect."
+  },
+  "315_5.3_focus__02-single.wav": {
+    "status": "pass",
+    "selected_member": "315_5.3_focus__02-single.wav",
+    "sha256": "14b019f0af8303edf215da80590159f659c9a7d783fc82da4d2a31442c70c4dc",
+    "reason": "Both recognizers consistently rendered the complete surname as Live Say, a spelling segmentation of the intended pronunciation; later alternate took a less clear path. Original has intact text and acoustic timing."
+  },
+  "290_5.3_groves-security__01-female.wav": {
+    "status": "pass",
+    "selected_member": "290_5.3_groves-security__01-female-retake-a.wav",
+    "sha256": "ffa46fc10bf7b721ab78a89d3041716f16bf39e4c2a6a0eb42ac7352dee39432",
+    "reason": "Both recognizers identify the exact name and possessive (Groves’ is an alternative written possessive for this surname), gender and remaining words exactly; no corroborated timing defect."
   }
 }

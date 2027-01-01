@@ -1,0 +1,44 @@
+[
+  {
+    "id": "251_4.4_normandy__08-single-retake-r3-a",
+    "filename": "251_4.4_normandy__08-single-retake-r3-a.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "251_4.4_normandy"
+    ],
+    "direction": "Starts as genuinely good news shared with a colleague, brisk and modest. “Wonderful news” warm not jubilant; urgency develops naturally. “On the contrary” firm explanatory contrast; end serious and humane, not melodramatic. In the phrase “people we’ll save”, speak the complete contracted word we’ll (like wheel), clearly with ee vowel and final l, not the word will. Maintain a natural connected sentence; a brief comma pause only.",
+    "whole_utterance": "Good morning, have you heard the news? Our forces have landed in Normandy. That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win. But that doesn't make our project unnecessary. On the contrary, it's only more urgent. In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet. Every day, many thousands of people are killed. The sooner we finish, the more people we'll save.",
+    "preceding_context": "Von Neumann: See you tomorrow at 07:00",
+    "following_context": "Von Neumann: A few months ago the Nazis occupied Hungary. I've lost contact with my family there. I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all. Talking about it won't help. The only thing we can do for them now is to keep working with all our might.",
+    "sentence_before": "Every day, many thousands of people are killed.",
+    "sentence_after": null,
+    "sentence_direction": "Determined humane conclusion, no heroic speech.",
+    "original_filename": "251_4.4_normandy__08-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "Two recognizers matched will instead of we’ll in both prior alternate takes; contraction must preserve first-person subject."
+  },
+  {
+    "id": "251_4.4_normandy__08-single-retake-r3-b",
+    "filename": "251_4.4_normandy__08-single-retake-r3-b.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "251_4.4_normandy"
+    ],
+    "direction": "Starts as genuinely good news shared with a colleague, brisk and modest. “Wonderful news” warm not jubilant; urgency develops naturally. “On the contrary” firm explanatory contrast; end serious and humane, not melodramatic. In the phrase “people we’ll save”, speak the complete contracted word we’ll (like wheel), clearly with ee vowel and final l, not the word will. Maintain a natural connected sentence; a brief comma pause only.",
+    "whole_utterance": "Good morning, have you heard the news? Our forces have landed in Normandy. That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win. But that doesn't make our project unnecessary. On the contrary, it's only more urgent. In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet. Every day, many thousands of people are killed. The sooner we finish, the more people we'll save.",
+    "preceding_context": "Von Neumann: See you tomorrow at 07:00",
+    "following_context": "Von Neumann: A few months ago the Nazis occupied Hungary. I've lost contact with my family there. I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all. Talking about it won't help. The only thing we can do for them now is to keep working with all our might.",
+    "sentence_before": "Every day, many thousands of people are killed.",
+    "sentence_after": null,
+    "sentence_direction": "Determined humane conclusion, no heroic speech.",
+    "original_filename": "251_4.4_normandy__08-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "Two recognizers matched will instead of we’ll in both prior alternate takes; contraction must preserve first-person subject."
+  }
+]

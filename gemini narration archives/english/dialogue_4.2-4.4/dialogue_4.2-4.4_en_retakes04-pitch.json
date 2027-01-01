@@ -1,0 +1,52 @@
+{
+  "english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_retakes04.zip": {
+    "251_4.4_normandy__08-single-retake-r2-a.wav": {
+      "frames": 61,
+      "p10": 96.8,
+      "median": 151.1,
+      "p90": 179.8,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.0
+    },
+    "251_4.4_normandy__08-single-retake-r2-b.wav": {
+      "frames": 81,
+      "p10": 118.1,
+      "median": 149.7,
+      "p90": 182.7,
+      "range_semitones": 7.5,
+      "voiced_high_ratio": 0.062
+    },
+    "248_4.3_groves-message__01-single-retake-r2-a.wav": {
+      "frames": 3,
+      "p10": 314.4,
+      "median": 318.5,
+      "p90": 329.8,
+      "range_semitones": 0.8,
+      "voiced_high_ratio": 1.0
+    },
+    "248_4.3_groves-message__01-single-retake-r2-b.wav": {
+      "frames": 3,
+      "p10": 231.4,
+      "median": 235.5,
+      "p90": 237.4,
+      "range_semitones": 0.4,
+      "voiced_high_ratio": 1.0
+    },
+    "263_4.4_we-did-it__01-single-retake-r2-a.wav": {
+      "frames": 12,
+      "p10": 105.6,
+      "median": 107.6,
+      "p90": 214.6,
+      "range_semitones": 12.3,
+      "voiced_high_ratio": 0.167
+    },
+    "263_4.4_we-did-it__01-single-retake-r2-b.wav": {
+      "frames": 7,
+      "p10": 81.2,
+      "median": 92.3,
+      "p90": 183.0,
+      "range_semitones": 14.1,
+      "voiced_high_ratio": 0.143
+    }
+  }
+}

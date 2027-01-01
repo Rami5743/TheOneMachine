@@ -1,0 +1,9 @@
+Produce exactly 2 actual English Gemini TTS WAVs, Puck, in existing private dialogue_4.2-4.4_en as flat ZIP dialogue_4.2-4.4_en_retakes05.zip, no permission change or overwrites. WAV PCM16 mono 24000 Hz, normal speech, exact source text, no extra spoken words. Verify 2/2 and return real link and SHA256.
+
+251_4.4_normandy__08-single-retake-r3-a.wav (Puck)
+Unspoken direction: Starts as genuinely good news shared with a colleague, brisk and modest. “Wonderful news” warm not jubilant; urgency develops naturally. “On the contrary” firm explanatory contrast; end serious and humane, not melodramatic. In the phrase “people we’ll save”, speak the complete contracted word we’ll (like wheel), clearly with ee vowel and final l, not the word will. Maintain a natural connected sentence; a brief comma pause only.
+Exact English text: The sooner we finish, the more people we'll save.
+
+251_4.4_normandy__08-single-retake-r3-b.wav (Puck)
+Unspoken direction: Starts as genuinely good news shared with a colleague, brisk and modest. “Wonderful news” warm not jubilant; urgency develops naturally. “On the contrary” firm explanatory contrast; end serious and humane, not melodramatic. In the phrase “people we’ll save”, speak the complete contracted word we’ll (like wheel), clearly with ee vowel and final l, not the word will. Maintain a natural connected sentence; a brief comma pause only.
+Exact English text: The sooner we finish, the more people we'll save.

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "290_5.3_groves-security__01-male-retake-r2-a",
+    "filename": "290_5.3_groves-security__01-male-retake-r2-a.wav",
+    "text": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "290_5.3_groves-security"
+    ],
+    "direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent natural first take. Keep the comma pauses short, 0.2–0.4 seconds; no long gap between clauses.",
+    "whole_utterance": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "preceding_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "following_context": "Von Neumann: Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.",
+    "sentence_before": null,
+    "sentence_after": "It's not my responsibility to do a security check.",
+    "sentence_direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants.",
+    "original_filename": "290_5.3_groves-security__01-male.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: \"Anyway, security is his responsibility. So if this guy got in here without clearance, then that's Groves's responsibility. And if he has clearance, then there's no problem.\"; tiny.en: \"Anyway, security is his responsibility. So if this guy got in here without clearance, then that's Groves' responsibility. And if he has clearance, then there's no problem.\" Longest internal near-silence 1.03 s; check against context and punctuation."
+  },
+  {
+    "id": "290_5.3_groves-security__01-male-retake-r2-b",
+    "filename": "290_5.3_groves-security__01-male-retake-r2-b.wav",
+    "text": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "290_5.3_groves-security"
+    ],
+    "direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent second take, slightly different natural timing. Keep the comma pauses short, 0.2–0.4 seconds; no long gap between clauses.",
+    "whole_utterance": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "preceding_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "following_context": "Von Neumann: Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.",
+    "sentence_before": null,
+    "sentence_after": "It's not my responsibility to do a security check.",
+    "sentence_direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants.",
+    "original_filename": "290_5.3_groves-security__01-male.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: \"Anyway, security is his responsibility. So if this guy got in here without clearance, then that's Groves's responsibility. And if he has clearance, then there's no problem.\"; tiny.en: \"Anyway, security is his responsibility. So if this guy got in here without clearance, then that's Groves' responsibility. And if he has clearance, then there's no problem.\" Longest internal near-silence 1.03 s; check against context and punctuation."
+  },
+  {
+    "id": "291_5.3_groves-radiation__02-single-retake-r2-a",
+    "filename": "291_5.3_groves-radiation__02-single-retake-r2-a.wav",
+    "text": "He always says it's something scientists made up so that military people won't get underfoot.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "291_5.3_groves-radiation"
+    ],
+    "direction": "John's dry remark about Groves. No mimicry of another voice, eye-rolling sound, exaggerated laughter or snark. Normal pace and volume. Articulate these expected words distinctly in their ordinary connected phrase: always, he. Do not substitute the mistranscribed words newly, only. Independent natural first take. Separate He always naturally, emphasize the initial consonant and first vowel of always, not only.",
+    "whole_utterance": "Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.",
+    "preceding_context": "Von Neumann: Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "following_context": "Oppenheimer: John, you know it doesn't work like that...",
+    "sentence_before": "Radioactivity, by the way, never worried Groves.",
+    "sentence_after": null,
+    "sentence_direction": "John's dry remark about Groves. No mimicry of another voice, eye-rolling sound, exaggerated laughter or snark. Normal pace and volume.",
+    "original_filename": "291_5.3_groves-radiation__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['always', 'he']; recognized ['newly', 'only']. base.en: \"He only says it's something scientists made up so that military people won't get underfoot.\"; tiny.en: \"newly says it's something scientists made up so that military people won't get underfoot.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "291_5.3_groves-radiation__02-single-retake-r2-b",
+    "filename": "291_5.3_groves-radiation__02-single-retake-r2-b.wav",
+    "text": "He always says it's something scientists made up so that military people won't get underfoot.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "291_5.3_groves-radiation"
+    ],
+    "direction": "John's dry remark about Groves. No mimicry of another voice, eye-rolling sound, exaggerated laughter or snark. Normal pace and volume. Articulate these expected words distinctly in their ordinary connected phrase: always, he. Do not substitute the mistranscribed words newly, only. Independent second take, slightly different natural timing. Separate He always naturally, emphasize the initial consonant and first vowel of always, not only.",
+    "whole_utterance": "Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.",
+    "preceding_context": "Von Neumann: Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "following_context": "Oppenheimer: John, you know it doesn't work like that...",
+    "sentence_before": "Radioactivity, by the way, never worried Groves.",
+    "sentence_after": null,
+    "sentence_direction": "John's dry remark about Groves. No mimicry of another voice, eye-rolling sound, exaggerated laughter or snark. Normal pace and volume.",
+    "original_filename": "291_5.3_groves-radiation__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['always', 'he']; recognized ['newly', 'only']. base.en: \"He only says it's something scientists made up so that military people won't get underfoot.\"; tiny.en: \"newly says it's something scientists made up so that military people won't get underfoot.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "314_5.3_you-dont-count__01-single-retake-r2-a",
+    "filename": "314_5.3_you-dont-count__01-single-retake-r2-a.wav",
+    "text": "Aha-a, well, you don't count...",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "314_5.3_you-dont-count"
+    ],
+    "direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending. Say the written initial Aha-a as a short audible embarrassed hesitation (do not pronounce the hyphen or say minus), then well, you don’t count. no laughter.",
+    "whole_utterance": "Aha-a, well, you don't count...",
+    "preceding_context": "Von Neumann: You know that I studied math too?",
+    "following_context": "Oppenheimer: Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending.",
+    "original_filename": "314_5.3_you-dont-count__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['a', 'aha', 'minus']; recognized ['oh']. base.en: \"Oh, well, you don't count.\"; tiny.en: \"Well, you don't count.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "314_5.3_you-dont-count__01-single-retake-r2-b",
+    "filename": "314_5.3_you-dont-count__01-single-retake-r2-b.wav",
+    "text": "Aha-a, well, you don't count...",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "314_5.3_you-dont-count"
+    ],
+    "direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending. Say the written initial Aha-a as a short audible embarrassed hesitation (do not pronounce the hyphen or say minus), then well, you don’t count. no laughter.",
+    "whole_utterance": "Aha-a, well, you don't count...",
+    "preceding_context": "Von Neumann: You know that I studied math too?",
+    "following_context": "Oppenheimer: Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending.",
+    "original_filename": "314_5.3_you-dont-count__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['a', 'aha', 'minus']; recognized ['oh']. base.en: \"Oh, well, you don't count.\"; tiny.en: \"Well, you don't count.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "315_5.3_focus__04-single-retake-r2-a",
+    "filename": "315_5.3_focus__04-single-retake-r2-a.wav",
+    "text": "But I need someone to replace Livesay.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "315_5.3_focus"
+    ],
+    "direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words privacy. Independent natural first take. Say Livesay clearly as LIVE-say, two syllables; do not say privacy or drop final ay.",
+    "whole_utterance": "Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "preceding_context": "Feynman: Aha-a, well, you don't count...",
+    "following_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "sentence_before": "I assume Julius Ashkin can take over from you as head of team 4.",
+    "sentence_after": null,
+    "sentence_direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain.",
+    "original_filename": "315_5.3_focus__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['livesay']; recognized ['privacy']. base.en: 'But I need someone to replace privacy.'; tiny.en: 'but I need someone to replace privacy.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "315_5.3_focus__04-single-retake-r2-b",
+    "filename": "315_5.3_focus__04-single-retake-r2-b.wav",
+    "text": "But I need someone to replace Livesay.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "315_5.3_focus"
+    ],
+    "direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain. Articulate these expected words distinctly in their ordinary connected phrase: livesay. Do not substitute the mistranscribed words privacy. Independent second take, slightly different natural timing. Say Livesay clearly as LIVE-say, two syllables; do not say privacy or drop final ay.",
+    "whole_utterance": "Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "preceding_context": "Feynman: Aha-a, well, you don't count...",
+    "following_context": "Naomi Livesay: Professor Oppenheimer, I think Eleanor Ewing could do an excellent job. She's new, it's true, but she's the strongest person on my team.",
+    "sentence_before": "I assume Julius Ashkin can take over from you as head of team 4.",
+    "sentence_after": null,
+    "sentence_direction": "Robert reasserts focus as calm confident director; direct instructions decisive but not angry shout. Keep names clear and final staffing problem plain.",
+    "original_filename": "315_5.3_focus__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['livesay']; recognized ['privacy']. base.en: 'But I need someone to replace privacy.'; tiny.en: 'but I need someone to replace privacy.' No corroborated signal/timing defect."
+  }
+]

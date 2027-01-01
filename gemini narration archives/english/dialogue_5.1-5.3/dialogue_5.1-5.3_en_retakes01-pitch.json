@@ -1,0 +1,36 @@
+{
+  "english-production/archives/dialogue_5.1-5.3_en/dialogue_5.1-5.3_en_retakes01.zip": {
+    "272_5.1_why-loops__04-single-retake-a.wav": {
+      "frames": 151,
+      "p10": 97.7,
+      "median": 136.5,
+      "p90": 263.3,
+      "range_semitones": 17.2,
+      "voiced_high_ratio": 0.152
+    },
+    "272_5.1_why-loops__04-single-retake-b.wav": {
+      "frames": 100,
+      "p10": 103.0,
+      "median": 142.7,
+      "p90": 251.1,
+      "range_semitones": 15.4,
+      "voiced_high_ratio": 0.23
+    },
+    "272_5.1_why-loops__05-single-retake-a.wav": {
+      "frames": 112,
+      "p10": 109.1,
+      "median": 126.4,
+      "p90": 213.2,
+      "range_semitones": 11.6,
+      "voiced_high_ratio": 0.098
+    },
+    "272_5.1_why-loops__05-single-retake-b.wav": {
+      "frames": 96,
+      "p10": 101.9,
+      "median": 133.5,
+      "p90": 156.7,
+      "range_semitones": 7.5,
+      "voiced_high_ratio": 0.062
+    }
+  }
+}
