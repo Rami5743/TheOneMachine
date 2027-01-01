@@ -1,0 +1,250 @@
+[
+  {
+    "filename": "163_3.3_ram-thousand__01-single.wav",
+    "text": "Excellent.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7b438fa951365e48e646bf4f6c6112a2b7d8d2849b0395528e6f0ef05b83f3f2",
+    "duration_seconds": 0.71
+  },
+  {
+    "filename": "163_3.3_ram-thousand__02-single.wav",
+    "text": "You built a fairly large memory that can store 1000 registers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e1cc5916cf95587a3e337651841b1291a56aa5b52b8ab3d359c30b0bc62f2fcf",
+    "duration_seconds": 4.46
+  },
+  {
+    "filename": "163_3.3_ram-thousand__03-single.wav",
+    "text": "It may not be enough to store all the information we need to store, but it's definitely enough to do fairly complex multi-step calculations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "249fd494521964e40a3adc367bc4941ea66dc3fd99d4519256a3032bf217aa63",
+    "duration_seconds": 8.84
+  },
+  {
+    "filename": "164_3.3_ram-name__01-single.wav",
+    "text": "This memory has a special property: you can quickly get to any register in the memory and change it or read from it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c8a9cf545a05c884a3cc728428a2fbd1d7a2c54ef326a566ace5b7777d3e2575",
+    "duration_seconds": 6.81
+  },
+  {
+    "filename": "164_3.3_ram-name__02-single.wav",
+    "text": "Memory like this is called RAM, which is short for Random Access Memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2474c91b04de07dc0b7b18475b3544f1f85097c8d91ccf6f9fbf4676f4880a53",
+    "duration_seconds": 5.01
+  },
+  {
+    "filename": "164_3.3_ram-name__03-single.wav",
+    "text": "It's a pretty silly name; there's nothing random here.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9dd6c2b5554dc911760a1483ebab57a563c327df070ada124bb1446e2ac77bdf",
+    "duration_seconds": 4.83
+  },
+  {
+    "filename": "164_3.3_ram-name__04-single.wav",
+    "text": "A more fitting name might have been \"Direct Access Memory,\" but we're stuck with this name.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "eb3ade24858a0a7064266f0ef7104bf6207b8d503aeb5f5645cb6b6a9c15a545",
+    "duration_seconds": 5.18
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__01-single.wav",
+    "text": "We have other memories that are bigger and cheaper, but they don't have the direct-access property.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4e3612cef5ecd5622a32a7fad2c853b83b6ae924fc5ad110751275b9ad95f249",
+    "duration_seconds": 5.85
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__02-single.wav",
+    "text": "For example, we have paper tapes with rows and rows of holes.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3e89ff1ceb688d2e08bfff4fcf06ad45705151395bca4ea32667c1f158ae6a2b",
+    "duration_seconds": 4.36
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__03-single.wav",
+    "text": "There are 16 places for a hole in each row, but not all 16 places are punched.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "960105c503ad971fcae3bc7c41854ac8563d3b6b5d854a4354148788fbb7668a",
+    "duration_seconds": 5.83
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__04-single.wav",
+    "text": "We have a device you can run the tape through, and in each row it checks where the holes are (by where the electricity gets through; the paper doesn't let electricity through) and puts that information out onto a bus of 16 wires.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e83e5be0fb7a41eb99518c47d8a96fab0ad1ef93dd47cb4dd46d2890196d462d",
+    "duration_seconds": 14.18
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__05-single.wav",
+    "text": "You can feed that information into calculating machines, like the ALU, for example.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8ac89e6eb2b4bb5294518d312a74b59c36e98557d143abf47461052f354a2154",
+    "duration_seconds": 5.47
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__06-single.wav",
+    "text": "If you want to go over all the rows from beginning to end, it's actually pretty fast (slower than our memory, because it's mechanical and not electrical, but still reasonable).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "59bafcd3738f22905c7432ab32e14bf1bc82c38bba05a3cca218b1801699e442",
+    "duration_seconds": 11.04
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__07-single.wav",
+    "text": "But if you want to get to a specific place, it becomes a problem: you have to roll a good part of the tape to get to the place you want.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8a700d067261e49c8ebd36bb19b85dae21f68141cf704696e10194bc1ecc3064",
+    "duration_seconds": 7.52
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__08-single.wav",
+    "text": "If you want to jump to a different part of the paper tape every time, it becomes completely impractical.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b1c76123c9d7454ef90b5a075a122fb50034cd2150856cd091fa33cbb2456b1e",
+    "duration_seconds": 5.78
+  },
+  {
+    "filename": "165_3.3_ram-paper-tape__09-single.wav",
+    "text": "In our RAM, on the other hand, it's very simple.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9be00c6f6a1caf79e84e3879a35a194b188f4433ffac13e5b938c9fbb52d4feb",
+    "duration_seconds": 2.78
+  },
+  {
+    "filename": "166_3.3_ram-volatile__01-single.wav",
+    "text": "RAM has another advantage: you can easily write into it, and not just read from it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "032a1dc7f222e7910bc5f62034b2ca42cefa470bba373542b69a2ac55f0e5581",
+    "duration_seconds": 4.89
+  },
+  {
+    "filename": "166_3.3_ram-volatile__02-single.wav",
+    "text": "The main disadvantage of RAM is that it's expensive and hard to make, so we have to make do with 1000 registers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f0ec0f7533cb76319da494c3a4a411127c807ea20a1c0250b094472be0d3f9ec",
+    "duration_seconds": 7.99
+  },
+  {
+    "filename": "166_3.3_ram-volatile__03-single.wav",
+    "text": "RAM has one more disadvantage - if you disconnect it from the power, everything turns to 0, because there's no voltage anywhere.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0cb5241653f8dfd62ca2d795c91d91469fcdfaf2c3b8d17b97485216eb8b855d",
+    "duration_seconds": 7.47
+  },
+  {
+    "filename": "166_3.3_ram-volatile__04-single.wav",
+    "text": "That's why it's called volatile memory - the information evaporates from it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e7b87f8306067aab1c8a8ff9fa16fb8d66698683373b590dc6c38da0ec7e675e",
+    "duration_seconds": 4.19
+  },
+  {
+    "filename": "166_3.3_ram-volatile__05-single.wav",
+    "text": "That doesn't bother us much, because our RAM is too small to store important things for a long time anyway.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8477df796e20a8bfa7632a1e1586fdda9a3fe3832c5da3a76fda22f75fe6ac82",
+    "duration_seconds": 6.06
+  },
+  {
+    "filename": "166_3.3_ram-volatile__06-single.wav",
+    "text": "We'll use it only so that the computer can do calculations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f82df48567d78aaebd622f44acd1a63374aa5302c8aa67d71dec809cff333b2c",
+    "duration_seconds": 3.69
+  },
+  {
+    "filename": "ui_2.6_subtraction_01__01-single.wav",
+    "text": "We put a number into the first input \u2014 the binary form of a number we want, for example 19.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "44f2165ef28821381c500e8bf536196a442fda950b87259197dc3f6e23d4babd",
+    "duration_seconds": 6.57
+  },
+  {
+    "filename": "ui_2.6_subtraction_02__01-single.wav",
+    "text": "And into the second input we put the binary form of another number, for example 7.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9a80a5b2e0e4842df31e12e3caf6d3243af13daaff0d0a3127da49b1eac6c1cd",
+    "duration_seconds": 6.49
+  },
+  {
+    "filename": "ui_2.6_subtraction_03__01-single.wav",
+    "text": "Now we'll put the bits 110010 into the control input,",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "46e35786125667e5029f5015d58d21ec22eb0d8b8a71de2868cd759ea85cb1c0",
+    "duration_seconds": 5.71
+  },
+  {
+    "filename": "ui_2.6_subtraction_04__01-single.wav",
+    "text": "which means we apply Not to the first input,",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1428652c36e8290129c1a853a24139f8b5db2da4b49ab83a902717b13d062e0a",
+    "duration_seconds": 2.93
+  },
+  {
+    "filename": "ui_2.6_subtraction_05__01-single.wav",
+    "text": "choose the addition operation,",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "819feb25c798c8af43d64406c3c3f04f23fbe5af2f8944aec1195c158f77b43e",
+    "duration_seconds": 1.97
+  },
+  {
+    "filename": "ui_2.6_subtraction_06__01-single.wav",
+    "text": "and at the end apply NOT to the result.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "87ed1b57703d0753f85bd9a1cd95b03674f936a2dfda2961a2127d283a2c8152",
+    "duration_seconds": 3.47
+  },
+  {
+    "filename": "ui_2.6_subtraction_07__01-single.wav",
+    "text": "Now we'll connect the output to a converter to see what comes out.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "58e3a3118d23d34cc474be9c063eddcf56a1e102f9963b016c3ad957e9195956",
+    "duration_seconds": 3.44
+  },
+  {
+    "filename": "ui_2.6_subtraction_08__01-single.wav",
+    "text": "Look, it came out 12 \u2014 exactly the difference 19-7.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2c46f7a2f86538fe0053170235bf4aa8a562e89de24b4d7396ef907ecfd63216",
+    "duration_seconds": 4.76
+  },
+  {
+    "filename": "ui_2.6_subtraction_09__01-single.wav",
+    "text": "It turns out this method always works \u2014 that is, only if the difference is positive.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f64c9dc8dea258cff9272548860e09edd978d9404aacdfd761076bcc9f6feea5",
+    "duration_seconds": 5.26
+  }
+]
