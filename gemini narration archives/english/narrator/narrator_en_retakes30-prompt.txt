@@ -1,0 +1,38 @@
+Generate 9 actual whole-sentence WAVs using Gemini TTS only, English Erinome, mono PCM16 24kHz. Save flat narrator_en_retakes30.zip in private narrator_en folder. Read only Exact synthesis script; directions unspoken. No change to permissions or older files. Verify all files, real link and SHA256.
+
+solutions-1_039__01-single-retake-focused-30-a.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names.
+Exact synthesis script: The second difference: instead of cont zero, a cont sits here, and it gets all four bits.
+
+solutions-1_039__01-single-retake-focused-30-b.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names. Independent alternate, use relaxed but deliberate n and t articulation.
+Exact synthesis script: The second difference: instead of connt zero, a connt sits here, and it gets all four bits.
+
+solutions-1_041__01-single-retake-focused-30-a.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the cont — the one that says whether to jump — is its control input.
+
+solutions-1_041__01-single-retake-focused-30-b.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names. Independent alternate, use relaxed but deliberate n and t articulation.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the connt — the one that says whether to jump — is its control input.
+
+solutions-3_016__01-single-retake-focused-30-a.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. Mucks sixteen must have a distinct s after k, very brief separation before sixteen but no theatrical pause.
+Exact synthesis script: Another solution: instead of the last prepare num, you can simply use a mucks, sixteen that chooses between the A L U zero result (when the first bit is 0) and its NOT (when it is 1).
+
+tasks-11_029__01-single-retake-focused-30-a.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names.
+Exact synthesis script: cont has 4 outputs that say:
+
+tasks-11_029__01-single-retake-focused-30-b.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names. Independent alternate, use relaxed but deliberate n and t articulation.
+Exact synthesis script: connt has 4 outputs that say:
+
+tasks-8_007__01-single-retake-focused-30-a.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names.
+Exact synthesis script: Notice that the cont needs more information than the cont zero needed.
+
+tasks-8_007__01-single-retake-focused-30-b.wav (Erinome)
+Unspoken direction: Natural ordinary speech, same Erinome narrator. Read the exact sentence with only these spellings as speech, no performed delivery, no added words. The fictional card cont is pronounced exactly like font with f replaced by k: /kɑnt/; the vowel is as in cot, followed by n and t. One syllable, not count, not the word can’t, not the vowel in cup, not the letter names. Independent alternate, use relaxed but deliberate n and t articulation.
+Exact synthesis script: Notice that the connt needs more information than the connt zero needed.
+

@@ -640,5 +640,35 @@
     "selected_member": "solutions-3_010__01-single-retake-focused-27-a.wav",
     "sha256": "fa12e439dc6b384b7f7b7cc70fe901df5367a373c5ffc209ce058df60ef8f491",
     "reason": "Vosk explicitly recognizes mucks sixteen and Whisper confirms the exact rest, including both instances of the bit is. its/it’s are homophones. No acoustic flags."
+  },
+  "solutions-2_014__03-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_014__03-single-retake-focused-28-a.wav",
+    "sha256": "634503b727ec45430bc108de65c3fb6a4000482345a69caa0be5bf0172fb0be6",
+    "reason": "Whisper explicitly recognizes both outputs with final s and both zeroes. Vosk recognized the first outputs but missed the second final s; no other mismatch or acoustic flag. Choose this improved take."
+  },
+  "solutions-2_027__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_027__01-single-retake-focused-28-b.wav",
+    "sha256": "10c05ad4a39e5561b45302733b22602002f55f2d69afd8a42e73413cdd8ab4cc",
+    "reason": "Vosk explicitly confirms ram fours (not cores); Whisper has RAM fors and correctly recognizes inner address bits. Four/for homophones and complementary evidence cover source. No waveform flags."
+  },
+  "solutions-3_015__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_015__01-single-retake-focused-28-a.wav",
+    "sha256": "1bcf00b9e0b6829c35400f8c7493b24db105a70fa7cf7851649a41d31d3c0c16",
+    "reason": "Whisper explicitly confirms singular result and ALU0; Vosk confirms other words including prepare num. Vosk alone adds s; no acoustic flags. Improved take."
+  },
+  "solutions-3_023__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_023__01-single-retake-focused-28-a.wav",
+    "sha256": "00e45b3132da06d0541b91b0ac2ec211ccb9039db165354d1f261c985203f7e2",
+    "reason": "Vosk confirms mucks sixteen and Whisper confirms technical terms, zero and both control bits. Complementary evidence covers the entire script."
+  },
+  "solutions-3_039__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_039__01-single-retake-focused-28-a.wav",
+    "sha256": "6943a71b732a45ce9911359a7517d467dbecf26ccf9fb7a7e0c34ca80f7664f8",
+    "reason": "Vosk explicitly recognizes an and, confirming source gate name AND; Whisper has an end, a common vowel confusion. Surrounding sentence matches exactly and no acoustic flags."
   }
 }
