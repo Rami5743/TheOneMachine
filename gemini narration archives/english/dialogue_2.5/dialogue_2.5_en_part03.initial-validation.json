@@ -1,0 +1,218 @@
+[
+  {
+    "filename": "129_2.5_add-1__01-single.wav",
+    "text": "The most basic arithmetic operation is addition.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d904fe7b0fdfd20e29b2e8ab81f9458a17afbe4b28ad6a3f336e0d6a3370cb0a",
+    "duration_seconds": 3.4
+  },
+  {
+    "filename": "129_2.5_add-1__02-single.wav",
+    "text": "We want to build a card that adds 2 numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bd398f829ed7694886a8b51bff9d73314670e08e3b1d424faba03a063f6f29eb",
+    "duration_seconds": 2.63
+  },
+  {
+    "filename": "129_2.5_add-1__03-single.wav",
+    "text": "It will take 2 buses of 16 bits (which represent 2 numbers) and output a 16-bit bus (which represents their sum).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5617f9352a7881c6cb390751e2d2ccce52f394a9fa295b9536b1b819346bc6e9",
+    "duration_seconds": 9.47
+  },
+  {
+    "filename": "129_2.5_add-1__04-single.wav",
+    "text": "We'll do it exactly the way you did when you added up 2 numbers in a column.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ed4840c4537b09653134be96260dd8db1ca6dd77e01fcdd5f4f23b3cc4f4d600",
+    "duration_seconds": 4.4
+  },
+  {
+    "filename": "129_2.5_add-1__05-single.wav",
+    "text": "The basic step is adding 2 digits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1df4f0463e72c2a3b94969f66f1f7a23eb1e8551173ce69983ccf55bfb44161a",
+    "duration_seconds": 3.05
+  },
+  {
+    "filename": "129_2.5_add-1__06-single.wav",
+    "text": "Notice that the result can have two digits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ee9c0d504357865613d016c3c073cf322858fa3a4ca1aa12c63a1129761c7f9e",
+    "duration_seconds": 2.99
+  },
+  {
+    "filename": "129_2.5_add-1__07-single.wav",
+    "text": "It has a ones digit and a twos digit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c31b0d379be546ad0489fcf6a56e3e8ac2c9fa7eb8df467d53b7478a5ed846a4",
+    "duration_seconds": 3.59
+  },
+  {
+    "filename": "129_2.5_add-1__08-single.wav",
+    "text": "We'll use the ones digit as it is, and pass the twos digit on to the next digit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "514567afed9b68035d08571570cc4352e77130b68220f2621b8482a2fab0ec4a",
+    "duration_seconds": 5.61
+  },
+  {
+    "filename": "129_2.5_add-1__09-single.wav",
+    "text": "The digit that gets passed on is called the carry.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4a67d631eb6a601bef2f8194f0acca0958080f016a154d768b5fc549c61b525d",
+    "duration_seconds": 3.01
+  },
+  {
+    "filename": "130_2.5_add-2__01-single.wav",
+    "text": "The problem is that a card that adds 2 digits isn't enough for us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "86fb0f3a0401382c48d1e8fb0ef33c0d578a7754b123291733e0433b5b4c01a6",
+    "duration_seconds": 4.06
+  },
+  {
+    "filename": "130_2.5_add-2__02-single.wav",
+    "text": "Because after we add the ones digits, we'll also have to deal with the previous carry.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ac880a783b5dd4362a3a38fcacd74d0b4c0da67fe5f434c8a931bf4d979afff5",
+    "duration_seconds": 4.17
+  },
+  {
+    "filename": "130_2.5_add-2__03-single.wav",
+    "text": "So we also need to build a card that adds 3 digits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "84edca51d8a03db7090d4671fce3690379a1497baab9a8b9fd8a472c11ea88f0",
+    "duration_seconds": 3.47
+  },
+  {
+    "filename": "131_2.5_add-3__01-single.wav",
+    "text": "Once it's ready, we'll be able to build a card that adds multi-digit numbers (in our case, 16-digit numbers written in binary).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bd6f43a79e5f8aa3d90cde9a6a52fbba55edb1065ffd6834ecc79b1ab98f0c29",
+    "duration_seconds": 8.24
+  },
+  {
+    "filename": "132_2.5_add-4__01-single.wav",
+    "text": "There's just one small problem: the sum of two 16-digit numbers is sometimes 17 digits long.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ef7662bc7a3ea6a30d10b0673714ddac746c51e46fffdfd06022fcb6d8267f52",
+    "duration_seconds": 6.25
+  },
+  {
+    "filename": "132_2.5_add-4__02-single.wav",
+    "text": "We'll ignore the leading digit, because in a computer all the connections are fixed, and we can't extend them forever.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "57c49b19d8ff93dd1691496b6b5130ab445f197622b3a47a93a5757c68969123",
+    "duration_seconds": 6.77
+  },
+  {
+    "filename": "132_2.5_add-4__03-single.wav",
+    "text": "As long as all the numbers involved (including the result) don't go over 64,000, it'll be fine.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "83ed706772330f6467135e92924ff856b967d3e638a6f9a2386d816c57308e13",
+    "duration_seconds": 6.68
+  },
+  {
+    "filename": "132_2.5_add-4__04-single.wav",
+    "text": "If we go past the allowed size, it will lead to an error called integer overflow.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b383da633cc54ba69ed4009292f4d42b5bdc93df1c87c9b5541a6daf83ea60d9",
+    "duration_seconds": 5.57
+  },
+  {
+    "filename": "132_2.5_add-4__05-single.wav",
+    "text": "Let's try to avoid that...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f72ccd64b5ee39fd72c38118f0424b1199087292ec6bbd712507d49f540541e5",
+    "duration_seconds": 1.51
+  },
+  {
+    "filename": "134_2.5_doorway__01-single.wav",
+    "text": "Okay, here are your tasks.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a1688cfaf522096a2f717875b0359969ca0164213e55c5d9d2e184296b081716",
+    "duration_seconds": 1.97
+  },
+  {
+    "filename": "135_2.5_converters__01-single.wav",
+    "text": "I'm leaving you some devices here that convert buses with binary numbers into decimal numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6b10b658b02bfaa3dad8f4f5722b06fe94350b0408c42b9b55ee6c30e4d149e1",
+    "duration_seconds": 5.92
+  },
+  {
+    "filename": "135_2.5_converters__02-single.wav",
+    "text": "You can use them to check what you're doing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "307de07e6e17444906d1836c84fc5494fef8491c4f2c931bccd9b32ab2da81a3",
+    "duration_seconds": 1.9
+  },
+  {
+    "filename": "136_2.5_farewell__01-single.wav",
+    "text": "I need to get back to Niels.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d050a5af357b3c4ee48bd32c0265566921d5a2b4e106690ad84952b4806cb470",
+    "duration_seconds": 1.71
+  },
+  {
+    "filename": "136_2.5_farewell__02-single.wav",
+    "text": "He has a crazy idea of sharing our project with the communists.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ca00357b14fade37f2f5a1490c10c5787a416aa1532d8fcaf03bc57ef51c4a66",
+    "duration_seconds": 5.16
+  },
+  {
+    "filename": "136_2.5_farewell__03-single.wav",
+    "text": "I need to talk him out of it, and fast.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c6cb6eb7e08317ad12c6e388edbe7a230d96681a00da5e659021f6e324ed9b0c",
+    "duration_seconds": 2.15
+  },
+  {
+    "filename": "136_2.5_farewell__04-single.wav",
+    "text": "True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b05057cdddaf0815c6df4d21905b102afa9b0a5943db5b114ad66af5bc596234",
+    "duration_seconds": 11.25
+  },
+  {
+    "filename": "136_2.5_farewell__05-single.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0ac6e8c085a60ce35b82f9f691cc17fd3aabd310717947c27114a5c6eeff20ef",
+    "duration_seconds": 3.09
+  },
+  {
+    "filename": "136_2.5_farewell__06-single.wav",
+    "text": "He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "83964f8144c313d99a35af3a08f31761dac9f78bd5f428cebf949b3eccb69440",
+    "duration_seconds": 8.84
+  }
+]
