@@ -120,10 +120,10 @@
     "reason": "Base ASR recognized we'll and all expected sounds; make due vs make do is an exact homophone. Tiny transcribed reduced we'll as will. Original has no acoustic flags; retake actually introduced a/the discrepancy."
   },
   "187_3.6_popy-warning__02-single.wav": {
-    "status": "uncertain",
+    "status": "pass",
     "selected_member": "187_3.6_popy-warning__02-single-retake-a.wav",
     "sha256": "b2b16ebc062d1ceb160d13f6a47d35e7b7c212085b6e3533ddda4cb2a53d102c",
-    "reason": "Both models now recognize two-syllable poppy instead of potpourri; the other words match exactly. Spelling Popy does not settle intended vowel; mark name pronunciation for review, not a content defect."
+    "reason": "Both independent ASRs recognized the ordinary word poppy and all other words exactly. Historical nomenclature (US National Park Service https://home.nps.gov/articles/000/b-reactor-health-physics-exhibit-where-s-my-cutie-pie.htm and ORAU Museum of Radiation and Radioactivity https://orau.org/health-physics-museum/collection/survey-instruments/index.html) establishes Poppy as intended nickname of the detector. The single-p game spelling Popy is not an audible error; no contrary acoustic flag. Screening evidence, not direct listening."
   },
   "201_4.1_register-roles__01-single.wav": {
     "status": "pass",
