@@ -1,0 +1,12 @@
+003_1.1_einstein-letter__01-single.wav
+Voice: Gemini TTS Gacrux.
+Exact spoken text: We are talking...
+
+Context: Szilard says "Albert, we need to talk..." Einstein's response is a friendly, dry, matter-of-fact observation: they are already talking. He is not yet anxious or angry. This is not a question, a challenge or a laugh. Keep ordinary conversational pace, normal speaking volume, no whispered ending, no theatrical pitch changes, no stretching of "are" or "talking", no unnatural hesitation. Leave the ending open enough for Szilard to continue, without exaggerated pitch movement.
+
+Independent takes:
+A: matter-of-fact, very light contrastive stress on "are".
+B: restrained dry humor, without strong emphasis.
+C: relaxed response to a longtime friend, without artificial emphasis.
+
+24 kHz mono PCM16 WAV, no added or changed words. All three source takes preserved. C selected for review based on the text check, compact speaking duration and more restrained pitch contour. Tone confirmation remains pending.

@@ -9,3 +9,6 @@ The source utterances and order are in instructions for completion of English au
 **Status: awaiting review and approval.** Not installed in the game.
 
 The 45 original clips and six retakes were checked for WAV format and normalized English ASR against the source text; selected replacement takes A for 011 sentence 02 and 017 sentences 01 and 02. Base English ASR matches the selected retakes; tiny ASR also matches the two 017 retakes. Proper-name spellings, contractions and the distinction of “it splits” at 010 sentence 03 remain listening checks rather than established errors.
+
+
+Round 2: `dialogue_1.1_en_retakes2.zip` preserves three Gacrux takes for panel 003. `round-2-selection.json` overrides the original review selection for that one sentence (take C); approval is pending. All other review selections remain unchanged.

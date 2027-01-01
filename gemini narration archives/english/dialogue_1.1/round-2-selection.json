@@ -1,0 +1,11 @@
+{
+  "003_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_retakes2.zip",
+    "member": "003_1.1_einstein-letter__01-single-take-c.wav",
+    "sha256": "e887a18aee8c32182054b54eb05ee016c5c5872545d8f7514a06bfc524f14f3a",
+    "duration_seconds": 1.42,
+    "voice": "Gacrux",
+    "text": "We are talking...",
+    "status": "pending review"
+  }
+}
