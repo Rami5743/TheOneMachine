@@ -1,0 +1,258 @@
+[
+  {
+    "filename": "201_4.1_register-roles__01-single.wav",
+    "text": "Each of the processor's registers will have a fairly well-defined role: register A will hold an address in data memory that we want to write to and read from.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4ede4fd5975f4233d72302e558fac2d45c5f0bedd9173dbb779fc93f9f3173e4",
+    "duration_seconds": 9.58
+  },
+  {
+    "filename": "201_4.1_register-roles__02-single.wav",
+    "text": "We'll also use it for other things.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8564ac68b73d974042d23fd8786f6bd40bab630a55b57c9bc9bfa25f797ad668",
+    "duration_seconds": 2.07
+  },
+  {
+    "filename": "201_4.1_register-roles__03-single.wav",
+    "text": "Register D will hold data that the processor can work on directly.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c9f7bc931aac8977a2c141393962faa072d14eb70eed13acc29ea87b4f187541",
+    "duration_seconds": 4.42
+  },
+  {
+    "filename": "201_4.1_register-roles__04-single.wav",
+    "text": "The P C register, short for Program Counter, will hold the address in program memory of the instruction the processor needs to carry out.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c67a85c752eafd2ec02e4ef5d517e27ada33bd0d8611008a11c3caa19913c592",
+    "duration_seconds": 8.73
+  },
+  {
+    "filename": "202_4.1_control-unit__01-single.wav",
+    "text": "The control unit is the one that will supervise the processor's operation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bc022f0863e970c57292acf937d72c4ad704449bce80888a6dc92d41ef89dc88",
+    "duration_seconds": 4.22
+  },
+  {
+    "filename": "202_4.1_control-unit__02-single.wav",
+    "text": "It will \"know\" where to write the result of the ALU's operation and what the next instruction to carry out is.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "41404d37e48dacdeab4b30068e0656fd23a8d48c1a96432d77a777587df57c6b",
+    "duration_seconds": 6.52
+  },
+  {
+    "filename": "203_4.1_simple-first__01-single.wav",
+    "text": "Building the computer is a complex task.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "42737663cc7dac5759ebcc47993e94128cbe840e3b00c2a86ef9c42a4a016f7d",
+    "duration_seconds": 3.05
+  },
+  {
+    "filename": "203_4.1_simple-first__02-single.wav",
+    "text": "So in the first stage we'll start with a simpler version of the computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b3d6f8493ceecfbd44a23a1132222f7bdd72d00fa99ef6a41d7504205d7bbbf0",
+    "duration_seconds": 4.87
+  },
+  {
+    "filename": "203_4.1_simple-first__03-single.wav",
+    "text": "It won't be able to do every calculation, but it will be good as a start.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "84884582c8658ae1e589e76477c44ff4ac546922b2c624837c83f0a7eee7a4c8",
+    "duration_seconds": 4.49
+  },
+  {
+    "filename": "203_4.1_simple-first__04-single.wav",
+    "text": "We won't use it as a component of our computer, but as a base for changes.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5481f8155b9cef98ab7aa6dace84276c5a83c306453e5f1bccfb4fd206b76c8d",
+    "duration_seconds": 5.27
+  },
+  {
+    "filename": "204_4.1_instruction-layout__01-single.wav",
+    "text": "Here's the instruction layout of the simple computer:",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "062b05aa7b50829429bffb0ce14548682bb60780543df0576fc82053a10b3de7",
+    "duration_seconds": 2.71
+  },
+  {
+    "filename": "205_4.1_alu-field__01-single.wav",
+    "text": "The first 12 bits are the instruction for the ALU.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0deef80beff8f935580dcdc25c84292a1f4c609e20e932776d5921004ef3eef6",
+    "duration_seconds": 3.5
+  },
+  {
+    "filename": "205_4.1_alu-field__02-single.wav",
+    "text": "You remember that our ALU has 3 inputs (not counting the instructions).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "93e15bff4223bc7bb442051e4187b2953f971a90d494cb457652766fa58ea710",
+    "duration_seconds": 5.35
+  },
+  {
+    "filename": "205_4.1_alu-field__03-single.wav",
+    "text": "We'll connect these inputs permanently to the three buses that hold the following: the contents of register D, we'll mark it D; the contents of register A, we'll mark it A; and the contents of the register in memory whose address is the contents of A, we'll mark it star A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "20fb7307fab090a61c26cb8a0fd56713c11fdafd26afb4ff5168fdcc89640ee6",
+    "duration_seconds": 17.56
+  },
+  {
+    "filename": "206_4.1_dest-field__01-single.wav",
+    "text": "The next 2 bits say where we write the result of the ALU's calculation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bfffc9109ca8c2cf0af98ec8ada5c6d230f6a4748f3cf6e86d80135aff00f003",
+    "duration_seconds": 4.6
+  },
+  {
+    "filename": "206_4.1_dest-field__02-single.wav",
+    "text": "They represent a binary number between 0 and 3, which decides: 0: don't write at all.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a5889a8cbb632e483babd55e3d509501f7ffc3b84d78deaee5768ab03dd1cc4c",
+    "duration_seconds": 8.51
+  },
+  {
+    "filename": "206_4.1_dest-field__03-single.wav",
+    "text": "Just calculate and ignore the result.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c5ab735671397efc6e5197a020fbbf560c6fbb01a90bef781eab8a6014243dcd",
+    "duration_seconds": 2.8
+  },
+  {
+    "filename": "206_4.1_dest-field__04-single.wav",
+    "text": "An unnecessary instruction, but a possible one.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fb5cf6d936af85ca973b9d96d63f08e3042d3e9fe753a48e91264ba2beb6945a",
+    "duration_seconds": 3.43
+  },
+  {
+    "filename": "206_4.1_dest-field__05-single.wav",
+    "text": "1: D.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8b50560f308b437e025595b193f3c5fde6f8102f97fad86b3bbcffecd0485d54",
+    "duration_seconds": 2.03
+  },
+  {
+    "filename": "206_4.1_dest-field__06-single.wav",
+    "text": "2: A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "778f04a35f9fdbf5b79f9eb3f917296983cef8e080ecd88e2c91222ad73c98c1",
+    "duration_seconds": 1.75
+  },
+  {
+    "filename": "206_4.1_dest-field__07-single.wav",
+    "text": "3: star A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "794404d5960113ac8b16d7409a9b0ac6776108ba9e3c1a635b67439af8bbadd0",
+    "duration_seconds": 2.56
+  },
+  {
+    "filename": "207_4.1_unused-field__01-single.wav",
+    "text": "We'll ignore the last two bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ef8adeaa7f6b2efc58f8e269a441ae17e2fa62e4f457dcf231e508427a11171b",
+    "duration_seconds": 2.25
+  },
+  {
+    "filename": "207_4.1_unused-field__02-single.wav",
+    "text": "We don't need them in the simple computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ee949e6c69c32380a86148b2d1cc4a68a59c59d2b85849140389575cc1ab9035",
+    "duration_seconds": 2.77
+  },
+  {
+    "filename": "208_4.1_example-add__01-single.wav",
+    "text": "I'll give you a few examples: this instruction says: add D and A and write the result to A",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1ffd8a0621dd26e368db7710ca3904ce765d6ba9566591a3b1f96914c9e41430",
+    "duration_seconds": 7.03
+  },
+  {
+    "filename": "209_4.1_example-add-compute-bit__01-single.wav",
+    "text": "This bit says that the ALU needs to perform a calculation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b8c533be1cb0bbb937dfc80a7c8d40317380f83ddfde57751f3c8bd172cd5beb",
+    "duration_seconds": 4.35
+  },
+  {
+    "filename": "210_4.1_example-add-op-bits__01-single.wav",
+    "text": "These six bits stand for addition.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2aff1d2ac174f5a1b3a8934e815b42b97a54548ff2cdbfd0631dc7b20aed0a83",
+    "duration_seconds": 2.68
+  },
+  {
+    "filename": "211_4.1_example-add-input-bit__01-single.wav",
+    "text": "This bit says that we're working on the ALU's first two inputs, namely D and A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2ac0d0665c591feb2755e6454821611a4036ee894f178d95afaa48796542ae7c",
+    "duration_seconds": 6.31
+  },
+  {
+    "filename": "212_4.1_example-add-alu__01-single.wav",
+    "text": "Together, these 12 bits are the instruction for the ALU: \"Add D and A\".",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f1c6398cd37076a019f939a15c71602fed1662b2c70d323b67f6c18509ba4824",
+    "duration_seconds": 5.75
+  },
+  {
+    "filename": "213_4.1_example-add-dest__01-single.wav",
+    "text": "These 2 bits say that we write the answer to A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f3f20f3c65b3272e5ce6762133b886a1dba11ea05d512fad7977d87f139d4d1c",
+    "duration_seconds": 3.89
+  },
+  {
+    "filename": "214_4.1_example-num__01-single.wav",
+    "text": "Another example: this instruction says: put the number 1025 in D",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "00c2577d4ee958dcd5bd7994d507d7484dc85b83e2c506e729471fbc463bec03",
+    "duration_seconds": 6.16
+  },
+  {
+    "filename": "215_4.1_example-num-literal-bit__01-single.wav",
+    "text": "This bit says that the ALU doesn't calculate anything, but outputs its instructions instead.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "23bba74c25da250c92a61985c4adee37e5236348064af1bc5adb82906401c006",
+    "duration_seconds": 6.41
+  },
+  {
+    "filename": "216_4.1_example-num-value-bits__01-single.wav",
+    "text": "These bits are the number 1025.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "813aad4a28b752d400670c0549d34a220e1a92e990e7d410eb245c09239e114d",
+    "duration_seconds": 3.19
+  }
+]
