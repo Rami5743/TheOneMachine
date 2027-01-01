@@ -1,0 +1,46 @@
+[
+  {
+    "id": "095_2.3_feynman-meeting__03-shared-retake-final-pronunciation-a",
+    "filename": "095_2.3_feynman-meeting__03-shared-retake-final-pronunciation-a.wav",
+    "text": "Maybe I should introduce you two sometime.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "095_2.3_feynman-meeting",
+      "095_2.3_feynman-meeting_baby",
+      "095_2.3_feynman-meeting_older"
+    ],
+    "direction": "Use the established same voice and contextual delivery. Ordinary understated suggestion, light warmth, regular speaking voice, without a large pitch rise, theatrical delivery or whisper. Two refers to both people.",
+    "whole_utterance": "I have to go to a meeting with a young fellow, his name is Dick Feynman. He's an unbearable character, behaves like a 5-year-old and is convinced he's the smartest man in the world; the problem is, he's probably right... Maybe I should introduce you two sometime. Now he's got it into his head that we ought to tell the students who help with the calculations here what we're really doing here, so they'll stop goofing off and start working like human beings. He's probably right about that too...",
+    "preceding_context": "Von Neumann: Here are 2 cards that you need to build.",
+    "following_context": "Von Neumann: Excellent work. All the cards you've built are very good, but they work with single bits. We need to be able to work with lots of bits at the same time.",
+    "sentence_before": "He's an unbearable character, behaves like a 5-year-old and is convinced he's the smartest man in the world; the problem is, he's probably right...",
+    "sentence_after": "Now he's got it into his head that we ought to tell the students who help with the calculations here what we're really doing here, so they'll stop goofing off and start working like human beings.",
+    "sentence_direction": "Affectionate dry complaint about a talented but irritating colleague, not contempt, shouting or comic imitation of children. First \u201che's probably right...\u201d concession gently wry; next sentence conversational. Feynman's proposal is described plainly; final concession likewise dry, not sighing. Same tempo in all three age-word variants.",
+    "original_filename": "095_2.3_feynman-meeting__03-shared.wav",
+    "synthesis_text": "Maybe I should introduce you two sometime.",
+    "retake_reason": "Final targeted review of persistent independent transcription or pitch concern."
+  },
+  {
+    "id": "104_2.4_vn-done__01-single-retake-final-pronunciation-a",
+    "filename": "104_2.4_vn-done__01-single-retake-final-pronunciation-a.wav",
+    "text": "Ahh, you finished everything.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "104_2.4_vn-done"
+    ],
+    "direction": "Use the established same voice and contextual delivery. Matter-of-fact pleased discovery, brief easy ah, not a shout or a dramatic exclamation. Same register and everyday pace as neighboring lines.",
+    "whole_utterance": "Ahh, you finished everything. Well, good work.",
+    "preceding_context": "Von Neumann: Playing again instead of working?",
+    "following_context": "Von Neumann: Now we need to build cards that know how to choose between more than 2 options. For that they'll need more than one control bit. For example, to choose between 4 options we need 2 bits. The first one chooses whether we want one of the first two options or one of the last two, and the second one chooses one of the two that the first bit chose.",
+    "sentence_before": null,
+    "sentence_after": "Well, good work.",
+    "sentence_direction": "Small spontaneous pleased surprise, \u201cAhh\u201d short and ordinary.",
+    "original_filename": "104_2.4_vn-done__01-single.wav",
+    "synthesis_text": "Ahh, you finished everything.",
+    "retake_reason": "Final targeted review of persistent independent transcription or pitch concern."
+  }
+]

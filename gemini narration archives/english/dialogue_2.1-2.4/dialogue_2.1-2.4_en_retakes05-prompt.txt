@@ -1,0 +1,9 @@
+Generate 2 actual whole-sentence WAV files using Gemini TTS only, each specified existing voice, en-US, mono PCM16 24 kHz, exact named flat dialogue_2.1-2.4_en_retakes05.zip in existing private dialogue_2.1-2.4_en folder. Exact synthesis script only spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+095_2.3_feynman-meeting__03-shared-retake-final-pronunciation-a.wav (Puck)
+Unspoken direction: Use the established same voice and contextual delivery. Ordinary understated suggestion, light warmth, regular speaking voice, without a large pitch rise, theatrical delivery or whisper. Two refers to both people.
+Exact synthesis script: Maybe I should introduce you two sometime.
+
+104_2.4_vn-done__01-single-retake-final-pronunciation-a.wav (Puck)
+Unspoken direction: Use the established same voice and contextual delivery. Matter-of-fact pleased discovery, brief easy ah, not a shout or a dramatic exclamation. Same register and everyday pace as neighboring lines.
+Exact synthesis script: Ahh, you finished everything.

@@ -1,0 +1,5 @@
+Generate 1 actual whole-sentence WAV files using Gemini TTS only, each specified existing voice, en-US, mono PCM16 24 kHz, exact named flat dialogue_1.2-1.3_en_retakes03.zip in existing private dialogue_1.2-1.3_en folder. Exact synthesis script only spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+026_1.2_berkeley-1942__01-single-retake-final-pronunciation-a.wav (Leda)
+Unspoken direction: Use the established same voice and contextual delivery. Brief lightly embarrassed secretary. Two distinct natural hesitation sounds: ah, uh, then sorry. Do not prolong excessively or add sighs.
+Exact synthesis script: Ahh... uh... sorry.

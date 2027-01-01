@@ -1,0 +1,5 @@
+Generate 1 actual whole-sentence WAV files using Gemini TTS only, each specified existing voice, en-US, mono PCM16 24 kHz, exact named flat dialogue_2.5_en_retakes08.zip in existing private dialogue_2.5_en folder. Exact synthesis script only spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+136_2.5_farewell__05-single-retake-final-pronunciation-a.wav (Puck)
+Unspoken direction: Use the established same voice and contextual delivery. Niels is the Danish personal name, pronounced Neels /niːls/ in English, not nails. Reflective ordinary tone, no giggle or exaggerated pause.
+Exact synthesis script: On the other hand, it's hard to judge Neels.

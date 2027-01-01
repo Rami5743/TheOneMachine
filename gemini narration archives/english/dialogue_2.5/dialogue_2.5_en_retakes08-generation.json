@@ -1,0 +1,23 @@
+[
+  {
+    "id": "136_2.5_farewell__05-single-retake-final-pronunciation-a",
+    "filename": "136_2.5_farewell__05-single-retake-final-pronunciation-a.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "136_2.5_farewell"
+    ],
+    "direction": "Use the established same voice and contextual delivery. Niels is the Danish personal name, pronounced Neels /ni\u02d0ls/ in English, not nails. Reflective ordinary tone, no giggle or exaggerated pause.",
+    "whole_utterance": "I need to get back to Niels. He has a crazy idea of sharing our project with the communists. I need to talk him out of it, and fast. True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little. On the other hand, it's hard to judge Niels. He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "preceding_context": "Von Neumann: I'm leaving you some devices here that convert buses with binary numbers into decimal numbers. You can use them to check what you're doing.",
+    "following_context": "Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "sentence_before": "True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little.",
+    "sentence_after": "He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "sentence_direction": "Natural humane shift, not melodramatic.",
+    "original_filename": "136_2.5_farewell__05-single.wav",
+    "synthesis_text": "On the other hand, it's hard to judge Neels.",
+    "retake_reason": "Final targeted review of persistent independent transcription or pitch concern."
+  }
+]

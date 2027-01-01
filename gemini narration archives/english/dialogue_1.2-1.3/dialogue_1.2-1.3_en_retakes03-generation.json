@@ -1,0 +1,23 @@
+[
+  {
+    "id": "026_1.2_berkeley-1942__01-single-retake-final-pronunciation-a",
+    "filename": "026_1.2_berkeley-1942__01-single-retake-final-pronunciation-a.wav",
+    "text": "Ahh... uh... sorry.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "026_1.2_berkeley-1942"
+    ],
+    "direction": "Use the established same voice and contextual delivery. Brief lightly embarrassed secretary. Two distinct natural hesitation sounds: ah, uh, then sorry. Do not prolong excessively or add sighs.",
+    "whole_utterance": "Ahh... uh... sorry. How can I help?",
+    "preceding_context": "White House caller: This is the office of the President of the United States calling.",
+    "following_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "How can I help?",
+    "sentence_direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic.",
+    "original_filename": "026_1.2_berkeley-1942__01-single.wav",
+    "synthesis_text": "Ahh... uh... sorry.",
+    "retake_reason": "Final targeted review of persistent independent transcription or pitch concern."
+  }
+]
