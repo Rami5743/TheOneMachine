@@ -1,0 +1,195 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_3.4-3.6_en_retakes03.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_3.4-3.6_en/dialogue_3.4-3.6_en_retakes03.zip",
+  "archive_sha256": "283727b7f1468c3280bb8f57ab36458ec1b3ee642b2848ae3590360fe0ce43d2",
+  "spec": "dialogue_3.4-3.6_en_retakes03-generation.json",
+  "spec_sha256": "137ad075d4937fb8e2a3bef5a1057e2133389964e8f6e41d4a7a56411f257fe8",
+  "expected_count": 1,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "177_3.5_program-memory-good-luck__01-single-retake-a.wav",
+      "text": "Good luck",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "3.4-3.6",
+      "route_ids": [
+        "177_3.5_program-memory-good-luck"
+      ],
+      "flags": [],
+      "sha256": "49b9631015cf45d4284baec9fdfe98b6a12e3ce03fb8d0e1b0d528efc5495c43",
+      "bytes": 36524,
+      "metrics": {
+        "duration_seconds": 0.76,
+        "active_span_seconds": 0.42,
+        "active_seconds": 0.38,
+        "lead_seconds": 0.16,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.03,
+        "interior_silences": [
+          {
+            "start": 0.51,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.7951,
+        "rms_dbfs": -17.2891,
+        "speech_span_rms_dbfs": -14.7156,
+        "activity_threshold_dbfs": -38.3299,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 132.9258,
+          "median": 150.9434,
+          "p90": 172.4329,
+          "p90_p10_semitones": 4.505,
+          "frames": 15,
+          "contour_approx": [
+            [
+              0.18,
+              137.931
+            ],
+            [
+              0.2,
+              145.4545
+            ],
+            [
+              0.22,
+              150.9434
+            ],
+            [
+              0.24,
+              163.2653
+            ],
+            [
+              0.26,
+              170.2128
+            ],
+            [
+              0.28,
+              163.2653
+            ],
+            [
+              0.3,
+              145.4545
+            ],
+            [
+              0.32,
+              135.5932
+            ],
+            [
+              0.34,
+              131.1475
+            ],
+            [
+              0.36,
+              140.3509
+            ],
+            [
+              0.38,
+              166.6667
+            ],
+            [
+              0.4,
+              173.913
+            ],
+            [
+              0.42,
+              173.913
+            ],
+            [
+              0.44,
+              156.8627
+            ],
+            [
+              0.5,
+              90.9091
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7143,
+        "approx_words_per_second": 4.7619
+      },
+      "context_review_markers": [
+        "very_short",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "luck"
+          ],
+          "asr_tokens": [
+            "good",
+            "luck"
+          ],
+          "differences": [],
+          "transcript": "Good luck.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.7575,
+              "no_speech_prob": 0.0126
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "luck"
+          ],
+          "asr_tokens": [
+            "good",
+            "luck"
+          ],
+          "differences": [],
+          "transcript": "Good luck.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.6571,
+              "no_speech_prob": 0.1087
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 1,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 34,
+      "median_pitch_proxy_hz": 135.0283,
+      "median_rms_dbfs": -18.6576
+    }
+  },
+  "summary": {
+    "screened": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": []
+}

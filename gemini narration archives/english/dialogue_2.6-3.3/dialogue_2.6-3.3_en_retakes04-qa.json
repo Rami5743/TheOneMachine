@@ -1,0 +1,1621 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.6-3.3_en_retakes04.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.6-3.3_en/dialogue_2.6-3.3_en_retakes04.zip",
+  "archive_sha256": "67136dbb6673e0c5dfefec1d4c7e832db48fbd839b335963287859fe5ea9dce4",
+  "spec": "dialogue_2.6-3.3_en_retakes04-generation.json",
+  "spec_sha256": "69719474b577f41952100f78da30b362eceb028d65ceb1760ea9e44630e997de",
+  "expected_count": 4,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "139_2.6_alu-2__04-single-retake-r2-a.wav",
+      "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.6-3.3",
+      "route_ids": [
+        "139_2.6_alu-2"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.4 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.\"; tiny: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.\". Expected: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.\"."
+        }
+      ],
+      "sha256": "ad8367a88cf954b6724ff58f80ca921bec4558fb6c96f167ab53397a1e376efe",
+      "bytes": 409484,
+      "metrics": {
+        "duration_seconds": 8.53,
+        "active_span_seconds": 8.3,
+        "active_seconds": 6.78,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.41,
+        "interior_silences": [
+          {
+            "start": 6.94,
+            "duration": 0.41
+          },
+          {
+            "start": 2.58,
+            "duration": 0.4
+          },
+          {
+            "start": 4.3,
+            "duration": 0.11
+          },
+          {
+            "start": 2.41,
+            "duration": 0.09
+          },
+          {
+            "start": 0.4,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.3507,
+        "rms_dbfs": -17.397,
+        "speech_span_rms_dbfs": -17.2784,
+        "activity_threshold_dbfs": -39.9932,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 96.0413,
+          "median": 153.8462,
+          "p90": 311.3846,
+          "p90_p10_semitones": 20.3636,
+          "frames": 228,
+          "contour_approx": [
+            [
+              0.08,
+              177.7778
+            ],
+            [
+              0.18,
+              216.2162
+            ],
+            [
+              0.52,
+              135.5932
+            ],
+            [
+              0.62,
+              150.9434
+            ],
+            [
+              0.72,
+              142.8571
+            ],
+            [
+              0.82,
+              347.8261
+            ],
+            [
+              0.92,
+              135.5932
+            ],
+            [
+              1.02,
+              148.1481
+            ],
+            [
+              1.12,
+              200.0
+            ],
+            [
+              1.36,
+              210.5263
+            ],
+            [
+              1.6,
+              156.8627
+            ],
+            [
+              1.7,
+              140.3509
+            ],
+            [
+              1.8,
+              97.561
+            ],
+            [
+              1.9,
+              98.7654
+            ],
+            [
+              2.0,
+              200.0
+            ],
+            [
+              2.1,
+              94.1176
+            ],
+            [
+              2.2,
+              84.2105
+            ],
+            [
+              2.98,
+              129.0323
+            ],
+            [
+              3.16,
+              156.8627
+            ],
+            [
+              3.42,
+              181.8182
+            ],
+            [
+              3.52,
+              137.931
+            ],
+            [
+              3.62,
+              177.7778
+            ],
+            [
+              3.8,
+              181.8182
+            ],
+            [
+              4.0,
+              186.0465
+            ],
+            [
+              4.1,
+              173.913
+            ],
+            [
+              4.2,
+              133.3333
+            ],
+            [
+              4.44,
+              320.0
+            ],
+            [
+              4.54,
+              156.8627
+            ],
+            [
+              4.64,
+              186.0465
+            ],
+            [
+              4.74,
+              186.0465
+            ],
+            [
+              4.84,
+              173.913
+            ],
+            [
+              4.94,
+              320.0
+            ],
+            [
+              5.04,
+              421.0526
+            ],
+            [
+              5.14,
+              123.0769
+            ],
+            [
+              5.34,
+              186.0465
+            ],
+            [
+              5.46,
+              95.2381
+            ],
+            [
+              5.84,
+              137.931
+            ],
+            [
+              6.0,
+              117.6471
+            ],
+            [
+              6.2,
+              86.0215
+            ],
+            [
+              6.4,
+              98.7654
+            ],
+            [
+              6.5,
+              195.122
+            ],
+            [
+              6.6,
+              163.2653
+            ],
+            [
+              7.4,
+              195.122
+            ],
+            [
+              7.5,
+              145.4545
+            ],
+            [
+              7.6,
+              166.6667
+            ],
+            [
+              7.88,
+              133.3333
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7703,
+        "approx_words_per_second": 2.8916
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9583,
+          "word_error_rate": 0.0417,
+          "expected_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "asr_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "once"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ones",
+              "asr": "once",
+              "pos": 23
+            }
+          ],
+          "transcript": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.6,
+              "avg_logprob": -0.2672,
+              "no_speech_prob": 0.0015
+            },
+            {
+              "start": 5.6,
+              "end": 8.4,
+              "avg_logprob": -0.2672,
+              "no_speech_prob": 0.0015
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9583,
+          "word_error_rate": 0.0417,
+          "expected_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "asr_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "one"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ones",
+              "asr": "one",
+              "pos": 23
+            }
+          ],
+          "transcript": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.6,
+              "avg_logprob": -0.3194,
+              "no_speech_prob": 0.0086
+            },
+            {
+              "start": 5.6,
+              "end": 8.72,
+              "avg_logprob": -0.3194,
+              "no_speech_prob": 0.0086
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "139_2.6_alu-2__04-single-retake-r2-b.wav",
+      "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.6-3.3",
+      "route_ids": [
+        "139_2.6_alu-2"
+      ],
+      "flags": [],
+      "sha256": "7992e4e08c157287af3d73fc34897ccdfd2fbb32d2b1222a9589e1d1daf4e350",
+      "bytes": 407084,
+      "metrics": {
+        "duration_seconds": 8.48,
+        "active_span_seconds": 8.22,
+        "active_seconds": 6.57,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.52,
+        "interior_silences": [
+          {
+            "start": 6.84,
+            "duration": 0.52
+          },
+          {
+            "start": 2.71,
+            "duration": 0.5
+          },
+          {
+            "start": 2.6,
+            "duration": 0.08
+          },
+          {
+            "start": 4.27,
+            "duration": 0.07
+          },
+          {
+            "start": 0.44,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.8003,
+        "rms_dbfs": -19.0328,
+        "speech_span_rms_dbfs": -18.8976,
+        "activity_threshold_dbfs": -41.9018,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 112.6761,
+          "median": 156.8627,
+          "p90": 258.0645,
+          "p90_p10_semitones": 14.3466,
+          "frames": 224,
+          "contour_approx": [
+            [
+              0.08,
+              150.9434
+            ],
+            [
+              0.18,
+              222.2222
+            ],
+            [
+              0.54,
+              363.6364
+            ],
+            [
+              0.64,
+              222.2222
+            ],
+            [
+              0.74,
+              285.7143
+            ],
+            [
+              0.84,
+              400.0
+            ],
+            [
+              0.94,
+              190.4762
+            ],
+            [
+              1.04,
+              205.1282
+            ],
+            [
+              1.14,
+              177.7778
+            ],
+            [
+              1.38,
+              190.4762
+            ],
+            [
+              1.48,
+              140.3509
+            ],
+            [
+              1.7,
+              173.913
+            ],
+            [
+              1.82,
+              131.1475
+            ],
+            [
+              1.92,
+              108.1081
+            ],
+            [
+              2.02,
+              112.6761
+            ],
+            [
+              2.12,
+              105.2632
+            ],
+            [
+              2.32,
+              96.3855
+            ],
+            [
+              2.42,
+              156.8627
+            ],
+            [
+              3.26,
+              140.3509
+            ],
+            [
+              3.4,
+              156.8627
+            ],
+            [
+              3.5,
+              421.0526
+            ],
+            [
+              3.68,
+              258.0645
+            ],
+            [
+              3.9,
+              210.5263
+            ],
+            [
+              4.0,
+              205.1282
+            ],
+            [
+              4.1,
+              163.2653
+            ],
+            [
+              4.2,
+              137.931
+            ],
+            [
+              4.38,
+              133.3333
+            ],
+            [
+              4.48,
+              166.6667
+            ],
+            [
+              4.58,
+              190.4762
+            ],
+            [
+              4.7,
+              177.7778
+            ],
+            [
+              4.8,
+              156.8627
+            ],
+            [
+              4.9,
+              148.1481
+            ],
+            [
+              5.0,
+              129.0323
+            ],
+            [
+              5.16,
+              100.0
+            ],
+            [
+              5.28,
+              115.942
+            ],
+            [
+              5.62,
+              205.1282
+            ],
+            [
+              5.72,
+              181.8182
+            ],
+            [
+              5.88,
+              148.1481
+            ],
+            [
+              6.12,
+              125.0
+            ],
+            [
+              6.3,
+              112.6761
+            ],
+            [
+              6.4,
+              126.9841
+            ],
+            [
+              6.5,
+              126.9841
+            ],
+            [
+              7.42,
+              115.942
+            ],
+            [
+              7.52,
+              160.0
+            ],
+            [
+              7.62,
+              125.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7467,
+        "approx_words_per_second": 2.9197
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "asr_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "differences": [],
+          "transcript": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations, one step ones.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.44,
+              "avg_logprob": -0.264,
+              "no_speech_prob": 0.0007
+            },
+            {
+              "start": 5.44,
+              "end": 8.32,
+              "avg_logprob": -0.264,
+              "no_speech_prob": 0.0007
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "asr_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "differences": [],
+          "transcript": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations, one step ones.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.4,
+              "avg_logprob": -0.2479,
+              "no_speech_prob": 0.0088
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "150_3.1_feedback__02-single-retake-r2-a.wav",
+      "text": "Note, the NANDs in the various components don't react immediately.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.6-3.3",
+      "route_ids": [
+        "150_3.1_feedback"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"Note, the nans in the various components don't react immediately.\". Expected: \"Note, the NANDs in the various components don't react immediately.\". Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "5cb8df249bb2ab5e8b51481b5ee38161e9dd80558842d3a6a07c820a24ea20e7",
+      "bytes": 211724,
+      "metrics": {
+        "duration_seconds": 4.41,
+        "active_span_seconds": 4.03,
+        "active_seconds": 3.4,
+        "lead_seconds": 0.18,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.25,
+        "interior_silences": [
+          {
+            "start": 0.48,
+            "duration": 0.25
+          },
+          {
+            "start": 2.88,
+            "duration": 0.16
+          },
+          {
+            "start": 3.5,
+            "duration": 0.08
+          },
+          {
+            "start": 4.0,
+            "duration": 0.08
+          },
+          {
+            "start": 2.17,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.5998,
+        "rms_dbfs": -18.0434,
+        "speech_span_rms_dbfs": -17.6522,
+        "activity_threshold_dbfs": -40.588,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 89.8876,
+          "median": 126.9841,
+          "p90": 222.2222,
+          "p90_p10_semitones": 15.6697,
+          "frames": 143,
+          "contour_approx": [
+            [
+              0.18,
+              275.8621
+            ],
+            [
+              0.24,
+              160.0
+            ],
+            [
+              0.3,
+              173.913
+            ],
+            [
+              0.36,
+              150.9434
+            ],
+            [
+              0.42,
+              129.0323
+            ],
+            [
+              0.72,
+              133.3333
+            ],
+            [
+              0.78,
+              137.931
+            ],
+            [
+              0.84,
+              135.5932
+            ],
+            [
+              0.9,
+              148.1481
+            ],
+            [
+              0.96,
+              160.0
+            ],
+            [
+              1.02,
+              190.4762
+            ],
+            [
+              1.08,
+              222.2222
+            ],
+            [
+              1.14,
+              216.2162
+            ],
+            [
+              1.2,
+              125.0
+            ],
+            [
+              1.26,
+              97.561
+            ],
+            [
+              1.32,
+              88.8889
+            ],
+            [
+              1.38,
+              89.8876
+            ],
+            [
+              1.52,
+              108.1081
+            ],
+            [
+              1.6,
+              112.6761
+            ],
+            [
+              1.66,
+              101.2658
+            ],
+            [
+              1.72,
+              100.0
+            ],
+            [
+              1.78,
+              86.0215
+            ],
+            [
+              1.84,
+              108.1081
+            ],
+            [
+              1.9,
+              108.1081
+            ],
+            [
+              1.96,
+              117.6471
+            ],
+            [
+              2.02,
+              109.589
+            ],
+            [
+              2.24,
+              108.1081
+            ],
+            [
+              2.3,
+              89.8876
+            ],
+            [
+              2.38,
+              380.9524
+            ],
+            [
+              2.46,
+              109.589
+            ],
+            [
+              2.52,
+              117.6471
+            ],
+            [
+              2.58,
+              145.4545
+            ],
+            [
+              2.64,
+              205.1282
+            ],
+            [
+              2.7,
+              222.2222
+            ],
+            [
+              3.1,
+              135.5932
+            ],
+            [
+              3.16,
+              126.9841
+            ],
+            [
+              3.22,
+              148.1481
+            ],
+            [
+              3.28,
+              145.4545
+            ],
+            [
+              3.34,
+              131.1475
+            ],
+            [
+              3.4,
+              129.0323
+            ],
+            [
+              3.46,
+              125.0
+            ],
+            [
+              3.62,
+              121.2121
+            ],
+            [
+              3.68,
+              102.5641
+            ],
+            [
+              3.74,
+              100.0
+            ],
+            [
+              3.8,
+              89.8876
+            ],
+            [
+              3.86,
+              85.1064
+            ],
+            [
+              3.92,
+              82.4742
+            ],
+            [
+              3.98,
+              258.0645
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.872,
+        "approx_words_per_second": 2.7295
+      },
+      "context_review_markers": [
+        "tone_context",
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9091,
+          "word_error_rate": 0.0909,
+          "expected_tokens": [
+            "note",
+            "the",
+            "nands",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "asr_tokens": [
+            "note",
+            "the",
+            "nans",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 2
+            }
+          ],
+          "transcript": "Note, the nans in the various components don't react immediately.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.44,
+              "avg_logprob": -0.2863,
+              "no_speech_prob": 0.0019
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9091,
+          "word_error_rate": 0.0909,
+          "expected_tokens": [
+            "note",
+            "the",
+            "nands",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "asr_tokens": [
+            "note",
+            "the",
+            "nans",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 2
+            }
+          ],
+          "transcript": "Note, the nans in the various components don't react immediately.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.3,
+              "avg_logprob": -0.3358,
+              "no_speech_prob": 0.0174
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "150_3.1_feedback__02-single-retake-r2-b.wav",
+      "text": "Note, the NANDs in the various components don't react immediately.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.6-3.3",
+      "route_ids": [
+        "150_3.1_feedback"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"Note, the nans in the various components don't react immediately.\". Expected: \"Note, the NANDs in the various components don't react immediately.\". Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "eb34fff90ff0a04596a66f7e13a9f00f271d1cb2f03cf5f925206d5854695694",
+      "bytes": 236684,
+      "metrics": {
+        "duration_seconds": 4.93,
+        "active_span_seconds": 4.38,
+        "active_seconds": 3.72,
+        "lead_seconds": 0.22,
+        "tail_seconds": 0.33,
+        "longest_interior_silence_seconds": 0.3,
+        "interior_silences": [
+          {
+            "start": 0.48,
+            "duration": 0.3
+          },
+          {
+            "start": 2.91,
+            "duration": 0.14
+          },
+          {
+            "start": 3.33,
+            "duration": 0.1
+          },
+          {
+            "start": 3.82,
+            "duration": 0.08
+          },
+          {
+            "start": 2.25,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.617,
+        "rms_dbfs": -19.2502,
+        "speech_span_rms_dbfs": -18.7365,
+        "activity_threshold_dbfs": -42.1017,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 105.2632,
+          "median": 133.3333,
+          "p90": 216.2162,
+          "p90_p10_semitones": 12.4617,
+          "frames": 147,
+          "contour_approx": [
+            [
+              0.22,
+              137.931
+            ],
+            [
+              0.28,
+              177.7778
+            ],
+            [
+              0.34,
+              160.0
+            ],
+            [
+              0.42,
+              444.4444
+            ],
+            [
+              0.8,
+              115.942
+            ],
+            [
+              0.86,
+              129.0323
+            ],
+            [
+              0.92,
+              133.3333
+            ],
+            [
+              0.98,
+              137.931
+            ],
+            [
+              1.04,
+              145.4545
+            ],
+            [
+              1.1,
+              153.8462
+            ],
+            [
+              1.16,
+              181.8182
+            ],
+            [
+              1.22,
+              190.4762
+            ],
+            [
+              1.28,
+              195.122
+            ],
+            [
+              1.34,
+              190.4762
+            ],
+            [
+              1.4,
+              150.9434
+            ],
+            [
+              1.5,
+              135.5932
+            ],
+            [
+              1.56,
+              140.3509
+            ],
+            [
+              1.62,
+              131.1475
+            ],
+            [
+              1.68,
+              123.0769
+            ],
+            [
+              1.74,
+              109.589
+            ],
+            [
+              1.8,
+              101.2658
+            ],
+            [
+              1.88,
+              380.9524
+            ],
+            [
+              1.94,
+              133.3333
+            ],
+            [
+              2.0,
+              133.3333
+            ],
+            [
+              2.06,
+              129.0323
+            ],
+            [
+              2.12,
+              126.9841
+            ],
+            [
+              2.34,
+              216.2162
+            ],
+            [
+              2.48,
+              119.403
+            ],
+            [
+              2.54,
+              106.6667
+            ],
+            [
+              2.6,
+              108.1081
+            ],
+            [
+              2.66,
+              109.589
+            ],
+            [
+              2.72,
+              216.2162
+            ],
+            [
+              3.08,
+              266.6667
+            ],
+            [
+              3.14,
+              86.0215
+            ],
+            [
+              3.2,
+              200.0
+            ],
+            [
+              3.28,
+              222.2222
+            ],
+            [
+              3.46,
+              142.8571
+            ],
+            [
+              3.52,
+              133.3333
+            ],
+            [
+              3.58,
+              137.931
+            ],
+            [
+              3.64,
+              142.8571
+            ],
+            [
+              3.7,
+              131.1475
+            ],
+            [
+              3.76,
+              123.0769
+            ],
+            [
+              3.92,
+              121.2121
+            ],
+            [
+              3.98,
+              109.589
+            ],
+            [
+              4.04,
+              108.1081
+            ],
+            [
+              4.1,
+              106.6667
+            ],
+            [
+              4.16,
+              98.7654
+            ],
+            [
+              4.22,
+              90.9091
+            ],
+            [
+              4.3,
+              421.0526
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8448,
+        "approx_words_per_second": 2.5114
+      },
+      "context_review_markers": [
+        "tone_context",
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9091,
+          "word_error_rate": 0.0909,
+          "expected_tokens": [
+            "note",
+            "the",
+            "nands",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "asr_tokens": [
+            "note",
+            "the",
+            "nans",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 2
+            }
+          ],
+          "transcript": "Note, the nans in the various components don't react immediately.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.8,
+              "avg_logprob": -0.2729,
+              "no_speech_prob": 0.0015
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9091,
+          "word_error_rate": 0.0909,
+          "expected_tokens": [
+            "note",
+            "the",
+            "nands",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "asr_tokens": [
+            "note",
+            "the",
+            "nans",
+            "in",
+            "the",
+            "various",
+            "components",
+            "do",
+            "not",
+            "react",
+            "immediately"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 2
+            }
+          ],
+          "transcript": "Note, the nans in the various components don't react immediately.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.66,
+              "avg_logprob": -0.2788,
+              "no_speech_prob": 0.0193
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 4,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 36,
+      "median_pitch_proxy_hz": 139.141,
+      "median_rms_dbfs": -18.9038
+    }
+  },
+  "summary": {
+    "uncertain": 1,
+    "screened": 1,
+    "candidate": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "150_3.1_feedback__02-single-retake-r2-a.wav",
+      "text": "Note, the NANDs in the various components don't react immediately.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"Note, the nans in the various components don't react immediately.\". Expected: \"Note, the NANDs in the various components don't react immediately.\". Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "150_3.1_feedback__02-single-retake-r2-b.wav",
+      "text": "Note, the NANDs in the various components don't react immediately.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"Note, the nans in the various components don't react immediately.\". Expected: \"Note, the NANDs in the various components don't react immediately.\". Inspect differences / retake if justified."
+        }
+      ]
+    }
+  ],
+  "uncertain": [
+    {
+      "filename": "139_2.6_alu-2__04-single-retake-r2-a.wav",
+      "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.4 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.\"; tiny: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.\". Expected: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.\"."
+        }
+      ]
+    }
+  ]
+}

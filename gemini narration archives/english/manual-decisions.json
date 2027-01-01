@@ -106,5 +106,23 @@
     "selected_member": "200_4.1_where-is-the-data__03-single.wav",
     "sha256": "3b7761c0787f253811b41e16ef872f6ce00f80a2fa208ad9c9dbab048e4203d0",
     "reason": "Both ASRs match exact words; pause around 4.4–5.2 s between main clauses somewhere, and if (base segment boundary 5.16). Natural pause, no corroborated defect."
+  },
+  "150_3.1_feedback__02-single.wav": {
+    "status": "uncertain",
+    "selected_member": "150_3.1_feedback__02-single-retake-r2-a.wav",
+    "sha256": "5cb8df249bb2ab5e8b51481b5ee38161e9dd80558842d3a6a07c820a24ea20e7",
+    "reason": "Repeated ASR nans despite explicit d closure and rhyme with hands in second retake. Exact d remains uncertain; all other content correct, no corroborated acoustic defect."
+  },
+  "175_3.5_program-memory-design__09-single.wav": {
+    "status": "pass",
+    "selected_member": "175_3.5_program-memory-design__09-single.wav",
+    "sha256": "76f5fa83cb9a015a800936f9ba9da208619c335bbbf1139ea4a5e57f27b05d8a",
+    "reason": "Base ASR recognized we'll and all expected sounds; make due vs make do is an exact homophone. Tiny transcribed reduced we'll as will. Original has no acoustic flags; retake actually introduced a/the discrepancy."
+  },
+  "187_3.6_popy-warning__02-single.wav": {
+    "status": "uncertain",
+    "selected_member": "187_3.6_popy-warning__02-single-retake-a.wav",
+    "sha256": "b2b16ebc062d1ceb160d13f6a47d35e7b7c212085b6e3533ddda4cb2a53d102c",
+    "reason": "Both models now recognize two-syllable poppy instead of potpourri; the other words match exactly. Spelling Popy does not settle intended vowel; mark name pronunciation for review, not a content defect."
   }
 }
