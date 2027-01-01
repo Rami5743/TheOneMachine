@@ -1,0 +1,214 @@
+{
+  "archive": "narrator_en_part05.zip",
+  "sha256": "865a52722bf8b92fd9c78eefece14e29f28ed11544c0965b4afede4343e0a287",
+  "bytes": 6803296,
+  "expected_count": 34,
+  "actual_count": 34,
+  "entries": [
+    {
+      "filename": "hints-3_007__01-single.wav",
+      "sha256": "f55e09d53f1c445ae9bd19d62767ee5e907c767c38d8a0cc71bccc3c2c95b396",
+      "bytes": 334124,
+      "duration_seconds": 6.96
+    },
+    {
+      "filename": "hints-3_008__01-single.wav",
+      "sha256": "864cbe114572e7c25b51f7d65a29af0cbb3f1033488878eef66dba4e1e137f32",
+      "bytes": 468524,
+      "duration_seconds": 9.76
+    },
+    {
+      "filename": "hints-3_009__01-single.wav",
+      "sha256": "337f98aa6c8ef473ae63e23160b3d1bfe8880d5e04a705ce675acd15f4573fb9",
+      "bytes": 199724,
+      "duration_seconds": 4.16
+    },
+    {
+      "filename": "hints-3_009__02-single.wav",
+      "sha256": "566b9365d50e98bfe29804979b5e95d8b896ff28f2ed36aad77f08286a5616e2",
+      "bytes": 289964,
+      "duration_seconds": 6.04
+    },
+    {
+      "filename": "hints-3_010__01-single.wav",
+      "sha256": "a6db82e2c1f5cf9af6154787daa726adefbcbbcba712e5dc8db1dc5487e5d812",
+      "bytes": 277484,
+      "duration_seconds": 5.78
+    },
+    {
+      "filename": "hints-3_010__02-single.wav",
+      "sha256": "4b260cabc83584ef80a71c507a41bf1f23a314ec5b623d5e4d7ef21739dcc61b",
+      "bytes": 291884,
+      "duration_seconds": 6.08
+    },
+    {
+      "filename": "hints-3_011__01-single.wav",
+      "sha256": "25bf8386e4478e28bd9dc71d878f2d00052fe969a8568cdb9fa124de9af6d397",
+      "bytes": 94604,
+      "duration_seconds": 1.97
+    },
+    {
+      "filename": "hints-3_012__01-single.wav",
+      "sha256": "66e51dd24b2f34be6dcc294d700c258deb3b12f34483ef53748114022b9bb538",
+      "bytes": 145004,
+      "duration_seconds": 3.02
+    },
+    {
+      "filename": "hints-3_012__02-single.wav",
+      "sha256": "b91d4fb0d9bf7620315b1221a7a4b9fcf010ebcc6a33a9fc396ad385627bfd20",
+      "bytes": 334604,
+      "duration_seconds": 6.97
+    },
+    {
+      "filename": "hints-3_013__01-single.wav",
+      "sha256": "cd1404e77d1356e71a87af3796df98d2d1de107bcf593b495df574fd27617e28",
+      "bytes": 152684,
+      "duration_seconds": 3.18
+    },
+    {
+      "filename": "hints-3_014__01-single.wav",
+      "sha256": "515c2bd07a6acb8963184db8adb35c2f835176505013ac27a8b2f9577aff867e",
+      "bytes": 831884,
+      "duration_seconds": 17.33
+    },
+    {
+      "filename": "hints-3_014__02-single.wav",
+      "sha256": "4a33f8a7cedcf2abd486b890ee591ff98da007d707c3ccf48abde81ef960e02a",
+      "bytes": 365324,
+      "duration_seconds": 7.61
+    },
+    {
+      "filename": "hints-3_015__01-single.wav",
+      "sha256": "590b15858183f80af61d44df2043643dda8a026751956744ca7f6f4b021083d6",
+      "bytes": 207884,
+      "duration_seconds": 4.33
+    },
+    {
+      "filename": "hints-3_016__01-single.wav",
+      "sha256": "2c9479a1a72610ec8a043938063911f653e059b4e1b19205657b92f9a0a85f90",
+      "bytes": 145964,
+      "duration_seconds": 3.04
+    },
+    {
+      "filename": "hints-3_017__01-single.wav",
+      "sha256": "6192fe20daf74acaf013ad08d6a02c4e4d60e797eaeb8062fc755b47cd2ebdc7",
+      "bytes": 173804,
+      "duration_seconds": 3.62
+    },
+    {
+      "filename": "hints-3_018__01-single.wav",
+      "sha256": "dec339c429a257460b9377b343e8fbfc6c1ee5cab828a46755995170a76eadee",
+      "bytes": 150764,
+      "duration_seconds": 3.14
+    },
+    {
+      "filename": "hints-3_018__02-single.wav",
+      "sha256": "95c1c57b9e74ec98658a47146685ae63258d59442b4352ae7e8c09314c488eac",
+      "bytes": 116204,
+      "duration_seconds": 2.42
+    },
+    {
+      "filename": "hints-3_019__01-single.wav",
+      "sha256": "caced18c34b128c7157bb022c3208a04be56ae5d1431e331e6d75835c985e455",
+      "bytes": 266444,
+      "duration_seconds": 5.55
+    },
+    {
+      "filename": "hints-3_020__01-single.wav",
+      "sha256": "19218422ddf88d1af31e0db04dfd25b6dcd2f34862402546ad5f815287ea849e",
+      "bytes": 156524,
+      "duration_seconds": 3.26
+    },
+    {
+      "filename": "hints-3_020__02-single.wav",
+      "sha256": "dde7840540d8ae39175410e925c11dd554c11942853b7b5de7475054a1b46e74",
+      "bytes": 106604,
+      "duration_seconds": 2.22
+    },
+    {
+      "filename": "hints-3_021__01-single.wav",
+      "sha256": "382bbfaad9dba583e7b0776415f742168ed50c2d37f1f9cbb1ff9bedf9bf26f9",
+      "bytes": 343724,
+      "duration_seconds": 7.16
+    },
+    {
+      "filename": "hints-3_022__01-single.wav",
+      "sha256": "7b21c45a1d5e696f01f90600c5f7120a101a6c9eadf68b595b22f6c3f3672fdd",
+      "bytes": 272204,
+      "duration_seconds": 5.67
+    },
+    {
+      "filename": "hints-3_023__01-single.wav",
+      "sha256": "3a7980059b947dc8ab4fcdfddb7b2d96ded4f7a43cc4c62c1232d6b52ae87a54",
+      "bytes": 170924,
+      "duration_seconds": 3.56
+    },
+    {
+      "filename": "hints-3_023__02-single.wav",
+      "sha256": "d58e40d3a2bd114caa5364a3cbd0d369dbd2dd450c453ea2b18cc86c344ff74f",
+      "bytes": 337964,
+      "duration_seconds": 7.04
+    },
+    {
+      "filename": "hints-3_024__01-single.wav",
+      "sha256": "0be5aeee5f34fb0824bb639d3c57bd283f661c282b4afcc75106f56c8c5cef30",
+      "bytes": 92684,
+      "duration_seconds": 1.93
+    },
+    {
+      "filename": "hints-3_025__01-single.wav",
+      "sha256": "38c0460a4808d4337619bb26b0bee8e0b62e242203a29042ae2e9ff892d4c535",
+      "bytes": 211244,
+      "duration_seconds": 4.4
+    },
+    {
+      "filename": "hints-3_026__01-single.wav",
+      "sha256": "dd8db4cc431c2508651a12b7209e0712228f1eabd5920f24c37694eb278692df",
+      "bytes": 198284,
+      "duration_seconds": 4.13
+    },
+    {
+      "filename": "hints-3_026__02-single.wav",
+      "sha256": "a2df78e04207cce2dd1710e445b431ee710da718df66cda5c5148ad4cab24bd4",
+      "bytes": 155564,
+      "duration_seconds": 3.24
+    },
+    {
+      "filename": "hints-3_027__01-single.wav",
+      "sha256": "6606605c670f52881d879365dda08e36e28bd0dd7030af0b59be80d8f291b150",
+      "bytes": 217484,
+      "duration_seconds": 4.53
+    },
+    {
+      "filename": "hints-3_028__01-single.wav",
+      "sha256": "1d0113061847239c3575b164a62f4786dc470c1b79221eddbeb8d9c84fa9ec79",
+      "bytes": 307244,
+      "duration_seconds": 6.4
+    },
+    {
+      "filename": "hints-3_029__01-single.wav",
+      "sha256": "a63f5b4ce8eb1158c59aebf351b6cb3142c5b5831654a5b22448a64fa82a8e75",
+      "bytes": 96044,
+      "duration_seconds": 2.0
+    },
+    {
+      "filename": "hints-3_030__01-single.wav",
+      "sha256": "9f91ecf4f144077a46fdef43544cf8f4db17bc8098c0971304330a80c43166a6",
+      "bytes": 263084,
+      "duration_seconds": 5.48
+    },
+    {
+      "filename": "hints-3_031__01-single.wav",
+      "sha256": "fbba0a94210ccf9639bd3548074f992c400367dca1addcc6692620c6dd5724da",
+      "bytes": 294284,
+      "duration_seconds": 6.13
+    },
+    {
+      "filename": "hints-3_032__01-single.wav",
+      "sha256": "b7c5fc1a0db6db578dd374f8e6f91d09ddcfd59607a5228b1805ef42e405cd37",
+      "bytes": 102284,
+      "duration_seconds": 2.13
+    }
+  ],
+  "archive_structurally_valid": true
+}
