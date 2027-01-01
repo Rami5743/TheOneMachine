@@ -1,0 +1,5 @@
+Produce exactly one actual Gemini TTS English WAV in voice Puck, PCM16 mono 24kHz. Read only the exact sentence, not context or guidance. Save as dialogue_2.6-3.3_en_retakes03.zip, flat ZIP in the existing private dialogue_2.6-3.3_en Drive folder, no permission or other file changes. Return real download link.
+
+142_2.6_alu-farewell__01-single-retake-a.wav
+Unspoken direction: Read Here are your tasks in a short natural spoken sentence; ensure here and are are distinct, no long pause or exaggerated stress.
+Exact English text: Here are your tasks.

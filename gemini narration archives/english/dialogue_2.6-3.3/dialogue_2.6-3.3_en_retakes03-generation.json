@@ -1,0 +1,23 @@
+[
+  {
+    "id": "142_2.6_alu-farewell__01-single-retake-a",
+    "filename": "142_2.6_alu-farewell__01-single-retake-a.wav",
+    "text": "Here are your tasks.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "142_2.6_alu-farewell"
+    ],
+    "direction": "Read Here are your tasks in a short natural spoken sentence; ensure here and are are distinct, no long pause or exaggerated stress.",
+    "whole_utterance": "Here are your tasks. I need to get back to work. The results of the calculation I asked for have finally come back, and I can keep working on analyzing the movement of the gases in the explosion. It's an ordinary explosion, but we need to know how to aim it precisely to cause.... well, never mind....",
+    "preceding_context": "Von Neumann: We'll call it the A L U, which stands for \"Arithmetic Logic Unit.\" It will be able to do arithmetic operations like addition, and logical operations like AND.",
+    "following_context": "Von Neumann: Excellent, you built an ALU. This isn't just a machine that does one calculation, it's a real machine you can tell which calculation to do.",
+    "sentence_before": null,
+    "sentence_after": "I need to get back to work.",
+    "sentence_direction": "Practical task handover.",
+    "original_filename": "142_2.6_alu-farewell__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "One ASR exact, one reports Hear your tasks; the linking between here and are may be overly compressed."
+  }
+]
