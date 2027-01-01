@@ -1,0 +1,102 @@
+Produce real English speech audio for the opening of a historical educational computer game. Return the audio in a downloadable ZIP, ideally SAVE THE ZIP TO MY GOOGLE DRIVE as dialogue_1.1_en.zip (also return a direct Drive link). Do not merely provide code or a transcript. Use Gemini TTS native voices. 
+
+Voice consistency: use Gacrux for Albert Einstein (warm older male, steady, calm; understated dry humor); Fenrir for Leo Szilard (adult male, slightly brisker, clear and serious; no excessive urgency). These are the voices selected in the Hebrew dialogue. English should sound natural, intelligible, with a neutral English accent. Maintain exactly the same voice across all recordings for each person. No impression of a real person's voice, no added accents, no overacting, no whispering, no theatrical exclamations, no forced breathing, sighing, giggling, unnatural stretching, pauses in the middle of words or melodramatic pacing. Preserve punctuation naturally: questions sound like questions, ellipses leave a restrained pause, commas a small pause, and every final consonant is audible. Context: fictional 1939 conversation between two scientists; concern grows, but both speak as adults in an ordinary conversation, not as stage actors. The final assent is calm and decisive. 
+
+Produce exactly one individual WAV per listed sentence (mono, 24 kHz, PCM 16 bit, up to 0.25 s of silence at each edge), with filename given below. No music, sound effects, character names, spoken IDs, duplicated or missing words, commentary or introductory text in WAVs. Do not change any text. Each sentence should be performed in context of adjacent sentences of the same slide, with consistent tone and pace so they can be joined naturally. The slight emotion must come from context, not acting tricks. Clip starts and endings should be complete, without clipped consonants. No gender variants are needed. Put all WAVs directly in one ZIP, no subfolders. Include README.txt naming the voices actually used, and sentence-map.json that matches the IDs. Make sure the actual ZIP is downloadable from Drive; do not claim completion without verifying your saved files. If actual audio generation is not available, say so rather than substituting another method.
+
+
+Slide 001_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: Leo, good to see you.
+Record each sentence separately:
+001_1.1_einstein-letter__01-single.wav: Leo, good to see you.
+
+Slide 002_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: Albert, we need to talk...
+Record each sentence separately:
+002_1.1_einstein-letter__01-single.wav: Albert, we need to talk...
+
+Slide 003_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: We are talking...
+Record each sentence separately:
+003_1.1_einstein-letter__01-single.wav: We are talking...
+
+Slide 004_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: Do you remember telling me not to write, not to talk, and not even to think about that matter?
+Record each sentence separately:
+004_1.1_einstein-letter__01-single.wav: Do you remember telling me not to write, not to talk, and not even to think about that matter?
+
+Slide 005_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: I remember...
+Record each sentence separately:
+005_1.1_einstein-letter__01-single.wav: I remember...
+
+Slide 006_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: So we need to talk about it.
+Record each sentence separately:
+006_1.1_einstein-letter__01-single.wav: So we need to talk about it.
+
+Slide 007_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: Are you out of your mind? Now?! With all the tension in Europe, to bring up the subject of electricity from nuclear fission? It's deadly dangerous. We've talked about this: you can make a lot more than just electricity with it. Only when there's a strong world government, led by scientists, will it be possible to talk about it.
+Record each sentence separately:
+007_1.1_einstein-letter__01-single.wav: Are you out of your mind?
+007_1.1_einstein-letter__02-single.wav: Now?!
+007_1.1_einstein-letter__03-single.wav: With all the tension in Europe, to bring up the subject of electricity from nuclear fission?
+007_1.1_einstein-letter__04-single.wav: It's deadly dangerous.
+007_1.1_einstein-letter__05-single.wav: We've talked about this: you can make a lot more than just electricity with it.
+007_1.1_einstein-letter__06-single.wav: Only when there's a strong world government, led by scientists, will it be possible to talk about it.
+
+Slide 008_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: Well, that's just it: I didn't come to talk about generating electricity.
+Record each sentence separately:
+008_1.1_einstein-letter__01-single.wav: Well, that's just it: I didn't come to talk about generating electricity.
+
+Slide 009_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: Then about what?!
+Record each sentence separately:
+009_1.1_einstein-letter__01-single.wav: Then about what?!
+
+Slide 010_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: You know about what! People are reading the paper I wrote 5 years ago. Hahn and Strassmann did experiments with uranium that proved it splits. Heisenberg is thinking about it. Niels Bohr wrote me that Heisenberg met with him and asked questions. Niels brushed him off, of course, but you know Heisenberg is no fool.
+Record each sentence separately:
+010_1.1_einstein-letter__01-single.wav: You know about what!
+010_1.1_einstein-letter__02-single.wav: People are reading the paper I wrote 5 years ago.
+010_1.1_einstein-letter__03-single.wav: Hahn and Strassmann did experiments with uranium that proved it splits.
+010_1.1_einstein-letter__04-single.wav: Heisenberg is thinking about it.
+010_1.1_einstein-letter__05-single.wav: Niels Bohr wrote me that Heisenberg met with him and asked questions.
+010_1.1_einstein-letter__06-single.wav: Niels brushed him off, of course, but you know Heisenberg is no fool.
+
+Slide 011_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: Yes. A Nazi, yes. A fool, absolutely not.
+Record each sentence separately:
+011_1.1_einstein-letter__01-single.wav: Yes.
+011_1.1_einstein-letter__02-single.wav: A Nazi, yes.
+011_1.1_einstein-letter__03-single.wav: A fool, absolutely not.
+
+Slide 012_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: They're working on it. We need to do it before them.
+Record each sentence separately:
+012_1.1_einstein-letter__01-single.wav: They're working on it.
+012_1.1_einstein-letter__02-single.wav: We need to do it before them.
+
+Slide 013_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: We?! You mean the government? The thing you're talking about could create a bomb more powerful than all the bombs in the world put together. No government can be trusted to hold that kind of power. I'm grateful to this country for many things, but I don't trust it, or any other country. With nuclear energy, I'll trust only a world government, and even then, it will never develop nuclear bombs.
+Record each sentence separately:
+013_1.1_einstein-letter__01-single.wav: We?!
+013_1.1_einstein-letter__02-single.wav: You mean the government?
+013_1.1_einstein-letter__03-single.wav: The thing you're talking about could create a bomb more powerful than all the bombs in the world put together.
+013_1.1_einstein-letter__04-single.wav: No government can be trusted to hold that kind of power.
+013_1.1_einstein-letter__05-single.wav: I'm grateful to this country for many things, but I don't trust it, or any other country.
+013_1.1_einstein-letter__06-single.wav: With nuclear energy, I'll trust only a world government, and even then, it will never develop nuclear bombs.
+
+Slide 014_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: You know I share your vision of a world government, but I'm talking to you about reality, not about the vision. You taught us that everything is relative. The question isn't whether you trust the United States, but whom you trust more: Roosevelt and the United States government, or Hitler and the government of Nazi Germany. I don't think that's a hard question...
+Record each sentence separately:
+014_1.1_einstein-letter__01-single.wav: You know I share your vision of a world government, but I'm talking to you about reality, not about the vision.
+014_1.1_einstein-letter__02-single.wav: You taught us that everything is relative.
+014_1.1_einstein-letter__03-single.wav: The question isn't whether you trust the United States, but whom you trust more: Roosevelt and the United States government, or Hitler and the government of Nazi Germany.
+014_1.1_einstein-letter__04-single.wav: I don't think that's a hard question...
+
+Slide 015_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: You're right... So what do you suggest?
+Record each sentence separately:
+015_1.1_einstein-letter__01-single.wav: You're right...
+015_1.1_einstein-letter__02-single.wav: So what do you suggest?
+
+Slide 016_1.1_einstein-letter, Szilard, voice Fenrir. Whole utterance context: We need to write a letter to the President. Explain the matter to him. He needs to allocate resources to developing a bomb based on nuclear fission. He has to do it before Hitler does. It's important that you sign the letter: everyone knows the name Albert Einstein. The name Leo Szilard, not so much.
+Record each sentence separately:
+016_1.1_einstein-letter__01-single.wav: We need to write a letter to the President.
+016_1.1_einstein-letter__02-single.wav: Explain the matter to him.
+016_1.1_einstein-letter__03-single.wav: He needs to allocate resources to developing a bomb based on nuclear fission.
+016_1.1_einstein-letter__04-single.wav: He has to do it before Hitler does.
+016_1.1_einstein-letter__05-single.wav: It's important that you sign the letter: everyone knows the name Albert Einstein.
+016_1.1_einstein-letter__06-single.wav: The name Leo Szilard, not so much.
+
+Slide 017_1.1_einstein-letter, Einstein, voice Gacrux. Whole utterance context: Write it. I'll sign.
+Record each sentence separately:
+017_1.1_einstein-letter__01-single.wav: Write it.
+017_1.1_einstein-letter__02-single.wav: I'll sign.

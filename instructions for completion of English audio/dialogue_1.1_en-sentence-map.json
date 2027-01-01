@@ -1,0 +1,391 @@
+[
+  {
+    "stem": "001_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "Leo, good to see you.",
+    "sentences": [
+      {
+        "id": "001_1.1_einstein-letter__01-single",
+        "text": "Leo, good to see you.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "002_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "Albert, we need to talk...",
+    "sentences": [
+      {
+        "id": "002_1.1_einstein-letter__01-single",
+        "text": "Albert, we need to talk...",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "003_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "We are talking...",
+    "sentences": [
+      {
+        "id": "003_1.1_einstein-letter__01-single",
+        "text": "We are talking...",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "004_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "Do you remember telling me not to write, not to talk, and not even to think about that matter?",
+    "sentences": [
+      {
+        "id": "004_1.1_einstein-letter__01-single",
+        "text": "Do you remember telling me not to write, not to talk, and not even to think about that matter?",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "005_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "I remember...",
+    "sentences": [
+      {
+        "id": "005_1.1_einstein-letter__01-single",
+        "text": "I remember...",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "006_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "So we need to talk about it.",
+    "sentences": [
+      {
+        "id": "006_1.1_einstein-letter__01-single",
+        "text": "So we need to talk about it.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "007_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "Are you out of your mind? Now?! With all the tension in Europe, to bring up the subject of electricity from nuclear fission? It's deadly dangerous. We've talked about this: you can make a lot more than just electricity with it. Only when there's a strong world government, led by scientists, will it be possible to talk about it.",
+    "sentences": [
+      {
+        "id": "007_1.1_einstein-letter__01-single",
+        "text": "Are you out of your mind?",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "007_1.1_einstein-letter__02-single",
+        "text": "Now?!",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "007_1.1_einstein-letter__03-single",
+        "text": "With all the tension in Europe, to bring up the subject of electricity from nuclear fission?",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "007_1.1_einstein-letter__04-single",
+        "text": "It's deadly dangerous.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "007_1.1_einstein-letter__05-single",
+        "text": "We've talked about this: you can make a lot more than just electricity with it.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "007_1.1_einstein-letter__06-single",
+        "text": "Only when there's a strong world government, led by scientists, will it be possible to talk about it.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "008_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "Well, that's just it: I didn't come to talk about generating electricity.",
+    "sentences": [
+      {
+        "id": "008_1.1_einstein-letter__01-single",
+        "text": "Well, that's just it: I didn't come to talk about generating electricity.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "009_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "Then about what?!",
+    "sentences": [
+      {
+        "id": "009_1.1_einstein-letter__01-single",
+        "text": "Then about what?!",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "010_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "You know about what! People are reading the paper I wrote 5 years ago. Hahn and Strassmann did experiments with uranium that proved it splits. Heisenberg is thinking about it. Niels Bohr wrote me that Heisenberg met with him and asked questions. Niels brushed him off, of course, but you know Heisenberg is no fool.",
+    "sentences": [
+      {
+        "id": "010_1.1_einstein-letter__01-single",
+        "text": "You know about what!",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "010_1.1_einstein-letter__02-single",
+        "text": "People are reading the paper I wrote 5 years ago.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "010_1.1_einstein-letter__03-single",
+        "text": "Hahn and Strassmann did experiments with uranium that proved it splits.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "010_1.1_einstein-letter__04-single",
+        "text": "Heisenberg is thinking about it.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "010_1.1_einstein-letter__05-single",
+        "text": "Niels Bohr wrote me that Heisenberg met with him and asked questions.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "010_1.1_einstein-letter__06-single",
+        "text": "Niels brushed him off, of course, but you know Heisenberg is no fool.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "011_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "Yes. A Nazi, yes. A fool, absolutely not.",
+    "sentences": [
+      {
+        "id": "011_1.1_einstein-letter__01-single",
+        "text": "Yes.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "011_1.1_einstein-letter__02-single",
+        "text": "A Nazi, yes.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "011_1.1_einstein-letter__03-single",
+        "text": "A fool, absolutely not.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "012_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "They're working on it. We need to do it before them.",
+    "sentences": [
+      {
+        "id": "012_1.1_einstein-letter__01-single",
+        "text": "They're working on it.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "012_1.1_einstein-letter__02-single",
+        "text": "We need to do it before them.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "013_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "We?! You mean the government? The thing you're talking about could create a bomb more powerful than all the bombs in the world put together. No government can be trusted to hold that kind of power. I'm grateful to this country for many things, but I don't trust it, or any other country. With nuclear energy, I'll trust only a world government, and even then, it will never develop nuclear bombs.",
+    "sentences": [
+      {
+        "id": "013_1.1_einstein-letter__01-single",
+        "text": "We?!",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "013_1.1_einstein-letter__02-single",
+        "text": "You mean the government?",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "013_1.1_einstein-letter__03-single",
+        "text": "The thing you're talking about could create a bomb more powerful than all the bombs in the world put together.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "013_1.1_einstein-letter__04-single",
+        "text": "No government can be trusted to hold that kind of power.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "013_1.1_einstein-letter__05-single",
+        "text": "I'm grateful to this country for many things, but I don't trust it, or any other country.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "013_1.1_einstein-letter__06-single",
+        "text": "With nuclear energy, I'll trust only a world government, and even then, it will never develop nuclear bombs.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "014_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "You know I share your vision of a world government, but I'm talking to you about reality, not about the vision. You taught us that everything is relative. The question isn't whether you trust the United States, but whom you trust more: Roosevelt and the United States government, or Hitler and the government of Nazi Germany. I don't think that's a hard question...",
+    "sentences": [
+      {
+        "id": "014_1.1_einstein-letter__01-single",
+        "text": "You know I share your vision of a world government, but I'm talking to you about reality, not about the vision.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "014_1.1_einstein-letter__02-single",
+        "text": "You taught us that everything is relative.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "014_1.1_einstein-letter__03-single",
+        "text": "The question isn't whether you trust the United States, but whom you trust more: Roosevelt and the United States government, or Hitler and the government of Nazi Germany.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "014_1.1_einstein-letter__04-single",
+        "text": "I don't think that's a hard question...",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "015_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "You're right... So what do you suggest?",
+    "sentences": [
+      {
+        "id": "015_1.1_einstein-letter__01-single",
+        "text": "You're right...",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "015_1.1_einstein-letter__02-single",
+        "text": "So what do you suggest?",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  },
+  {
+    "stem": "016_1.1_einstein-letter",
+    "speaker": "Szilard",
+    "text": "We need to write a letter to the President. Explain the matter to him. He needs to allocate resources to developing a bomb based on nuclear fission. He has to do it before Hitler does. It's important that you sign the letter: everyone knows the name Albert Einstein. The name Leo Szilard, not so much.",
+    "sentences": [
+      {
+        "id": "016_1.1_einstein-letter__01-single",
+        "text": "We need to write a letter to the President.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "016_1.1_einstein-letter__02-single",
+        "text": "Explain the matter to him.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "016_1.1_einstein-letter__03-single",
+        "text": "He needs to allocate resources to developing a bomb based on nuclear fission.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "016_1.1_einstein-letter__04-single",
+        "text": "He has to do it before Hitler does.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "016_1.1_einstein-letter__05-single",
+        "text": "It's important that you sign the letter: everyone knows the name Albert Einstein.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      },
+      {
+        "id": "016_1.1_einstein-letter__06-single",
+        "text": "The name Leo Szilard, not so much.",
+        "speaker": "Szilard",
+        "voice": "Fenrir"
+      }
+    ]
+  },
+  {
+    "stem": "017_1.1_einstein-letter",
+    "speaker": "Einstein",
+    "text": "Write it. I'll sign.",
+    "sentences": [
+      {
+        "id": "017_1.1_einstein-letter__01-single",
+        "text": "Write it.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      },
+      {
+        "id": "017_1.1_einstein-letter__02-single",
+        "text": "I'll sign.",
+        "speaker": "Einstein",
+        "voice": "Gacrux"
+      }
+    ]
+  }
+]
