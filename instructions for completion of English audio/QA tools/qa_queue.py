@@ -16,6 +16,10 @@ def ortho(s,expected):
  if re.search(r'\bors\b',expected,re.I):s=re.sub(r'\boars\b','ors',s)
  for gate in ('not','and','or','xor','nand'):
   if re.search(r'\b'+gate+r'4\b',expected,re.I):s=re.sub(r'\b'+gate+r' (?:for|fore|four)\b',gate+'4',s)
+ if re.search(r'\bdmux(?:\d|\b)',expected,re.I):s=re.sub(r'\b(?:de[- ]?mux|d[- ]?mux|dee[- ]?mux)\b','dmux',s)
+ if re.search(r"\badd4\b",expected,re.I):s=re.sub(r'\b(?:ad|add) (?:for|fore|four)\b','add4',s)
+ for number,word in [(100,'hundred'),(1000,'thousand')]:
+  if re.search(r"\b"+word+r"s digit\b",expected,re.I):s=re.sub(r"\b"+str(number)+r"s(?=\s+digit\b)",word+'s',s)
  if re.search(r'\bhalfadder\b',expected,re.I):s=re.sub(r'\bhalf[ -]?adder\b','halfadder',s)
  if re.search(r'\bfulladder\b',expected,re.I):s=re.sub(r'\bfull[ -]?adder\b','fulladder',s)
  if re.search(r'\bline of thought 2\s*:',expected,re.I):s=re.sub(r'\bline of thought (?:to|too|two)\b','line of thought 2',s)
