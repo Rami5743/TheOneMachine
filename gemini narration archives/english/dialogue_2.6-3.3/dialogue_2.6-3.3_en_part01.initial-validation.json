@@ -1,0 +1,266 @@
+[
+  {
+    "filename": "138_2.6_alu-1__01-single.wav",
+    "text": "Excellent.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ce63c75923630023c803a57f394463b49725e91f18410f9fdb6c7497f4544b6a",
+    "duration_seconds": 0.87
+  },
+  {
+    "filename": "138_2.6_alu-1__02-single.wav",
+    "text": "Good work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "43e906fde7c6c98f4d34bb4bbc638bb50d375cfeb8382278074ee09d7cf9798a",
+    "duration_seconds": 0.71
+  },
+  {
+    "filename": "138_2.6_alu-1__03-single.wav",
+    "text": "Now we have a machine that adds numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "140d8e7c82552e0332fd7820eb7c5d8a51f9857067d41ffd34fafe37fdd3bb74",
+    "duration_seconds": 2.94
+  },
+  {
+    "filename": "138_2.6_alu-1__04-single.wav",
+    "text": "We'll need more machines that do other calculations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8283cf0ee57e7a68780b4f8fc8b02f3c2973134ba59426e1999b79bd7f06ae0d",
+    "duration_seconds": 3.41
+  },
+  {
+    "filename": "138_2.6_alu-1__05-single.wav",
+    "text": "We want to build one machine that will do all the calculations we'll need.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fc5db13bb2bcd9302761d9437735fdc349293371f4e415b563446a6ead80c8fe",
+    "duration_seconds": 4.79
+  },
+  {
+    "filename": "138_2.6_alu-1__06-single.wav",
+    "text": "It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a13b0227aa8a65163977c530a79338bb548529f3251191a2d83a1462e1e229c8",
+    "duration_seconds": 6.81
+  },
+  {
+    "filename": "139_2.6_alu-2__01-single.wav",
+    "text": "Remember, in practice the machine doesn't really choose anything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "51693b1516a33c5ff1b52bd2dbd67d081bea766e66d7e50748057c8c219e4574",
+    "duration_seconds": 3.93
+  },
+  {
+    "filename": "139_2.6_alu-2__02-single.wav",
+    "text": "It does all the calculations, and in the end only one of them comes out.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f8f4590ff0f725dcd60cb6d9018160d1bd0360d6cd1c11c0f5c524ae8cbc1ab6",
+    "duration_seconds": 5.01
+  },
+  {
+    "filename": "139_2.6_alu-2__03-single.wav",
+    "text": "As you remember, we have a card that can \"choose\" between options.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6385d40d1b90c6cb7261e0ba903ea122702c1866b3a244af1bb154d19e1049f6",
+    "duration_seconds": 4.68
+  },
+  {
+    "filename": "139_2.6_alu-2__04-single.wav",
+    "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2af63f720c7610d7a7207146f0234b41350dbc0f9febae763b0afb4ee1fe9ad5",
+    "duration_seconds": 8.56
+  },
+  {
+    "filename": "139_2.6_alu-2__05-single.wav",
+    "text": "And we have to \"tell\" it to do each calculation separately.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e57c1beb5567b6e32a9ad44a64a570816e91d771b2121bae1daaf21796cb4ca2",
+    "duration_seconds": 3.73
+  },
+  {
+    "filename": "139_2.6_alu-2__06-single.wav",
+    "text": "It's more like a calculator.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1d0a063a9103fab6b408a27a507c2d313082150dead6492bd8e38395eb10aebb",
+    "duration_seconds": 2.04
+  },
+  {
+    "filename": "139_2.6_alu-2__07-single.wav",
+    "text": "But it's an important step in building the computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b15a7b0b8d4a17ae0c0287ef4e9b74a60ea225b6722794b7b458f291445c1fe7",
+    "duration_seconds": 3.0
+  },
+  {
+    "filename": "139_2.6_alu-2__08-single.wav",
+    "text": "In the end, every complex calculation is made up of many simple steps.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "62993095a5191167149e1bf13f07839019d0bc926d13e17b3cffd14c0ecf0662",
+    "duration_seconds": 5.55
+  },
+  {
+    "filename": "140_2.6_alu-3__01-single.wav",
+    "text": "We'll call it the A L U, which stands for \"Arithmetic Logic Unit.\"",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7f87acb7f51b45f2351b28646457cef4c01fdd1a2c6c38096b9382a9b14d2b02",
+    "duration_seconds": 4.91
+  },
+  {
+    "filename": "140_2.6_alu-3__02-single.wav",
+    "text": "It will be able to do arithmetic operations like addition, and logical operations like AND.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b7e4648142270582d936d658a037a3037077cf2ab1f467f6e6223595b461b3c8",
+    "duration_seconds": 6.49
+  },
+  {
+    "filename": "142_2.6_alu-farewell__01-single.wav",
+    "text": "Here are your tasks.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5ac6e411d704f96afb4c85aeaf9bf82145f3b563083688f3defeb468bc530043",
+    "duration_seconds": 1.09
+  },
+  {
+    "filename": "142_2.6_alu-farewell__02-single.wav",
+    "text": "I need to get back to work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a8edd06ed3a0ca30126c237a302ff703e2982d68300a8d22340e65cf34b5e400",
+    "duration_seconds": 1.38
+  },
+  {
+    "filename": "142_2.6_alu-farewell__03-single.wav",
+    "text": "The results of the calculation I asked for have finally come back, and I can keep working on analyzing the movement of the gases in the explosion.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f3e94fd13588f270d00dade073ad49b04d9f420aea4ef018ad66700b34498fc0",
+    "duration_seconds": 7.72
+  },
+  {
+    "filename": "142_2.6_alu-farewell__04-single.wav",
+    "text": "It's an ordinary explosion, but we need to know how to aim it precisely to cause.... well, never mind....",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9004a605558c2ee48f38447c827256bf7791e6f234d4a1caaf2ef019667124f4",
+    "duration_seconds": 7.1
+  },
+  {
+    "filename": "144_2.6_alu-done-1__01-single.wav",
+    "text": "Excellent, you built an ALU.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8418765776cedd52d33c95f31b7c1fa10c42fe70c83a0faf5e01ffd33d506359",
+    "duration_seconds": 1.89
+  },
+  {
+    "filename": "144_2.6_alu-done-1__02-single.wav",
+    "text": "This isn't just a machine that does one calculation, it's a real machine you can tell which calculation to do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1c287af73867e27974e4f05eef79bccbba792eeb494997f40fc8bffdf7e7efe0",
+    "duration_seconds": 7.06
+  },
+  {
+    "filename": "145_2.6_alu-instructions__01-single.wav",
+    "text": "The ALU's control bus is called \"instructions,\" because it instructs it which calculation to do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ece6477b2f223f3ec0a00e6646498210658b84e88b1bff3b905ead35fb7d27f2",
+    "duration_seconds": 6.99
+  },
+  {
+    "filename": "145_2.6_alu-instructions__02-single.wav",
+    "text": "Our ALU's instructions are made up of 12 bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7a93905895d1524be80fa745fff1f0d37a514ffbb10fffd65bcc92aa018fc4d4",
+    "duration_seconds": 4.75
+  },
+  {
+    "filename": "145_2.6_alu-instructions__03-single.wav",
+    "text": "They can choose which 2 of the ALU's three inputs the operation will be performed on.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2d3a1c306b35af4bfad2ba87fcd7a3583fdfc6ae736c723040d9c6377e944645",
+    "duration_seconds": 7.52
+  },
+  {
+    "filename": "145_2.6_alu-instructions__04-single.wav",
+    "text": "They can also choose that no operation is performed at all, and instead the ALU will output the instructions themselves, but most importantly, they let you choose between 64 operations and perform them on two buses of 16 bits each.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4f024b68f606d505074f1778ae284ff594304ca8ff02a2cf9195aead3eb1386f",
+    "duration_seconds": 17.38
+  },
+  {
+    "filename": "146_2.6_alu-operations__01-single.wav",
+    "text": "Some of these 64 operations are identical to each other, some are strange and probably not useful, but after all that, we're still left with quite a few useful operations that will let us do complicated calculations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7e50d2dcaa191cb27710090e4d5f4db6d2ca417354f8375abb156d21cacdcf5d",
+    "duration_seconds": 13.35
+  },
+  {
+    "filename": "147_2.6_alu-progress__01-single.wav",
+    "text": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "869f545375a89f6aa10776436a18ddc062e4ce9133cbed745fcbafa8e0578be2",
+    "duration_seconds": 7.73
+  },
+  {
+    "filename": "148_2.6_alu-done-2__01-single.wav",
+    "text": "You may have asked yourself how we do subtraction; after all, it's an operation no less important than addition.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b501c5e400ce64254f7b62db0c7605a7985855f96e130fd6dd69ed59f68e62ee",
+    "duration_seconds": 7.0
+  },
+  {
+    "filename": "148_2.6_alu-done-2__02-single.wav",
+    "text": "Here, look at something cool:",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f438f305283ca567df119b0a7df98f4a33393d2347e2a24748147b1e388ad4bd",
+    "duration_seconds": 1.76
+  },
+  {
+    "filename": "149_3.1_memory__01-single.wav",
+    "text": "Okay, let's stop babbling and get back to work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7da335519250d31664940a0e019d81c3f42a8078fa089cdb8228203d62c67463",
+    "duration_seconds": 2.68
+  },
+  {
+    "filename": "149_3.1_memory__02-single.wav",
+    "text": "For our computer to be able to do complicated calculations, it needs a way to remember what it's doing.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "59d050c8271821bd59418048ab637efb00d2ba8e4e2f8ebd80f0c070b389d80e",
+    "duration_seconds": 6.7
+  },
+  {
+    "filename": "149_3.1_memory__03-single.wav",
+    "text": "For that it needs memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1f14c9f07cd19b5f4162aa6dbb45582cc138cebc3a12e93e06ae280288018174",
+    "duration_seconds": 1.9
+  }
+]
