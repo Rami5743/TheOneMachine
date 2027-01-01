@@ -70,5 +70,11 @@
     "selected_member": "136_2.5_farewell__05-single-retake-r2-b.wav",
     "sha256": "13ba9e6d4e5079a855dbbb284a8aed36006f1a16541e1e1c51ad46ab91aec990",
     "reason": "Explicit NEELS in two second-round alternatives; both ASRs preserved context but produced nails or needles. This take avoids the intrusive consonant transcription and has no acoustic flags; vowel of proper name remains uncertain."
+  },
+  "170_3.4_ports-part-of-memory__01-single.wav": {
+    "status": "pass",
+    "selected_member": "170_3.4_ports-part-of-memory__01-single.wav",
+    "sha256": "2dc07645cccc6ddf5620650452d0fd8ae8645f038ede01a5f82edac8ae0302f6",
+    "reason": "Tiny ASR exact; base interpreted natural is contraction as computers, acoustically compatible with computer is. The 0.81-second pause is between registers and but, at the major clause boundary (base segment ends 10.0, next starts 10.8). 17.84 seconds for a 52-token explanation is reasonable, no inside-word gap."
   }
 }
