@@ -1,0 +1,128 @@
+[
+  {
+    "id": "086_2.2_simple-gates-01__04-single-retake-a",
+    "filename": "086_2.2_simple-gates-01__04-single-retake-a.wav",
+    "text": "The cards are made of several Nands wired together to perform a certain operation.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "086_2.2_simple-gates-01"
+    ],
+    "direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations. Articulate these expected words distinctly in their ordinary connected phrase: nands. Do not substitute the mistranscribed words nans. Independent natural first take. Pronounce NAND /nænd/, with a clear d closure even before plural z, not nan or ant; no artificial pause before plural ending.",
+    "whole_utterance": "I see you two are having fun, but we don't have time for this nonsense. We need to make cards. Lots of cards. The cards are made of several Nands wired together to perform a certain operation. You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me. You can connect the same output to more than one wire, but don't put 2 wires into the same input. Each card has its own inputs and outputs that connect to the Nands inside. You can use as many Nands as you need. We have enough in the storeroom. Just not a word to anyone. When you finish a card, you can use it in other cards you make, just like you use a Nand. You don't need to make it all over again every time; just mark which card you're using. I have people who will take care of that, only they don't need to know it came from you.",
+    "preceding_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "following_context": "Von Neumann: Start with this list.",
+    "sentence_before": "Lots of cards.",
+    "sentence_after": "You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me.",
+    "sentence_direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations.",
+    "original_filename": "086_2.2_simple-gates-01__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['nands']; recognized ['nans']. base.en: 'The cards are made of several nans wired together to perform a certain operation.'; tiny.en: 'The cards are made of several nans wired together to perform a certain operation.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "086_2.2_simple-gates-01__07-single-retake-a",
+    "filename": "086_2.2_simple-gates-01__07-single-retake-a.wav",
+    "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "086_2.2_simple-gates-01"
+    ],
+    "direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations. Articulate these expected words distinctly in their ordinary connected phrase: nands. Do not substitute the mistranscribed words nans. Independent natural first take. Pronounce NAND /nænd/, with a clear d closure even before plural z, not nan or ant; no artificial pause before plural ending.",
+    "whole_utterance": "I see you two are having fun, but we don't have time for this nonsense. We need to make cards. Lots of cards. The cards are made of several Nands wired together to perform a certain operation. You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me. You can connect the same output to more than one wire, but don't put 2 wires into the same input. Each card has its own inputs and outputs that connect to the Nands inside. You can use as many Nands as you need. We have enough in the storeroom. Just not a word to anyone. When you finish a card, you can use it in other cards you make, just like you use a Nand. You don't need to make it all over again every time; just mark which card you're using. I have people who will take care of that, only they don't need to know it came from you.",
+    "preceding_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "following_context": "Von Neumann: Start with this list.",
+    "sentence_before": "You can connect the same output to more than one wire, but don't put 2 wires into the same input.",
+    "sentence_after": "You can use as many Nands as you need.",
+    "sentence_direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations.",
+    "original_filename": "086_2.2_simple-gates-01__07-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['nands']; recognized ['nans']. base.en: 'Each card has its own inputs and outputs that connect to the nans inside.'; tiny.en: 'Each card has its own inputs and outputs that connect to the nans inside.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "086_2.2_simple-gates-01__08-single-retake-a",
+    "filename": "086_2.2_simple-gates-01__08-single-retake-a.wav",
+    "text": "You can use as many Nands as you need.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "086_2.2_simple-gates-01"
+    ],
+    "direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations. Articulate these expected words distinctly in their ordinary connected phrase: nands. Do not substitute the mistranscribed words nans. Independent natural first take. Pronounce NAND /nænd/, with a clear d closure even before plural z, not nan or ant; no artificial pause before plural ending.",
+    "whole_utterance": "I see you two are having fun, but we don't have time for this nonsense. We need to make cards. Lots of cards. The cards are made of several Nands wired together to perform a certain operation. You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me. You can connect the same output to more than one wire, but don't put 2 wires into the same input. Each card has its own inputs and outputs that connect to the Nands inside. You can use as many Nands as you need. We have enough in the storeroom. Just not a word to anyone. When you finish a card, you can use it in other cards you make, just like you use a Nand. You don't need to make it all over again every time; just mark which card you're using. I have people who will take care of that, only they don't need to know it came from you.",
+    "preceding_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "following_context": "Von Neumann: Start with this list.",
+    "sentence_before": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "sentence_after": "We have enough in the storeroom.",
+    "sentence_direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations.",
+    "original_filename": "086_2.2_simple-gates-01__08-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['nands']; recognized ['nans']. base.en: 'You can use as many nans as you need.'; tiny.en: 'You can use as many nans as you need.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "086_2.2_simple-gates-01__11-single-retake-a",
+    "filename": "086_2.2_simple-gates-01__11-single-retake-a.wav",
+    "text": "When you finish a card, you can use it in other cards you make, just like you use a Nand.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "086_2.2_simple-gates-01"
+    ],
+    "direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations. Articulate these expected words distinctly in their ordinary connected phrase: a, nand. Do not substitute the mistranscribed words an, ant. Independent natural first take. Pronounce NAND /nænd/, with a clear d closure even before plural z, not nan or ant; no artificial pause before plural ending.",
+    "whole_utterance": "I see you two are having fun, but we don't have time for this nonsense. We need to make cards. Lots of cards. The cards are made of several Nands wired together to perform a certain operation. You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me. You can connect the same output to more than one wire, but don't put 2 wires into the same input. Each card has its own inputs and outputs that connect to the Nands inside. You can use as many Nands as you need. We have enough in the storeroom. Just not a word to anyone. When you finish a card, you can use it in other cards you make, just like you use a Nand. You don't need to make it all over again every time; just mark which card you're using. I have people who will take care of that, only they don't need to know it came from you.",
+    "preceding_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "following_context": "Von Neumann: Start with this list.",
+    "sentence_before": "Just not a word to anyone.",
+    "sentence_after": "You don't need to make it all over again every time; just mark which card you're using.",
+    "sentence_direction": "Mild redirect from play to work; “Lots of cards” compact, not scolding. Instructions in steady teacher voice. Confidentiality at the end is discreet but normal-volume; don't whisper while mentioning secrecy. No artificial pause in the long explanations.",
+    "original_filename": "086_2.2_simple-gates-01__11-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['a', 'nand']; recognized ['an', 'ant']. base.en: 'When you finish a card, you can use it in other cards you make, just like you use an ant.'; tiny.en: 'When you finish a card, you can use it in other cards you make, just like you use an ant.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "089_2.2_simple-gates-04__01-single-retake-a",
+    "filename": "089_2.2_simple-gates-04__01-single-retake-a.wav",
+    "text": "I'm running to a meeting with Ed Teller.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "089_2.2_simple-gates-04"
+    ],
+    "direction": "Matter-of-fact departure for colleague meeting. Articulate these expected words distinctly in their ordinary connected phrase: a. Do not substitute the mistranscribed words the. Independent natural first take.",
+    "whole_utterance": "I'm running to a meeting with Ed Teller. That lunatic thinks the bomb we're building isn't strong enough, and he wants to develop an even stronger bomb. Oops... forget that last sentence I said. You weren't supposed to hear that.",
+    "preceding_context": "Von Neumann: Start with this list.",
+    "following_context": "Von Neumann: Excellent. Good work.",
+    "sentence_before": null,
+    "sentence_after": "That lunatic thinks the bomb we're building isn't strong enough, and he wants to develop an even stronger bomb.",
+    "sentence_direction": "Matter-of-fact departure for colleague meeting.",
+    "original_filename": "089_2.2_simple-gates-04__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['a']; recognized ['the']. base.en: \"I'm running to the meeting with Ed Teller.\"; tiny.en: \"I'm running to the meeting with Ed Teller.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "089_2.2_simple-gates-04__03-single-retake-a",
+    "filename": "089_2.2_simple-gates-04__03-single-retake-a.wav",
+    "text": "Oops... forget that last sentence I said.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "089_2.2_simple-gates-04"
+    ],
+    "direction": "Quick spontaneous realization he said too much, not whispering. Articulate these expected words distinctly in their ordinary connected phrase: oops. Do not substitute the mistranscribed words but, i, ooh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.",
+    "whole_utterance": "I'm running to a meeting with Ed Teller. That lunatic thinks the bomb we're building isn't strong enough, and he wants to develop an even stronger bomb. Oops... forget that last sentence I said. You weren't supposed to hear that.",
+    "preceding_context": "Von Neumann: Start with this list.",
+    "following_context": "Von Neumann: Excellent. Good work.",
+    "sentence_before": "That lunatic thinks the bomb we're building isn't strong enough, and he wants to develop an even stronger bomb.",
+    "sentence_after": "You weren't supposed to hear that.",
+    "sentence_direction": "Quick spontaneous realization he said too much, not whispering.",
+    "original_filename": "089_2.2_simple-gates-04__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['oops']; recognized ['but', 'i', 'ooh']. base.en: 'Ooh, but forget that last sentence I said.'; tiny.en: 'But I forget that last sentence I said.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  }
+]

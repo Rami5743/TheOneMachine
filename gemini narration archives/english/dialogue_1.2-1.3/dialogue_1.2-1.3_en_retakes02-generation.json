@@ -1,0 +1,86 @@
+[
+  {
+    "id": "026_1.2_berkeley-1942__01-single-retake-r2-a",
+    "filename": "026_1.2_berkeley-1942__01-single-retake-r2-a.wav",
+    "text": "Ahh... uh... sorry.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "026_1.2_berkeley-1942"
+    ],
+    "direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic. Articulate these expected words distinctly in their ordinary connected phrase: ah, uh. Do not substitute the mistranscribed words am, i, oh, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.",
+    "whole_utterance": "Ahh... uh... sorry. How can I help?",
+    "preceding_context": "White House caller: This is the office of the President of the United States calling.",
+    "following_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "How can I help?",
+    "sentence_direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic.",
+    "original_filename": "026_1.2_berkeley-1942__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['ah', 'uh']; recognized ['am', 'i', 'oh', 'uh']. base.en: 'Oh, uh, uh, sorry.'; tiny.en: \"I'm sorry\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "026_1.2_berkeley-1942__01-single-retake-r2-b",
+    "filename": "026_1.2_berkeley-1942__01-single-retake-r2-b.wav",
+    "text": "Ahh... uh... sorry.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "026_1.2_berkeley-1942"
+    ],
+    "direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic. Articulate these expected words distinctly in their ordinary connected phrase: ah, uh. Do not substitute the mistranscribed words am, i, oh, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent second take, slightly different natural timing.",
+    "whole_utterance": "Ahh... uh... sorry. How can I help?",
+    "preceding_context": "White House caller: This is the office of the President of the United States calling.",
+    "following_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "How can I help?",
+    "sentence_direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic.",
+    "original_filename": "026_1.2_berkeley-1942__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['ah', 'uh']; recognized ['am', 'i', 'oh', 'uh']. base.en: 'Oh, uh, uh, sorry.'; tiny.en: \"I'm sorry\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "050_1.2_berkeley-1942__01-single-retake-r2-a",
+    "filename": "050_1.2_berkeley-1942__01-single-retake-r2-a.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "050_1.2_berkeley-1942"
+    ],
+    "direction": "He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation. Articulate these expected words distinctly in their ordinary connected phrase: they, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.",
+    "whole_utterance": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "preceding_context": "Berkeley secretary: Professor Oppenheimer, is everything all right?",
+    "following_context": "Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation.",
+    "original_filename": "050_1.2_berkeley-1942__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['they', 'uh']; recognized []. base.en: 'Yes, they just want me to analyze the results of a strange weather experiment.'; tiny.en: 'Yes, they just want me to analyze the results of a strange weather experiment.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "050_1.2_berkeley-1942__01-single-retake-r2-b",
+    "filename": "050_1.2_berkeley-1942__01-single-retake-r2-b.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "050_1.2_berkeley-1942"
+    ],
+    "direction": "He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation. Articulate these expected words distinctly in their ordinary connected phrase: they, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent second take, slightly different natural timing.",
+    "whole_utterance": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "preceding_context": "Berkeley secretary: Professor Oppenheimer, is everything all right?",
+    "following_context": "Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation.",
+    "original_filename": "050_1.2_berkeley-1942__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['they', 'uh']; recognized []. base.en: 'Yes, they just want me to analyze the results of a strange weather experiment.'; tiny.en: 'Yes, they just want me to analyze the results of a strange weather experiment.' No corroborated signal/timing defect."
+  }
+]

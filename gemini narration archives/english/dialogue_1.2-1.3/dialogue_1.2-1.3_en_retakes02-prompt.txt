@@ -1,0 +1,21 @@
+Produce exactly 4 actual English Gemini TTS WAV recordings, as independent whole-sentence retakes in the same named voices. Read only exact source text, not filename, context or directions. Normal conversational speech; no whisper, theatrical acting, stretched words, additions, music or effects. One WAV per filename, 24kHz mono PCM16. Save in the existing private Drive folder dialogue_1.2-1.3_en as flat ZIP dialogue_1.2-1.3_en_retakes02.zip, separate README and SHA256SUMS; do not change permissions or existing files. Verify real 4 WAVs and return the download link. Do not provide code instead of audio.
+
+026_1.2_berkeley-1942__01-single-retake-r2-a.wav (Leda)
+Unspoken context: White House caller: This is the office of the President of the United States calling. Ahh... uh... sorry. How can I help? White House caller: The President wants to speak with Professor Oppenheimer.
+Unspoken direction: Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic. Articulate these expected words distinctly in their ordinary connected phrase: ah, uh. Do not substitute the mistranscribed words am, i, oh, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.
+Exact English text: Ahh... uh... sorry.
+
+026_1.2_berkeley-1942__01-single-retake-r2-b.wav (Leda)
+Unspoken context: White House caller: This is the office of the President of the United States calling. Ahh... uh... sorry. How can I help? White House caller: The President wants to speak with Professor Oppenheimer.
+Unspoken direction: Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic. Articulate these expected words distinctly in their ordinary connected phrase: ah, uh. Do not substitute the mistranscribed words am, i, oh, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent second take, slightly different natural timing.
+Exact English text: Ahh... uh... sorry.
+
+050_1.2_berkeley-1942__01-single-retake-r2-a.wav (Orus)
+Unspoken context: Berkeley secretary: Professor Oppenheimer, is everything all right? Uh... yes... they... they just want me to analyze the results of a strange weather experiment. Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.
+Unspoken direction: He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation. Articulate these expected words distinctly in their ordinary connected phrase: they, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent natural first take.
+Exact English text: Uh... yes... they... they just want me to analyze the results of a strange weather experiment.
+
+050_1.2_berkeley-1942__01-single-retake-r2-b.wav (Orus)
+Unspoken context: Berkeley secretary: Professor Oppenheimer, is everything all right? Uh... yes... they... they just want me to analyze the results of a strange weather experiment. Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.
+Unspoken direction: He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation. Articulate these expected words distinctly in their ordinary connected phrase: they, uh. Every written hesitation or repetition is a real sound/word; keep each present, brief and natural. Do not add stutters. Independent second take, slightly different natural timing.
+Exact English text: Uh... yes... they... they just want me to analyze the results of a strange weather experiment.
