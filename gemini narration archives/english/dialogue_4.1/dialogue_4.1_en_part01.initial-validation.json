@@ -1,0 +1,250 @@
+[
+  {
+    "filename": "190_4.1_memory-works__01-single.wav",
+    "text": "Wonderful!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "25892f80328f44d813c430fd4fdf2aaf275d9bee46f41e8c89935bff9b00adbb",
+    "duration_seconds": 1.32
+  },
+  {
+    "filename": "190_4.1_memory-works__02-single.wav",
+    "text": "We have a working memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ac99291aaa0c1bd335a2560e84c9731ff0b4596a99564c852af549eaa516e623",
+    "duration_seconds": 1.87
+  },
+  {
+    "filename": "190_4.1_memory-works__03-single.wav",
+    "text": "It's fine that you didn't build all the registers; this will be enough for us to demonstrate what it can do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ef4455c87d001fb61ede94e0995e07e00e7d37b646840ff287de20f476c9affe",
+    "duration_seconds": 5.21
+  },
+  {
+    "filename": "190_4.1_memory-works__04-single.wav",
+    "text": "After that, it will be much easier for us to finish the job.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3b63002470607acd24a0caf9edc11e8b5150162d09d484846f15791d342ab5b6",
+    "duration_seconds": 3.43
+  },
+  {
+    "filename": "191_4.1_alu-to-cpu__01-single.wav",
+    "text": "We also have an ALU that can do many calculations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "19e055afa707bd43c246057fef4b0a13995413ebe3ec409698b96e006a0a6089",
+    "duration_seconds": 3.4
+  },
+  {
+    "filename": "191_4.1_alu-to-cpu__02-single.wav",
+    "text": "What's left now is to turn the ALU into a processor.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bf76c81f7e534d278ace1e01269c421612a15309ca8432bf7ebd3994e8c8f87c",
+    "duration_seconds": 3.7
+  },
+  {
+    "filename": "191_4.1_alu-to-cpu__03-single.wav",
+    "text": "The processor will be able not only to do calculations, but also to write the result to memory and to read from it the next instruction it needs to carry out.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "902064b6ecc95a743acc00ed4a8d27210fd6baab8d15018acf9af707982488cb",
+    "duration_seconds": 9.83
+  },
+  {
+    "filename": "192_4.1_fetch-execute__01-single.wav",
+    "text": "The processor and the memory will be permanently connected and will feed each other.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "50d0811af8bcba92d603a28d13f440c1f9ccb109d3f0d2dfef55c4df388ed558",
+    "duration_seconds": 4.83
+  },
+  {
+    "filename": "192_4.1_fetch-execute__02-single.wav",
+    "text": "Together they'll make up our computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8f3e1ce1a1eb83932f7df2100fd9cee4fad38766024979b61bb40373df7be23e",
+    "duration_seconds": 2.56
+  },
+  {
+    "filename": "192_4.1_fetch-execute__03-single.wav",
+    "text": "They'll work in an operating cycle: the processor reads an instruction from memory, the processor carries out the instruction, and so on, over and over.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "57a44af68d942d174e952dcdb56d0bb5b2d6fd4e2b7224e2dd7ed92834924f55",
+    "duration_seconds": 9.81
+  },
+  {
+    "filename": "192_4.1_fetch-execute__04-single.wav",
+    "text": "This will let us run long, complicated programs that will be in the computer's memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9dae623985df4ef6de1c2104b81a97818ddc8026b78aab289dd39a828d222adb",
+    "duration_seconds": 5.53
+  },
+  {
+    "filename": "193_4.1_instructions-are-bits__01-single.wav",
+    "text": "Note.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "26082b73e63ac9d044cc30226bb8040753537d318df13c5d0c161762861a8a81",
+    "duration_seconds": 0.64
+  },
+  {
+    "filename": "193_4.1_instructions-are-bits__02-single.wav",
+    "text": "The instructions we're talking about are actually sequences of bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e58ae3bc62a5ef7b46f3f533724606b7cf7fb2b2d9811a2dd1a6ccc70223b74c",
+    "duration_seconds": 4.6
+  },
+  {
+    "filename": "193_4.1_instructions-are-bits__03-single.wav",
+    "text": "Our machines don't understand anything else.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "21ce724153ad114b06e0f9cfee94c3544daadcf88dc32d534ba38bf72454ac02",
+    "duration_seconds": 2.93
+  },
+  {
+    "filename": "193_4.1_instructions-are-bits__04-single.wav",
+    "text": "Since we decided that the basic unit of our computer would be 16 bits, our instructions will also be 16 bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1e4eed6591d44d1ffd9181c14ddaccefc95e069c1054a1e4537d5d30fb0fdc7a",
+    "duration_seconds": 7.48
+  },
+  {
+    "filename": "194_4.1_two-memories__01-single.wav",
+    "text": "The instructions will be recorded in memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "749d6f9490c08a8b2f5da7e0974dc256c9e3b264c1ae849451f5a6be864bbee2",
+    "duration_seconds": 3.15
+  },
+  {
+    "filename": "194_4.1_two-memories__02-single.wav",
+    "text": "To make the work easier, our memory will be divided into 2 parts: data memory, \"the memory\" for short, that's the RAM card you built, it will hold the information we want to do the calculations on.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9b4250d3e5f105c80f3cde8cc7af767d0378858fb49a27b20554809389356c29",
+    "duration_seconds": 11.98
+  },
+  {
+    "filename": "194_4.1_two-memories__03-single.wav",
+    "text": "Program memory, that's the P R G card you built, the list of instructions will be stored on it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "803a19f4d8110705ecf1c6d26f5e4f500c5e7a27395fb052e7061f48e567d453",
+    "duration_seconds": 5.96
+  },
+  {
+    "filename": "195_4.1_program-memory-readonly__01-single.wav",
+    "text": "Our computer won't be able to write to program memory, only read from it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a9bd5e4330e0ecce88cc6d2a96da8aafc5a1d944e9091e201d88353df2308769",
+    "duration_seconds": 4.78
+  },
+  {
+    "filename": "195_4.1_program-memory-readonly__02-single.wav",
+    "text": "We'll be able to write to program memory from the outside, and that way we'll be able to program our computer to do whatever we want.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f5cc345bfe0115951f3c0b95ebed488337d45357396b0eb87d02828281d14756",
+    "duration_seconds": 8.4
+  },
+  {
+    "filename": "195_4.1_program-memory-readonly__03-single.wav",
+    "text": "Maybe in the future we'll let the computer write to program memory, and that way we'll be able to program it from inside the computer itself.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6b4ced67b6a7963a1c5c5a1415526c81257f8eeb7f0cb3ec60848700ea127b9e",
+    "duration_seconds": 8.64
+  },
+  {
+    "filename": "196_4.1_cpu-name__01-single.wav",
+    "text": "The processor is sometimes also called the C P U, which stands for central processing unit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8ec9e27cc373a60ada222fbf5b110104e7881094191aaf7322441913551081b9",
+    "duration_seconds": 5.76
+  },
+  {
+    "filename": "196_4.1_cpu-name__02-single.wav",
+    "text": "It's not a very relevant name for us, since it's not as if we have any other processing units, but we'll use it now and then because it's short.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "338fd5e558c22ee183ebe5c1473beb89940957ae98daf613bfad095b169e9b05",
+    "duration_seconds": 7.54
+  },
+  {
+    "filename": "197_4.1_cpu-parts__01-single.wav",
+    "text": "The processor will be made up of 3 parts: the ALU, registers, and a control unit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e1a6ad7039129427b36dbe55529f53799b356b85a918addbe1941a25e6b91170",
+    "duration_seconds": 6.55
+  },
+  {
+    "filename": "198_4.1_cpu-registers__01-single.wav",
+    "text": "The processor will contain 3 registers: A, D, and P C.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cc48020c3f3af2e372d6b240af71d6fafec5e065a0a4b13dcc6da1f1502604e8",
+    "duration_seconds": 5.52
+  },
+  {
+    "filename": "199_4.1_why-registers__01-single.wav",
+    "text": "You probably want to ask why we need more registers when we already have more than 1000 registers in memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4f4e86b67df5df7caba4eb68ee3d5a5ce2e8702f42afe2ca424e67ff402f26b9",
+    "duration_seconds": 6.37
+  },
+  {
+    "filename": "199_4.1_why-registers__02-single.wav",
+    "text": "The thing is, to reach a register in memory we need an address, which makes reaching it more complicated.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2f659b0042e075077b07e727bf755690cd0da09003905273fb6a4d85f4a3bdcd",
+    "duration_seconds": 6.22
+  },
+  {
+    "filename": "199_4.1_why-registers__03-single.wav",
+    "text": "The processor's registers are connected directly to wherever they need to be connected, so they're much easier to handle.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d0134b94693e1be509e8e26051d36d74cbb7604a11c4eb03d2193ac748676882",
+    "duration_seconds": 6.49
+  },
+  {
+    "filename": "200_4.1_where-is-the-data__01-single.wav",
+    "text": "They let us store data without also storing where it is.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "91539f5c61f06f178a7c4d8dd5026142079121389903bc64eb400f8dbdf7b015",
+    "duration_seconds": 4.29
+  },
+  {
+    "filename": "200_4.1_where-is-the-data__02-single.wav",
+    "text": "To a certain extent this is a must, because \"where is the data?\"",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5627275002593a68a090f9ee72546632fe9d4ed63835d9383c47346ef0e660a8",
+    "duration_seconds": 5.1
+  },
+  {
+    "filename": "200_4.1_where-is-the-data__03-single.wav",
+    "text": "is also data, which also has to be stored somewhere, and if we had to store where that data is, there'd be no end to it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3b7761c0787f253811b41e16ef872f6ce00f80a2fa208ad9c9dbab048e4203d0",
+    "duration_seconds": 9.02
+  }
+]
