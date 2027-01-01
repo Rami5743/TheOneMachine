@@ -1,0 +1,260 @@
+{
+  "english-production/archives/dialogue_2.6-3.3_en/dialogue_2.6-3.3_en_part04.zip": {
+    "ui_2.6_subtraction_10__01-single.wav": {
+      "frames": 63,
+      "p10": 108.6,
+      "median": 166.0,
+      "p90": 229.9,
+      "range_semitones": 13.0,
+      "voiced_high_ratio": 0.143
+    },
+    "ui_2.6_subtraction_11__01-single.wav": {
+      "frames": 83,
+      "p10": 132.8,
+      "median": 164.5,
+      "p90": 203.5,
+      "range_semitones": 7.4,
+      "voiced_high_ratio": 0.036
+    },
+    "ui_2.6_subtraction_12__01-single.wav": {
+      "frames": 131,
+      "p10": 115.5,
+      "median": 134.9,
+      "p90": 210.2,
+      "range_semitones": 10.4,
+      "voiced_high_ratio": 0.046
+    },
+    "ui_2.6_subtraction_12__02-single.wav": {
+      "frames": 55,
+      "p10": 91.9,
+      "median": 111.8,
+      "p90": 192.6,
+      "range_semitones": 12.8,
+      "voiced_high_ratio": 0.036
+    },
+    "ui_3.1_clocked_01__01-single.wav": {
+      "frames": 68,
+      "p10": 94.9,
+      "median": 114.2,
+      "p90": 164.3,
+      "range_semitones": 9.5,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_clocked_02__01-single.wav": {
+      "frames": 39,
+      "p10": 91.0,
+      "median": 110.2,
+      "p90": 171.8,
+      "range_semitones": 11.0,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_clocked_03__01-single.wav": {
+      "frames": 72,
+      "p10": 94.4,
+      "median": 119.8,
+      "p90": 175.3,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_clocked_04__01-single.wav": {
+      "frames": 76,
+      "p10": 89.0,
+      "median": 124.1,
+      "p90": 162.1,
+      "range_semitones": 10.4,
+      "voiced_high_ratio": 0.026
+    },
+    "ui_3.1_clocked_05__01-single.wav": {
+      "frames": 225,
+      "p10": 92.5,
+      "median": 153.4,
+      "p90": 237.7,
+      "range_semitones": 16.3,
+      "voiced_high_ratio": 0.16
+    },
+    "ui_3.1_clocked_06__01-single.wav": {
+      "frames": 97,
+      "p10": 110.2,
+      "median": 154.0,
+      "p90": 177.8,
+      "range_semitones": 8.3,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_clocked_07__01-single.wav": {
+      "frames": 50,
+      "p10": 169.9,
+      "median": 209.5,
+      "p90": 262.2,
+      "range_semitones": 7.5,
+      "voiced_high_ratio": 0.34
+    },
+    "ui_3.1_clocked_08__01-single.wav": {
+      "frames": 50,
+      "p10": 98.9,
+      "median": 108.0,
+      "p90": 183.1,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.08
+    },
+    "ui_3.1_flipflop_01__01-single.wav": {
+      "frames": 152,
+      "p10": 92.1,
+      "median": 135.2,
+      "p90": 190.3,
+      "range_semitones": 12.6,
+      "voiced_high_ratio": 0.013
+    },
+    "ui_3.1_flipflop_02__01-single.wav": {
+      "frames": 59,
+      "p10": 88.4,
+      "median": 116.2,
+      "p90": 198.1,
+      "range_semitones": 14.0,
+      "voiced_high_ratio": 0.051
+    },
+    "ui_3.1_flipflop_03__01-single.wav": {
+      "frames": 24,
+      "p10": 106.4,
+      "median": 118.1,
+      "p90": 174.8,
+      "range_semitones": 8.6,
+      "voiced_high_ratio": 0.042
+    },
+    "ui_3.1_flipflop_04__01-single.wav": {
+      "frames": 81,
+      "p10": 108.3,
+      "median": 132.5,
+      "p90": 178.5,
+      "range_semitones": 8.7,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_flipflop_04__02-single.wav": {
+      "frames": 63,
+      "p10": 102.0,
+      "median": 122.7,
+      "p90": 168.3,
+      "range_semitones": 8.7,
+      "voiced_high_ratio": 0.079
+    },
+    "ui_3.1_flipflop_04__03-single.wav": {
+      "frames": 39,
+      "p10": 94.9,
+      "median": 111.8,
+      "p90": 192.1,
+      "range_semitones": 12.2,
+      "voiced_high_ratio": 0.026
+    },
+    "ui_3.1_flipflop_05__01-single.wav": {
+      "frames": 55,
+      "p10": 124.1,
+      "median": 168.4,
+      "p90": 239.4,
+      "range_semitones": 11.4,
+      "voiced_high_ratio": 0.218
+    },
+    "ui_3.1_flipflop_06__01-single.wav": {
+      "frames": 53,
+      "p10": 102.1,
+      "median": 134.5,
+      "p90": 202.2,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.038
+    },
+    "ui_3.1_flipflop_07__01-single.wav": {
+      "frames": 76,
+      "p10": 84.8,
+      "median": 131.6,
+      "p90": 161.0,
+      "range_semitones": 11.1,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_flipflop_07__02-single.wav": {
+      "frames": 91,
+      "p10": 114.6,
+      "median": 144.4,
+      "p90": 170.7,
+      "range_semitones": 6.9,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_flipflop_08__01-single.wav": {
+      "frames": 70,
+      "p10": 91.9,
+      "median": 104.7,
+      "p90": 214.8,
+      "range_semitones": 14.7,
+      "voiced_high_ratio": 0.071
+    },
+    "ui_3.1_flipflop_08__02-single.wav": {
+      "frames": 82,
+      "p10": 81.2,
+      "median": 100.2,
+      "p90": 163.5,
+      "range_semitones": 12.1,
+      "voiced_high_ratio": 0.024
+    },
+    "ui_3.1_flipflop_08__03-single.wav": {
+      "frames": 93,
+      "p10": 91.0,
+      "median": 116.7,
+      "p90": 204.8,
+      "range_semitones": 14.0,
+      "voiced_high_ratio": 0.086
+    },
+    "ui_3.1_flipflop_08__04-single.wav": {
+      "frames": 64,
+      "p10": 100.7,
+      "median": 128.5,
+      "p90": 187.2,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.047
+    },
+    "ui_3.1_flipflop_08__05-single.wav": {
+      "frames": 74,
+      "p10": 94.3,
+      "median": 142.6,
+      "p90": 194.7,
+      "range_semitones": 12.5,
+      "voiced_high_ratio": 0.014
+    },
+    "ui_3.1_flipflop_08__06-single.wav": {
+      "frames": 128,
+      "p10": 103.6,
+      "median": 141.9,
+      "p90": 177.7,
+      "range_semitones": 9.3,
+      "voiced_high_ratio": 0.062
+    },
+    "ui_3.1_flipflop_08__07-single.wav": {
+      "frames": 57,
+      "p10": 95.3,
+      "median": 168.3,
+      "p90": 216.9,
+      "range_semitones": 14.2,
+      "voiced_high_ratio": 0.035
+    },
+    "ui_3.1_flipflop_09__01-single.wav": {
+      "frames": 186,
+      "p10": 111.3,
+      "median": 152.9,
+      "p90": 201.0,
+      "range_semitones": 10.2,
+      "voiced_high_ratio": 0.059
+    },
+    "ui_3.1_flipflop_09__02-single.wav": {
+      "frames": 131,
+      "p10": 85.4,
+      "median": 111.8,
+      "p90": 149.5,
+      "range_semitones": 9.7,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_3.1_flipflop_09__03-single.wav": {
+      "frames": 118,
+      "p10": 107.2,
+      "median": 133.0,
+      "p90": 202.2,
+      "range_semitones": 11.0,
+      "voiced_high_ratio": 0.068
+    }
+  }
+}
