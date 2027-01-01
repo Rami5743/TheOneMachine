@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "078_2.1_nand-workshop-1943__03-single-retake-a.wav",
+    "text": "I'm made of just two triodes and a resistor.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "739d4d981e9bec7f125be9a2c61ca5908239bd112315b7dd481a603595e74de4",
+    "duration_seconds": 2.85
+  },
+  {
+    "filename": "084_2.1_nand-workshop-1943__01-single-retake-a.wav",
+    "text": "Today, to put several electronic components together, you have to arrange us on a card and solder.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "73ccd6f04ea6ca45fc1a4ada57a057e4e5c1bca8061a0ec5849b84ffa438c490",
+    "duration_seconds": 6.31
+  },
+  {
+    "filename": "ui_nand_003__04-single-retake-a.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "7ba3fdd90c43e0a9762926f9db112416043239e60cc82c16e297c8f23fe1c1bd",
+    "duration_seconds": 4.64
+  },
+  {
+    "filename": "084_2.1_nand-workshop-1943__02-single-retake-a.wav",
+    "text": "In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "f69e977e0a9f59115f47034ac5d98a56d3f6463c7625071a018dcb27ebac4f0c",
+    "duration_seconds": 13.75
+  },
+  {
+    "filename": "079_2.1_nand-workshop-1943__01-single-retake-a.wav",
+    "text": "I have two inputs.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "d8d13141bcba64dd0e1342427f2484ee2e3005f95e196ae5f84ebad91e75e837",
+    "duration_seconds": 1.27
+  },
+  {
+    "filename": "083_2.1_nand-workshop-1943__03-single-retake-a.wav",
+    "text": "Just don't mix them up.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "e3713cb5251de7abcd748ddec2ba79cfbdb8ad1c28d927254c192888740c0de6",
+    "duration_seconds": 1.95
+  }
+]

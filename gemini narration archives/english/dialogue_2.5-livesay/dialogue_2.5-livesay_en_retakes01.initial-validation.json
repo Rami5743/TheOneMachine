@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "livesay_office__01-female-retake-a.wav",
+    "text": "Hi, you're Professor von Neumann's girl.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "39123f0a9a654fb867dd83f31f4ebf91bcd4502fb1016222196a2ba63b18a9fd",
+    "duration_seconds": 2.51
+  },
+  {
+    "filename": "livesay_bin2dec_55__02-single-retake-a.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "1593e660a03288e0f38b8d3c2f4bca2d6df69918291cf0da74f3810f595dc132",
+    "duration_seconds": 9.04
+  },
+  {
+    "filename": "livesay_bin2dec_55__02-single-retake-b.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "06b497fa37b70a54a7a4351e9343f4cb71b7fccb237458d20a5a1012e1cae818",
+    "duration_seconds": 7.51
+  },
+  {
+    "filename": "livesay_alone__01-single-retake-a.wav",
+    "text": "Next time, try to manage on your own.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "a1cb48c884113b28f9cb58180c9eab576a006eeec1e248b6b2ea5bfe7c1c32b5",
+    "duration_seconds": 2.76
+  },
+  {
+    "filename": "livesay_alone__02-single-retake-a.wav",
+    "text": "We don't want people to start asking questions.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "ac74545817ad53d00181acd394d11d0dfa0d34e8c0603fc3c7fbe4f0698b9d7c",
+    "duration_seconds": 2.97
+  }
+]

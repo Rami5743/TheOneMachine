@@ -1,0 +1,58 @@
+[
+  {
+    "filename": "ui_bus_002__02-single-retake-a.wav",
+    "text": "I can be split into single wires or smaller buses with a splitter.",
+    "voice": "Alnilam",
+    "speaker": "Bus",
+    "sha256": "94f671c8e0f6e631a90e1421a8c635e339d85356b2ca33cadbb6e912d433fdf9",
+    "duration_seconds": 4.51
+  },
+  {
+    "filename": "ui_splitter_001__03-single-retake-a.wav",
+    "text": "On the worktable I look like this:",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "254e9351e6122f6e8474bbf16d133d0935a811ceed1f6fe0c8c78055cbde7903",
+    "duration_seconds": 2.67
+  },
+  {
+    "filename": "ui_splitter_002__04-single-retake-a.wav",
+    "text": "If you flip me, I can be used the other way \u2014 I join several buses (or single wires) into one wider bus.",
+    "voice": "Zubenelgenubi",
+    "speaker": "Splitter",
+    "sha256": "2408b0ab125d30189fd2eed01d017e61ca6c79b1286af265c63abe8c7309c3ff",
+    "duration_seconds": 8.33
+  },
+  {
+    "filename": "ui_gnome_003__01-single-retake-a.wav",
+    "text": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "ca8a51f46b97423b48ee011d7b1a71f5552c1d401579328d0ed208776072f365",
+    "duration_seconds": 12.65
+  },
+  {
+    "filename": "ui_gnome_009__01-single-retake-a.wav",
+    "text": "Just don't tell John I'm helping you.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "cd5aea6a3191e10a28a1e7a4b7dc321f0b26fd2cf6ac389cd376d6149c851c5f",
+    "duration_seconds": 1.91
+  },
+  {
+    "filename": "ui_gnome_009__02-single-retake-a.wav",
+    "text": "He doesn't like people being lazy.",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "6601c3bb68216cc41476be6f70aadb37e862f5ffafec6112e39805376a00deab",
+    "duration_seconds": 2.81
+  },
+  {
+    "filename": "ui_gnome_009__03-single-retake-a.wav",
+    "text": "He wants people to write the bits themselves",
+    "voice": "Algenib",
+    "speaker": "Assembler gnome",
+    "sha256": "9093caf948eb738ca6e5541afccc9b1bb3278be3150ec39aceb55d4d1c36ad7d",
+    "duration_seconds": 2.81
+  }
+]
