@@ -1,0 +1,195 @@
+[
+  {
+    "id": "solutions-4_050",
+    "route_key": "*Method B (even/odd and halving):*",
+    "whole_rendered_text": "Method B (even/odd and halving):",
+    "likely_spoken_dom_text_nodes": [
+      "Method B (even/odd and halving):"
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_051",
+    "route_key": "*First method — from the most significant digit:*",
+    "whole_rendered_text": "First method — from the most significant digit:",
+    "likely_spoken_dom_text_nodes": [
+      "First method — from the most significant digit:"
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_052",
+    "route_key": "Write down the values of the digits on the side: @[1, 2, 4, 8, 16, 32, ...] (powers of 2), and keep going until you pass the number.",
+    "whole_rendered_text": "Write down the values of the digits on the side: 1, 2, 4, 8, 16, 32, ... (powers of 2), and keep going until you pass the number.",
+    "likely_spoken_dom_text_nodes": [
+      "Write down the values of the digits on the side:",
+      "(powers of 2), and keep going until you pass the number."
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_053",
+    "route_key": "*Second method — from the ones digit:*",
+    "whole_rendered_text": "Second method — from the ones digit:",
+    "likely_spoken_dom_text_nodes": [
+      "Second method — from the ones digit:"
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_054",
+    "route_key": "The value of every digit except the ones digit is even, so if the number is even the ones digit is @[0], and if it is odd it is @[1].",
+    "whole_rendered_text": "The value of every digit except the ones digit is even, so if the number is even the ones digit is 0, and if it is odd it is 1.",
+    "likely_spoken_dom_text_nodes": [
+      "The value of every digit except the ones digit is even, so if the number is even the ones digit is",
+      ", and if it is odd it is"
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_055",
+    "route_key": "The ones bit is @[0]. It contributes nothing.",
+    "whole_rendered_text": "The ones bit is 0. It contributes nothing.",
+    "likely_spoken_dom_text_nodes": [
+      "The ones bit is",
+      ". It contributes nothing."
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_057",
+    "route_key": "First we write down the values of the digits on the side — they are powers of 2: @[1, 2, 4, 8, 16, ...]. We keep going until we pass the number.",
+    "whole_rendered_text": "First we write down the values of the digits on the side — they are powers of 2: 1, 2, 4, 8, 16, .... We keep going until we pass the number.",
+    "likely_spoken_dom_text_nodes": [
+      "First we write down the values of the digits on the side — they are powers of 2:",
+      ". We keep going until we pass the number."
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_059",
+    "route_key": "Now we see which digits are @[1] — the ones whose matching power appears in the breakdown — and which are @[0] (the ones that don't appear).",
+    "whole_rendered_text": "Now we see which digits are 1 — the ones whose matching power appears in the breakdown — and which are 0 (the ones that don't appear).",
+    "likely_spoken_dom_text_nodes": [
+      "Now we see which digits are",
+      "— the ones whose matching power appears in the breakdown — and which are",
+      "(the ones that don't appear)."
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_065",
+    "route_key": "In binary (as in decimal), if the number is even then the ones bit is @[0], and if it is odd then the ones bit is @[1].",
+    "whole_rendered_text": "In binary (as in decimal), if the number is even then the ones bit is 0, and if it is odd then the ones bit is 1.",
+    "likely_spoken_dom_text_nodes": [
+      "In binary (as in decimal), if the number is even then the ones bit is",
+      ", and if it is odd then the ones bit is"
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "solutions-4_069",
+    "route_key": "This is an even number, so in binary it ends in @[0] — just as in decimal a number divisible by 10 ends in @[0].",
+    "whole_rendered_text": "This is an even number, so in binary it ends in 0 — just as in decimal a number divisible by 10 ends in 0.",
+    "likely_spoken_dom_text_nodes": [
+      "This is an even number, so in binary it ends in",
+      "— just as in decimal a number divisible by 10 ends in"
+    ],
+    "source_renderer": "binParagraphsHtml",
+    "note": "binParagraphsHtml translates whole source, converts @[formula] to span and *bold* to strong, then voicedTexts walks individual DOM text nodes. A plain full-paragraph alias requires the player to obtain the joined paragraph text; formula-only nodes are otherwise skipped.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "tasks-10_037",
+    "route_key": "**Note:** there are many more addresses where the first of these eleven bits is 1. You can ignore them. The computer isn't supposed to try to read from or write to them, and if it does, nothing will be written and reads will return 0.",
+    "whole_rendered_text": "Note: there are many more addresses where the first of these eleven bits is 1. You can ignore them. The computer isn't supposed to try to read from or write to them, and if it does, nothing will be written and reads will return 0.",
+    "likely_spoken_dom_text_nodes": [
+      "Note:",
+      "there are many more addresses where the first of these eleven bits is 1. You can ignore them. The computer isn't supposed to try to read from or write to them, and if it does, nothing will be written and reads will return 0."
+    ],
+    "source_renderer": "taskTextHtml",
+    "note": "taskTextHtml splits source at double-newline paragraphs, single-newline <br>, and **bold**, before the translation observer. Actual voicedTexts currently consumes individual text nodes, not the whole paragraph; verify source paragraphs and translated textNode fragments in runtime.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "tasks-10_044",
+    "route_key": "**Note:** since our numbers are limited to 16 bits, the biggest number we'll reach will be 2¹⁶ − 1. In practice, when we try to add 1 to it, the computer will ignore the carry and won't write the next number (which is 2¹⁶) but 0. You can ignore that.",
+    "whole_rendered_text": "Note: since our numbers are limited to 16 bits, the biggest number we'll reach will be 2¹⁶ − 1. In practice, when we try to add 1 to it, the computer will ignore the carry and won't write the next number (which is 2¹⁶) but 0. You can ignore that.",
+    "likely_spoken_dom_text_nodes": [
+      "Note:",
+      "since our numbers are limited to 16 bits, the biggest number we'll reach will be 2¹⁶ − 1. In practice, when we try to add 1 to it, the computer will ignore the carry and won't write the next number (which is 2¹⁶) but 0. You can ignore that."
+    ],
+    "source_renderer": "taskTextHtml",
+    "note": "taskTextHtml splits source at double-newline paragraphs, single-newline <br>, and **bold**, before the translation observer. Actual voicedTexts currently consumes individual text nodes, not the whole paragraph; verify source paragraphs and translated textNode fragments in runtime.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "tasks-10_048",
+    "route_key": "**Note:** the computer has no instruction that says \"stop\". You only need to make sure the program leaves the loop, and after that you can leave the instructions empty.",
+    "whole_rendered_text": "Note: the computer has no instruction that says \"stop\". You only need to make sure the program leaves the loop, and after that you can leave the instructions empty.",
+    "likely_spoken_dom_text_nodes": [
+      "Note:",
+      "the computer has no instruction that says \"stop\". You only need to make sure the program leaves the loop, and after that you can leave the instructions empty."
+    ],
+    "source_renderer": "taskTextHtml",
+    "note": "taskTextHtml splits source at double-newline paragraphs, single-newline <br>, and **bold**, before the translation observer. Actual voicedTexts currently consumes individual text nodes, not the whole paragraph; verify source paragraphs and translated textNode fragments in runtime.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "tasks-4_001",
+    "route_key": "This is the computer's complete memory: RAM1024 and Ports together, in one card. Its address input (Adr) is a 16-bit-wide bus, but the card ignores the first five bits of the address. (We added them only so it will be easy to combine it with other parts of the computer.) The last eleven bits are the address itself: 1. Addresses 0 to 1023 are the addresses where the first of these eleven bits is 0; these are the addresses of the regular registers of RAM1024. 2. Addresses 1024 to 1031 are addresses where the first of these eleven bits is 1. These are the addresses of the eight ports. For the computer there is no difference between them — it accesses all of them the same way, with an address. The only difference is that it can't write to the last four addresses, and if it tries, simply nothing happens. Besides the regular inputs and outputs, the card has 4 more inputs, which are the buses leading into the last four ports, and 4 more outputs, which are the buses coming out of the first four ports. **Note:** there are many more addresses where the first of these eleven bits is 1. You can ignore them. The computer isn't supposed to try to read from or write to them, and if it does, nothing will be written and reads will return 0.",
+    "whole_rendered_text": "This is the computer's complete memory: RAM1024 and Ports together, in one card. Its address input (Adr) is a 16-bit-wide bus, but the card ignores the first five bits of the address. (We added them only so it will be easy to combine it with other parts of the computer.) The last eleven bits are the address itself: 1. Addresses 0 to 1023 are the addresses where the first of these eleven bits is 0; these are the addresses of the regular registers of RAM1024. 2. Addresses 1024 to 1031 are addresses where the first of these eleven bits is 1. These are the addresses of the eight ports. For the computer there is no difference between them — it accesses all of them the same way, with an address. The only difference is that it can't write to the last four addresses, and if it tries, simply nothing happens. Besides the regular inputs and outputs, the card has 4 more inputs, which are the buses leading into the last four ports, and 4 more outputs, which are the buses coming out of the first four ports. Note: there are many more addresses where the first of these eleven bits is 1. You can ignore them. The computer isn't supposed to try to read from or write to them, and if it does, nothing will be written and reads will return 0.",
+    "likely_spoken_dom_text_nodes": [
+      "This is the computer's complete memory: RAM1024 and Ports together, in one card. Its address input (Adr) is a 16-bit-wide bus, but the card ignores the first five bits of the address. (We added them only so it will be easy to combine it with other parts of the computer.) The last eleven bits are the address itself: 1. Addresses 0 to 1023 are the addresses where the first of these eleven bits is 0; these are the addresses of the regular registers of RAM1024. 2. Addresses 1024 to 1031 are addresses where the first of these eleven bits is 1. These are the addresses of the eight ports. For the computer there is no difference between them — it accesses all of them the same way, with an address. The only difference is that it can't write to the last four addresses, and if it tries, simply nothing happens. Besides the regular inputs and outputs, the card has 4 more inputs, which are the buses leading into the last four ports, and 4 more outputs, which are the buses coming out of the first four ports.",
+      "Note:",
+      "there are many more addresses where the first of these eleven bits is 1. You can ignore them. The computer isn't supposed to try to read from or write to them, and if it does, nothing will be written and reads will return 0."
+    ],
+    "source_renderer": "taskTextHtml",
+    "note": "taskTextHtml splits source at double-newline paragraphs, single-newline <br>, and **bold**, before the translation observer. Actual voicedTexts currently consumes individual text nodes, not the whole paragraph; verify source paragraphs and translated textNode fragments in runtime.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "tasks-4_029",
+    "route_key": "Write a program that counts without limit. It should show all the numbers starting from 0 on port Out0, adding 1 each time. It should never stop. **Note:** since our numbers are limited to 16 bits, the biggest number we'll reach will be 2¹⁶ − 1. In practice, when we try to add 1 to it, the computer will ignore the carry and won't write the next number (which is 2¹⁶) but 0. You can ignore that.",
+    "whole_rendered_text": "Write a program that counts without limit. It should show all the numbers starting from 0 on port Out0, adding 1 each time. It should never stop. Note: since our numbers are limited to 16 bits, the biggest number we'll reach will be 2¹⁶ − 1. In practice, when we try to add 1 to it, the computer will ignore the carry and won't write the next number (which is 2¹⁶) but 0. You can ignore that.",
+    "likely_spoken_dom_text_nodes": [
+      "Write a program that counts without limit. It should show all the numbers starting from 0 on port Out0, adding 1 each time. It should never stop.",
+      "Note:",
+      "since our numbers are limited to 16 bits, the biggest number we'll reach will be 2¹⁶ − 1. In practice, when we try to add 1 to it, the computer will ignore the carry and won't write the next number (which is 2¹⁶) but 0. You can ignore that."
+    ],
+    "source_renderer": "taskTextHtml",
+    "note": "taskTextHtml splits source at double-newline paragraphs, single-newline <br>, and **bold**, before the translation observer. Actual voicedTexts currently consumes individual text nodes, not the whole paragraph; verify source paragraphs and translated textNode fragments in runtime.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  },
+  {
+    "id": "tasks-5_014",
+    "route_key": "Write a program that counts from 0 up to the number in input In0. It should show every number along the way in Out0, one after another, and stop when it reaches the number in In0 — that is, stay on it and not go any further. You can assume the input in In0 is at least 1. **Note:** the computer has no instruction that says \"stop\". You only need to make sure the program leaves the loop, and after that you can leave the instructions empty.",
+    "whole_rendered_text": "Write a program that counts from 0 up to the number in input In0. It should show every number along the way in Out0, one after another, and stop when it reaches the number in In0 — that is, stay on it and not go any further. You can assume the input in In0 is at least 1. Note: the computer has no instruction that says \"stop\". You only need to make sure the program leaves the loop, and after that you can leave the instructions empty.",
+    "likely_spoken_dom_text_nodes": [
+      "Write a program that counts from 0 up to the number in input In0. It should show every number along the way in Out0, one after another, and stop when it reaches the number in In0 — that is, stay on it and not go any further. You can assume the input in In0 is at least 1.",
+      "Note:",
+      "the computer has no instruction that says \"stop\". You only need to make sure the program leaves the loop, and after that you can leave the instructions empty."
+    ],
+    "source_renderer": "taskTextHtml",
+    "note": "taskTextHtml splits source at double-newline paragraphs, single-newline <br>, and **bold**, before the translation observer. Actual voicedTexts currently consumes individual text nodes, not the whole paragraph; verify source paragraphs and translated textNode fragments in runtime.",
+    "suggestion": "During integration, verify whether this route is rendered as one key. If not, preserve source and use reconstructed full-paragraph playback only for the affected renderer, with exact normalized alias. Do not claim live playback until verified."
+  }
+]
