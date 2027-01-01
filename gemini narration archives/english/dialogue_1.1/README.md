@@ -1,0 +1,11 @@
+# English dialogue 1.1 — Einstein and Szilard
+
+45 single-sentence WAV files from 17 story slides, Gemini TTS, 24 kHz mono PCM16.
+Einstein voice: Gacrux. Szilard voice: Fenrir. No player-gender variants.
+Parts 1–4 retain the initial recordings; retakes1 retains six independent retakes.
+The review archive contains the selected 45 clips. See selected-for-review.json and SHA256SUMS for exact provenance.
+The source utterances and order are in instructions for completion of English audio/dialogue_1.1_en-sentence-map.json.
+
+**Status: awaiting review and approval.** Not installed in the game.
+
+The 45 original clips and six retakes were checked for WAV format and normalized English ASR against the source text; selected replacement takes A for 011 sentence 02 and 017 sentences 01 and 02. Base English ASR matches the selected retakes; tiny ASR also matches the two 017 retakes. Proper-name spellings, contractions and the distinction of “it splits” at 010 sentence 03 remain listening checks rather than established errors.

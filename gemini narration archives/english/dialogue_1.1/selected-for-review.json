@@ -1,0 +1,362 @@
+{
+  "001_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part1.zip",
+    "member": "001_1.1_einstein-letter__01-single.wav",
+    "sha256": "d7296f3ab8ffe5edc2c71457d61c2aea25ec6448bd9620e5e683c6847e6e6f9b",
+    "duration_seconds": 2.55,
+    "voice": "Gacrux",
+    "text": "Leo, good to see you."
+  },
+  "002_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part1.zip",
+    "member": "002_1.1_einstein-letter__01-single.wav",
+    "sha256": "fb024dcff5da9aa0082c5be225521ee9cd05049c6c33854729a816b6386e28fd",
+    "duration_seconds": 2.42,
+    "voice": "Fenrir",
+    "text": "Albert, we need to talk..."
+  },
+  "003_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part1.zip",
+    "member": "003_1.1_einstein-letter__01-single.wav",
+    "sha256": "9e394068b783e1aa6561a8fa770e8e7ab9b63846197487d1ee59a2f841c205cb",
+    "duration_seconds": 1.84,
+    "voice": "Gacrux",
+    "text": "We are talking..."
+  },
+  "004_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part1.zip",
+    "member": "004_1.1_einstein-letter__01-single.wav",
+    "sha256": "b62be5ae60a78c03aa94b532ac3ac0285914628946eb71d2320692fd9893e0e9",
+    "duration_seconds": 6.5,
+    "voice": "Fenrir",
+    "text": "Do you remember telling me not to write, not to talk, and not even to think about that matter?"
+  },
+  "005_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "005_1.1_einstein-letter__01-single.wav",
+    "sha256": "aa9ee4a345aedd2fd1194c04e16c9a83f795b47c67a27ad3a0d2284260e47318",
+    "duration_seconds": 1.42,
+    "voice": "Gacrux",
+    "text": "I remember..."
+  },
+  "006_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "006_1.1_einstein-letter__01-single.wav",
+    "sha256": "d461dd776b3e9da007fb2e47f9e9c6df1be0f85991210b0b5f046ec8a9856b35",
+    "duration_seconds": 2.04,
+    "voice": "Fenrir",
+    "text": "So we need to talk about it."
+  },
+  "007_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "007_1.1_einstein-letter__01-single.wav",
+    "sha256": "d7a46464544d2794b85c6060feda749bbbe68b9c41a4bb099c63b92998df9a39",
+    "duration_seconds": 2.53,
+    "voice": "Gacrux",
+    "text": "Are you out of your mind?"
+  },
+  "007_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "007_1.1_einstein-letter__02-single.wav",
+    "sha256": "488b4a7009622b6e554ee3f39c92179ac7612d7dbf9f6bdb8039f8866e20d596",
+    "duration_seconds": 0.96,
+    "voice": "Gacrux",
+    "text": "Now?!"
+  },
+  "007_1.1_einstein-letter__03-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "007_1.1_einstein-letter__03-single.wav",
+    "sha256": "7fb946317d2eea90641402e1806b041adba0300bee6351916d1d13317f431d40",
+    "duration_seconds": 7.76,
+    "voice": "Gacrux",
+    "text": "With all the tension in Europe, to bring up the subject of electricity from nuclear fission?"
+  },
+  "007_1.1_einstein-letter__04-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "007_1.1_einstein-letter__04-single.wav",
+    "sha256": "fad2231858a0266c2399e66a0c42061b28f7de9b827b659a65bd1792853f712c",
+    "duration_seconds": 2.55,
+    "voice": "Gacrux",
+    "text": "It's deadly dangerous."
+  },
+  "007_1.1_einstein-letter__05-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "007_1.1_einstein-letter__05-single.wav",
+    "sha256": "d1c07393abe2269c38b9003c1987addd8afb058176b0925788be20c1915fdf4d",
+    "duration_seconds": 5.34,
+    "voice": "Gacrux",
+    "text": "We've talked about this: you can make a lot more than just electricity with it."
+  },
+  "007_1.1_einstein-letter__06-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "007_1.1_einstein-letter__06-single.wav",
+    "sha256": "bc79242b8072914f4aa202961ce9dd844d7dc39b7678a7d7b90052f5b66440b5",
+    "duration_seconds": 8.26,
+    "voice": "Gacrux",
+    "text": "Only when there's a strong world government, led by scientists, will it be possible to talk about it."
+  },
+  "008_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "008_1.1_einstein-letter__01-single.wav",
+    "sha256": "97bf3a5b75b895c4553a4e2bb11221bc3bb1dd5e5caa7653651321d881847da6",
+    "duration_seconds": 4.83,
+    "voice": "Fenrir",
+    "text": "Well, that's just it: I didn't come to talk about generating electricity."
+  },
+  "009_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "009_1.1_einstein-letter__01-single.wav",
+    "sha256": "d29b3599fa340c31b19dca1a2f7a645441f8588ba4c0ab3afea838c01cbb9297",
+    "duration_seconds": 1.74,
+    "voice": "Gacrux",
+    "text": "Then about what?!"
+  },
+  "010_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "010_1.1_einstein-letter__01-single.wav",
+    "sha256": "5f5aa2edbba1e25cbb3d20cede53c58328fb38701275fb0a79f104685ffa2519",
+    "duration_seconds": 1.39,
+    "voice": "Fenrir",
+    "text": "You know about what!"
+  },
+  "010_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "010_1.1_einstein-letter__02-single.wav",
+    "sha256": "9e560fd53272a3f6d8cabbf5d22c8026bf7fbee9b449ce0b9cbd0b9c6e406de0",
+    "duration_seconds": 3.64,
+    "voice": "Fenrir",
+    "text": "People are reading the paper I wrote 5 years ago."
+  },
+  "010_1.1_einstein-letter__03-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "010_1.1_einstein-letter__03-single.wav",
+    "sha256": "65c947be3e38cdc829888d7666b71187ff82584ea548eb8ad1129059494437cd",
+    "duration_seconds": 4.86,
+    "voice": "Fenrir",
+    "text": "Hahn and Strassmann did experiments with uranium that proved it splits."
+  },
+  "010_1.1_einstein-letter__04-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "010_1.1_einstein-letter__04-single.wav",
+    "sha256": "4243a367c5d30bf5ccaa52f6624963829655a3d1452b148279bc726a0ca32010",
+    "duration_seconds": 2.3,
+    "voice": "Fenrir",
+    "text": "Heisenberg is thinking about it."
+  },
+  "010_1.1_einstein-letter__05-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "010_1.1_einstein-letter__05-single.wav",
+    "sha256": "7403d2422f0d06a7d415209bdf87b9b14ed0ea587f42f33357cdca5c926c38f9",
+    "duration_seconds": 4.66,
+    "voice": "Fenrir",
+    "text": "Niels Bohr wrote me that Heisenberg met with him and asked questions."
+  },
+  "010_1.1_einstein-letter__06-single.wav": {
+    "archive": "dialogue_1.1_en_part2.zip",
+    "member": "010_1.1_einstein-letter__06-single.wav",
+    "sha256": "c21814dd265630db3cc5ee94475baca0274bc992b2f2be6180b75989494d57ce",
+    "duration_seconds": 4.84,
+    "voice": "Fenrir",
+    "text": "Niels brushed him off, of course, but you know Heisenberg is no fool."
+  },
+  "011_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "011_1.1_einstein-letter__01-single.wav",
+    "sha256": "c8eaf45cd05cb8a43c3f789a2681bc76d3968d439afb8173ca5a5dcc60ca2704",
+    "duration_seconds": 1.09,
+    "voice": "Gacrux",
+    "text": "Yes."
+  },
+  "011_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_retakes1.zip",
+    "member": "011_1.1_einstein-letter__02-single-take-a.wav",
+    "sha256": "c99711b7d4d90079440eb5bec7f46b33babb84edfd646c6689aef74a20c92efb",
+    "duration_seconds": 2.3,
+    "voice": "Gacrux",
+    "text": "A Nazi, yes."
+  },
+  "011_1.1_einstein-letter__03-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "011_1.1_einstein-letter__03-single.wav",
+    "sha256": "fd7a8471a50898fad7f4ddc999dc26e305bb3b45e18118f7c7dbeddf2db21e47",
+    "duration_seconds": 3.09,
+    "voice": "Gacrux",
+    "text": "A fool, absolutely not."
+  },
+  "012_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "012_1.1_einstein-letter__01-single.wav",
+    "sha256": "cad5ae12d6f75d715115140276453a5ec53a402168eb373b38853445df1a3544",
+    "duration_seconds": 1.44,
+    "voice": "Fenrir",
+    "text": "They're working on it."
+  },
+  "012_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "012_1.1_einstein-letter__02-single.wav",
+    "sha256": "b009a1afb09966341a7f69d330157ec862be3c4b2c5fb093d68310014e21c815",
+    "duration_seconds": 1.95,
+    "voice": "Fenrir",
+    "text": "We need to do it before them."
+  },
+  "013_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "013_1.1_einstein-letter__01-single.wav",
+    "sha256": "79ffdbc33b805e5dd08d1343eb3f171935dc24ebe5eaf6e0d6432750224058a8",
+    "duration_seconds": 1.14,
+    "voice": "Gacrux",
+    "text": "We?!"
+  },
+  "013_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "013_1.1_einstein-letter__02-single.wav",
+    "sha256": "c6f8cf76f17d15be2c168dd783b8500ce200e55d99817bf99618ad7091ea8946",
+    "duration_seconds": 1.86,
+    "voice": "Gacrux",
+    "text": "You mean the government?"
+  },
+  "013_1.1_einstein-letter__03-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "013_1.1_einstein-letter__03-single.wav",
+    "sha256": "dc5029d0aef4b21e1194d1b50c0657e34918ea8240cb0ad9ddee960131236499",
+    "duration_seconds": 8.72,
+    "voice": "Gacrux",
+    "text": "The thing you're talking about could create a bomb more powerful than all the bombs in the world put together."
+  },
+  "013_1.1_einstein-letter__04-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "013_1.1_einstein-letter__04-single.wav",
+    "sha256": "9d250cbad0b0452dc749ecdb0ad69c9a6849f76e55083e888d1c71f15103f43e",
+    "duration_seconds": 4.8,
+    "voice": "Gacrux",
+    "text": "No government can be trusted to hold that kind of power."
+  },
+  "013_1.1_einstein-letter__05-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "013_1.1_einstein-letter__05-single.wav",
+    "sha256": "6c15c8ce02ab51f9bb72213229bb94d45a88e0709e7a7ef05b7838138464de26",
+    "duration_seconds": 6.73,
+    "voice": "Gacrux",
+    "text": "I'm grateful to this country for many things, but I don't trust it, or any other country."
+  },
+  "013_1.1_einstein-letter__06-single.wav": {
+    "archive": "dialogue_1.1_en_part3.zip",
+    "member": "013_1.1_einstein-letter__06-single.wav",
+    "sha256": "9b43b4e384af5978725e30775fbbead43e63fd55f493b9face7325cefe947005",
+    "duration_seconds": 9.09,
+    "voice": "Gacrux",
+    "text": "With nuclear energy, I'll trust only a world government, and even then, it will never develop nuclear bombs."
+  },
+  "014_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "014_1.1_einstein-letter__01-single.wav",
+    "sha256": "4f66bba9dfa62e5006f22c4c1c77ced0ee4c283af01f387aa0a09ed40844bd6e",
+    "duration_seconds": 7.14,
+    "voice": "Fenrir",
+    "text": "You know I share your vision of a world government, but I'm talking to you about reality, not about the vision."
+  },
+  "014_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "014_1.1_einstein-letter__02-single.wav",
+    "sha256": "af4573b4326e2f0fe20772e657eca3427ae14224cb99c583a8c7d4be361c7ed5",
+    "duration_seconds": 3.11,
+    "voice": "Fenrir",
+    "text": "You taught us that everything is relative."
+  },
+  "014_1.1_einstein-letter__03-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "014_1.1_einstein-letter__03-single.wav",
+    "sha256": "8658168b8f3157843c16768e501b9eebcb0cca3e1e5e07cc046e5d44bba6328d",
+    "duration_seconds": 10.94,
+    "voice": "Fenrir",
+    "text": "The question isn't whether you trust the United States, but whom you trust more: Roosevelt and the United States government, or Hitler and the government of Nazi Germany."
+  },
+  "014_1.1_einstein-letter__04-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "014_1.1_einstein-letter__04-single.wav",
+    "sha256": "5a288803849b149fcf1eef15478d70b5553bc535d17a5d7f04616d091743dfae",
+    "duration_seconds": 2.06,
+    "voice": "Fenrir",
+    "text": "I don't think that's a hard question..."
+  },
+  "015_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "015_1.1_einstein-letter__01-single.wav",
+    "sha256": "e9d28bb88c14e1bd2fee88d908eab838d7a298db0dc7d03f6614ac8b0f293286",
+    "duration_seconds": 1.48,
+    "voice": "Gacrux",
+    "text": "You're right..."
+  },
+  "015_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "015_1.1_einstein-letter__02-single.wav",
+    "sha256": "e305abc19fc1125600145b81ae910e73aa8569dff661c3a7ad3bab5655b5517a",
+    "duration_seconds": 2.41,
+    "voice": "Gacrux",
+    "text": "So what do you suggest?"
+  },
+  "016_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "016_1.1_einstein-letter__01-single.wav",
+    "sha256": "09517b6c20e7185f21907f0a14fc86f24f2e664996622997b8ceac5592383aff",
+    "duration_seconds": 2.21,
+    "voice": "Fenrir",
+    "text": "We need to write a letter to the President."
+  },
+  "016_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "016_1.1_einstein-letter__02-single.wav",
+    "sha256": "2bc77c0629fe0e90900555c1d276036649267350ae80fec62dd1cbab42e99c4c",
+    "duration_seconds": 1.5,
+    "voice": "Fenrir",
+    "text": "Explain the matter to him."
+  },
+  "016_1.1_einstein-letter__03-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "016_1.1_einstein-letter__03-single.wav",
+    "sha256": "67a96248e2c015f93d0c6a7232c9e4508d6fc715b93217117c4223ba7df52c87",
+    "duration_seconds": 5.53,
+    "voice": "Fenrir",
+    "text": "He needs to allocate resources to developing a bomb based on nuclear fission."
+  },
+  "016_1.1_einstein-letter__04-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "016_1.1_einstein-letter__04-single.wav",
+    "sha256": "f1eac96cda5f1c9ceb35533478ee8a60c42ace99ab5b5ff34f2701626c1613c3",
+    "duration_seconds": 2.31,
+    "voice": "Fenrir",
+    "text": "He has to do it before Hitler does."
+  },
+  "016_1.1_einstein-letter__05-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "016_1.1_einstein-letter__05-single.wav",
+    "sha256": "cafff1bae72ec53c7f0be2c320bda5e72ce2ed2a2717fed335353009d7f90804",
+    "duration_seconds": 4.94,
+    "voice": "Fenrir",
+    "text": "It's important that you sign the letter: everyone knows the name Albert Einstein."
+  },
+  "016_1.1_einstein-letter__06-single.wav": {
+    "archive": "dialogue_1.1_en_part4.zip",
+    "member": "016_1.1_einstein-letter__06-single.wav",
+    "sha256": "e17fc664ead8c6a4962ae76298f2177c04cf233178c7a7101dd68f575d8ef85e",
+    "duration_seconds": 3.41,
+    "voice": "Fenrir",
+    "text": "The name Leo Szilard, not so much."
+  },
+  "017_1.1_einstein-letter__01-single.wav": {
+    "archive": "dialogue_1.1_en_retakes1.zip",
+    "member": "017_1.1_einstein-letter__01-single-take-a.wav",
+    "sha256": "60bd9a0a970223297ef78d60114cbe1ccda7bdb4c30dc7c0856001777311333c",
+    "duration_seconds": 1.02,
+    "voice": "Gacrux",
+    "text": "Write it."
+  },
+  "017_1.1_einstein-letter__02-single.wav": {
+    "archive": "dialogue_1.1_en_retakes1.zip",
+    "member": "017_1.1_einstein-letter__02-single-take-a.wav",
+    "sha256": "01ac9ce73faa7686a6c7efe27a646cc7e78e1ecde2fd9b00e44378ec2b5435a9",
+    "duration_seconds": 1.4,
+    "voice": "Gacrux",
+    "text": "I'll sign."
+  }
+}
