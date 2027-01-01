@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tasks-11_005__01-single-retake-a",
+    "wav": "tasks-11_005__01-single.wav",
+    "filename": "tasks-11_005__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "You can assume In1 holds at least 1, and In0 holds a number that is not negative.",
+    "source_text": "You can assume In1 holds at least 1, and In0 holds a number that is not negative.",
+    "spoken_text": "You can assume In1 holds at least 1, and In0 holds a number that is not negative.",
+    "group": "tasks-11",
+    "batch": "tasks-11",
+    "route_id": "tasks-11_005",
+    "route_ids": [
+      "tasks-11_005",
+      "tasks-6_006"
+    ],
+    "whole_utterance": "You can assume In1 holds at least 1, and In0 holds a number that is not negative.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary. For synthesis input only, expand the input labels into spoken words rather than using written uppercase tokens. Exact pronunciation rendering (same intended words): You can assume in one holds at least 1, and in zero holds a number that is not negative. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'You can assume N1 holds at least 1. And N0 holds a number that is not negative.'; tiny.en: 'You can assume n1 holds at least 1, and n0 holds a number that is not negative.'",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary. For synthesis input only, expand the input labels into spoken words rather than using written uppercase tokens. Exact pronunciation rendering (same intended words): You can assume in one holds at least 1, and in zero holds a number that is not negative.",
+    "original_filename": "tasks-11_005__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'You can assume N1 holds at least 1. And N0 holds a number that is not negative.'; tiny.en: 'You can assume n1 holds at least 1, and n0 holds a number that is not negative.'"
+  },
+  {
+    "id": "tasks-11_007__01-single-retake-a",
+    "wav": "tasks-11_007__01-single.wav",
+    "filename": "tasks-11_007__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "It also receives an operation number in In2.",
+    "source_text": "It also receives an operation number in In2.",
+    "spoken_text": "It also receives an operation number in In2.",
+    "group": "tasks-11",
+    "batch": "tasks-11",
+    "route_id": "tasks-11_007",
+    "route_ids": [
+      "tasks-11_007",
+      "tasks-6_031"
+    ],
+    "whole_utterance": "It also receives an operation number in In2. The program performs the operation and shows the answer in Out0.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "The program performs the operation and shows the answer in Out0.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. For synthesis input only, expand the input labels into spoken words rather than using written uppercase tokens. Exact pronunciation rendering (same intended words): It also receives an operation number in in two. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'It also receives an operation number in two.'; tiny.en: 'It also receives an operation number in into.'",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. For synthesis input only, expand the input labels into spoken words rather than using written uppercase tokens. Exact pronunciation rendering (same intended words): It also receives an operation number in in two.",
+    "original_filename": "tasks-11_007__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'It also receives an operation number in two.'; tiny.en: 'It also receives an operation number in into.'"
+  },
+  {
+    "id": "tasks-11_029__01-single-retake-a",
+    "wav": "tasks-11_029__01-single.wav",
+    "filename": "tasks-11_029__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Cont has 4 outputs that say:",
+    "source_text": "Cont has 4 outputs that say:",
+    "spoken_text": "Cont has 4 outputs that say:",
+    "group": "tasks-11",
+    "batch": "tasks-11",
+    "route_id": "tasks-11_029",
+    "route_ids": [
+      "tasks-11_029",
+      "tasks-7_050"
+    ],
+    "whole_utterance": "Cont has 4 outputs that say:",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. For synthesis input only, use the exact labels as spoken: Cont is “kont” (one syllable, clear n before final t, never control); Cont0 is “kont zero”; ng is N G (two separate letters, never and G), zr is Z R. Exact pronunciation rendering (same intended words): kont has 4 outputs that say: Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Conte has four outputs that say...'; tiny.en: 'Kant has four outputs that say.'",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. For synthesis input only, use the exact labels as spoken: Cont is “kont” (one syllable, clear n before final t, never control); Cont0 is “kont zero”; ng is N G (two separate letters, never and G), zr is Z R. Exact pronunciation rendering (same intended words): kont has 4 outputs that say:",
+    "original_filename": "tasks-11_029__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Conte has four outputs that say...'; tiny.en: 'Kant has four outputs that say.'"
+  }
+]

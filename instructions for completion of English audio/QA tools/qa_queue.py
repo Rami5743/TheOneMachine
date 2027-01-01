@@ -13,6 +13,8 @@ def ortho(s,expected):
  # ASR typography and exact homophones in named game labels do not establish an audio error.
  if re.search(r'\bits beginning\b',expected,re.I):s=re.sub(r"\bit['’]s beginning\b",'its beginning',s)
  if re.search(r"\bquotient['’]s\b",expected,re.I):s=re.sub(r'\bquotients\b',"quotient's",s)
+ if re.search(r'\bjmpcnt\b',expected,re.I):s=re.sub(r'\bjmp[ -]?cnt\b','jmpcnt',s)
+ if re.search(r'^\s*\d+\.\s*[^-–—]{1,80}\s+[-–—]\s+(?:a|an)\s+\w',expected,re.I):s=re.sub(r'\s+[-–—]\s+(?=(?:a|an)\b)',' ',s)
  # In a numbered port description a typographic dash is not subtraction; address ranges use “to”.
  if re.search(r'^\s*\d+\.\s*(?:(?:data|address|control)\s+)?(?:input|output)\s*[-–—]\s+a\b',expected,re.I):s=re.sub(r'\b(input|output)\s*[-–—]\s+a\b',r'\1 a',s)
  if re.search(r'^\s*addresses\s+\d+[-–—]\d+\s*[-–—]+\s*(?:input|output)\s*$',expected,re.I):s=re.sub(r'\b(\d+)[-–—](\d+)\b',r'\1 to \2',s)

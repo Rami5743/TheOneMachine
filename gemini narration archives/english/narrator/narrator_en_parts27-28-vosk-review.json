@@ -1,0 +1,304 @@
+{
+  "model": "vosk-model-small-en-us-0.15",
+  "grammar": "unconstrained",
+  "entries": [
+    {
+      "member": "tasks-11-calculator-supplement_op3__01-single.wav",
+      "archive": "narrator_en_part27.zip",
+      "sha256": "7d13769c68944f22de7434aef8c47325603ad5051adb1b17560b3fb451c0659d",
+      "expected": "3 - division (In0/In1)",
+      "transcript": "three division in zero divided by in one",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.09,
+          "word": "three"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.38,
+          "start": 0.75,
+          "word": "division"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.8,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.61,
+          "start": 2.07,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.18,
+          "start": 2.67,
+          "word": "divided"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.57,
+          "start": 3.18,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.87,
+          "start": 3.66,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.23,
+          "start": 3.87,
+          "word": "one"
+        }
+      ],
+      "existing": {
+        "base.en": "3. Division. N0 divided by N1.",
+        "tiny.en": "3. Division. N0 divided by N1."
+      }
+    },
+    {
+      "member": "tasks-11_005__01-single.wav",
+      "archive": "narrator_en_part27.zip",
+      "sha256": "dfa666e6e68cc2e10ff682758dfaf7072658279fffe8a4803f78df0e1fb7e998",
+      "expected": "You can assume In1 holds at least 1, and In0 holds a number that is not negative.",
+      "transcript": "you can assume and one holds at least one and and zero holds a number that is not negative",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.27,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.93,
+          "start": 0.45,
+          "word": "assume"
+        },
+        {
+          "conf": 0.526809,
+          "end": 1.26,
+          "start": 1.02,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.68,
+          "start": 1.26,
+          "word": "one"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 1.71,
+          "word": "holds"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 2.13,
+          "word": "at"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.55,
+          "start": 2.22,
+          "word": "least"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.97,
+          "start": 2.55,
+          "word": "one"
+        },
+        {
+          "conf": 0.755098,
+          "end": 3.547091,
+          "start": 3.36,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.78,
+          "start": 3.547091,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.32,
+          "start": 3.78,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.62,
+          "start": 4.35,
+          "word": "holds"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.65,
+          "start": 4.62,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.01,
+          "start": 4.65,
+          "word": "number"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.16,
+          "start": 5.01,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.28,
+          "start": 5.16,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.58,
+          "start": 5.28,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.09,
+          "start": 5.58,
+          "word": "negative"
+        }
+      ],
+      "existing": {
+        "base.en": "You can assume N1 holds at least 1. And N0 holds a number that is not negative.",
+        "tiny.en": "You can assume n1 holds at least 1, and n0 holds a number that is not negative."
+      }
+    },
+    {
+      "member": "tasks-11_007__01-single.wav",
+      "archive": "narrator_en_part27.zip",
+      "sha256": "e958ac4d5252aef621c9ce6d402ab4b2637833c29c46dd1df50e41e05072d055",
+      "expected": "It also receives an operation number in In2.",
+      "transcript": "it also receives an operation number in into",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.09,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.3,
+          "word": "also"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.69,
+          "word": "receives"
+        },
+        {
+          "conf": 0.817816,
+          "end": 1.38,
+          "start": 1.2,
+          "word": "an"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.41,
+          "word": "operation"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.43,
+          "start": 2.01,
+          "word": "number"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.82,
+          "start": 2.49,
+          "word": "in"
+        },
+        {
+          "conf": 0.561904,
+          "end": 3.51,
+          "start": 2.88,
+          "word": "into"
+        }
+      ],
+      "existing": {
+        "base.en": "It also receives an operation number in two.",
+        "tiny.en": "It also receives an operation number in into."
+      }
+    },
+    {
+      "member": "tasks-11_029__01-single.wav",
+      "archive": "narrator_en_part28.zip",
+      "sha256": "a85cff446d0738bd859669e35b26ff23a7b493c8e6ef8b301e5c49abea83a5a5",
+      "expected": "Cont has 4 outputs that say:",
+      "transcript": "conte has for outputs that say",
+      "words": [
+        {
+          "conf": 0.661667,
+          "end": 0.51,
+          "start": 0.06,
+          "word": "conte"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.54,
+          "word": "has"
+        },
+        {
+          "conf": 0.613971,
+          "end": 1.2,
+          "start": 0.84,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.2,
+          "word": "outputs"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.86,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.55,
+          "start": 2.1,
+          "word": "say"
+        }
+      ],
+      "existing": {
+        "base.en": "Conte has four outputs that say...",
+        "tiny.en": "Kant has four outputs that say."
+      }
+    }
+  ]
+}

@@ -388,5 +388,11 @@
     "selected_member": "supplement_004__01-single.wav",
     "sha256": "761c6f781b0c0146c5706b6d6bcca9084fa52129b65dbf704764bb49825f78c5",
     "reason": "Unconstrained Vosk and tiny.en both recognize “You can use half adder.” Only base.en interprets the d as t. Two distinct architectures match; no concrete signal defect."
+  },
+  "tasks-11-calculator-supplement_op3__01-single.wav": {
+    "status": "pass",
+    "selected_member": "tasks-11-calculator-supplement_op3__01-single.wav",
+    "sha256": "7d13769c68944f22de7434aef8c47325603ad5051adb1b17560b3fb451c0659d",
+    "reason": "Unconstrained Vosk independently recognizes “three division in zero divided by in one” exactly, including the ordinary word in at both ports; Whisper label orthography only differs N0/N1. No corroborating signal defect."
   }
 }

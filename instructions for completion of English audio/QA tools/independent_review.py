@@ -8,9 +8,9 @@ import numpy as np
 from scipy.signal import resample_poly
 from vosk import Model,KaldiRecognizer,SetLogLevel
 def main():
- a=argparse.ArgumentParser();a.add_argument('--out',required=True);a.add_argument('--model',default='english-vosk-models/vosk-model-small-en-us-0.15');a.add_argument('--archives',default='english-production/archives');a.add_argument('--decisions',default='english-production/queue/decisions/decisions.json');a.add_argument('--qa',default='english-production/qa');a=a.parse_args()
+ a=argparse.ArgumentParser();a.add_argument('--out',required=True);a.add_argument('--model',default='english-vosk-models/vosk-model-small-en-us-0.15');a.add_argument('--archives',default='english-production/archives');a.add_argument('--decisions',default='english-production/queue/decisions/decisions.json');a.add_argument('--qa',default='english-production/qa');a.add_argument('--targets',help='JSON list of canonical WAV filenames (rather than selected uncertainties)');a=a.parse_args()
  SetLogLevel(-1);model=Model(a.model)
- dec=json.load(open(a.decisions));targets={k for k,v in dec.items() if v['status']=='uncertain'}
+ dec=json.load(open(a.decisions));targets=set(json.load(open(a.targets))) if a.targets else {k for k,v in dec.items() if v['status']=='uncertain'}
  archive={p.name:p for p in Path(a.archives).rglob('*.zip')};out=[]
  for p in sorted(Path(a.qa).glob('*-qa.json')):
   qa=json.load(open(p));fn=qa.get('archive')
