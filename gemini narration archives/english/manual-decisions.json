@@ -616,5 +616,29 @@
     "selected_member": "tasks-7_043__05-single-retake-focused-26-a.wav",
     "sha256": "867c66f7ac561096d4cf343f6d13d664de6c86a9f1f738d63436d0c1e86cf909",
     "reason": "Vosk spells J M P C N T as six letter names and Whisper confirms ALU, ZR and NG; remaining words corroborated. Vosk and and g is normal acoustic confusion with and en gee. No acoustic flags."
+  },
+  "solutions-2_043__03-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_043__03-single-retake-focused-27-a.wav",
+    "sha256": "480a9fc46c8e744fcb3b0c60659943a15850c3ca0dc3e0c74160e44df8531766",
+    "reason": "Both recognizers confirm all source words, including Add4 as ad for (homophonic with add four) and the seventeenth digit. No waveform flags."
+  },
+  "solutions-3_006__03-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_006__03-single-retake-focused-27-a.wav",
+    "sha256": "c436bb155179c2e611c697e3d7f3a20630a6411b528af7355c10f5914044bd01",
+    "reason": "Vosk explicitly recognizes mucks sixteen; Whisper recognizes MUC 16 and all other source words. No independent signal of actual error."
+  },
+  "solutions-3_008__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_008__02-single-retake-focused-27-a.wav",
+    "sha256": "70f93e393174a89bfacee83e7f5f58c7bb8d6f519103be687df4573023bc493a",
+    "reason": "Vosk confirms mucks sixteen, Whisper confirms an unconnected input and is zero. Complementary evidence covers the entire source; no acoustic flags."
+  },
+  "solutions-3_010__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_010__01-single-retake-focused-27-a.wav",
+    "sha256": "fa12e439dc6b384b7f7b7cc70fe901df5367a373c5ffc209ce058df60ef8f491",
+    "reason": "Vosk explicitly recognizes mucks sixteen and Whisper confirms the exact rest, including both instances of the bit is. its/it’s are homophones. No acoustic flags."
   }
 }
