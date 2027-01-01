@@ -1,0 +1,70 @@
+Generate 17 actual whole-sentence WAVs using Gemini TTS only, English Erinome, mono PCM16 24kHz. Save flat narrator_en_retakes27.zip in private narrator_en folder. Read only Exact synthesis script. Context/direction unspoken. No change to permissions or older files. Verify all files, real link and SHA256.
+
+solutions-1_044__01-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Component kahnt: one syllable /kɑnt/ with n then t, no diphthong; not count, cannot, or control. Keep the zero separate.
+Exact synthesis script: The first half — the two top bits — is exactly what the kahnt zero you built already knows how to read, and it gives the three write outputs: D, A and star A.
+
+solutions-1_044__01-single-retake-focused-27-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Component kahnt: one syllable /kɑnt/ with n then t, no diphthong; not count, cannot, or control. Keep the zero separate. Alternate take with slightly more precise articulation, still conversational.
+Exact synthesis script: The first half — the two top bits — is exactly what the KONT zero you built already knows how to read, and it gives the three write outputs: D, A and star A.
+
+solutions-1_045__02-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Separate both pairs of letter names, use come and arrive with no final s.
+Exact synthesis script: Along with it come zee ar and en gee, which arrive straight from the card's inputs.
+
+solutions-1_052__03-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Output it chose, with ch as in chair and voiced final z; rest get, not gets.
+Exact synthesis script: That way the output it chose gets 1 and all the rest get 0 — exactly "store here, and not in the others".
+
+solutions-1_052__03-single-retake-focused-27-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Output it chose, with ch as in chair and voiced final z; rest get, not gets. Alternate take with slightly more precise articulation, still conversational.
+Exact synthesis script: That way the output it chose gets 1 and all the rest get 0 — exactly "store here, and not in the others".
+
+solutions-1_057__01-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Component kahnt: one syllable /kɑnt/ with n then t, no diphthong; not count, cannot, or control. Keep the zero separate. Separate both pairs of letter names, use come and arrive with no final s.
+Exact synthesis script: The two destination bits go to the kahnt zero, and its three outputs are control inputs: one tells D to store, one tells A to store, and the third goes out of the card and tells the memory it is being written to.
+
+solutions-1_057__01-single-retake-focused-27-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Component kahnt: one syllable /kɑnt/ with n then t, no diphthong; not count, cannot, or control. Keep the zero separate. Separate both pairs of letter names, use come and arrive with no final s. Alternate take with slightly more precise articulation, still conversational.
+Exact synthesis script: The two destination bits go to the KONT zero, and its three outputs are control inputs: one tells D to store, one tells A to store, and the third goes out of the card and tells the memory it is being written to.
+
+solutions-2_036__01-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Result singular, and addition as in adding numbers, not edition.
+Exact synthesis script: The result of this addition is one digit plus a carry.
+
+solutions-2_043__03-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Say add (as in addition) and four as two words. Separate both pairs of letter names, use come and arrive with no final s.
+Exact synthesis script: The last carry — the one coming out of the top add four — is the 17th digit, and we simply ignore it (leave it unconnected).
+
+solutions-3_006__03-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Say mucks with a clear /ks/ cluster before sixteen, never muck, max, or Mach.
+Exact synthesis script: The output of the mucks sixteen is the card's output.
+
+solutions-3_006__03-single-retake-focused-27-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Say mucks with a clear /ks/ cluster before sixteen, never muck, max, or Mach. Alternate take with slightly more precise articulation, still conversational.
+Exact synthesis script: The output of the mucks sixteen is the card's output.
+
+solutions-3_008__01-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Say mucks with a clear /ks/ cluster before sixteen, never muck, max, or Mach. Separate both pairs of letter names, use come and arrive with no final s.
+Exact synthesis script: Step 1 — zero out if the second control bit is 1: using mucks sixteen we choose between the input (when the bit is 0) and a bus of zeros (when the bit is 1).
+
+solutions-3_008__02-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Say mucks with a clear /ks/ cluster before sixteen, never muck, max, or Mach.
+Exact synthesis script: There's no need to build the bus of zeros — an unconnected input of the mucks sixteen is 0 anyway.
+
+solutions-3_009__01-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Separate both pairs of letter names, use come and arrive with no final s. Pause briefly at punctuation, especially after one, but never over half a second.
+Exact synthesis script: Step 2 — apply NOT if the first control bit is 1: first we prepare the NOT of the step 1 result using Not16.
+
+solutions-3_010__01-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Say mucks with a clear /ks/ cluster before sixteen, never muck, max, or Mach. Separate both pairs of letter names, use come and arrive with no final s.
+Exact synthesis script: Then, with another mucks sixteen, we choose between the step 1 result (when the bit is 0) and its NOT (when the bit is 1), according to the first control bit (top).
+
+tasks-11_056__01-single-retake-focused-27-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Component kahnt: one syllable /kɑnt/ with n then t, no diphthong; not count, cannot, or control. Keep the zero separate.
+Exact synthesis script: kahnt zero has 3 outputs that say:
+
+tasks-11_056__01-single-retake-focused-27-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Component kahnt: one syllable /kɑnt/ with n then t, no diphthong; not count, cannot, or control. Keep the zero separate. Alternate take with slightly more precise articulation, still conversational.
+Exact synthesis script: KONT zero has 3 outputs that say:
+

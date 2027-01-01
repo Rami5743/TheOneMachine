@@ -520,5 +520,53 @@
     "selected_member": "solutions-2_026__02-single.wav",
     "sha256": "29e2ccf29ec2b3c0122faea9dd598f660c82a7f96d5fcb1f1abe44bc4454c49c",
     "reason": "Both decoders write into for the spoken in two, but both recover the four bits, two lower bits, two upper bits and four cards. In two and into have identical connected phonemes here; the pause before the lower-bits list is appropriate. No signal risk."
+  },
+  "solutions-2_036__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_036__02-single.wav",
+    "sha256": "47f1e4963aa71071eaf5c98155e938f46a08bb44f956498d8ea042a3e86e69b3",
+    "reason": "Both ASRs preserve the complete sentence; sumbus vs some bus is a segmentation/homophone of sum bus, and ones/one’s is orthography only."
+  },
+  "solutions-2_037__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_037__02-single.wav",
+    "sha256": "a68544b34918bc2b5a35bfd87a1d6aa43e52aaddd515d835be8effb90bba97aa",
+    "reason": "Both ASRs preserve the complete sentence; sumbus vs some bus, its vs it’s, and onto vs on to are homophones/segmentation."
+  },
+  "solutions-2_038__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_038__02-single.wav",
+    "sha256": "281abb761e10205486b7b012045aa1c4add35aa791e00bfa306d61012d2e2417",
+    "reason": "Both ASRs preserve the complete sentence; full adders is the correct spoken form of fullAdders and for/four is a homophone."
+  },
+  "solutions-2_039__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_039__01-single.wav",
+    "sha256": "d27d0533f3add38b429fe0ee21540f71f1ea68ebbc888095e627071fc2767c43",
+    "reason": "Vosk confirms present tense merge; base.en confirms four. for/four and rightmost/right most are homophones/segmentation. Complementary ASR evidence supports all source words."
+  },
+  "solutions-2_043__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_043__02-single.wav",
+    "sha256": "6db184839f0dba7d9e6ca1da0a9bee7775b04d4e6ddc0aaf476859a36af58c44",
+    "reason": "Both ASRs recognize correct Add4s as ad fours/add fours; for/four and 16/sixteen are homophones. Full source content corroborated."
+  },
+  "solutions-3_001__03-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_001__03-single.wav",
+    "sha256": "bab3d59be5525031b2b0211596fce8fdf05f6656b20f66e558ecae75e5bc44fc",
+    "reason": "Vosk explicitly recognizes zero zero zero one (four digits), while base.en recognizes the preceding merged side. Vosk merge decide is plausible segmentation of merged side; complementary evidence."
+  },
+  "solutions-3_006__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_006__02-single.wav",
+    "sha256": "107a759f0512b8a464c42d51afe2d2e7c7bf5f7fe7a6b7a3b07fa2f04e2bfde0",
+    "reason": "Vosk confirms MUX16 as mucks sixteen, AND and result; base.en confirms control bit and sum. Some/sum is homophonic; complementary ASR evidence supports full text."
+  },
+  "solutions-3_011__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_011__01-single.wav",
+    "sha256": "1e19eb4fc0ac4d0efe97b2026bd543ddbda5c437e13c986e72b44afe14782756",
+    "reason": "Both recognizers corroborate ALU1, PreperNum as prepare num/numb, and ALU0. Vosk explicitly has here is, while Whisper uses the common contraction; no missing words elsewhere."
   }
 }
