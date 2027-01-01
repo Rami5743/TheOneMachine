@@ -1,0 +1,34 @@
+[
+  {
+    "filename": "272_5.1_why-loops__04-single-retake-a.wav",
+    "text": "But what if you had to multiply by a bigger number, say 1017?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1e6d86b5a9ea18532829e0b14f57a7daa16389c5755d3766cf44e2ae530f70b0",
+    "duration_seconds": 5.45
+  },
+  {
+    "filename": "272_5.1_why-loops__04-single-retake-b.wav",
+    "text": "But what if you had to multiply by a bigger number, say 1017?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ffb259ea0f79dbb540860a3294d160898447a3034dccfb17fadad8520eab2b84",
+    "duration_seconds": 4.29
+  },
+  {
+    "filename": "272_5.1_why-loops__05-single-retake-a.wav",
+    "text": "Would you have to write a program with 1017 identical lines?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "de4fb27d0d13c7a5096192ab2ab146e45e1bd73cb20dc1a1e8ceaf5e299343d6",
+    "duration_seconds": 5.07
+  },
+  {
+    "filename": "272_5.1_why-loops__05-single-retake-b.wav",
+    "text": "Would you have to write a program with 1017 identical lines?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "98762df1d7218678529b134fb988302fd2447b5214ada88bbfa060ff9b117104",
+    "duration_seconds": 4.91
+  }
+]

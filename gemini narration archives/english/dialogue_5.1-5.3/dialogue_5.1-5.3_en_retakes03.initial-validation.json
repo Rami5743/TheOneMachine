@@ -1,0 +1,122 @@
+[
+  {
+    "filename": "303_5.3_interesting__01-single-retake-a.wav",
+    "text": "Interesting...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "9a16058b48d30a4da6ffdfdfc453599b74245e44d04b99bf8b5fdc9241a669a9",
+    "duration_seconds": 1.15
+  },
+  {
+    "filename": "303_5.3_interesting__01-single-retake-b.wav",
+    "text": "Interesting...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "dd482d564c2df9b7e2316dae7a6c752977431d234ede9276f99cf759fa45dca3",
+    "duration_seconds": 1.42
+  },
+  {
+    "filename": "308_5.3_inefficient__02-single-retake-a.wav",
+    "text": "In the time it takes to multiply 2 three-digit numbers, I can do it 3 times in my head...",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "66980aad25fc56d88d663dd3bb05232042fa68c136c7606d6b2309fdbd1f96de",
+    "duration_seconds": 5.04
+  },
+  {
+    "filename": "310_5.3_want-livesay__01-single-retake-a.wav",
+    "text": "Um... uh... I'd be glad to.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "edfa19f1a8c7c0f9a2462bf29eea85faf406d10b970cb33d4be0fc0ff40fd66c",
+    "duration_seconds": 2.28
+  },
+  {
+    "filename": "310_5.3_want-livesay__02-single-retake-a.wav",
+    "text": "But I want Naomi Livesay with me.",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "99854d768653931c55347b54307e76c20adf485198216f029671e8914d0117c3",
+    "duration_seconds": 2.17
+  },
+  {
+    "filename": "314_5.3_you-dont-count__01-single-retake-a.wav",
+    "text": "Aha-a, well, you don't count...",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "0ab7412a25b9bf4237fa95d37a98b76f528222bc0e58933856cf980f52f32345",
+    "duration_seconds": 2.56
+  },
+  {
+    "filename": "315_5.3_focus__02-single-retake-a.wav",
+    "text": "Dick, you'll work with Livesay on the programs for this amazing machine.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "807112976b529ad61d3ded244918293b751d3618994e1d1143dd44c0dc0ee7a3",
+    "duration_seconds": 3.69
+  },
+  {
+    "filename": "315_5.3_focus__03-single-retake-a.wav",
+    "text": "I assume Julius Ashkin can take over from you as head of team 4.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "a74e548d3b8367df7dbca199b32b7805e7023da21e36347a06c207dc625247fd",
+    "duration_seconds": 3.76
+  },
+  {
+    "filename": "315_5.3_focus__04-single-retake-a.wav",
+    "text": "But I need someone to replace Livesay.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "19c01908a1040b5145ab1821edadbb974aa10616349fae7819545780a9291489",
+    "duration_seconds": 2.83
+  },
+  {
+    "filename": "320_5.3_deal__01-single-retake-a.wav",
+    "text": "You got it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7f9cc456b240c4956c67eca9fce0fcfb54842e326787d9ad5733cc48fa25f673",
+    "duration_seconds": 0.91
+  },
+  {
+    "filename": "320_5.3_deal__01-single-retake-b.wav",
+    "text": "You got it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2f0a86dda0ae2c292553691d42e7f8f37aad347593c72e6650ad89d8fab43861",
+    "duration_seconds": 0.79
+  },
+  {
+    "filename": "308_5.3_inefficient__01-single-retake-a.wav",
+    "text": "A fantastic machine, but why did you write such inefficient instructions?",
+    "voice": "Sadachbia",
+    "speaker": "Feynman",
+    "sha256": "c99b48b8c283cf60e7e91c2ae19210a0de2bd420fc9ec9eaa9a1580f45c48588",
+    "duration_seconds": 5.35
+  },
+  {
+    "filename": "315_5.3_focus__01-single-retake-a.wav",
+    "text": "Folks, let's focus.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "c3fa75c9b45c4d8548fc77e8558915428256f525eaf817cad072d7c4356fc79f",
+    "duration_seconds": 1.71
+  },
+  {
+    "filename": "317_5.3_approved__01-single-retake-a.wav",
+    "text": "Excellent.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "d41714bcb2d9eb9e8e4ac71b1ab92f7c59d52a1e4ee0f7a87f7ae6a956baa03a",
+    "duration_seconds": 0.84
+  },
+  {
+    "filename": "317_5.3_approved__02-single-retake-a.wav",
+    "text": "I approve.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "9289fec197aea07ae2c810216bb068f057d49889655508c5065a58228d7059f9",
+    "duration_seconds": 0.99
+  }
+]

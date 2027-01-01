@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "251_4.4_normandy__08-single-retake-r2-a.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f1685aaeca7cb738d1ec39e81b2dce2e7aa3634fe2904fe46f37b15f271ac572",
+    "duration_seconds": 3.14
+  },
+  {
+    "filename": "251_4.4_normandy__08-single-retake-r2-b.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0e62a4b9d9d19390b2bc64bf3aa46ef2737b14d42f8ed2b993598118f7adcad0",
+    "duration_seconds": 3.63
+  },
+  {
+    "filename": "248_4.3_groves-message__01-single-retake-r2-a.wav",
+    "text": "Great!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c6083e3c9a8601b014437398dab2edc0d25b9dd77f173d9e8927a62fccc57e70",
+    "duration_seconds": 0.56
+  },
+  {
+    "filename": "248_4.3_groves-message__01-single-retake-r2-b.wav",
+    "text": "Great!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a0b608d87a2aaca44ba596763c5ad32a2fc8910e38d2ae71a2c4dd1870221adf",
+    "duration_seconds": 0.68
+  },
+  {
+    "filename": "263_4.4_we-did-it__01-single-retake-r2-a.wav",
+    "text": "We did it!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2b15d25e75f5613ce4b0736cb69416e23119f138763ace6d521c39c67d231ef2",
+    "duration_seconds": 1.62
+  },
+  {
+    "filename": "263_4.4_we-did-it__01-single-retake-r2-b.wav",
+    "text": "We did it!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "af39617c5d65549dc773f686c4789ff7df54a9b40a7b9012f92a7b94aa24fcae",
+    "duration_seconds": 1.63
+  }
+]

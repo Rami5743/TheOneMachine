@@ -1,0 +1,146 @@
+[
+  {
+    "filename": "283_5.2_all-works__01-single-retake-a.wav",
+    "text": "Excellent!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ed958fc132653fb0d49f691e1eb3aeff97edbe5b7449fd3535e4312f1e363403",
+    "duration_seconds": 0.95
+  },
+  {
+    "filename": "283_5.2_all-works__01-single-retake-b.wav",
+    "text": "Excellent!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4f28cc9cae1e34833668e701a79fe82b475c42c98c278f2ffc6b262054dc55b0",
+    "duration_seconds": 1.58
+  },
+  {
+    "filename": "283_5.2_all-works__02-single-retake-a.wav",
+    "text": "Everything works.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "79de6b7a0fb852df0d9d5dc9ebdfbab7f267a97ccb3ccaa7674280d0731be28e",
+    "duration_seconds": 1.47
+  },
+  {
+    "filename": "283_5.2_all-works__02-single-retake-b.wav",
+    "text": "Everything works.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "83c683c7d30ffa14136d94bce5611ddd9156dcea1e88772f6465a6223db6ab9f",
+    "duration_seconds": 1.22
+  },
+  {
+    "filename": "283_5.2_all-works__04-single-retake-a.wav",
+    "text": "Come at eight to make sure everything is ready.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fa8134315ce824e708d3340a1ef2a93bec88154676c7c2f78264355a0199a161",
+    "duration_seconds": 2.29
+  },
+  {
+    "filename": "286_5.3_who-is-he__01-male-retake-a.wav",
+    "text": "John, who is this guy, and why don't I see an entry pass on him?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "e1a267d2a8732d5932fe942b05eab45328dff55d73b1a6e06661282b70158050",
+    "duration_seconds": 4.33
+  },
+  {
+    "filename": "286_5.3_who-is-he__01-male-retake-b.wav",
+    "text": "John, who is this guy, and why don't I see an entry pass on him?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "3e59ea7e90b2a5348aa40e8302f76278417f3d704fd4ee012197759e214a76a4",
+    "duration_seconds": 4.11
+  },
+  {
+    "filename": "286_5.3_who-is-he__01-female-retake-a.wav",
+    "text": "John, who is this girl, and why don't I see an entry pass on her?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "3816c94d22a703531ee2a5c0899ccb523d992f80c877e3d04d094fa91a45adf8",
+    "duration_seconds": 3.7
+  },
+  {
+    "filename": "286_5.3_who-is-he__01-female-retake-b.wav",
+    "text": "John, who is this girl, and why don't I see an entry pass on her?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "8774bc2d8b502a9a52d14b48d38af6ba0cd8c5626be6a5193d00c7169f353f55",
+    "duration_seconds": 3.71
+  },
+  {
+    "filename": "288_5.3_no-clearance__01-single-retake-a.wav",
+    "text": "You brought a civilian here with no clearance at all?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "e0d4a3859f42a1ddf1189e80d6cbf7a5184d20ed3d1ec372355799b6b124a7ba",
+    "duration_seconds": 3.87
+  },
+  {
+    "filename": "288_5.3_no-clearance__01-single-retake-b.wav",
+    "text": "You brought a civilian here with no clearance at all?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "ec09a40addad70e5734893ee005b312a94f2461d3091235cef22e497e4d030c9",
+    "duration_seconds": 4.46
+  },
+  {
+    "filename": "288_5.3_no-clearance__02-single-retake-a.wav",
+    "text": "And into a radioactive room, no less?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "4375d652050b303800e869b7a9019eb1772088dabf9fd935c59b6e43b114d150",
+    "duration_seconds": 2.91
+  },
+  {
+    "filename": "288_5.3_no-clearance__02-single-retake-b.wav",
+    "text": "And into a radioactive room, no less?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "f34d588ec3b8c696fa9747b8180f195c2212bab22c5312a82e7d8381d68afb97",
+    "duration_seconds": 2.92
+  },
+  {
+    "filename": "288_5.3_no-clearance__03-single-retake-a.wav",
+    "text": "Do you know what General Groves will do to us if he finds out?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "dd8ed25e9c6420c0d58c01d7679d4b454ab4a828483027f85783304c0695e2bb",
+    "duration_seconds": 3.38
+  },
+  {
+    "filename": "289_5.3_keep-quiet__01-single-retake-a.wav",
+    "text": "Then maybe it's better if he doesn't find out for now?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "82da91ae09b2f383e4a8be846c1e6aa460c02450cc843fafa0887d6eb1d6ea2f",
+    "duration_seconds": 4.11
+  },
+  {
+    "filename": "290_5.3_groves-security__01-male-retake-a.wav",
+    "text": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "db3b6f423aa71e47274b2c51e4d9d67f4598245bd066f07c073705420200c07a",
+    "duration_seconds": 12.56
+  },
+  {
+    "filename": "290_5.3_groves-security__01-female-retake-a.wav",
+    "text": "Anyway, security is his responsibility, so if this girl got in here without clearance, then that's Groves's responsibility, and if she has clearance, then there's no problem.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ffa46fc10bf7b721ab78a89d3041716f16bf39e4c2a6a0eb42ac7352dee39432",
+    "duration_seconds": 13.42
+  },
+  {
+    "filename": "291_5.3_groves-radiation__02-single-retake-a.wav",
+    "text": "He always says it's something scientists made up so that military people won't get underfoot.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2dd087f1cf16479188fe2c91bdc8d00867d2c0951ddbd67dd890e43ab19fb89a",
+    "duration_seconds": 4.79
+  }
+]
