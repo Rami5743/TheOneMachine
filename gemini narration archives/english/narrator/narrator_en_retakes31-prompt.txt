@@ -1,0 +1,42 @@
+Generate 10 actual whole-sentence WAVs using Gemini TTS only, English Erinome, mono PCM16 24kHz. Save flat narrator_en_retakes31.zip in private narrator_en folder. Read only Exact synthesis script; directions unspoken. No change to permissions or older files. Verify all files, real link and SHA256.
+
+solutions-1_044__01-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. Cont rhymes exactly with font, with initial k instead of f; one syllable with n and t, not spelled letters or count, no vowel as in cup.
+Exact synthesis script: The first half — the two top bits — is exactly what the cont zero you built already knows how to read, and it gives the three write outputs: D, A and star A.
+
+solutions-1_045__02-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. Pause very briefly after come, with no s; both verbs plural: come and arrive. NG two separate letter names en gee.
+Exact synthesis script: Along with it come, zee ar and en gee, which arrive straight from the card's inputs.
+
+solutions-1_045__02-single-retake-focused-31-b.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. Pause very briefly after come, with no s; both verbs plural: come and arrive. NG two separate letter names en gee. Independent alternate with slightly more precise articulation.
+Exact synthesis script: Along with it come — zee ar and en gee, which arrive, straight from the card's inputs.
+
+solutions-1_052__03-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. The output it CHOSE, ch as in chair, not shows. All the rest GET zero, not gets. Store here, store as in storage, no y sound.
+Exact synthesis script: That way the output it chose gets one and all the rest get zero — exactly "store here, and not in the others".
+
+solutions-1_052__03-single-retake-focused-31-b.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. The output it CHOSE, ch as in chair, not shows. All the rest GET zero, not gets. Store here, store as in storage, no y sound. Independent alternate with slightly more precise articulation.
+Exact synthesis script: That way the output it chohz gets one and all the rest get zero — exactly "store here, and not in the others".
+
+solutions-1_057__01-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. Cont rhymes exactly with font, with initial k instead of f; one syllable with n and t, not spelled letters or count, no vowel as in cup.
+Exact synthesis script: The two destination bits go to the cont zero, and its three outputs are control inputs: one tells D to store, one tells A to store, and the third goes out of the card and tells the memory it is being written to.
+
+solutions-4_031__02-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. Keep an AND as two distinct syllables, an then AND with vowel as in hand.
+Exact synthesis script: We invert the control with a NOT and do an AND with the input.
+
+solutions-4_042__01-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. Say OR, as the word or, never blend.
+Exact synthesis script: and as usual, at the end we OR them together.
+
+solutions-4_046__01-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. The plural is dee-mucks-iz (three syllables; /ks/ then plural iz), not D maxes.
+Exact synthesis script: The four outputs of the last two dee mucks-es are the four outputs of the card.
+
+tasks-11_056__01-single-retake-focused-31-a.wav (Erinome)
+Unspoken direction: Read exactly this whole English sentence in the same ordinary, clear Erinome voice; calm conversational delivery without whisper or added words. Cont rhymes exactly with font, with initial k instead of f; one syllable with n and t, not spelled letters or count, no vowel as in cup.
+Exact synthesis script: cont zero has 3 outputs that say:
+

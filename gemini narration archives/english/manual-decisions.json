@@ -670,5 +670,17 @@
     "selected_member": "solutions-3_039__01-single-retake-focused-28-a.wav",
     "sha256": "6943a71b732a45ce9911359a7517d467dbecf26ccf9fb7a7e0c34ca80f7664f8",
     "reason": "Vosk explicitly recognizes an and, confirming source gate name AND; Whisper has an end, a common vowel confusion. Surrounding sentence matches exactly and no acoustic flags."
+  },
+  "solutions-3_008__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_008__01-single-retake-focused-29-a.wav",
+    "sha256": "95e5ddd3835db40f64b8922c1f97b7437b58ed95505cfdbae22cb9601b327df0",
+    "reason": "Vosk explicitly recognizes mucks sixteen and the whole structure; Whisper confirms every control bit and bit is. Complementary recognition, no acoustic caution."
+  },
+  "solutions-3_058__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_058__01-single-retake-focused-29-a.wav",
+    "sha256": "6e2c9f94e920a4d8a415579c15fdbe9abaf632da075b496d9b247fb94c9dcabe",
+    "reason": "Vosk explicitly confirms mucks four and mucks fours, and Whisper confirms the final control bit. Both preserve all remaining words."
   }
 }
