@@ -1,0 +1,82 @@
+[
+  {
+    "filename": "086_2.2_simple-gates-01__04-single-retake-r2-a.wav",
+    "text": "The cards are made of several Nands wired together to perform a certain operation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e2223fd49adc54fadf54a79124f3863aabdc434eab5e646102a034e38ba501ae",
+    "duration_seconds": 5.4
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__04-single-retake-r2-b.wav",
+    "text": "The cards are made of several Nands wired together to perform a certain operation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "848b10d430a3a9b0799520c9d06081f05c909e2dc6666349ebce8f152db55927",
+    "duration_seconds": 5.01
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__07-single-retake-r2-a.wav",
+    "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c4b131d4405f995d7a2a8a1d6d94ab631349b66612c82035213d37651e120ba4",
+    "duration_seconds": 4.76
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__07-single-retake-r2-b.wav",
+    "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d3bfce45c295a0efdc23212a64deaf174611cf03bf79631a6cdd1e6be14e1f1f",
+    "duration_seconds": 4.64
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__08-single-retake-r2-a.wav",
+    "text": "You can use as many Nands as you need.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d02e34e79c43c99dc6592ea7b8a9cd5670ef516800e4fdf5ba5b12bf64f78189",
+    "duration_seconds": 2.23
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__08-single-retake-r2-b.wav",
+    "text": "You can use as many Nands as you need.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7db52dc5898a45de87798933b58b0f7cdd88f67bfb0d9dc1f03d03f29924924d",
+    "duration_seconds": 2.69
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__03-shared-retake-r2-a.wav",
+    "text": "Maybe I should introduce you two sometime.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1fee6c19bcbcd74f85ff2007ee161ca8b912290db85a8cecc4dc7de3360f4194",
+    "duration_seconds": 2.27
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__03-shared-retake-r2-b.wav",
+    "text": "Maybe I should introduce you two sometime.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "732ede3626fd6b1f49feb33afee8fa567a719bb39edeebce5ca6c7ac28e615c3",
+    "duration_seconds": 2.06
+  },
+  {
+    "filename": "104_2.4_vn-done__01-single-retake-r2-a.wav",
+    "text": "Ahh, you finished everything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "29aae662745d273a4b84cc697200eb2f38514ec3c6e4ef250cb8f338dfe2415f",
+    "duration_seconds": 1.85
+  },
+  {
+    "filename": "104_2.4_vn-done__01-single-retake-r2-b.wav",
+    "text": "Ahh, you finished everything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "22bcb1ae4871e8bc077d989f5523187dc113b31944e5d7a69ab6f805dba683ca",
+    "duration_seconds": 2.19
+  }
+]
