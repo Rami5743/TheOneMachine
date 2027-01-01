@@ -358,5 +358,17 @@
     "selected_member": "ui_nand_003__04-single-retake-r3-b.wav",
     "sha256": "9efa519bb46937f8d5c1633b17ece4e428fa1d4c27ee759e9e4eda0e1b90c1e7",
     "reason": "Three retake rounds. All surrounding words exact, this take has clear moderate timing and tiny.en recognizes And, but base.en hears Ann’s and the final /dz/ cluster is not established. Include for human review rather than assuming correctness."
+  },
+  "hints-3_008__01-single.wav": {
+    "status": "uncertain",
+    "selected_member": "hints-3_008__01-single-retake-r2-b.wav",
+    "sha256": "d7cf7161af339a238c5af10405eaf7a2f1ca4551596b30013dee97bcf9e891f4",
+    "reason": "After three retake rounds, the second-round B take has base recognition of “its sum” and complete content, but “an Add4” versus “and add four” remains unresolved; the compound sum bus may also sound too joined. Sample review needed."
+  },
+  "hints-4_011__01-single.wav": {
+    "status": "uncertain",
+    "selected_member": "hints-4_011__01-single-retake-r3-b.wav",
+    "sha256": "f0eca280a3aefdee32c9e5e387d0ab8be1cd37d016d37eb7db92a6d9a565e676",
+    "reason": "Three retake rounds still transcribed the spoken port label In0 as N0 in both recognizers. Third-round B has clear level, moderate pace and edge timing; exact vowel remains unverified. Include for review."
   }
 }
