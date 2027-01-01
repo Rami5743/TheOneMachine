@@ -1,0 +1,82 @@
+[
+  {
+    "filename": "233_4.1_back-to-work__02-single-retake-a.wav",
+    "text": "I'm going back to work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1682a4c480b33f0e9054d2f0e05f1e62d2816fae7c13d577bbea881ec0a7decd",
+    "duration_seconds": 1.23
+  },
+  {
+    "filename": "233_4.1_back-to-work__02-single-retake-b.wav",
+    "text": "I'm going back to work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "58e33af7660e50047d1fedf9f46352d884bbacbdefbbb4e8763e1eda349d9bdc",
+    "duration_seconds": 1.44
+  },
+  {
+    "filename": "219_4.1_example-mem__01-single-retake-a.wav",
+    "text": "Another example: this instruction says: add D and *A and write the result to *A",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "851b76d21a339e75c7f9eaf36564ca41995ac2f83562f326db3055c906ba957e",
+    "duration_seconds": 8.82
+  },
+  {
+    "filename": "219_4.1_example-mem__01-single-retake-b.wav",
+    "text": "Another example: this instruction says: add D and *A and write the result to *A",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8fce7cf30abef1b11c55080d1bc1faad2fb8cebc392577e23c3921003474604c",
+    "duration_seconds": 7.19
+  },
+  {
+    "filename": "226_4.1_example-sub-op-bits__02-single-retake-a.wav",
+    "text": "These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a23656111b5b7fa87e5c6292a4fedb848e211412115e2c75260a570aa7d7778d",
+    "duration_seconds": 11.77
+  },
+  {
+    "filename": "226_4.1_example-sub-op-bits__02-single-retake-b.wav",
+    "text": "These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "16a83dd6d6d96a3eabac69834fb7371f2612e4c79b045c0b17b3511a7b8c60f8",
+    "duration_seconds": 11.72
+  },
+  {
+    "filename": "229_4.1_dont-worry__01-single-retake-a.wav",
+    "text": "Okay, I'll stop rambling.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "336bb7b616c5830a114899508e17f6c489475198637dfb7592748a1a161d43af",
+    "duration_seconds": 1.69
+  },
+  {
+    "filename": "229_4.1_dont-worry__01-single-retake-b.wav",
+    "text": "Okay, I'll stop rambling.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d36b3d19e5691762916e4cd8ae78d99b9f08cf4c07da7639345d90ffc5837a05",
+    "duration_seconds": 1.43
+  },
+  {
+    "filename": "233_4.1_back-to-work__06-single-retake-a.wav",
+    "text": "Well, never mind, I'm not supposed to talk to you about that...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e6762bb9e92e8b954cd5bed1478b1179b83df82bdc3a1fa093922a80ae3438c1",
+    "duration_seconds": 3.09
+  },
+  {
+    "filename": "233_4.1_back-to-work__06-single-retake-b.wav",
+    "text": "Well, never mind, I'm not supposed to talk to you about that...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b772bf15fe85bdf2f0bf89b203a537e68bb2408f7708858690619dab1f37d055",
+    "duration_seconds": 3.52
+  }
+]

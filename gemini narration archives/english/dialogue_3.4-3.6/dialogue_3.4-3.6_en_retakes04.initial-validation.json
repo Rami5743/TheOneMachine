@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "179_3.6_production-intro__07-single-retake-r2-a.wav",
+    "text": "They'll notice...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9a12788cad16f02666213497623de80caca8adc1896194ece84df11db8dd5e60",
+    "duration_seconds": 1.08
+  },
+  {
+    "filename": "179_3.6_production-intro__07-single-retake-r2-b.wav",
+    "text": "They'll notice...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4ae9522ff5ae65f2d6af487d0e90d9f8aa5884fe390f41e56f9ecd39ac7107bf",
+    "duration_seconds": 1.13
+  }
+]

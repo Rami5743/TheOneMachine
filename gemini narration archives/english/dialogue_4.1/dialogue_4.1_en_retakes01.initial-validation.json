@@ -1,0 +1,10 @@
+[
+  {
+    "filename": "192_4.1_fetch-execute__03-single-retake-a.wav",
+    "text": "They'll work in an operating cycle: the processor reads an instruction from memory, the processor carries out the instruction, and so on, over and over.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a886ef59bf085974b6158528e7bb76256c88793acc4e3522d979ca1e389651cc",
+    "duration_seconds": 10.93
+  }
+]
