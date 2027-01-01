@@ -1,0 +1,258 @@
+[
+  {
+    "filename": "ui_2.6_subtraction_10__01-single.wav",
+    "text": "Look, if we swap the order we get something strange.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fbe121e6ef4aad4f2e23752fd8c0c9b651e0836b82c54c22e4548e820add23e2",
+    "duration_seconds": 3.86
+  },
+  {
+    "filename": "ui_2.6_subtraction_11__01-single.wav",
+    "text": "But notice that the leading bit is 1.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a06f2d4034aab0e80f3f2a6149fed79f010eeeed87243e7824f3d864793839c1",
+    "duration_seconds": 2.98
+  },
+  {
+    "filename": "ui_2.6_subtraction_12__01-single.wav",
+    "text": "That's actually pretty nice: this way we can check which number is bigger \u2014 just take the difference with this method and check the leading bit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "79ec865109e03da522008ba56a901529e6fa984da57ae0d5310d9bd738c408a0",
+    "duration_seconds": 8.31
+  },
+  {
+    "filename": "ui_2.6_subtraction_12__02-single.wav",
+    "text": "That's why we want to get the leading bit separately.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0c9c558aef22757da2b184d66797b9d7be9ea0aad97c0166c4005b3f5f13dd54",
+    "duration_seconds": 2.64
+  },
+  {
+    "filename": "ui_3.1_clocked_01__01-single.wav",
+    "text": "At first there is no voltage at the input of the NOT.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "92a99ce41113996fbfd79dbbe9fa06845727e02f172f341b8bf8113fc79722ec",
+    "duration_seconds": 4.35
+  },
+  {
+    "filename": "ui_3.1_clocked_02__01-single.wav",
+    "text": "So, after a short moment, voltage appears at its output (the lamp turns on).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ed3b27d5ed891e9ce22f88a4f2a8c48dccbb5e9ce576d085f64fa098d7597c6d",
+    "duration_seconds": 5.29
+  },
+  {
+    "filename": "ui_3.1_clocked_03__01-single.wav",
+    "text": "The voltage goes straight to the input, so after a short moment the voltage at the output stops (the lamp turns off).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ab6e393a795ad9b2038192b3634ef4a68f61262f2e737086b02165ea3ccbe81f",
+    "duration_seconds": 7.02
+  },
+  {
+    "filename": "ui_3.1_clocked_04__01-single.wav",
+    "text": "This means that once again there is no voltage at the input.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "251834066b6d87b531b1bc9d1bffca70fbf1411512d4259f8e91593db1e7e9eb",
+    "duration_seconds": 3.41
+  },
+  {
+    "filename": "ui_3.1_clocked_05__01-single.wav",
+    "text": "This isn't the memory we want to build yet, but it is something that can be in two different states: voltage at the output, and no voltage at the output.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8f160c84ec306390cf6778b8a7975ebd6d42607cf09c9749789c99fea41028ce",
+    "duration_seconds": 9.39
+  },
+  {
+    "filename": "ui_3.1_clocked_06__01-single.wav",
+    "text": "But we have no control over the state; we can't change it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3ef30b88533965d4fc80d59dcce6886442c972603b172b8a13261c91648d7a9a",
+    "duration_seconds": 3.79
+  },
+  {
+    "filename": "ui_3.1_clocked_07__01-single.wav",
+    "text": "Now try doing similar tricks with the MUX.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4fd199e7f3c98508fd800ed39c5c377fff2bc1054177a162765dceb685d8bc2c",
+    "duration_seconds": 2.75
+  },
+  {
+    "filename": "ui_3.1_clocked_08__01-single.wav",
+    "text": "I put some pins here for you so you can lay out the wires comfortably.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b729b676cf2f63cb8b5c028ac42e0ce501877635c8f62600e13ce84e3b8f441d",
+    "duration_seconds": 3.92
+  },
+  {
+    "filename": "ui_3.1_flipflop_01__01-single.wav",
+    "text": "Our goal is to create something that keeps its state, unless we \"tell\" it to change the state, and then the state changes according to what is at the input.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c7a92890aa2d153c408a7affca1c21b8ed535641553e658f78282591b228feca",
+    "duration_seconds": 10.11
+  },
+  {
+    "filename": "ui_3.1_flipflop_02__01-single.wav",
+    "text": "We \"tell it\" to change the state using the control input.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "64b16b03e22ad5e9c13d1d1c83b9d95816a0a150cd1ca6482afa79a770b63973",
+    "duration_seconds": 3.47
+  },
+  {
+    "filename": "ui_3.1_flipflop_03__01-single.wav",
+    "text": "The state itself is what the output gives.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0d0c7e9cde4e204264f96a0046bb10a9266a0db142fae7028c93beebe0d5a61d",
+    "duration_seconds": 2.92
+  },
+  {
+    "filename": "ui_3.1_flipflop_04__01-single.wav",
+    "text": "Look: if the control input is disconnected, we ignore the second input.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4c105c3c9df9d9e8265a2cf60acb4636e3b07ddda92f992497cb11a75deede8c",
+    "duration_seconds": 4.82
+  },
+  {
+    "filename": "ui_3.1_flipflop_04__02-single.wav",
+    "text": "Since the first input is connected to the output, the state stays the same.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0f4608ef8e19fe31ae08bd22ec7b79905b660f6fef5050bf700ec400dbfd0611",
+    "duration_seconds": 4.66
+  },
+  {
+    "filename": "ui_3.1_flipflop_04__03-single.wav",
+    "text": "At first all the signals are low.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b1369f6d1e55a0b93b47c6eeec0c67abf83e9e5de156d0fe6bdf73257f6168ba",
+    "duration_seconds": 2.51
+  },
+  {
+    "filename": "ui_3.1_flipflop_05__01-single.wav",
+    "text": "Even if we connect the second input \u2014 it doesn't change anything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4bf655a22cd617d0bc78890afc3c6c707e90a5c0b9f645ce70e78121452f7190",
+    "duration_seconds": 3.97
+  },
+  {
+    "filename": "ui_3.1_flipflop_06__01-single.wav",
+    "text": "If we connect the control input, then what's at the second input matters.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f2eaab678a5e9954403c685814c3847556034f6c8f2560f5dca360641b0cead4",
+    "duration_seconds": 4.24
+  },
+  {
+    "filename": "ui_3.1_flipflop_07__01-single.wav",
+    "text": "Now if we disconnect the control input, the output will still be high.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "744a359850c5c7dcc8cb916caf66875c0c24d11db43407a4ae4a0ad2e8f5da30",
+    "duration_seconds": 4.71
+  },
+  {
+    "filename": "ui_3.1_flipflop_07__02-single.wav",
+    "text": "And again, if we change the second input it won't change anything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f41c7a9e01611550b79998dcec86ad4373797c9415cea13dc4f8a815d46521ab",
+    "duration_seconds": 4.46
+  },
+  {
+    "filename": "ui_3.1_flipflop_08__01-single.wav",
+    "text": "Notice \u2014 we've built something that can store information.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2e4e1ff4c89664429d1ec53c9c05b33f7545875b4151c7d0b84d1f903531d275",
+    "duration_seconds": 3.59
+  },
+  {
+    "filename": "ui_3.1_flipflop_08__02-single.wav",
+    "text": "This loop is called a Flip-Flop: when the control input is low, it keeps the information.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ecb1857be25693c3f0c50f00bbafd4eeb287521a9d78cee74b7eaa35101fcf6c",
+    "duration_seconds": 6.2
+  },
+  {
+    "filename": "ui_3.1_flipflop_08__03-single.wav",
+    "text": "And when the control input is high, we can change the information through the second input.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "816d46f50e1311d5e54dcf924b738201a00c609e7359c5ec156d2cd7d6200796",
+    "duration_seconds": 5.59
+  },
+  {
+    "filename": "ui_3.1_flipflop_08__04-single.wav",
+    "text": "A Flip-Flop has 2 states: its output can be high or low.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9624f19188d46b60051f653dbc41dc95fd641adb5e2133bc9cd8196351808cb6",
+    "duration_seconds": 4.45
+  },
+  {
+    "filename": "ui_3.1_flipflop_08__05-single.wav",
+    "text": "So the information it stores is one bit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7cf2c322510d19739ae336786422e1676a11502f208795a544c335b13fbf5aa7",
+    "duration_seconds": 3.15
+  },
+  {
+    "filename": "ui_3.1_flipflop_08__06-single.wav",
+    "text": "While with all the cards so far we only talked about the inputs and outputs, with the Flip-Flop we can also change its state.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a8170b6c4375f06b1cc46b22e55128551c646be8e3bd6ea965e24d46a0f3fd34",
+    "duration_seconds": 8.11
+  },
+  {
+    "filename": "ui_3.1_flipflop_08__07-single.wav",
+    "text": "To change its state, we need to set its control input to 1.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1ec2a35ac2ac0f3b811810dd2ec57fb5e6c0eaa22b12899b499fcb346e1558df",
+    "duration_seconds": 4.01
+  },
+  {
+    "filename": "ui_3.1_flipflop_09__01-single.wav",
+    "text": "Note: when you create other cards, you can use the Flip-Flop, but if you create a loop yourself, make sure it always includes a Flip-Flop.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d89accbbc707e33f4b1200934a9e638a28985fb667314892962e110409fd5965",
+    "duration_seconds": 9.32
+  },
+  {
+    "filename": "ui_3.1_flipflop_09__02-single.wav",
+    "text": "Otherwise we'll have a mess, because different parts of a computer take different amounts of time to change their state, and they won't be in sync.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "485d17a388180c041243ce97eb3b62e9746090784aea5f6d5fc4318c0a02fc5e",
+    "duration_seconds": 8.5
+  },
+  {
+    "filename": "ui_3.1_flipflop_09__03-single.wav",
+    "text": "I'll make sure something goes over all the Flip-Flops and makes them work in time with each other.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2645f0c5ad7d8294ab8946caa82b86789af21a1e6e1c55732531a4f060584caa",
+    "duration_seconds": 5.01
+  }
+]
