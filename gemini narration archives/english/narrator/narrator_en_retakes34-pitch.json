@@ -1,0 +1,92 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes34.zip": {
+    "explain-1_005__07-single-retake-focused-34-a.wav": {
+      "frames": 132,
+      "p10": 135.6,
+      "median": 166.7,
+      "p90": 250.0,
+      "range_semitones": 10.6,
+      "voiced_high_ratio": 0.152
+    },
+    "solutions-1_039__01-single-retake-focused-34-a.wav": {
+      "frames": 94,
+      "p10": 134.0,
+      "median": 188.3,
+      "p90": 320.0,
+      "range_semitones": 15.1,
+      "voiced_high_ratio": 0.34
+    },
+    "solutions-1_041__01-single-retake-focused-34-a.wav": {
+      "frames": 154,
+      "p10": 148.1,
+      "median": 186.0,
+      "p90": 293.1,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.286
+    },
+    "solutions-1_044__01-single-retake-focused-34-a.wav": {
+      "frames": 170,
+      "p10": 166.3,
+      "median": 190.5,
+      "p90": 258.1,
+      "range_semitones": 7.6,
+      "voiced_high_ratio": 0.324
+    },
+    "solutions-1_057__01-single-retake-focused-34-a.wav": {
+      "frames": 256,
+      "p10": 145.5,
+      "median": 173.9,
+      "p90": 271.3,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.188
+    },
+    "solutions-4_046__01-single-retake-focused-34-a.wav": {
+      "frames": 69,
+      "p10": 153.8,
+      "median": 181.8,
+      "p90": 261.6,
+      "range_semitones": 9.2,
+      "voiced_high_ratio": 0.159
+    },
+    "solutions-5_049__01-single-retake-focused-34-a.wav": {
+      "frames": 39,
+      "p10": 150.4,
+      "median": 195.1,
+      "p90": 210.5,
+      "range_semitones": 5.8,
+      "voiced_high_ratio": 0.0
+    },
+    "tasks-11_029__01-single-retake-focused-34-a.wav": {
+      "frames": 45,
+      "p10": 155.1,
+      "median": 166.7,
+      "p90": 285.7,
+      "range_semitones": 10.6,
+      "voiced_high_ratio": 0.378
+    },
+    "tasks-11_056__01-single-retake-focused-34-a.wav": {
+      "frames": 45,
+      "p10": 173.9,
+      "median": 216.2,
+      "p90": 250.0,
+      "range_semitones": 6.3,
+      "voiced_high_ratio": 0.289
+    },
+    "tasks-8_007__01-single-retake-focused-34-a.wav": {
+      "frames": 103,
+      "p10": 137.9,
+      "median": 190.5,
+      "p90": 307.7,
+      "range_semitones": 13.9,
+      "voiced_high_ratio": 0.223
+    },
+    "supplement_015__01-single-retake-focused-34-a.wav": {
+      "frames": 47,
+      "p10": 156.9,
+      "median": 216.2,
+      "p90": 275.9,
+      "range_semitones": 9.8,
+      "voiced_high_ratio": 0.426
+    }
+  }
+}

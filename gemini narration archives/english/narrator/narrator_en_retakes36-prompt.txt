@@ -1,0 +1,33 @@
+Generate 8 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes36.zip in existing private narrator_en folder. Exact synthesis script only spoken; directions and reference not spoken. Use supplied Cont-pronunciation-reference.wav only to match the label pronunciation in the same Erinome voice. Reference is part of original game narration, no splicing. Verify count, link and SHA-256, preserve permissions and existing files.
+
+explain-1_005__07-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. Final plural /nændz/, like hands with initial N. Briefly preserve the D stop between N and voiced Z; do not omit it or speak letter Z. No pause or extra syllable.
+Exact synthesis script: You could also try to build it with the general method for building a card from a truth table, but that would take billions of nand-z.
+
+explain-2_003__05-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. Final plural /nændz/, like hands with initial N. Briefly preserve the D stop between N and voiced Z; do not omit it or speak letter Z. No pause or extra syllable.
+Exact synthesis script: You'll see that any calculation can be done with the right combination of nand-z.
+
+solutions-1_044__01-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. Match the pronunciation in the provided Erinome reference supplement_012 (Cont at approx 4.02–4.44 and 5.43–5.94 s). The label is one syllable /kɑnt/, clear nasal N and full short T closure before zero or next word. Keep the same voice and whole-sentence rhythm; do not copy/splice or read reference. Cont0 is Cont zero; pronounce the label exactly like the reference. Ensure all other words exact.
+Exact synthesis script: The first half — the two top bits — is exactly what the Cont zero you built already knows how to read, and it gives the three write outputs: D, A and *A.
+
+solutions-1_057__01-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. Match the pronunciation in the provided Erinome reference supplement_012 (Cont at approx 4.02–4.44 and 5.43–5.94 s). The label is one syllable /kɑnt/, clear nasal N and full short T closure before zero or next word. Keep the same voice and whole-sentence rhythm; do not copy/splice or read reference. Cont0 is Cont zero; pronounce the label exactly like the reference. Ensure all other words exact.
+Exact synthesis script: The two destination bits go to the Cont zero, and its three outputs are control inputs: one tells D to store, one tells A to store, and the third goes out of the card and tells the memory it is being written to.
+
+solutions-5_021__01-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. The label Out0 is two distinct spoken words out zero, not euro, not hero. Tiny natural boundary between out and zero, no extra vowel; number 1024 exact.
+Exact synthesis script: This time the number is 1024 — the address of out, zero.
+
+solutions-5_049__01-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. The T of write must be a clearly released /t/, not the voiced flap of ride. A very small linking boundary before it, not a dramatic stop. Natural ordinary pace; punctuation is pronunciation guidance only.
+Exact synthesis script: And we write, it out.
+
+tasks-11_056__01-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. Match the pronunciation in the provided Erinome reference supplement_012 (Cont at approx 4.02–4.44 and 5.43–5.94 s). The label is one syllable /kɑnt/, clear nasal N and full short T closure before zero or next word. Keep the same voice and whole-sentence rhythm; do not copy/splice or read reference. Cont0 is Cont zero; pronounce the label exactly like the reference. Ensure all other words exact.
+Exact synthesis script: Cont zero has 3 outputs that say:
+
+tasks-8_007__01-single-retake-focused-36-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, or unnecessary pauses; no extra words. Match the pronunciation in the provided Erinome reference supplement_012 (Cont at approx 4.02–4.44 and 5.43–5.94 s). The label is one syllable /kɑnt/, clear nasal N and full short T closure before zero or next word. Keep the same voice and whole-sentence rhythm; do not copy/splice or read reference. Cont0 is Cont zero; pronounce the label exactly like the reference. Ensure all other words exact.
+Exact synthesis script: Notice that the Cont needs more information than the Cont zero needed.

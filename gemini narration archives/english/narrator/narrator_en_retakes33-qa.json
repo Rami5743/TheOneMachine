@@ -1,0 +1,2344 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "narrator_en_retakes33.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/narrator_en/narrator_en_retakes33.zip",
+  "archive_sha256": "561a8d13d3eb75f987b0ed684ad92c08acd76bb9f2b94c2dfe5752d1924dc916",
+  "spec": "narrator_en_retakes33-generation.json",
+  "spec_sha256": "8f0ef4f71f6809719b5baf683e2c6a5f308b69dd2bff595d0c1d520974333826",
+  "expected_count": 9,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "solutions-5_021__01-single-retake-focused-33-a.wav",
+      "text": "This time the number is 1024 — the address of Out0.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_021"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "38ae63e243ef140943e79d881247c556395fea08bca4d714c025da7c9b65543d",
+      "bytes": 272204,
+      "metrics": {
+        "duration_seconds": 5.67,
+        "active_span_seconds": 5.34,
+        "active_seconds": 4.04,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.44,
+        "interior_silences": [
+          {
+            "start": 3.4,
+            "duration": 0.44
+          },
+          {
+            "start": 4.62,
+            "duration": 0.18
+          },
+          {
+            "start": 4.9,
+            "duration": 0.14
+          },
+          {
+            "start": 0.76,
+            "duration": 0.12
+          },
+          {
+            "start": 4.46,
+            "duration": 0.1
+          },
+          {
+            "start": 1.34,
+            "duration": 0.08
+          },
+          {
+            "start": 2.02,
+            "duration": 0.06
+          },
+          {
+            "start": 3.02,
+            "duration": 0.06
+          },
+          {
+            "start": 3.92,
+            "duration": 0.04
+          },
+          {
+            "start": 0.36,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -6.1198,
+        "rms_dbfs": -26.3174,
+        "speech_span_rms_dbfs": -26.0574,
+        "activity_threshold_dbfs": -44.6054,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 190.48,
+          "median": 222.22,
+          "p90": 274.94,
+          "p90_p10_semitones": 6.35,
+          "frames": 72,
+          "contour_approx": [
+            [
+              0.18,
+              216.22
+            ],
+            [
+              0.58,
+              266.67
+            ],
+            [
+              0.6,
+              275.86
+            ],
+            [
+              0.62,
+              285.71
+            ],
+            [
+              0.64,
+              285.71
+            ],
+            [
+              0.66,
+              285.71
+            ],
+            [
+              0.68,
+              285.71
+            ],
+            [
+              0.7,
+              296.3
+            ],
+            [
+              0.92,
+              205.13
+            ],
+            [
+              0.94,
+              205.13
+            ],
+            [
+              0.96,
+              205.13
+            ],
+            [
+              0.98,
+              205.13
+            ],
+            [
+              1.0,
+              200.0
+            ],
+            [
+              1.02,
+              195.12
+            ],
+            [
+              1.04,
+              205.13
+            ],
+            [
+              1.06,
+              200.0
+            ],
+            [
+              1.12,
+              205.13
+            ],
+            [
+              1.14,
+              210.53
+            ],
+            [
+              1.16,
+              216.22
+            ],
+            [
+              1.18,
+              222.22
+            ],
+            [
+              1.2,
+              222.22
+            ],
+            [
+              1.22,
+              242.42
+            ],
+            [
+              1.24,
+              242.42
+            ],
+            [
+              1.42,
+              250.0
+            ],
+            [
+              1.44,
+              242.42
+            ],
+            [
+              1.46,
+              235.29
+            ],
+            [
+              1.6,
+              93.02
+            ],
+            [
+              1.62,
+              186.05
+            ],
+            [
+              1.64,
+              181.82
+            ],
+            [
+              1.66,
+              177.78
+            ],
+            [
+              1.68,
+              173.91
+            ],
+            [
+              1.7,
+              177.78
+            ],
+            [
+              1.72,
+              190.48
+            ],
+            [
+              1.74,
+              190.48
+            ],
+            [
+              1.76,
+              190.48
+            ],
+            [
+              1.78,
+              200.0
+            ],
+            [
+              1.8,
+              205.13
+            ],
+            [
+              1.82,
+              216.22
+            ],
+            [
+              1.84,
+              228.57
+            ],
+            [
+              1.86,
+              242.42
+            ],
+            [
+              1.88,
+              258.06
+            ],
+            [
+              1.9,
+              266.67
+            ],
+            [
+              1.92,
+              275.86
+            ],
+            [
+              1.94,
+              275.86
+            ],
+            [
+              1.96,
+              266.67
+            ],
+            [
+              1.98,
+              266.67
+            ],
+            [
+              2.0,
+              258.06
+            ],
+            [
+              2.24,
+              235.29
+            ],
+            [
+              2.26,
+              235.29
+            ],
+            [
+              2.28,
+              235.29
+            ],
+            [
+              2.42,
+              235.29
+            ],
+            [
+              2.44,
+              235.29
+            ],
+            [
+              2.46,
+              235.29
+            ],
+            [
+              2.48,
+              235.29
+            ],
+            [
+              2.5,
+              235.29
+            ],
+            [
+              2.52,
+              228.57
+            ],
+            [
+              2.54,
+              228.57
+            ],
+            [
+              2.76,
+              216.22
+            ],
+            [
+              2.78,
+              210.53
+            ],
+            [
+              2.8,
+              205.13
+            ],
+            [
+              2.82,
+              205.13
+            ],
+            [
+              2.84,
+              205.13
+            ],
+            [
+              2.86,
+              205.13
+            ],
+            [
+              2.88,
+              210.53
+            ],
+            [
+              2.9,
+              216.22
+            ],
+            [
+              2.92,
+              222.22
+            ],
+            [
+              2.94,
+              222.22
+            ],
+            [
+              4.06,
+              205.13
+            ],
+            [
+              4.08,
+              216.22
+            ],
+            [
+              4.2,
+              250.0
+            ],
+            [
+              4.22,
+              250.0
+            ],
+            [
+              4.24,
+              250.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.3564356435643564,
+        "approx_words_per_second": 2.622
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "this",
+            "time",
+            "the",
+            "number",
+            "is",
+            "one",
+            "thousand",
+            "twenty",
+            "four",
+            "the",
+            "address",
+            "of",
+            "out",
+            "zero"
+          ],
+          "asr_tokens": [
+            "this",
+            "time",
+            "the",
+            "number",
+            "is",
+            "one",
+            "thousand",
+            "twenty",
+            "four",
+            "the",
+            "address",
+            "of",
+            "l",
+            "zero"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "out",
+              "asr": "l",
+              "pos": 12
+            }
+          ],
+          "transcript": "This time, the number is 1024, the address of L0.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.6000000000000005,
+              "avg_logprob": -0.31476598627427044,
+              "no_speech_prob": 0.0013896729797124863
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "this",
+            "time",
+            "the",
+            "number",
+            "is",
+            "one",
+            "thousand",
+            "twenty",
+            "four",
+            "the",
+            "address",
+            "of",
+            "out",
+            "zero"
+          ],
+          "asr_tokens": [
+            "this",
+            "time",
+            "the",
+            "number",
+            "is",
+            "one",
+            "thousand",
+            "twenty",
+            "four",
+            "the",
+            "address",
+            "of",
+            "outs",
+            "hero"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "out",
+              "asr": "outs",
+              "pos": 12
+            },
+            {
+              "kind": "substitute",
+              "expected": "zero",
+              "asr": "hero",
+              "pos": 13
+            }
+          ],
+          "transcript": "this time the number is one thousand twenty four the address of outs hero",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.36,
+              "start": 0.0,
+              "word": "this"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.78,
+              "start": 0.36,
+              "word": "time"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.99,
+              "start": 0.87,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.38,
+              "start": 0.99,
+              "word": "number"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.59,
+              "start": 1.41,
+              "word": "is"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.04,
+              "start": 1.59,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.58,
+              "start": 2.04,
+              "word": "thousand"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.0,
+              "start": 2.58,
+              "word": "twenty"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.48,
+              "start": 3.0,
+              "word": "four"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.96,
+              "start": 3.81,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.5,
+              "start": 3.96,
+              "word": "address"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.74,
+              "start": 4.53,
+              "word": "of"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.13,
+              "start": 4.8,
+              "word": "outs"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.58,
+              "start": 5.13,
+              "word": "hero"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "solutions-5_030__01-single-retake-focused-33-a.wav",
+      "text": "The first addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_030"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "4399b144435466bc50ded015fb7e96a3849dcf20ef77a41d207345497c09c6c8",
+      "bytes": 77804,
+      "metrics": {
+        "duration_seconds": 1.62,
+        "active_span_seconds": 1.28,
+        "active_seconds": 1.06,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.24,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 0.82,
+            "duration": 0.1
+          },
+          {
+            "start": 0.66,
+            "duration": 0.06
+          },
+          {
+            "start": 0.6,
+            "duration": 0.04
+          },
+          {
+            "start": 1.34,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -7.3117,
+        "rms_dbfs": -27.2839,
+        "speech_span_rms_dbfs": -26.2614,
+        "activity_threshold_dbfs": -46.3077,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 184.48,
+          "median": 216.22,
+          "p90": 233.95,
+          "p90_p10_semitones": 4.11,
+          "frames": 13,
+          "contour_approx": [
+            [
+              0.1,
+              235.29
+            ],
+            [
+              0.12,
+              228.57
+            ],
+            [
+              0.14,
+              216.22
+            ],
+            [
+              0.3,
+              222.22
+            ],
+            [
+              0.32,
+              216.22
+            ],
+            [
+              0.34,
+              205.13
+            ],
+            [
+              0.36,
+              195.12
+            ],
+            [
+              0.76,
+              205.13
+            ],
+            [
+              0.78,
+              205.13
+            ],
+            [
+              0.96,
+              181.82
+            ],
+            [
+              0.98,
+              177.78
+            ],
+            [
+              1.28,
+              228.57
+            ],
+            [
+              1.3,
+              235.29
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.24528301886792453,
+        "approx_words_per_second": 2.344
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "first",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "first",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the first edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.583602752004351,
+              "no_speech_prob": 0.025385640561580658
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "first",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "first",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the first edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.21,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.69,
+              "start": 0.21,
+              "word": "first"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.44,
+              "start": 0.72,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "solutions-5_031__01-single-retake-focused-33-a.wav",
+      "text": "The second addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_031"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "4b7bf2d90ff085695302781169d6f17473993c3edb0ef96f9ae3af0634619f6d",
+      "bytes": 70124,
+      "metrics": {
+        "duration_seconds": 1.46,
+        "active_span_seconds": 1.18,
+        "active_seconds": 0.88,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.14,
+        "interior_silences": [
+          {
+            "start": 0.56,
+            "duration": 0.14
+          },
+          {
+            "start": 0.78,
+            "duration": 0.12
+          },
+          {
+            "start": 0.38,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -1.5429,
+        "rms_dbfs": -20.0309,
+        "speech_span_rms_dbfs": -19.1073,
+        "activity_threshold_dbfs": -38.6823,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 178.99,
+          "median": 207.83,
+          "p90": 214.51,
+          "p90_p10_semitones": 3.13,
+          "frames": 14,
+          "contour_approx": [
+            [
+              0.1,
+              216.22
+            ],
+            [
+              0.12,
+              210.53
+            ],
+            [
+              0.32,
+              210.53
+            ],
+            [
+              0.34,
+              205.13
+            ],
+            [
+              0.36,
+              205.13
+            ],
+            [
+              0.44,
+              216.22
+            ],
+            [
+              0.46,
+              210.53
+            ],
+            [
+              0.48,
+              210.53
+            ],
+            [
+              0.5,
+              210.53
+            ],
+            [
+              0.74,
+              190.48
+            ],
+            [
+              0.76,
+              181.82
+            ],
+            [
+              0.92,
+              181.82
+            ],
+            [
+              0.94,
+              177.78
+            ],
+            [
+              0.96,
+              166.67
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.3181818181818182,
+        "approx_words_per_second": 2.542
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "second",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "second",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "The second edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6311093739100865,
+              "no_speech_prob": 0.03898066654801369
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "second",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "second",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the second edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.18,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.63,
+              "start": 0.18,
+              "word": "second"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.38,
+              "start": 0.69,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "solutions-5_032__01-single-retake-focused-33-a.wav",
+      "text": "The third addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_032"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "d7f1fffd89e19b84c57768fcaa09952194f4e412550137c5c08df7cf02f68b02",
+      "bytes": 80684,
+      "metrics": {
+        "duration_seconds": 1.68,
+        "active_span_seconds": 1.14,
+        "active_seconds": 1.02,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.44,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 0.22,
+            "duration": 0.1
+          },
+          {
+            "start": 0.78,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -5.7564,
+        "rms_dbfs": -22.0996,
+        "speech_span_rms_dbfs": -20.4161,
+        "activity_threshold_dbfs": -42.7694,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 168.59,
+          "median": 195.12,
+          "p90": 231.93,
+          "p90_p10_semitones": 5.52,
+          "frames": 26,
+          "contour_approx": [
+            [
+              0.12,
+              205.13
+            ],
+            [
+              0.14,
+              200.0
+            ],
+            [
+              0.16,
+              195.12
+            ],
+            [
+              0.18,
+              190.48
+            ],
+            [
+              0.36,
+              177.78
+            ],
+            [
+              0.38,
+              173.91
+            ],
+            [
+              0.4,
+              173.91
+            ],
+            [
+              0.42,
+              177.78
+            ],
+            [
+              0.44,
+              181.82
+            ],
+            [
+              0.46,
+              186.05
+            ],
+            [
+              0.52,
+              210.53
+            ],
+            [
+              0.54,
+              216.22
+            ],
+            [
+              0.7,
+              163.27
+            ],
+            [
+              0.72,
+              153.85
+            ],
+            [
+              0.74,
+              148.15
+            ],
+            [
+              1.02,
+              195.12
+            ],
+            [
+              1.04,
+              190.48
+            ],
+            [
+              1.06,
+              190.48
+            ],
+            [
+              1.08,
+              195.12
+            ],
+            [
+              1.1,
+              200.0
+            ],
+            [
+              1.12,
+              210.53
+            ],
+            [
+              1.14,
+              216.22
+            ],
+            [
+              1.16,
+              228.57
+            ],
+            [
+              1.18,
+              235.29
+            ],
+            [
+              1.2,
+              242.42
+            ],
+            [
+              1.22,
+              242.42
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5098039215686274,
+        "approx_words_per_second": 2.632
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "third",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "third",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "The third edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5844710724694389,
+              "no_speech_prob": 0.010152047500014305
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "third",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "third",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the third edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.21,
+              "start": 0.06,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.66,
+              "start": 0.21,
+              "word": "third"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.29,
+              "start": 0.66,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "solutions-5_033__01-single-retake-focused-33-a.wav",
+      "text": "The fourth addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_033"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "43611dc403bc3341f9e9f1e589a04b09b927359eaf211f7b82d592274482bc63",
+      "bytes": 75884,
+      "metrics": {
+        "duration_seconds": 1.58,
+        "active_span_seconds": 1.2,
+        "active_seconds": 1.1,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.28,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.72,
+            "duration": 0.06
+          },
+          {
+            "start": 0.88,
+            "duration": 0.02
+          },
+          {
+            "start": 1.22,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -5.9372,
+        "rms_dbfs": -23.1361,
+        "speech_span_rms_dbfs": -21.9421,
+        "activity_threshold_dbfs": -42.3917,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 164.63,
+          "median": 170.21,
+          "p90": 198.05,
+          "p90_p10_semitones": 3.2,
+          "frames": 15,
+          "contour_approx": [
+            [
+              0.12,
+              173.91
+            ],
+            [
+              0.14,
+              163.27
+            ],
+            [
+              0.36,
+              170.21
+            ],
+            [
+              0.38,
+              166.67
+            ],
+            [
+              0.4,
+              166.67
+            ],
+            [
+              0.42,
+              166.67
+            ],
+            [
+              0.44,
+              170.21
+            ],
+            [
+              0.46,
+              177.78
+            ],
+            [
+              0.48,
+              195.12
+            ],
+            [
+              0.5,
+              205.13
+            ],
+            [
+              0.52,
+              200.0
+            ],
+            [
+              0.78,
+              173.91
+            ],
+            [
+              0.8,
+              166.67
+            ],
+            [
+              0.94,
+              133.33
+            ],
+            [
+              1.28,
+              173.91
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.2727272727272727,
+        "approx_words_per_second": 2.5
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "fourth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "fourth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "The fourth edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5745489427021572,
+              "no_speech_prob": 0.03556361049413681
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "fourth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "fourth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the fourth edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.21,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.72,
+              "start": 0.21,
+              "word": "fourth"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 0.75,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "solutions-5_034__01-single-retake-focused-33-a.wav",
+      "text": "The fifth addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_034"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "b2822189fbb9a39fa0a0586ea4f9be5aa5577475bc090355c974acc21ab5554b",
+      "bytes": 80684,
+      "metrics": {
+        "duration_seconds": 1.68,
+        "active_span_seconds": 1.34,
+        "active_seconds": 1.02,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.24,
+        "longest_interior_silence_seconds": 0.14,
+        "interior_silences": [
+          {
+            "start": 0.76,
+            "duration": 0.14
+          },
+          {
+            "start": 0.24,
+            "duration": 0.12
+          },
+          {
+            "start": 0.62,
+            "duration": 0.04
+          },
+          {
+            "start": 1.02,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.7146,
+        "rms_dbfs": -18.5198,
+        "speech_span_rms_dbfs": -17.538,
+        "activity_threshold_dbfs": -37.5047,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 152.98,
+          "median": 222.22,
+          "p90": 282.67,
+          "p90_p10_semitones": 10.63,
+          "frames": 18,
+          "contour_approx": [
+            [
+              0.12,
+              228.57
+            ],
+            [
+              0.14,
+              222.22
+            ],
+            [
+              0.16,
+              222.22
+            ],
+            [
+              0.18,
+              222.22
+            ],
+            [
+              0.38,
+              216.22
+            ],
+            [
+              0.4,
+              210.53
+            ],
+            [
+              0.42,
+              228.57
+            ],
+            [
+              0.44,
+              250.0
+            ],
+            [
+              0.46,
+              258.06
+            ],
+            [
+              0.48,
+              266.67
+            ],
+            [
+              0.7,
+              320.0
+            ],
+            [
+              0.72,
+              320.0
+            ],
+            [
+              0.92,
+              195.12
+            ],
+            [
+              0.94,
+              186.05
+            ],
+            [
+              0.96,
+              156.86
+            ],
+            [
+              0.98,
+              153.85
+            ],
+            [
+              1.06,
+              150.94
+            ],
+            [
+              1.08,
+              148.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.35294117647058826,
+        "approx_words_per_second": 2.239
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "fifth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "fifth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "The 5th edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.601999081671238,
+              "no_speech_prob": 0.010133299045264721
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "fifth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "fifth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the fifth edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.21,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.75,
+              "start": 0.21,
+              "word": "fifth"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.56,
+              "start": 0.9,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "solutions-5_035__01-single-retake-focused-33-a.wav",
+      "text": "The sixth addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_035"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "01c449fb35133500f5d2adf14631d5ec685c372fe75a646c15fb7c9bed1f093a",
+      "bytes": 70604,
+      "metrics": {
+        "duration_seconds": 1.47,
+        "active_span_seconds": 1.16,
+        "active_seconds": 0.96,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 0.76,
+            "duration": 0.08
+          },
+          {
+            "start": 0.44,
+            "duration": 0.06
+          },
+          {
+            "start": 0.66,
+            "duration": 0.04
+          },
+          {
+            "start": 0.6,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -3.887,
+        "rms_dbfs": -22.73,
+        "speech_span_rms_dbfs": -21.7029,
+        "activity_threshold_dbfs": -42.586,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 203.08,
+          "median": 250.0,
+          "p90": 285.71,
+          "p90_p10_semitones": 5.91,
+          "frames": 17,
+          "contour_approx": [
+            [
+              0.12,
+              210.53
+            ],
+            [
+              0.14,
+              205.13
+            ],
+            [
+              0.34,
+              242.42
+            ],
+            [
+              0.36,
+              250.0
+            ],
+            [
+              0.38,
+              266.67
+            ],
+            [
+              0.4,
+              275.86
+            ],
+            [
+              0.72,
+              222.22
+            ],
+            [
+              0.86,
+              200.0
+            ],
+            [
+              0.88,
+              200.0
+            ],
+            [
+              0.9,
+              210.53
+            ],
+            [
+              0.92,
+              222.22
+            ],
+            [
+              1.1,
+              275.86
+            ],
+            [
+              1.12,
+              275.86
+            ],
+            [
+              1.14,
+              285.71
+            ],
+            [
+              1.16,
+              285.71
+            ],
+            [
+              1.18,
+              285.71
+            ],
+            [
+              1.2,
+              296.3
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.3541666666666667,
+        "approx_words_per_second": 2.586
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "sixth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "sixth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "The sixth edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6283149208341327,
+              "no_speech_prob": 0.028548475354909897
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "sixth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "sixth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the sixth edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.21,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.66,
+              "start": 0.21,
+              "word": "sixth"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.38,
+              "start": 0.69,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "solutions-5_036__01-single-retake-focused-33-a.wav",
+      "text": "The seventh addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_036"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "37b2901be84d6eed670e208d1b31fd7d1db38920d1724b9836d3e97bbfa077bc",
+      "bytes": 75884,
+      "metrics": {
+        "duration_seconds": 1.58,
+        "active_span_seconds": 1.16,
+        "active_seconds": 0.98,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.32,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.44,
+            "duration": 0.06
+          },
+          {
+            "start": 0.84,
+            "duration": 0.06
+          },
+          {
+            "start": 0.64,
+            "duration": 0.04
+          },
+          {
+            "start": 0.74,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -6.885,
+        "rms_dbfs": -22.4314,
+        "speech_span_rms_dbfs": -21.091,
+        "activity_threshold_dbfs": -40.3759,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 166.67,
+          "median": 235.29,
+          "p90": 266.67,
+          "p90_p10_semitones": 8.14,
+          "frames": 21,
+          "contour_approx": [
+            [
+              0.1,
+              242.42
+            ],
+            [
+              0.12,
+              228.57
+            ],
+            [
+              0.34,
+              186.05
+            ],
+            [
+              0.36,
+              173.91
+            ],
+            [
+              0.38,
+              89.89
+            ],
+            [
+              0.4,
+              181.82
+            ],
+            [
+              0.42,
+              177.78
+            ],
+            [
+              0.5,
+              235.29
+            ],
+            [
+              0.52,
+              242.42
+            ],
+            [
+              0.54,
+              258.06
+            ],
+            [
+              0.56,
+              266.67
+            ],
+            [
+              0.58,
+              266.67
+            ],
+            [
+              0.6,
+              275.86
+            ],
+            [
+              0.72,
+              333.33
+            ],
+            [
+              0.82,
+              160.0
+            ],
+            [
+              0.92,
+              170.21
+            ],
+            [
+              0.94,
+              166.67
+            ],
+            [
+              0.96,
+              166.67
+            ],
+            [
+              1.2,
+              250.0
+            ],
+            [
+              1.22,
+              242.42
+            ],
+            [
+              1.24,
+              235.29
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.42857142857142855,
+        "approx_words_per_second": 2.586
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "seventh",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "seventh",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "The seventh edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5597098384584699,
+              "no_speech_prob": 0.015614566393196583
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "seventh",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "seventh",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the seventh edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.18,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.75,
+              "start": 0.18,
+              "word": "seventh"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.44,
+              "start": 0.78,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "solutions-5_037__01-single-retake-focused-33-a.wav",
+      "text": "The eighth addition.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "solutions-5",
+      "route_ids": [
+        "solutions-5_037"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "8cdec66649519f2aa75143e7213d07d3f2fefc26ccfcdbab4a02b42308374f57",
+      "bytes": 75404,
+      "metrics": {
+        "duration_seconds": 1.57,
+        "active_span_seconds": 1.22,
+        "active_seconds": 1.02,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.25,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.24,
+            "duration": 0.06
+          },
+          {
+            "start": 0.54,
+            "duration": 0.06
+          },
+          {
+            "start": 0.7,
+            "duration": 0.04
+          },
+          {
+            "start": 0.86,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -4.9454,
+        "rms_dbfs": -21.8077,
+        "speech_span_rms_dbfs": -20.7133,
+        "activity_threshold_dbfs": -42.2695,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 155.96,
+          "median": 190.58,
+          "p90": 226.14,
+          "p90_p10_semitones": 6.43,
+          "frames": 18,
+          "contour_approx": [
+            [
+              0.12,
+              200.0
+            ],
+            [
+              0.14,
+              195.12
+            ],
+            [
+              0.16,
+              186.05
+            ],
+            [
+              0.34,
+              195.12
+            ],
+            [
+              0.36,
+              186.05
+            ],
+            [
+              0.38,
+              186.05
+            ],
+            [
+              0.4,
+              195.12
+            ],
+            [
+              0.42,
+              200.0
+            ],
+            [
+              0.44,
+              210.53
+            ],
+            [
+              0.46,
+              222.22
+            ],
+            [
+              0.48,
+              235.29
+            ],
+            [
+              0.5,
+              235.29
+            ],
+            [
+              0.74,
+              177.78
+            ],
+            [
+              0.76,
+              173.91
+            ],
+            [
+              0.78,
+              170.21
+            ],
+            [
+              0.82,
+              153.85
+            ],
+            [
+              0.92,
+              156.86
+            ],
+            [
+              0.94,
+              153.85
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.35294117647058826,
+        "approx_words_per_second": 2.459
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "eighth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "eighth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "The 8th edition.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5643531307578087,
+              "no_speech_prob": 0.020429328083992004
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "the",
+            "eighth",
+            "addition"
+          ],
+          "asr_tokens": [
+            "the",
+            "eighth",
+            "edition"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "addition",
+              "asr": "edition",
+              "pos": 2
+            }
+          ],
+          "transcript": "the eighth edition",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.27,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.69,
+              "start": 0.33,
+              "word": "eighth"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 0.75,
+              "word": "edition"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 9,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 1,
+    "candidate": 8
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "solutions-5_030__01-single-retake-focused-33-a.wav",
+    "solutions-5_031__01-single-retake-focused-33-a.wav",
+    "solutions-5_032__01-single-retake-focused-33-a.wav",
+    "solutions-5_033__01-single-retake-focused-33-a.wav",
+    "solutions-5_034__01-single-retake-focused-33-a.wav",
+    "solutions-5_035__01-single-retake-focused-33-a.wav",
+    "solutions-5_036__01-single-retake-focused-33-a.wav",
+    "solutions-5_037__01-single-retake-focused-33-a.wav"
+  ],
+  "uncertain": [
+    "solutions-5_021__01-single-retake-focused-33-a.wav"
+  ]
+}
