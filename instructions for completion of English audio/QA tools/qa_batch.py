@@ -4,8 +4,11 @@ import argparse, collections, difflib, hashlib, io, json, math, os, pathlib, re,
 import numpy as np
 P=pathlib.Path
 def read_json(path): return json.loads(P(path).read_text(encoding='utf8'))
+def _json_scalar(obj):
+ if isinstance(obj,np.generic):return obj.item()
+ raise TypeError(f'Object of type {type(obj).__name__} is not JSON serializable')
 def write_json(path,obj):
- p=P(path);p.parent.mkdir(parents=True,exist_ok=True);t=p.with_suffix(p.suffix+'.tmp');t.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf8');t.replace(p)
+ p=P(path);p.parent.mkdir(parents=True,exist_ok=True);t=p.with_suffix(p.suffix+'.tmp');t.write_text(json.dumps(obj,ensure_ascii=False,indent=2,default=_json_scalar)+'\n',encoding='utf8');t.replace(p)
 def sha(data):return hashlib.sha256(data).hexdigest()
 def spec_rows(o):
  if isinstance(o,list):return o

@@ -11,6 +11,7 @@ def ortho(s,expected):
  for name,variants in {'szilard':'szilard|silard|sillard|zilard|zalard|salard|zillard|selard|zelard|seelard','klara':'klara|clara','turing':'turing|turring|touring','livesay':'livesay|livesey|livsay|libsay|livease|livese|live say'}.items():
   if re.search(r'\b'+name+r'\b',expected.lower()):s=re.sub(r'\b(?:'+variants+r')\b',name,s)
  # ASR typography and exact homophones in named game labels do not establish an audio error.
+ if re.search(r'\bits beginning\b',expected,re.I):s=re.sub(r"\bit['’]s beginning\b",'its beginning',s)
  if re.search(r"\bquotient['’]s\b",expected,re.I):s=re.sub(r'\bquotients\b',"quotient's",s)
  if re.search(r'\boverwrote\b',expected,re.I):s=re.sub(r'\bover[ -]wrote\b','overwrote',s)
  if re.search(r'\binto D\b',expected):s=re.sub(r'\bin to d\b','into d',s)
