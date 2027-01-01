@@ -1,0 +1,218 @@
+[
+  {
+    "filename": "121_2.5_trust-her__01-single.wav",
+    "text": "You can trust her.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e5aad31cfa8d51984d9a9da1ffb459daf5a819410b213522d5e9bd8d2749adfe",
+    "duration_seconds": 1.24
+  },
+  {
+    "filename": "121_2.5_trust-her__02-single.wav",
+    "text": "She won't ask you what you're doing here, and don't you tell her.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "14f194b5a6cde001c2b3af719ee266e8a83ad2e9bcb2ee1cfa6a6af0df72d4d8",
+    "duration_seconds": 3.3
+  },
+  {
+    "filename": "122_2.5_manage-alone__01-single.wav",
+    "text": "Try to manage without help, so that as few people as possible see you",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "aa1a547e30d7c25f5fcbf1dffd786b2100bb18eed6b65e66e645d5e4e2bce58e",
+    "duration_seconds": 3.87
+  },
+  {
+    "filename": "124_2.5_bits-1__01-single.wav",
+    "text": "Excellent, I see you've understood the principle.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "55216494ed3ebf134d00b17d6a497b05ee3d7fbe7166f5cc707c38881de840b5",
+    "duration_seconds": 2.37
+  },
+  {
+    "filename": "124_2.5_bits-1__02-single.wav",
+    "text": "Now we need to teach it to our computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "35e904750526eb88d10cc2f2c6548d7f539308e69a272d4b20f6037e65dc5783",
+    "duration_seconds": 3.16
+  },
+  {
+    "filename": "124_2.5_bits-1__03-single.wav",
+    "text": "We can represent numbers using a sequence of bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0c2d59c489e95492acba40bf5c5a029a12064a327961096d8c1d0532fabeb794",
+    "duration_seconds": 3.6
+  },
+  {
+    "filename": "124_2.5_bits-1__04-single.wav",
+    "text": "If we want to build a card that performs an operation on numbers, we'll feed it buses that represent numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "065eb91016061306a8659535baddc9900ad936608178b3cde25e86e49ff36357",
+    "duration_seconds": 7.28
+  },
+  {
+    "filename": "124_2.5_bits-1__05-single.wav",
+    "text": "A bus 4 bits wide can represent a 4-digit number in binary.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "251dac3075624741f3d2dd244fb066aa6a1acf29acb0393f1981fb9678d97e6a",
+    "duration_seconds": 5.4
+  },
+  {
+    "filename": "124_2.5_bits-1__06-single.wav",
+    "text": "I'm not sure that's enough for us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "913b2406960e69fe49bf7581dc0bd6ad5b48f90df5feb0ba1fbb4ca23f0a255b",
+    "duration_seconds": 2.29
+  },
+  {
+    "filename": "124_2.5_bits-1__07-single.wav",
+    "text": "What's the largest number that can be represented this way?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "56dd6814c76cf0fb2cd2631fbb514165019e77ef749ef7b6edcd74d26fac7965",
+    "duration_seconds": 3.31
+  },
+  {
+    "filename": "125_2.5_bits-2__01-single.wav",
+    "text": "Right.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "abd4b298241b8f01f40d715486b93f4cf304d3482a1b85ee6e1635c5be313ee9",
+    "duration_seconds": 0.57
+  },
+  {
+    "filename": "125_2.5_bits-2__02-single.wav",
+    "text": "The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b38dd9c45171b88548ee9f7e9c12a07c718d593b7b06b7cbde7d927aa5d9dc49",
+    "duration_seconds": 7.29
+  },
+  {
+    "filename": "125_2.5_bits-2__03-single.wav",
+    "text": "So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "67ecf85bf97a5ce0706b491775577d05c319a0f871dda3aaaa6012ad845f32f5",
+    "duration_seconds": 8.24
+  },
+  {
+    "filename": "126_2.5_bits-3__01-single.wav",
+    "text": "That's really not enough for us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b1bda0dcae81a19ca76cc49ee7a39ea178fb4b2360bba6ee54fd790f5ee262c2",
+    "duration_seconds": 2.22
+  },
+  {
+    "filename": "126_2.5_bits-3__02-single.wav",
+    "text": "Sometimes we need numbers in the tens of thousands.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "408d9587a790013f4917c8b7c90b2eb15377ff09daae7b807f35d1db63cc8c21",
+    "duration_seconds": 3.07
+  },
+  {
+    "filename": "126_2.5_bits-3__03-single.wav",
+    "text": "I suppose numbers up to 50,000 will be enough for us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7a02fa8d7bb124ccd47cdf4b14ca3d29b884821713e6f964c5d714ea2391d165",
+    "duration_seconds": 3.62
+  },
+  {
+    "filename": "126_2.5_bits-3__04-single.wav",
+    "text": "How many bits will we need for that?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "131856ce35f4f710720439829da5954c464648c60eb2cd3ffe431fd83e299095",
+    "duration_seconds": 1.78
+  },
+  {
+    "filename": "127_2.5_bits-4__01-single.wav",
+    "text": "Right.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d7befa6668f61e6a1fd80f5c9c3f9a9178c82d8bab15d70dba04191d676fa328",
+    "duration_seconds": 0.57
+  },
+  {
+    "filename": "127_2.5_bits-4__02-single.wav",
+    "text": "With 10 bits you can represent 1024 numbers, which is about 1000.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "570c2adfc081bedc761600117a57e3d993d7ae8fd8c6b41583528038c7d72de4",
+    "duration_seconds": 6.47
+  },
+  {
+    "filename": "127_2.5_bits-4__03-single.wav",
+    "text": "After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1ee8679c23d5ecfbf5c29b59bacbd174e688daffea6b4a9619d2711e3067c5ab",
+    "duration_seconds": 9.94
+  },
+  {
+    "filename": "127_2.5_bits-4__04-single.wav",
+    "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8e9e28dadce8d4cc75367eabe74f1e94c85309fa63e82ccc1e56586ad42d6227",
+    "duration_seconds": 6.78
+  },
+  {
+    "filename": "128_2.5_bits-5__01-single.wav",
+    "text": "When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "aa9103414874157b434c76447d6889e9485dc762f8ab3f0717df3c49198a7793",
+    "duration_seconds": 9.09
+  },
+  {
+    "filename": "128_2.5_bits-5__02-single.wav",
+    "text": "You can do this in decimal too.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a0b41d95f85743b1b104e1e05ad915f50da78ae5bdaebc6fd360e7129ae2841d",
+    "duration_seconds": 1.88
+  },
+  {
+    "filename": "128_2.5_bits-5__03-single.wav",
+    "text": "For example, writing zero thirty-two instead of thirty-two.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2ba6ad7923f634a062c7c332c7fb43847eb1d9f230366ad3cfd26d88cd9b1aa9",
+    "duration_seconds": 4.87
+  },
+  {
+    "filename": "128_2.5_bits-5__04-single.wav",
+    "text": "In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "749eac039b058486514e52f100f76610a8295f1431ed8a9b6e7408179e54fa36",
+    "duration_seconds": 15.15
+  },
+  {
+    "filename": "128_2.5_bits-5__05-single.wav",
+    "text": "So we set the number of digits in advance and write 0 in the digits we don't need.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f42fe5ebddba1530db4a12be680b9e8958d5fcab56608cf623fe0c3e00d17b9c",
+    "duration_seconds": 5.63
+  },
+  {
+    "filename": "128_2.5_bits-5__06-single.wav",
+    "text": "We're also careful never to go beyond the number of digits we set.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2d4547ae1a83158419ec1bff9271cc2183c153ea7ec965913d8d74cdd90e88a0",
+    "duration_seconds": 4.65
+  }
+]
