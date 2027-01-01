@@ -1,0 +1,65 @@
+[
+  {
+    "id": "117_2.5_binary-2__03-single-retake-a",
+    "filename": "117_2.5_binary-2__03-single-retake-a.wav",
+    "text": "When you write in binary, the rightmost digit is the ones digit (just like in decimal).",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "117_2.5_binary-2"
+    ],
+    "direction": "Long explanation: use moderate pedagogical rhythm, pause at logical boundaries, keep parallels between binary and decimal. Read standalone numbers as quantities and explicit binary digit strings digit by digit. No excitement at examples. Articulate these expected words distinctly in their ordinary connected phrase: write. Do not substitute the mistranscribed words ride. Independent natural first take.",
+    "whole_utterance": "The way of writing numbers with bits is called the binary system: writing in base 2. It's similar to the decimal system you know, but the base is 2 instead of 10. When you write in binary, the rightmost digit is the ones digit (just like in decimal). The next digit from the right is the twos digit, after it the fours digit, then the eights digit, and so on (doubling each time). Each digit is really a bit (it can only be 0 or 1). For example, the number one-zero-one in binary is 5: the rightmost 1 stands for 1, the 0 after it stands for 0 times 2 (which is 0), and the 1 after that stands for 4. Another example is the number one-one-one, which is the largest three-digit number in binary. It's actually the number 1 plus 2 plus 4, which equals 7. To write 8 you need another digit: one-zero-zero-zero. In general, each digit counts 2 times as much as the digit before it, just as in decimal each digit counts 10 times as much as the digit before it.",
+    "preceding_context": "Von Neumann: I need to tell you how calculating machines work with numbers. It's not convenient to work with digits. We prefer to work with bits. A bit has only two options: 0 and 1. So with one bit you can only write those numbers. If we want to write 2, we'll need another bit. Just like when we use digits, we need another digit for numbers bigger than 9.",
+    "following_context": "Von Neumann: To show that we're writing a number in binary, we add a small 2 at the bottom of the number. For example, one-one-zero in binary equals 6.",
+    "sentence_before": "It's similar to the decimal system you know, but the base is 2 instead of 10.",
+    "sentence_after": "The next digit from the right is the twos digit, after it the fours digit, then the eights digit, and so on (doubling each time).",
+    "sentence_direction": "Long explanation: use moderate pedagogical rhythm, pause at logical boundaries, keep parallels between binary and decimal. Read standalone numbers as quantities and explicit binary digit strings digit by digit. No excitement at examples.",
+    "original_filename": "117_2.5_binary-2__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['write']; recognized ['ride']. base.en: \"When you ride in binary, the rightmost digit is the one's digit, just like in decimal.\"; tiny.en: \"When you ride in binary, the rightmost digit is the one's digit, just like in decimal.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "119_2.5_workshop-vn__02-single-retake-a",
+    "filename": "119_2.5_workshop-vn__02-single-retake-a.wav",
+    "text": "Before you teach the computer to work with the binary system, you'd better get to know it well yourself.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "119_2.5_workshop-vn"
+    ],
+    "direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh. Articulate these expected words distinctly in their ordinary connected phrase: the. Do not substitute the mistranscribed words a. Independent natural first take.",
+    "whole_utterance": "Here are some exercises on the binary system. Before you teach the computer to work with the binary system, you'd better get to know it well yourself. I'm going to meet Niels Bohr now. He came from England. Lucky he managed to get out of Denmark at the last minute.",
+    "preceding_context": "Von Neumann: To show that we're writing a number in binary, we add a small 2 at the bottom of the number. For example, one-one-zero in binary equals 6.",
+    "following_context": "Von Neumann: If you get stuck, you can go to Naomi Livesay in the next room. She's in charge of training our computers. She'll be able to help you.",
+    "sentence_before": "Here are some exercises on the binary system.",
+    "sentence_after": "I'm going to meet Niels Bohr now.",
+    "sentence_direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh.",
+    "original_filename": "119_2.5_workshop-vn__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['the']; recognized ['a']. base.en: \"Before you teach the computer to work with a binary system, you'd better get to know it well yourself.\"; tiny.en: \"Before you teach the computer to work with a binary system, you'd better get to know it well yourself.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "119_2.5_workshop-vn__03-single-retake-a",
+    "filename": "119_2.5_workshop-vn__03-single-retake-a.wav",
+    "text": "I'm going to meet Niels Bohr now.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "119_2.5_workshop-vn"
+    ],
+    "direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh. Read the full phrase 'going to meet' naturally, without replacing it with 'gonna meet'. Pronounce the Danish physicist Niels Bohr as NEELS BOR (the ending of Bohr sounds like 'bore', not 'boy'); do not read the phonetic guide itself. Independent natural first take.",
+    "whole_utterance": "Here are some exercises on the binary system. Before you teach the computer to work with the binary system, you'd better get to know it well yourself. I'm going to meet Niels Bohr now. He came from England. Lucky he managed to get out of Denmark at the last minute.",
+    "preceding_context": "Von Neumann: To show that we're writing a number in binary, we add a small 2 at the bottom of the number. For example, one-one-zero in binary equals 6.",
+    "following_context": "Von Neumann: If you get stuck, you can go to Naomi Livesay in the next room. She's in charge of training our computers. She'll be able to help you.",
+    "sentence_before": "Before you teach the computer to work with the binary system, you'd better get to know it well yourself.",
+    "sentence_after": "He came from England.",
+    "sentence_direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh.",
+    "original_filename": "119_2.5_workshop-vn__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['bohr', 'going', 'niels', 'to']; recognized ['bore', 'boy', 'gonna', \"neil's\"]. base.en: \"I'm going to meet Neil's boy now.\"; tiny.en: \"I'm gonna meet Neil's bore now.\" No corroborated signal/timing defect."
+  }
+]
