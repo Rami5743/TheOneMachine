@@ -1,0 +1,76 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes32.zip": {
+    "solutions-1_039__01-single-retake-focused-32-a.wav": {
+      "frames": 84,
+      "p10": 166.7,
+      "median": 205.1,
+      "p90": 296.3,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.262
+    },
+    "solutions-1_039__01-single-retake-focused-32-b.wav": {
+      "frames": 84,
+      "p10": 157.8,
+      "median": 210.5,
+      "p90": 285.7,
+      "range_semitones": 10.3,
+      "voiced_high_ratio": 0.286
+    },
+    "solutions-1_041__01-single-retake-focused-32-a.wav": {
+      "frames": 166,
+      "p10": 144.2,
+      "median": 200.0,
+      "p90": 320.0,
+      "range_semitones": 13.8,
+      "voiced_high_ratio": 0.428
+    },
+    "solutions-1_041__01-single-retake-focused-32-b.wav": {
+      "frames": 153,
+      "p10": 135.8,
+      "median": 195.1,
+      "p90": 266.7,
+      "range_semitones": 11.7,
+      "voiced_high_ratio": 0.294
+    },
+    "solutions-4_048__02-single-retake-focused-32-a.wav": {
+      "frames": 97,
+      "p10": 158.7,
+      "median": 216.2,
+      "p90": 285.7,
+      "range_semitones": 10.2,
+      "voiced_high_ratio": 0.402
+    },
+    "tasks-11_029__01-single-retake-focused-32-a.wav": {
+      "frames": 33,
+      "p10": 137.9,
+      "median": 190.5,
+      "p90": 256.5,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.273
+    },
+    "tasks-11_029__01-single-retake-focused-32-b.wav": {
+      "frames": 35,
+      "p10": 140.4,
+      "median": 190.5,
+      "p90": 296.3,
+      "range_semitones": 12.9,
+      "voiced_high_ratio": 0.314
+    },
+    "tasks-8_007__01-single-retake-focused-32-a.wav": {
+      "frames": 94,
+      "p10": 129.7,
+      "median": 170.2,
+      "p90": 235.3,
+      "range_semitones": 10.3,
+      "voiced_high_ratio": 0.117
+    },
+    "tasks-8_007__01-single-retake-focused-32-b.wav": {
+      "frames": 91,
+      "p10": 142.9,
+      "median": 186.0,
+      "p90": 266.7,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.154
+    }
+  }
+}

@@ -1,0 +1,45 @@
+Generate 11 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes34.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken; directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+explain-1_005__07-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. NAND ends with both N and D, plural is /nændz/ like hands with initial N. Do not say nans; finish the D before Z.
+Exact synthesis script: You could also try to build it with the general method for building a card from a truth table, but that would take billions of nandz.
+
+solutions-1_039__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The named component is a coined one-syllable word /kɑnt/, rhymes with font except first consonant is K. Short open back AH vowel, fully audible nasal N before a crisp final T. No diphthong (not count), no vowel /æ/ (not can't), no added syllable or spelled letter. Zero is separate. The apostrophe is just phonetic guidance. All other wording exact.
+Exact synthesis script: The second difference: instead of cahn't zero, a cahn't sits here, and it gets all four bits.
+
+solutions-1_041__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The named component is a coined one-syllable word /kɑnt/, rhymes with font except first consonant is K. Short open back AH vowel, fully audible nasal N before a crisp final T. No diphthong (not count), no vowel /æ/ (not can't), no added syllable or spelled letter. Zero is separate. The apostrophe is just phonetic guidance. All other wording exact.
+Exact synthesis script: And the last difference: instead of PC0, a PC sits here, and the fourth output of the cahn't — the one that says whether to jump — is its control input.
+
+solutions-1_044__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The named component is a coined one-syllable word /kɑnt/, rhymes with font except first consonant is K. Short open back AH vowel, fully audible nasal N before a crisp final T. No diphthong (not count), no vowel /æ/ (not can't), no added syllable or spelled letter. Zero is separate. The apostrophe is just phonetic guidance. All other wording exact.
+Exact synthesis script: The first half — the two top bits — is exactly what the cahn't zero you built already knows how to read, and it gives the three write outputs: D, A and *A.
+
+solutions-1_057__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The named component is a coined one-syllable word /kɑnt/, rhymes with font except first consonant is K. Short open back AH vowel, fully audible nasal N before a crisp final T. No diphthong (not count), no vowel /æ/ (not can't), no added syllable or spelled letter. Zero is separate. The apostrophe is just phonetic guidance. All other wording exact.
+Exact synthesis script: The two destination bits go to the cahn't zero, and its three outputs are control inputs: one tells D to store, one tells A to store, and the third goes out of the card and tells the memory it is being written to.
+
+solutions-4_046__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. Pronounce dee-mucks-iz, as in muck plus s and iz, with short /ʌ/, crisp ks and plural ending. Never max.
+Exact synthesis script: The four outputs of the last two dee-mucks-iz are the four outputs of the card.
+
+solutions-5_049__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The word write with the T clear (not ride). A slight linking boundary before it, no artificial pause. Keep everything natural.
+Exact synthesis script: And we write it out.
+
+tasks-11_029__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The named component is a coined one-syllable word /kɑnt/, rhymes with font except first consonant is K. Short open back AH vowel, fully audible nasal N before a crisp final T. No diphthong (not count), no vowel /æ/ (not can't), no added syllable or spelled letter. Zero is separate. The apostrophe is just phonetic guidance. All other wording exact.
+Exact synthesis script: cahn't has 4 outputs that say:
+
+tasks-11_056__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The named component is a coined one-syllable word /kɑnt/, rhymes with font except first consonant is K. Short open back AH vowel, fully audible nasal N before a crisp final T. No diphthong (not count), no vowel /æ/ (not can't), no added syllable or spelled letter. Zero is separate. The apostrophe is just phonetic guidance. All other wording exact.
+Exact synthesis script: cahn't zero has 3 outputs that say:
+
+tasks-8_007__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. The named component is a coined one-syllable word /kɑnt/, rhymes with font except first consonant is K. Short open back AH vowel, fully audible nasal N before a crisp final T. No diphthong (not count), no vowel /æ/ (not can't), no added syllable or spelled letter. Zero is separate. The apostrophe is just phonetic guidance. All other wording exact.
+Exact synthesis script: Notice that the cahn't needs more information than the cahn't zero needed.
+
+supplement_015__01-single-retake-focused-34-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced speech, Erinome en-US; no whisper, overacting, extra words or unnecessary pauses. Say each of A L U separately, then the numeral FOUR /fɔr/, not an unstressed preposition for. Keep this short label natural.
+Exact synthesis script: A L U four instruction

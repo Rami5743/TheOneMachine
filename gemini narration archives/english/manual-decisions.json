@@ -9,7 +9,7 @@
     "status": "pass",
     "selected_member": "050_1.2_berkeley-1942__01-single-retake-a.wav",
     "sha256": "a8b630afccafa01bc8a074d9085f621cea8ae36cb81f31e3ba53be9c9649b9f2",
-    "reason": "Unconstrained Vosk recognizes both repeated “they” at confidence 1.0 and exact rest of sentence, while base.en recognizes initial Uh, yes; Vosk writes the filler as “the” and Whisper omits a repetition. These independent complementary readings establish the intended sequence, with no structural or strong prosodic defect."
+    "reason": "Unconstrained Vosk recognizes both repeated \u201cthey\u201d at confidence 1.0 and exact rest of sentence, while base.en recognizes initial Uh, yes; Vosk writes the filler as \u201cthe\u201d and Whisper omits a repetition. These independent complementary readings establish the intended sequence, with no structural or strong prosodic defect."
   },
   "157_3.2_good-work__06-single.wav": {
     "status": "pass",
@@ -51,13 +51,13 @@
     "status": "pass",
     "selected_member": "119_2.5_workshop-vn__03-single-retake-r2-b.wav",
     "sha256": "bf6150c9f823d502e3a01266b286d2922341bc2eb3b00266ca0a76443711f3e2",
-    "reason": "Vosk independently and without grammar prompt recognizes “I’m going to meet Niels Bohr now,” including Niels and Bohr with 1.0 word confidence. Tiny.en matches the name phonetically as Neil’s bore, and both Whisper models have all remaining content. No corroborating acoustic defect. Prefer this exact take."
+    "reason": "Vosk independently and without grammar prompt recognizes \u201cI\u2019m going to meet Niels Bohr now,\u201d including Niels and Bohr with 1.0 word confidence. Tiny.en matches the name phonetically as Neil\u2019s bore, and both Whisper models have all remaining content. No corroborating acoustic defect. Prefer this exact take."
   },
   "127_2.5_bits-4__04-single.wav": {
     "status": "pass",
     "selected_member": "127_2.5_bits-4__04-single.wav",
     "sha256": "8e9e28dadce8d4cc75367eabe74f1e94c85309fa63e82ccc1e56586ad42d6227",
-    "reason": "Unconstrained Vosk confirms exact which will and both full quantities; the two Whisper transcriptions use which we’ll, a close reduction/orthographic confusion. This is the original with smallest pitch spread among compared takes; pitch-only octave-sensitive flag does not indicate established overacting."
+    "reason": "Unconstrained Vosk confirms exact which will and both full quantities; the two Whisper transcriptions use which we\u2019ll, a close reduction/orthographic confusion. This is the original with smallest pitch spread among compared takes; pitch-only octave-sensitive flag does not indicate established overacting."
   },
   "128_2.5_bits-5__03-single.wav": {
     "status": "pass",
@@ -99,13 +99,13 @@
     "status": "pass",
     "selected_member": "196_4.1_cpu-name__02-single.wav",
     "sha256": "338fd5e558c22ee183ebe5c1473beb89940957ae98daf613bfad095b169e9b05",
-    "reason": "Both ASRs match exact words. 0.84 s pause corresponds to main clause boundary before but (base segments 0–4.72 and 5.52–7.44); not an internal-word pause."
+    "reason": "Both ASRs match exact words. 0.84 s pause corresponds to main clause boundary before but (base segments 0\u20134.72 and 5.52\u20137.44); not an internal-word pause."
   },
   "200_4.1_where-is-the-data__03-single.wav": {
     "status": "pass",
     "selected_member": "200_4.1_where-is-the-data__03-single.wav",
     "sha256": "3b7761c0787f253811b41e16ef872f6ce00f80a2fa208ad9c9dbab048e4203d0",
-    "reason": "Both ASRs match exact words; pause around 4.4–5.2 s between main clauses somewhere, and if (base segment boundary 5.16). Natural pause, no corroborated defect."
+    "reason": "Both ASRs match exact words; pause around 4.4\u20135.2 s between main clauses somewhere, and if (base segment boundary 5.16). Natural pause, no corroborated defect."
   },
   "150_3.1_feedback__02-single.wav": {
     "status": "uncertain",
@@ -135,7 +135,7 @@
     "status": "pass",
     "selected_member": "205_4.1_alu-field__03-single.wav",
     "sha256": "20fb7307fab090a61c26cb8a0fd56713c11fdafd26afb4ff5168fdcc89640ee6",
-    "reason": "Base ASR exact including D, A, star A. Tiny ASR market is connected mark it. 0.88-second pause 7.44–8.32 at the first list-item semicolon, likewise 4.02 after following before list. Both are legitimate list boundaries."
+    "reason": "Base ASR exact including D, A, star A. Tiny ASR market is connected mark it. 0.88-second pause 7.44\u20138.32 at the first list-item semicolon, likewise 4.02 after following before list. Both are legitimate list boundaries."
   },
   "206_4.1_dest-field__05-single.wav": {
     "status": "pass",
@@ -285,7 +285,7 @@
     "status": "pass",
     "selected_member": "244_4.3_release-the-reset__01-single-retake-a.wav",
     "sha256": "a4a99f8470989e92f8a434120e0b73ea432e5ad1fc3a34c68673a1922c0e3542",
-    "reason": "Both ASR exactly distinguish you’ll and we’ll; YIN median 139.0."
+    "reason": "Both ASR exactly distinguish you\u2019ll and we\u2019ll; YIN median 139.0."
   },
   "246_4.3_here-is-the-description__03-single.wav": {
     "status": "pass",
@@ -339,7 +339,7 @@
     "status": "pass",
     "selected_member": "290_5.3_groves-security__01-female-retake-a.wav",
     "sha256": "ffa46fc10bf7b721ab78a89d3041716f16bf39e4c2a6a0eb42ac7352dee39432",
-    "reason": "Both recognizers identify the exact name and possessive (Groves’ is an alternative written possessive for this surname), gender and remaining words exactly; no corroborated timing defect."
+    "reason": "Both recognizers identify the exact name and possessive (Groves\u2019 is an alternative written possessive for this surname), gender and remaining words exactly; no corroborated timing defect."
   },
   "ui_splitter_001__03-single.wav": {
     "status": "pass",
@@ -357,13 +357,13 @@
     "status": "uncertain",
     "selected_member": "ui_nand_003__04-single-retake-r3-b.wav",
     "sha256": "9efa519bb46937f8d5c1633b17ece4e428fa1d4c27ee759e9e4eda0e1b90c1e7",
-    "reason": "Three retake rounds. All surrounding words exact, this take has clear moderate timing and tiny.en recognizes And, but base.en hears Ann’s and the final /dz/ cluster is not established. Include for human review rather than assuming correctness."
+    "reason": "Three retake rounds. All surrounding words exact, this take has clear moderate timing and tiny.en recognizes And, but base.en hears Ann\u2019s and the final /dz/ cluster is not established. Include for human review rather than assuming correctness."
   },
   "hints-3_008__01-single.wav": {
     "status": "uncertain",
     "selected_member": "hints-3_008__01-single-retake-r2-b.wav",
     "sha256": "d7cf7161af339a238c5af10405eaf7a2f1ca4551596b30013dee97bcf9e891f4",
-    "reason": "After three retake rounds, the second-round B take has base recognition of “its sum” and complete content, but “an Add4” versus “and add four” remains unresolved; the compound sum bus may also sound too joined. Sample review needed."
+    "reason": "After three retake rounds, the second-round B take has base recognition of \u201cits sum\u201d and complete content, but \u201can Add4\u201d versus \u201cand add four\u201d remains unresolved; the compound sum bus may also sound too joined. Sample review needed."
   },
   "hints-4_011__01-single.wav": {
     "status": "pass",
@@ -375,7 +375,7 @@
     "status": "uncertain",
     "selected_member": "tasks-2_007__03-single-retake-r4-a.wav",
     "sha256": "c96cfe0dc90c5f064dbbd80409f6e01dc0ce632523e60a40a2d48b27cf91d118",
-    "reason": "Four whole-sentence retake rounds still yielded ASR “nans” rather than Nands. Fourth round A uses explicit Nandz synthesis input and has ordinary timing and clear level, but the final d is not independently verified; include for sample review."
+    "reason": "Four whole-sentence retake rounds still yielded ASR \u201cnans\u201d rather than Nands. Fourth round A uses explicit Nandz synthesis input and has ordinary timing and clear level, but the final d is not independently verified; include for sample review."
   },
   "hints-3_014__02-single.wav": {
     "status": "pass",
@@ -387,13 +387,13 @@
     "status": "pass",
     "selected_member": "supplement_004__01-single.wav",
     "sha256": "761c6f781b0c0146c5706b6d6bcca9084fa52129b65dbf704764bb49825f78c5",
-    "reason": "Unconstrained Vosk and tiny.en both recognize “You can use half adder.” Only base.en interprets the d as t. Two distinct architectures match; no concrete signal defect."
+    "reason": "Unconstrained Vosk and tiny.en both recognize \u201cYou can use half adder.\u201d Only base.en interprets the d as t. Two distinct architectures match; no concrete signal defect."
   },
   "tasks-11-calculator-supplement_op3__01-single.wav": {
     "status": "pass",
     "selected_member": "tasks-11-calculator-supplement_op3__01-single.wav",
     "sha256": "7d13769c68944f22de7434aef8c47325603ad5051adb1b17560b3fb451c0659d",
-    "reason": "Unconstrained Vosk independently recognizes “three division in zero divided by in one” exactly, including the ordinary word in at both ports; Whisper label orthography only differs N0/N1. No corroborating signal defect."
+    "reason": "Unconstrained Vosk independently recognizes \u201cthree division in zero divided by in one\u201d exactly, including the ordinary word in at both ports; Whisper label orthography only differs N0/N1. No corroborating signal defect."
   },
   "tasks-11_054__01-single.wav": {
     "status": "pass",
@@ -405,7 +405,7 @@
     "status": "pass",
     "selected_member": "supplement_011__01-single.wav",
     "sha256": "5624162b077545f27347c743c0b4062d3f2d6377d5abbda42b34afc2ffdf42f1",
-    "reason": "All three unconstrained models transcribe its/it’s loop; exact spoken homophones, no wording or signal discrepancy."
+    "reason": "All three unconstrained models transcribe its/it\u2019s loop; exact spoken homophones, no wording or signal discrepancy."
   },
   "solutions-1_009__02-single.wav": {
     "status": "pass",
@@ -447,7 +447,7 @@
     "status": "pass",
     "selected_member": "solutions-1_051__02-single.wav",
     "sha256": "728f0a6faa03a3d03541de8d8b746832ef136eee459c419c93c7ae8d507455ba",
-    "reason": "The instruction’s two and instructions to are exact spoken homophones; its/it’s also homophones. Whisper base recovers select bus (Vosk has boss) and both recover all remaining words and four outputs. No signal problem."
+    "reason": "The instruction\u2019s two and instructions to are exact spoken homophones; its/it\u2019s also homophones. Whisper base recovers select bus (Vosk has boss) and both recover all remaining words and four outputs. No signal problem."
   },
   "solutions-1_053__02-single.wav": {
     "status": "pass",
@@ -459,19 +459,19 @@
     "status": "pass",
     "selected_member": "solutions-2_002__01-single.wav",
     "sha256": "ed95876d8e2471f7da657dea904305569c5a0e89b6d6054528a75b553956b879",
-    "reason": "Whisper base exact wording including PC zero, card’s reset and its count; Vosk independently recovers PC zero and the full content, with transcription variants go/goes and address is/addresses. No signal risk."
+    "reason": "Whisper base exact wording including PC zero, card\u2019s reset and its count; Vosk independently recovers PC zero and the full content, with transcription variants go/goes and address is/addresses. No signal risk."
   },
   "solutions-2_008__02-single.wav": {
     "status": "pass",
     "selected_member": "solutions-2_008__02-single.wav",
     "sha256": "7f5ceda45e3c8df263db77831be5318d526673a5a2ce9bee547b02d10ac5dff1",
-    "reason": "Both recognizers hear the spoken contraction computer’s, which is the ordinary connected pronunciation of computer is in this clause. Vosk rights/writes and hear/here are sound-identical; all remaining wording exact."
+    "reason": "Both recognizers hear the spoken contraction computer\u2019s, which is the ordinary connected pronunciation of computer is in this clause. Vosk rights/writes and hear/here are sound-identical; all remaining wording exact."
   },
   "solutions-2_009__01-single.wav": {
     "status": "pass",
     "selected_member": "solutions-2_009__01-single.wav",
     "sha256": "1d410d85c56c0f432b856f3d64daaef2af9fd24e6054dc98b5502ee05041e798",
-    "reason": "Whisper base recovers in zero to in three, out zero to out three, and all input/output words. Vosk independently confirms ordinary in/out labels and range structure (writes siro for zero); its/it’s are homophones. No signal risk."
+    "reason": "Whisper base recovers in zero to in three, out zero to out three, and all input/output words. Vosk independently confirms ordinary in/out labels and range structure (writes siro for zero); its/it\u2019s are homophones. No signal risk."
   },
   "solutions-1_031__02-single.wav": {
     "status": "pass",
@@ -483,7 +483,7 @@
     "status": "pass",
     "selected_member": "solutions-1_037__01-single-retake-focused-24-a.wav",
     "sha256": "5a339aee9328aad3ce18dd7050735136efd778f218220c0d5ab988014f8e21e6",
-    "reason": "Both recognizers now recover input from memory exactly, and Whisper recognizes CPU zero. Both render four as the sound-identical for. The previous “is put” fault is absent; no risk flag."
+    "reason": "Both recognizers now recover input from memory exactly, and Whisper recognizes CPU zero. Both render four as the sound-identical for. The previous \u201cis put\u201d fault is absent; no risk flag."
   },
   "solutions-1_037__02-single.wav": {
     "status": "pass",
@@ -507,13 +507,13 @@
     "status": "pass",
     "selected_member": "solutions-2_014__02-single.wav",
     "sha256": "88541faa1a763a6eb1350026880bd6a584b5e90e08e153503ac8263353b56b64",
-    "reason": "Whisper base recovers sixteen and all wording; Vosk independently recovers mucks with audible final /ks/ and every other word, including zero twice; its “six teams” is a lexical segmentation of sixteen. Complementary recognition, no signal risk."
+    "reason": "Whisper base recovers sixteen and all wording; Vosk independently recovers mucks with audible final /ks/ and every other word, including zero twice; its \u201csix teams\u201d is a lexical segmentation of sixteen. Complementary recognition, no signal risk."
   },
   "solutions-2_023__03-single.wav": {
     "status": "pass",
     "selected_member": "solutions-2_023__03-single.wav",
     "sha256": "fbefeb658e31165772b2a28a16434f5d74223c7558e2b9a580843fc3dceda0f7",
-    "reason": "Vosk recovers the exact plural get and correct zero, and Whisper recovers the rest of the phrase with exact output quantity. All other differences are identical homophones including its/it’s and four/for. No signal risk."
+    "reason": "Vosk recovers the exact plural get and correct zero, and Whisper recovers the rest of the phrase with exact output quantity. All other differences are identical homophones including its/it\u2019s and four/for. No signal risk."
   },
   "solutions-2_026__02-single.wav": {
     "status": "pass",
@@ -525,13 +525,13 @@
     "status": "pass",
     "selected_member": "solutions-2_036__02-single.wav",
     "sha256": "47f1e4963aa71071eaf5c98155e938f46a08bb44f956498d8ea042a3e86e69b3",
-    "reason": "Both ASRs preserve the complete sentence; sumbus vs some bus is a segmentation/homophone of sum bus, and ones/one’s is orthography only."
+    "reason": "Both ASRs preserve the complete sentence; sumbus vs some bus is a segmentation/homophone of sum bus, and ones/one\u2019s is orthography only."
   },
   "solutions-2_037__02-single.wav": {
     "status": "pass",
     "selected_member": "solutions-2_037__02-single.wav",
     "sha256": "a68544b34918bc2b5a35bfd87a1d6aa43e52aaddd515d835be8effb90bba97aa",
-    "reason": "Both ASRs preserve the complete sentence; sumbus vs some bus, its vs it’s, and onto vs on to are homophones/segmentation."
+    "reason": "Both ASRs preserve the complete sentence; sumbus vs some bus, its vs it\u2019s, and onto vs on to are homophones/segmentation."
   },
   "solutions-2_038__02-single.wav": {
     "status": "pass",
@@ -579,7 +579,7 @@
     "status": "pass",
     "selected_member": "solutions-2_011__02-single-retake-a.wav",
     "sha256": "5ee5398b3402ca2b055258e60618fe3b5529e5b746f36eb36ec7bb2faf096e8d",
-    "reason": "Vosk explicitly recognizes a mucks sixteen; Whisper writes Amux 16. Both match all remaining words, read/write, its and card’s; right/write and it’s/its are homophones. No acoustic flags beyond transcript normalization."
+    "reason": "Vosk explicitly recognizes a mucks sixteen; Whisper writes Amux 16. Both match all remaining words, read/write, its and card\u2019s; right/write and it\u2019s/its are homophones. No acoustic flags beyond transcript normalization."
   },
   "solutions-3_018__01-single.wav": {
     "status": "pass",
@@ -591,13 +591,13 @@
     "status": "pass",
     "selected_member": "solutions-3_020__02-single.wav",
     "sha256": "4d3d831cd042e62067cc0b91ceee07ed8a78e84d3842fc51021aab6d3291d2a0",
-    "reason": "Vosk recognizes mucks sixteen; Whisper recognizes the initial contraction we’ll. Both preserve all remaining source words, complementary evidence."
+    "reason": "Vosk recognizes mucks sixteen; Whisper recognizes the initial contraction we\u2019ll. Both preserve all remaining source words, complementary evidence."
   },
   "solutions-3_026__02-single.wav": {
     "status": "pass",
     "selected_member": "solutions-3_026__02-single.wav",
     "sha256": "e2790d4ba782b0fc1ceca55007d421141024a31f6ad4b775c30c39f072238d39",
-    "reason": "Vosk confirms not equal to zero sixteen, Whisper recognizes ZR and a NOT. zero-sixteen vs 0.16 is ASR formatting; its/it’s is homophonic. Complementary transcript evidence matches source."
+    "reason": "Vosk confirms not equal to zero sixteen, Whisper recognizes ZR and a NOT. zero-sixteen vs 0.16 is ASR formatting; its/it\u2019s is homophonic. Complementary transcript evidence matches source."
   },
   "solutions-1_020__01-single.wav": {
     "status": "pass",
@@ -639,7 +639,7 @@
     "status": "pass",
     "selected_member": "solutions-3_010__01-single-retake-focused-27-a.wav",
     "sha256": "fa12e439dc6b384b7f7b7cc70fe901df5367a373c5ffc209ce058df60ef8f491",
-    "reason": "Vosk explicitly recognizes mucks sixteen and Whisper confirms the exact rest, including both instances of the bit is. its/it’s are homophones. No acoustic flags."
+    "reason": "Vosk explicitly recognizes mucks sixteen and Whisper confirms the exact rest, including both instances of the bit is. its/it\u2019s are homophones. No acoustic flags."
   },
   "solutions-2_014__03-single.wav": {
     "status": "pass",
@@ -711,6 +711,12 @@
     "status": "pass",
     "selected_member": "solutions-4_050__01-single.wav",
     "sha256": "8b8e6cc9d62beaee8c4145a43c99cb370d7a1dd0a5888a974c07a98830ef2176",
-    "reason": "Halving is homophonous with having in American English: Cambridge Dictionary lists US halve /hæv/, silent L (https://dictionary.cambridge.org/pronunciation/english/halve). Both ASRs preserve all phonemes and the rest of the heading."
+    "reason": "Halving is homophonous with having in American English: Cambridge Dictionary lists US halve /h\u00e6v/, silent L (https://dictionary.cambridge.org/pronunciation/english/halve). Both ASRs preserve all phonemes and the rest of the heading."
+  },
+  "solutions-5_044__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-5_044__01-single.wav",
+    "sha256": "55b4db3780588f132c6931d0fab1d89d7b9d2a478812d02e2ea2c417e60bbe3e",
+    "reason": "Both recognizers agree on all audible words: A too / A2 / A to differ only in spelling of the sound /tu\u02d0/. No corroborating signal defect; context fixes the intended word."
   }
 }
