@@ -1,0 +1,258 @@
+[
+  {
+    "filename": "217_4.1_example-num-alu__01-single.wav",
+    "text": "Together, these 12 bits are the ALU's instruction: \"Output the number 1025.\"",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "adba6b3b28f66da35ed51e08c11ee372c0c7c448f1ec5dc2768a40a31cd847f8",
+    "duration_seconds": 6.93
+  },
+  {
+    "filename": "218_4.1_example-num-dest__01-single.wav",
+    "text": "These 2 bits say that we write the answer to D.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "89bb7d72345ba5efb850f9b0f1ab87aa3f5e2b8d5b9426e00c96ed4217aff116",
+    "duration_seconds": 3.57
+  },
+  {
+    "filename": "219_4.1_example-mem__01-single.wav",
+    "text": "Another example: this instruction says: add D and *A and write the result to *A",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cdea456812ac16fd64526a4d2bb65c5480cfb5dff85a0bdb49309b07ff67407e",
+    "duration_seconds": 7.38
+  },
+  {
+    "filename": "220_4.1_example-mem-input-bit__01-single.wav",
+    "text": "This bit says that we're working on the ALU's first and third inputs, which are none other than D and *A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bbf9b23ff25bb3e71f756b88c8bfdd77657820a8b67ea191423c4d539fc5c4cf",
+    "duration_seconds": 7.6
+  },
+  {
+    "filename": "221_4.1_example-mem-op-bits__01-single.wav",
+    "text": "These six bits mean addition, exactly as in the first example.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3eab1ecafc068882385597799c6da285002cfa593c01e1daa31f68bd43c83f46",
+    "duration_seconds": 4.46
+  },
+  {
+    "filename": "222_4.1_example-mem-alu__01-single.wav",
+    "text": "Together, these 12 bits are the ALU's instruction: \"Add D and *A.\"",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "222632c2523c0b01ab8a05e7903178bfe360b67717725f2a8d70b0d2ba2be715",
+    "duration_seconds": 6.59
+  },
+  {
+    "filename": "223_4.1_example-mem-dest__01-single.wav",
+    "text": "These two bits are the number 3, so the answer is written to *A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cc495993f6f76496ea42fe8e89feac16a485f285e9b60365c77c40b2cc194d75",
+    "duration_seconds": 5.11
+  },
+  {
+    "filename": "223_4.1_example-mem-dest__02-single.wav",
+    "text": "Notice that *A is both one of the inputs of the calculation and the place where the result is written.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1aba9dfcd4e8f2f9b3c144dfb55fe8c080966f43130fcafd960a96a7d8b03e5a",
+    "duration_seconds": 6.8
+  },
+  {
+    "filename": "224_4.1_example-sub__01-single.wav",
+    "text": "One last example: this instruction says: subtract A from D and write the result to D",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d56dc412adab834d1bb238f7baa973497df178948fcbb238e35f64d4339e96f5",
+    "duration_seconds": 7.57
+  },
+  {
+    "filename": "225_4.1_example-sub-input-bit__01-single.wav",
+    "text": "This bit says that we're once again working on the first two inputs, D and A.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "64160d28e7a9d5703436b95d4aae1dc046f667a9d3e627a0df6f3262756f2134",
+    "duration_seconds": 5.52
+  },
+  {
+    "filename": "226_4.1_example-sub-op-bits__01-single.wav",
+    "text": "These six bits mean subtraction.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fc1bfeda353002028b51c219a0b1b702ceefacf565f02ddca4f69d2f86ddf90f",
+    "duration_seconds": 2.44
+  },
+  {
+    "filename": "226_4.1_example-sub-op-bits__02-single.wav",
+    "text": "These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d6a0adfc7339a3e7a1e90261a1f8d72c659825f71def3da8995bd55acce10833",
+    "duration_seconds": 9.26
+  },
+  {
+    "filename": "226_4.1_example-sub-op-bits__03-single.wav",
+    "text": "The order matters: they subtract the second input from the first, that is, A from D.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "939f13936f9c8506b795aa5e974e0e02b7c6178f878add19cb6984fc6ffa1ca3",
+    "duration_seconds": 6.01
+  },
+  {
+    "filename": "227_4.1_example-sub-alu__01-single.wav",
+    "text": "Together, these 12 bits are the ALU's instruction: \"Subtract A from D.\"",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "26194c5c6ddb0b7d40841217c3927609637e565f01174de9458e2d95cbab7867",
+    "duration_seconds": 5.6
+  },
+  {
+    "filename": "228_4.1_example-sub-dest__01-single.wav",
+    "text": "These two bits say that we write the answer to D.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "48067364d7c5f81ceafe3dbeb4cee682c6056d407079139ec7e8913118168b4d",
+    "duration_seconds": 3.84
+  },
+  {
+    "filename": "229_4.1_dont-worry__01-single.wav",
+    "text": "Okay, I'll stop rambling.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a1272c85aa9170ea489ecbeaf7844f8b2b7e999879d60de73495036f9dd827f4",
+    "duration_seconds": 1.83
+  },
+  {
+    "filename": "229_4.1_dont-worry__02-single.wav",
+    "text": "I don't expect you to understand this right away.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "19c333dfdb6e9d91309dd6bdab754dbe82ca54b5249e80ca078071ea16f9ea45",
+    "duration_seconds": 2.65
+  },
+  {
+    "filename": "229_4.1_dont-worry__03-single.wav",
+    "text": "It's complicated, but if you rack your brain over it enough, you'll get it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f9047ae985ff1020a699a4ae1a460122eab8ae7ca115fac5ea39d79b6214cef4",
+    "duration_seconds": 4.25
+  },
+  {
+    "filename": "230_4.1_need-a-test__01-single.wav",
+    "text": "Before we start building the simple computer, we need to be able to test it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "27438f78376116345b6beade8edd837dedc015d85fcbedfb29e563362bfccb7c",
+    "duration_seconds": 4.55
+  },
+  {
+    "filename": "230_4.1_need-a-test__02-single.wav",
+    "text": "The way to do that will be to feed it a few instructions and make sure the result is what it should be.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "658f4955b5e9d761eafa1a91ab7b9e946acbd412bb33a87b1ba16410e07f7cf1",
+    "duration_seconds": 6.94
+  },
+  {
+    "filename": "230_4.1_need-a-test__03-single.wav",
+    "text": "For that, we need to know what it should be.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "167e78937139c7a16ac94d28edff79fcdb297a0e8a80e12ef75e903608f80580",
+    "duration_seconds": 2.68
+  },
+  {
+    "filename": "232_4.1_the-exercise__01-single.wav",
+    "text": "Here you have a number of instructions.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8de4104a99b6b37552b906b50b6482c28242f186412be5c3f94aaf7c6d81519c",
+    "duration_seconds": 2.43
+  },
+  {
+    "filename": "232_4.1_the-exercise__02-single.wav",
+    "text": "Next to each one, you need to write down for me what was in the processor's registers and in the first 3 registers of memory after it ran.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bb343746feab20ec1dd13b5ecf26a49b5cb5b6eaefbb30fdaf471777a84ce57a",
+    "duration_seconds": 9.52
+  },
+  {
+    "filename": "232_4.1_the-exercise__03-single.wav",
+    "text": "Remember that all the registers start out at 0, and that the instructions are carried out one after another, so they affect each other.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "74bb357e222135b1d4cb037b64201c99a96f4cfd532cd9aa3dbb1c7f2b324e71",
+    "duration_seconds": 8.61
+  },
+  {
+    "filename": "232_4.1_the-exercise__04-single.wav",
+    "text": "Don't bother writing the numbers in binary.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "01545e4e301a39d38fe28889f3bfd587c392882ac8571db17d3136f00b7a9616",
+    "duration_seconds": 2.82
+  },
+  {
+    "filename": "232_4.1_the-exercise__05-single.wav",
+    "text": "We think of each register as a number; it's enough if you write me its decimal form.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a9d545edd3b35fcdb3f661f2233c9cd70d0bdff5b57f4d8e07137173b25ef950",
+    "duration_seconds": 5.65
+  },
+  {
+    "filename": "233_4.1_back-to-work__01-single.wav",
+    "text": "OK.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b7fba8d8b52c78b2d468cad35605af9e9d0aa8eeedda416d23a3e0189ee4c7b7",
+    "duration_seconds": 0.73
+  },
+  {
+    "filename": "233_4.1_back-to-work__02-single.wav",
+    "text": "I'm going back to work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d9264965c1e06dd35535077adddfb42fb4cf9e5184162377fdb51bbc16b52021",
+    "duration_seconds": 1.16
+  },
+  {
+    "filename": "233_4.1_back-to-work__03-single.wav",
+    "text": "The guys working on the other mechanism are getting ahead of us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "43c167c15cb60795968ca8e26eaebc1ab18af55482700b4ad22516724ec6a58f",
+    "duration_seconds": 3.55
+  },
+  {
+    "filename": "233_4.1_back-to-work__04-single.wav",
+    "text": "If we have an electronic computer, we'll get ahead of them.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cdc12cc293c5bc2bce4be062532c06ef6d155202fe6cc43cac6b2f3b4a368f2f",
+    "duration_seconds": 3.15
+  },
+  {
+    "filename": "233_4.1_back-to-work__05-single.wav",
+    "text": "They don't need calculations, just lots and lots of centrifuges.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0399aaa79f92d04f9f44f65cddecf16136e8e767f5d131aa38a4b7c203fea006",
+    "duration_seconds": 4.53
+  },
+  {
+    "filename": "233_4.1_back-to-work__06-single.wav",
+    "text": "Well, never mind, I'm not supposed to talk to you about that...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ed0a1c77bdc1d23dffd1a9516aa123c132de6947995a2c7356541207c061eaab",
+    "duration_seconds": 2.56
+  }
+]
