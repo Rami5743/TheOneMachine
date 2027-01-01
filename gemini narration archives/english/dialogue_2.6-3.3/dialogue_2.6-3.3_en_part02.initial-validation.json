@@ -1,0 +1,274 @@
+[
+  {
+    "filename": "149_3.1_memory__04-single.wav",
+    "text": "Until now, all the cards we built knew how to do a calculation but didn't know how to store anything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bd5cf159525c4a6f7c3fdb945b60dd3281e76651f9959323254dadfd7a5c7cd0",
+    "duration_seconds": 5.55
+  },
+  {
+    "filename": "149_3.1_memory__05-single.wav",
+    "text": "We need to build cards that can store something.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "164d72955d84f7af5f878b69b6f310efe296b198aa44988a720922c1652f9224",
+    "duration_seconds": 2.83
+  },
+  {
+    "filename": "149_3.1_memory__06-single.wav",
+    "text": "That means that besides inputs and outputs, they'll also be able to be in different states, and we'll be able to move them from state to state by changing the inputs.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7f1ccf29e59c361f0e3f22f71bbfa633a7023c321df36c387e3217fe95a7775a",
+    "duration_seconds": 9.43
+  },
+  {
+    "filename": "150_3.1_feedback__01-single.wav",
+    "text": "The way to do it is to connect outputs back to inputs, so that a kind of loop is formed.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a853f25002c530021bfcccb311d05b3812fe46719193c3f793f9c03a5d30edb4",
+    "duration_seconds": 5.41
+  },
+  {
+    "filename": "150_3.1_feedback__02-single.wav",
+    "text": "Note, the NANDs in the various components don't react immediately.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6276b48b2bc5ace4ea956958c1d64933b9d2b8e94018d1e01da0e54e2b721523",
+    "duration_seconds": 4.01
+  },
+  {
+    "filename": "150_3.1_feedback__03-single.wav",
+    "text": "If you change the input, it takes a little while until the output changes accordingly.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a242d6e4d205ebd034baf540158857198ddd8ae96d9b4ec7e657d2375ab4bf12",
+    "duration_seconds": 4.72
+  },
+  {
+    "filename": "151_3.1_try-not-loop__01-single.wav",
+    "text": "Here, try connecting the NOT in a loop.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "afd26dfd5b4e9f7dea78137c21827f7bd68922df8980df33cba39263aa8a291f",
+    "duration_seconds": 2.64
+  },
+  {
+    "filename": "152_3.2_more-memory__01-single.wav",
+    "text": "Okay, we have a ton of work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2833438a82fd9cbb704db5c6c48a5cce7759c7800ccd44da2640eef061774246",
+    "duration_seconds": 2.65
+  },
+  {
+    "filename": "152_3.2_more-memory__02-single.wav",
+    "text": "Making a memory of one bit won't be enough for us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "39c8278b224cd8496cca348b7f406a5970f6be89c71ce20dcb2cb3cb496dc07e",
+    "duration_seconds": 3.24
+  },
+  {
+    "filename": "152_3.2_more-memory__03-single.wav",
+    "text": "We need a lot more memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3acdd70e85c5f1c5e6108c3780bb21acc748a4cfe97a670fb141934c4e764c20",
+    "duration_seconds": 1.97
+  },
+  {
+    "filename": "154_3.2_sixteen-bits__01-single.wav",
+    "text": "Start with this.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "899f49c7acbf7768926d162a7b98490f74dc6446a904e586308bf0b60bac095f",
+    "duration_seconds": 1.27
+  },
+  {
+    "filename": "154_3.2_sixteen-bits__02-single.wav",
+    "text": "It's a card that knows how to store 16 bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "32d9b1a776a150861f8422bc4989a65bee2230075ee11df6ce152dc04c0845f1",
+    "duration_seconds": 3.79
+  },
+  {
+    "filename": "154_3.2_sixteen-bits__03-single.wav",
+    "text": "A card like this is called a \"register.\"",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "70c9b820f12417469f00e9b2b13e65eedc8ed70d9ba32dd6c3c684be147d2f7f",
+    "duration_seconds": 2.89
+  },
+  {
+    "filename": "154_3.2_sixteen-bits__04-single.wav",
+    "text": "As we said before, we'll use 16 bits to store numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e159ce904460c8b1dad018a06e85955ac09ef59aa7a2666077b197b7a3035d3e",
+    "duration_seconds": 4.44
+  },
+  {
+    "filename": "154_3.2_sixteen-bits__05-single.wav",
+    "text": "And in general, this will be the basic unit of information our computer works with.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "51b888f475a1075c336cfd10c8ce4b544326035cbda89785923e09a6bb821aad",
+    "duration_seconds": 5.71
+  },
+  {
+    "filename": "155_3.2_back-to-work__01-single.wav",
+    "text": "I'm going back to work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a3b34275982e37c97b6ebc27f329536f8413a7d3b429007e0ba3b868982446d1",
+    "duration_seconds": 1.58
+  },
+  {
+    "filename": "155_3.2_back-to-work__02-single.wav",
+    "text": "Finally, we don't have to wait ages for calculations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e92deafe7e5aa5e82b521aaea8ba52b82c0d366511576b4de655bc2479145127",
+    "duration_seconds": 3.72
+  },
+  {
+    "filename": "157_3.2_good-work__01-single.wav",
+    "text": "I see you managed with the registers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "689fead7d0662e6fcfbf41c47a01e19e937f461d3dc2331bc7eec4f7c5247190",
+    "duration_seconds": 3.05
+  },
+  {
+    "filename": "157_3.2_good-work__02-single.wav",
+    "text": "Good work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "400de8e583826c0ed35055deb421ff10254d4071947dde3cc0b38630986be707",
+    "duration_seconds": 0.75
+  },
+  {
+    "filename": "157_3.2_good-work__03-single.wav",
+    "text": "We got a lot done today.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "74b61480b9c01ff9337c60301fdfa58ecd68ecc3e23c34f024ae6a433365752f",
+    "duration_seconds": 1.66
+  },
+  {
+    "filename": "157_3.2_good-work__04-single.wav",
+    "text": "After midnight again.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f35c574589f4a555e19876c40dc2ebc6a2c08f57768351ffd4d1d253c7e492bb",
+    "duration_seconds": 1.43
+  },
+  {
+    "filename": "157_3.2_good-work__05-single.wav",
+    "text": "Go to sleep.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "982727080075ca753d8123a9f12fb8b19b6de1fa8a73f2b89db0d43c4e58f2c9",
+    "duration_seconds": 0.99
+  },
+  {
+    "filename": "157_3.2_good-work__06-single.wav",
+    "text": "Tomorrow we start work at seven thirty.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0d31fed08317638fd72fd87f903b27c9872c5b1fd44aff9607f3065b738fbea8",
+    "duration_seconds": 2.62
+  },
+  {
+    "filename": "159_3.3_ram-intro__01-single.wav",
+    "text": "I hope you slept well.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7ff8185cab22856c0d7303eeb6f843389992c1061c16b84765984d82d7dad68d",
+    "duration_seconds": 1.19
+  },
+  {
+    "filename": "159_3.3_ram-intro__02-single.wav",
+    "text": "We have a ton of work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9a8eabac458bc13874fec4962d319b41c6cf6d7b9810b47cf2cc79c1d052d3c7",
+    "duration_seconds": 1.84
+  },
+  {
+    "filename": "160_3.3_ram-brief__01-single.wav",
+    "text": "We'll want our computer to have a memory much bigger than one register.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "de50c1c27ddc479b1eef971d82109e28302fd86999e79c56858316f1224ddf50",
+    "duration_seconds": 4.58
+  },
+  {
+    "filename": "160_3.3_ram-brief__02-single.wav",
+    "text": "1000 registers should be enough for now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "834190eee0e2211c952e7c4b232f5900facb573249fdef33a3415ba112bcd0e4",
+    "duration_seconds": 2.75
+  },
+  {
+    "filename": "160_3.3_ram-brief__03-single.wav",
+    "text": "It isn't practical to write to 1000 registers at the same time.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6bf4f37f651cc61c7fd791b17b8227e944e5bfab07849dd077fbd0e1e58124f6",
+    "duration_seconds": 4.29
+  },
+  {
+    "filename": "160_3.3_ram-brief__04-single.wav",
+    "text": "So at any given moment we'll write to only one register.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "efe1cdaecac9da0c2bac1f4416ec3f1839a19382b39af263aedc1c92b5426bc7",
+    "duration_seconds": 4.02
+  },
+  {
+    "filename": "160_3.3_ram-brief__05-single.wav",
+    "text": "Our memory will have 2 inputs.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "67646552a8e4382516469e927e447d66ff68764bf05f81f72132a60b6cdf2eb7",
+    "duration_seconds": 2.27
+  },
+  {
+    "filename": "160_3.3_ram-brief__06-single.wav",
+    "text": "One says what we want to write into it, and the other says which register we want to write to.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3f07ac571e12d3f3a06c2658f179c41cd5131bf46685a186ef5a730cb8787d2f",
+    "duration_seconds": 5.17
+  },
+  {
+    "filename": "160_3.3_ram-brief__07-single.wav",
+    "text": "Of course there's also the control input, which says whether we want to write.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "193322e726a7e8347352cfc2b1e19da7fcb7f3c8a3df7d227414ce882209bf76",
+    "duration_seconds": 4.42
+  },
+  {
+    "filename": "160_3.3_ram-brief__08-single.wav",
+    "text": "As you know, you can't change the connections while the computer is running, so the inputs have to be connected to all the registers, but we can use a MUX to make only one register active.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a8342737d989543515235d7106d541737b0e668d38872d7ca705fda84579bf91",
+    "duration_seconds": 12.04
+  },
+  {
+    "filename": "160_3.3_ram-brief__09-single.wav",
+    "text": "Start with small memories, and gradually work your way up to bigger ones.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e9c148c53780b45d2e8880dd40672dc0d9456fc0b2bd16003359a35d93bac309",
+    "duration_seconds": 4.3
+  }
+]
