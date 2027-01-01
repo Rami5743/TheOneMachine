@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "source_name": "narrator_en_part16_a.zip",
+      "source_sha256": "cafa18302a81a238b721c7a8b0874b5fdab8fe0884bdcb433f0bcf70beef18f9",
+      "source_bytes": 4770598,
+      "members": {
+        "tasks-5_025__02-single.wav": "2c78faa8f50e7e521782f5571f79c0936ffce208e64855256253eb49809387f3",
+        "tasks-5_026__01-single.wav": "37dd18cbe69a3846377831376ebb6aca007c87875a91c76abaaefce5de07b8d9",
+        "tasks-5_026__02-single.wav": "00874e12b7971722d70ebf90df1ec77c0c87a11e9af6bff3938e47ed963536bf",
+        "tasks-5_027__01-single.wav": "3cbfbbd6de962238bb3fa1e32380169522ed643a830fd6432f32f07c15a49843",
+        "tasks-5_027__02-single.wav": "ad4b159ed3d6c7daf60a1aca41dabc809d3727afb9d9cb6b40158950a5136e91",
+        "tasks-5_028__01-single.wav": "ce63859b6881bdf64757805067154a62e06951efa33abf54e0452fffb2246a74",
+        "tasks-5_029__01-single.wav": "b4344e86443af742fcc7694b18445fd93070b334fe8d673416de4cfbf53dc623",
+        "tasks-5_029__02-single.wav": "3d4093d10f168ad2bc8054db8d91f3d7e376a25bae203ae56ff78b59bc5bb4e3",
+        "tasks-5_030__01-single.wav": "68551c87df4f6bdadd34b947c98159a6788237f643e0c3f7732ff80e7fbe75a2",
+        "tasks-5_031__01-single.wav": "2b89a7267d5426ffb7466867dbcc7904b7408a882fa1a472410dce6d3337878b",
+        "tasks-5_032__01-single.wav": "4ed9e8092a9660eacbbe1f8ef2dfa79d17aa0ebc3a6d76cf1b9bcea599ea5114",
+        "tasks-5_032__02-single.wav": "efbc79501de8922a86da2686d7b763f919884ecb8fa825053df0952f06234fc5",
+        "tasks-5_033__01-single.wav": "6c0b18c155f0adf1f39df9b431b05dd6aa5c66b7547fde4ed0954b7dec453028",
+        "tasks-5_033__02-single.wav": "f4bedcdba811c1b70bd83b708f75982bdb437390c63cf147dda287ec35e1036f",
+        "tasks-5_034__01-single.wav": "852e62401369d297e0fab1436fe5c17d134ce41f7e258589fce8c6ccf6d26859",
+        "tasks-5_036__01-single.wav": "353de8fb5e98f2b79f6491dea1190b962d00fd52753364ccc2fbaedc32826708",
+        "tasks-5_037__01-single.wav": "672652e7d146a0b42f86c52977f57693feb7be74d70d01dc0ac118fb1d8226c1",
+        "tasks-5_037__02-single.wav": "67f99fba9832e3f4d54e5b44d5823c3d63691606249e9aa8fe1628a38eb063ab",
+        "tasks-5_038__01-single.wav": "28571e1202863305c1be3a12c193c41ccb2ab636bcbc30be4829ac8883bcba40",
+        "tasks-5_038__02-single.wav": "2da78e301dd0e21f6b8907291381f4064755646493ff36e3850c8c0bd1524b3f",
+        "tasks-5_039__01-single.wav": "4ac306af6aa9d0b97095b83839bc8729a2130fba335ad14558bce81f0ac357cc",
+        "tasks-5_039__02-single.wav": "94321f474a24542a203643e80684f1306a02f50c164505fe01f0e9118e31374f"
+      }
+    },
+    {
+      "source_name": "narrator_en_part16_b.zip",
+      "source_sha256": "43b1d07e0e3d5c1646d1e1656a7cf79433cecf5e0b9eb5b610ba213c10fb183b",
+      "source_bytes": 3753626,
+      "members": {
+        "tasks-5_040__01-single.wav": "d40cd42eb738fa427b0a379eed4b01abbc32cb0dbc98296bb70d174946a150f0",
+        "tasks-5_040__02-single.wav": "faf54db36062bea7a24302ab35ff04296cab6289ea9cad50d5ab56d22715a9b8",
+        "tasks-5_041__01-single.wav": "8799357d46ef55b2dd45128ede6011509e92116a50e20c8ba61ba40465385f7a",
+        "tasks-5_042__01-single.wav": "809ee1b9bd007d6384c66725fca1ee6d7ef18a5c6e17ec6c52fb65fbb70f132b",
+        "tasks-5_043__01-single.wav": "06256e4576ef885a2d8e690dac2eef2f5526dc3f8bdbef67ff7d7596d251f8ad",
+        "tasks-5_043__02-single.wav": "d218b7ccc01962c48b5dbcc59e65f645852d73845bef08d3871d116cba6e4e5d",
+        "tasks-5_043__03-single.wav": "32bdfafd57836a99255b61172030346f75f2b3f2af729bbe243e99d13a85296a",
+        "tasks-5_043__04-single.wav": "9bc1e251ef8e0cac8c79835b62778b00bb041d08fe1861281b621e84d249fe71",
+        "tasks-5_045__01-single.wav": "7d871162a45e7ecad6952de31733449236d26519bedc54cd54e422bc26c07b1f",
+        "tasks-5_045__02-single.wav": "db8deff24dfbc2cfcf07e5087519757e888f7cf54b6736de64f194ef4624ea35",
+        "tasks-5_046__01-single.wav": "33165bd05cea55dd3b399e888428af2f109a6fc897533f8f7978454a0de6f6c0",
+        "tasks-5_047__01-single.wav": "047434dc5b22c15705641753c2da1ce27c6f6745ca799b0a7c1e412924980cf0",
+        "tasks-5_048__01-single.wav": "3f8e5561d25fc714f0ec9bed0a9d554f106d8010165a429b862c75e2a31dd8f7",
+        "tasks-5_048__02-single.wav": "82216deabb5a899c3be53534fbb668d0af0fc03673d2c641fd252844116cfa63",
+        "tasks-5_049__01-single.wav": "b4661722ae72c993982fcca645ee780120c0e293e57868c5abe22898cafb1b6d",
+        "tasks-5_049__02-single.wav": "5fe4a3dd5885b4dab23908f888abf99ee6f83ce08c74cf8dcd9e8fd468bfc414",
+        "tasks-5_050__02-single.wav": "41024fcfa35a8df84408a898e93fe9035439ea1a4266cfecb2435f639e57e3e1",
+        "tasks-5_051__01-single.wav": "e80c5172c3f88ba7bb2d3eee86b57d5cac359283014a8db8e5223f3f141a580d",
+        "tasks-5_052__01-single.wav": "89b95cbf365e09009b46b5ccc6805ea44878284e7f29f917897fdec429725495",
+        "tasks-5_053__01-single.wav": "ec2ae99c14ad39c63384db63887b6d88ba7c05556debf990e6674d14da713eab",
+        "tasks-5_054__01-single.wav": "e888a856f9cca27f9770dc17c827ab699cb1fb373530babc1e45f81a8e0044f5",
+        "tasks-5_055__01-single.wav": "d21dcab7a00bfc69df1fc433311ecf735799fadeaa806db7164463994e6e50dc"
+      }
+    }
+  ],
+  "reassembled_sha256": "6147b4b5200e78c5a33397b6b5cb53aa593c3b36ebe3ee2e4f5bbafeec85d6f6",
+  "method": "lossless ZIP repack; all WAV bytes compared identical"
+}
