@@ -568,5 +568,17 @@
     "selected_member": "solutions-3_011__01-single.wav",
     "sha256": "1e19eb4fc0ac4d0efe97b2026bd543ddbda5c437e13c986e72b44afe14782756",
     "reason": "Both recognizers corroborate ALU1, PreperNum as prepare num/numb, and ALU0. Vosk explicitly has here is, while Whisper uses the common contraction; no missing words elsewhere."
+  },
+  "solutions-1_048__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_048__01-single-retake-a.wav",
+    "sha256": "0489b20ffb53e39acf30b8385005ba2832c34fd7178d52d8b9dfa174e16faf61",
+    "reason": "Vosk corroborates the source past tense asked; Whisper recognizes ALU and ZR; Vosk ale you and zr are expected label renderings. The rest of the source is corroborated by both; no waveform flags. Complementary ASR evidence supports the source."
+  },
+  "solutions-2_011__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-2_011__02-single-retake-a.wav",
+    "sha256": "5ee5398b3402ca2b055258e60618fe3b5529e5b746f36eb36ec7bb2faf096e8d",
+    "reason": "Vosk explicitly recognizes a mucks sixteen; Whisper writes Amux 16. Both match all remaining words, read/write, its and card’s; right/write and it’s/its are homophones. No acoustic flags beyond transcript normalization."
   }
 }
