@@ -43,6 +43,7 @@ def tokenize(s,style='cardinal',expand_contractions=True):
  s=re.sub(r'\b(\d+)s\b',lambda m:cardinal(int(m[1]))+'s',s)
  s=re.sub(r'(?<=\d)\s*[-–]\s*(?=\d)|(?<!\w)-(?=\d)',' minus ',s)
  s=re.sub(r'(?<=[a-z0-9])\s*-\s*(?=\*a\b|(?:in|out)\d+\b|[abdxyz]\b)',' minus ',s)
+ s=re.sub(r'(?<!\w)-(?=[abdxyz]\b)',' minus ',s)
  s=re.sub(r'\*a\b',' star a ',s)
  for pattern,replacement in [(r'≤|<=',' less than or equal to '),(r'≥|>=',' greater than or equal to '),(r'≠|!=',' not equal to '),(r'<',' less than '),(r'>',' greater than '),(r'\+',' plus '),(r'×',' times '),(r'÷',' divided by '),(r'(?<=[a-z0-9])/(?=[a-z0-9])',' divided by '),(r'(?<=\d)\^(?=\d)',' to the power of '),(r'=',' equals '),(r'\bequal to\b|\bequal\b',' equals '),(r'\b(?:mucks|mux)\b',' mux '),(r'\b(?:dmux|dee[- ]mucks|d[- ]mucks)\b',' dmux '),(r'\b(?:xor|ex[- ]or|x[- ]or)\b',' xor '),(r'\b(?:prepernum|prepare[- ]num)\b',' prepare num ')]:
   s=re.sub(pattern,replacement,s)
@@ -87,6 +88,14 @@ def compare(exp,hyp):
    d,ops=alignment(a,b);rat=1-d/max(1,len(a),len(b));key=(d,-rat,abs(len(a)-len(b)))
    if best is None or key<best[0]:best=(key,dict(match=d==0,edits=d,similarity=round(rat,4),word_error_rate=round(d/max(1,len(a)),4),expected_tokens=a,asr_tokens=b,differences=ops))
  return best[1]
+def compare_row(row,hyp):
+ exp=row.get('qa_expected_text') or row['text']
+ result=compare(exp,hyp)
+ codes=row.get('qa_binary_codes',[])
+ # A number written as digits by ASR cannot resolve how it was spoken.
+ ambiguous=bool(result['match'] and any(re.search(r'(?<![a-z0-9])'+re.escape(code)+r'(?![a-z0-9])',hyp,re.I) for code in codes))
+ if ambiguous:result['binary_rendering_ambiguous']=True
+ return result
 def wav_read(data):
  with wave.open(io.BytesIO(data)) as f:
   n,c,sw,sr,comp=f.getnframes(),f.getnchannels(),f.getsampwidth(),f.getframerate(),f.getcomptype()
@@ -162,9 +171,11 @@ def main():
    # resample for direct 16k audio; preserve waveform and punctuation; no prompt leakage.
    samples=np.interp(np.arange(0,len(x),sr/16000),np.arange(len(x)),x).astype(np.float32)
    segments,_=model.transcribe(samples,language='en',beam_size=3,temperature=0,condition_on_previous_text=False,vad_filter=False)
-   seg=list(segments);transcript=' '.join(v.text.strip() for v in seg).strip();asr[name]=dict(compare(row['text'],transcript),transcript=transcript,segments=[dict(start=v.start,end=v.end,avg_logprob=v.avg_logprob,no_speech_prob=v.no_speech_prob) for v in seg])
-  flags=assess(m,asr,row['text']);status='error' if any(x['level']=='error' for x in flags) else 'candidate' if any(x['level']=='candidate' for x in flags) else 'uncertain' if flags else 'screened'
-  entries.append(dict(filename=fn,text=row['text'],speaker=row.get('speaker'),voice=row.get('voice'),batch=row.get('batch'),route_ids=row.get('route_ids',[]),flags=flags,sha256=sha(b),bytes=len(b),metrics=m,context_review_markers=[],asr=asr,status=status));print(fn,status,flush=True)
+   seg=list(segments);transcript=' '.join(v.text.strip() for v in seg).strip();asr[name]=dict(compare_row(row,transcript),transcript=transcript,segments=[dict(start=v.start,end=v.end,avg_logprob=v.avg_logprob,no_speech_prob=v.no_speech_prob) for v in seg])
+  flags=assess(m,asr,row['text']);
+  if any(v.get('binary_rendering_ambiguous') for v in asr.values()) and not any(v['match'] and not v.get('binary_rendering_ambiguous') for v in asr.values()):flags.append(dict(level='uncertain',reason='binary_rendering_ambiguous',detail='ASR numeral orthography obscures exact digit-by-digit pronunciation; focused QA needed.'))
+  status='error' if any(x['level']=='error' for x in flags) else 'candidate' if any(x['level']=='candidate' for x in flags) else 'uncertain' if flags else 'screened'
+  entries.append(dict(filename=fn,text=row['text'],qa_expected_text=row.get('qa_expected_text'),qa_binary_codes=row.get('qa_binary_codes',[]),speaker=row.get('speaker'),voice=row.get('voice'),batch=row.get('batch'),route_ids=row.get('route_ids',[]),flags=flags,sha256=sha(b),bytes=len(b),metrics=m,context_review_markers=[],asr=asr,status=status));print(fn,status,flush=True)
  r=dict(schema='english-gemini-qa-v1',archive=zpath.name,archive_path=str(zpath.resolve()),archive_sha256=sha(zpath.read_bytes()),spec=P(a.spec).name,spec_sha256=sha(P(a.spec).read_bytes()),expected_count=len(spec),asr_models=list(models),asr_errors=errors,limitations='Independent ASR and waveform screening only; no claim of listening or speaker identity.',archive_flags=[],entries=entries,actual_count=len(entries),missing=[],extra=[],duplicates=[],voice_baselines={},summary=dict(collections.Counter(x['status'] for x in entries)),archive_structurally_valid=True,retake_candidates=[x['filename'] for x in entries if x['status']=='candidate'],uncertain=[x['filename'] for x in entries if x['status']=='uncertain'])
  write_json(a.out,r);print(r['summary'])
 if __name__=='__main__':main()

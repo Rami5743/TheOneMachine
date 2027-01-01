@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a reproducible selected-take queue with explicit conservative QA decisions."""
 import argparse, collections, json, pathlib,re,sys
-from qa_batch import compare,expected_map,read_json,write_json,tokenize
+from qa_batch import compare,compare_row,expected_map,read_json,write_json,tokenize
 P=pathlib.Path
 ORTHO=[(r'\bwork table\b','worktable'),(r'\bstore room\b','storeroom'),(r'\balright\b','all right'),(r'\bok\b','okay'),(r'\bcolour(s|ed)?\b',r'color\1'),(r'\bcentre(s|d)?\b',r'center\1'),(r'\bprogramme(s)?\b',r'program\1'),(r'\bneighbour(s)?\b',r'neighbor\1'),(r'\borganis(e|ed|ing|ation)\b',r'organiz\1'),(r'\bumm+\b','um'),(r'\buhh+\b','uh'),(r'\bahh+\b','ah')]
 def ortho(s,expected):
@@ -18,8 +18,9 @@ def normal_matches(row):
  a=[]
  for k,v in row.get('asr',{}).items():
   if 'transcript' not in v:continue
-  raw=v if 'match'in v else compare(row['text'],v['transcript'])
-  norm=raw if raw['match'] else compare(ortho(row['text'],row['text']),ortho(v['transcript'],row['text']))
+  raw=compare_row(row,v['transcript']) if row.get('qa_expected_text') else v if 'match'in v else compare(row['text'],v['transcript'])
+  exp=row.get('qa_expected_text') or row['text']
+  norm=raw if raw['match'] else compare_row(dict(row,qa_expected_text=ortho(exp,exp)),ortho(v['transcript'],exp))
   a.append((k,norm,v['transcript']))
  return a
 def classify(q):
@@ -37,6 +38,7 @@ def classify(q):
  if m.get('longest_interior_silence_seconds',0)> (1.4 if re.search(r'[,;.!?…]',q['text'][:-1]) else 1.05):risks.append('unusually long interior pause')
  
  if n:
+  if all(not v['match'] or v.get('binary_rendering_ambiguous') for _,v,_ in a):return ('uncertain','ASR writes binary codes as numerals; exact digit-by-digit reading is not established. '+dif,n)
   if risks:return ('retake','; '.join(risks)+'. '+dif,n)
   if n==1 and a[0][0]=='base.en' and not a[0][1]['match'] and a[0][1]['similarity']<.65 and len(tokenize(q['text']))>=4:return ('uncertain','Substantial discrepancy in one recognizer. '+dif,n)
   return ('pass',('Both independent recognizers match (including ordinary spelling variants).' if n==2 else 'One independent recognizer matches; other discrepancy alone is not proof of error.')+' '+dif,n)
