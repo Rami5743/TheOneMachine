@@ -13,6 +13,8 @@ def ortho(s,expected):
  # ASR typography and exact homophones in named game labels do not establish an audio error.
  if re.search(r'\bits beginning\b',expected,re.I):s=re.sub(r"\bit['’]s beginning\b",'its beginning',s)
  if re.search(r"\bquotient['’]s\b",expected,re.I):s=re.sub(r'\bquotients\b',"quotient's",s)
+ if re.search(r'\bbetween writes\b',expected,re.I):s=re.sub(r'\bbetween rights\b','between writes',s)
+ if re.search(r'\bprg-adr\b',expected,re.I):s=re.sub(r'\bp[ -]?r[ -]?g[ -]?a[ -]?d[ -]?r\b','prgadr',s)
  if re.search(r'\boverwrote\b',expected,re.I):s=re.sub(r'\bover[ -]wrote\b','overwrote',s)
  if re.search(r'\binto D\b',expected):s=re.sub(r'\bin to d\b','into d',s)
  if re.search(r'\bappear too\b',expected,re.I):s=re.sub(r'\bappear (?:to|two|2)\b','appear too',s)

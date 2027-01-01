@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tasks-7_043__05-single-retake-a",
+    "wav": "tasks-7_043__05-single.wav",
+    "filename": "tasks-7_043__05-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "The JmpCnt also receives the two bits from the ALU that give the relevant information about the result of the computation: zr - did it come out 0 ng - did it come out negative The card's output is one bit that says whether to jump.",
+    "source_text": "The JmpCnt also receives the two bits from the ALU that give the relevant information about the result of the computation: zr - did it come out 0 ng - did it come out negative The card's output is one bit that says whether to jump.",
+    "spoken_text": "The JmpCnt also receives the two bits from the ALU that give the relevant information about the result of the computation: zr - did it come out 0 ng - did it come out negative The card's output is one bit that says whether to jump.",
+    "group": "tasks-7",
+    "batch": "tasks-7",
+    "route_id": "tasks-7_043",
+    "route_ids": [
+      "tasks-7_043"
+    ],
+    "whole_utterance": "This is the part of the control unit in charge of jumping. It receives a bus 2 bits wide made of the bits that say what the jump conditions are: if the first bit is 1, we jump if the result came out 0. If the second bit is 1, we jump if the result came out negative. Note that both bits can be 1, and then we jump in either of the two cases. The JmpCnt also receives the two bits from the ALU that give the relevant information about the result of the computation: zr - did it come out 0 ng - did it come out negative The card's output is one bit that says whether to jump.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "Note that both bits can be 1, and then we jump in either of the two cases.",
+    "sentence_after": null,
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"The JMP CNT also receives the two bits from the ALU that give the relevant information about the result of the computation. ZR, did it come out zero, and G, did it come out negative. The card's output is one bit that says whether to jump.\"; tiny.en: \"The JMP CNT also receives the two bits from the ALU that give the relevant information about the result of the computation. ZR did it come out zero, and G did it come out negative. The card's output is one bit that says whether to jump.\" Use N G as two distinct letter names, never and G; Z R as two letters.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible.",
+    "original_filename": "tasks-7_043__05-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"The JMP CNT also receives the two bits from the ALU that give the relevant information about the result of the computation. ZR, did it come out zero, and G, did it come out negative. The card's output is one bit that says whether to jump.\"; tiny.en: \"The JMP CNT also receives the two bits from the ALU that give the relevant information about the result of the computation. ZR did it come out zero, and G did it come out negative. The card's output is one bit that says whether to jump.\""
+  },
+  {
+    "id": "tasks-7_051__01-single-retake-a",
+    "wav": "tasks-7_051__01-single.wav",
+    "filename": "tasks-7_051__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "You can use Cont0 to take care of storing the ALU result, and JmpCnt to take care of the jump.",
+    "source_text": "You can use Cont0 to take care of storing the ALU result, and JmpCnt to take care of the jump.",
+    "spoken_text": "You can use Cont0 to take care of storing the ALU result, and JmpCnt to take care of the jump.",
+    "group": "tasks-7",
+    "batch": "tasks-7",
+    "route_id": "tasks-7_051",
+    "route_ids": [
+      "tasks-7_051"
+    ],
+    "whole_utterance": "You can use Cont0 to take care of storing the ALU result, and JmpCnt to take care of the jump.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'You can use cot zero to take care of storing the ALU result and JMP CNT to take care of the jump.'; tiny.en: 'You can use Kant Zero to take care of storing the ALU result and JMP CNT to take care of the jump.' Use Cont as the single syllable “kont” (clear n followed by final t, no extra syllable or expansion to control); Cont0 is “kont zero”.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible.",
+    "original_filename": "tasks-7_051__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'You can use cot zero to take care of storing the ALU result and JMP CNT to take care of the jump.'; tiny.en: 'You can use Kant Zero to take care of storing the ALU result and JMP CNT to take care of the jump.'"
+  },
+  {
+    "id": "tasks-8_005__01-single-retake-a",
+    "wav": "tasks-8_005__01-single.wav",
+    "filename": "tasks-8_005__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Do you want me to replace PC0 with PC, Cont0 with Cont, and ALU3 with ALU4?",
+    "source_text": "Do you want me to replace PC0 with PC, Cont0 with Cont, and ALU3 with ALU4?",
+    "spoken_text": "Do you want me to replace PC0 with PC, Cont0 with Cont, and ALU3 with ALU4?",
+    "group": "tasks-8",
+    "batch": "tasks-8",
+    "route_id": "tasks-8_005",
+    "route_ids": [
+      "tasks-8_005"
+    ],
+    "whole_utterance": "Do you want me to replace PC0 with PC, Cont0 with Cont, and ALU3 with ALU4? It will erase everything you've done.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "It will erase everything you've done.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Do you want me to replace PC-0 with PC? Control-0 with Control and ALU-3 with ALU-4?'; tiny.en: 'Do you want me to replace PC-0 with PC? Control-0 with Control and ALU-3 with ALU-4?' Use Cont as the single syllable “kont” (clear n followed by final t, no extra syllable or expansion to control); Cont0 is “kont zero”.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible.",
+    "original_filename": "tasks-8_005__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Do you want me to replace PC-0 with PC? Control-0 with Control and ALU-3 with ALU-4?'; tiny.en: 'Do you want me to replace PC-0 with PC? Control-0 with Control and ALU-3 with ALU-4?'"
+  },
+  {
+    "id": "tasks-8_007__01-single-retake-a",
+    "wav": "tasks-8_007__01-single.wav",
+    "filename": "tasks-8_007__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Notice that the Cont needs more information than the Cont0 needed.",
+    "source_text": "Notice that the Cont needs more information than the Cont0 needed.",
+    "spoken_text": "Notice that the Cont needs more information than the Cont0 needed.",
+    "group": "tasks-8",
+    "batch": "tasks-8",
+    "route_id": "tasks-8_007",
+    "route_ids": [
+      "tasks-8_007"
+    ],
+    "whole_utterance": "Notice that the Cont needs more information than the Cont0 needed. It also gives you more information. Where should it be connected?",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "It also gives you more information.",
+    "direction": "Clear matter-of-fact clarification/warning; do not whisper or dramatize. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Notice that the COT 2 needs more information than the COT 0 needed.'; tiny.en: 'Notice that the cot 2 needs more information than the cot 0 needed.' Use Cont as the single syllable “kont” (clear n followed by final t, no extra syllable or expansion to control); Cont0 is “kont zero”.",
+    "sentence_direction": "Clear matter-of-fact clarification/warning; do not whisper or dramatize.",
+    "original_filename": "tasks-8_007__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Notice that the COT 2 needs more information than the COT 0 needed.'; tiny.en: 'Notice that the cot 2 needs more information than the cot 0 needed.'"
+  }
+]
