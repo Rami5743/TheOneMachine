@@ -1,0 +1,128 @@
+[
+  {
+    "id": "078_2.1_nand-workshop-1943__03-single-retake-a",
+    "filename": "078_2.1_nand-workshop-1943__03-single-retake-a.wav",
+    "text": "I'm made of just two triodes and a resistor.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "078_2.1_nand-workshop-1943"
+    ],
+    "direction": "Nand's friendly self-introduction, modest explanation of construction and slight pride in what can be built; no childish squeal or prolonged boast. Maintain the established character voice. Articulate these expected words distinctly in their ordinary connected phrase: am. Independent natural first take. Preserve the spoken contraction \"I’m\" with its final m clearly audible; do not read it as I made.",
+    "whole_utterance": "Hi, I'm Nand. I'm one of the simplest circuits there is. I'm made of just two triodes and a resistor. But any computing machine can be built out of me, even the computer you and John are trying to build.",
+    "preceding_context": "Von Neumann: Excellent. This is our storeroom. Start getting to know the equipment. I have to run to a meeting with Robert.",
+    "following_context": "Nand: I have two inputs.",
+    "sentence_before": "I'm one of the simplest circuits there is.",
+    "sentence_after": "But any computing machine can be built out of me, even the computer you and John are trying to build.",
+    "sentence_direction": "Nand's friendly self-introduction, modest explanation of construction and slight pride in what can be built; no childish squeal or prolonged boast. Maintain the established character voice.",
+    "original_filename": "078_2.1_nand-workshop-1943__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['am']; recognized []. base.en: 'I made of just two triodes and a resistor.'; tiny.en: 'I made of just two triodes and a resistor.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "084_2.1_nand-workshop-1943__01-single-retake-a",
+    "filename": "084_2.1_nand-workshop-1943__01-single-retake-a.wav",
+    "text": "Today, to put several electronic components together, you have to arrange us on a card and solder.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "084_2.1_nand-workshop-1943"
+    ],
+    "direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady. Articulate these expected words distinctly in their ordinary connected phrase: us. Do not substitute the mistranscribed words it, this. Independent natural first take.",
+    "whole_utterance": "Today, to put several electronic components together, you have to arrange us on a card and solder. In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip. These chips will be mounted on cards, and computers will be built from them.",
+    "preceding_context": "Nand: Want to know what I do? Try connecting some of my inputs to a power source and the output to a lamp. Just don't mix them up. That could burn me out.",
+    "following_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "sentence_before": null,
+    "sentence_after": "In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip.",
+    "sentence_direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady.",
+    "original_filename": "084_2.1_nand-workshop-1943__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['us']; recognized ['it', 'this']. base.en: 'Today, to put several electronic components together, you have to arrange this on a card and solder.'; tiny.en: 'Today, to put several electronic components together, you have to arrange it on a card and solder.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "ui_nand_003__04-single-retake-a",
+    "filename": "ui_nand_003__04-single-retake-a.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_nand_003"
+    ],
+    "direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation. Articulate these expected words distinctly in their ordinary connected phrase: and's. Do not substitute the mistranscribed words and, ann's. Independent natural first take. And is the name of the AND gate, pronounced like the English word and but with audible d and possessive z. No added words.",
+    "whole_utterance": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high — just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And's output would be low in the same state.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "The N in my name is short for the word Not.",
+    "sentence_after": null,
+    "sentence_direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation.",
+    "original_filename": "ui_nand_003__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words [\"and's\"]; recognized ['and', \"ann's\"]. base.en: \"So, my output is high only if Ann's output would be low in the same state.\"; tiny.en: 'So my output is high only if and output would be low in the same state.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "084_2.1_nand-workshop-1943__02-single-retake-a",
+    "filename": "084_2.1_nand-workshop-1943__02-single-retake-a.wav",
+    "text": "In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "084_2.1_nand-workshop-1943"
+    ],
+    "direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady. Use will, not would, and connected together rather than connect it together. Read the entire sentence as one natural thought with short pauses at the written commas.",
+    "whole_utterance": "Today, to put several electronic components together, you have to arrange us on a card and solder. In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip. These chips will be mounted on cards, and computers will be built from them.",
+    "preceding_context": "Nand: Want to know what I do? Try connecting some of my inputs to a power source and the output to a lamp. Just don't mix them up. That could burn me out.",
+    "following_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "sentence_before": "Today, to put several electronic components together, you have to arrange us on a card and solder.",
+    "sentence_after": "These chips will be mounted on cards, and computers will be built from them.",
+    "sentence_direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady.",
+    "original_filename": "084_2.1_nand-workshop-1943__02-single.wav",
+    "retake_type": "targeted",
+    "retake_reason": "Independent ASRs differed on will and connected"
+  },
+  {
+    "id": "079_2.1_nand-workshop-1943__01-single-retake-a",
+    "filename": "079_2.1_nand-workshop-1943__01-single-retake-a.wav",
+    "text": "I have two inputs.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "079_2.1_nand-workshop-1943"
+    ],
+    "direction": "Plain demonstration: two inputs. Continuation into 080; no overemphasis on the number. Brief neutral explanatory tone, same Achird voice but ordinary conversational register.",
+    "whole_utterance": "I have two inputs.",
+    "preceding_context": "Nand: Hi, I'm Nand. I'm one of the simplest circuits there is. I'm made of just two triodes and a resistor. But any computing machine can be built out of me, even the computer you and John are trying to build.",
+    "following_context": "Nand: And one output.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Plain demonstration: two inputs. Continuation into 080; no overemphasis on the number.",
+    "original_filename": "079_2.1_nand-workshop-1943__01-single.wav",
+    "retake_type": "targeted",
+    "retake_reason": "High sustained pitch in short explanation"
+  },
+  {
+    "id": "083_2.1_nand-workshop-1943__03-single-retake-a",
+    "filename": "083_2.1_nand-workshop-1943__03-single-retake-a.wav",
+    "text": "Just don't mix them up.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "083_2.1_nand-workshop-1943"
+    ],
+    "direction": "Curious invitation, then patient instruction. Last two sentences are a clear friendly safety reminder, not comic terror or scream. Gentle friendly caution, not a shrill warning or theatrical emphasis.",
+    "whole_utterance": "Want to know what I do? Try connecting some of my inputs to a power source and the output to a lamp. Just don't mix them up. That could burn me out.",
+    "preceding_context": "Nand: But you don't need to worry about that; John has people who take care of it.",
+    "following_context": "Nand: Today, to put several electronic components together, you have to arrange us on a card and solder. In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip. These chips will be mounted on cards, and computers will be built from them.",
+    "sentence_before": "Try connecting some of my inputs to a power source and the output to a lamp.",
+    "sentence_after": "That could burn me out.",
+    "sentence_direction": "Curious invitation, then patient instruction. Last two sentences are a clear friendly safety reminder, not comic terror or scream.",
+    "original_filename": "083_2.1_nand-workshop-1943__03-single.wav",
+    "retake_type": "targeted",
+    "retake_reason": "High sustained pitch for a short warning"
+  }
+]

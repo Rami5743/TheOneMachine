@@ -1,0 +1,244 @@
+{
+  "english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_part01.zip": {
+    "078_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 16,
+      "p10": 142.9,
+      "median": 177.6,
+      "p90": 285.0,
+      "range_semitones": 11.9,
+      "voiced_high_ratio": 0.188
+    },
+    "078_2.1_nand-workshop-1943__02-single.wav": {
+      "frames": 63,
+      "p10": 159.9,
+      "median": 203.6,
+      "p90": 246.2,
+      "range_semitones": 7.5,
+      "voiced_high_ratio": 0.333
+    },
+    "078_2.1_nand-workshop-1943__03-single.wav": {
+      "frames": 91,
+      "p10": 118.5,
+      "median": 158.2,
+      "p90": 220.8,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.11
+    },
+    "078_2.1_nand-workshop-1943__04-single.wav": {
+      "frames": 176,
+      "p10": 107.6,
+      "median": 151.5,
+      "p90": 244.6,
+      "range_semitones": 14.2,
+      "voiced_high_ratio": 0.165
+    },
+    "079_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 21,
+      "p10": 173.2,
+      "median": 247.7,
+      "p90": 267.2,
+      "range_semitones": 7.5,
+      "voiced_high_ratio": 0.81
+    },
+    "080_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 30,
+      "p10": 109.1,
+      "median": 129.5,
+      "p90": 158.4,
+      "range_semitones": 6.5,
+      "voiced_high_ratio": 0.033
+    },
+    "081_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 75,
+      "p10": 93.7,
+      "median": 134.1,
+      "p90": 182.2,
+      "range_semitones": 11.5,
+      "voiced_high_ratio": 0.0
+    },
+    "082_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 91,
+      "p10": 131.4,
+      "median": 170.0,
+      "p90": 221.3,
+      "range_semitones": 9.0,
+      "voiced_high_ratio": 0.11
+    },
+    "083_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 42,
+      "p10": 140.4,
+      "median": 173.7,
+      "p90": 320.9,
+      "range_semitones": 14.3,
+      "voiced_high_ratio": 0.19
+    },
+    "083_2.1_nand-workshop-1943__02-single.wav": {
+      "frames": 122,
+      "p10": 120.2,
+      "median": 170.6,
+      "p90": 231.6,
+      "range_semitones": 11.4,
+      "voiced_high_ratio": 0.189
+    },
+    "083_2.1_nand-workshop-1943__03-single.wav": {
+      "frames": 29,
+      "p10": 173.6,
+      "median": 228.4,
+      "p90": 277.4,
+      "range_semitones": 8.1,
+      "voiced_high_ratio": 0.69
+    },
+    "083_2.1_nand-workshop-1943__04-single.wav": {
+      "frames": 45,
+      "p10": 146.8,
+      "median": 191.5,
+      "p90": 269.9,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.133
+    },
+    "084_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 110,
+      "p10": 109.2,
+      "median": 150.7,
+      "p90": 200.5,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.009
+    },
+    "084_2.1_nand-workshop-1943__02-single.wav": {
+      "frames": 311,
+      "p10": 113.0,
+      "median": 159.7,
+      "p90": 227.4,
+      "range_semitones": 12.1,
+      "voiced_high_ratio": 0.135
+    },
+    "084_2.1_nand-workshop-1943__03-single.wav": {
+      "frames": 93,
+      "p10": 111.0,
+      "median": 130.4,
+      "p90": 249.3,
+      "range_semitones": 14.0,
+      "voiced_high_ratio": 0.172
+    },
+    "085_2.1_nand-workshop-1943__01-single.wav": {
+      "frames": 189,
+      "p10": 99.0,
+      "median": 139.0,
+      "p90": 243.8,
+      "range_semitones": 15.6,
+      "voiced_high_ratio": 0.175
+    },
+    "085_2.1_nand-workshop-1943__02-single.wav": {
+      "frames": 26,
+      "p10": 106.0,
+      "median": 131.0,
+      "p90": 172.9,
+      "range_semitones": 8.5,
+      "voiced_high_ratio": 0.0
+    },
+    "085_2.1_nand-workshop-1943__03-single.wav": {
+      "frames": 78,
+      "p10": 97.8,
+      "median": 141.0,
+      "p90": 160.5,
+      "range_semitones": 8.6,
+      "voiced_high_ratio": 0.0
+    },
+    "085_2.1_nand-workshop-1943__04-single.wav": {
+      "frames": 223,
+      "p10": 101.0,
+      "median": 123.0,
+      "p90": 206.6,
+      "range_semitones": 12.4,
+      "voiced_high_ratio": 0.076
+    },
+    "085_2.1_nand-workshop-1943__05-single.wav": {
+      "frames": 139,
+      "p10": 94.7,
+      "median": 124.3,
+      "p90": 185.5,
+      "range_semitones": 11.6,
+      "voiced_high_ratio": 0.022
+    },
+    "ui_nand_001__01-single.wav": {
+      "frames": 138,
+      "p10": 126.8,
+      "median": 154.5,
+      "p90": 212.9,
+      "range_semitones": 9.0,
+      "voiced_high_ratio": 0.08
+    },
+    "ui_nand_001__02-single.wav": {
+      "frames": 76,
+      "p10": 104.9,
+      "median": 171.8,
+      "p90": 243.1,
+      "range_semitones": 14.6,
+      "voiced_high_ratio": 0.303
+    },
+    "ui_nand_001__03-single.wav": {
+      "frames": 66,
+      "p10": 116.5,
+      "median": 159.0,
+      "p90": 233.5,
+      "range_semitones": 12.0,
+      "voiced_high_ratio": 0.121
+    },
+    "ui_nand_002__01-single.wav": {
+      "frames": 147,
+      "p10": 100.3,
+      "median": 118.9,
+      "p90": 220.2,
+      "range_semitones": 13.6,
+      "voiced_high_ratio": 0.102
+    },
+    "ui_nand_002__02-single.wav": {
+      "frames": 136,
+      "p10": 93.1,
+      "median": 131.0,
+      "p90": 223.1,
+      "range_semitones": 15.1,
+      "voiced_high_ratio": 0.11
+    },
+    "ui_nand_002__03-single.wav": {
+      "frames": 114,
+      "p10": 106.8,
+      "median": 144.2,
+      "p90": 197.8,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.088
+    },
+    "ui_nand_003__01-single.wav": {
+      "frames": 93,
+      "p10": 97.0,
+      "median": 128.7,
+      "p90": 238.0,
+      "range_semitones": 15.5,
+      "voiced_high_ratio": 0.151
+    },
+    "ui_nand_003__02-single.wav": {
+      "frames": 221,
+      "p10": 108.2,
+      "median": 164.4,
+      "p90": 211.8,
+      "range_semitones": 11.6,
+      "voiced_high_ratio": 0.054
+    },
+    "ui_nand_003__03-single.wav": {
+      "frames": 87,
+      "p10": 111.1,
+      "median": 133.7,
+      "p90": 169.6,
+      "range_semitones": 7.3,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_nand_003__04-single.wav": {
+      "frames": 123,
+      "p10": 106.3,
+      "median": 135.1,
+      "p90": 187.0,
+      "range_semitones": 9.8,
+      "voiced_high_ratio": 0.016
+    }
+  }
+}
