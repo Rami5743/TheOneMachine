@@ -1,0 +1,12 @@
+{
+  "english-production/archives/dialogue_2.6-3.3_en/dialogue_2.6-3.3_en_retakes05.zip": {
+    "150_3.1_feedback__02-single-retake-final-technical-38-a.wav": {
+      "frames": 90,
+      "p10": 110.7,
+      "median": 152.4,
+      "p90": 195.1,
+      "range_semitones": 9.8,
+      "voiced_high_ratio": 0.067
+    }
+  }
+}

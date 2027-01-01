@@ -1,0 +1,3406 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "narrator_en_retakes38.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/narrator_en/narrator_en_retakes38.zip",
+  "archive_sha256": "ad9d544f80aac678502d1afe225a3d9e0d56c169dc1190317e26447e9d5d951e",
+  "spec": "narrator_en_retakes38-generation.json",
+  "spec_sha256": "c57e50e6aeee42a44f3af9b0fdfba565f4f71f1ebdb98904fcaead25efa99fe3",
+  "expected_count": 5,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "explain-1_005__07-single-retake-final-technical-38-a.wav",
+      "text": "You could also try to build it with the general method for building a card from a truth table, but that would take billions of NANDs.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "explain-1",
+      "route_ids": [
+        "explain-1_005"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "9ba2db901dd8f829f5568a251a76473cf60635a8a680fe943af991c8709f7f07",
+      "bytes": 359564,
+      "metrics": {
+        "duration_seconds": 7.49,
+        "active_span_seconds": 7.26,
+        "active_seconds": 5.82,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.48,
+        "interior_silences": [
+          {
+            "start": 4.58,
+            "duration": 0.48
+          },
+          {
+            "start": 5.9,
+            "duration": 0.24
+          },
+          {
+            "start": 5.16,
+            "duration": 0.08
+          },
+          {
+            "start": 1.68,
+            "duration": 0.06
+          },
+          {
+            "start": 3.14,
+            "duration": 0.06
+          },
+          {
+            "start": 4.12,
+            "duration": 0.06
+          },
+          {
+            "start": 0.72,
+            "duration": 0.04
+          },
+          {
+            "start": 2.6,
+            "duration": 0.04
+          },
+          {
+            "start": 3.58,
+            "duration": 0.04
+          },
+          {
+            "start": 3.84,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -1.4814,
+        "rms_dbfs": -16.1252,
+        "speech_span_rms_dbfs": -15.9898,
+        "activity_threshold_dbfs": -36.3543,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 145.45,
+          "median": 190.48,
+          "p90": 258.06,
+          "p90_p10_semitones": 9.93,
+          "frames": 172,
+          "contour_approx": [
+            [
+              0.1,
+              216.22
+            ],
+            [
+              0.12,
+              205.13
+            ],
+            [
+              0.14,
+              190.48
+            ],
+            [
+              0.16,
+              205.13
+            ],
+            [
+              0.18,
+              216.22
+            ],
+            [
+              0.2,
+              222.22
+            ],
+            [
+              0.22,
+              210.53
+            ],
+            [
+              0.3,
+              250.0
+            ],
+            [
+              0.32,
+              250.0
+            ],
+            [
+              0.34,
+              242.42
+            ],
+            [
+              0.36,
+              250.0
+            ],
+            [
+              0.38,
+              258.06
+            ],
+            [
+              0.4,
+              275.86
+            ],
+            [
+              0.44,
+              307.69
+            ],
+            [
+              0.46,
+              320.0
+            ],
+            [
+              0.48,
+              320.0
+            ],
+            [
+              0.5,
+              333.33
+            ],
+            [
+              0.52,
+              320.0
+            ],
+            [
+              0.62,
+              333.33
+            ],
+            [
+              0.64,
+              307.69
+            ],
+            [
+              0.66,
+              307.69
+            ],
+            [
+              0.68,
+              296.3
+            ],
+            [
+              0.84,
+              266.67
+            ],
+            [
+              0.86,
+              258.06
+            ],
+            [
+              0.88,
+              250.0
+            ],
+            [
+              0.9,
+              250.0
+            ],
+            [
+              0.92,
+              250.0
+            ],
+            [
+              0.94,
+              242.42
+            ],
+            [
+              0.96,
+              235.29
+            ],
+            [
+              0.98,
+              210.53
+            ],
+            [
+              1.0,
+              216.22
+            ],
+            [
+              1.02,
+              210.53
+            ],
+            [
+              1.04,
+              200.0
+            ],
+            [
+              1.06,
+              186.05
+            ],
+            [
+              1.08,
+              170.21
+            ],
+            [
+              1.1,
+              156.86
+            ],
+            [
+              1.12,
+              145.45
+            ],
+            [
+              1.18,
+              181.82
+            ],
+            [
+              1.2,
+              181.82
+            ],
+            [
+              1.22,
+              181.82
+            ],
+            [
+              1.24,
+              186.05
+            ],
+            [
+              1.26,
+              186.05
+            ],
+            [
+              1.28,
+              190.48
+            ],
+            [
+              1.3,
+              190.48
+            ],
+            [
+              1.32,
+              190.48
+            ],
+            [
+              1.34,
+              181.82
+            ],
+            [
+              1.38,
+              205.13
+            ],
+            [
+              1.4,
+              205.13
+            ],
+            [
+              1.42,
+              200.0
+            ],
+            [
+              1.54,
+              160.0
+            ],
+            [
+              1.56,
+              166.67
+            ],
+            [
+              1.58,
+              177.78
+            ],
+            [
+              1.6,
+              177.78
+            ],
+            [
+              1.62,
+              173.91
+            ],
+            [
+              1.64,
+              166.67
+            ],
+            [
+              1.78,
+              160.0
+            ],
+            [
+              1.8,
+              148.15
+            ],
+            [
+              2.02,
+              186.05
+            ],
+            [
+              2.04,
+              195.12
+            ],
+            [
+              2.06,
+              195.12
+            ],
+            [
+              2.08,
+              200.0
+            ],
+            [
+              2.1,
+              205.13
+            ],
+            [
+              2.12,
+              205.13
+            ],
+            [
+              2.14,
+              205.13
+            ],
+            [
+              2.16,
+              205.13
+            ],
+            [
+              2.18,
+              205.13
+            ],
+            [
+              2.2,
+              200.0
+            ],
+            [
+              2.22,
+              195.12
+            ],
+            [
+              2.24,
+              190.48
+            ],
+            [
+              2.3,
+              160.0
+            ],
+            [
+              2.34,
+              170.21
+            ],
+            [
+              2.36,
+              177.78
+            ],
+            [
+              2.48,
+              200.0
+            ],
+            [
+              2.5,
+              195.12
+            ],
+            [
+              2.52,
+              195.12
+            ],
+            [
+              2.54,
+              186.05
+            ],
+            [
+              2.56,
+              181.82
+            ],
+            [
+              2.7,
+              166.67
+            ],
+            [
+              2.72,
+              160.0
+            ],
+            [
+              2.74,
+              153.85
+            ],
+            [
+              2.76,
+              140.35
+            ],
+            [
+              2.8,
+              160.0
+            ],
+            [
+              2.82,
+              156.86
+            ],
+            [
+              2.84,
+              153.85
+            ],
+            [
+              2.86,
+              153.85
+            ],
+            [
+              2.88,
+              156.86
+            ],
+            [
+              2.9,
+              153.85
+            ],
+            [
+              2.92,
+              150.94
+            ],
+            [
+              2.96,
+              166.67
+            ],
+            [
+              2.98,
+              166.67
+            ],
+            [
+              3.0,
+              163.27
+            ],
+            [
+              3.02,
+              160.0
+            ],
+            [
+              3.04,
+              153.85
+            ],
+            [
+              3.06,
+              148.15
+            ],
+            [
+              3.08,
+              145.45
+            ],
+            [
+              3.1,
+              142.86
+            ],
+            [
+              3.32,
+              135.59
+            ],
+            [
+              3.34,
+              133.33
+            ],
+            [
+              3.36,
+              133.33
+            ],
+            [
+              3.38,
+              133.33
+            ],
+            [
+              3.4,
+              135.59
+            ],
+            [
+              3.42,
+              135.59
+            ],
+            [
+              3.44,
+              137.93
+            ],
+            [
+              3.46,
+              140.35
+            ],
+            [
+              3.72,
+              142.86
+            ],
+            [
+              3.74,
+              137.93
+            ],
+            [
+              3.98,
+              186.05
+            ],
+            [
+              4.0,
+              186.05
+            ],
+            [
+              4.02,
+              195.12
+            ],
+            [
+              4.04,
+              205.13
+            ],
+            [
+              4.06,
+              200.0
+            ],
+            [
+              4.2,
+              258.06
+            ],
+            [
+              4.22,
+              250.0
+            ],
+            [
+              4.26,
+              216.22
+            ],
+            [
+              4.28,
+              216.22
+            ],
+            [
+              4.3,
+              216.22
+            ],
+            [
+              4.32,
+              216.22
+            ],
+            [
+              4.34,
+              210.53
+            ],
+            [
+              4.36,
+              228.57
+            ],
+            [
+              4.38,
+              235.29
+            ],
+            [
+              4.4,
+              235.29
+            ],
+            [
+              4.42,
+              235.29
+            ],
+            [
+              4.44,
+              242.42
+            ],
+            [
+              4.46,
+              250.0
+            ],
+            [
+              4.48,
+              258.06
+            ],
+            [
+              4.5,
+              266.67
+            ],
+            [
+              4.52,
+              266.67
+            ],
+            [
+              4.54,
+              275.86
+            ],
+            [
+              4.56,
+              266.67
+            ],
+            [
+              5.06,
+              166.67
+            ],
+            [
+              5.08,
+              173.91
+            ],
+            [
+              5.12,
+              195.12
+            ],
+            [
+              5.26,
+              186.05
+            ],
+            [
+              5.28,
+              186.05
+            ],
+            [
+              5.48,
+              258.06
+            ],
+            [
+              5.5,
+              250.0
+            ],
+            [
+              5.52,
+              250.0
+            ],
+            [
+              5.54,
+              216.22
+            ],
+            [
+              5.56,
+              205.13
+            ],
+            [
+              5.68,
+              210.53
+            ],
+            [
+              5.7,
+              210.53
+            ],
+            [
+              5.72,
+              210.53
+            ],
+            [
+              5.74,
+              210.53
+            ],
+            [
+              5.76,
+              216.22
+            ],
+            [
+              5.78,
+              216.22
+            ],
+            [
+              5.8,
+              205.13
+            ],
+            [
+              6.14,
+              181.82
+            ],
+            [
+              6.16,
+              177.78
+            ],
+            [
+              6.18,
+              177.78
+            ],
+            [
+              6.2,
+              173.91
+            ],
+            [
+              6.22,
+              173.91
+            ],
+            [
+              6.24,
+              173.91
+            ],
+            [
+              6.26,
+              177.78
+            ],
+            [
+              6.28,
+              181.82
+            ],
+            [
+              6.3,
+              186.05
+            ],
+            [
+              6.32,
+              181.82
+            ],
+            [
+              6.34,
+              181.82
+            ],
+            [
+              6.36,
+              170.21
+            ],
+            [
+              6.38,
+              153.85
+            ],
+            [
+              6.4,
+              150.94
+            ],
+            [
+              6.42,
+              148.15
+            ],
+            [
+              6.44,
+              145.45
+            ],
+            [
+              6.58,
+              135.59
+            ],
+            [
+              6.82,
+              148.15
+            ],
+            [
+              6.84,
+              140.35
+            ],
+            [
+              6.86,
+              145.45
+            ],
+            [
+              6.88,
+              145.45
+            ],
+            [
+              6.9,
+              142.86
+            ],
+            [
+              6.92,
+              142.86
+            ],
+            [
+              6.94,
+              148.15
+            ],
+            [
+              6.96,
+              145.45
+            ],
+            [
+              6.98,
+              140.35
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5910652920962199,
+        "approx_words_per_second": 3.581
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9615,
+          "word_error_rate": 0.0385,
+          "expected_tokens": [
+            "you",
+            "could",
+            "also",
+            "try",
+            "to",
+            "build",
+            "it",
+            "with",
+            "the",
+            "general",
+            "method",
+            "for",
+            "building",
+            "a",
+            "card",
+            "from",
+            "a",
+            "truth",
+            "table",
+            "but",
+            "that",
+            "would",
+            "take",
+            "billions",
+            "of",
+            "nands"
+          ],
+          "asr_tokens": [
+            "you",
+            "could",
+            "also",
+            "try",
+            "to",
+            "build",
+            "it",
+            "with",
+            "the",
+            "general",
+            "method",
+            "for",
+            "building",
+            "a",
+            "card",
+            "from",
+            "a",
+            "truth",
+            "table",
+            "but",
+            "that",
+            "would",
+            "take",
+            "billions",
+            "of",
+            "nans"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 25
+            }
+          ],
+          "transcript": "You could also try to build it with the general method for building a card from a truth table, but that would take billions of nans.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.88,
+              "avg_logprob": -0.19056670630679412,
+              "no_speech_prob": 0.0015388840110972524
+            },
+            {
+              "start": 4.88,
+              "end": 7.44,
+              "avg_logprob": -0.19056670630679412,
+              "no_speech_prob": 0.0015388840110972524
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9615,
+          "word_error_rate": 0.0385,
+          "expected_tokens": [
+            "you",
+            "could",
+            "also",
+            "try",
+            "to",
+            "build",
+            "it",
+            "with",
+            "the",
+            "general",
+            "method",
+            "for",
+            "building",
+            "a",
+            "card",
+            "from",
+            "a",
+            "truth",
+            "table",
+            "but",
+            "that",
+            "would",
+            "take",
+            "billions",
+            "of",
+            "nands"
+          ],
+          "asr_tokens": [
+            "you",
+            "could",
+            "also",
+            "try",
+            "to",
+            "build",
+            "it",
+            "with",
+            "the",
+            "general",
+            "method",
+            "for",
+            "building",
+            "a",
+            "card",
+            "from",
+            "a",
+            "truth",
+            "table",
+            "but",
+            "that",
+            "would",
+            "take",
+            "billions",
+            "of",
+            "nan's"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nan's",
+              "pos": 25
+            }
+          ],
+          "transcript": "you could also try to build it with the general method for building a card from a truth table but that would take billions of nan's",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.27,
+              "start": 0.09,
+              "word": "you"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.42,
+              "start": 0.27,
+              "word": "could"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.72,
+              "start": 0.42,
+              "word": "also"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.99,
+              "start": 0.72,
+              "word": "try"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.11,
+              "start": 0.99,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 1.11,
+              "word": "build"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.56,
+              "start": 1.41,
+              "word": "it"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.74,
+              "start": 1.56,
+              "word": "with"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.83,
+              "start": 1.74,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.22,
+              "start": 1.83,
+              "word": "general"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.61,
+              "start": 2.22,
+              "word": "method"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.76,
+              "start": 2.61,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.12,
+              "start": 2.76,
+              "word": "building"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.15,
+              "start": 3.12,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.6,
+              "start": 3.15,
+              "word": "card"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.81,
+              "start": 3.6,
+              "word": "from"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.87,
+              "start": 3.81,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.17,
+              "start": 3.87,
+              "word": "truth"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.59,
+              "start": 4.17,
+              "word": "table"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.22,
+              "start": 4.98,
+              "word": "but"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.46,
+              "start": 5.22,
+              "word": "that"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.61,
+              "start": 5.46,
+              "word": "would"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.94,
+              "start": 5.61,
+              "word": "take"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.75,
+              "start": 6.09,
+              "word": "billions"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.93,
+              "start": 6.78,
+              "word": "of"
+            },
+            {
+              "conf": 0.523867,
+              "end": 7.38,
+              "start": 6.93,
+              "word": "nan's"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "explain-2_003__05-single-retake-final-technical-38-a.wav",
+      "text": "You'll see that any calculation can be done with the right combination of Nands.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "explain-2",
+      "route_ids": [
+        "explain-2_003"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "1f12861c81ab8fec98bb0fa2886374a5784ae6ad076c90d312ce388dd4383ce9",
+      "bytes": 228044,
+      "metrics": {
+        "duration_seconds": 4.75,
+        "active_span_seconds": 4.52,
+        "active_seconds": 4.2,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 0.72,
+            "duration": 0.1
+          },
+          {
+            "start": 3.06,
+            "duration": 0.08
+          },
+          {
+            "start": 2.48,
+            "duration": 0.06
+          },
+          {
+            "start": 2.64,
+            "duration": 0.06
+          },
+          {
+            "start": 1.26,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.5665,
+        "rms_dbfs": -18.1373,
+        "speech_span_rms_dbfs": -17.9219,
+        "activity_threshold_dbfs": -39.8684,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 145.45,
+          "median": 210.53,
+          "p90": 258.06,
+          "p90_p10_semitones": 9.93,
+          "frames": 123,
+          "contour_approx": [
+            [
+              0.08,
+              222.22
+            ],
+            [
+              0.1,
+              216.22
+            ],
+            [
+              0.12,
+              216.22
+            ],
+            [
+              0.14,
+              222.22
+            ],
+            [
+              0.16,
+              222.22
+            ],
+            [
+              0.18,
+              216.22
+            ],
+            [
+              0.2,
+              216.22
+            ],
+            [
+              0.22,
+              222.22
+            ],
+            [
+              0.24,
+              222.22
+            ],
+            [
+              0.26,
+              216.22
+            ],
+            [
+              0.44,
+              250.0
+            ],
+            [
+              0.46,
+              266.67
+            ],
+            [
+              0.48,
+              250.0
+            ],
+            [
+              0.5,
+              250.0
+            ],
+            [
+              0.52,
+              258.06
+            ],
+            [
+              0.54,
+              266.67
+            ],
+            [
+              0.56,
+              266.67
+            ],
+            [
+              0.58,
+              258.06
+            ],
+            [
+              0.6,
+              210.53
+            ],
+            [
+              0.62,
+              195.12
+            ],
+            [
+              0.84,
+              173.91
+            ],
+            [
+              0.86,
+              177.78
+            ],
+            [
+              0.88,
+              186.05
+            ],
+            [
+              0.9,
+              210.53
+            ],
+            [
+              0.92,
+              228.57
+            ],
+            [
+              0.94,
+              242.42
+            ],
+            [
+              0.96,
+              258.06
+            ],
+            [
+              0.98,
+              266.67
+            ],
+            [
+              1.0,
+              266.67
+            ],
+            [
+              1.08,
+              266.67
+            ],
+            [
+              1.1,
+              266.67
+            ],
+            [
+              1.2,
+              250.0
+            ],
+            [
+              1.22,
+              258.06
+            ],
+            [
+              1.24,
+              235.29
+            ],
+            [
+              1.32,
+              258.06
+            ],
+            [
+              1.34,
+              242.42
+            ],
+            [
+              1.36,
+              235.29
+            ],
+            [
+              1.38,
+              228.57
+            ],
+            [
+              1.4,
+              235.29
+            ],
+            [
+              1.42,
+              228.57
+            ],
+            [
+              1.44,
+              228.57
+            ],
+            [
+              1.46,
+              235.29
+            ],
+            [
+              1.48,
+              242.42
+            ],
+            [
+              1.5,
+              266.67
+            ],
+            [
+              1.52,
+              266.67
+            ],
+            [
+              1.54,
+              258.06
+            ],
+            [
+              1.7,
+              150.94
+            ],
+            [
+              1.72,
+              148.15
+            ],
+            [
+              1.74,
+              148.15
+            ],
+            [
+              1.76,
+              148.15
+            ],
+            [
+              1.78,
+              148.15
+            ],
+            [
+              1.88,
+              181.82
+            ],
+            [
+              1.9,
+              173.91
+            ],
+            [
+              1.92,
+              170.21
+            ],
+            [
+              1.94,
+              166.67
+            ],
+            [
+              1.96,
+              160.0
+            ],
+            [
+              2.0,
+              170.21
+            ],
+            [
+              2.02,
+              170.21
+            ],
+            [
+              2.04,
+              166.67
+            ],
+            [
+              2.06,
+              166.67
+            ],
+            [
+              2.08,
+              156.86
+            ],
+            [
+              2.14,
+              205.13
+            ],
+            [
+              2.16,
+              216.22
+            ],
+            [
+              2.18,
+              222.22
+            ],
+            [
+              2.2,
+              222.22
+            ],
+            [
+              2.34,
+              145.45
+            ],
+            [
+              2.36,
+              145.45
+            ],
+            [
+              2.38,
+              145.45
+            ],
+            [
+              2.4,
+              142.86
+            ],
+            [
+              2.56,
+              173.91
+            ],
+            [
+              2.58,
+              170.21
+            ],
+            [
+              2.62,
+              153.85
+            ],
+            [
+              2.74,
+              173.91
+            ],
+            [
+              2.76,
+              170.21
+            ],
+            [
+              2.78,
+              166.67
+            ],
+            [
+              2.8,
+              163.27
+            ],
+            [
+              2.82,
+              160.0
+            ],
+            [
+              2.84,
+              170.21
+            ],
+            [
+              2.86,
+              195.12
+            ],
+            [
+              2.88,
+              205.13
+            ],
+            [
+              2.9,
+              210.53
+            ],
+            [
+              2.92,
+              216.22
+            ],
+            [
+              2.94,
+              228.57
+            ],
+            [
+              2.96,
+              242.42
+            ],
+            [
+              2.98,
+              258.06
+            ],
+            [
+              3.0,
+              266.67
+            ],
+            [
+              3.02,
+              285.71
+            ],
+            [
+              3.2,
+              235.29
+            ],
+            [
+              3.22,
+              266.67
+            ],
+            [
+              3.24,
+              258.06
+            ],
+            [
+              3.26,
+              258.06
+            ],
+            [
+              3.28,
+              250.0
+            ],
+            [
+              3.3,
+              242.42
+            ],
+            [
+              3.32,
+              235.29
+            ],
+            [
+              3.34,
+              228.57
+            ],
+            [
+              3.36,
+              235.29
+            ],
+            [
+              3.38,
+              235.29
+            ],
+            [
+              3.4,
+              228.57
+            ],
+            [
+              3.42,
+              210.53
+            ],
+            [
+              3.44,
+              205.13
+            ],
+            [
+              3.46,
+              190.48
+            ],
+            [
+              3.48,
+              190.48
+            ],
+            [
+              3.5,
+              186.05
+            ],
+            [
+              3.52,
+              181.82
+            ],
+            [
+              3.54,
+              181.82
+            ],
+            [
+              3.56,
+              177.78
+            ],
+            [
+              3.72,
+              148.15
+            ],
+            [
+              3.74,
+              142.86
+            ],
+            [
+              3.76,
+              137.93
+            ],
+            [
+              3.78,
+              137.93
+            ],
+            [
+              3.8,
+              137.93
+            ],
+            [
+              3.96,
+              150.94
+            ],
+            [
+              3.98,
+              148.15
+            ],
+            [
+              4.0,
+              131.15
+            ],
+            [
+              4.06,
+              156.86
+            ],
+            [
+              4.08,
+              150.94
+            ],
+            [
+              4.1,
+              145.45
+            ],
+            [
+              4.12,
+              145.45
+            ],
+            [
+              4.14,
+              145.45
+            ],
+            [
+              4.16,
+              142.86
+            ],
+            [
+              4.18,
+              140.35
+            ],
+            [
+              4.2,
+              135.59
+            ],
+            [
+              4.22,
+              131.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5857142857142857,
+        "approx_words_per_second": 3.319
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9333,
+          "word_error_rate": 0.0667,
+          "expected_tokens": [
+            "you",
+            "will",
+            "see",
+            "that",
+            "any",
+            "calculation",
+            "can",
+            "be",
+            "done",
+            "with",
+            "the",
+            "right",
+            "combination",
+            "of",
+            "nands"
+          ],
+          "asr_tokens": [
+            "you",
+            "will",
+            "see",
+            "that",
+            "any",
+            "calculation",
+            "can",
+            "be",
+            "done",
+            "with",
+            "the",
+            "right",
+            "combination",
+            "of",
+            "nans"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 14
+            }
+          ],
+          "transcript": "You'll see that any calculation can be done with the right combination of nans.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.64,
+              "avg_logprob": -0.23403719067573547,
+              "no_speech_prob": 0.000618414138443768
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9333,
+          "word_error_rate": 0.0667,
+          "expected_tokens": [
+            "you",
+            "will",
+            "see",
+            "that",
+            "any",
+            "calculation",
+            "can",
+            "be",
+            "done",
+            "with",
+            "the",
+            "right",
+            "combination",
+            "of",
+            "nands"
+          ],
+          "asr_tokens": [
+            "you",
+            "will",
+            "see",
+            "that",
+            "any",
+            "calculation",
+            "can",
+            "be",
+            "done",
+            "with",
+            "the",
+            "right",
+            "combination",
+            "of",
+            "nan's"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nan's",
+              "pos": 14
+            }
+          ],
+          "transcript": "you'll see that any calculation can be done with the right combination of nan's",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.3,
+              "start": 0.06,
+              "word": "you'll"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.6,
+              "start": 0.3,
+              "word": "see"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.78,
+              "start": 0.6,
+              "word": "that"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.05,
+              "start": 0.78,
+              "word": "any"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.83,
+              "start": 1.05,
+              "word": "calculation"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.98,
+              "start": 1.83,
+              "word": "can"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.1,
+              "start": 1.98,
+              "word": "be"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.49,
+              "start": 2.1,
+              "word": "done"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.7,
+              "start": 2.52,
+              "word": "with"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.82,
+              "start": 2.7,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.12,
+              "start": 2.82,
+              "word": "right"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.9,
+              "start": 3.12,
+              "word": "combination"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.08,
+              "start": 3.93,
+              "word": "of"
+            },
+            {
+              "conf": 0.535379,
+              "end": 4.65,
+              "start": 4.08,
+              "word": "nan's"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "explain-2_053__01-single-retake-final-technical-38-a.wav",
+      "text": "Want to check on the worktable what these six bits do?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "explain-2",
+      "route_ids": [
+        "explain-2_053"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "c1bce5c73828258d3dd0549b07b123d5ad49782acb8b415d1f214c278e2f8a05",
+      "bytes": 163724,
+      "metrics": {
+        "duration_seconds": 3.41,
+        "active_span_seconds": 3.08,
+        "active_seconds": 2.58,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 2.0,
+            "duration": 0.1
+          },
+          {
+            "start": 2.58,
+            "duration": 0.08
+          },
+          {
+            "start": 0.8,
+            "duration": 0.06
+          },
+          {
+            "start": 2.44,
+            "duration": 0.06
+          },
+          {
+            "start": 2.76,
+            "duration": 0.06
+          },
+          {
+            "start": 1.38,
+            "duration": 0.04
+          },
+          {
+            "start": 2.9,
+            "duration": 0.04
+          },
+          {
+            "start": 0.4,
+            "duration": 0.02
+          },
+          {
+            "start": 0.56,
+            "duration": 0.02
+          },
+          {
+            "start": 1.46,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.8954,
+        "rms_dbfs": -19.1219,
+        "speech_span_rms_dbfs": -18.6799,
+        "activity_threshold_dbfs": -38.4494,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 156.86,
+          "median": 177.78,
+          "p90": 221.02,
+          "p90_p10_semitones": 5.94,
+          "frames": 73,
+          "contour_approx": [
+            [
+              0.12,
+              173.91
+            ],
+            [
+              0.14,
+              170.21
+            ],
+            [
+              0.16,
+              166.67
+            ],
+            [
+              0.18,
+              166.67
+            ],
+            [
+              0.2,
+              166.67
+            ],
+            [
+              0.22,
+              163.27
+            ],
+            [
+              0.24,
+              160.0
+            ],
+            [
+              0.26,
+              160.0
+            ],
+            [
+              0.48,
+              177.78
+            ],
+            [
+              0.5,
+              170.21
+            ],
+            [
+              0.7,
+              173.91
+            ],
+            [
+              0.72,
+              170.21
+            ],
+            [
+              0.74,
+              166.67
+            ],
+            [
+              0.76,
+              166.67
+            ],
+            [
+              0.9,
+              163.27
+            ],
+            [
+              0.92,
+              160.0
+            ],
+            [
+              0.94,
+              160.0
+            ],
+            [
+              0.96,
+              160.0
+            ],
+            [
+              0.98,
+              156.86
+            ],
+            [
+              1.0,
+              156.86
+            ],
+            [
+              1.02,
+              156.86
+            ],
+            [
+              1.04,
+              160.0
+            ],
+            [
+              1.06,
+              160.0
+            ],
+            [
+              1.08,
+              160.0
+            ],
+            [
+              1.1,
+              160.0
+            ],
+            [
+              1.12,
+              153.85
+            ],
+            [
+              1.14,
+              150.94
+            ],
+            [
+              1.16,
+              148.15
+            ],
+            [
+              1.18,
+              145.45
+            ],
+            [
+              1.2,
+              145.45
+            ],
+            [
+              1.22,
+              145.45
+            ],
+            [
+              1.26,
+              166.67
+            ],
+            [
+              1.28,
+              166.67
+            ],
+            [
+              1.34,
+              181.82
+            ],
+            [
+              1.52,
+              228.57
+            ],
+            [
+              1.56,
+              205.13
+            ],
+            [
+              1.58,
+              205.13
+            ],
+            [
+              1.6,
+              205.13
+            ],
+            [
+              1.62,
+              210.53
+            ],
+            [
+              1.64,
+              200.0
+            ],
+            [
+              1.66,
+              195.12
+            ],
+            [
+              1.68,
+              216.22
+            ],
+            [
+              1.7,
+              216.22
+            ],
+            [
+              1.72,
+              216.22
+            ],
+            [
+              1.74,
+              216.22
+            ],
+            [
+              1.76,
+              216.22
+            ],
+            [
+              1.78,
+              222.22
+            ],
+            [
+              1.8,
+              222.22
+            ],
+            [
+              1.82,
+              216.22
+            ],
+            [
+              1.84,
+              216.22
+            ],
+            [
+              1.86,
+              205.13
+            ],
+            [
+              1.88,
+              205.13
+            ],
+            [
+              1.9,
+              195.12
+            ],
+            [
+              2.12,
+              177.78
+            ],
+            [
+              2.14,
+              173.91
+            ],
+            [
+              2.16,
+              173.91
+            ],
+            [
+              2.18,
+              170.21
+            ],
+            [
+              2.4,
+              181.82
+            ],
+            [
+              2.66,
+              190.48
+            ],
+            [
+              2.68,
+              186.05
+            ],
+            [
+              2.7,
+              186.05
+            ],
+            [
+              2.72,
+              186.05
+            ],
+            [
+              2.96,
+              186.05
+            ],
+            [
+              2.98,
+              186.05
+            ],
+            [
+              3.0,
+              186.05
+            ],
+            [
+              3.02,
+              190.48
+            ],
+            [
+              3.04,
+              195.12
+            ],
+            [
+              3.06,
+              210.53
+            ],
+            [
+              3.08,
+              222.22
+            ],
+            [
+              3.1,
+              235.29
+            ],
+            [
+              3.12,
+              258.06
+            ],
+            [
+              3.14,
+              275.86
+            ],
+            [
+              3.16,
+              285.71
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5658914728682171,
+        "approx_words_per_second": 3.571
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8333,
+          "word_error_rate": 0.1818,
+          "expected_tokens": [
+            "want",
+            "to",
+            "check",
+            "on",
+            "the",
+            "worktable",
+            "what",
+            "these",
+            "six",
+            "bits",
+            "do"
+          ],
+          "asr_tokens": [
+            "want",
+            "to",
+            "check",
+            "on",
+            "the",
+            "work",
+            "table",
+            "what",
+            "these",
+            "six",
+            "bits",
+            "do"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "work",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "worktable",
+              "asr": "table",
+              "pos": 5
+            }
+          ],
+          "transcript": "Want to check on the work table what these six bits do?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.36,
+              "avg_logprob": -0.29163829050958157,
+              "no_speech_prob": 0.006645803339779377
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8333,
+          "word_error_rate": 0.1818,
+          "expected_tokens": [
+            "want",
+            "to",
+            "check",
+            "on",
+            "the",
+            "worktable",
+            "what",
+            "these",
+            "six",
+            "bits",
+            "do"
+          ],
+          "asr_tokens": [
+            "want",
+            "to",
+            "check",
+            "on",
+            "the",
+            "work",
+            "table",
+            "what",
+            "these",
+            "six",
+            "bits",
+            "do"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "work",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "worktable",
+              "asr": "table",
+              "pos": 5
+            }
+          ],
+          "transcript": "want to check on the work table what these six bits do",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.42,
+              "start": 0.09,
+              "word": "want"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.57,
+              "start": 0.42,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.9,
+              "start": 0.57,
+              "word": "check"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.11,
+              "start": 0.9,
+              "word": "on"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.23,
+              "start": 1.11,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.47,
+              "start": 1.23,
+              "word": "work"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.86,
+              "start": 1.47,
+              "word": "table"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.07,
+              "start": 1.86,
+              "word": "what"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.31,
+              "start": 2.07,
+              "word": "these"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.61,
+              "start": 2.31,
+              "word": "six"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.91,
+              "start": 2.61,
+              "word": "bits"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.24,
+              "start": 2.91,
+              "word": "do"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "explain-2_059__01-single-retake-final-technical-38-a.wav",
+      "text": "ALU3/4 instruction format",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "explain-2",
+      "route_ids": [
+        "explain-2_059"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "546656c3262269d5c4b28b17e7e2152a2f8b632a4271e83a090c9510987bffdd",
+      "bytes": 159884,
+      "metrics": {
+        "duration_seconds": 3.33,
+        "active_span_seconds": 3.0,
+        "active_seconds": 2.74,
+        "lead_seconds": 0.18,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 1.8,
+            "duration": 0.1
+          },
+          {
+            "start": 2.8,
+            "duration": 0.06
+          },
+          {
+            "start": 0.94,
+            "duration": 0.04
+          },
+          {
+            "start": 2.54,
+            "duration": 0.04
+          },
+          {
+            "start": 2.4,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.5233,
+        "rms_dbfs": -17.092,
+        "speech_span_rms_dbfs": -16.6388,
+        "activity_threshold_dbfs": -37.9449,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 134.01,
+          "median": 188.26,
+          "p90": 296.3,
+          "p90_p10_semitones": 13.74,
+          "frames": 64,
+          "contour_approx": [
+            [
+              0.24,
+              250.0
+            ],
+            [
+              0.26,
+              258.06
+            ],
+            [
+              0.28,
+              275.86
+            ],
+            [
+              0.3,
+              296.3
+            ],
+            [
+              0.32,
+              307.69
+            ],
+            [
+              0.34,
+              307.69
+            ],
+            [
+              0.36,
+              307.69
+            ],
+            [
+              0.38,
+              307.69
+            ],
+            [
+              0.4,
+              307.69
+            ],
+            [
+              0.42,
+              307.69
+            ],
+            [
+              0.44,
+              296.3
+            ],
+            [
+              0.46,
+              296.3
+            ],
+            [
+              0.48,
+              285.71
+            ],
+            [
+              0.5,
+              275.86
+            ],
+            [
+              0.54,
+              216.22
+            ],
+            [
+              0.56,
+              200.0
+            ],
+            [
+              0.58,
+              186.05
+            ],
+            [
+              0.6,
+              177.78
+            ],
+            [
+              0.62,
+              181.82
+            ],
+            [
+              0.64,
+              181.82
+            ],
+            [
+              0.66,
+              181.82
+            ],
+            [
+              0.68,
+              181.82
+            ],
+            [
+              0.7,
+              181.82
+            ],
+            [
+              0.72,
+              181.82
+            ],
+            [
+              0.74,
+              177.78
+            ],
+            [
+              0.76,
+              173.91
+            ],
+            [
+              0.78,
+              173.91
+            ],
+            [
+              0.8,
+              173.91
+            ],
+            [
+              0.82,
+              173.91
+            ],
+            [
+              0.84,
+              173.91
+            ],
+            [
+              0.86,
+              177.78
+            ],
+            [
+              0.88,
+              177.78
+            ],
+            [
+              0.9,
+              170.21
+            ],
+            [
+              1.2,
+              200.0
+            ],
+            [
+              1.22,
+              210.53
+            ],
+            [
+              1.24,
+              222.22
+            ],
+            [
+              1.26,
+              235.29
+            ],
+            [
+              1.28,
+              242.42
+            ],
+            [
+              1.3,
+              266.67
+            ],
+            [
+              1.32,
+              275.86
+            ],
+            [
+              1.34,
+              275.86
+            ],
+            [
+              1.5,
+              222.22
+            ],
+            [
+              1.52,
+              210.53
+            ],
+            [
+              1.54,
+              205.13
+            ],
+            [
+              1.56,
+              200.0
+            ],
+            [
+              1.58,
+              195.12
+            ],
+            [
+              1.6,
+              195.12
+            ],
+            [
+              1.62,
+              195.12
+            ],
+            [
+              1.64,
+              190.48
+            ],
+            [
+              1.94,
+              160.0
+            ],
+            [
+              1.96,
+              153.85
+            ],
+            [
+              1.98,
+              145.45
+            ],
+            [
+              2.0,
+              140.35
+            ],
+            [
+              2.02,
+              135.59
+            ],
+            [
+              2.04,
+              131.15
+            ],
+            [
+              2.06,
+              129.03
+            ],
+            [
+              2.08,
+              126.98
+            ],
+            [
+              2.1,
+              126.98
+            ],
+            [
+              2.26,
+              170.21
+            ],
+            [
+              2.28,
+              166.67
+            ],
+            [
+              2.3,
+              160.0
+            ],
+            [
+              2.7,
+              133.33
+            ],
+            [
+              2.72,
+              131.15
+            ],
+            [
+              2.74,
+              126.98
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.46715328467153283,
+        "approx_words_per_second": 2.333
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.7143,
+          "word_error_rate": 0.2857,
+          "expected_tokens": [
+            "alu",
+            "three",
+            "divided",
+            "by",
+            "four",
+            "instruction",
+            "format"
+          ],
+          "asr_tokens": [
+            "alu",
+            "three",
+            "slash",
+            "four",
+            "instruction",
+            "format"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "divided",
+              "asr": null,
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "by",
+              "asr": "slash",
+              "pos": 3
+            }
+          ],
+          "transcript": "ALU 3 slash 4 instruction format.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.549665472724221,
+              "no_speech_prob": 0.026700681075453758
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 6,
+          "similarity": 0.25,
+          "word_error_rate": 0.8571,
+          "expected_tokens": [
+            "alu",
+            "three",
+            "divided",
+            "by",
+            "four",
+            "instruction",
+            "format"
+          ],
+          "asr_tokens": [
+            "a",
+            "oh",
+            "you",
+            "three",
+            "slash",
+            "for",
+            "instruction",
+            "format"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "a",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "alu",
+              "asr": "oh",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "three",
+              "asr": "you",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "divided",
+              "asr": "three",
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "by",
+              "asr": "slash",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "four",
+              "asr": "for",
+              "pos": 4
+            }
+          ],
+          "transcript": "a oh you three slash for instruction format",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.39,
+              "start": 0.18,
+              "word": "a"
+            },
+            {
+              "conf": 0.506841,
+              "end": 0.57,
+              "start": 0.39,
+              "word": "oh"
+            },
+            {
+              "conf": 0.644539,
+              "end": 0.93,
+              "start": 0.57,
+              "word": "you"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.38,
+              "start": 0.93,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.83,
+              "start": 1.38,
+              "word": "slash"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.22,
+              "start": 1.83,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.79,
+              "start": 2.22,
+              "word": "instruction"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.24,
+              "start": 2.79,
+              "word": "format"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "tasks-2_007__03-single-retake-final-technical-38-a.wav",
+      "text": "That's tedious and wastes a lot of Nands.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "tasks-2",
+      "route_ids": [
+        "tasks-2_007"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "2b5e81916427a6e7051dedf8764568e0821d52f8bed1e3dd1c7b3ddb41951cd7",
+      "bytes": 149324,
+      "metrics": {
+        "duration_seconds": 3.11,
+        "active_span_seconds": 2.84,
+        "active_seconds": 2.58,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 1.14,
+            "duration": 0.1
+          },
+          {
+            "start": 0.36,
+            "duration": 0.06
+          },
+          {
+            "start": 1.86,
+            "duration": 0.06
+          },
+          {
+            "start": 0.24,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -1.4369,
+        "rms_dbfs": -17.2597,
+        "speech_span_rms_dbfs": -16.8653,
+        "activity_threshold_dbfs": -37.705,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 161.63,
+          "median": 188.26,
+          "p90": 275.86,
+          "p90_p10_semitones": 9.25,
+          "frames": 66,
+          "contour_approx": [
+            [
+              0.52,
+              296.3
+            ],
+            [
+              0.54,
+              296.3
+            ],
+            [
+              0.56,
+              285.71
+            ],
+            [
+              0.58,
+              275.86
+            ],
+            [
+              0.6,
+              266.67
+            ],
+            [
+              0.62,
+              258.06
+            ],
+            [
+              0.64,
+              210.53
+            ],
+            [
+              0.66,
+              210.53
+            ],
+            [
+              0.68,
+              210.53
+            ],
+            [
+              0.7,
+              190.48
+            ],
+            [
+              0.72,
+              186.05
+            ],
+            [
+              0.74,
+              181.82
+            ],
+            [
+              0.76,
+              170.21
+            ],
+            [
+              0.78,
+              166.67
+            ],
+            [
+              0.8,
+              163.27
+            ],
+            [
+              0.82,
+              160.0
+            ],
+            [
+              0.84,
+              156.86
+            ],
+            [
+              0.86,
+              156.86
+            ],
+            [
+              0.88,
+              160.0
+            ],
+            [
+              1.26,
+              186.05
+            ],
+            [
+              1.28,
+              186.05
+            ],
+            [
+              1.3,
+              186.05
+            ],
+            [
+              1.32,
+              186.05
+            ],
+            [
+              1.34,
+              190.48
+            ],
+            [
+              1.36,
+              190.48
+            ],
+            [
+              1.38,
+              195.12
+            ],
+            [
+              1.4,
+              200.0
+            ],
+            [
+              1.42,
+              200.0
+            ],
+            [
+              1.44,
+              195.12
+            ],
+            [
+              1.46,
+              190.48
+            ],
+            [
+              1.48,
+              181.82
+            ],
+            [
+              1.5,
+              170.21
+            ],
+            [
+              1.52,
+              160.0
+            ],
+            [
+              1.54,
+              150.94
+            ],
+            [
+              1.56,
+              148.15
+            ],
+            [
+              1.6,
+              170.21
+            ],
+            [
+              1.7,
+              320.0
+            ],
+            [
+              1.72,
+              363.64
+            ],
+            [
+              1.74,
+              380.95
+            ],
+            [
+              1.96,
+              275.86
+            ],
+            [
+              2.0,
+              250.0
+            ],
+            [
+              2.02,
+              235.29
+            ],
+            [
+              2.04,
+              222.22
+            ],
+            [
+              2.06,
+              190.48
+            ],
+            [
+              2.08,
+              181.82
+            ],
+            [
+              2.1,
+              181.82
+            ],
+            [
+              2.12,
+              186.05
+            ],
+            [
+              2.14,
+              186.05
+            ],
+            [
+              2.16,
+              190.48
+            ],
+            [
+              2.18,
+              195.12
+            ],
+            [
+              2.26,
+              242.42
+            ],
+            [
+              2.28,
+              250.0
+            ],
+            [
+              2.3,
+              258.06
+            ],
+            [
+              2.32,
+              258.06
+            ],
+            [
+              2.34,
+              242.42
+            ],
+            [
+              2.36,
+              200.0
+            ],
+            [
+              2.38,
+              170.21
+            ],
+            [
+              2.4,
+              163.27
+            ],
+            [
+              2.42,
+              166.67
+            ],
+            [
+              2.44,
+              170.21
+            ],
+            [
+              2.46,
+              170.21
+            ],
+            [
+              2.48,
+              166.67
+            ],
+            [
+              2.5,
+              166.67
+            ],
+            [
+              2.54,
+              177.78
+            ],
+            [
+              2.56,
+              181.82
+            ],
+            [
+              2.58,
+              181.82
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5116279069767442,
+        "approx_words_per_second": 3.169
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "that",
+            "is",
+            "tedious",
+            "and",
+            "wastes",
+            "a",
+            "lot",
+            "of",
+            "nands"
+          ],
+          "asr_tokens": [
+            "that",
+            "is",
+            "tedious",
+            "and",
+            "wastes",
+            "a",
+            "lot",
+            "of",
+            "names"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "names",
+              "pos": 8
+            }
+          ],
+          "transcript": "That's tedious and wastes a lot of names.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.96,
+              "avg_logprob": -0.3670605237667377,
+              "no_speech_prob": 0.001828142674639821
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "that",
+            "is",
+            "tedious",
+            "and",
+            "wastes",
+            "a",
+            "lot",
+            "of",
+            "nands"
+          ],
+          "asr_tokens": [
+            "that",
+            "is",
+            "tedious",
+            "and",
+            "wastes",
+            "a",
+            "lot",
+            "of",
+            "names"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "names",
+              "pos": 8
+            }
+          ],
+          "transcript": "that's tedious and wastes a lot of names",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.39,
+              "start": 0.0,
+              "word": "that's"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.17,
+              "start": 0.42,
+              "word": "tedious"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.53,
+              "start": 1.23,
+              "word": "and"
+            },
+            {
+              "conf": 0.644125,
+              "end": 1.98,
+              "start": 1.53,
+              "word": "wastes"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.04,
+              "start": 1.98,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.34,
+              "start": 2.04,
+              "word": "lot"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.46,
+              "start": 2.34,
+              "word": "of"
+            },
+            {
+              "conf": 0.524398,
+              "end": 3.0,
+              "start": 2.46,
+              "word": "names"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 5,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 3,
+    "candidate": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "explain-2_053__01-single-retake-final-technical-38-a.wav",
+    "tasks-2_007__03-single-retake-final-technical-38-a.wav"
+  ],
+  "uncertain": [
+    "explain-1_005__07-single-retake-final-technical-38-a.wav",
+    "explain-2_003__05-single-retake-final-technical-38-a.wav",
+    "explain-2_059__01-single-retake-final-technical-38-a.wav"
+  ]
+}

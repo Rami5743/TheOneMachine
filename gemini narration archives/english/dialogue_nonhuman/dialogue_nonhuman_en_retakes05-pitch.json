@@ -1,0 +1,12 @@
+{
+  "english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_retakes05.zip": {
+    "ui_nand_003__04-single-retake-final-technical-38-a.wav": {
+      "frames": 86,
+      "p10": 106.0,
+      "median": 140.4,
+      "p90": 210.5,
+      "range_semitones": 11.9,
+      "voiced_high_ratio": 0.035
+    }
+  }
+}

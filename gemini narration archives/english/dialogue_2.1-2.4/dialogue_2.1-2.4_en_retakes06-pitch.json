@@ -1,0 +1,28 @@
+{
+  "english-production/archives/dialogue_2.1-2.4_en/dialogue_2.1-2.4_en_retakes06.zip": {
+    "086_2.2_simple-gates-01__04-single-retake-final-technical-38-a.wav": {
+      "frames": 83,
+      "p10": 99.3,
+      "median": 135.6,
+      "p90": 192.5,
+      "range_semitones": 11.5,
+      "voiced_high_ratio": 0.084
+    },
+    "086_2.2_simple-gates-01__07-single-retake-final-technical-38-a.wav": {
+      "frames": 54,
+      "p10": 87.5,
+      "median": 134.5,
+      "p90": 170.2,
+      "range_semitones": 11.5,
+      "voiced_high_ratio": 0.0
+    },
+    "086_2.2_simple-gates-01__08-single-retake-final-technical-38-a.wav": {
+      "frames": 47,
+      "p10": 100.0,
+      "median": 170.2,
+      "p90": 242.4,
+      "range_semitones": 15.3,
+      "voiced_high_ratio": 0.149
+    }
+  }
+}

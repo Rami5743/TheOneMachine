@@ -1,0 +1,44 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes38.zip": {
+    "explain-1_005__07-single-retake-final-technical-38-a.wav": {
+      "frames": 172,
+      "p10": 145.5,
+      "median": 190.5,
+      "p90": 258.1,
+      "range_semitones": 9.9,
+      "voiced_high_ratio": 0.215
+    },
+    "explain-2_003__05-single-retake-final-technical-38-a.wav": {
+      "frames": 123,
+      "p10": 145.5,
+      "median": 210.5,
+      "p90": 258.1,
+      "range_semitones": 9.9,
+      "voiced_high_ratio": 0.317
+    },
+    "explain-2_053__01-single-retake-final-technical-38-a.wav": {
+      "frames": 73,
+      "p10": 156.9,
+      "median": 177.8,
+      "p90": 221.0,
+      "range_semitones": 5.9,
+      "voiced_high_ratio": 0.055
+    },
+    "explain-2_059__01-single-retake-final-technical-38-a.wav": {
+      "frames": 64,
+      "p10": 134.0,
+      "median": 188.3,
+      "p90": 296.3,
+      "range_semitones": 13.7,
+      "voiced_high_ratio": 0.297
+    },
+    "tasks-2_007__03-single-retake-final-technical-38-a.wav": {
+      "frames": 66,
+      "p10": 161.6,
+      "median": 188.3,
+      "p90": 275.9,
+      "range_semitones": 9.3,
+      "voiced_high_ratio": 0.258
+    }
+  }
+}

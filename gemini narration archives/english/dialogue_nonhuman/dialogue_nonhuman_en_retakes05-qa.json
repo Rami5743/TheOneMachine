@@ -1,0 +1,668 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_nonhuman_en_retakes05.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_retakes05.zip",
+  "archive_sha256": "295ae380008da10788a7166459d2d498e8e0dd0ed2ab43a1bf5623e52998fe65",
+  "spec": "dialogue_nonhuman_en_retakes05-generation.json",
+  "spec_sha256": "533afbcb4964ac81e77f4430719cda2cd9042d7730f625b6bb16013aeecf3b82",
+  "expected_count": 1,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "ui_nand_003__04-single-retake-final-technical-38-a.wav",
+      "text": "So my output is high only if And's output would be low in the same state.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Nand",
+      "voice": "Achird",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_nand_003"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "d9d09f8693dc9e0dd9048873c4976d6bb976ef184f75af04a7d5065b91b1e44a",
+      "bytes": 230924,
+      "metrics": {
+        "duration_seconds": 4.81,
+        "active_span_seconds": 4.36,
+        "active_seconds": 3.82,
+        "lead_seconds": 0.24,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.16,
+        "interior_silences": [
+          {
+            "start": 1.68,
+            "duration": 0.16
+          },
+          {
+            "start": 0.52,
+            "duration": 0.1
+          },
+          {
+            "start": 2.36,
+            "duration": 0.1
+          },
+          {
+            "start": 1.0,
+            "duration": 0.04
+          },
+          {
+            "start": 3.04,
+            "duration": 0.04
+          },
+          {
+            "start": 3.28,
+            "duration": 0.04
+          },
+          {
+            "start": 4.42,
+            "duration": 0.04
+          },
+          {
+            "start": 3.1,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.3707,
+        "rms_dbfs": -18.924,
+        "speech_span_rms_dbfs": -18.4977,
+        "activity_threshold_dbfs": -40.3603,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 105.96,
+          "median": 140.35,
+          "p90": 210.53,
+          "p90_p10_semitones": 11.88,
+          "frames": 86,
+          "contour_approx": [
+            [
+              0.34,
+              186.05
+            ],
+            [
+              0.36,
+              181.82
+            ],
+            [
+              0.38,
+              177.78
+            ],
+            [
+              0.4,
+              173.91
+            ],
+            [
+              0.42,
+              170.21
+            ],
+            [
+              0.62,
+              140.35
+            ],
+            [
+              0.64,
+              142.86
+            ],
+            [
+              0.66,
+              142.86
+            ],
+            [
+              0.78,
+              210.53
+            ],
+            [
+              0.8,
+              108.11
+            ],
+            [
+              0.88,
+              250.0
+            ],
+            [
+              0.9,
+              250.0
+            ],
+            [
+              0.92,
+              250.0
+            ],
+            [
+              0.98,
+              216.22
+            ],
+            [
+              1.08,
+              177.78
+            ],
+            [
+              1.1,
+              170.21
+            ],
+            [
+              1.12,
+              163.27
+            ],
+            [
+              1.16,
+              145.45
+            ],
+            [
+              1.18,
+              140.35
+            ],
+            [
+              1.38,
+              142.86
+            ],
+            [
+              1.4,
+              142.86
+            ],
+            [
+              1.42,
+              140.35
+            ],
+            [
+              1.54,
+              102.56
+            ],
+            [
+              1.56,
+              102.56
+            ],
+            [
+              1.58,
+              102.56
+            ],
+            [
+              1.88,
+              150.94
+            ],
+            [
+              1.9,
+              156.86
+            ],
+            [
+              1.92,
+              170.21
+            ],
+            [
+              1.94,
+              186.05
+            ],
+            [
+              1.96,
+              205.13
+            ],
+            [
+              1.98,
+              210.53
+            ],
+            [
+              2.0,
+              216.22
+            ],
+            [
+              2.02,
+              216.22
+            ],
+            [
+              2.04,
+              216.22
+            ],
+            [
+              2.06,
+              216.22
+            ],
+            [
+              2.08,
+              210.53
+            ],
+            [
+              2.1,
+              205.13
+            ],
+            [
+              2.12,
+              195.12
+            ],
+            [
+              2.14,
+              181.82
+            ],
+            [
+              2.16,
+              170.21
+            ],
+            [
+              2.18,
+              156.86
+            ],
+            [
+              2.2,
+              153.85
+            ],
+            [
+              2.22,
+              148.15
+            ],
+            [
+              2.24,
+              145.45
+            ],
+            [
+              2.26,
+              137.93
+            ],
+            [
+              2.28,
+              135.59
+            ],
+            [
+              2.3,
+              131.15
+            ],
+            [
+              2.64,
+              186.05
+            ],
+            [
+              2.66,
+              190.48
+            ],
+            [
+              2.68,
+              195.12
+            ],
+            [
+              2.7,
+              190.48
+            ],
+            [
+              2.72,
+              181.82
+            ],
+            [
+              3.14,
+              111.11
+            ],
+            [
+              3.16,
+              111.11
+            ],
+            [
+              3.18,
+              111.11
+            ],
+            [
+              3.2,
+              109.59
+            ],
+            [
+              3.32,
+              114.29
+            ],
+            [
+              3.34,
+              115.94
+            ],
+            [
+              3.36,
+              115.94
+            ],
+            [
+              3.38,
+              115.94
+            ],
+            [
+              3.4,
+              114.29
+            ],
+            [
+              3.44,
+              103.9
+            ],
+            [
+              3.46,
+              100.0
+            ],
+            [
+              3.52,
+              112.68
+            ],
+            [
+              3.54,
+              109.59
+            ],
+            [
+              3.56,
+              109.59
+            ],
+            [
+              3.58,
+              106.67
+            ],
+            [
+              3.6,
+              111.11
+            ],
+            [
+              3.62,
+              114.29
+            ],
+            [
+              3.64,
+              119.4
+            ],
+            [
+              3.68,
+              133.33
+            ],
+            [
+              3.7,
+              135.59
+            ],
+            [
+              3.72,
+              135.59
+            ],
+            [
+              3.74,
+              135.59
+            ],
+            [
+              3.82,
+              114.29
+            ],
+            [
+              3.84,
+              111.11
+            ],
+            [
+              3.86,
+              111.11
+            ],
+            [
+              4.0,
+              112.68
+            ],
+            [
+              4.02,
+              114.29
+            ],
+            [
+              4.04,
+              111.11
+            ],
+            [
+              4.06,
+              108.11
+            ],
+            [
+              4.08,
+              101.27
+            ],
+            [
+              4.26,
+              111.11
+            ],
+            [
+              4.28,
+              105.26
+            ],
+            [
+              4.3,
+              102.56
+            ],
+            [
+              4.32,
+              98.77
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.450261780104712,
+        "approx_words_per_second": 3.67
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9375,
+          "word_error_rate": 0.0625,
+          "expected_tokens": [
+            "so",
+            "my",
+            "output",
+            "is",
+            "high",
+            "only",
+            "if",
+            "and's",
+            "output",
+            "would",
+            "be",
+            "low",
+            "in",
+            "the",
+            "same",
+            "state"
+          ],
+          "asr_tokens": [
+            "so",
+            "my",
+            "output",
+            "is",
+            "high",
+            "only",
+            "if",
+            "and",
+            "output",
+            "would",
+            "be",
+            "low",
+            "in",
+            "the",
+            "same",
+            "state"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "and's",
+              "asr": "and",
+              "pos": 7
+            }
+          ],
+          "transcript": "So, my output is high only if AND output would be low in the same state.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.72,
+              "avg_logprob": -0.26938131877354216,
+              "no_speech_prob": 0.002555207349359989
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9375,
+          "word_error_rate": 0.0625,
+          "expected_tokens": [
+            "so",
+            "my",
+            "output",
+            "is",
+            "high",
+            "only",
+            "if",
+            "and's",
+            "output",
+            "would",
+            "be",
+            "low",
+            "in",
+            "the",
+            "same",
+            "state"
+          ],
+          "asr_tokens": [
+            "so",
+            "my",
+            "output",
+            "is",
+            "high",
+            "only",
+            "if",
+            "and",
+            "output",
+            "would",
+            "be",
+            "low",
+            "in",
+            "the",
+            "same",
+            "state"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "and's",
+              "asr": "and",
+              "pos": 7
+            }
+          ],
+          "transcript": "so my output is high only if and output would be low in the same state",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.57,
+              "start": 0.21,
+              "word": "so"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.87,
+              "start": 0.6,
+              "word": "my"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.2,
+              "start": 0.87,
+              "word": "output"
+            },
+            {
+              "conf": 0.870763,
+              "end": 1.32,
+              "start": 1.2,
+              "word": "is"
+            },
+            {
+              "conf": 0.746941,
+              "end": 1.71,
+              "start": 1.32,
+              "word": "high"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.252906,
+              "start": 1.83,
+              "word": "only"
+            },
+            {
+              "conf": 0.835907,
+              "end": 2.43,
+              "start": 2.252906,
+              "word": "if"
+            },
+            {
+              "conf": 0.808213,
+              "end": 2.82,
+              "start": 2.46,
+              "word": "and"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.33,
+              "start": 2.85,
+              "word": "output"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.48,
+              "start": 3.33,
+              "word": "would"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.6,
+              "start": 3.48,
+              "word": "be"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.96,
+              "start": 3.6,
+              "word": "low"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.08,
+              "start": 3.96,
+              "word": "in"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.17,
+              "start": 4.08,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.38,
+              "start": 4.17,
+              "word": "same"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.71,
+              "start": 4.38,
+              "word": "state"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 1,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "candidate": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "ui_nand_003__04-single-retake-final-technical-38-a.wav"
+  ],
+  "uncertain": []
+}

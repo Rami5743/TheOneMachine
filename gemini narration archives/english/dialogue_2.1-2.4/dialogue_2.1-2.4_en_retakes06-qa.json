@@ -1,0 +1,1532 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.1-2.4_en_retakes06.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.1-2.4_en/dialogue_2.1-2.4_en_retakes06.zip",
+  "archive_sha256": "b419bd7381411592f4cd77e4c239f5bea035f375ce34fefc081556bf90cd223c",
+  "spec": "dialogue_2.1-2.4_en_retakes06-generation.json",
+  "spec_sha256": "d40b40046a293495dd3302294c807ce9d305b324d41c32fafaf63cbb2c99a252",
+  "expected_count": 3,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "086_2.2_simple-gates-01__04-single-retake-final-technical-38-a.wav",
+      "text": "The cards are made of several Nands wired together to perform a certain operation.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "ac84cb707c56ed6b2991cfad9b70cba07425f14a543f14acb20dda61f20a0ae2",
+      "bytes": 237164,
+      "metrics": {
+        "duration_seconds": 4.94,
+        "active_span_seconds": 4.56,
+        "active_seconds": 4.16,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.28,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 1.9,
+            "duration": 0.06
+          },
+          {
+            "start": 2.88,
+            "duration": 0.06
+          },
+          {
+            "start": 3.26,
+            "duration": 0.06
+          },
+          {
+            "start": 3.5,
+            "duration": 0.06
+          },
+          {
+            "start": 0.16,
+            "duration": 0.04
+          },
+          {
+            "start": 2.38,
+            "duration": 0.04
+          },
+          {
+            "start": 4.26,
+            "duration": 0.04
+          },
+          {
+            "start": 2.52,
+            "duration": 0.02
+          },
+          {
+            "start": 3.42,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.2684,
+        "rms_dbfs": -20.0271,
+        "speech_span_rms_dbfs": -19.6798,
+        "activity_threshold_dbfs": -37.1953,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 99.27,
+          "median": 135.59,
+          "p90": 192.46,
+          "p90_p10_semitones": 11.46,
+          "frames": 83,
+          "contour_approx": [
+            [
+              0.28,
+              181.82
+            ],
+            [
+              0.3,
+              363.64
+            ],
+            [
+              0.32,
+              363.64
+            ],
+            [
+              0.4,
+              242.42
+            ],
+            [
+              0.42,
+              235.29
+            ],
+            [
+              0.52,
+              170.21
+            ],
+            [
+              0.58,
+              148.15
+            ],
+            [
+              0.6,
+              285.71
+            ],
+            [
+              0.62,
+              275.86
+            ],
+            [
+              0.64,
+              275.86
+            ],
+            [
+              0.66,
+              137.93
+            ],
+            [
+              0.68,
+              135.59
+            ],
+            [
+              0.7,
+              135.59
+            ],
+            [
+              0.72,
+              135.59
+            ],
+            [
+              0.74,
+              135.59
+            ],
+            [
+              0.76,
+              135.59
+            ],
+            [
+              0.78,
+              135.59
+            ],
+            [
+              0.8,
+              135.59
+            ],
+            [
+              1.28,
+              142.86
+            ],
+            [
+              1.32,
+              181.82
+            ],
+            [
+              1.34,
+              181.82
+            ],
+            [
+              1.36,
+              181.82
+            ],
+            [
+              1.38,
+              173.91
+            ],
+            [
+              1.4,
+              170.21
+            ],
+            [
+              1.42,
+              163.27
+            ],
+            [
+              1.44,
+              156.86
+            ],
+            [
+              1.46,
+              150.94
+            ],
+            [
+              1.48,
+              142.86
+            ],
+            [
+              1.5,
+              133.33
+            ],
+            [
+              1.56,
+              101.27
+            ],
+            [
+              1.58,
+              97.56
+            ],
+            [
+              1.6,
+              95.24
+            ],
+            [
+              1.74,
+              96.39
+            ],
+            [
+              1.76,
+              97.56
+            ],
+            [
+              1.96,
+              86.96
+            ],
+            [
+              1.98,
+              87.91
+            ],
+            [
+              2.0,
+              89.89
+            ],
+            [
+              2.3,
+              195.12
+            ],
+            [
+              2.32,
+              195.12
+            ],
+            [
+              2.62,
+              98.77
+            ],
+            [
+              2.64,
+              98.77
+            ],
+            [
+              2.72,
+              106.67
+            ],
+            [
+              2.74,
+              106.67
+            ],
+            [
+              2.76,
+              109.59
+            ],
+            [
+              2.78,
+              111.11
+            ],
+            [
+              2.82,
+              119.4
+            ],
+            [
+              2.84,
+              117.65
+            ],
+            [
+              3.06,
+              119.4
+            ],
+            [
+              3.08,
+              117.65
+            ],
+            [
+              3.1,
+              115.94
+            ],
+            [
+              3.12,
+              114.29
+            ],
+            [
+              3.14,
+              112.68
+            ],
+            [
+              3.16,
+              114.29
+            ],
+            [
+              3.18,
+              115.94
+            ],
+            [
+              3.2,
+              115.94
+            ],
+            [
+              3.34,
+              129.03
+            ],
+            [
+              3.36,
+              126.98
+            ],
+            [
+              3.56,
+              133.33
+            ],
+            [
+              3.58,
+              133.33
+            ],
+            [
+              3.6,
+              133.33
+            ],
+            [
+              3.62,
+              135.59
+            ],
+            [
+              3.64,
+              137.93
+            ],
+            [
+              3.66,
+              140.35
+            ],
+            [
+              3.68,
+              140.35
+            ],
+            [
+              3.7,
+              137.93
+            ],
+            [
+              3.72,
+              137.93
+            ],
+            [
+              3.74,
+              135.59
+            ],
+            [
+              3.76,
+              135.59
+            ],
+            [
+              3.78,
+              135.59
+            ],
+            [
+              3.8,
+              137.93
+            ],
+            [
+              3.84,
+              140.35
+            ],
+            [
+              3.86,
+              137.93
+            ],
+            [
+              4.02,
+              129.03
+            ],
+            [
+              4.04,
+              126.98
+            ],
+            [
+              4.1,
+              131.15
+            ],
+            [
+              4.16,
+              131.15
+            ],
+            [
+              4.18,
+              131.15
+            ],
+            [
+              4.2,
+              131.15
+            ],
+            [
+              4.22,
+              131.15
+            ],
+            [
+              4.32,
+              135.59
+            ],
+            [
+              4.34,
+              135.59
+            ],
+            [
+              4.36,
+              135.59
+            ],
+            [
+              4.38,
+              135.59
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.39903846153846156,
+        "approx_words_per_second": 3.07
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nands",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "asr_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nans",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 6
+            }
+          ],
+          "transcript": "The cards are made of several nans wired together to perform a certain operation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.8,
+              "avg_logprob": -0.22267359024599978,
+              "no_speech_prob": 0.0006683100946247578
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nands",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "asr_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nan's",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nan's",
+              "pos": 6
+            }
+          ],
+          "transcript": "the cards are made of several nan's wired together to perform a certain operation",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.18,
+              "start": 0.0,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.54,
+              "start": 0.18,
+              "word": "cards"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.63,
+              "start": 0.54,
+              "word": "are"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.9,
+              "start": 0.63,
+              "word": "made"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.99,
+              "start": 0.9,
+              "word": "of"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.47,
+              "start": 0.99,
+              "word": "several"
+            },
+            {
+              "conf": 0.675009,
+              "end": 1.92,
+              "start": 1.47,
+              "word": "nan's"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.4,
+              "start": 1.92,
+              "word": "wired"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.88,
+              "start": 2.4,
+              "word": "together"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.27,
+              "start": 2.88,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.870541,
+              "start": 3.27,
+              "word": "perform"
+            },
+            {
+              "conf": 0.799787,
+              "end": 3.93,
+              "start": 3.870541,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.2,
+              "start": 3.93,
+              "word": "certain"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.8,
+              "start": 4.2,
+              "word": "operation"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__07-single-retake-final-technical-38-a.wav",
+      "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "b81345458b12f89a08f7e19b04bda6eca08b1254b5a853f95a868cc24a046e28",
+      "bytes": 224204,
+      "metrics": {
+        "duration_seconds": 4.67,
+        "active_span_seconds": 4.18,
+        "active_seconds": 3.64,
+        "lead_seconds": 0.26,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 2.4,
+            "duration": 0.1
+          },
+          {
+            "start": 3.18,
+            "duration": 0.08
+          },
+          {
+            "start": 1.38,
+            "duration": 0.06
+          },
+          {
+            "start": 0.38,
+            "duration": 0.04
+          },
+          {
+            "start": 1.1,
+            "duration": 0.04
+          },
+          {
+            "start": 2.9,
+            "duration": 0.04
+          },
+          {
+            "start": 4.38,
+            "duration": 0.04
+          },
+          {
+            "start": 0.48,
+            "duration": 0.02
+          },
+          {
+            "start": 1.62,
+            "duration": 0.02
+          },
+          {
+            "start": 1.66,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.7918,
+        "rms_dbfs": -20.5159,
+        "speech_span_rms_dbfs": -20.0345,
+        "activity_threshold_dbfs": -39.4363,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 87.54,
+          "median": 134.46,
+          "p90": 170.21,
+          "p90_p10_semitones": 11.51,
+          "frames": 54,
+          "contour_approx": [
+            [
+              0.26,
+              135.59
+            ],
+            [
+              0.32,
+              173.91
+            ],
+            [
+              0.34,
+              181.82
+            ],
+            [
+              0.6,
+              142.86
+            ],
+            [
+              0.62,
+              142.86
+            ],
+            [
+              0.64,
+              145.45
+            ],
+            [
+              0.66,
+              148.15
+            ],
+            [
+              0.68,
+              150.94
+            ],
+            [
+              0.78,
+              177.78
+            ],
+            [
+              0.8,
+              177.78
+            ],
+            [
+              1.26,
+              89.89
+            ],
+            [
+              1.28,
+              90.91
+            ],
+            [
+              1.32,
+              95.24
+            ],
+            [
+              1.46,
+              142.86
+            ],
+            [
+              1.48,
+              150.94
+            ],
+            [
+              1.5,
+              156.86
+            ],
+            [
+              1.52,
+              166.67
+            ],
+            [
+              1.54,
+              170.21
+            ],
+            [
+              1.56,
+              166.67
+            ],
+            [
+              1.58,
+              163.27
+            ],
+            [
+              1.7,
+              170.21
+            ],
+            [
+              1.72,
+              170.21
+            ],
+            [
+              1.74,
+              170.21
+            ],
+            [
+              1.76,
+              170.21
+            ],
+            [
+              1.78,
+              170.21
+            ],
+            [
+              1.8,
+              170.21
+            ],
+            [
+              2.08,
+              135.59
+            ],
+            [
+              2.1,
+              140.35
+            ],
+            [
+              2.12,
+              140.35
+            ],
+            [
+              2.14,
+              145.45
+            ],
+            [
+              2.32,
+              125.0
+            ],
+            [
+              3.0,
+              97.56
+            ],
+            [
+              3.02,
+              97.56
+            ],
+            [
+              3.04,
+              98.77
+            ],
+            [
+              3.34,
+              98.77
+            ],
+            [
+              3.36,
+              96.39
+            ],
+            [
+              3.38,
+              95.24
+            ],
+            [
+              3.4,
+              90.91
+            ],
+            [
+              3.42,
+              91.95
+            ],
+            [
+              3.44,
+              93.02
+            ],
+            [
+              3.46,
+              94.12
+            ],
+            [
+              3.48,
+              95.24
+            ],
+            [
+              3.58,
+              126.98
+            ],
+            [
+              3.6,
+              133.33
+            ],
+            [
+              3.62,
+              126.98
+            ],
+            [
+              3.64,
+              123.08
+            ],
+            [
+              3.74,
+              91.95
+            ],
+            [
+              3.76,
+              88.89
+            ],
+            [
+              3.78,
+              86.96
+            ],
+            [
+              3.8,
+              86.02
+            ],
+            [
+              3.98,
+              85.11
+            ],
+            [
+              4.0,
+              86.02
+            ],
+            [
+              4.02,
+              83.33
+            ],
+            [
+              4.04,
+              81.63
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.2967032967032967,
+        "approx_words_per_second": 3.349
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nands",
+            "inside"
+          ],
+          "asr_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nans",
+            "inside"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 12
+            }
+          ],
+          "transcript": "Each card has its own inputs and outputs that connect to the nans inside.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.6000000000000005,
+              "avg_logprob": -0.25777750893643026,
+              "no_speech_prob": 0.001933363382704556
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nands",
+            "inside"
+          ],
+          "asr_tokens": [
+            "each",
+            "card",
+            "has",
+            "it's",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nan's",
+            "inside"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "its",
+              "asr": "it's",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nan's",
+              "pos": 12
+            }
+          ],
+          "transcript": "each card has it's own inputs and outputs that connect to the nan's inside",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.48,
+              "start": 0.24,
+              "word": "each"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.9,
+              "start": 0.48,
+              "word": "card"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.05,
+              "start": 0.9,
+              "word": "has"
+            },
+            {
+              "conf": 0.551798,
+              "end": 1.2,
+              "start": 1.05,
+              "word": "it's"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 1.2,
+              "word": "own"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.98,
+              "start": 1.41,
+              "word": "inputs"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.25,
+              "start": 1.98,
+              "word": "and"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.79,
+              "start": 2.25,
+              "word": "outputs"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.94,
+              "start": 2.79,
+              "word": "that"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.27,
+              "start": 2.94,
+              "word": "connect"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.36,
+              "start": 3.27,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.45,
+              "start": 3.36,
+              "word": "the"
+            },
+            {
+              "conf": 0.825084,
+              "end": 3.96,
+              "start": 3.45,
+              "word": "nan's"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.5,
+              "start": 3.96,
+              "word": "inside"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__08-single-retake-final-technical-38-a.wav",
+      "text": "You can use as many Nands as you need.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "3f5bc08dcdf2232709ad8cdb0201c44bde38ed97991140a70e6eaaa4b399e57a",
+      "bytes": 112844,
+      "metrics": {
+        "duration_seconds": 2.35,
+        "active_span_seconds": 2.06,
+        "active_seconds": 2.02,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.19,
+        "longest_interior_silence_seconds": 0.02,
+        "interior_silences": [
+          {
+            "start": 0.26,
+            "duration": 0.02
+          },
+          {
+            "start": 2.12,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -4.6064,
+        "rms_dbfs": -19.6147,
+        "speech_span_rms_dbfs": -19.0429,
+        "activity_threshold_dbfs": -42.473,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 100.0,
+          "median": 170.21,
+          "p90": 242.42,
+          "p90_p10_semitones": 15.33,
+          "frames": 47,
+          "contour_approx": [
+            [
+              0.1,
+              98.77
+            ],
+            [
+              0.12,
+              102.56
+            ],
+            [
+              0.2,
+              195.12
+            ],
+            [
+              0.22,
+              210.53
+            ],
+            [
+              0.32,
+              307.69
+            ],
+            [
+              0.34,
+              296.3
+            ],
+            [
+              0.36,
+              275.86
+            ],
+            [
+              0.38,
+              258.06
+            ],
+            [
+              0.4,
+              242.42
+            ],
+            [
+              0.42,
+              228.57
+            ],
+            [
+              0.44,
+              216.22
+            ],
+            [
+              0.46,
+              216.22
+            ],
+            [
+              0.48,
+              205.13
+            ],
+            [
+              0.5,
+              210.53
+            ],
+            [
+              0.52,
+              216.22
+            ],
+            [
+              0.54,
+              228.57
+            ],
+            [
+              0.56,
+              235.29
+            ],
+            [
+              0.58,
+              242.42
+            ],
+            [
+              0.72,
+              131.15
+            ],
+            [
+              0.84,
+              100.0
+            ],
+            [
+              0.86,
+              100.0
+            ],
+            [
+              0.88,
+              101.27
+            ],
+            [
+              1.0,
+              170.21
+            ],
+            [
+              1.02,
+              177.78
+            ],
+            [
+              1.04,
+              181.82
+            ],
+            [
+              1.06,
+              181.82
+            ],
+            [
+              1.08,
+              181.82
+            ],
+            [
+              1.1,
+              170.21
+            ],
+            [
+              1.18,
+              102.56
+            ],
+            [
+              1.42,
+              166.67
+            ],
+            [
+              1.44,
+              170.21
+            ],
+            [
+              1.46,
+              173.91
+            ],
+            [
+              1.48,
+              173.91
+            ],
+            [
+              1.5,
+              170.21
+            ],
+            [
+              1.52,
+              170.21
+            ],
+            [
+              1.54,
+              163.27
+            ],
+            [
+              1.62,
+              125.0
+            ],
+            [
+              1.66,
+              112.68
+            ],
+            [
+              1.68,
+              108.11
+            ],
+            [
+              1.8,
+              108.11
+            ],
+            [
+              1.82,
+              106.67
+            ],
+            [
+              1.84,
+              105.26
+            ],
+            [
+              1.86,
+              100.0
+            ],
+            [
+              1.88,
+              97.56
+            ],
+            [
+              1.9,
+              98.77
+            ],
+            [
+              1.96,
+              119.4
+            ],
+            [
+              1.98,
+              121.21
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.46534653465346537,
+        "approx_words_per_second": 4.369
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nands",
+            "as",
+            "you",
+            "need"
+          ],
+          "asr_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nans",
+            "as",
+            "you",
+            "need"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 5
+            }
+          ],
+          "transcript": "You can use as many nans as you need.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.24,
+              "avg_logprob": -0.3162921965122223,
+              "no_speech_prob": 0.004555932246148586
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nands",
+            "as",
+            "you",
+            "need"
+          ],
+          "asr_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nan's",
+            "as",
+            "you",
+            "need"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nan's",
+              "pos": 5
+            }
+          ],
+          "transcript": "you can use as many nan's as you need",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.27,
+              "start": 0.09,
+              "word": "you"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.42,
+              "start": 0.27,
+              "word": "can"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.72,
+              "start": 0.42,
+              "word": "use"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.84,
+              "start": 0.72,
+              "word": "as"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.14,
+              "start": 0.84,
+              "word": "many"
+            },
+            {
+              "conf": 0.680688,
+              "end": 1.65,
+              "start": 1.14,
+              "word": "nan's"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.8,
+              "start": 1.65,
+              "word": "as"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.89,
+              "start": 1.8,
+              "word": "you"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.25,
+              "start": 1.89,
+              "word": "need"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 3,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 3
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    "086_2.2_simple-gates-01__04-single-retake-final-technical-38-a.wav",
+    "086_2.2_simple-gates-01__07-single-retake-final-technical-38-a.wav",
+    "086_2.2_simple-gates-01__08-single-retake-final-technical-38-a.wav"
+  ]
+}
