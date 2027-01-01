@@ -20,6 +20,8 @@ def ortho(s,expected):
  if re.search(r"\badd4\b",expected,re.I):s=re.sub(r'\b(?:ad|add) (?:for|fore|four)\b','add4',s)
  for number,word in [(100,'hundred'),(1000,'thousand')]:
   if re.search(r"\b"+word+r"s digit\b",expected,re.I):s=re.sub(r"\b"+str(number)+r"s(?=\s+digit\b)",word+'s',s)
+ if re.search(r'\bprepernum\b',expected,re.I):s=re.sub(r'\b(?:prepare[- ]?numb|prepare[- ]?num|preparenum)\b','prepare num',s)
+ if re.search(r'\badding to D\b',expected):s=re.sub(r'\badding (?:2|two) ?d\b','adding to d',s)
  if re.search(r'\bhalfadder\b',expected,re.I):s=re.sub(r'\bhalf[ -]?adder\b','halfadder',s)
  if re.search(r'\bfulladder\b',expected,re.I):s=re.sub(r'\bfull[ -]?adder\b','fulladder',s)
  if re.search(r'\bline of thought 2\s*:',expected,re.I):s=re.sub(r'\bline of thought (?:to|too|two)\b','line of thought 2',s)
