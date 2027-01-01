@@ -1,0 +1,242 @@
+[
+  {
+    "filename": "075_2.1_ch4-intro__01-single.wav",
+    "text": "Excellent.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "87f102523aa58b1403c0a653049ae22d8ddca1eab0440b72fc6a407e0e400884",
+    "duration_seconds": 0.79
+  },
+  {
+    "filename": "075_2.1_ch4-intro__02-single.wav",
+    "text": "This is our storeroom.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "185869ace6b442d604344085e90497cc3221a59128cafc233d96b1f76ee5b8ba",
+    "duration_seconds": 2.01
+  },
+  {
+    "filename": "075_2.1_ch4-intro__03-single.wav",
+    "text": "Start getting to know the equipment.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "483342947bb8141ccbd4bd5146e1abfe4aa9ae74737b2558b200932ff2c2e59f",
+    "duration_seconds": 2.01
+  },
+  {
+    "filename": "075_2.1_ch4-intro__04-single.wav",
+    "text": "I have to run to a meeting with Robert.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ec3cd17b51028628db16200d69f18e6c6a56a809d3f4378e6262c7549fbdaa89",
+    "duration_seconds": 1.69
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__01-single.wav",
+    "text": "I see you two are having fun, but we don't have time for this nonsense.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "90115ff0ed9547b749ed1760df45f9adde107cb4581cb2a3a7b094f74b93c211",
+    "duration_seconds": 3.89
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__02-single.wav",
+    "text": "We need to make cards.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "23c0999ee3a58c031c1d22a506472e6a4619c8fdd39469c21730fb119be9483e",
+    "duration_seconds": 1.59
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__03-single.wav",
+    "text": "Lots of cards.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4f448fd96f7f1fdb933cf477fe885d42dc65888b0b1b3b47684b18d279b76612",
+    "duration_seconds": 1.07
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__04-single.wav",
+    "text": "The cards are made of several Nands wired together to perform a certain operation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c6ff3307492d732a91576c439b0083749ca150158cdc5d76cd82d010a95990c6",
+    "duration_seconds": 4.95
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__05-single.wav",
+    "text": "You can connect the output of one Nand to the input of another Nand, but don't connect an output to an output or an input to an input, or you'll burn them out on me.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cccf7117943d33ea943f382c7bbec7f5de71b00f100e0e45f112d26dd408e41a",
+    "duration_seconds": 9.9
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__06-single.wav",
+    "text": "You can connect the same output to more than one wire, but don't put 2 wires into the same input.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "213e6752cee574f5beb5654c38a2320856c71d49866e4d855e86bd8c46c4a41c",
+    "duration_seconds": 6.61
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__07-single.wav",
+    "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ccaf037a2ed351ebf743c3a9b664f53590413e6959b10527bcefef399177bef3",
+    "duration_seconds": 4.93
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__08-single.wav",
+    "text": "You can use as many Nands as you need.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "399318a3244c25f6261094fe86a514740010c5dfee3ee2bd1db9d5b21c7d40fb",
+    "duration_seconds": 2.69
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__09-single.wav",
+    "text": "We have enough in the storeroom.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8393ce99d961ec3699331831bb613d5ac1f1b6a9a7335f86b72ffc0522c07d74",
+    "duration_seconds": 1.69
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__10-single.wav",
+    "text": "Just not a word to anyone.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5f5530642bae800447197860008428e3f1031a2be70c188b75174f59c21454e7",
+    "duration_seconds": 2.17
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__11-single.wav",
+    "text": "When you finish a card, you can use it in other cards you make, just like you use a Nand.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "28996230cd6023c95adf36efb7504f1f0f3e76b6276d6ed223920f191175ad8a",
+    "duration_seconds": 5.41
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__12-single.wav",
+    "text": "You don't need to make it all over again every time; just mark which card you're using.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "30bf9be68e63f6a5b6be1fc322899df178f2af72912e38d9fea3d3119d0696b4",
+    "duration_seconds": 5.26
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__13-single.wav",
+    "text": "I have people who will take care of that, only they don't need to know it came from you.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "98d9adab295b05889f9ee59f98fe8c13da9f65a33c269c52a3b76d1efa05b749",
+    "duration_seconds": 4.65
+  },
+  {
+    "filename": "088_2.2_simple-gates-03__01-single.wav",
+    "text": "Start with this list.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b8c80440a4494ae9e39ea2192dff642dc64b0189b190da2b3977a41cf509794c",
+    "duration_seconds": 1.51
+  },
+  {
+    "filename": "089_2.2_simple-gates-04__01-single.wav",
+    "text": "I'm running to a meeting with Ed Teller.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d0606e6fc6ab211c2188233a1e5dd5a3a1e2d21546e214a340fafe33913f49fa",
+    "duration_seconds": 2.07
+  },
+  {
+    "filename": "089_2.2_simple-gates-04__02-single.wav",
+    "text": "That lunatic thinks the bomb we're building isn't strong enough, and he wants to develop an even stronger bomb.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4ef99f588efc60bba42d4f1189a0147bdba98606f0d133cac7a9ab76359cb679",
+    "duration_seconds": 6.87
+  },
+  {
+    "filename": "089_2.2_simple-gates-04__03-single.wav",
+    "text": "Oops... forget that last sentence I said.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "257266aa97a40e2b8dc9de5ef93988f5e0c6aef7e1227f98983cc7d2a683d32a",
+    "duration_seconds": 2.78
+  },
+  {
+    "filename": "089_2.2_simple-gates-04__04-single.wav",
+    "text": "You weren't supposed to hear that.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e8a073af0bf18e51dcf77e0eb994db786838fdbf1a27164413640aaf0efd095c",
+    "duration_seconds": 1.82
+  },
+  {
+    "filename": "091_2.3_intro__01-single.wav",
+    "text": "Excellent.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3e5cc0abda29230be2f4d14b5db7cffe185cf4515da5e1b10f6061d90828a859",
+    "duration_seconds": 0.78
+  },
+  {
+    "filename": "091_2.3_intro__02-single.wav",
+    "text": "Good work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ef2a41bd9ac5c806610b2e30865701b6d8ea318fb2122878f660c0bc27beda20",
+    "duration_seconds": 1.15
+  },
+  {
+    "filename": "092_2.3_routing-concept__01-single.wav",
+    "text": "We want our computer to be able to do different operations.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a2e65b88a90f36750b53244988c524e3b9b6fe2bcc2c7eb80057e7ee62756c30",
+    "duration_seconds": 3.76
+  },
+  {
+    "filename": "092_2.3_routing-concept__02-single.wav",
+    "text": "That's why we want to be able to tell it to choose between options.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4d07d0b995ae5983b521487f5a551e21539b51c1f8eb67ded9b683306b8f0f80",
+    "duration_seconds": 3.77
+  },
+  {
+    "filename": "092_2.3_routing-concept__03-single.wav",
+    "text": "For that, we'll build two special cards.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "17e0f414cf5a3c3c0c9d4b138752e5575b4bc8bc489aed7aa6f05fc0fa4faca9",
+    "duration_seconds": 2.68
+  },
+  {
+    "filename": "092_2.3_routing-concept__04-single.wav",
+    "text": "In the end, these are cards that do an ordinary calculation, like the ones you've already built.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9087d3346733e3315ba7c63fafd7d0bd12ab512c804b61f995b1d28c8aa0ce4b",
+    "duration_seconds": 5.69
+  },
+  {
+    "filename": "092_2.3_routing-concept__05-single.wav",
+    "text": "You can even write a truth table for them, but they'll let us choose between the results of different calculations, or switch on different cards, as if there were a little man in there plugging in different wires according to what he's told.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "27978c090813bc1e9dc0aacf9e5d24faf1a0f8fa60d5288fde48da5d47e7f8ca",
+    "duration_seconds": 12.92
+  },
+  {
+    "filename": "094_2.3_tasks-intro__01-single.wav",
+    "text": "Here are 2 cards that you need to build.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f570882bcd27b9e3aa2d5f32df1aff9f0334c96955daa79c1f55cb29931b5ace",
+    "duration_seconds": 2.15
+  }
+]

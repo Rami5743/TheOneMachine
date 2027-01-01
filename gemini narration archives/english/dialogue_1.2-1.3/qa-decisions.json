@@ -1,0 +1,920 @@
+{
+  "020_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "c0f95794fb833381897d77bb759b39e9a2c50d83b72c4e4467919e00a1e3dc29",
+    "selected_member": "020_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "021_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "2ce33139faecdc02aac392c8148af27cdbd81d23a4e68f0df0b6dd1c16fabd44",
+    "selected_member": "021_1.2_berkeley-1942__01-single-retake-a.wav",
+    "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "022_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "d8f0bd632341c1d5329808fdd1fd0882754157990374aa2f95cd3e308d77605a",
+    "selected_member": "022_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "023_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "ee3a43eb6c52d84016e4d08efe378195bd71fd8f3388281f35803ace74b8fe96",
+    "selected_member": "023_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "024_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "f0ad3cc74d3bbee850488960ce893848d4cc1de9dee6bb9f96f983dba92ecc49",
+    "selected_member": "024_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "025_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "a2ce0dfcd92e6fcd0f2c0b8a0e5e36f591332ede7d6b3aac00f1424f9174a4a2",
+    "selected_member": "025_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "026_1.2_berkeley-1942__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "6e011b314aac360731ad46a93963959ecb31b7ac0275f4074e676ed3a5377380",
+    "selected_member": "026_1.2_berkeley-1942__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "027_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "c0b1ef03aee59fc09e4c0a43986c133713801fa1c131dbe4cf9402ba82155251",
+    "selected_member": "027_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "028_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "26f3bdeb27043aeeea63f1d0db68cc1b2aa674a2b9da043821ac8efec7921009",
+    "selected_member": "028_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "029_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "50c2a1884124a0aabec6128a6797c226d21c1e1e54e0617641d772a782f91cbe",
+    "selected_member": "029_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "030_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "81a9253341b44da1e993ac98380b4b848b45f81dbdfc92835d028c4d374a6a69",
+    "selected_member": "030_1.2_berkeley-1942__01-single-retake-b.wav",
+    "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "031_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "691181a568dc905c4548b78b8216ade9d749fa60cc3c98f0fbf6f2c0b920126b",
+    "selected_member": "031_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "032_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "97b039c1837fad12b5cdfdad8e762907c7609ef6c2318c5292056c5ec27938ac",
+    "selected_member": "032_1.2_berkeley-1942__01-single-retake-a.wav",
+    "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "033_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "e74c74d151210a2cf3b867aa28bc91351c432edd7ccc4e94a73bb27881f675dd",
+    "selected_member": "033_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "034_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "3bb409d3c1afdf018c30ce91d11ba565db4de791266ada8db6d07ac39d5e4bba",
+    "selected_member": "034_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "034_1.2_berkeley-1942__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "03ce452b12084329388eb97d332c32409b14cf0f086528ef243a2d5b366ab4c6",
+    "selected_member": "034_1.2_berkeley-1942__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "035_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "f9da1a9403ec7635edaf22a9bfe4617a0a86afc41ed98da3aeea3a0bc8c6eaf0",
+    "selected_member": "035_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "036_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "536c3f9cbde413cdd57e299aafd803811681261e4cea7c8a6f876f15c4c0850a",
+    "selected_member": "036_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "037_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "c39cd681a53734aaeb0bac7b51dc1527a81e2c29e863613ea8b187342a1afd02",
+    "selected_member": "037_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "038_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "8208f67c7feec4e968eb09317f6d203f75409c5322fec6bc5d5845264d0901fc",
+    "selected_member": "038_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "039_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "5aa53e981cf5a8b8e21e948a7246b88d1ff180623b20a530219d5ec20addc009",
+    "selected_member": "039_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "040_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: \"I can't say it over the phone.\"; tiny.en: \"I can't see it over the phone.\" No corroborated signal/timing defect.",
+    "sha256": "02c001bdb04c4b190592ba88e0222c23dea2f9ee6eaea2bfa658d82c5cdbc5e8",
+    "selected_member": "040_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "single_exact_asr",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "040_1.2_berkeley-1942__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "56f12069df22557d77c01019ed3e975fc30891316db3ebb52e2c2f91a880b295",
+    "selected_member": "040_1.2_berkeley-1942__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "041_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: 'Um'; tiny.en: 'Nam.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "fa24e80eefc05d223c3340986d0f0e8239194140361460a5ba22169213b2d43e",
+    "selected_member": "041_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "single_exact_asr",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "042_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "e092ad364dd657f97f7e0cfdcc72b0282def2d6b1e00b6a336c31c7c0fc36e6e",
+    "selected_member": "042_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "043_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "8e07f22b4a5f05b6a7ff5e23eac918b647e983040d7daace4a99376d9b57c695",
+    "selected_member": "043_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "048_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "cd802246247f68594fbab21ac7864fcb4c3d5ff3f98608cc4a452e92b11895e6",
+    "selected_member": "048_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "049_1.2_berkeley-1942__01-single.wav": {
+    "status": "pass",
+    "reason": "Only ordinary ASR spelling/filler orthography differs; both normalize to expected text. No corroborated signal/timing defect.",
+    "sha256": "bba719ff736694129b9b4b5b20a11840eda2d27e1ce95ac588caabd5b41ca7e9",
+    "selected_member": "049_1.2_berkeley-1942__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "orthographic_normalization",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "051_1.2_berkeley-1942__01-shared.wav": {
+    "status": "pass",
+    "reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: 'To hell with Roosevelt, to hell with Einstein, to hell with Zalard, and to hell with me.'; tiny.en: 'To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "0d6788774a9b34b2f88a8c6dc7a30df1973d7efa35cca5ce38f0deec568a0ec0",
+    "selected_member": "051_1.2_berkeley-1942__01-shared-retake-b.wav",
+    "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+    "text_assessment": "single_exact_asr",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "051_1.2_berkeley-1942__02-base.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "679eea8d7e90da92734fb9d4e5e702bba47a530b99682573dc7dd0f6588698c8",
+    "selected_member": "051_1.2_berkeley-1942__02-base.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "053_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "b702dfd8d980f5215ef7922aa358e2b900d94bb5c899b2fd18fc0faa6bfa95ad",
+    "selected_member": "053_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "053_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "cbbfa684d1d71d33e10e8077ae31ef1fa15e9d3e027db567b0c0fe54f9f8b613",
+    "selected_member": "053_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "054_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "68dbbdefd42d4c16b1353f9bcf31c162c2d4cf3f6d18c0d9f1dea4673fec6854",
+    "selected_member": "054_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "054_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "c264e9f702d0c3c47b201fb641141d17035eda42992c7272690ff4725887146a",
+    "selected_member": "054_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "055_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "b4704fc6a3f6b3bfb1dedcda92990d95ee393bffbdb3793b1d75abe4d4bc89f3",
+    "selected_member": "055_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "055_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "f50ff0084783843e214546aed47c8c4b9ab5f33a41e2ac40be11a92a30487dc9",
+    "selected_member": "055_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "056_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "41c049533e98d723ffbd95cbe0d5f3a1eb5080a9e6f80229f5c3f7c04024147b",
+    "selected_member": "056_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "057_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "a522d3fd2b7948ea7f0fd70f60ae302df89c2888287228c5e58eb1975a40078c",
+    "selected_member": "057_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "057_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "7aebba053d0e31545ea2ec0dcc45af8167f3abeb6f1533355704bb1423febe33",
+    "selected_member": "057_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "057_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "6fcb1a7ba6c062c847a3043130c0f161fea8e653ef894cc83689d9bc4d97ae8a",
+    "selected_member": "057_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "5fc974f8870c3683106018e945433369ae05eee44cb77ff6536c60afa43e26c4",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "44a00ad5bae6a25efa3ad6e31f4f8776e11936a5ac373482ef74f800171ca7a2",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "At least one transcript differs only by a plausible proper-name spelling; all other words match. This is not proof of exact phonetics. base.en: 'Who do you think convinced Zalard to talk to Einstein?'; tiny.en: 'Who do you think convinced the Lord to talk to Einstein?' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "95acae9202a684637fcf76cba9bc80c451fe9524d1696faadfd12c5e8edc71f8",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "proper_name_recognizer_ambiguity",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__04-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "c7258fe3288996c4326ee3765e6f7795bb8db0f3b63aeaa6ede50dc47db9d7c2",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__05-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "e1820cdf38557bf8afc3776a4f32f8cc710417289ab4172ee1bfc112b7dc132b",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__05-single-retake-a.wav",
+    "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__06-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "969c61d2f8c1cddba1f75cf86d2e828f72680fd1a372d7c5d53d87b72816b3e3",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__06-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__07-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "db21e7ca8431c7d99dd8603219f565468e7bcc1e93345c637541ed169795ab16",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__07-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__08-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "c4f62b125f4fac04ac2c9b01daa6705931fdc195ab98103d128939f96cb36171",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__08-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__09-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "21636ef3f7c17620e0fa0ba7cca4a997dae0b59dc1921bc195ce600f2156ff0c",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__09-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "058_1.3_oppenheimer-von-neumann-1943__10-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "19fd179e49ff1711893b0df7d399883752079a03b38330d81e8a7eb60ad51570",
+    "selected_member": "058_1.3_oppenheimer-von-neumann-1943__10-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "059_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "83b1382fe1d9dc0b8fbe0872dee846a0bea2506a1ccd34bfc7a9b2644cb552c8",
+    "selected_member": "059_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "060_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "b508488e06b07cc97f680c170294f38dc02f246406eebd611eea884eebdae1e4",
+    "selected_member": "060_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "060_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "b3fa55a5f49b67bfa46a6593037f4f86ba877283fe06e3244fe060b93759a55d",
+    "selected_member": "060_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "060_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "5d1213751e81aec5b0d2a3b251249b2bd8779c66179f63327e56ac689a847579",
+    "selected_member": "060_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "060_1.3_oppenheimer-von-neumann-1943__04-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "19b576f6b3ef1f3a2a63d038a6469f1326a6c81f1027eddabe8b39948796dff0",
+    "selected_member": "060_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "061_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "5eb1f8feb91a861f3e461d9ef31f4887b0ed20bfa6ae92651b6b8daef96743a0",
+    "selected_member": "061_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "062_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: 'Um, give me two weeks. I need to settle things with the Institute.'; tiny.en: 'Give me two weeks. I need to settle things with the Institute.' No corroborated signal/timing defect.",
+    "sha256": "f11231af5a5696581f6f50403e2580bf98d4950eb3d67cab6dae1a4459643bd8",
+    "selected_member": "062_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part02.zip",
+    "text_assessment": "single_exact_asr",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "062_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "At least one transcript differs only by a plausible proper-name spelling; all other words match. This is not proof of exact phonetics. base.en: 'Clara and the girl will come within a month. I need you to arrange an apartment for us.'; tiny.en: 'Clara and the girl will come within a month. I need you to arrange an apartment for us.' No corroborated signal/timing defect.",
+    "sha256": "f64e373e8bf113e3f7b557e03403447e6079a4741ef52901e00a49e2377db1cd",
+    "selected_member": "062_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "proper_name_recognizer_ambiguity",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "063_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "589e925d8a61a6d681ffe255a967a83279224d879b0b774196086429006f9a16",
+    "selected_member": "063_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "065_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "0868d2990efa65206e7a7d6532ef501d3ebc4ec613a92e670d818198ad4c8749",
+    "selected_member": "065_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "066_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "648dfc82fb6a4d66c0f5615c024bf05bc21a60ac96a563bbc2f8d02cfea07f1e",
+    "selected_member": "066_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "067_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "19caa36313ccc2f108ad6d427f2673850a8aa1e98c38474391d66b1a99584e98",
+    "selected_member": "067_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "067_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "0bb09b2ca3d7943b517fe44ac844b7c3f521e2dbf9f4dd1a424715015d33bdee",
+    "selected_member": "067_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "067_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "374bb3f1d413e95f0a87ae0be72c9252d6a05e065e858e3867a2bbcd4594582f",
+    "selected_member": "067_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "068_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "14421a4f63ae60f91bfe011c2c030da8ab9af8aaa62b019def15c3eca417d294",
+    "selected_member": "068_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "068_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "454050d7071668de267ee01ba3bf4d011660476d6a2408bf17ff7a811606e4db",
+    "selected_member": "068_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "068_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "6b7bd9c9f73d7034ed9b2257ea968350fcea9db8f832d18fa3f93d2e71cbc1b9",
+    "selected_member": "068_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "068_1.3_oppenheimer-von-neumann-1943__04-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "8afffa32dbddb0bab20993cba32d088eba753a9807ef60e58809712366d82c3e",
+    "selected_member": "068_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "068_1.3_oppenheimer-von-neumann-1943__05-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "e72e72afc74996f82878197ce8c34f8b1cfdb4bc6790a078ffeec9a5d7a3cb96",
+    "selected_member": "068_1.3_oppenheimer-von-neumann-1943__05-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "068_1.3_oppenheimer-von-neumann-1943__06-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "9446b2cde8c5f1541ef130399e8f814f9d713011ecfa546cbb06b41df2790242",
+    "selected_member": "068_1.3_oppenheimer-von-neumann-1943__06-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "aeb883dfb0c936297bd2e755ab4354fdc5476e4bc61b144116922482b7e2bbb1",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "71789e6a5177c9f9567d6478664a6f1f8e7c0bb1cd19710a2c5452492f1311e7",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "fa5d1f1f5e17a56475a46a6fb0bcbd193ffd0ebb16f62130671f8e3f1fb93e5b",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__04-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "b0e7d56418bf1920bcb09a30d85ef3b01bf09dd49e15ff9ae7b9f496e3504de8",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__05-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "5c036c8942bb30d4137108811c05f938a1ff26b838d76746f7a79f827b82f20c",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__05-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__06-single.wav": {
+    "status": "pass",
+    "reason": "At least one transcript differs only by a plausible proper-name spelling; all other words match. This is not proof of exact phonetics. base.en: 'Turring wrote about it too, a few years ago.'; tiny.en: 'Touring wrote about it too, a few years ago.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "0d0663321c1d3ac4a2e77c1019929ab8e8b84a409ac3b96dfa64d1f8032229d7",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__06-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "proper_name_recognizer_ambiguity",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__07-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "503873c37f9dfaad047b0038dabfee0d44f814a2dc24965faf9fd50e0b7cc5fb",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__07-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__08-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "0c22eb53b4f89279389b177c43da097436e9b92572418062461262c0c03ba832",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__08-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__09-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "1c3cc6f3df3b652b5a80c4c65ca4b3d83903b708254c36f86001db8b37b004da",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__09-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "069_1.3_oppenheimer-von-neumann-1943__10-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "8ad3bd46e300e43d1a51f44d0a27ddd6db9ac851a943a306846229f190e0cc6e",
+    "selected_member": "069_1.3_oppenheimer-von-neumann-1943__10-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "070_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "25e9762c4393ab12bafef9ec93f9eb9d095c81e0a7e53e7a03488d8bea14f3aa",
+    "selected_member": "070_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "070_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "f79edc69d3b4f8bf3cdba00bed138de67db517df41357f5745163b3f9b4d020e",
+    "selected_member": "070_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "070_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "415f7e9c532d33078ade16e79b24c13397dae44e4f9e77ae63cd6315044a8f30",
+    "selected_member": "070_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "070_1.3_oppenheimer-von-neumann-1943__04-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "6fbd0c7eec263ee7bde5250107cdba42a486295bb53f70396e786f5ccd61b793",
+    "selected_member": "070_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "070_1.3_oppenheimer-von-neumann-1943__05-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "f0f508b30a6636605b48d595ef16e6b5ced7f68dfc9c71ea4b03cd4b70fd6eff",
+    "selected_member": "070_1.3_oppenheimer-von-neumann-1943__05-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "070_1.3_oppenheimer-von-neumann-1943__06-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "20443f8d3801251156fc34e39884dc26571be74100196fe0ae564216f9c533dd",
+    "selected_member": "070_1.3_oppenheimer-von-neumann-1943__06-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "070_1.3_oppenheimer-von-neumann-1943__07-single.wav": {
+    "status": "pass",
+    "reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: 'But where will I find someone like that?'; tiny.en: 'But where would I find someone like that?' No corroborated signal/timing defect.",
+    "sha256": "5426edc350637ac8ff04381fd2230bbcd2750d4744680096297c4c06b0f414ef",
+    "selected_member": "070_1.3_oppenheimer-von-neumann-1943__07-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "single_exact_asr",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "071_1.3_oppenheimer-von-neumann-1943__01-shared.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "52eb9dbc53e24c871872fadce4436c6f825edecd0139f2e94b5ee8088924589b",
+    "selected_member": "071_1.3_oppenheimer-von-neumann-1943__01-shared.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "071_1.3_oppenheimer-von-neumann-1943__02-male.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "9beb509245d23d37ac6ddb6261a5dc5597281686ee38b66fe204a48cc760bb64",
+    "selected_member": "071_1.3_oppenheimer-von-neumann-1943__02-male.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "071_1.3_oppenheimer-von-neumann-1943__03-shared.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "71683709322a3f6251e6dc84c5c378159d24ea12afea58e1533280ebdb9c8d92",
+    "selected_member": "071_1.3_oppenheimer-von-neumann-1943__03-shared.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "071_1.3_oppenheimer-von-neumann-1943__04-shared.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "be065137e00cd1f93c47624e116018833e2e14d0923ab0abfc4c05034fbaa829",
+    "selected_member": "071_1.3_oppenheimer-von-neumann-1943__04-shared.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "071_1.3_oppenheimer-von-neumann-1943__05-shared.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "f2413ded46cb47ca67bebfac3dd0c3dd9279d983a0eabd600e7b74db9608c4e8",
+    "selected_member": "071_1.3_oppenheimer-von-neumann-1943__05-shared.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "071_1.3_oppenheimer-von-neumann-1943__02-female.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "a86a366fb30bfe1372e0a510f62fc38fa4088200231d53d00965004c3f4a6a1f",
+    "selected_member": "071_1.3_oppenheimer-von-neumann-1943__02-female.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "072_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "36c527583f246b87e8fb19d41d1bbf53e96b896c42fabfcb38289425680eb0c8",
+    "selected_member": "072_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "072_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "129772202a5879c948fdd00012495737c13c5c9a52f38ddccc26938c466dd30b",
+    "selected_member": "072_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "072_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "4914a002ec33b29458acc01e7962d7b752ab108f9311c3868ccad286f534058f",
+    "selected_member": "072_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "072_1.3_oppenheimer-von-neumann-1943__04-single.wav": {
+    "status": "pass",
+    "reason": "One independent ASR matches exact expected text; the other's mismatch does not establish a spoken error. base.en: \"Maybe someday it will replace the computers, and then we'll call it a computer.\"; tiny.en: \"Maybe someday it will replace the computers and then they'll call it a computer.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "4e0dddf4d1f23ea6c823fbf4e87e385d6f2ec6528b7336941ce9c7b6c957a35d",
+    "selected_member": "072_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "single_exact_asr",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "073_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "af369a42bba04b4ac05bd479fd6fe746e7a59901de0fa310e7690dc35b4dfb3c",
+    "selected_member": "073_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "074_1.3_oppenheimer-von-neumann-1943__01-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "1cc79e52ad4ff86d2e9b66a348700b451f85cdab3161f4e573a935d11e6bee4f",
+    "selected_member": "074_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "074_1.3_oppenheimer-von-neumann-1943__02-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect.",
+    "sha256": "ac747da8f178afe88f625c745cb2acadd6d1a3616fea6c330fe52eacbc206055",
+    "selected_member": "074_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "074_1.3_oppenheimer-von-neumann-1943__03-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "28c8549fda42885d3cec645cbd7548032f04e1607fee4754f49f1f2f5caa66c0",
+    "selected_member": "074_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  },
+  "074_1.3_oppenheimer-von-neumann-1943__04-single.wav": {
+    "status": "pass",
+    "reason": "Exact normalized English text in all available ASRs. No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity.",
+    "sha256": "1dbfcb5bc9d63587653ef9d0d7ef40b57b770d3649a1002fba08ce8ce8a99e21",
+    "selected_member": "074_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "archive": "dialogue_1.2-1.3_en_part03.zip",
+    "text_assessment": "asr_exact",
+    "acoustic_assessment": "acoustic_screen"
+  }
+}
