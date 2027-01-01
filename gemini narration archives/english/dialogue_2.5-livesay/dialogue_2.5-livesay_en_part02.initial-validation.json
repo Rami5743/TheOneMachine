@@ -1,0 +1,154 @@
+[
+  {
+    "filename": "livesay_bin2dec_44__02-single.wav",
+    "text": "Here the bits that are on are 32 + 8 + 4.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "97cae6bbbdb61eb10dcbb59a8c3bfbe812f1c5df94c7113025444366270b86bf",
+    "duration_seconds": 7.59
+  },
+  {
+    "filename": "livesay_bin2dec_45__02-single.wav",
+    "text": "Here the bits that are on are 32 + 8 + 4 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "f334f6588ad56a50746c29a626f75b4a683b0c41a6373aa68d8b228bedfc6cfe",
+    "duration_seconds": 8.36
+  },
+  {
+    "filename": "livesay_bin2dec_46__02-single.wav",
+    "text": "Here the bits that are on are 32 + 8 + 4 + 2.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "6314e5ee9ea10fcd2c3cba320f0a9b6a06e06d04589c4d54ccf0c297b45b9055",
+    "duration_seconds": 8.33
+  },
+  {
+    "filename": "livesay_bin2dec_47__02-single.wav",
+    "text": "Here the bits that are on are 32 + 8 + 4 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "7c2523097e1882d9c86b71e1883b524b8d7b479ca5ca0f07a758b2f39c5d4309",
+    "duration_seconds": 10.2
+  },
+  {
+    "filename": "livesay_bin2dec_49__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "1a17fedb874504913d620f49fc69107e6d4b044a424972d163d355999b541b14",
+    "duration_seconds": 7.29
+  },
+  {
+    "filename": "livesay_bin2dec_50__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 2.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "2c0c171d23217dbf9b84bfe6c366d4be35b15a586e6401b102ac47c922fcca78",
+    "duration_seconds": 7.94
+  },
+  {
+    "filename": "livesay_bin2dec_51__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "a6b2822b45b42b52d1277d4d4a3b8faf8086f4ebc0569473100cbb78be242301",
+    "duration_seconds": 9.49
+  },
+  {
+    "filename": "livesay_bin2dec_52__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "3fff286b105d31d0cc48e805cec419851eeb54c643a7dfaf6333aafe08f6b7d5",
+    "duration_seconds": 7.9
+  },
+  {
+    "filename": "livesay_bin2dec_53__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "529761423bc522370502cab998d7d839c69ff482dca8792feb403ceb97ad786c",
+    "duration_seconds": 8.25
+  },
+  {
+    "filename": "livesay_bin2dec_54__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4 + 2.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "8c3457dc73a027cf091a0d485b5dc1c9a6ca1418b2aa434ef83d29e2e5cd91ed",
+    "duration_seconds": 8.93
+  },
+  {
+    "filename": "livesay_bin2dec_55__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "d04864ad183591de48b5a90034b7b412af15c93411836acfc778415fa25f2276",
+    "duration_seconds": 11.77
+  },
+  {
+    "filename": "livesay_bin2dec_56__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "b5282d0469b1dab0533e932a3dc88d07c6c674ca679d89591082371fe9c026e3",
+    "duration_seconds": 7.14
+  },
+  {
+    "filename": "livesay_bin2dec_57__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "b4f22f450ea9104e3fbd20b51f43465a52f9d7befd91b3104c31150104f35acf",
+    "duration_seconds": 7.96
+  },
+  {
+    "filename": "livesay_bin2dec_58__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8 + 2.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "d1053dea47c41dfb30c4d105d99672dfed66627039600164c845bec6bc6d5368",
+    "duration_seconds": 9.41
+  },
+  {
+    "filename": "livesay_bin2dec_59__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "b5ddc143f9b8a0edfdb96c06732ac45b170e04323e342bdb20a7425e85a5b61c",
+    "duration_seconds": 9.6
+  },
+  {
+    "filename": "livesay_bin2dec_60__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8 + 4.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "718d6cbc352505ea3b490bd56ab1e932c6c5beef5d4292f9967a2ada2a93a636",
+    "duration_seconds": 9.32
+  },
+  {
+    "filename": "livesay_bin2dec_61__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8 + 4 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "8b9219c31ccd345c8da68c31becbfb442eca271d808c305132930331ac6114a5",
+    "duration_seconds": 10.49
+  },
+  {
+    "filename": "livesay_bin2dec_62__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8 + 4 + 2.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "be2e14ac3ff8798394b32efea58965eca8ea063d4df20bda8515b38d143a7cce",
+    "duration_seconds": 9.14
+  },
+  {
+    "filename": "livesay_bin2dec_63__02-single.wav",
+    "text": "Here the bits that are on are 32 + 16 + 8 + 4 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "3b77b94674df3aa267f89445c06e3b8963f4f66fb44b71d559701155407adce6",
+    "duration_seconds": 11.49
+  }
+]

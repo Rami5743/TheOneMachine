@@ -1,0 +1,154 @@
+[
+  {
+    "filename": "livesay_office__01-male.wav",
+    "text": "Hi, you're Professor von Neumann's guy.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "1e6e6a93474798d6af6ddd254697e52dbebf071af01739f3f953490b5fec4e54",
+    "duration_seconds": 2.61
+  },
+  {
+    "filename": "livesay_office__02-shared.wav",
+    "text": "You can go back to your station \u2014 I'll come over to you in a few minutes.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "656f015d9e7d9e7f4cc17e9984a00ef78114fc8d391a078dfe9bead6c45c6838",
+    "duration_seconds": 3.11
+  },
+  {
+    "filename": "livesay_office__01-female.wav",
+    "text": "Hi, you're Professor von Neumann's girl.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "dd50b256e41e8c3388e13aa3a5e63e9d65d2bfc11120b28bea66b5f14a410922",
+    "duration_seconds": 2.53
+  },
+  {
+    "filename": "livesay_alone__01-single.wav",
+    "text": "Next time, try to manage on your own.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "d64c0eb8bae1005125810fa922fcc4fb5430720b11971c25a1bb7ba2778ee124",
+    "duration_seconds": 3.01
+  },
+  {
+    "filename": "livesay_alone__02-single.wav",
+    "text": "We don't want people to start asking questions.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "e437c5643d25097cf7947a6e010b3a58be47141a2daf27b503100a2a806bda8f",
+    "duration_seconds": 2.64
+  },
+  {
+    "filename": "livesay_binadd_1__01-single.wav",
+    "text": "We start from the rightmost column (the ones column) and add the two bits in it, just like in ordinary column addition.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "3b0539d7689f82b414d2bc7c07a821fd5aa43f3cc41aadedc5ee3680ce54523e",
+    "duration_seconds": 8.74
+  },
+  {
+    "filename": "livesay_binadd_2__01-single.wav",
+    "text": "In binary there are only two digits, so you carry as soon as you reach 2.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "94242c3b7d2be1b27af068887a86a96adb62613bcb69dbfcb6b289759e2da7ed",
+    "duration_seconds": 7.09
+  },
+  {
+    "filename": "livesay_binadd_2__02-single.wav",
+    "text": "If the column sum is 2 (1 plus 1), you write 0 and carry 1 to the next column; if the sum is 3, you write 1 and carry 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "d673cf2ee36ee7f464905b586fe5aa2f1e85c560fac60b59db5cf7bffcdfcdd5",
+    "duration_seconds": 12.11
+  },
+  {
+    "filename": "livesay_binadd_3__01-single.wav",
+    "text": "Keep going column by column to the left, and in each column also add the bit you carried from the previous column.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "1eebbcd69e5f1f0a1f69b127b0d4b7937d4a9a234054b081cc4307365be96e78",
+    "duration_seconds": 8.04
+  },
+  {
+    "filename": "livesay_dec2bin_1__01-single.wav",
+    "text": "Try to think about how many digits you need.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "76614cd8f5273f27fb3c2e0d35c1b297a00566f5b7aa4c755d0960299991d9c5",
+    "duration_seconds": 2.53
+  },
+  {
+    "filename": "livesay_dec2bin_2__01-single.wav",
+    "text": "Each digit is worth twice as much as the one before it.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "3d330eb955f1187b9bcddbc543dbb206501cac09c54d9ca41f41cc001711391c",
+    "duration_seconds": 3.47
+  },
+  {
+    "filename": "livesay_dec2bin_2__02-single.wav",
+    "text": "Try to see how much the leftmost digit can be worth and still fit into the number.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "dec8e0a5532e7727f0d5ce79d024000a8822f783821a7df799119df3ac3acf83",
+    "duration_seconds": 5.42
+  },
+  {
+    "filename": "livesay_dec2bin_2__03-single.wav",
+    "text": "For example, if the number is 10, then 8 fits into it but 16 doesn't.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "45aedab537174b29cb09c71fe3660645d11fa6f0054652ed034fb725645b2d2f",
+    "duration_seconds": 5.83
+  },
+  {
+    "filename": "livesay_dec2bin_3__01-single.wav",
+    "text": "Once you've found the most significant digit, you can subtract its value from the number and work with what's left.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "8bffd2b3035010ef055bab0442e5c072928296f0a20b80daf69bc6ecc1b51440",
+    "duration_seconds": 6.21
+  },
+  {
+    "filename": "livesay_bin2dec__01-shared.wav",
+    "text": "Each bit that is on (1) stands for a power of 2 according to its position.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "34d14c0c009d07395b1eaa70666c16bffad5cefebc1ee71645e33b6dc2b69c95",
+    "duration_seconds": 7.78
+  },
+  {
+    "filename": "livesay_bin2dec_41__02-single.wav",
+    "text": "Here the bits that are on are 32 + 8 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "5fc54aa32cacfc99450bbf9f3b28e012a09ecf66368f51fcc8f3b52fe37a3655",
+    "duration_seconds": 7.13
+  },
+  {
+    "filename": "livesay_bin2dec__03-shared.wav",
+    "text": "Add them up to get the number.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "1ce02c966de52eab13b1add86b36cf6bcc0a64c944678101cf653a0b16f872b7",
+    "duration_seconds": 1.91
+  },
+  {
+    "filename": "livesay_bin2dec_42__02-single.wav",
+    "text": "Here the bits that are on are 32 + 8 + 2.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "076452feb6e8641cd73c51dd623027072b31fa919f9bd50f0e7c9de4d961593c",
+    "duration_seconds": 6.45
+  },
+  {
+    "filename": "livesay_bin2dec_43__02-single.wav",
+    "text": "Here the bits that are on are 32 + 8 + 2 + 1.",
+    "voice": "Sulafat",
+    "speaker": "Naomi Livesay",
+    "sha256": "7e885a775d327f43c7c720cec8f8c7caebfa62689df5ac66fa3db577c719515b",
+    "duration_seconds": 7.89
+  }
+]
