@@ -1,0 +1,115 @@
+{
+  "source_commit": "a33cbf1eb6fec195f57f1497f3c87171af879324",
+  "story_routes": 255,
+  "ui_routes": 78,
+  "total_routes": 333,
+  "unique_new_clips": 820,
+  "original_batches": {
+    "1.2-1.3": {
+      "routes": 51,
+      "unique_new_clips": 104
+    },
+    "2.1-2.4": {
+      "routes": 21,
+      "unique_new_clips": 65
+    },
+    "2.5": {
+      "routes": 20,
+      "unique_new_clips": 83
+    },
+    "2.5-livesay": {
+      "routes": 31,
+      "unique_new_clips": 38
+    },
+    "2.6-3.3": {
+      "routes": 51,
+      "unique_new_clips": 130
+    },
+    "3.4-3.6": {
+      "routes": 14,
+      "unique_new_clips": 57
+    },
+    "4.1": {
+      "routes": 43,
+      "unique_new_clips": 95
+    },
+    "4.2-4.4": {
+      "routes": 24,
+      "unique_new_clips": 77
+    },
+    "5.1-5.3": {
+      "routes": 52,
+      "unique_new_clips": 108
+    },
+    "nonhuman": {
+      "routes": 26,
+      "unique_new_clips": 63
+    }
+  },
+  "part_count": 27,
+  "by_character": {
+    "Berkeley secretary": {
+      "voice": "Leda",
+      "route_count": 8,
+      "unique_clip_count": 9
+    },
+    "White House caller": {
+      "voice": "Kore",
+      "route_count": 5,
+      "unique_clip_count": 6
+    },
+    "Roosevelt": {
+      "voice": "Charon",
+      "route_count": 4,
+      "unique_clip_count": 5
+    },
+    "Oppenheimer": {
+      "voice": "Orus",
+      "route_count": 29,
+      "unique_clip_count": 42
+    },
+    "Von Neumann": {
+      "voice": "Puck",
+      "route_count": 222,
+      "unique_clip_count": 645
+    },
+    "Feynman": {
+      "voice": "Sadachbia",
+      "route_count": 7,
+      "unique_clip_count": 10
+    },
+    "Naomi Livesay": {
+      "voice": "Sulafat",
+      "route_count": 32,
+      "unique_clip_count": 40
+    },
+    "Nand": {
+      "voice": "Achird",
+      "route_count": 11,
+      "unique_clip_count": 30
+    },
+    "Bus": {
+      "voice": "Alnilam",
+      "route_count": 2,
+      "unique_clip_count": 5
+    },
+    "Splitter": {
+      "voice": "Zubenelgenubi",
+      "route_count": 2,
+      "unique_clip_count": 7
+    },
+    "Pins": {
+      "voice": "Umbriel",
+      "route_count": 2,
+      "unique_clip_count": 4
+    },
+    "Assembler gnome": {
+      "voice": "Algenib",
+      "route_count": 9,
+      "unique_clip_count": 17
+    }
+  },
+  "scope_note": "Opening 1.1 (45 approved sentence recordings) is excluded from new generation. The four pins sentences are all that exist; representative sample count is 4 rather than 5. Converter self-introductions belong to the existing Erinome narrator batch items.json; not a separate character voice. Two identical common sentences in numerical Livesay variants are each generated once. One full-key collision (Good luck) is same speaker and voice. Includes one additional female office address target, absent in current runtime but present in the female English SVG; see runtime-route-mismatches.json.",
+  "current_routed_utterances": 332,
+  "target_route_corrections": 1
+}

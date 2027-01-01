@@ -1,0 +1,11 @@
+[
+  {
+    "scope": "Naomi Livesay office",
+    "current_runtime_source": "js/app.js LIVESAY_OFFICE_TEXT, speak(adaptGender(...)); adaptGender bypasses gender adaptation in English, js/i18n-en.js exact male text",
+    "current_runtime_text_for_both_players": "Hi, you're Professor von Neumann's guy. You can go back to your station — I'll come over to you in a few minutes.",
+    "target_female_runtime_text": "Hi, you're Professor von Neumann's girl. You can go back to your station — I'll come over to you in a few minutes.",
+    "male_visible_text": "Hi, you're Professor von Neumann's guy. You can go back to your post; I'll come over to you in a few more minutes.",
+    "female_visible_text": "Hi, you're Professor von Neumann's girl. You can go back to your post; I'll come over to you in a few more minutes.",
+    "direction": "Add female routing for genuine guy/girl difference on office replay, next, and entry paths. Preserve currently spoken shared second sentence for this recording plan; existing post/station and few more/few wording mismatch in both artwork variants must be resolved separately before claiming exact visual alignment. No repository or code mutation by inventory."
+  }
+]
