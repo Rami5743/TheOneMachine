@@ -1,0 +1,149 @@
+[
+  {
+    "id": "ui_bus_002__02-single-retake-a",
+    "filename": "ui_bus_002__02-single-retake-a.wav",
+    "text": "I can be split into single wires or smaller buses with a splitter.",
+    "speaker": "Bus",
+    "voice": "Alnilam",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_bus_002"
+    ],
+    "direction": "Patient factual explanation with normal wording and consonants. No dramatic emphasis on wires. Articulate these expected words distinctly in their ordinary connected phrase: i. Do not substitute the mistranscribed words it. Independent natural first take. Begin with the exact first-person pronoun I; do not say It.",
+    "whole_utterance": "The number tells how many wires I'm made of. I can be split into single wires or smaller buses with a splitter.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Hi, I'm a bus. I'm a wide wire that bundles several wires together. On the worktable I look like this:",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "The number tells how many wires I'm made of.",
+    "sentence_after": null,
+    "sentence_direction": "Patient factual explanation with normal wording and consonants. No dramatic emphasis on wires.",
+    "original_filename": "ui_bus_002__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['i']; recognized ['it']. base.en: 'It can be split into single wires or smaller buses with a splitter.'; tiny.en: 'It can be split into single wires or smaller buses with a splitter.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "ui_splitter_001__03-single-retake-a",
+    "filename": "ui_splitter_001__03-single-retake-a.wav",
+    "text": "On the worktable I look like this:",
+    "speaker": "Splitter",
+    "voice": "Zubenelgenubi",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_splitter_001"
+    ],
+    "direction": "Light and friendly introduction, not shrill. Colon introduces image in an ordinary voice. Ordinary steady voice without unusually high pitch; worktable and work table are the same pronunciation. End with natural colon intonation.",
+    "whole_utterance": "Hi, I'm a splitter. I'm here to split buses. On the worktable I look like this:",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Next: I have two sides. A bus connects to one side, and several wires or buses come out of the other side. You can change the number of buses (or wires), and they don't have to be equal — each leg can have its own width, as long as together they add up to the width of the incoming bus. If you flip me, I can be used the other way — I join several buses (or single wires) into one wider bus.",
+    "sentence_before": "I'm here to split buses.",
+    "sentence_after": null,
+    "sentence_direction": "Light and friendly introduction, not shrill. Colon introduces image in an ordinary voice.",
+    "original_filename": "ui_splitter_001__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['worktable']; recognized ['table', 'work']. base.en: 'On the work table, I look like this.'; tiny.en: 'On the work table, I look like this.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "ui_splitter_002__04-single-retake-a",
+    "filename": "ui_splitter_002__04-single-retake-a.wav",
+    "text": "If you flip me, I can be used the other way — I join several buses (or single wires) into one wider bus.",
+    "speaker": "Splitter",
+    "voice": "Zubenelgenubi",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_splitter_002"
+    ],
+    "direction": "Clear patient explanation. Parentheses as brief voiced asides. “If you flip me” mild playfulness, no laugh or voice change. Articulate these expected words distinctly in their ordinary connected phrase: join. Do not substitute the mistranscribed words joined. Independent natural first take. Use present tense join with no final d.",
+    "whole_utterance": "I have two sides. A bus connects to one side, and several wires or buses come out of the other side. You can change the number of buses (or wires), and they don't have to be equal — each leg can have its own width, as long as together they add up to the width of the incoming bus. If you flip me, I can be used the other way — I join several buses (or single wires) into one wider bus.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Hi, I'm a splitter. I'm here to split buses. On the worktable I look like this:",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "You can change the number of buses (or wires), and they don't have to be equal — each leg can have its own width, as long as together they add up to the width of the incoming bus.",
+    "sentence_after": null,
+    "sentence_direction": "Clear patient explanation. Parentheses as brief voiced asides. “If you flip me” mild playfulness, no laugh or voice change.",
+    "original_filename": "ui_splitter_002__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['join']; recognized ['joined']. base.en: 'If you flip me, I can be used the other way. I joined several buses, or single wires, into one wider bus.'; tiny.en: 'If you flip me, I can be used the other way. I joined several buses or single wires into one wider bus.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "ui_gnome_003__01-single-retake-a",
+    "filename": "ui_gnome_003__01-single-retake-a.wav",
+    "text": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "speaker": "Assembler gnome",
+    "voice": "Algenib",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_gnome_003"
+    ],
+    "direction": "Same style as previous line, clear contrast on zero, normal pace and volume. Do not substitute the mistranscribed words x. Both automated transcriptions disagreed with source; preserve every source word including written hesitations, repetitions, numbers and exact technical labels. Independent natural first take. Say the number zero, not zero x. Brief natural pause after instruction; no unusually long stop.",
+    "whole_utterance": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: If you want the ALU to perform a calculation, write 1 at the start of the instruction; then you can choose the calculation you want, and I'll fill in the matching bits.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Next: I can also help you choose what the ALU calculates on (besides D).",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Same style as previous line, clear contrast on zero, normal pace and volume.",
+    "original_filename": "ui_gnome_003__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['x']. base.en: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\"; tiny.en: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then you can write the number in decimal and I'll translate it to binary and fill in the matching bits.\" Longest internal near-silence 1.0 s; check against context and punctuation."
+  },
+  {
+    "id": "ui_gnome_009__01-single-retake-a",
+    "filename": "ui_gnome_009__01-single-retake-a.wav",
+    "text": "Just don't tell John I'm helping you.",
+    "speaker": "Assembler gnome",
+    "voice": "Algenib",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_gnome_009"
+    ],
+    "direction": "Dry friendly aside about helping the player. Keep normal voiced speech and a compact, unobtrusive cadence. Old Hebrew instruction to whisper is not transferred automatically; only whisper if the English scene's approved direction explicitly requires it. Speak fully voiced at the ordinary Algenib conversation volume and register, not a confidential whisper or exaggerated high pitch. A subtle conspiratorial meaning should come only from the words.",
+    "whole_utterance": "Just don't tell John I'm helping you. He doesn't like people being lazy. He wants people to write the bits themselves",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: I can also write the jump destination for you. Notice that to the left of your instructions there's room for labels. You can put a label next to any line, and when you want to write the line number in your instructions, you can write the label's name instead, and I'll take care of filling in the right number. It's always better to use labels and not line numbers. That way, when you move the line somewhere else, I'll go over every place you use the label and change the numbers.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": null,
+    "sentence_after": "He doesn't like people being lazy.",
+    "sentence_direction": "Dry friendly aside about helping the player. Keep normal voiced speech and a compact, unobtrusive cadence. Old Hebrew instruction to whisper is not transferred automatically; only whisper if the English scene's approved direction explicitly requires it.",
+    "original_filename": "ui_gnome_009__01-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Marked pitch and level shift around secrecy cue; retake to prevent implicit whispering."
+  },
+  {
+    "id": "ui_gnome_009__02-single-retake-a",
+    "filename": "ui_gnome_009__02-single-retake-a.wav",
+    "text": "He doesn't like people being lazy.",
+    "speaker": "Assembler gnome",
+    "voice": "Algenib",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_gnome_009"
+    ],
+    "direction": "Dry friendly aside about helping the player. Keep normal voiced speech and a compact, unobtrusive cadence. Old Hebrew instruction to whisper is not transferred automatically; only whisper if the English scene's approved direction explicitly requires it. Speak fully voiced at the ordinary Algenib conversation volume and register, not a confidential whisper or exaggerated high pitch. A subtle conspiratorial meaning should come only from the words.",
+    "whole_utterance": "Just don't tell John I'm helping you. He doesn't like people being lazy. He wants people to write the bits themselves",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: I can also write the jump destination for you. Notice that to the left of your instructions there's room for labels. You can put a label next to any line, and when you want to write the line number in your instructions, you can write the label's name instead, and I'll take care of filling in the right number. It's always better to use labels and not line numbers. That way, when you move the line somewhere else, I'll go over every place you use the label and change the numbers.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "Just don't tell John I'm helping you.",
+    "sentence_after": "He wants people to write the bits themselves",
+    "sentence_direction": "Dry friendly aside about helping the player. Keep normal voiced speech and a compact, unobtrusive cadence. Old Hebrew instruction to whisper is not transferred automatically; only whisper if the English scene's approved direction explicitly requires it.",
+    "original_filename": "ui_gnome_009__02-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Marked pitch and level shift around secrecy cue; retake to prevent implicit whispering."
+  },
+  {
+    "id": "ui_gnome_009__03-single-retake-a",
+    "filename": "ui_gnome_009__03-single-retake-a.wav",
+    "text": "He wants people to write the bits themselves",
+    "speaker": "Assembler gnome",
+    "voice": "Algenib",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_gnome_009"
+    ],
+    "direction": "Dry friendly aside about helping the player. Keep normal voiced speech and a compact, unobtrusive cadence. Old Hebrew instruction to whisper is not transferred automatically; only whisper if the English scene's approved direction explicitly requires it. Speak fully voiced at the ordinary Algenib conversation volume and register, not a confidential whisper or exaggerated high pitch. A subtle conspiratorial meaning should come only from the words.",
+    "whole_utterance": "Just don't tell John I'm helping you. He doesn't like people being lazy. He wants people to write the bits themselves",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: I can also write the jump destination for you. Notice that to the left of your instructions there's room for labels. You can put a label next to any line, and when you want to write the line number in your instructions, you can write the label's name instead, and I'll take care of filling in the right number. It's always better to use labels and not line numbers. That way, when you move the line somewhere else, I'll go over every place you use the label and change the numbers.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "He doesn't like people being lazy.",
+    "sentence_after": null,
+    "sentence_direction": "Dry friendly aside about helping the player. Keep normal voiced speech and a compact, unobtrusive cadence. Old Hebrew instruction to whisper is not transferred automatically; only whisper if the English scene's approved direction explicitly requires it.",
+    "original_filename": "ui_gnome_009__03-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Marked pitch and level shift around secrecy cue; retake to prevent implicit whispering."
+  }
+]

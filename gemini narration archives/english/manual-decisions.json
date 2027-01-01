@@ -316,5 +316,17 @@
     "selected_member": "294_5.3_well__01-single.wav",
     "sha256": "0ac4d6e00a40f1bbf13ca18c828d8f72c40a2f3e14551e8dbe6ae48f7c4c0d7a",
     "reason": "Explicit earlier user direction Well... slow, quiet and tense at the end; 1.79s duration, exact ASR, moderate level -19.65, no high voiced frames, stable F0."
+  },
+  "ui_bus_001__03-single.wav": {
+    "status": "pass",
+    "selected_member": "ui_bus_001__03-single.wav",
+    "sha256": "b2fcfb9a95e01e461f0b53e1d91721026acc129a301e08ed32e4b1dad73ca3e7",
+    "reason": "Both transcripts match all spoken words; worktable versus work table is an orthographic spacing convention, not an audible error. No corroborated performance defect."
+  },
+  "ui_nails_001__02-single.wav": {
+    "status": "pass",
+    "selected_member": "ui_nails_001__02-single.wav",
+    "sha256": "0fb102c78fd50b9bdfa25dabcdfe1183501eed16bddc11b952870fa1eaf3127e",
+    "reason": "Both transcripts match all spoken words; worktable versus work table is an orthographic spacing convention, not an audible error. No corroborated performance defect."
   }
 }

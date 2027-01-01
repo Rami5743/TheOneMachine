@@ -1,0 +1,268 @@
+{
+  "english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_part02.zip": {
+    "ui_bus_001__01-single.wav": {
+      "frames": 16,
+      "p10": 167.8,
+      "median": 184.3,
+      "p90": 250.3,
+      "range_semitones": 6.9,
+      "voiced_high_ratio": 0.375
+    },
+    "ui_bus_001__02-single.wav": {
+      "frames": 121,
+      "p10": 96.3,
+      "median": 121.0,
+      "p90": 165.0,
+      "range_semitones": 9.3,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_bus_001__03-single.wav": {
+      "frames": 53,
+      "p10": 108.9,
+      "median": 184.8,
+      "p90": 215.5,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.075
+    },
+    "ui_bus_002__01-single.wav": {
+      "frames": 113,
+      "p10": 104.2,
+      "median": 121.9,
+      "p90": 227.4,
+      "range_semitones": 13.5,
+      "voiced_high_ratio": 0.106
+    },
+    "ui_bus_002__02-single.wav": {
+      "frames": 124,
+      "p10": 107.6,
+      "median": 127.7,
+      "p90": 205.4,
+      "range_semitones": 11.2,
+      "voiced_high_ratio": 0.056
+    },
+    "ui_splitter_001__01-single.wav": {
+      "frames": 26,
+      "p10": 159.7,
+      "median": 203.4,
+      "p90": 209.0,
+      "range_semitones": 4.7,
+      "voiced_high_ratio": 0.077
+    },
+    "ui_splitter_001__02-single.wav": {
+      "frames": 32,
+      "p10": 120.1,
+      "median": 208.3,
+      "p90": 239.0,
+      "range_semitones": 11.9,
+      "voiced_high_ratio": 0.375
+    },
+    "ui_splitter_001__03-single.wav": {
+      "frames": 54,
+      "p10": 93.0,
+      "median": 162.7,
+      "p90": 282.1,
+      "range_semitones": 19.2,
+      "voiced_high_ratio": 0.352
+    },
+    "ui_splitter_002__01-single.wav": {
+      "frames": 43,
+      "p10": 144.7,
+      "median": 150.2,
+      "p90": 214.7,
+      "range_semitones": 6.8,
+      "voiced_high_ratio": 0.07
+    },
+    "ui_splitter_002__02-single.wav": {
+      "frames": 133,
+      "p10": 98.2,
+      "median": 140.0,
+      "p90": 217.0,
+      "range_semitones": 13.7,
+      "voiced_high_ratio": 0.083
+    },
+    "ui_splitter_002__03-single.wav": {
+      "frames": 312,
+      "p10": 92.7,
+      "median": 137.7,
+      "p90": 247.7,
+      "range_semitones": 17.0,
+      "voiced_high_ratio": 0.186
+    },
+    "ui_splitter_002__04-single.wav": {
+      "frames": 175,
+      "p10": 108.0,
+      "median": 135.7,
+      "p90": 202.4,
+      "range_semitones": 10.9,
+      "voiced_high_ratio": 0.086
+    },
+    "ui_nails_001__01-single.wav": {
+      "frames": 18,
+      "p10": 126.4,
+      "median": 168.7,
+      "p90": 241.0,
+      "range_semitones": 11.2,
+      "voiced_high_ratio": 0.111
+    },
+    "ui_nails_001__02-single.wav": {
+      "frames": 55,
+      "p10": 82.9,
+      "median": 126.8,
+      "p90": 236.7,
+      "range_semitones": 18.2,
+      "voiced_high_ratio": 0.127
+    },
+    "ui_nails_002__01-single.wav": {
+      "frames": 39,
+      "p10": 94.8,
+      "median": 101.1,
+      "p90": 267.6,
+      "range_semitones": 18.0,
+      "voiced_high_ratio": 0.231
+    },
+    "ui_nails_002__02-single.wav": {
+      "frames": 187,
+      "p10": 94.4,
+      "median": 115.8,
+      "p90": 195.5,
+      "range_semitones": 12.6,
+      "voiced_high_ratio": 0.075
+    },
+    "ui_gnome_001__01-single.wav": {
+      "frames": 21,
+      "p10": 123.4,
+      "median": 145.3,
+      "p90": 229.6,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.143
+    },
+    "ui_gnome_001__02-single.wav": {
+      "frames": 54,
+      "p10": 117.2,
+      "median": 207.3,
+      "p90": 273.4,
+      "range_semitones": 14.7,
+      "voiced_high_ratio": 0.444
+    },
+    "ui_gnome_002__01-single.wav": {
+      "frames": 207,
+      "p10": 78.2,
+      "median": 105.3,
+      "p90": 164.7,
+      "range_semitones": 12.9,
+      "voiced_high_ratio": 0.014
+    },
+    "ui_gnome_003__01-single.wav": {
+      "frames": 216,
+      "p10": 74.3,
+      "median": 102.4,
+      "p90": 190.3,
+      "range_semitones": 16.3,
+      "voiced_high_ratio": 0.046
+    },
+    "ui_gnome_004__01-single.wav": {
+      "frames": 63,
+      "p10": 97.9,
+      "median": 113.0,
+      "p90": 219.5,
+      "range_semitones": 14.0,
+      "voiced_high_ratio": 0.095
+    },
+    "ui_gnome_005__01-single.wav": {
+      "frames": 109,
+      "p10": 79.0,
+      "median": 109.2,
+      "p90": 186.0,
+      "range_semitones": 14.8,
+      "voiced_high_ratio": 0.055
+    },
+    "ui_gnome_006__01-single.wav": {
+      "frames": 64,
+      "p10": 85.9,
+      "median": 145.2,
+      "p90": 197.1,
+      "range_semitones": 14.4,
+      "voiced_high_ratio": 0.062
+    },
+    "ui_gnome_007__01-single.wav": {
+      "frames": 38,
+      "p10": 118.7,
+      "median": 153.7,
+      "p90": 272.2,
+      "range_semitones": 14.4,
+      "voiced_high_ratio": 0.184
+    },
+    "ui_gnome_007__02-single.wav": {
+      "frames": 54,
+      "p10": 98.4,
+      "median": 143.9,
+      "p90": 229.6,
+      "range_semitones": 14.7,
+      "voiced_high_ratio": 0.148
+    },
+    "ui_gnome_008__01-single.wav": {
+      "frames": 39,
+      "p10": 75.3,
+      "median": 212.1,
+      "p90": 249.9,
+      "range_semitones": 20.8,
+      "voiced_high_ratio": 0.385
+    },
+    "ui_gnome_008__02-single.wav": {
+      "frames": 88,
+      "p10": 87.7,
+      "median": 169.5,
+      "p90": 252.5,
+      "range_semitones": 18.3,
+      "voiced_high_ratio": 0.182
+    },
+    "ui_gnome_008__03-single.wav": {
+      "frames": 253,
+      "p10": 85.9,
+      "median": 111.5,
+      "p90": 158.5,
+      "range_semitones": 10.6,
+      "voiced_high_ratio": 0.028
+    },
+    "ui_gnome_008__04-single.wav": {
+      "frames": 78,
+      "p10": 79.8,
+      "median": 105.3,
+      "p90": 182.3,
+      "range_semitones": 14.3,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_gnome_008__05-single.wav": {
+      "frames": 214,
+      "p10": 98.0,
+      "median": 123.1,
+      "p90": 182.6,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.014
+    },
+    "ui_gnome_009__01-single.wav": {
+      "frames": 35,
+      "p10": 78.7,
+      "median": 80.9,
+      "p90": 99.7,
+      "range_semitones": 4.1,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_gnome_009__02-single.wav": {
+      "frames": 8,
+      "p10": 72.4,
+      "median": 75.8,
+      "p90": 82.3,
+      "range_semitones": 2.2,
+      "voiced_high_ratio": 0.0
+    },
+    "ui_gnome_009__03-single.wav": {
+      "frames": 53,
+      "p10": 126.3,
+      "median": 214.1,
+      "p90": 265.6,
+      "range_semitones": 12.9,
+      "voiced_high_ratio": 0.491
+    }
+  }
+}
