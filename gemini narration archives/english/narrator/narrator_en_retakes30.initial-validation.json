@@ -1,0 +1,64 @@
+{
+  "archive": "narrator_en_retakes30.zip",
+  "sha256": "bd653ca8fba70ae4346d23bdca9fa9316fe0f2ac50a65b4a87d14bd95e7e149f",
+  "bytes": 2365035,
+  "expected_count": 9,
+  "actual_count": 9,
+  "entries": [
+    {
+      "filename": "solutions-1_039__01-single-retake-focused-30-a.wav",
+      "sha256": "a5b700f8c3022bf09ef140113a7510d37fa56b4ade797e0d7230e491fb6b22be",
+      "bytes": 294284,
+      "duration_seconds": 6.13
+    },
+    {
+      "filename": "solutions-1_039__01-single-retake-focused-30-b.wav",
+      "sha256": "a92c3cecb8e7a3c59dbfb0e4a198bc24ce29f77d047bdc9d423dd93efe128224",
+      "bytes": 307244,
+      "duration_seconds": 6.4
+    },
+    {
+      "filename": "solutions-1_041__01-single-retake-focused-30-a.wav",
+      "sha256": "7e9e834805eebd6c56bacaf1845f532fa8752822533df000d3543ae4a5a67e0c",
+      "bytes": 444524,
+      "duration_seconds": 9.26
+    },
+    {
+      "filename": "solutions-1_041__01-single-retake-focused-30-b.wav",
+      "sha256": "b684a5165e886efb9dee335b3bfb4141bd6fa4eafa09b089e45ca06e0368cb95",
+      "bytes": 514604,
+      "duration_seconds": 10.72
+    },
+    {
+      "filename": "solutions-3_016__01-single-retake-focused-30-a.wav",
+      "sha256": "76b44ff42765f21dce16b7fb316af238776ca33458ca3e381dd7a2dd83e64f2a",
+      "bytes": 598604,
+      "duration_seconds": 12.47
+    },
+    {
+      "filename": "tasks-11_029__01-single-retake-focused-30-a.wav",
+      "sha256": "582d8e330cc7aa4278886d810b6a0bc53bd6808d4d0cbc265e478af30d0594df",
+      "bytes": 121004,
+      "duration_seconds": 2.52
+    },
+    {
+      "filename": "tasks-11_029__01-single-retake-focused-30-b.wav",
+      "sha256": "f33b9ba9ef966737ae15ccd448f0e6e02d460ebbde65054e0c07a3ac82b35a4f",
+      "bytes": 122924,
+      "duration_seconds": 2.56
+    },
+    {
+      "filename": "tasks-8_007__01-single-retake-focused-30-a.wav",
+      "sha256": "63bef08bcb5d580206fa90fde920b6366cb96176c945542e42807b4eafd9760d",
+      "bytes": 211724,
+      "duration_seconds": 4.41
+    },
+    {
+      "filename": "tasks-8_007__01-single-retake-focused-30-b.wav",
+      "sha256": "32c02a40373a0a42223c275a7c00e7aac239421f17ed3460b89a535e251f2338",
+      "bytes": 217964,
+      "duration_seconds": 4.54
+    }
+  ],
+  "archive_structurally_valid": true
+}
