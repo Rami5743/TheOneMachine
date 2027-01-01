@@ -1,0 +1,28 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes20.zip": {
+    "tasks-11_005__01-single-retake-a.wav": {
+      "frames": 162,
+      "p10": 154.1,
+      "median": 192.8,
+      "p90": 249.2,
+      "range_semitones": 8.3,
+      "voiced_high_ratio": 0.16
+    },
+    "tasks-11_007__01-single-retake-a.wav": {
+      "frames": 70,
+      "p10": 133.3,
+      "median": 168.4,
+      "p90": 195.1,
+      "range_semitones": 6.6,
+      "voiced_high_ratio": 0.029
+    },
+    "tasks-11_029__01-single-retake-a.wav": {
+      "frames": 33,
+      "p10": 140.4,
+      "median": 160.0,
+      "p90": 247.1,
+      "range_semitones": 9.8,
+      "voiced_high_ratio": 0.182
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes22.zip": {
+    "tasks-10_027__01-single-retake-r2-a.wav": {
+      "frames": 178,
+      "p10": 166.7,
+      "median": 216.2,
+      "p90": 266.7,
+      "range_semitones": 8.1,
+      "voiced_high_ratio": 0.303
+    },
+    "tasks-10_027__01-single-retake-r2-b.wav": {
+      "frames": 176,
+      "p10": 140.4,
+      "median": 195.1,
+      "p90": 266.7,
+      "range_semitones": 11.1,
+      "voiced_high_ratio": 0.205
+    },
+    "tasks-7_043__05-single-retake-r4-a.wav": {
+      "frames": 340,
+      "p10": 145.5,
+      "median": 190.5,
+      "p90": 266.7,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.206
+    },
+    "tasks-7_043__05-single-retake-r4-b.wav": {
+      "frames": 314,
+      "p10": 143.6,
+      "median": 177.8,
+      "p90": 258.1,
+      "range_semitones": 10.1,
+      "voiced_high_ratio": 0.159
+    },
+    "tasks-8_007__01-single-retake-r4-a.wav": {
+      "frames": 100,
+      "p10": 140.1,
+      "median": 205.1,
+      "p90": 320.0,
+      "range_semitones": 14.3,
+      "voiced_high_ratio": 0.33
+    },
+    "tasks-8_007__01-single-retake-r4-b.wav": {
+      "frames": 107,
+      "p10": 137.9,
+      "median": 195.1,
+      "p90": 296.3,
+      "range_semitones": 13.2,
+      "voiced_high_ratio": 0.336
+    },
+    "hints-2_038__01-single-retake-r2-a.wav": {
+      "frames": 192,
+      "p10": 135.6,
+      "median": 168.4,
+      "p90": 249.2,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.146
+    },
+    "hints-2_038__01-single-retake-r2-b.wav": {
+      "frames": 149,
+      "p10": 148.1,
+      "median": 170.2,
+      "p90": 258.1,
+      "range_semitones": 9.6,
+      "voiced_high_ratio": 0.174
+    }
+  }
+}

@@ -1,0 +1,81 @@
+Generate 20 actual whole-sentence WAVs using Gemini TTS only, English Erinome, mono PCM16 24 kHz, no music/effects. Save a flat narrator_en_retakes24.zip in the existing private narrator_en folder. For TTS input use the Exact synthesis script only, not source component spellings or directions. Unspoken directions are not spoken. Verify count, real link and SHA256; no existing file or permissions change.
+
+solutions-1_020__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say mucks sixteen with final /ks/ audible; oh ports and eye ports distinct. Natural, clear phrasing; no added words.
+Exact synthesis script: Reading is exactly the opposite: a mucks sixteen chooses between the output of the oh ports and the output of the eye ports, based on that same first bit.
+
+solutions-1_031__02-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say mucks sixteen: a separate /s/ after /k/ and then sixteen; do not collapse the label. Natural, clear phrasing; no added words.
+Exact synthesis script: The second mucks sixteen gets the result of the first one on one input, and nothing — meaning 0 — on the other, and the reset input is what chooses.
+
+solutions-1_037__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. The word input has a clear n before p, not is put; ordinary pace. CPU zero as separate letter names and zero. Natural, clear phrasing; no added words.
+Exact synthesis script: The card's inputs and outputs are the same as those of C P U zero: the same instruction comes in, the same input from memory, the same reset, and the same four outputs.
+
+solutions-1_037__02-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Read each phrase exactly once; do not restart or repeat. A L U and A and D clearly. Natural, clear phrasing; no added words.
+Exact synthesis script: The inside is almost the same too — the A L U always works on the same three inputs, and the two registers A and D sit in their places.
+
+solutions-1_039__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Both kont zero and kont are one syllable kont, with a clear n before the t. Do not insert a schwa. Natural, clear phrasing; no added words.
+Exact synthesis script: The second difference: instead of kont zero, a kont sits here, and it gets all four bits.
+
+solutions-1_041__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. P C zero and P C are letter names, no other syllables; kont has a clear n and final t. Natural, clear phrasing; no added words.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the kont — the one that says whether to jump — is its control input.
+
+tasks-10_027__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say only oh ports, vowel oh then ports; do not introduce the vowel eye. Binary digits separately. Natural, clear phrasing; no added words.
+Exact synthesis script: 1. Addresses zero zero zero to zero one one are the four registers of oh ports.
+
+tasks-10_027__01-single-retake-focused-24-b.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say only oh ports, vowel oh then ports; do not introduce the vowel eye. Binary digits separately. Independent alternate: slightly more deliberate articulation of the critical sounds, still ordinary speaking pace, no added words.
+Exact synthesis script: 1. Addresses zero zero zero to zero one one are the four registers of oh ports.
+
+tasks-10_028__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say only eye ports, vowel eye then ports; do not introduce the vowel oh. Binary digits separately. Natural, clear phrasing; no added words.
+Exact synthesis script: 2. Addresses one zero zero to one one one are the four inputs of eye ports.
+
+tasks-10_028__01-single-retake-focused-24-b.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say only eye ports, vowel eye then ports; do not introduce the vowel oh. Binary digits separately. Independent alternate: slightly more deliberate articulation of the critical sounds, still ordinary speaking pace, no added words.
+Exact synthesis script: 2. Addresses one zero zero to one one one are the four inputs of eye ports.
+
+tasks-11_029__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say kont with clear n closure then t. The ending is that say, two separate words with a clear th. Natural, clear phrasing; no added words.
+Exact synthesis script: kont has 4 outputs that say:
+
+tasks-11_029__01-single-retake-focused-24-b.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Say kont with clear n closure then t. The ending is that say, two separate words with a clear th. Independent alternate: slightly more deliberate articulation of the critical sounds, still ordinary speaking pace, no added words.
+Exact synthesis script: kont has 4 outputs that say:
+
+tasks-8_022__03-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Every enumerated digit separate, star A, then kont zero with audible n-cluster, then three outputs that say. Natural, clear phrasing; no added words.
+Exact synthesis script: They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to star A kont zero has 3 outputs that say:
+
+tasks-8_022__03-single-retake-focused-24-b.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Every enumerated digit separate, star A, then kont zero with audible n-cluster, then three outputs that say. Independent alternate: slightly more deliberate articulation of the critical sounds, still ordinary speaking pace, no added words.
+Exact synthesis script: They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to star A kont zero has 3 outputs that say:
+
+tasks-7_043__05-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. The abbreviation is en gee, spoken as two letter names, never and G. Short natural list pauses. Natural, clear phrasing; no added words.
+Exact synthesis script: The J M P C N T also receives the two bits from the A L U that give the relevant information about the result of the computation: Z R - did it come out 0 en gee - did it come out negative The card's output is one bit that says whether to jump.
+
+tasks-7_043__05-single-retake-focused-24-b.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. The abbreviation is en gee, spoken as two letter names, never and G. Short natural list pauses. Independent alternate: slightly more deliberate articulation of the critical sounds, still ordinary speaking pace, no added words.
+Exact synthesis script: The J M P C N T also receives the two bits from the A L U that give the relevant information about the result of the computation: Z R - did it come out 0 en gee - did it come out negative The card's output is one bit that says whether to jump.
+
+tasks-8_007__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Both kont and kont zero pronounced kont, one syllable, audible n before t, no vowel after t. Natural, clear phrasing; no added words.
+Exact synthesis script: Notice that the kont needs more information than the kont zero needed.
+
+tasks-8_007__01-single-retake-focused-24-b.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Both kont and kont zero pronounced kont, one syllable, audible n before t, no vowel after t. Independent alternate: slightly more deliberate articulation of the critical sounds, still ordinary speaking pace, no added words.
+Exact synthesis script: Notice that the kont needs more information than the kont zero needed.
+
+hints-2_038__01-single-retake-focused-24-a.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Its sum: pronounce its with audible final /ts/ and retain a short natural separation before sum; sum bus with both words distinct. Full adder clear. Natural, clear phrasing; no added words.
+Exact synthesis script: I'll do the addition for the next digit: a full adder that adds the next two digits with the previous carry, and I'll send its sum to the next digit of the sum bus.
+
+hints-2_038__01-single-retake-focused-24-b.wav (Erinome)
+Unspoken direction: Read in a normal connected speaking voice, no whisper or theatrical delivery. Its sum: pronounce its with audible final /ts/ and retain a short natural separation before sum; sum bus with both words distinct. Full adder clear. Independent alternate: slightly more deliberate articulation of the critical sounds, still ordinary speaking pace, no added words.
+Exact synthesis script: I'll do the addition for the next digit: a full adder that adds the next two digits with the previous carry, and I'll send its sum to the next digit of the sum bus.

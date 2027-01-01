@@ -418,5 +418,29 @@
     "selected_member": "solutions-1_012__01-single.wav",
     "sha256": "979afae70dccce2b63f340df7b29bc871f7f44a9c27aafb87c0862c4ffc57102",
     "reason": "Both Whisper models recover present-tense join back; independent Vosk recovers reversed splitter exactly, including the final d; Vosk alone writes joined. Complementary recognizers cover both disputed words; no signal flag."
+  },
+  "solutions-1_017__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_017__01-single.wav",
+    "sha256": "db51523a18ecc731db9eb6aa5856829307042412b30755f97fc918ea2346dac0",
+    "reason": "Register4s is pronounced register fours. Both distinct recognizers recover both occurrences of four, repeated input and all other spoken words. Only component-label spelling differs."
+  },
+  "solutions-1_019__03-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_019__03-single.wav",
+    "sha256": "e86b740de3ff74ccc29f2d3cc7c0a7f211afabd7128026823b8a136d0391dacc",
+    "reason": "Vosk recovers the entire sentence, with write/right an exact homophone; base.en main segment recovers the exact sentence. Its isolated extra You starts at 6.24 s, after active speech ends at 6.12 s in a 6.35-second file, with high no-speech probability (0.643); a decoder hallucination on silence, not a spoken addition."
+  },
+  "solutions-1_026__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_026__01-single.wav",
+    "sha256": "eb2d28a07d6354fe0dd8be5c38e2c06ecb302c7686da41508f1f76793117f8db",
+    "reason": "Whisper recovers gets and complete sentence; Vosk independently recovers mucks sixteen (MUX16 exact phonetic form), while both hear ink, the exact pronunciation of Inc. All content and numbers corroborated, no signal flag."
+  },
+  "solutions-1_034__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_034__02-single.wav",
+    "sha256": "bb5d6e75cd7a7e7b91d8dbc2fae8ff77ee79b80d3cbce214001fa30cc45e9009",
+    "reason": "Both independent recognizers recover the full sentence, including spoken star A and bus. Vosk writes star a bus separately; Whisper joins ABUS typographically. Data-in is the same spoken wording. No corroborating signal defect."
   }
 }

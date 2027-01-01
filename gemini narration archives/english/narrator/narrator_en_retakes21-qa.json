@@ -1,0 +1,5234 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "narrator_en_retakes21.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/narrator_en/narrator_en_retakes21.zip",
+  "archive_sha256": "6e53e67c63992056db06f5a2bee201c1f568d82f9df4a4928141a4e89392d62e",
+  "spec": "narrator_en_retakes21-generation.json",
+  "spec_sha256": "d088d1b05cc1014931c40550eab5c1c790c4d54e82dd5ad17e02719104d45c38",
+  "expected_count": 4,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "tasks-10_028__01-single-retake-r2-a.wav",
+      "text": "2. Addresses 100 to 111 are the four inputs of IPorts.",
+      "qa_expected_text": "2. Addresses one zero zero to one one one are the four inputs of IPorts.",
+      "qa_binary_codes": [
+        "100",
+        "111"
+      ],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "tasks-10",
+      "route_ids": [
+        "tasks-10_028",
+        "tasks-3_019"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "long_internal_pause",
+          "detail": "Potential unusually long pause; check punctuation"
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "6626dc7585df471325b7aa598e1e8813535c73fb6478660ce0f37c10fed1adfb",
+      "bytes": 380684,
+      "metrics": {
+        "duration_seconds": 7.93,
+        "active_span_seconds": 7.66,
+        "active_seconds": 5.48,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.86,
+        "interior_silences": [
+          {
+            "start": 0.4,
+            "duration": 0.86
+          },
+          {
+            "start": 5.16,
+            "duration": 0.38
+          },
+          {
+            "start": 3.52,
+            "duration": 0.18
+          },
+          {
+            "start": 1.98,
+            "duration": 0.16
+          },
+          {
+            "start": 5.82,
+            "duration": 0.1
+          },
+          {
+            "start": 7.32,
+            "duration": 0.1
+          },
+          {
+            "start": 2.54,
+            "duration": 0.08
+          },
+          {
+            "start": 6.12,
+            "duration": 0.08
+          },
+          {
+            "start": 7.58,
+            "duration": 0.08
+          },
+          {
+            "start": 6.74,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -2.2079,
+        "rms_dbfs": -17.6106,
+        "speech_span_rms_dbfs": -17.4602,
+        "activity_threshold_dbfs": -38.6447,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 145.45,
+          "median": 170.21,
+          "p90": 235.29,
+          "p90_p10_semitones": 8.33,
+          "frames": 161,
+          "contour_approx": [
+            [
+              0.16,
+              250.0
+            ],
+            [
+              0.18,
+              250.0
+            ],
+            [
+              0.2,
+              228.57
+            ],
+            [
+              1.36,
+              258.06
+            ],
+            [
+              1.38,
+              266.67
+            ],
+            [
+              1.4,
+              250.0
+            ],
+            [
+              1.42,
+              228.57
+            ],
+            [
+              1.44,
+              210.53
+            ],
+            [
+              1.48,
+              181.82
+            ],
+            [
+              1.5,
+              170.21
+            ],
+            [
+              1.58,
+              148.15
+            ],
+            [
+              1.6,
+              148.15
+            ],
+            [
+              1.76,
+              145.45
+            ],
+            [
+              1.78,
+              444.44
+            ],
+            [
+              1.8,
+              444.44
+            ],
+            [
+              1.82,
+              148.15
+            ],
+            [
+              1.84,
+              150.94
+            ],
+            [
+              1.86,
+              148.15
+            ],
+            [
+              2.18,
+              160.0
+            ],
+            [
+              2.2,
+              166.67
+            ],
+            [
+              2.22,
+              166.67
+            ],
+            [
+              2.24,
+              170.21
+            ],
+            [
+              2.26,
+              170.21
+            ],
+            [
+              2.28,
+              173.91
+            ],
+            [
+              2.36,
+              222.22
+            ],
+            [
+              2.38,
+              235.29
+            ],
+            [
+              2.4,
+              242.42
+            ],
+            [
+              2.42,
+              258.06
+            ],
+            [
+              2.44,
+              266.67
+            ],
+            [
+              2.46,
+              275.86
+            ],
+            [
+              2.48,
+              285.71
+            ],
+            [
+              2.5,
+              285.71
+            ],
+            [
+              2.52,
+              296.3
+            ],
+            [
+              2.72,
+              181.82
+            ],
+            [
+              2.74,
+              181.82
+            ],
+            [
+              2.76,
+              173.91
+            ],
+            [
+              2.78,
+              170.21
+            ],
+            [
+              2.8,
+              166.67
+            ],
+            [
+              2.82,
+              166.67
+            ],
+            [
+              2.84,
+              166.67
+            ],
+            [
+              2.86,
+              166.67
+            ],
+            [
+              2.88,
+              163.27
+            ],
+            [
+              2.9,
+              160.0
+            ],
+            [
+              2.92,
+              160.0
+            ],
+            [
+              2.94,
+              160.0
+            ],
+            [
+              2.96,
+              160.0
+            ],
+            [
+              2.98,
+              156.86
+            ],
+            [
+              3.08,
+              177.78
+            ],
+            [
+              3.1,
+              190.48
+            ],
+            [
+              3.12,
+              195.12
+            ],
+            [
+              3.14,
+              200.0
+            ],
+            [
+              3.16,
+              200.0
+            ],
+            [
+              3.3,
+              117.65
+            ],
+            [
+              3.36,
+              140.35
+            ],
+            [
+              3.38,
+              145.45
+            ],
+            [
+              3.4,
+              156.86
+            ],
+            [
+              3.42,
+              170.21
+            ],
+            [
+              3.44,
+              181.82
+            ],
+            [
+              3.46,
+              190.48
+            ],
+            [
+              3.48,
+              190.48
+            ],
+            [
+              3.78,
+              173.91
+            ],
+            [
+              3.8,
+              166.67
+            ],
+            [
+              3.82,
+              163.27
+            ],
+            [
+              3.84,
+              156.86
+            ],
+            [
+              3.86,
+              153.85
+            ],
+            [
+              3.88,
+              153.85
+            ],
+            [
+              3.9,
+              150.94
+            ],
+            [
+              3.92,
+              148.15
+            ],
+            [
+              3.94,
+              148.15
+            ],
+            [
+              3.96,
+              148.15
+            ],
+            [
+              3.98,
+              148.15
+            ],
+            [
+              4.0,
+              156.86
+            ],
+            [
+              4.02,
+              166.67
+            ],
+            [
+              4.04,
+              177.78
+            ],
+            [
+              4.06,
+              177.78
+            ],
+            [
+              4.08,
+              181.82
+            ],
+            [
+              4.1,
+              186.05
+            ],
+            [
+              4.12,
+              190.48
+            ],
+            [
+              4.14,
+              190.48
+            ],
+            [
+              4.16,
+              190.48
+            ],
+            [
+              4.18,
+              190.48
+            ],
+            [
+              4.2,
+              195.12
+            ],
+            [
+              4.22,
+              195.12
+            ],
+            [
+              4.24,
+              190.48
+            ],
+            [
+              4.26,
+              190.48
+            ],
+            [
+              4.28,
+              186.05
+            ],
+            [
+              4.3,
+              181.82
+            ],
+            [
+              4.32,
+              170.21
+            ],
+            [
+              4.34,
+              160.0
+            ],
+            [
+              4.36,
+              148.15
+            ],
+            [
+              4.38,
+              148.15
+            ],
+            [
+              4.44,
+              163.27
+            ],
+            [
+              4.46,
+              166.67
+            ],
+            [
+              4.48,
+              163.27
+            ],
+            [
+              4.5,
+              163.27
+            ],
+            [
+              4.52,
+              160.0
+            ],
+            [
+              4.54,
+              156.86
+            ],
+            [
+              4.56,
+              153.85
+            ],
+            [
+              4.58,
+              153.85
+            ],
+            [
+              4.6,
+              150.94
+            ],
+            [
+              4.62,
+              148.15
+            ],
+            [
+              4.64,
+              148.15
+            ],
+            [
+              4.66,
+              150.94
+            ],
+            [
+              4.68,
+              148.15
+            ],
+            [
+              4.7,
+              145.45
+            ],
+            [
+              4.72,
+              142.86
+            ],
+            [
+              4.74,
+              148.15
+            ],
+            [
+              4.76,
+              173.91
+            ],
+            [
+              4.78,
+              190.48
+            ],
+            [
+              4.84,
+              235.29
+            ],
+            [
+              4.98,
+              121.21
+            ],
+            [
+              5.0,
+              119.4
+            ],
+            [
+              5.02,
+              119.4
+            ],
+            [
+              5.04,
+              117.65
+            ],
+            [
+              5.1,
+              160.0
+            ],
+            [
+              5.12,
+              170.21
+            ],
+            [
+              5.14,
+              173.91
+            ],
+            [
+              5.56,
+              84.21
+            ],
+            [
+              5.58,
+              166.67
+            ],
+            [
+              5.6,
+              166.67
+            ],
+            [
+              5.62,
+              163.27
+            ],
+            [
+              5.64,
+              160.0
+            ],
+            [
+              5.68,
+              166.67
+            ],
+            [
+              5.7,
+              163.27
+            ],
+            [
+              5.72,
+              153.85
+            ],
+            [
+              5.92,
+              210.53
+            ],
+            [
+              5.94,
+              210.53
+            ],
+            [
+              5.96,
+              216.22
+            ],
+            [
+              5.98,
+              222.22
+            ],
+            [
+              6.0,
+              228.57
+            ],
+            [
+              6.02,
+              235.29
+            ],
+            [
+              6.04,
+              235.29
+            ],
+            [
+              6.06,
+              242.42
+            ],
+            [
+              6.08,
+              235.29
+            ],
+            [
+              6.22,
+              205.13
+            ],
+            [
+              6.24,
+              210.53
+            ],
+            [
+              6.26,
+              216.22
+            ],
+            [
+              6.28,
+              216.22
+            ],
+            [
+              6.3,
+              216.22
+            ],
+            [
+              6.32,
+              210.53
+            ],
+            [
+              6.34,
+              205.13
+            ],
+            [
+              6.46,
+              140.35
+            ],
+            [
+              6.48,
+              137.93
+            ],
+            [
+              6.5,
+              137.93
+            ],
+            [
+              6.52,
+              140.35
+            ],
+            [
+              6.82,
+              190.48
+            ],
+            [
+              6.84,
+              195.12
+            ],
+            [
+              6.86,
+              181.82
+            ],
+            [
+              7.0,
+              98.77
+            ],
+            [
+              7.02,
+              195.12
+            ],
+            [
+              7.04,
+              195.12
+            ],
+            [
+              7.06,
+              195.12
+            ],
+            [
+              7.08,
+              195.12
+            ],
+            [
+              7.1,
+              195.12
+            ],
+            [
+              7.12,
+              195.12
+            ],
+            [
+              7.14,
+              190.48
+            ],
+            [
+              7.16,
+              181.82
+            ],
+            [
+              7.18,
+              173.91
+            ],
+            [
+              7.22,
+              153.85
+            ],
+            [
+              7.24,
+              148.15
+            ],
+            [
+              7.26,
+              142.86
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5875912408759124,
+        "approx_words_per_second": 1.828
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.875,
+          "word_error_rate": 0.1333,
+          "expected_tokens": [
+            "two",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "to",
+            "one",
+            "one",
+            "one",
+            "are",
+            "the",
+            "four",
+            "inputs",
+            "of",
+            "iports"
+          ],
+          "asr_tokens": [
+            "two",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "to",
+            "one",
+            "one",
+            "one",
+            "are",
+            "the",
+            "four",
+            "inputs",
+            "of",
+            "io",
+            "ports"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "io",
+              "pos": 14
+            },
+            {
+              "kind": "substitute",
+              "expected": "iports",
+              "asr": "ports",
+              "pos": 14
+            }
+          ],
+          "transcript": "2. Addresses 100 to 111 are the four inputs of IO ports.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.0,
+              "avg_logprob": -0.4652951657772064,
+              "no_speech_prob": 0.006476808339357376
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 7,
+          "similarity": 0.5882,
+          "word_error_rate": 0.4667,
+          "expected_tokens": [
+            "two",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "to",
+            "one",
+            "one",
+            "one",
+            "are",
+            "the",
+            "four",
+            "inputs",
+            "of",
+            "iports"
+          ],
+          "asr_tokens": [
+            "to",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "two",
+            "one",
+            "one",
+            "one",
+            "or",
+            "the",
+            "for",
+            "inputs",
+            "of",
+            "i",
+            "owe",
+            "ports"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "two",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "are",
+              "asr": "or",
+              "pos": 9
+            },
+            {
+              "kind": "substitute",
+              "expected": "four",
+              "asr": "for",
+              "pos": 11
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "i",
+              "pos": 14
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "owe",
+              "pos": 14
+            },
+            {
+              "kind": "substitute",
+              "expected": "iports",
+              "asr": "ports",
+              "pos": 14
+            }
+          ],
+          "transcript": "to addresses one zero zero two one one one or the for inputs of i owe ports",
+          "segments": [
+            {
+              "conf": 0.550789,
+              "end": 0.51,
+              "start": 0.06,
+              "word": "to"
+            },
+            {
+              "conf": 0.898044,
+              "end": 2.01,
+              "start": 1.26,
+              "word": "addresses"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.55,
+              "start": 2.1,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.0,
+              "start": 2.64,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.54,
+              "start": 3.0,
+              "word": "zero"
+            },
+            {
+              "conf": 0.776861,
+              "end": 3.93,
+              "start": 3.63,
+              "word": "two"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.32,
+              "start": 3.93,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.71,
+              "start": 4.32,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.16,
+              "start": 4.71,
+              "word": "one"
+            },
+            {
+              "conf": 0.780603,
+              "end": 5.67,
+              "start": 5.52,
+              "word": "or"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.79,
+              "start": 5.67,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.15,
+              "start": 5.79,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.75,
+              "start": 6.15,
+              "word": "inputs"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.96,
+              "start": 6.78,
+              "word": "of"
+            },
+            {
+              "conf": 0.641443,
+              "end": 7.2,
+              "start": 6.96,
+              "word": "i"
+            },
+            {
+              "conf": 0.516647,
+              "end": 7.349049,
+              "start": 7.2,
+              "word": "owe"
+            },
+            {
+              "conf": 1.0,
+              "end": 7.8,
+              "start": 7.349049,
+              "word": "ports"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "tasks-10_028__01-single-retake-r2-b.wav",
+      "text": "2. Addresses 100 to 111 are the four inputs of IPorts.",
+      "qa_expected_text": "2. Addresses one zero zero to one one one are the four inputs of IPorts.",
+      "qa_binary_codes": [
+        "100",
+        "111"
+      ],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "tasks-10",
+      "route_ids": [
+        "tasks-10_028",
+        "tasks-3_019"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "3ef8e7a4e9c7f637c5e52f863a790860653ea4e21b04ec37651dcc23a830fe0d",
+      "bytes": 321644,
+      "metrics": {
+        "duration_seconds": 6.7,
+        "active_span_seconds": 6.38,
+        "active_seconds": 4.84,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.62,
+        "interior_silences": [
+          {
+            "start": 0.48,
+            "duration": 0.62
+          },
+          {
+            "start": 4.2,
+            "duration": 0.36
+          },
+          {
+            "start": 2.88,
+            "duration": 0.12
+          },
+          {
+            "start": 6.08,
+            "duration": 0.1
+          },
+          {
+            "start": 4.78,
+            "duration": 0.08
+          },
+          {
+            "start": 6.32,
+            "duration": 0.06
+          },
+          {
+            "start": 1.74,
+            "duration": 0.04
+          },
+          {
+            "start": 5.48,
+            "duration": 0.04
+          },
+          {
+            "start": 5.6,
+            "duration": 0.04
+          },
+          {
+            "start": 0.42,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.8179,
+        "rms_dbfs": -18.0089,
+        "speech_span_rms_dbfs": -17.7964,
+        "activity_threshold_dbfs": -38.6838,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 142.86,
+          "median": 177.78,
+          "p90": 222.22,
+          "p90_p10_semitones": 7.65,
+          "frames": 155,
+          "contour_approx": [
+            [
+              0.2,
+              307.69
+            ],
+            [
+              0.22,
+              320.0
+            ],
+            [
+              0.24,
+              307.69
+            ],
+            [
+              0.46,
+              148.15
+            ],
+            [
+              1.1,
+              177.78
+            ],
+            [
+              1.12,
+              177.78
+            ],
+            [
+              1.14,
+              177.78
+            ],
+            [
+              1.16,
+              177.78
+            ],
+            [
+              1.18,
+              181.82
+            ],
+            [
+              1.22,
+              177.78
+            ],
+            [
+              1.26,
+              190.48
+            ],
+            [
+              1.28,
+              190.48
+            ],
+            [
+              1.3,
+              190.48
+            ],
+            [
+              1.32,
+              186.05
+            ],
+            [
+              1.34,
+              181.82
+            ],
+            [
+              1.36,
+              181.82
+            ],
+            [
+              1.5,
+              181.82
+            ],
+            [
+              1.52,
+              177.78
+            ],
+            [
+              1.54,
+              173.91
+            ],
+            [
+              1.56,
+              170.21
+            ],
+            [
+              1.58,
+              170.21
+            ],
+            [
+              1.6,
+              166.67
+            ],
+            [
+              1.78,
+              173.91
+            ],
+            [
+              1.8,
+              170.21
+            ],
+            [
+              1.82,
+              170.21
+            ],
+            [
+              1.84,
+              173.91
+            ],
+            [
+              1.86,
+              181.82
+            ],
+            [
+              1.88,
+              190.48
+            ],
+            [
+              1.9,
+              195.12
+            ],
+            [
+              1.92,
+              195.12
+            ],
+            [
+              1.94,
+              200.0
+            ],
+            [
+              1.96,
+              205.13
+            ],
+            [
+              1.98,
+              210.53
+            ],
+            [
+              2.0,
+              222.22
+            ],
+            [
+              2.02,
+              235.29
+            ],
+            [
+              2.04,
+              242.42
+            ],
+            [
+              2.06,
+              242.42
+            ],
+            [
+              2.08,
+              250.0
+            ],
+            [
+              2.1,
+              242.42
+            ],
+            [
+              2.12,
+              235.29
+            ],
+            [
+              2.18,
+              216.22
+            ],
+            [
+              2.2,
+              216.22
+            ],
+            [
+              2.22,
+              210.53
+            ],
+            [
+              2.24,
+              210.53
+            ],
+            [
+              2.26,
+              200.0
+            ],
+            [
+              2.28,
+              205.13
+            ],
+            [
+              2.3,
+              200.0
+            ],
+            [
+              2.32,
+              200.0
+            ],
+            [
+              2.34,
+              200.0
+            ],
+            [
+              2.36,
+              205.13
+            ],
+            [
+              2.38,
+              205.13
+            ],
+            [
+              2.4,
+              205.13
+            ],
+            [
+              2.42,
+              205.13
+            ],
+            [
+              2.5,
+              170.21
+            ],
+            [
+              2.52,
+              170.21
+            ],
+            [
+              2.54,
+              163.27
+            ],
+            [
+              2.56,
+              153.85
+            ],
+            [
+              2.6,
+              142.86
+            ],
+            [
+              2.62,
+              140.35
+            ],
+            [
+              2.64,
+              137.93
+            ],
+            [
+              2.66,
+              137.93
+            ],
+            [
+              2.68,
+              137.93
+            ],
+            [
+              2.7,
+              140.35
+            ],
+            [
+              2.72,
+              142.86
+            ],
+            [
+              2.76,
+              160.0
+            ],
+            [
+              2.78,
+              166.67
+            ],
+            [
+              2.8,
+              177.78
+            ],
+            [
+              2.82,
+              181.82
+            ],
+            [
+              3.06,
+              200.0
+            ],
+            [
+              3.08,
+              190.48
+            ],
+            [
+              3.1,
+              181.82
+            ],
+            [
+              3.12,
+              173.91
+            ],
+            [
+              3.14,
+              173.91
+            ],
+            [
+              3.16,
+              166.67
+            ],
+            [
+              3.18,
+              163.27
+            ],
+            [
+              3.2,
+              160.0
+            ],
+            [
+              3.22,
+              150.94
+            ],
+            [
+              3.24,
+              148.15
+            ],
+            [
+              3.26,
+              153.85
+            ],
+            [
+              3.28,
+              170.21
+            ],
+            [
+              3.3,
+              177.78
+            ],
+            [
+              3.32,
+              177.78
+            ],
+            [
+              3.34,
+              177.78
+            ],
+            [
+              3.36,
+              177.78
+            ],
+            [
+              3.38,
+              173.91
+            ],
+            [
+              3.4,
+              170.21
+            ],
+            [
+              3.42,
+              170.21
+            ],
+            [
+              3.44,
+              166.67
+            ],
+            [
+              3.46,
+              163.27
+            ],
+            [
+              3.48,
+              160.0
+            ],
+            [
+              3.5,
+              160.0
+            ],
+            [
+              3.52,
+              156.86
+            ],
+            [
+              3.54,
+              156.86
+            ],
+            [
+              3.56,
+              156.86
+            ],
+            [
+              3.62,
+              145.45
+            ],
+            [
+              3.64,
+              142.86
+            ],
+            [
+              3.66,
+              142.86
+            ],
+            [
+              3.68,
+              142.86
+            ],
+            [
+              3.7,
+              145.45
+            ],
+            [
+              3.72,
+              142.86
+            ],
+            [
+              3.74,
+              145.45
+            ],
+            [
+              3.76,
+              142.86
+            ],
+            [
+              3.78,
+              145.45
+            ],
+            [
+              3.8,
+              160.0
+            ],
+            [
+              3.82,
+              186.05
+            ],
+            [
+              3.84,
+              195.12
+            ],
+            [
+              3.86,
+              195.12
+            ],
+            [
+              3.88,
+              200.0
+            ],
+            [
+              3.9,
+              195.12
+            ],
+            [
+              4.06,
+              125.0
+            ],
+            [
+              4.08,
+              126.98
+            ],
+            [
+              4.1,
+              131.15
+            ],
+            [
+              4.14,
+              166.67
+            ],
+            [
+              4.16,
+              173.91
+            ],
+            [
+              4.18,
+              177.78
+            ],
+            [
+              4.56,
+              170.21
+            ],
+            [
+              4.58,
+              173.91
+            ],
+            [
+              4.6,
+              173.91
+            ],
+            [
+              4.66,
+              186.05
+            ],
+            [
+              4.68,
+              181.82
+            ],
+            [
+              4.7,
+              173.91
+            ],
+            [
+              4.86,
+              216.22
+            ],
+            [
+              4.88,
+              216.22
+            ],
+            [
+              4.9,
+              222.22
+            ],
+            [
+              4.92,
+              228.57
+            ],
+            [
+              4.94,
+              235.29
+            ],
+            [
+              4.96,
+              242.42
+            ],
+            [
+              4.98,
+              250.0
+            ],
+            [
+              5.0,
+              258.06
+            ],
+            [
+              5.02,
+              275.86
+            ],
+            [
+              5.16,
+              200.0
+            ],
+            [
+              5.18,
+              195.12
+            ],
+            [
+              5.2,
+              195.12
+            ],
+            [
+              5.22,
+              200.0
+            ],
+            [
+              5.24,
+              200.0
+            ],
+            [
+              5.26,
+              205.13
+            ],
+            [
+              5.28,
+              195.12
+            ],
+            [
+              5.36,
+              205.13
+            ],
+            [
+              5.38,
+              195.12
+            ],
+            [
+              5.4,
+              190.48
+            ],
+            [
+              5.42,
+              190.48
+            ],
+            [
+              5.44,
+              186.05
+            ],
+            [
+              5.46,
+              181.82
+            ],
+            [
+              5.66,
+              177.78
+            ],
+            [
+              5.68,
+              177.78
+            ],
+            [
+              5.7,
+              173.91
+            ],
+            [
+              5.82,
+              160.0
+            ],
+            [
+              5.84,
+              156.86
+            ],
+            [
+              5.86,
+              156.86
+            ],
+            [
+              5.88,
+              153.85
+            ],
+            [
+              5.9,
+              150.94
+            ],
+            [
+              5.92,
+              148.15
+            ],
+            [
+              5.94,
+              142.86
+            ],
+            [
+              5.96,
+              140.35
+            ],
+            [
+              6.04,
+              123.08
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.640495867768595,
+        "approx_words_per_second": 2.194
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.875,
+          "word_error_rate": 0.1333,
+          "expected_tokens": [
+            "two",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "to",
+            "one",
+            "one",
+            "one",
+            "are",
+            "the",
+            "four",
+            "inputs",
+            "of",
+            "iports"
+          ],
+          "asr_tokens": [
+            "two",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "to",
+            "one",
+            "one",
+            "one",
+            "are",
+            "the",
+            "four",
+            "inputs",
+            "of",
+            "io",
+            "ports"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "io",
+              "pos": 14
+            },
+            {
+              "kind": "substitute",
+              "expected": "iports",
+              "asr": "ports",
+              "pos": 14
+            }
+          ],
+          "transcript": "2. Addresses 100 to 111 are the four inputs of IO ports.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.0,
+              "avg_logprob": -0.4967581530412038,
+              "no_speech_prob": 0.00749989366158843
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 7,
+          "similarity": 0.5882,
+          "word_error_rate": 0.4667,
+          "expected_tokens": [
+            "two",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "to",
+            "one",
+            "one",
+            "one",
+            "are",
+            "the",
+            "four",
+            "inputs",
+            "of",
+            "iports"
+          ],
+          "asr_tokens": [
+            "to",
+            "addresses",
+            "one",
+            "zero",
+            "zero",
+            "two",
+            "one",
+            "one",
+            "one",
+            "or",
+            "the",
+            "for",
+            "inputs",
+            "of",
+            "i",
+            "owe",
+            "ports"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "two",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "are",
+              "asr": "or",
+              "pos": 9
+            },
+            {
+              "kind": "substitute",
+              "expected": "four",
+              "asr": "for",
+              "pos": 11
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "i",
+              "pos": 14
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "owe",
+              "pos": 14
+            },
+            {
+              "kind": "substitute",
+              "expected": "iports",
+              "asr": "ports",
+              "pos": 14
+            }
+          ],
+          "transcript": "to addresses one zero zero two one one one or the for inputs of i owe ports",
+          "segments": [
+            {
+              "conf": 0.542302,
+              "end": 0.54,
+              "start": 0.09,
+              "word": "to"
+            },
+            {
+              "conf": 0.915137,
+              "end": 1.74,
+              "start": 1.08,
+              "word": "addresses"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.13,
+              "start": 1.77,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.43,
+              "start": 2.13,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.91,
+              "start": 2.43,
+              "word": "zero"
+            },
+            {
+              "conf": 0.777017,
+              "end": 3.21,
+              "start": 2.97,
+              "word": "two"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.51,
+              "start": 3.21,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.78,
+              "start": 3.51,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.2,
+              "start": 3.78,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.65,
+              "start": 4.53,
+              "word": "or"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.77,
+              "start": 4.65,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.13,
+              "start": 4.77,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.61,
+              "start": 5.13,
+              "word": "inputs"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.79,
+              "start": 5.64,
+              "word": "of"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.0,
+              "start": 5.79,
+              "word": "i"
+            },
+            {
+              "conf": 0.805445,
+              "end": 6.09,
+              "start": 6.0,
+              "word": "owe"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.57,
+              "start": 6.09,
+              "word": "ports"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "tasks-8_022__03-single-retake-r3-a.wav",
+      "text": "They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A Cont0 has 3 outputs that say:",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "tasks-8",
+      "route_ids": [
+        "tasks-8_022"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "5091c8e6e2bbde915206e1bde68ff4c882836cf2ad52f1c88ce5c9721f99871e",
+      "bytes": 873164,
+      "metrics": {
+        "duration_seconds": 18.19,
+        "active_span_seconds": 17.94,
+        "active_seconds": 10.62,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.8,
+        "interior_silences": [
+          {
+            "start": 11.14,
+            "duration": 0.8
+          },
+          {
+            "start": 8.82,
+            "duration": 0.72
+          },
+          {
+            "start": 14.06,
+            "duration": 0.64
+          },
+          {
+            "start": 14.72,
+            "duration": 0.64
+          },
+          {
+            "start": 6.66,
+            "duration": 0.58
+          },
+          {
+            "start": 3.56,
+            "duration": 0.54
+          },
+          {
+            "start": 5.34,
+            "duration": 0.42
+          },
+          {
+            "start": 9.96,
+            "duration": 0.42
+          },
+          {
+            "start": 12.3,
+            "duration": 0.42
+          },
+          {
+            "start": 7.66,
+            "duration": 0.38
+          }
+        ],
+        "peak_dbfs": -1.2246,
+        "rms_dbfs": -19.2036,
+        "speech_span_rms_dbfs": -19.1435,
+        "activity_threshold_dbfs": -38.9347,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 135.59,
+          "median": 170.21,
+          "p90": 258.06,
+          "p90_p10_semitones": 11.14,
+          "frames": 261,
+          "contour_approx": [
+            [
+              0.1,
+              190.48
+            ],
+            [
+              0.12,
+              177.78
+            ],
+            [
+              0.14,
+              170.21
+            ],
+            [
+              0.18,
+              205.13
+            ],
+            [
+              0.2,
+              205.13
+            ],
+            [
+              0.26,
+              275.86
+            ],
+            [
+              0.28,
+              296.3
+            ],
+            [
+              0.3,
+              296.3
+            ],
+            [
+              0.32,
+              296.3
+            ],
+            [
+              0.36,
+              347.83
+            ],
+            [
+              0.38,
+              347.83
+            ],
+            [
+              0.4,
+              347.83
+            ],
+            [
+              0.42,
+              363.64
+            ],
+            [
+              0.44,
+              363.64
+            ],
+            [
+              0.54,
+              307.69
+            ],
+            [
+              0.56,
+              296.3
+            ],
+            [
+              0.58,
+              275.86
+            ],
+            [
+              0.6,
+              250.0
+            ],
+            [
+              0.7,
+              216.22
+            ],
+            [
+              0.72,
+              205.13
+            ],
+            [
+              0.74,
+              195.12
+            ],
+            [
+              0.76,
+              190.48
+            ],
+            [
+              0.78,
+              190.48
+            ],
+            [
+              0.8,
+              190.48
+            ],
+            [
+              0.82,
+              186.05
+            ],
+            [
+              0.84,
+              186.05
+            ],
+            [
+              0.86,
+              181.82
+            ],
+            [
+              1.06,
+              170.21
+            ],
+            [
+              1.08,
+              166.67
+            ],
+            [
+              1.12,
+              150.94
+            ],
+            [
+              1.14,
+              142.86
+            ],
+            [
+              1.16,
+              133.33
+            ],
+            [
+              1.32,
+              156.86
+            ],
+            [
+              1.44,
+              195.12
+            ],
+            [
+              1.46,
+              195.12
+            ],
+            [
+              1.48,
+              195.12
+            ],
+            [
+              1.5,
+              195.12
+            ],
+            [
+              1.52,
+              195.12
+            ],
+            [
+              1.54,
+              190.48
+            ],
+            [
+              1.56,
+              186.05
+            ],
+            [
+              1.58,
+              181.82
+            ],
+            [
+              1.6,
+              177.78
+            ],
+            [
+              1.62,
+              170.21
+            ],
+            [
+              1.64,
+              166.67
+            ],
+            [
+              1.66,
+              163.27
+            ],
+            [
+              1.68,
+              163.27
+            ],
+            [
+              1.7,
+              163.27
+            ],
+            [
+              1.72,
+              156.86
+            ],
+            [
+              1.74,
+              153.85
+            ],
+            [
+              1.76,
+              150.94
+            ],
+            [
+              1.78,
+              148.15
+            ],
+            [
+              1.8,
+              145.45
+            ],
+            [
+              1.82,
+              145.45
+            ],
+            [
+              1.84,
+              142.86
+            ],
+            [
+              1.92,
+              125.0
+            ],
+            [
+              1.94,
+              121.21
+            ],
+            [
+              1.96,
+              119.4
+            ],
+            [
+              1.98,
+              115.94
+            ],
+            [
+              2.36,
+              142.86
+            ],
+            [
+              2.38,
+              142.86
+            ],
+            [
+              2.4,
+              148.15
+            ],
+            [
+              2.42,
+              148.15
+            ],
+            [
+              2.44,
+              148.15
+            ],
+            [
+              2.46,
+              148.15
+            ],
+            [
+              2.48,
+              145.45
+            ],
+            [
+              2.62,
+              166.67
+            ],
+            [
+              2.64,
+              166.67
+            ],
+            [
+              2.66,
+              163.27
+            ],
+            [
+              2.68,
+              163.27
+            ],
+            [
+              2.7,
+              160.0
+            ],
+            [
+              2.72,
+              166.67
+            ],
+            [
+              2.74,
+              170.21
+            ],
+            [
+              2.76,
+              170.21
+            ],
+            [
+              2.78,
+              166.67
+            ],
+            [
+              2.8,
+              166.67
+            ],
+            [
+              2.82,
+              166.67
+            ],
+            [
+              2.84,
+              166.67
+            ],
+            [
+              2.86,
+              166.67
+            ],
+            [
+              2.88,
+              166.67
+            ],
+            [
+              2.9,
+              163.27
+            ],
+            [
+              2.92,
+              163.27
+            ],
+            [
+              2.94,
+              166.67
+            ],
+            [
+              2.96,
+              166.67
+            ],
+            [
+              4.12,
+              163.27
+            ],
+            [
+              4.14,
+              160.0
+            ],
+            [
+              4.16,
+              153.85
+            ],
+            [
+              4.18,
+              148.15
+            ],
+            [
+              4.2,
+              145.45
+            ],
+            [
+              4.22,
+              145.45
+            ],
+            [
+              4.24,
+              145.45
+            ],
+            [
+              4.26,
+              145.45
+            ],
+            [
+              4.28,
+              142.86
+            ],
+            [
+              4.3,
+              137.93
+            ],
+            [
+              4.32,
+              135.59
+            ],
+            [
+              4.34,
+              135.59
+            ],
+            [
+              4.36,
+              135.59
+            ],
+            [
+              4.38,
+              135.59
+            ],
+            [
+              4.4,
+              142.86
+            ],
+            [
+              4.42,
+              140.35
+            ],
+            [
+              4.44,
+              142.86
+            ],
+            [
+              4.46,
+              145.45
+            ],
+            [
+              4.48,
+              148.15
+            ],
+            [
+              4.5,
+              150.94
+            ],
+            [
+              4.52,
+              153.85
+            ],
+            [
+              4.54,
+              156.86
+            ],
+            [
+              4.96,
+              153.85
+            ],
+            [
+              4.98,
+              150.94
+            ],
+            [
+              5.0,
+              150.94
+            ],
+            [
+              5.02,
+              140.35
+            ],
+            [
+              5.06,
+              129.03
+            ],
+            [
+              5.28,
+              258.06
+            ],
+            [
+              5.3,
+              266.67
+            ],
+            [
+              5.8,
+              135.59
+            ],
+            [
+              5.84,
+              137.93
+            ],
+            [
+              5.86,
+              137.93
+            ],
+            [
+              5.98,
+              160.0
+            ],
+            [
+              6.0,
+              163.27
+            ],
+            [
+              6.08,
+              186.05
+            ],
+            [
+              6.1,
+              186.05
+            ],
+            [
+              6.24,
+              119.4
+            ],
+            [
+              6.26,
+              119.4
+            ],
+            [
+              6.28,
+              117.65
+            ],
+            [
+              6.3,
+              117.65
+            ],
+            [
+              6.32,
+              115.94
+            ],
+            [
+              6.34,
+              114.29
+            ],
+            [
+              6.36,
+              114.29
+            ],
+            [
+              6.38,
+              114.29
+            ],
+            [
+              6.4,
+              115.94
+            ],
+            [
+              6.46,
+              108.11
+            ],
+            [
+              6.48,
+              108.11
+            ],
+            [
+              6.58,
+              216.22
+            ],
+            [
+              6.6,
+              222.22
+            ],
+            [
+              6.62,
+              222.22
+            ],
+            [
+              6.64,
+              210.53
+            ],
+            [
+              7.26,
+              150.94
+            ],
+            [
+              7.28,
+              148.15
+            ],
+            [
+              7.3,
+              150.94
+            ],
+            [
+              7.32,
+              145.45
+            ],
+            [
+              7.36,
+              140.35
+            ],
+            [
+              7.38,
+              140.35
+            ],
+            [
+              7.4,
+              137.93
+            ],
+            [
+              7.42,
+              137.93
+            ],
+            [
+              7.44,
+              140.35
+            ],
+            [
+              7.46,
+              140.35
+            ],
+            [
+              7.52,
+              205.13
+            ],
+            [
+              7.54,
+              235.29
+            ],
+            [
+              7.56,
+              266.67
+            ],
+            [
+              7.58,
+              285.71
+            ],
+            [
+              7.6,
+              320.0
+            ],
+            [
+              7.62,
+              333.33
+            ],
+            [
+              7.64,
+              320.0
+            ],
+            [
+              8.04,
+              150.94
+            ],
+            [
+              8.06,
+              156.86
+            ],
+            [
+              8.08,
+              153.85
+            ],
+            [
+              8.14,
+              142.86
+            ],
+            [
+              8.18,
+              133.33
+            ],
+            [
+              8.42,
+              173.91
+            ],
+            [
+              8.44,
+              160.0
+            ],
+            [
+              8.46,
+              156.86
+            ],
+            [
+              8.48,
+              163.27
+            ],
+            [
+              8.54,
+              222.22
+            ],
+            [
+              8.56,
+              228.57
+            ],
+            [
+              8.58,
+              242.42
+            ],
+            [
+              8.6,
+              250.0
+            ],
+            [
+              8.62,
+              235.29
+            ],
+            [
+              9.62,
+              285.71
+            ],
+            [
+              9.64,
+              296.3
+            ],
+            [
+              9.66,
+              296.3
+            ],
+            [
+              9.68,
+              285.71
+            ],
+            [
+              9.7,
+              275.86
+            ],
+            [
+              9.72,
+              242.42
+            ],
+            [
+              9.78,
+              150.94
+            ],
+            [
+              9.8,
+              150.94
+            ],
+            [
+              9.86,
+              222.22
+            ],
+            [
+              9.88,
+              235.29
+            ],
+            [
+              9.9,
+              242.42
+            ],
+            [
+              9.92,
+              235.29
+            ],
+            [
+              9.94,
+              235.29
+            ],
+            [
+              10.48,
+              153.85
+            ],
+            [
+              10.72,
+              333.33
+            ],
+            [
+              10.86,
+              258.06
+            ],
+            [
+              10.88,
+              258.06
+            ],
+            [
+              11.0,
+              131.15
+            ],
+            [
+              11.02,
+              126.98
+            ],
+            [
+              11.04,
+              125.0
+            ],
+            [
+              11.06,
+              125.0
+            ],
+            [
+              11.08,
+              129.03
+            ],
+            [
+              11.1,
+              140.35
+            ],
+            [
+              11.12,
+              148.15
+            ],
+            [
+              11.96,
+              228.57
+            ],
+            [
+              11.98,
+              222.22
+            ],
+            [
+              12.0,
+              228.57
+            ],
+            [
+              12.02,
+              242.42
+            ],
+            [
+              12.04,
+              242.42
+            ],
+            [
+              12.06,
+              242.42
+            ],
+            [
+              12.08,
+              242.42
+            ],
+            [
+              12.1,
+              242.42
+            ],
+            [
+              12.12,
+              242.42
+            ],
+            [
+              12.14,
+              242.42
+            ],
+            [
+              12.16,
+              242.42
+            ],
+            [
+              12.18,
+              242.42
+            ],
+            [
+              12.2,
+              242.42
+            ],
+            [
+              12.22,
+              242.42
+            ],
+            [
+              12.24,
+              242.42
+            ],
+            [
+              12.26,
+              250.0
+            ],
+            [
+              12.74,
+              200.0
+            ],
+            [
+              12.76,
+              205.13
+            ],
+            [
+              12.78,
+              205.13
+            ],
+            [
+              12.8,
+              200.0
+            ],
+            [
+              12.82,
+              200.0
+            ],
+            [
+              12.84,
+              200.0
+            ],
+            [
+              12.86,
+              200.0
+            ],
+            [
+              12.88,
+              200.0
+            ],
+            [
+              13.1,
+              210.53
+            ],
+            [
+              13.12,
+              210.53
+            ],
+            [
+              13.14,
+              205.13
+            ],
+            [
+              13.16,
+              200.0
+            ],
+            [
+              13.18,
+              195.12
+            ],
+            [
+              13.2,
+              195.12
+            ],
+            [
+              13.22,
+              200.0
+            ],
+            [
+              13.24,
+              200.0
+            ],
+            [
+              13.56,
+              170.21
+            ],
+            [
+              13.58,
+              170.21
+            ],
+            [
+              13.6,
+              166.67
+            ],
+            [
+              13.62,
+              166.67
+            ],
+            [
+              13.64,
+              163.27
+            ],
+            [
+              13.66,
+              160.0
+            ],
+            [
+              13.68,
+              160.0
+            ],
+            [
+              13.7,
+              156.86
+            ],
+            [
+              13.72,
+              156.86
+            ],
+            [
+              13.78,
+              320.0
+            ],
+            [
+              15.46,
+              222.22
+            ],
+            [
+              15.48,
+              228.57
+            ],
+            [
+              15.56,
+              275.86
+            ],
+            [
+              15.7,
+              242.42
+            ],
+            [
+              15.72,
+              235.29
+            ],
+            [
+              15.74,
+              216.22
+            ],
+            [
+              15.88,
+              216.22
+            ],
+            [
+              15.9,
+              228.57
+            ],
+            [
+              15.92,
+              235.29
+            ],
+            [
+              15.94,
+              235.29
+            ],
+            [
+              16.24,
+              156.86
+            ],
+            [
+              16.26,
+              156.86
+            ],
+            [
+              16.52,
+              173.91
+            ],
+            [
+              16.54,
+              170.21
+            ],
+            [
+              16.56,
+              166.67
+            ],
+            [
+              16.58,
+              163.27
+            ],
+            [
+              16.82,
+              195.12
+            ],
+            [
+              16.84,
+              200.0
+            ],
+            [
+              16.86,
+              205.13
+            ],
+            [
+              16.88,
+              210.53
+            ],
+            [
+              16.9,
+              210.53
+            ],
+            [
+              16.92,
+              216.22
+            ],
+            [
+              16.94,
+              222.22
+            ],
+            [
+              16.96,
+              222.22
+            ],
+            [
+              17.08,
+              163.27
+            ],
+            [
+              17.34,
+              150.94
+            ],
+            [
+              17.36,
+              148.15
+            ],
+            [
+              17.96,
+              160.0
+            ],
+            [
+              17.98,
+              170.21
+            ],
+            [
+              18.0,
+              173.91
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4915254237288136,
+        "approx_words_per_second": 1.951
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 4,
+          "similarity": 0.8857,
+          "word_error_rate": 0.1143,
+          "expected_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "do",
+            "not",
+            "write",
+            "anywhere",
+            "one",
+            "write",
+            "to",
+            "d",
+            "two",
+            "write",
+            "to",
+            "a",
+            "three",
+            "write",
+            "to",
+            "star",
+            "a",
+            "cont",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "asr_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "do",
+            "not",
+            "write",
+            "anywhere",
+            "one",
+            "right",
+            "to",
+            "d",
+            "two",
+            "right",
+            "to",
+            "a",
+            "three",
+            "right",
+            "to",
+            "star",
+            "a",
+            "con",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 16
+            },
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 20
+            },
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 24
+            },
+            {
+              "kind": "substitute",
+              "expected": "cont",
+              "asr": "con",
+              "pos": 28
+            }
+          ],
+          "transcript": "They represent a binary number from 0 to 3, meaning 0, don't write anywhere, 1, right to D, 2, right to A, 3, right to star A. Con-Zero has three outputs that say...",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 15.24,
+              "avg_logprob": -0.2151265231574454,
+              "no_speech_prob": 0.00489794509485364
+            },
+            {
+              "start": 15.24,
+              "end": 18.12,
+              "avg_logprob": -0.7025410185257593,
+              "no_speech_prob": 0.004020234104245901
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 6,
+          "similarity": 0.8235,
+          "word_error_rate": 0.1765,
+          "expected_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "don't",
+            "write",
+            "anywhere",
+            "one",
+            "write",
+            "to",
+            "d",
+            "two",
+            "write",
+            "to",
+            "a",
+            "three",
+            "write",
+            "to",
+            "star",
+            "a",
+            "cont",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "asr_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "don't",
+            "ride",
+            "anywhere",
+            "one",
+            "right",
+            "to",
+            "d",
+            "to",
+            "write",
+            "to",
+            "a",
+            "three",
+            "right",
+            "to",
+            "start",
+            "a",
+            "can't",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "ride",
+              "pos": 12
+            },
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 15
+            },
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 18
+            },
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 23
+            },
+            {
+              "kind": "substitute",
+              "expected": "star",
+              "asr": "start",
+              "pos": 25
+            },
+            {
+              "kind": "substitute",
+              "expected": "cont",
+              "asr": "can't",
+              "pos": 27
+            }
+          ],
+          "transcript": "they represent a binary number from zero to three meaning zero don't ride anywhere one right to d to write to a three right to start a can't zero has three outputs that say",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.33,
+              "start": 0.09,
+              "word": "they"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.99,
+              "start": 0.33,
+              "word": "represent"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.14,
+              "start": 1.05,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.8,
+              "start": 1.14,
+              "word": "binary"
+            },
+            {
+              "conf": 0.889635,
+              "end": 2.22,
+              "start": 1.8,
+              "word": "number"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.52,
+              "start": 2.22,
+              "word": "from"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.0,
+              "start": 2.52,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.21,
+              "start": 3.0,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.63,
+              "start": 3.21,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.59,
+              "start": 4.08,
+              "word": "meaning"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.37,
+              "start": 4.83,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.97,
+              "start": 5.7,
+              "word": "don't"
+            },
+            {
+              "conf": 0.814288,
+              "end": 6.18,
+              "start": 5.97,
+              "word": "ride"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.69,
+              "start": 6.185571,
+              "word": "anywhere"
+            },
+            {
+              "conf": 1.0,
+              "end": 7.71,
+              "start": 7.23,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 8.34,
+              "start": 8.01,
+              "word": "right"
+            },
+            {
+              "conf": 1.0,
+              "end": 8.46,
+              "start": 8.34,
+              "word": "to"
+            },
+            {
+              "conf": 0.630569,
+              "end": 8.88,
+              "start": 8.46,
+              "word": "d"
+            },
+            {
+              "conf": 0.86925,
+              "end": 9.99,
+              "start": 9.48,
+              "word": "to"
+            },
+            {
+              "conf": 0.557049,
+              "end": 10.663667,
+              "start": 10.35,
+              "word": "write"
+            },
+            {
+              "conf": 0.665885,
+              "end": 10.77,
+              "start": 10.663667,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 11.19,
+              "start": 10.83,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 12.33,
+              "start": 11.82,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 13.02,
+              "start": 12.69,
+              "word": "right"
+            },
+            {
+              "conf": 1.0,
+              "end": 13.29,
+              "start": 13.02,
+              "word": "to"
+            },
+            {
+              "conf": 0.506157,
+              "end": 13.83,
+              "start": 13.29,
+              "word": "start"
+            },
+            {
+              "conf": 1.0,
+              "end": 14.13,
+              "start": 13.86,
+              "word": "a"
+            },
+            {
+              "conf": 0.653003,
+              "end": 15.69,
+              "start": 15.33,
+              "word": "can't"
+            },
+            {
+              "conf": 1.0,
+              "end": 16.32,
+              "start": 15.72,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 16.71,
+              "start": 16.41,
+              "word": "has"
+            },
+            {
+              "conf": 1.0,
+              "end": 17.04,
+              "start": 16.71,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 17.49,
+              "start": 17.04,
+              "word": "outputs"
+            },
+            {
+              "conf": 1.0,
+              "end": 17.67,
+              "start": 17.49,
+              "word": "that"
+            },
+            {
+              "conf": 1.0,
+              "end": 18.06,
+              "start": 17.67,
+              "word": "say"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "tasks-8_022__03-single-retake-r3-b.wav",
+      "text": "They represent a binary number from 0 to 3, meaning: 0 - don't write anywhere 1 - write to D 2 - write to A 3 - write to *A Cont0 has 3 outputs that say:",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "tasks-8",
+      "route_ids": [
+        "tasks-8_022"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "long_internal_pause",
+          "detail": "Potential unusually long pause; check punctuation"
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "1363e49e5d14fb07781325ddeff07ca925dfa5e9e0ff132234613ea3820d7366",
+      "bytes": 814124,
+      "metrics": {
+        "duration_seconds": 16.96,
+        "active_span_seconds": 16.72,
+        "active_seconds": 10.04,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 1.06,
+        "interior_silences": [
+          {
+            "start": 13.06,
+            "duration": 1.06
+          },
+          {
+            "start": 10.62,
+            "duration": 0.64
+          },
+          {
+            "start": 6.46,
+            "duration": 0.62
+          },
+          {
+            "start": 8.58,
+            "duration": 0.6
+          },
+          {
+            "start": 3.18,
+            "duration": 0.52
+          },
+          {
+            "start": 4.14,
+            "duration": 0.5
+          },
+          {
+            "start": 5.1,
+            "duration": 0.44
+          },
+          {
+            "start": 11.6,
+            "duration": 0.36
+          },
+          {
+            "start": 9.54,
+            "duration": 0.34
+          },
+          {
+            "start": 7.5,
+            "duration": 0.28
+          }
+        ],
+        "peak_dbfs": -1.4419,
+        "rms_dbfs": -17.6843,
+        "speech_span_rms_dbfs": -17.6224,
+        "activity_threshold_dbfs": -36.1362,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 145.45,
+          "median": 200.0,
+          "p90": 285.71,
+          "p90_p10_semitones": 11.69,
+          "frames": 280,
+          "contour_approx": [
+            [
+              0.08,
+              216.22
+            ],
+            [
+              0.1,
+              205.13
+            ],
+            [
+              0.12,
+              195.12
+            ],
+            [
+              0.14,
+              222.22
+            ],
+            [
+              0.16,
+              228.57
+            ],
+            [
+              0.18,
+              228.57
+            ],
+            [
+              0.2,
+              235.29
+            ],
+            [
+              0.22,
+              242.42
+            ],
+            [
+              0.24,
+              235.29
+            ],
+            [
+              0.26,
+              216.22
+            ],
+            [
+              0.28,
+              200.0
+            ],
+            [
+              0.32,
+              258.06
+            ],
+            [
+              0.34,
+              266.67
+            ],
+            [
+              0.4,
+              333.33
+            ],
+            [
+              0.42,
+              363.64
+            ],
+            [
+              0.5,
+              421.05
+            ],
+            [
+              0.52,
+              421.05
+            ],
+            [
+              0.54,
+              400.0
+            ],
+            [
+              0.56,
+              380.95
+            ],
+            [
+              0.58,
+              363.64
+            ],
+            [
+              0.68,
+              296.3
+            ],
+            [
+              0.7,
+              285.71
+            ],
+            [
+              0.72,
+              285.71
+            ],
+            [
+              0.74,
+              285.71
+            ],
+            [
+              0.76,
+              285.71
+            ],
+            [
+              0.78,
+              266.67
+            ],
+            [
+              0.8,
+              258.06
+            ],
+            [
+              0.82,
+              250.0
+            ],
+            [
+              0.96,
+              210.53
+            ],
+            [
+              0.98,
+              200.0
+            ],
+            [
+              1.0,
+              177.78
+            ],
+            [
+              1.02,
+              166.67
+            ],
+            [
+              1.04,
+              163.27
+            ],
+            [
+              1.12,
+              195.12
+            ],
+            [
+              1.14,
+              200.0
+            ],
+            [
+              1.16,
+              205.13
+            ],
+            [
+              1.18,
+              210.53
+            ],
+            [
+              1.2,
+              216.22
+            ],
+            [
+              1.22,
+              222.22
+            ],
+            [
+              1.24,
+              222.22
+            ],
+            [
+              1.26,
+              222.22
+            ],
+            [
+              1.28,
+              216.22
+            ],
+            [
+              1.3,
+              216.22
+            ],
+            [
+              1.32,
+              216.22
+            ],
+            [
+              1.34,
+              205.13
+            ],
+            [
+              1.36,
+              200.0
+            ],
+            [
+              1.42,
+              173.91
+            ],
+            [
+              1.44,
+              170.21
+            ],
+            [
+              1.46,
+              170.21
+            ],
+            [
+              1.48,
+              170.21
+            ],
+            [
+              1.5,
+              166.67
+            ],
+            [
+              1.52,
+              163.27
+            ],
+            [
+              1.54,
+              163.27
+            ],
+            [
+              1.56,
+              160.0
+            ],
+            [
+              1.58,
+              160.0
+            ],
+            [
+              1.6,
+              156.86
+            ],
+            [
+              1.62,
+              150.94
+            ],
+            [
+              1.64,
+              148.15
+            ],
+            [
+              1.7,
+              125.0
+            ],
+            [
+              1.72,
+              121.21
+            ],
+            [
+              1.74,
+              117.65
+            ],
+            [
+              1.96,
+              181.82
+            ],
+            [
+              2.08,
+              205.13
+            ],
+            [
+              2.1,
+              200.0
+            ],
+            [
+              2.12,
+              200.0
+            ],
+            [
+              2.14,
+              200.0
+            ],
+            [
+              2.16,
+              200.0
+            ],
+            [
+              2.18,
+              190.48
+            ],
+            [
+              2.2,
+              177.78
+            ],
+            [
+              2.32,
+              177.78
+            ],
+            [
+              2.34,
+              177.78
+            ],
+            [
+              2.36,
+              173.91
+            ],
+            [
+              2.38,
+              170.21
+            ],
+            [
+              2.4,
+              166.67
+            ],
+            [
+              2.42,
+              166.67
+            ],
+            [
+              2.44,
+              166.67
+            ],
+            [
+              2.46,
+              166.67
+            ],
+            [
+              2.48,
+              163.27
+            ],
+            [
+              2.5,
+              160.0
+            ],
+            [
+              2.52,
+              160.0
+            ],
+            [
+              2.54,
+              160.0
+            ],
+            [
+              2.56,
+              163.27
+            ],
+            [
+              2.58,
+              166.67
+            ],
+            [
+              2.6,
+              173.91
+            ],
+            [
+              2.62,
+              177.78
+            ],
+            [
+              2.96,
+              148.15
+            ],
+            [
+              3.7,
+              170.21
+            ],
+            [
+              3.72,
+              173.91
+            ],
+            [
+              3.74,
+              181.82
+            ],
+            [
+              3.76,
+              186.05
+            ],
+            [
+              3.78,
+              181.82
+            ],
+            [
+              3.8,
+              173.91
+            ],
+            [
+              3.82,
+              163.27
+            ],
+            [
+              3.84,
+              156.86
+            ],
+            [
+              3.86,
+              148.15
+            ],
+            [
+              3.88,
+              137.93
+            ],
+            [
+              3.9,
+              140.35
+            ],
+            [
+              3.92,
+              137.93
+            ],
+            [
+              3.94,
+              135.59
+            ],
+            [
+              3.96,
+              133.33
+            ],
+            [
+              3.98,
+              135.59
+            ],
+            [
+              4.06,
+              216.22
+            ],
+            [
+              4.08,
+              228.57
+            ],
+            [
+              4.1,
+              242.42
+            ],
+            [
+              4.12,
+              250.0
+            ],
+            [
+              4.66,
+              177.78
+            ],
+            [
+              4.72,
+              242.42
+            ],
+            [
+              4.74,
+              258.06
+            ],
+            [
+              4.76,
+              266.67
+            ],
+            [
+              4.78,
+              266.67
+            ],
+            [
+              4.8,
+              250.0
+            ],
+            [
+              4.9,
+              145.45
+            ],
+            [
+              4.92,
+              140.35
+            ],
+            [
+              4.94,
+              140.35
+            ],
+            [
+              5.04,
+              235.29
+            ],
+            [
+              5.06,
+              242.42
+            ],
+            [
+              5.08,
+              242.42
+            ],
+            [
+              5.54,
+              216.22
+            ],
+            [
+              5.56,
+              216.22
+            ],
+            [
+              5.58,
+              222.22
+            ],
+            [
+              5.6,
+              228.57
+            ],
+            [
+              5.62,
+              242.42
+            ],
+            [
+              5.64,
+              250.0
+            ],
+            [
+              5.66,
+              250.0
+            ],
+            [
+              5.74,
+              235.29
+            ],
+            [
+              5.76,
+              235.29
+            ],
+            [
+              5.82,
+              216.22
+            ],
+            [
+              5.84,
+              210.53
+            ],
+            [
+              5.86,
+              205.13
+            ],
+            [
+              5.88,
+              205.13
+            ],
+            [
+              5.9,
+              200.0
+            ],
+            [
+              6.04,
+              166.67
+            ],
+            [
+              6.06,
+              166.67
+            ],
+            [
+              6.08,
+              160.0
+            ],
+            [
+              6.1,
+              156.86
+            ],
+            [
+              6.12,
+              153.85
+            ],
+            [
+              6.14,
+              150.94
+            ],
+            [
+              6.16,
+              145.45
+            ],
+            [
+              6.18,
+              137.93
+            ],
+            [
+              6.2,
+              133.33
+            ],
+            [
+              6.22,
+              133.33
+            ],
+            [
+              7.08,
+              186.05
+            ],
+            [
+              7.1,
+              186.05
+            ],
+            [
+              7.12,
+              216.22
+            ],
+            [
+              7.14,
+              250.0
+            ],
+            [
+              7.16,
+              266.67
+            ],
+            [
+              7.18,
+              275.86
+            ],
+            [
+              7.32,
+              145.45
+            ],
+            [
+              7.34,
+              150.94
+            ],
+            [
+              7.38,
+              190.48
+            ],
+            [
+              7.4,
+              210.53
+            ],
+            [
+              7.42,
+              228.57
+            ],
+            [
+              7.44,
+              242.42
+            ],
+            [
+              7.46,
+              250.0
+            ],
+            [
+              7.48,
+              258.06
+            ],
+            [
+              7.86,
+              142.86
+            ],
+            [
+              7.88,
+              145.45
+            ],
+            [
+              8.14,
+              150.94
+            ],
+            [
+              8.16,
+              137.93
+            ],
+            [
+              8.18,
+              131.15
+            ],
+            [
+              8.26,
+              210.53
+            ],
+            [
+              8.28,
+              222.22
+            ],
+            [
+              8.3,
+              222.22
+            ],
+            [
+              8.32,
+              210.53
+            ],
+            [
+              8.4,
+              123.08
+            ],
+            [
+              8.42,
+              123.08
+            ],
+            [
+              8.5,
+              235.29
+            ],
+            [
+              8.52,
+              250.0
+            ],
+            [
+              8.54,
+              250.0
+            ],
+            [
+              8.56,
+              250.0
+            ],
+            [
+              9.26,
+              195.12
+            ],
+            [
+              9.28,
+              181.82
+            ],
+            [
+              9.3,
+              173.91
+            ],
+            [
+              9.32,
+              163.27
+            ],
+            [
+              9.34,
+              156.86
+            ],
+            [
+              9.36,
+              153.85
+            ],
+            [
+              9.38,
+              153.85
+            ],
+            [
+              9.4,
+              163.27
+            ],
+            [
+              9.48,
+              275.86
+            ],
+            [
+              9.5,
+              296.3
+            ],
+            [
+              9.52,
+              333.33
+            ],
+            [
+              9.9,
+              170.21
+            ],
+            [
+              10.0,
+              137.93
+            ],
+            [
+              10.34,
+              205.13
+            ],
+            [
+              10.36,
+              210.53
+            ],
+            [
+              10.38,
+              200.0
+            ],
+            [
+              10.44,
+              148.15
+            ],
+            [
+              10.46,
+              140.35
+            ],
+            [
+              10.48,
+              140.35
+            ],
+            [
+              10.56,
+              242.42
+            ],
+            [
+              10.58,
+              258.06
+            ],
+            [
+              10.6,
+              275.86
+            ],
+            [
+              11.26,
+              296.3
+            ],
+            [
+              11.28,
+              296.3
+            ],
+            [
+              11.3,
+              307.69
+            ],
+            [
+              11.32,
+              333.33
+            ],
+            [
+              11.34,
+              347.83
+            ],
+            [
+              11.36,
+              333.33
+            ],
+            [
+              11.38,
+              333.33
+            ],
+            [
+              11.4,
+              296.3
+            ],
+            [
+              11.42,
+              258.06
+            ],
+            [
+              11.44,
+              228.57
+            ],
+            [
+              11.46,
+              216.22
+            ],
+            [
+              11.48,
+              210.53
+            ],
+            [
+              11.5,
+              210.53
+            ],
+            [
+              11.52,
+              210.53
+            ],
+            [
+              11.54,
+              210.53
+            ],
+            [
+              11.56,
+              216.22
+            ],
+            [
+              11.58,
+              210.53
+            ],
+            [
+              11.96,
+              190.48
+            ],
+            [
+              11.98,
+              210.53
+            ],
+            [
+              12.0,
+              222.22
+            ],
+            [
+              12.02,
+              228.57
+            ],
+            [
+              12.04,
+              235.29
+            ],
+            [
+              12.06,
+              235.29
+            ],
+            [
+              12.08,
+              250.0
+            ],
+            [
+              12.1,
+              258.06
+            ],
+            [
+              12.3,
+              242.42
+            ],
+            [
+              12.32,
+              242.42
+            ],
+            [
+              12.62,
+              163.27
+            ],
+            [
+              12.64,
+              156.86
+            ],
+            [
+              12.66,
+              153.85
+            ],
+            [
+              12.68,
+              148.15
+            ],
+            [
+              12.7,
+              142.86
+            ],
+            [
+              12.72,
+              140.35
+            ],
+            [
+              12.88,
+              145.45
+            ],
+            [
+              12.9,
+              142.86
+            ],
+            [
+              12.92,
+              137.93
+            ],
+            [
+              13.02,
+              77.67
+            ],
+            [
+              14.18,
+              216.22
+            ],
+            [
+              14.2,
+              210.53
+            ],
+            [
+              14.22,
+              205.13
+            ],
+            [
+              14.24,
+              200.0
+            ],
+            [
+              14.3,
+              177.78
+            ],
+            [
+              14.54,
+              275.86
+            ],
+            [
+              14.56,
+              296.3
+            ],
+            [
+              14.58,
+              307.69
+            ],
+            [
+              14.6,
+              320.0
+            ],
+            [
+              14.62,
+              320.0
+            ],
+            [
+              14.64,
+              307.69
+            ],
+            [
+              14.78,
+              156.86
+            ],
+            [
+              14.8,
+              156.86
+            ],
+            [
+              14.82,
+              160.0
+            ],
+            [
+              14.84,
+              166.67
+            ],
+            [
+              14.86,
+              173.91
+            ],
+            [
+              14.88,
+              177.78
+            ],
+            [
+              14.9,
+              181.82
+            ],
+            [
+              14.92,
+              190.48
+            ],
+            [
+              14.94,
+              195.12
+            ],
+            [
+              15.06,
+              195.12
+            ],
+            [
+              15.08,
+              195.12
+            ],
+            [
+              15.1,
+              190.48
+            ],
+            [
+              15.12,
+              186.05
+            ],
+            [
+              15.36,
+              258.06
+            ],
+            [
+              15.38,
+              275.86
+            ],
+            [
+              15.4,
+              285.71
+            ],
+            [
+              15.42,
+              296.3
+            ],
+            [
+              15.44,
+              307.69
+            ],
+            [
+              15.46,
+              320.0
+            ],
+            [
+              15.48,
+              333.33
+            ],
+            [
+              15.64,
+              195.12
+            ],
+            [
+              15.66,
+              200.0
+            ],
+            [
+              15.68,
+              200.0
+            ],
+            [
+              15.7,
+              205.13
+            ],
+            [
+              15.72,
+              205.13
+            ],
+            [
+              16.34,
+              170.21
+            ],
+            [
+              16.36,
+              166.67
+            ],
+            [
+              16.38,
+              163.27
+            ],
+            [
+              16.58,
+              166.67
+            ],
+            [
+              16.6,
+              163.27
+            ],
+            [
+              16.62,
+              160.0
+            ],
+            [
+              16.64,
+              160.0
+            ],
+            [
+              16.66,
+              160.0
+            ],
+            [
+              16.68,
+              160.0
+            ],
+            [
+              16.7,
+              160.0
+            ],
+            [
+              16.72,
+              160.0
+            ],
+            [
+              16.74,
+              160.0
+            ],
+            [
+              16.76,
+              160.0
+            ],
+            [
+              16.78,
+              160.0
+            ],
+            [
+              16.8,
+              160.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5577689243027888,
+        "approx_words_per_second": 2.093
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9714,
+          "word_error_rate": 0.0286,
+          "expected_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "do",
+            "not",
+            "write",
+            "anywhere",
+            "one",
+            "write",
+            "to",
+            "d",
+            "two",
+            "write",
+            "to",
+            "a",
+            "three",
+            "write",
+            "to",
+            "star",
+            "a",
+            "cont",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "asr_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "do",
+            "not",
+            "write",
+            "anywhere",
+            "one",
+            "write",
+            "to",
+            "d",
+            "two",
+            "write",
+            "to",
+            "a",
+            "three",
+            "write",
+            "to",
+            "star",
+            "a",
+            "con",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "cont",
+              "asr": "con",
+              "pos": 28
+            }
+          ],
+          "transcript": "They represent a binary number from 0 to 3, meaning 0, don't write anywhere. 1, write to D, 2, write to A, 3, write to star A. Con-zero has three outputs that say...",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.88,
+              "avg_logprob": -0.2335451328477194,
+              "no_speech_prob": 0.010969636030495167
+            },
+            {
+              "start": 6.88,
+              "end": 13.98,
+              "avg_logprob": -0.2335451328477194,
+              "no_speech_prob": 0.010969636030495167
+            },
+            {
+              "start": 13.98,
+              "end": 16.94,
+              "avg_logprob": -0.7289706965287527,
+              "no_speech_prob": 0.006111047230660915
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 5,
+          "similarity": 0.8529,
+          "word_error_rate": 0.1471,
+          "expected_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "don't",
+            "write",
+            "anywhere",
+            "one",
+            "write",
+            "to",
+            "d",
+            "two",
+            "write",
+            "to",
+            "a",
+            "three",
+            "write",
+            "to",
+            "star",
+            "a",
+            "cont",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "asr_tokens": [
+            "they",
+            "represent",
+            "a",
+            "binary",
+            "number",
+            "from",
+            "zero",
+            "to",
+            "three",
+            "meaning",
+            "zero",
+            "don't",
+            "write",
+            "anywhere",
+            "one",
+            "right",
+            "to",
+            "d",
+            "to",
+            "right",
+            "to",
+            "a",
+            "three",
+            "right",
+            "to",
+            "star",
+            "a",
+            "can't",
+            "zero",
+            "has",
+            "three",
+            "outputs",
+            "that",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 15
+            },
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 18
+            },
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 19
+            },
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 23
+            },
+            {
+              "kind": "substitute",
+              "expected": "cont",
+              "asr": "can't",
+              "pos": 27
+            }
+          ],
+          "transcript": "they represent a binary number from zero to three meaning zero don't write anywhere one right to d to right to a three right to star a can't zero has three outputs that say",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.27,
+              "start": 0.09,
+              "word": "they"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.9,
+              "start": 0.27,
+              "word": "represent"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.02,
+              "start": 0.93,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.59,
+              "start": 1.02,
+              "word": "binary"
+            },
+            {
+              "conf": 0.570901,
+              "end": 1.98,
+              "start": 1.59,
+              "word": "number"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.25,
+              "start": 2.01,
+              "word": "from"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.67,
+              "start": 2.25,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.82,
+              "start": 2.67,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.24,
+              "start": 2.82,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.17,
+              "start": 3.69,
+              "word": "meaning"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.16,
+              "start": 4.59,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.76,
+              "start": 5.49,
+              "word": "don't"
+            },
+            {
+              "conf": 0.632277,
+              "end": 6.0,
+              "start": 5.76,
+              "word": "write"
+            },
+            {
+              "conf": 1.0,
+              "end": 6.51,
+              "start": 6.0,
+              "word": "anywhere"
+            },
+            {
+              "conf": 1.0,
+              "end": 7.53,
+              "start": 7.05,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 8.04,
+              "start": 7.74,
+              "word": "right"
+            },
+            {
+              "conf": 1.0,
+              "end": 8.19,
+              "start": 8.04,
+              "word": "to"
+            },
+            {
+              "conf": 0.633617,
+              "end": 8.58,
+              "start": 8.19,
+              "word": "d"
+            },
+            {
+              "conf": 0.803626,
+              "end": 9.6,
+              "start": 9.12,
+              "word": "to"
+            },
+            {
+              "conf": 0.665058,
+              "end": 10.14,
+              "start": 9.84,
+              "word": "right"
+            },
+            {
+              "conf": 1.0,
+              "end": 10.26,
+              "start": 10.14,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 10.68,
+              "start": 10.29,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 11.64,
+              "start": 11.16,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 12.24,
+              "start": 11.94,
+              "word": "right"
+            },
+            {
+              "conf": 1.0,
+              "end": 12.39,
+              "start": 12.24,
+              "word": "to"
+            },
+            {
+              "conf": 0.696165,
+              "end": 12.84,
+              "start": 12.39,
+              "word": "star"
+            },
+            {
+              "conf": 1.0,
+              "end": 13.14,
+              "start": 12.87,
+              "word": "a"
+            },
+            {
+              "conf": 0.565102,
+              "end": 14.43,
+              "start": 14.07,
+              "word": "can't"
+            },
+            {
+              "conf": 1.0,
+              "end": 14.97,
+              "start": 14.46,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 15.27,
+              "start": 15.0,
+              "word": "has"
+            },
+            {
+              "conf": 1.0,
+              "end": 15.57,
+              "start": 15.27,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 16.2,
+              "start": 15.57,
+              "word": "outputs"
+            },
+            {
+              "conf": 1.0,
+              "end": 16.5,
+              "start": 16.29,
+              "word": "that"
+            },
+            {
+              "conf": 1.0,
+              "end": 16.86,
+              "start": 16.5,
+              "word": "say"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 4,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "candidate": 2,
+    "uncertain": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "tasks-10_028__01-single-retake-r2-a.wav",
+    "tasks-8_022__03-single-retake-r3-b.wav"
+  ],
+  "uncertain": [
+    "tasks-10_028__01-single-retake-r2-b.wav",
+    "tasks-8_022__03-single-retake-r3-a.wav"
+  ]
+}
