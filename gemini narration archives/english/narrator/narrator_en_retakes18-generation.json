@@ -1,0 +1,64 @@
+[
+  {
+    "id": "tasks-10_027__01-single-retake-a",
+    "wav": "tasks-10_027__01-single.wav",
+    "filename": "tasks-10_027__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "1. Addresses 000 to 011 are the four registers of OPorts.",
+    "source_text": "1. Addresses 000 to 011 are the four registers of OPorts.",
+    "spoken_text": "1. Addresses 000 to 011 are the four registers of OPorts.",
+    "group": "tasks-10",
+    "batch": "tasks-10",
+    "route_id": "tasks-10_027",
+    "route_ids": [
+      "tasks-10_027",
+      "tasks-3_019"
+    ],
+    "whole_utterance": "1. Addresses 000 to 011 are the four registers of OPorts. The computer writes to them, and the devices outside read from them at the extra outputs.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "The computer writes to them, and the devices outside read from them at the extra outputs.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Pronounce these binary codes digit by digit: 000 = zero zero zero, 011 = zero one one. Read the leading list item number naturally before its own item, not as part of the previous sentence. Exact binary-code reading overrides general decimal guidance: 000 = zero zero zero, 011 = zero one one; all other quantities keep natural decimal pronunciation. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Different recognizer discrepancies; actual error not established. base.en: '1. Addresses 000 to 011 are the four registers of I.O. ports.'; tiny.en: '1. Addresses 0, 0, 0, 2, 0, 1, 1 are the four registers of I-O ports.'",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Pronounce these binary codes digit by digit: 000 = zero zero zero, 011 = zero one one. Read the leading list item number naturally before its own item, not as part of the previous sentence. Exact binary-code reading overrides general decimal guidance: 000 = zero zero zero, 011 = zero one one; all other quantities keep natural decimal pronunciation.",
+    "qa_expected_text": "1. Addresses zero zero zero to zero one one are the four registers of OPorts.",
+    "qa_binary_codes": [
+      "000",
+      "011"
+    ],
+    "original_filename": "tasks-10_027__01-single.wav",
+    "retake_reason": "Different recognizer discrepancies; actual error not established. base.en: '1. Addresses 000 to 011 are the four registers of I.O. ports.'; tiny.en: '1. Addresses 0, 0, 0, 2, 0, 1, 1 are the four registers of I-O ports.'"
+  },
+  {
+    "id": "tasks-10_028__01-single-retake-a",
+    "wav": "tasks-10_028__01-single.wav",
+    "filename": "tasks-10_028__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "2. Addresses 100 to 111 are the four inputs of IPorts.",
+    "source_text": "2. Addresses 100 to 111 are the four inputs of IPorts.",
+    "spoken_text": "2. Addresses 100 to 111 are the four inputs of IPorts.",
+    "group": "tasks-10",
+    "batch": "tasks-10",
+    "route_id": "tasks-10_028",
+    "route_ids": [
+      "tasks-10_028",
+      "tasks-3_019"
+    ],
+    "whole_utterance": "2. Addresses 100 to 111 are the four inputs of IPorts. The devices outside pass data into them, and the computer only reads from them. If the computer tries to write to such an address, simply nothing happens.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "The devices outside pass data into them, and the computer only reads from them.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Pronounce these binary codes digit by digit: 100 = one zero zero, 111 = one one one. Read the leading list item number naturally before its own item, not as part of the previous sentence. Exact binary-code reading overrides general decimal guidance: 100 = one zero zero, 111 = one one one; all other quantities keep natural decimal pronunciation. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: '2. Addresses 100 to 111 are the four inputs of IO ports.'; tiny.en: '2. Addresses 100 to 111 are the four inputs of I-O ports.'",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Pronounce these binary codes digit by digit: 100 = one zero zero, 111 = one one one. Read the leading list item number naturally before its own item, not as part of the previous sentence. Exact binary-code reading overrides general decimal guidance: 100 = one zero zero, 111 = one one one; all other quantities keep natural decimal pronunciation.",
+    "qa_expected_text": "2. Addresses one zero zero to one one one are the four inputs of IPorts.",
+    "qa_binary_codes": [
+      "100",
+      "111"
+    ],
+    "original_filename": "tasks-10_028__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: '2. Addresses 100 to 111 are the four inputs of IO ports.'; tiny.en: '2. Addresses 100 to 111 are the four inputs of I-O ports.'"
+  }
+]
