@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "139_2.6_alu-2__04-single-retake-a.wav",
+    "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a8fed8fe0df0610fdabf4bfce38d82aae1bb34806916b829b545bfeed5657953",
+    "duration_seconds": 8.83
+  },
+  {
+    "filename": "147_2.6_alu-progress__01-single-retake-a.wav",
+    "text": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b74a41d74b67d8056b33bfaa4b92990ca7743b673290b43d8c5dbe10dccccf33",
+    "duration_seconds": 5.94
+  }
+]
