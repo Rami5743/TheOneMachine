@@ -1,0 +1,16 @@
+{
+  "archive": "dialogue_nonhuman_en_retakes05.zip",
+  "sha256": "295ae380008da10788a7166459d2d498e8e0dd0ed2ab43a1bf5623e52998fe65",
+  "bytes": 195682,
+  "expected_count": 1,
+  "actual_count": 1,
+  "entries": [
+    {
+      "filename": "ui_nand_003__04-single-retake-final-technical-38-a.wav",
+      "sha256": "d9d09f8693dc9e0dd9048873c4976d6bb976ef184f75af04a7d5065b91b1e44a",
+      "bytes": 230924,
+      "duration_seconds": 4.81
+    }
+  ],
+  "archive_structurally_valid": true
+}

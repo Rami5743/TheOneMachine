@@ -1,0 +1,40 @@
+{
+  "archive": "narrator_en_retakes38.zip",
+  "sha256": "ad9d544f80aac678502d1afe225a3d9e0d56c169dc1190317e26447e9d5d951e",
+  "bytes": 907436,
+  "expected_count": 5,
+  "actual_count": 5,
+  "entries": [
+    {
+      "filename": "explain-1_005__07-single-retake-final-technical-38-a.wav",
+      "sha256": "9ba2db901dd8f829f5568a251a76473cf60635a8a680fe943af991c8709f7f07",
+      "bytes": 359564,
+      "duration_seconds": 7.49
+    },
+    {
+      "filename": "explain-2_003__05-single-retake-final-technical-38-a.wav",
+      "sha256": "1f12861c81ab8fec98bb0fa2886374a5784ae6ad076c90d312ce388dd4383ce9",
+      "bytes": 228044,
+      "duration_seconds": 4.75
+    },
+    {
+      "filename": "explain-2_053__01-single-retake-final-technical-38-a.wav",
+      "sha256": "c1bce5c73828258d3dd0549b07b123d5ad49782acb8b415d1f214c278e2f8a05",
+      "bytes": 163724,
+      "duration_seconds": 3.41
+    },
+    {
+      "filename": "explain-2_059__01-single-retake-final-technical-38-a.wav",
+      "sha256": "546656c3262269d5c4b28b17e7e2152a2f8b632a4271e83a090c9510987bffdd",
+      "bytes": 159884,
+      "duration_seconds": 3.33
+    },
+    {
+      "filename": "tasks-2_007__03-single-retake-final-technical-38-a.wav",
+      "sha256": "2b5e81916427a6e7051dedf8764568e0821d52f8bed1e3dd1c7b3ddb41951cd7",
+      "bytes": 149324,
+      "duration_seconds": 3.11
+    }
+  ],
+  "archive_structurally_valid": true
+}

@@ -1,0 +1,28 @@
+{
+  "archive": "dialogue_2.1-2.4_en_retakes06.zip",
+  "sha256": "b419bd7381411592f4cd77e4c239f5bea035f375ce34fefc081556bf90cd223c",
+  "bytes": 483409,
+  "expected_count": 3,
+  "actual_count": 3,
+  "entries": [
+    {
+      "filename": "086_2.2_simple-gates-01__04-single-retake-final-technical-38-a.wav",
+      "sha256": "ac84cb707c56ed6b2991cfad9b70cba07425f14a543f14acb20dda61f20a0ae2",
+      "bytes": 237164,
+      "duration_seconds": 4.94
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__07-single-retake-final-technical-38-a.wav",
+      "sha256": "b81345458b12f89a08f7e19b04bda6eca08b1254b5a853f95a868cc24a046e28",
+      "bytes": 224204,
+      "duration_seconds": 4.67
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__08-single-retake-final-technical-38-a.wav",
+      "sha256": "3f5bc08dcdf2232709ad8cdb0201c44bde38ed97991140a70e6eaaa4b399e57a",
+      "bytes": 112844,
+      "duration_seconds": 2.35
+    }
+  ],
+  "archive_structurally_valid": true
+}

@@ -1,0 +1,16 @@
+{
+  "archive": "dialogue_2.6-3.3_en_retakes05.zip",
+  "sha256": "ae0f87cc23ae7c21919d7f43123ec03bb5582f868735dd72398e036419470001",
+  "bytes": 165109,
+  "expected_count": 1,
+  "actual_count": 1,
+  "entries": [
+    {
+      "filename": "150_3.1_feedback__02-single-retake-final-technical-38-a.wav",
+      "sha256": "aa8c8cb909b7c5ed5ba44a1d4fc7ae311a93b4c972fe31a729acd50bb5367fd7",
+      "bytes": 190604,
+      "duration_seconds": 3.97
+    }
+  ],
+  "archive_structurally_valid": true
+}
