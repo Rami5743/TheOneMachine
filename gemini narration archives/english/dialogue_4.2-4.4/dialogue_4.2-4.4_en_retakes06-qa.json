@@ -1,0 +1,804 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_4.2-4.4_en_retakes06.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_retakes06.zip",
+  "archive_sha256": "6b9fce17514579c780d429f9455b019cc8d4c855e04071f128e8655b6c8a7ef3",
+  "spec": "dialogue_4.2-4.4_en_retakes06-generation.json",
+  "spec_sha256": "784ef5587c7796e471c4c9404e75bcc3f5ae4d724693da0ae92deccb1d121404",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "251_4.4_normandy__08-single-retake-finalcheck-a.wav",
+      "text": "The sooner we finish, the more people we'll save.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [],
+      "sha256": "3991032e535f163cdcced404db0c0e51d2ce6f29ab2404c65fb47edf7712a205",
+      "bytes": 153644,
+      "metrics": {
+        "duration_seconds": 3.2,
+        "active_span_seconds": 2.94,
+        "active_seconds": 2.52,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.24,
+        "interior_silences": [
+          {
+            "start": 1.3,
+            "duration": 0.24
+          },
+          {
+            "start": 1.94,
+            "duration": 0.06
+          },
+          {
+            "start": 0.86,
+            "duration": 0.04
+          },
+          {
+            "start": 2.2,
+            "duration": 0.04
+          },
+          {
+            "start": 2.94,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -3.9082,
+        "rms_dbfs": -19.1283,
+        "speech_span_rms_dbfs": -18.7603,
+        "activity_threshold_dbfs": -39.9039,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 107.24,
+          "median": 142.86,
+          "p90": 205.13,
+          "p90_p10_semitones": 11.23,
+          "frames": 55,
+          "contour_approx": [
+            [
+              0.36,
+              166.67
+            ],
+            [
+              0.38,
+              170.21
+            ],
+            [
+              0.4,
+              173.91
+            ],
+            [
+              0.42,
+              181.82
+            ],
+            [
+              0.44,
+              190.48
+            ],
+            [
+              0.46,
+              195.12
+            ],
+            [
+              0.48,
+              205.13
+            ],
+            [
+              0.5,
+              210.53
+            ],
+            [
+              0.52,
+              210.53
+            ],
+            [
+              0.54,
+              210.53
+            ],
+            [
+              0.56,
+              210.53
+            ],
+            [
+              0.58,
+              210.53
+            ],
+            [
+              0.6,
+              205.13
+            ],
+            [
+              0.62,
+              195.12
+            ],
+            [
+              0.64,
+              195.12
+            ],
+            [
+              0.66,
+              195.12
+            ],
+            [
+              0.68,
+              200.0
+            ],
+            [
+              0.7,
+              200.0
+            ],
+            [
+              0.72,
+              186.05
+            ],
+            [
+              0.74,
+              170.21
+            ],
+            [
+              0.92,
+              170.21
+            ],
+            [
+              1.02,
+              131.15
+            ],
+            [
+              1.04,
+              131.15
+            ],
+            [
+              1.06,
+              133.33
+            ],
+            [
+              1.58,
+              109.59
+            ],
+            [
+              1.6,
+              111.11
+            ],
+            [
+              1.62,
+              111.11
+            ],
+            [
+              1.64,
+              114.29
+            ],
+            [
+              1.66,
+              117.65
+            ],
+            [
+              1.68,
+              125.0
+            ],
+            [
+              1.7,
+              129.03
+            ],
+            [
+              1.74,
+              133.33
+            ],
+            [
+              1.76,
+              131.15
+            ],
+            [
+              1.78,
+              133.33
+            ],
+            [
+              1.82,
+              150.94
+            ],
+            [
+              1.84,
+              156.86
+            ],
+            [
+              1.86,
+              163.27
+            ],
+            [
+              1.88,
+              163.27
+            ],
+            [
+              1.9,
+              160.0
+            ],
+            [
+              2.1,
+              142.86
+            ],
+            [
+              2.12,
+              142.86
+            ],
+            [
+              2.14,
+              137.93
+            ],
+            [
+              2.18,
+              121.21
+            ],
+            [
+              2.28,
+              125.0
+            ],
+            [
+              2.3,
+              119.4
+            ],
+            [
+              2.32,
+              117.65
+            ],
+            [
+              2.34,
+              112.68
+            ],
+            [
+              2.36,
+              108.11
+            ],
+            [
+              2.38,
+              103.9
+            ],
+            [
+              2.42,
+              109.59
+            ],
+            [
+              2.44,
+              106.67
+            ],
+            [
+              2.46,
+              102.56
+            ],
+            [
+              2.48,
+              102.56
+            ],
+            [
+              2.8,
+              87.91
+            ],
+            [
+              2.82,
+              86.96
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4365079365079365,
+        "approx_words_per_second": 3.401
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "differences": [],
+          "transcript": "The sooner we finish, the more people we'll save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.04,
+              "avg_logprob": -0.23448965152104695,
+              "no_speech_prob": 0.003252115799114108
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "differences": [],
+          "transcript": "The sooner we finish, the more people we'll save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2,
+              "avg_logprob": -0.2877934694290161,
+              "no_speech_prob": 0.02135857380926609
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "251_4.4_normandy__08-single-retake-finalcheck-b.wav",
+      "text": "The sooner we finish, the more people we'll save.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "f1c7190127a29b8ab0683e1dac86637a3f082d8e82eea693c9953d003cde051d",
+      "bytes": 180524,
+      "metrics": {
+        "duration_seconds": 3.76,
+        "active_span_seconds": 3.44,
+        "active_seconds": 2.7,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.6,
+        "interior_silences": [
+          {
+            "start": 1.24,
+            "duration": 0.6
+          },
+          {
+            "start": 2.3,
+            "duration": 0.08
+          },
+          {
+            "start": 2.58,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -7.8699,
+        "rms_dbfs": -23.3428,
+        "speech_span_rms_dbfs": -22.9567,
+        "activity_threshold_dbfs": -43.3071,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 101.27,
+          "median": 126.98,
+          "p90": 210.92,
+          "p90_p10_semitones": 12.7,
+          "frames": 62,
+          "contour_approx": [
+            [
+              0.34,
+              148.15
+            ],
+            [
+              0.36,
+              150.94
+            ],
+            [
+              0.38,
+              153.85
+            ],
+            [
+              0.4,
+              156.86
+            ],
+            [
+              0.42,
+              156.86
+            ],
+            [
+              0.44,
+              156.86
+            ],
+            [
+              0.46,
+              160.0
+            ],
+            [
+              0.48,
+              160.0
+            ],
+            [
+              0.5,
+              160.0
+            ],
+            [
+              0.52,
+              156.86
+            ],
+            [
+              0.54,
+              153.85
+            ],
+            [
+              0.56,
+              150.94
+            ],
+            [
+              0.58,
+              145.45
+            ],
+            [
+              0.6,
+              145.45
+            ],
+            [
+              0.62,
+              145.45
+            ],
+            [
+              0.64,
+              142.86
+            ],
+            [
+              0.66,
+              140.35
+            ],
+            [
+              0.86,
+              115.94
+            ],
+            [
+              0.88,
+              114.29
+            ],
+            [
+              0.9,
+              114.29
+            ],
+            [
+              0.92,
+              123.08
+            ],
+            [
+              0.94,
+              126.98
+            ],
+            [
+              0.98,
+              137.93
+            ],
+            [
+              1.0,
+              150.94
+            ],
+            [
+              1.02,
+              163.27
+            ],
+            [
+              1.88,
+              112.68
+            ],
+            [
+              1.9,
+              109.59
+            ],
+            [
+              1.92,
+              222.22
+            ],
+            [
+              1.94,
+              216.22
+            ],
+            [
+              1.96,
+              216.22
+            ],
+            [
+              1.98,
+              109.59
+            ],
+            [
+              2.0,
+              109.59
+            ],
+            [
+              2.02,
+              222.22
+            ],
+            [
+              2.04,
+              222.22
+            ],
+            [
+              2.06,
+              222.22
+            ],
+            [
+              2.08,
+              109.59
+            ],
+            [
+              2.1,
+              109.59
+            ],
+            [
+              2.12,
+              109.59
+            ],
+            [
+              2.14,
+              114.29
+            ],
+            [
+              2.16,
+              121.21
+            ],
+            [
+              2.18,
+              126.98
+            ],
+            [
+              2.2,
+              129.03
+            ],
+            [
+              2.22,
+              131.15
+            ],
+            [
+              2.24,
+              129.03
+            ],
+            [
+              2.26,
+              126.98
+            ],
+            [
+              2.48,
+              115.94
+            ],
+            [
+              2.5,
+              114.29
+            ],
+            [
+              2.52,
+              109.59
+            ],
+            [
+              2.54,
+              106.67
+            ],
+            [
+              2.6,
+              228.57
+            ],
+            [
+              2.68,
+              102.56
+            ],
+            [
+              2.7,
+              102.56
+            ],
+            [
+              2.72,
+              102.56
+            ],
+            [
+              2.74,
+              101.27
+            ],
+            [
+              2.76,
+              98.77
+            ],
+            [
+              2.78,
+              95.24
+            ],
+            [
+              2.8,
+              90.91
+            ],
+            [
+              2.82,
+              87.91
+            ],
+            [
+              2.86,
+              79.21
+            ],
+            [
+              3.24,
+              103.9
+            ],
+            [
+              3.26,
+              101.27
+            ],
+            [
+              3.28,
+              97.56
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.45925925925925926,
+        "approx_words_per_second": 2.907
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "will",
+            "save"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "we",
+              "asr": null,
+              "pos": 7
+            }
+          ],
+          "transcript": "The sooner we finish, the more people will save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.2538465027298246,
+              "no_speech_prob": 0.0024022420402616262
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "will",
+            "save"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "we",
+              "asr": null,
+              "pos": 7
+            }
+          ],
+          "transcript": "The sooner we finish, the more people will save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.68,
+              "avg_logprob": -0.2791768546615328,
+              "no_speech_prob": 0.022339683026075363
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "screened": 1,
+    "candidate": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "251_4.4_normandy__08-single-retake-finalcheck-b.wav"
+  ],
+  "uncertain": []
+}

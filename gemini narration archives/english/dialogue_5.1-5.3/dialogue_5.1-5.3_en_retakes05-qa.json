@@ -1,0 +1,525 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_5.1-5.3_en_retakes05.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_5.1-5.3_en/dialogue_5.1-5.3_en_retakes05.zip",
+  "archive_sha256": "9da853f2abfd287a3b6a9dffbca5747b95a994f2979c9f55353c3595eb72004d",
+  "spec": "dialogue_5.1-5.3_en_retakes05-generation.json",
+  "spec_sha256": "f8cd135ac1ba52c0ee5d4ede97ce4ec1eff34f6cf9482e318fb0871e132f30ad",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "314_5.3_you-dont-count__01-single-retake-r3-a.wav",
+      "text": "Aha-a, well, you don't count...",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Feynman",
+      "voice": "Sadachbia",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "314_5.3_you-dont-count"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "adcc95c7f2986c24115e9685f5b7a2615aa5f7c7f9d3dc4b7dc1a77f31aae1be",
+      "bytes": 139244,
+      "metrics": {
+        "duration_seconds": 2.9,
+        "active_span_seconds": 2.52,
+        "active_seconds": 1.74,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.28,
+        "longest_interior_silence_seconds": 0.18,
+        "interior_silences": [
+          {
+            "start": 1.6,
+            "duration": 0.18
+          },
+          {
+            "start": 0.44,
+            "duration": 0.16
+          },
+          {
+            "start": 1.1,
+            "duration": 0.12
+          },
+          {
+            "start": 0.74,
+            "duration": 0.1
+          },
+          {
+            "start": 1.26,
+            "duration": 0.08
+          },
+          {
+            "start": 0.24,
+            "duration": 0.04
+          },
+          {
+            "start": 0.36,
+            "duration": 0.04
+          },
+          {
+            "start": 2.2,
+            "duration": 0.04
+          },
+          {
+            "start": 2.48,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.7753,
+        "rms_dbfs": -23.3364,
+        "speech_span_rms_dbfs": -22.7271,
+        "activity_threshold_dbfs": -39.5781,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 110.81,
+          "median": 144.16,
+          "p90": 180.78,
+          "p90_p10_semitones": 8.47,
+          "frames": 20,
+          "contour_approx": [
+            [
+              0.28,
+              160.0
+            ],
+            [
+              0.3,
+              156.86
+            ],
+            [
+              0.4,
+              170.21
+            ],
+            [
+              0.42,
+              347.83
+            ],
+            [
+              0.82,
+              150.94
+            ],
+            [
+              0.84,
+              153.85
+            ],
+            [
+              0.86,
+              153.85
+            ],
+            [
+              0.88,
+              142.86
+            ],
+            [
+              1.24,
+              103.9
+            ],
+            [
+              1.82,
+              108.11
+            ],
+            [
+              1.84,
+              111.11
+            ],
+            [
+              1.86,
+              114.29
+            ],
+            [
+              1.88,
+              119.4
+            ],
+            [
+              1.9,
+              125.0
+            ],
+            [
+              1.92,
+              133.33
+            ],
+            [
+              1.94,
+              137.93
+            ],
+            [
+              1.96,
+              275.86
+            ],
+            [
+              1.98,
+              140.35
+            ],
+            [
+              2.02,
+              145.45
+            ],
+            [
+              2.04,
+              145.45
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.22988505747126436,
+        "approx_words_per_second": 3.175
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.375,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "oh",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "aha",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "delete",
+              "expected": "minus",
+              "asr": null,
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "a",
+              "asr": "oh",
+              "pos": 2
+            }
+          ],
+          "transcript": "Oh well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.72,
+              "avg_logprob": -0.4885616085746072,
+              "no_speech_prob": 0.010383373126387596
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.375,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "oh",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "aha",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "delete",
+              "expected": "minus",
+              "asr": null,
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "a",
+              "asr": "oh",
+              "pos": 2
+            }
+          ],
+          "transcript": "Oh, well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.8000000000000003,
+              "avg_logprob": -0.5222883274157842,
+              "no_speech_prob": 0.07661565393209457
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "314_5.3_you-dont-count__01-single-retake-r3-b.wav",
+      "text": "Aha-a, well, you don't count...",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Feynman",
+      "voice": "Sadachbia",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "314_5.3_you-dont-count"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "long_internal_pause",
+          "detail": "Potential unusually long pause; check punctuation"
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "efafd96e6d40419aa821cb673eab7f650619052bb910cf3cefa5c902f115e1db",
+      "bytes": 119564,
+      "metrics": {
+        "duration_seconds": 2.49,
+        "active_span_seconds": 2.18,
+        "active_seconds": 1.04,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.96,
+        "interior_silences": [
+          {
+            "start": 0.74,
+            "duration": 0.96
+          },
+          {
+            "start": 0.42,
+            "duration": 0.1
+          },
+          {
+            "start": 2.24,
+            "duration": 0.06
+          },
+          {
+            "start": 1.98,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -3.5462,
+        "rms_dbfs": -23.9178,
+        "speech_span_rms_dbfs": -23.3423,
+        "activity_threshold_dbfs": -38.2859,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 133.11,
+          "median": 150.94,
+          "p90": 157.18,
+          "p90_p10_semitones": 2.88,
+          "frames": 10,
+          "contour_approx": [
+            [
+              0.5,
+              156.86
+            ],
+            [
+              0.54,
+              135.59
+            ],
+            [
+              0.56,
+              133.33
+            ],
+            [
+              0.58,
+              131.15
+            ],
+            [
+              1.7,
+              160.0
+            ],
+            [
+              1.72,
+              150.94
+            ],
+            [
+              1.74,
+              150.94
+            ],
+            [
+              1.76,
+              150.94
+            ],
+            [
+              1.78,
+              150.94
+            ],
+            [
+              1.8,
+              148.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.19230769230769232,
+        "approx_words_per_second": 3.67
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.375,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "aha",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "delete",
+              "expected": "minus",
+              "asr": null,
+              "pos": 1
+            },
+            {
+              "kind": "delete",
+              "expected": "a",
+              "asr": null,
+              "pos": 2
+            }
+          ],
+          "transcript": "Well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.4,
+              "avg_logprob": -0.46764577031135557,
+              "no_speech_prob": 0.0034206563141196966
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.375,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "aha",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "delete",
+              "expected": "minus",
+              "asr": null,
+              "pos": 1
+            },
+            {
+              "kind": "delete",
+              "expected": "a",
+              "asr": null,
+              "pos": 2
+            }
+          ],
+          "transcript": "Well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.4,
+              "avg_logprob": -0.5383293271064759,
+              "no_speech_prob": 0.05949706211686134
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "candidate": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "314_5.3_you-dont-count__01-single-retake-r3-a.wav",
+    "314_5.3_you-dont-count__01-single-retake-r3-b.wav"
+  ],
+  "uncertain": []
+}

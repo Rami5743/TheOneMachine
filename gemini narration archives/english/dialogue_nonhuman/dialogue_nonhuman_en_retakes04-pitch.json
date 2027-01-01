@@ -1,0 +1,20 @@
+{
+  "english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_retakes04.zip": {
+    "ui_nand_003__04-single-retake-r3-a.wav": {
+      "frames": 106,
+      "p10": 111.1,
+      "median": 144.2,
+      "p90": 213.4,
+      "range_semitones": 11.3,
+      "voiced_high_ratio": 0.057
+    },
+    "ui_nand_003__04-single-retake-r3-b.wav": {
+      "frames": 63,
+      "p10": 109.6,
+      "median": 148.1,
+      "p90": 250.0,
+      "range_semitones": 14.3,
+      "voiced_high_ratio": 0.206
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "english-production/archives/dialogue_2.5_en/dialogue_2.5_en_retakes07.zip": {
+    "125_2.5_bits-2__02-single-retake-finalcheck-a.wav": {
+      "frames": 133,
+      "p10": 88.1,
+      "median": 106.7,
+      "p90": 156.9,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.0
+    },
+    "125_2.5_bits-2__02-single-retake-finalcheck-b.wav": {
+      "frames": 139,
+      "p10": 97.3,
+      "median": 129.0,
+      "p90": 216.2,
+      "range_semitones": 13.8,
+      "voiced_high_ratio": 0.036
+    }
+  }
+}

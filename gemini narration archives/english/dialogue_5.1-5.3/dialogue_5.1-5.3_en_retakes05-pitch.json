@@ -1,0 +1,20 @@
+{
+  "english-production/archives/dialogue_5.1-5.3_en/dialogue_5.1-5.3_en_retakes05.zip": {
+    "314_5.3_you-dont-count__01-single-retake-r3-a.wav": {
+      "frames": 20,
+      "p10": 110.8,
+      "median": 144.2,
+      "p90": 180.8,
+      "range_semitones": 8.5,
+      "voiced_high_ratio": 0.1
+    },
+    "314_5.3_you-dont-count__01-single-retake-r3-b.wav": {
+      "frames": 10,
+      "p10": 133.1,
+      "median": 150.9,
+      "p90": 157.2,
+      "range_semitones": 2.9,
+      "voiced_high_ratio": 0.0
+    }
+  }
+}

@@ -346,5 +346,17 @@
     "selected_member": "ui_splitter_001__03-single.wav",
     "sha256": "519bd3c8d93b75161a42630305cda8c30897395b72ad34454b386941e8567635",
     "reason": "Both independent ASRs recognize exact pronounced wording; work table is an orthographic variant of worktable. Original has lower median pitch and fraction of high voiced frames than alternate; no confirmed performance defect."
+  },
+  "314_5.3_you-dont-count__01-single.wav": {
+    "status": "uncertain",
+    "selected_member": "314_5.3_you-dont-count__01-single-retake-r2-b.wav",
+    "sha256": "a14ef78afa71d01b0fd75bfb9ef47532489a36312bfafce14b442599298b16e8",
+    "reason": "Three retake rounds: all recognizers consistently recover the rest of the sentence, but this initial embarrassed interjection is recognized as Aha by base.en and Uh-huh by tiny.en. Timing is moderate; exact interjection and delivery need a human check."
+  },
+  "ui_nand_003__04-single.wav": {
+    "status": "uncertain",
+    "selected_member": "ui_nand_003__04-single-retake-r3-b.wav",
+    "sha256": "9efa519bb46937f8d5c1633b17ece4e428fa1d4c27ee759e9e4eda0e1b90c1e7",
+    "reason": "Three retake rounds. All surrounding words exact, this take has clear moderate timing and tiny.en recognizes And, but base.en hears Ann’s and the final /dz/ cluster is not established. Include for human review rather than assuming correctness."
   }
 }
