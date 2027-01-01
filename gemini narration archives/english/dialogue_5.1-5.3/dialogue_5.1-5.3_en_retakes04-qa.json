@@ -1,0 +1,3556 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_5.1-5.3_en_retakes04.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_5.1-5.3_en/dialogue_5.1-5.3_en_retakes04.zip",
+  "archive_sha256": "dfe738a9a9e005db44c1e839a2cf9d34b74fa2c3ce60d1ec2d5cc4c525c8d123",
+  "spec": "dialogue_5.1-5.3_en_retakes04-generation.json",
+  "spec_sha256": "0a82f82d87385d2a8f4accf85e20fd3acd45f8d8aaf22ec6cc8c0f6f303c6bd8",
+  "expected_count": 8,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "290_5.3_groves-security__01-male-retake-r2-a.wav",
+      "text": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "290_5.3_groves-security"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Pitch screening proxy only; false positives possible"
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "f982a4e287153c31f5d48804e6731835c5e97a31c08007a61da5d0e9106c6254",
+      "bytes": 586124,
+      "metrics": {
+        "duration_seconds": 12.21,
+        "active_span_seconds": 11.88,
+        "active_seconds": 8.86,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.62,
+        "interior_silences": [
+          {
+            "start": 5.96,
+            "duration": 0.62
+          },
+          {
+            "start": 8.34,
+            "duration": 0.6
+          },
+          {
+            "start": 3.04,
+            "duration": 0.4
+          },
+          {
+            "start": 10.82,
+            "duration": 0.4
+          },
+          {
+            "start": 0.6,
+            "duration": 0.24
+          },
+          {
+            "start": 5.38,
+            "duration": 0.08
+          },
+          {
+            "start": 1.0,
+            "duration": 0.06
+          },
+          {
+            "start": 3.78,
+            "duration": 0.06
+          },
+          {
+            "start": 7.04,
+            "duration": 0.06
+          },
+          {
+            "start": 11.52,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.2484,
+        "rms_dbfs": -19.3612,
+        "speech_span_rms_dbfs": -19.2423,
+        "activity_threshold_dbfs": -35.753,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 85.48,
+          "median": 129.03,
+          "p90": 235.29,
+          "p90_p10_semitones": 17.53,
+          "frames": 98,
+          "contour_approx": [
+            [
+              0.18,
+              235.29
+            ],
+            [
+              0.2,
+              250.0
+            ],
+            [
+              0.22,
+              250.0
+            ],
+            [
+              0.24,
+              228.57
+            ],
+            [
+              1.14,
+              210.53
+            ],
+            [
+              1.16,
+              222.22
+            ],
+            [
+              1.18,
+              228.57
+            ],
+            [
+              1.2,
+              228.57
+            ],
+            [
+              1.22,
+              228.57
+            ],
+            [
+              1.24,
+              222.22
+            ],
+            [
+              1.26,
+              421.05
+            ],
+            [
+              1.44,
+              86.02
+            ],
+            [
+              1.46,
+              83.33
+            ],
+            [
+              1.48,
+              82.47
+            ],
+            [
+              1.5,
+              82.47
+            ],
+            [
+              1.54,
+              76.92
+            ],
+            [
+              1.64,
+              94.12
+            ],
+            [
+              1.92,
+              210.53
+            ],
+            [
+              1.94,
+              216.22
+            ],
+            [
+              1.96,
+              216.22
+            ],
+            [
+              1.98,
+              210.53
+            ],
+            [
+              2.0,
+              205.13
+            ],
+            [
+              2.02,
+              195.12
+            ],
+            [
+              2.16,
+              89.89
+            ],
+            [
+              2.18,
+              91.95
+            ],
+            [
+              2.64,
+              93.02
+            ],
+            [
+              2.66,
+              96.39
+            ],
+            [
+              2.76,
+              170.21
+            ],
+            [
+              2.78,
+              166.67
+            ],
+            [
+              3.54,
+              121.21
+            ],
+            [
+              3.56,
+              117.65
+            ],
+            [
+              3.58,
+              114.29
+            ],
+            [
+              3.6,
+              112.68
+            ],
+            [
+              3.62,
+              109.59
+            ],
+            [
+              3.64,
+              106.67
+            ],
+            [
+              3.66,
+              103.9
+            ],
+            [
+              3.84,
+              131.15
+            ],
+            [
+              3.86,
+              131.15
+            ],
+            [
+              4.18,
+              90.91
+            ],
+            [
+              4.36,
+              84.21
+            ],
+            [
+              4.54,
+              117.65
+            ],
+            [
+              4.56,
+              125.0
+            ],
+            [
+              4.58,
+              129.03
+            ],
+            [
+              4.6,
+              131.15
+            ],
+            [
+              4.62,
+              126.98
+            ],
+            [
+              4.7,
+              80.0
+            ],
+            [
+              4.72,
+              87.91
+            ],
+            [
+              5.04,
+              111.11
+            ],
+            [
+              5.06,
+              105.26
+            ],
+            [
+              5.26,
+              78.43
+            ],
+            [
+              5.28,
+              78.43
+            ],
+            [
+              5.72,
+              80.0
+            ],
+            [
+              5.82,
+              121.21
+            ],
+            [
+              6.66,
+              102.56
+            ],
+            [
+              6.68,
+              205.13
+            ],
+            [
+              6.7,
+              210.53
+            ],
+            [
+              6.72,
+              216.22
+            ],
+            [
+              6.74,
+              112.68
+            ],
+            [
+              6.76,
+              114.29
+            ],
+            [
+              6.82,
+              266.67
+            ],
+            [
+              6.84,
+              275.86
+            ],
+            [
+              6.86,
+              266.67
+            ],
+            [
+              6.88,
+              250.0
+            ],
+            [
+              7.14,
+              135.59
+            ],
+            [
+              7.24,
+              200.0
+            ],
+            [
+              7.26,
+              210.53
+            ],
+            [
+              7.3,
+              242.42
+            ],
+            [
+              7.32,
+              250.0
+            ],
+            [
+              7.34,
+              235.29
+            ],
+            [
+              7.36,
+              222.22
+            ],
+            [
+              7.38,
+              195.12
+            ],
+            [
+              8.28,
+              135.59
+            ],
+            [
+              8.3,
+              142.86
+            ],
+            [
+              8.32,
+              153.85
+            ],
+            [
+              8.98,
+              105.26
+            ],
+            [
+              9.0,
+              103.9
+            ],
+            [
+              9.02,
+              100.0
+            ],
+            [
+              9.08,
+              102.56
+            ],
+            [
+              9.1,
+              101.27
+            ],
+            [
+              9.28,
+              89.89
+            ],
+            [
+              9.3,
+              86.96
+            ],
+            [
+              9.32,
+              86.96
+            ],
+            [
+              9.34,
+              86.96
+            ],
+            [
+              9.36,
+              78.43
+            ],
+            [
+              9.72,
+              205.13
+            ],
+            [
+              9.74,
+              210.53
+            ],
+            [
+              9.76,
+              210.53
+            ],
+            [
+              10.22,
+              170.21
+            ],
+            [
+              10.24,
+              186.05
+            ],
+            [
+              10.26,
+              195.12
+            ],
+            [
+              10.6,
+              129.03
+            ],
+            [
+              10.62,
+              129.03
+            ],
+            [
+              10.66,
+              129.03
+            ],
+            [
+              10.68,
+              129.03
+            ],
+            [
+              10.7,
+              129.03
+            ],
+            [
+              10.8,
+              142.86
+            ],
+            [
+              11.32,
+              125.0
+            ],
+            [
+              11.78,
+              216.22
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.22121896162528218,
+        "approx_words_per_second": 2.441
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9655,
+          "word_error_rate": 0.0345,
+          "expected_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "groves's",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "asr_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "grove's",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "groves's",
+              "asr": "grove's",
+              "pos": 17
+            }
+          ],
+          "transcript": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Grove's responsibility, and if he has clearance, then there's no problem.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.32,
+              "avg_logprob": -0.2294589688138264,
+              "no_speech_prob": 0.004372360650449991
+            },
+            {
+              "start": 6.32,
+              "end": 12.24,
+              "avg_logprob": -0.2294589688138264,
+              "no_speech_prob": 0.004372360650449991
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9655,
+          "word_error_rate": 0.0345,
+          "expected_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "groves's",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "asr_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "groves",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "groves's",
+              "asr": "groves",
+              "pos": 17
+            }
+          ],
+          "transcript": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves' responsibility. And if he has clearance, then there's no problem.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.48,
+              "avg_logprob": -0.3148084438982464,
+              "no_speech_prob": 0.02594440057873726
+            },
+            {
+              "start": 6.48,
+              "end": 12.24,
+              "avg_logprob": -0.3148084438982464,
+              "no_speech_prob": 0.02594440057873726
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "290_5.3_groves-security__01-male-retake-r2-b.wav",
+      "text": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "290_5.3_groves-security"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "d0c23ebea8348a92c20be58fa56bc5e5e30ca53c5c37bafe454e1c14aedda921",
+      "bytes": 497324,
+      "metrics": {
+        "duration_seconds": 10.36,
+        "active_span_seconds": 10.08,
+        "active_seconds": 7.62,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.52,
+        "interior_silences": [
+          {
+            "start": 7.42,
+            "duration": 0.52
+          },
+          {
+            "start": 2.96,
+            "duration": 0.3
+          },
+          {
+            "start": 9.32,
+            "duration": 0.24
+          },
+          {
+            "start": 0.54,
+            "duration": 0.22
+          },
+          {
+            "start": 3.46,
+            "duration": 0.16
+          },
+          {
+            "start": 1.7,
+            "duration": 0.08
+          },
+          {
+            "start": 3.68,
+            "duration": 0.08
+          },
+          {
+            "start": 4.88,
+            "duration": 0.08
+          },
+          {
+            "start": 5.56,
+            "duration": 0.08
+          },
+          {
+            "start": 6.1,
+            "duration": 0.08
+          }
+        ],
+        "peak_dbfs": -1.8753,
+        "rms_dbfs": -21.8863,
+        "speech_span_rms_dbfs": -21.7675,
+        "activity_threshold_dbfs": -38.9054,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 81.97,
+          "median": 125.0,
+          "p90": 198.05,
+          "p90_p10_semitones": 15.27,
+          "frames": 95,
+          "contour_approx": [
+            [
+              0.14,
+              140.35
+            ],
+            [
+              0.22,
+              195.12
+            ],
+            [
+              0.24,
+              200.0
+            ],
+            [
+              0.26,
+              200.0
+            ],
+            [
+              1.04,
+              186.05
+            ],
+            [
+              1.06,
+              190.48
+            ],
+            [
+              1.08,
+              200.0
+            ],
+            [
+              1.1,
+              205.13
+            ],
+            [
+              1.12,
+              205.13
+            ],
+            [
+              1.14,
+              200.0
+            ],
+            [
+              1.28,
+              102.56
+            ],
+            [
+              1.3,
+              102.56
+            ],
+            [
+              1.32,
+              102.56
+            ],
+            [
+              1.34,
+              103.9
+            ],
+            [
+              1.36,
+              103.9
+            ],
+            [
+              1.38,
+              101.27
+            ],
+            [
+              1.52,
+              105.26
+            ],
+            [
+              1.54,
+              103.9
+            ],
+            [
+              1.56,
+              102.56
+            ],
+            [
+              1.82,
+              106.67
+            ],
+            [
+              1.84,
+              105.26
+            ],
+            [
+              1.86,
+              103.9
+            ],
+            [
+              2.38,
+              74.07
+            ],
+            [
+              2.92,
+              80.81
+            ],
+            [
+              3.76,
+              126.98
+            ],
+            [
+              3.78,
+              129.03
+            ],
+            [
+              4.36,
+              109.59
+            ],
+            [
+              4.38,
+              114.29
+            ],
+            [
+              4.4,
+              114.29
+            ],
+            [
+              4.42,
+              112.68
+            ],
+            [
+              4.44,
+              108.11
+            ],
+            [
+              4.46,
+              105.26
+            ],
+            [
+              4.48,
+              105.26
+            ],
+            [
+              4.5,
+              97.56
+            ],
+            [
+              4.56,
+              82.47
+            ],
+            [
+              4.58,
+              82.47
+            ],
+            [
+              4.6,
+              82.47
+            ],
+            [
+              4.66,
+              86.02
+            ],
+            [
+              4.68,
+              86.02
+            ],
+            [
+              5.06,
+              166.67
+            ],
+            [
+              5.08,
+              186.05
+            ],
+            [
+              5.1,
+              195.12
+            ],
+            [
+              5.12,
+              190.48
+            ],
+            [
+              5.26,
+              87.91
+            ],
+            [
+              5.7,
+              78.43
+            ],
+            [
+              5.72,
+              78.43
+            ],
+            [
+              5.74,
+              80.0
+            ],
+            [
+              5.76,
+              80.0
+            ],
+            [
+              5.78,
+              80.81
+            ],
+            [
+              5.8,
+              81.63
+            ],
+            [
+              5.82,
+              82.47
+            ],
+            [
+              5.88,
+              78.43
+            ],
+            [
+              6.3,
+              85.11
+            ],
+            [
+              6.32,
+              85.11
+            ],
+            [
+              6.34,
+              83.33
+            ],
+            [
+              6.36,
+              80.81
+            ],
+            [
+              6.4,
+              89.89
+            ],
+            [
+              6.5,
+              100.0
+            ],
+            [
+              6.88,
+              137.93
+            ],
+            [
+              6.9,
+              137.93
+            ],
+            [
+              7.04,
+              137.93
+            ],
+            [
+              7.08,
+              181.82
+            ],
+            [
+              7.1,
+              190.48
+            ],
+            [
+              7.12,
+              200.0
+            ],
+            [
+              7.14,
+              210.53
+            ],
+            [
+              7.16,
+              210.53
+            ],
+            [
+              8.08,
+              83.33
+            ],
+            [
+              8.54,
+              129.03
+            ],
+            [
+              8.56,
+              131.15
+            ],
+            [
+              8.58,
+              133.33
+            ],
+            [
+              8.6,
+              137.93
+            ],
+            [
+              8.64,
+              150.94
+            ],
+            [
+              8.66,
+              153.85
+            ],
+            [
+              8.68,
+              160.0
+            ],
+            [
+              8.7,
+              163.27
+            ],
+            [
+              8.72,
+              186.05
+            ],
+            [
+              8.74,
+              190.48
+            ],
+            [
+              8.76,
+              200.0
+            ],
+            [
+              9.0,
+              121.21
+            ],
+            [
+              9.02,
+              125.0
+            ],
+            [
+              9.04,
+              129.03
+            ],
+            [
+              9.06,
+              129.03
+            ],
+            [
+              9.08,
+              131.15
+            ],
+            [
+              9.1,
+              133.33
+            ],
+            [
+              9.12,
+              133.33
+            ],
+            [
+              9.14,
+              133.33
+            ],
+            [
+              9.16,
+              133.33
+            ],
+            [
+              9.18,
+              131.15
+            ],
+            [
+              9.2,
+              131.15
+            ],
+            [
+              9.22,
+              126.98
+            ],
+            [
+              9.24,
+              125.0
+            ],
+            [
+              9.26,
+              121.21
+            ],
+            [
+              9.28,
+              119.4
+            ],
+            [
+              9.92,
+              131.15
+            ],
+            [
+              9.98,
+              142.86
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.24934383202099739,
+        "approx_words_per_second": 2.877
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9655,
+          "word_error_rate": 0.0345,
+          "expected_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "groves's",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "asr_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "groves",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "groves's",
+              "asr": "groves",
+              "pos": 17
+            }
+          ],
+          "transcript": "Anyway, security is his responsibility. So, if this guy got in here without clearance, then that's Groves' responsibility. And if he has clearance, then there's no problem.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.20640897353490192,
+              "no_speech_prob": 0.007301017176359892
+            },
+            {
+              "start": 3.0,
+              "end": 7.0,
+              "avg_logprob": -0.20640897353490192,
+              "no_speech_prob": 0.007301017176359892
+            },
+            {
+              "start": 7.0,
+              "end": 10.0,
+              "avg_logprob": -0.20640897353490192,
+              "no_speech_prob": 0.007301017176359892
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9655,
+          "word_error_rate": 0.0345,
+          "expected_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "groves's",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "asr_tokens": [
+            "anyway",
+            "security",
+            "is",
+            "his",
+            "responsibility",
+            "so",
+            "if",
+            "this",
+            "guy",
+            "got",
+            "in",
+            "here",
+            "without",
+            "clearance",
+            "then",
+            "that",
+            "is",
+            "groves",
+            "responsibility",
+            "and",
+            "if",
+            "he",
+            "has",
+            "clearance",
+            "then",
+            "there",
+            "is",
+            "no",
+            "problem"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "groves's",
+              "asr": "groves",
+              "pos": 17
+            }
+          ],
+          "transcript": "Anyway, security is his responsibility. So if this guy got in here without clearance, then that's Groves' responsibility. And if he has clearance, then there's no problem.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.12,
+              "avg_logprob": -0.26912009716033936,
+              "no_speech_prob": 0.028883913531899452
+            },
+            {
+              "start": 3.12,
+              "end": 7.76,
+              "avg_logprob": -0.26912009716033936,
+              "no_speech_prob": 0.028883913531899452
+            },
+            {
+              "start": 7.76,
+              "end": 10.24,
+              "avg_logprob": -0.26912009716033936,
+              "no_speech_prob": 0.028883913531899452
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "291_5.3_groves-radiation__02-single-retake-r2-a.wav",
+      "text": "He always says it's something scientists made up so that military people won't get underfoot.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "291_5.3_groves-radiation"
+      ],
+      "flags": [],
+      "sha256": "d086582242d8c45294af666f7408ecadf5d939b23bb563334a4da5c29ec56bd9",
+      "bytes": 289004,
+      "metrics": {
+        "duration_seconds": 6.02,
+        "active_span_seconds": 5.72,
+        "active_seconds": 4.7,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.18,
+        "interior_silences": [
+          {
+            "start": 3.22,
+            "duration": 0.18
+          },
+          {
+            "start": 3.08,
+            "duration": 0.12
+          },
+          {
+            "start": 3.7,
+            "duration": 0.1
+          },
+          {
+            "start": 1.5,
+            "duration": 0.08
+          },
+          {
+            "start": 5.44,
+            "duration": 0.08
+          },
+          {
+            "start": 1.14,
+            "duration": 0.06
+          },
+          {
+            "start": 4.4,
+            "duration": 0.06
+          },
+          {
+            "start": 4.6,
+            "duration": 0.06
+          },
+          {
+            "start": 5.04,
+            "duration": 0.06
+          },
+          {
+            "start": 5.7,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.5132,
+        "rms_dbfs": -20.4775,
+        "speech_span_rms_dbfs": -20.2556,
+        "activity_threshold_dbfs": -40.2782,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 88.89,
+          "median": 109.59,
+          "p90": 140.35,
+          "p90_p10_semitones": 7.91,
+          "frames": 79,
+          "contour_approx": [
+            [
+              0.12,
+              100.0
+            ],
+            [
+              0.14,
+              100.0
+            ],
+            [
+              0.16,
+              100.0
+            ],
+            [
+              0.32,
+              123.08
+            ],
+            [
+              0.34,
+              125.0
+            ],
+            [
+              0.36,
+              125.0
+            ],
+            [
+              0.38,
+              126.98
+            ],
+            [
+              0.4,
+              126.98
+            ],
+            [
+              0.44,
+              142.86
+            ],
+            [
+              0.46,
+              140.35
+            ],
+            [
+              0.48,
+              137.93
+            ],
+            [
+              0.5,
+              133.33
+            ],
+            [
+              0.52,
+              131.15
+            ],
+            [
+              0.54,
+              126.98
+            ],
+            [
+              0.86,
+              121.21
+            ],
+            [
+              0.88,
+              123.08
+            ],
+            [
+              0.9,
+              126.98
+            ],
+            [
+              0.92,
+              133.33
+            ],
+            [
+              0.94,
+              135.59
+            ],
+            [
+              1.36,
+              131.15
+            ],
+            [
+              1.38,
+              133.33
+            ],
+            [
+              1.42,
+              142.86
+            ],
+            [
+              1.44,
+              145.45
+            ],
+            [
+              1.46,
+              142.86
+            ],
+            [
+              1.6,
+              125.0
+            ],
+            [
+              1.62,
+              125.0
+            ],
+            [
+              1.64,
+              123.08
+            ],
+            [
+              1.66,
+              119.4
+            ],
+            [
+              1.68,
+              115.94
+            ],
+            [
+              1.7,
+              109.59
+            ],
+            [
+              2.02,
+              145.45
+            ],
+            [
+              2.04,
+              145.45
+            ],
+            [
+              2.06,
+              142.86
+            ],
+            [
+              2.08,
+              140.35
+            ],
+            [
+              2.1,
+              135.59
+            ],
+            [
+              2.14,
+              129.03
+            ],
+            [
+              2.16,
+              125.0
+            ],
+            [
+              2.18,
+              121.21
+            ],
+            [
+              2.6,
+              93.02
+            ],
+            [
+              2.62,
+              96.39
+            ],
+            [
+              2.64,
+              98.77
+            ],
+            [
+              2.94,
+              117.65
+            ],
+            [
+              3.8,
+              106.67
+            ],
+            [
+              3.82,
+              108.11
+            ],
+            [
+              3.84,
+              109.59
+            ],
+            [
+              3.86,
+              109.59
+            ],
+            [
+              3.88,
+              109.59
+            ],
+            [
+              3.9,
+              111.11
+            ],
+            [
+              3.92,
+              112.68
+            ],
+            [
+              3.94,
+              112.68
+            ],
+            [
+              4.18,
+              91.95
+            ],
+            [
+              4.2,
+              90.91
+            ],
+            [
+              4.22,
+              90.91
+            ],
+            [
+              4.24,
+              90.91
+            ],
+            [
+              4.28,
+              93.02
+            ],
+            [
+              4.3,
+              93.02
+            ],
+            [
+              4.32,
+              91.95
+            ],
+            [
+              4.34,
+              90.91
+            ],
+            [
+              4.5,
+              98.77
+            ],
+            [
+              4.52,
+              95.24
+            ],
+            [
+              4.54,
+              90.91
+            ],
+            [
+              4.7,
+              87.91
+            ],
+            [
+              4.72,
+              86.02
+            ],
+            [
+              4.74,
+              85.11
+            ],
+            [
+              4.76,
+              85.11
+            ],
+            [
+              4.78,
+              84.21
+            ],
+            [
+              4.8,
+              83.33
+            ],
+            [
+              4.84,
+              89.89
+            ],
+            [
+              4.86,
+              90.91
+            ],
+            [
+              4.88,
+              90.91
+            ],
+            [
+              4.9,
+              91.95
+            ],
+            [
+              4.92,
+              93.02
+            ],
+            [
+              4.94,
+              93.02
+            ],
+            [
+              4.96,
+              91.95
+            ],
+            [
+              4.98,
+              88.89
+            ],
+            [
+              5.22,
+              89.89
+            ],
+            [
+              5.24,
+              89.89
+            ],
+            [
+              5.26,
+              88.89
+            ],
+            [
+              5.28,
+              88.89
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.33617021276595743,
+        "approx_words_per_second": 2.972
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "underfoot"
+          ],
+          "asr_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "underfoot"
+          ],
+          "differences": [],
+          "transcript": "He always says it's something scientists made up so that military people won't get underfoot.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.0,
+              "avg_logprob": -0.2073614773425189,
+              "no_speech_prob": 0.002868733834475279
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "underfoot"
+          ],
+          "asr_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "underfoot"
+          ],
+          "differences": [],
+          "transcript": "He always says it's something scientists made up so that military people won't get underfoot.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.0,
+              "avg_logprob": -0.22910239682956177,
+              "no_speech_prob": 0.03502388298511505
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "291_5.3_groves-radiation__02-single-retake-r2-b.wav",
+      "text": "He always says it's something scientists made up so that military people won't get underfoot.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "291_5.3_groves-radiation"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "87f45bf289d9b941d4c1c34133a29972675fbd7a711857210d4c34020ea11557",
+      "bytes": 252044,
+      "metrics": {
+        "duration_seconds": 5.25,
+        "active_span_seconds": 5.0,
+        "active_seconds": 4.22,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.16,
+        "interior_silences": [
+          {
+            "start": 1.32,
+            "duration": 0.16
+          },
+          {
+            "start": 3.32,
+            "duration": 0.1
+          },
+          {
+            "start": 1.18,
+            "duration": 0.06
+          },
+          {
+            "start": 1.72,
+            "duration": 0.06
+          },
+          {
+            "start": 2.92,
+            "duration": 0.06
+          },
+          {
+            "start": 3.68,
+            "duration": 0.06
+          },
+          {
+            "start": 0.14,
+            "duration": 0.04
+          },
+          {
+            "start": 2.32,
+            "duration": 0.04
+          },
+          {
+            "start": 3.96,
+            "duration": 0.04
+          },
+          {
+            "start": 4.12,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -2.0813,
+        "rms_dbfs": -18.9399,
+        "speech_span_rms_dbfs": -18.7281,
+        "activity_threshold_dbfs": -40.3206,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 94.12,
+          "median": 115.94,
+          "p90": 190.48,
+          "p90_p10_semitones": 12.2,
+          "frames": 55,
+          "contour_approx": [
+            [
+              0.24,
+              140.35
+            ],
+            [
+              0.26,
+              148.15
+            ],
+            [
+              0.28,
+              153.85
+            ],
+            [
+              0.3,
+              160.0
+            ],
+            [
+              0.32,
+              177.78
+            ],
+            [
+              0.34,
+              190.48
+            ],
+            [
+              0.36,
+              195.12
+            ],
+            [
+              0.4,
+              216.22
+            ],
+            [
+              0.42,
+              216.22
+            ],
+            [
+              0.44,
+              421.05
+            ],
+            [
+              0.46,
+              205.13
+            ],
+            [
+              0.48,
+              190.48
+            ],
+            [
+              0.5,
+              181.82
+            ],
+            [
+              0.52,
+              177.78
+            ],
+            [
+              0.86,
+              112.68
+            ],
+            [
+              0.88,
+              112.68
+            ],
+            [
+              0.9,
+              111.11
+            ],
+            [
+              0.92,
+              111.11
+            ],
+            [
+              0.94,
+              109.59
+            ],
+            [
+              0.96,
+              108.11
+            ],
+            [
+              0.98,
+              105.26
+            ],
+            [
+              1.0,
+              103.9
+            ],
+            [
+              1.26,
+              103.9
+            ],
+            [
+              1.66,
+              186.05
+            ],
+            [
+              1.68,
+              186.05
+            ],
+            [
+              1.8,
+              156.86
+            ],
+            [
+              1.82,
+              142.86
+            ],
+            [
+              1.84,
+              131.15
+            ],
+            [
+              2.12,
+              114.29
+            ],
+            [
+              2.14,
+              114.29
+            ],
+            [
+              2.16,
+              115.94
+            ],
+            [
+              2.18,
+              115.94
+            ],
+            [
+              2.2,
+              117.65
+            ],
+            [
+              2.22,
+              115.94
+            ],
+            [
+              2.24,
+              115.94
+            ],
+            [
+              2.26,
+              112.68
+            ],
+            [
+              2.28,
+              106.67
+            ],
+            [
+              2.4,
+              102.56
+            ],
+            [
+              2.62,
+              91.95
+            ],
+            [
+              2.64,
+              94.12
+            ],
+            [
+              2.66,
+              94.12
+            ],
+            [
+              2.68,
+              94.12
+            ],
+            [
+              2.74,
+              98.77
+            ],
+            [
+              3.42,
+              93.02
+            ],
+            [
+              3.44,
+              97.56
+            ],
+            [
+              3.46,
+              103.9
+            ],
+            [
+              3.5,
+              121.21
+            ],
+            [
+              3.52,
+              125.0
+            ],
+            [
+              3.54,
+              123.08
+            ],
+            [
+              3.56,
+              117.65
+            ],
+            [
+              3.58,
+              114.29
+            ],
+            [
+              3.6,
+              109.59
+            ],
+            [
+              4.24,
+              71.43
+            ],
+            [
+              4.26,
+              70.8
+            ],
+            [
+              4.28,
+              71.43
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.26066350710900477,
+        "approx_words_per_second": 3.4
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1176,
+          "expected_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "underfoot"
+          ],
+          "asr_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "under",
+            "foot"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "under",
+              "pos": 16
+            },
+            {
+              "kind": "substitute",
+              "expected": "underfoot",
+              "asr": "foot",
+              "pos": 16
+            }
+          ],
+          "transcript": "He always says it's something scientists made up so that military people won't get under foot.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.28,
+              "avg_logprob": -0.24706648967482828,
+              "no_speech_prob": 0.0018414160003885627
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1176,
+          "expected_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "underfoot"
+          ],
+          "asr_tokens": [
+            "he",
+            "always",
+            "says",
+            "it",
+            "is",
+            "something",
+            "scientists",
+            "made",
+            "up",
+            "so",
+            "that",
+            "military",
+            "people",
+            "will",
+            "not",
+            "get",
+            "under",
+            "foot"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "under",
+              "pos": 16
+            },
+            {
+              "kind": "substitute",
+              "expected": "underfoot",
+              "asr": "foot",
+              "pos": 16
+            }
+          ],
+          "transcript": "He always says it's something scientists made up so that military people won't get under foot.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.2,
+              "avg_logprob": -0.2484514361078089,
+              "no_speech_prob": 0.013035832904279232
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "314_5.3_you-dont-count__01-single-retake-r2-a.wav",
+      "text": "Aha-a, well, you don't count...",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Feynman",
+      "voice": "Sadachbia",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "314_5.3_you-dont-count"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "3a931fcdf6b6d7b312bb8b838d30b09062c095a93744f5fae94fcf37cce73d0b",
+      "bytes": 162284,
+      "metrics": {
+        "duration_seconds": 3.38,
+        "active_span_seconds": 2.9,
+        "active_seconds": 1.98,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.34,
+        "longest_interior_silence_seconds": 0.36,
+        "interior_silences": [
+          {
+            "start": 1.82,
+            "duration": 0.36
+          },
+          {
+            "start": 1.06,
+            "duration": 0.2
+          },
+          {
+            "start": 0.18,
+            "duration": 0.12
+          },
+          {
+            "start": 1.32,
+            "duration": 0.1
+          },
+          {
+            "start": 2.64,
+            "duration": 0.06
+          },
+          {
+            "start": 2.94,
+            "duration": 0.04
+          },
+          {
+            "start": 2.82,
+            "duration": 0.02
+          },
+          {
+            "start": 2.86,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.4228,
+        "rms_dbfs": -17.1888,
+        "speech_span_rms_dbfs": -16.5242,
+        "activity_threshold_dbfs": -35.54,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 86.96,
+          "median": 125.0,
+          "p90": 148.15,
+          "p90_p10_semitones": 9.22,
+          "frames": 31,
+          "contour_approx": [
+            [
+              0.34,
+              96.39
+            ],
+            [
+              0.36,
+              95.24
+            ],
+            [
+              0.38,
+              94.12
+            ],
+            [
+              0.4,
+              94.12
+            ],
+            [
+              0.42,
+              93.02
+            ],
+            [
+              0.44,
+              91.95
+            ],
+            [
+              0.46,
+              91.95
+            ],
+            [
+              0.48,
+              91.95
+            ],
+            [
+              0.54,
+              84.21
+            ],
+            [
+              0.56,
+              82.47
+            ],
+            [
+              0.62,
+              126.98
+            ],
+            [
+              0.64,
+              133.33
+            ],
+            [
+              0.66,
+              133.33
+            ],
+            [
+              0.92,
+              121.21
+            ],
+            [
+              0.94,
+              125.0
+            ],
+            [
+              0.96,
+              126.98
+            ],
+            [
+              1.46,
+              82.47
+            ],
+            [
+              1.54,
+              166.67
+            ],
+            [
+              1.56,
+              160.0
+            ],
+            [
+              1.58,
+              150.94
+            ],
+            [
+              1.6,
+              148.15
+            ],
+            [
+              1.62,
+              148.15
+            ],
+            [
+              1.64,
+              142.86
+            ],
+            [
+              2.34,
+              131.15
+            ],
+            [
+              2.36,
+              131.15
+            ],
+            [
+              2.38,
+              131.15
+            ],
+            [
+              2.4,
+              129.03
+            ],
+            [
+              2.42,
+              125.0
+            ],
+            [
+              2.52,
+              90.91
+            ],
+            [
+              2.54,
+              88.89
+            ],
+            [
+              2.56,
+              86.96
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.31313131313131315,
+        "approx_words_per_second": 2.759
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.375,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "uh",
+            "huh",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "aha",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "minus",
+              "asr": "uh",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "a",
+              "asr": "huh",
+              "pos": 2
+            }
+          ],
+          "transcript": "Uh-huh. Well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.3000000000000003,
+              "avg_logprob": -0.47899800141652427,
+              "no_speech_prob": 0.0115694934502244
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.375,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "uh",
+            "huh",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "aha",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "minus",
+              "asr": "uh",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "a",
+              "asr": "huh",
+              "pos": 2
+            }
+          ],
+          "transcript": "Uh-huh. Well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.6331587394078573,
+              "no_speech_prob": 0.14534586668014526
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "314_5.3_you-dont-count__01-single-retake-r2-b.wav",
+      "text": "Aha-a, well, you don't count...",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Feynman",
+      "voice": "Sadachbia",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "314_5.3_you-dont-count"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "a14ef78afa71d01b0fd75bfb9ef47532489a36312bfafce14b442599298b16e8",
+      "bytes": 164684,
+      "metrics": {
+        "duration_seconds": 3.43,
+        "active_span_seconds": 3.2,
+        "active_seconds": 1.8,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.58,
+        "interior_silences": [
+          {
+            "start": 1.9,
+            "duration": 0.58
+          },
+          {
+            "start": 0.42,
+            "duration": 0.34
+          },
+          {
+            "start": 1.28,
+            "duration": 0.28
+          },
+          {
+            "start": 0.24,
+            "duration": 0.12
+          },
+          {
+            "start": 1.74,
+            "duration": 0.04
+          },
+          {
+            "start": 3.0,
+            "duration": 0.02
+          },
+          {
+            "start": 3.2,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.5697,
+        "rms_dbfs": -24.1151,
+        "speech_span_rms_dbfs": -23.8137,
+        "activity_threshold_dbfs": -41.6319,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 135.83,
+          "median": 186.05,
+          "p90": 201.13,
+          "p90_p10_semitones": 6.8,
+          "frames": 5,
+          "contour_approx": [
+            [
+              1.8,
+              131.15
+            ],
+            [
+              2.6,
+              142.86
+            ],
+            [
+              2.66,
+              195.12
+            ],
+            [
+              2.68,
+              205.13
+            ],
+            [
+              2.7,
+              186.05
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.05555555555555555,
+        "approx_words_per_second": 2.5
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.75,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "aha",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "minus",
+              "asr": null,
+              "pos": 1
+            },
+            {
+              "kind": "delete",
+              "expected": "a",
+              "asr": null,
+              "pos": 2
+            }
+          ],
+          "transcript": "Aha! Well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.36,
+              "avg_logprob": -0.5019946465125451,
+              "no_speech_prob": 0.02596665360033512
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.375,
+          "expected_tokens": [
+            "aha",
+            "minus",
+            "a",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "asr_tokens": [
+            "uh",
+            "huh",
+            "well",
+            "you",
+            "do",
+            "not",
+            "count"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "aha",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "minus",
+              "asr": "uh",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "a",
+              "asr": "huh",
+              "pos": 2
+            }
+          ],
+          "transcript": "Uh-huh. Well, you don't count.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.34,
+              "avg_logprob": -0.66559317111969,
+              "no_speech_prob": 0.13113483786582947
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "315_5.3_focus__04-single-retake-r2-a.wav",
+      "text": "But I need someone to replace Livesay.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Oppenheimer",
+      "voice": "Orus",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "315_5.3_focus"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "3db3f9e7030a22f16580752d132899e25925510bd57a6ee4778facc7df6b678e",
+      "bytes": 140204,
+      "metrics": {
+        "duration_seconds": 2.92,
+        "active_span_seconds": 2.6,
+        "active_seconds": 2.44,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 0.2,
+            "duration": 0.08
+          },
+          {
+            "start": 1.72,
+            "duration": 0.04
+          },
+          {
+            "start": 1.5,
+            "duration": 0.02
+          },
+          {
+            "start": 1.82,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.5201,
+        "rms_dbfs": -17.3485,
+        "speech_span_rms_dbfs": -16.8446,
+        "activity_threshold_dbfs": -39.4257,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 89.39,
+          "median": 125.99,
+          "p90": 161.63,
+          "p90_p10_semitones": 10.25,
+          "frames": 56,
+          "contour_approx": [
+            [
+              0.12,
+              115.94
+            ],
+            [
+              0.34,
+              150.94
+            ],
+            [
+              0.36,
+              156.86
+            ],
+            [
+              0.38,
+              160.0
+            ],
+            [
+              0.4,
+              163.27
+            ],
+            [
+              0.42,
+              166.67
+            ],
+            [
+              0.44,
+              166.67
+            ],
+            [
+              0.46,
+              166.67
+            ],
+            [
+              0.48,
+              166.67
+            ],
+            [
+              0.5,
+              163.27
+            ],
+            [
+              0.52,
+              150.94
+            ],
+            [
+              0.54,
+              137.93
+            ],
+            [
+              0.56,
+              125.0
+            ],
+            [
+              0.58,
+              117.65
+            ],
+            [
+              0.6,
+              114.29
+            ],
+            [
+              0.62,
+              112.68
+            ],
+            [
+              0.64,
+              114.29
+            ],
+            [
+              0.66,
+              115.94
+            ],
+            [
+              0.68,
+              119.4
+            ],
+            [
+              0.7,
+              125.0
+            ],
+            [
+              0.72,
+              131.15
+            ],
+            [
+              0.74,
+              137.93
+            ],
+            [
+              0.76,
+              140.35
+            ],
+            [
+              0.78,
+              142.86
+            ],
+            [
+              0.8,
+              150.94
+            ],
+            [
+              0.82,
+              153.85
+            ],
+            [
+              0.84,
+              153.85
+            ],
+            [
+              0.86,
+              153.85
+            ],
+            [
+              0.88,
+              142.86
+            ],
+            [
+              0.9,
+              133.33
+            ],
+            [
+              0.92,
+              126.98
+            ],
+            [
+              1.16,
+              90.91
+            ],
+            [
+              1.18,
+              89.89
+            ],
+            [
+              1.2,
+              89.89
+            ],
+            [
+              1.22,
+              88.89
+            ],
+            [
+              1.24,
+              88.89
+            ],
+            [
+              1.26,
+              87.91
+            ],
+            [
+              1.28,
+              86.02
+            ],
+            [
+              1.3,
+              86.02
+            ],
+            [
+              1.38,
+              87.91
+            ],
+            [
+              1.4,
+              91.95
+            ],
+            [
+              1.42,
+              94.12
+            ],
+            [
+              1.44,
+              95.24
+            ],
+            [
+              1.46,
+              95.24
+            ],
+            [
+              1.58,
+              103.9
+            ],
+            [
+              1.6,
+              105.26
+            ],
+            [
+              1.62,
+              108.11
+            ],
+            [
+              1.64,
+              106.67
+            ],
+            [
+              1.94,
+              112.68
+            ],
+            [
+              1.96,
+              112.68
+            ],
+            [
+              2.14,
+              126.98
+            ],
+            [
+              2.16,
+              131.15
+            ],
+            [
+              2.18,
+              137.93
+            ],
+            [
+              2.2,
+              150.94
+            ],
+            [
+              2.22,
+              153.85
+            ],
+            [
+              2.24,
+              156.86
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.45901639344262296,
+        "approx_words_per_second": 2.692
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "livisay"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "livisay",
+              "pos": 6
+            }
+          ],
+          "transcript": "But I need someone to replace Livisay.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.84,
+              "avg_logprob": -0.5592006870678493,
+              "no_speech_prob": 0.004140916280448437
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "livesay"
+          ],
+          "differences": [],
+          "transcript": "But I need someone to replace Livesay.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.8000000000000003,
+              "avg_logprob": -0.5666960676511129,
+              "no_speech_prob": 0.02182435803115368
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "315_5.3_focus__04-single-retake-r2-b.wav",
+      "text": "But I need someone to replace Livesay.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Oppenheimer",
+      "voice": "Orus",
+      "batch": "5.1-5.3",
+      "route_ids": [
+        "315_5.3_focus"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "49eeca93a73997fbe51dc959461c9052de0c258f31f804b576c65a3b0b668f99",
+      "bytes": 129164,
+      "metrics": {
+        "duration_seconds": 2.69,
+        "active_span_seconds": 2.24,
+        "active_seconds": 2.08,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.35,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 1.2,
+            "duration": 0.08
+          },
+          {
+            "start": 1.34,
+            "duration": 0.06
+          },
+          {
+            "start": 1.76,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.0252,
+        "rms_dbfs": -18.3298,
+        "speech_span_rms_dbfs": -17.535,
+        "activity_threshold_dbfs": -38.87,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 115.29,
+          "median": 139.14,
+          "p90": 222.22,
+          "p90_p10_semitones": 11.36,
+          "frames": 44,
+          "contour_approx": [
+            [
+              0.14,
+              140.35
+            ],
+            [
+              0.2,
+              153.85
+            ],
+            [
+              0.26,
+              186.05
+            ],
+            [
+              0.28,
+              200.0
+            ],
+            [
+              0.3,
+              210.53
+            ],
+            [
+              0.32,
+              222.22
+            ],
+            [
+              0.34,
+              228.57
+            ],
+            [
+              0.36,
+              228.57
+            ],
+            [
+              0.38,
+              235.29
+            ],
+            [
+              0.4,
+              228.57
+            ],
+            [
+              0.42,
+              222.22
+            ],
+            [
+              0.44,
+              216.22
+            ],
+            [
+              0.46,
+              190.48
+            ],
+            [
+              0.48,
+              160.0
+            ],
+            [
+              0.7,
+              137.93
+            ],
+            [
+              0.72,
+              135.59
+            ],
+            [
+              0.74,
+              137.93
+            ],
+            [
+              0.76,
+              140.35
+            ],
+            [
+              0.78,
+              142.86
+            ],
+            [
+              0.8,
+              140.35
+            ],
+            [
+              0.82,
+              140.35
+            ],
+            [
+              0.84,
+              140.35
+            ],
+            [
+              0.86,
+              137.93
+            ],
+            [
+              0.88,
+              135.59
+            ],
+            [
+              0.9,
+              133.33
+            ],
+            [
+              0.92,
+              129.03
+            ],
+            [
+              1.06,
+              123.08
+            ],
+            [
+              1.08,
+              117.65
+            ],
+            [
+              1.1,
+              114.29
+            ],
+            [
+              1.12,
+              114.29
+            ],
+            [
+              1.14,
+              112.68
+            ],
+            [
+              1.42,
+              170.21
+            ],
+            [
+              1.44,
+              170.21
+            ],
+            [
+              1.46,
+              166.67
+            ],
+            [
+              1.8,
+              125.0
+            ],
+            [
+              1.82,
+              125.0
+            ],
+            [
+              1.84,
+              126.98
+            ],
+            [
+              1.86,
+              129.03
+            ],
+            [
+              1.88,
+              129.03
+            ],
+            [
+              1.9,
+              131.15
+            ],
+            [
+              1.92,
+              131.15
+            ],
+            [
+              1.94,
+              126.98
+            ],
+            [
+              2.22,
+              72.07
+            ],
+            [
+              2.24,
+              72.07
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4230769230769231,
+        "approx_words_per_second": 3.125
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "livesee"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "livesee",
+              "pos": 6
+            }
+          ],
+          "transcript": "But I need someone to replace LiveSee.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.4,
+              "avg_logprob": -0.4906574785709381,
+              "no_speech_prob": 0.003943820483982563
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.75,
+          "word_error_rate": 0.2857,
+          "expected_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "but",
+            "i",
+            "need",
+            "someone",
+            "to",
+            "replace",
+            "live",
+            "see"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "live",
+              "pos": 6
+            },
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "see",
+              "pos": 6
+            }
+          ],
+          "transcript": "But I need someone to replace live-see.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.56,
+              "avg_logprob": -0.5939225600315974,
+              "no_speech_prob": 0.0342039093375206
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 8,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 4,
+    "candidate": 3,
+    "screened": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "290_5.3_groves-security__01-male-retake-r2-b.wav",
+    "291_5.3_groves-radiation__02-single-retake-r2-b.wav",
+    "314_5.3_you-dont-count__01-single-retake-r2-a.wav"
+  ],
+  "uncertain": [
+    "290_5.3_groves-security__01-male-retake-r2-a.wav",
+    "314_5.3_you-dont-count__01-single-retake-r2-b.wav",
+    "315_5.3_focus__04-single-retake-r2-a.wav",
+    "315_5.3_focus__04-single-retake-r2-b.wav"
+  ]
+}

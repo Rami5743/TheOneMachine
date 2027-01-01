@@ -1,0 +1,68 @@
+{
+  "english-production/archives/dialogue_5.1-5.3_en/dialogue_5.1-5.3_en_retakes04.zip": {
+    "290_5.3_groves-security__01-male-retake-r2-a.wav": {
+      "frames": 98,
+      "p10": 85.5,
+      "median": 129.0,
+      "p90": 235.3,
+      "range_semitones": 17.5,
+      "voiced_high_ratio": 0.112
+    },
+    "290_5.3_groves-security__01-male-retake-r2-b.wav": {
+      "frames": 95,
+      "p10": 82.0,
+      "median": 125.0,
+      "p90": 198.0,
+      "range_semitones": 15.3,
+      "voiced_high_ratio": 0.0
+    },
+    "291_5.3_groves-radiation__02-single-retake-r2-a.wav": {
+      "frames": 79,
+      "p10": 88.9,
+      "median": 109.6,
+      "p90": 140.4,
+      "range_semitones": 7.9,
+      "voiced_high_ratio": 0.0
+    },
+    "291_5.3_groves-radiation__02-single-retake-r2-b.wav": {
+      "frames": 55,
+      "p10": 94.1,
+      "median": 115.9,
+      "p90": 190.5,
+      "range_semitones": 12.2,
+      "voiced_high_ratio": 0.018
+    },
+    "314_5.3_you-dont-count__01-single-retake-r2-a.wav": {
+      "frames": 31,
+      "p10": 87.0,
+      "median": 125.0,
+      "p90": 148.1,
+      "range_semitones": 9.2,
+      "voiced_high_ratio": 0.0
+    },
+    "314_5.3_you-dont-count__01-single-retake-r2-b.wav": {
+      "frames": 5,
+      "p10": 135.8,
+      "median": 186.0,
+      "p90": 201.1,
+      "range_semitones": 6.8,
+      "voiced_high_ratio": 0.0
+    },
+    "315_5.3_focus__04-single-retake-r2-a.wav": {
+      "frames": 56,
+      "p10": 89.4,
+      "median": 126.0,
+      "p90": 161.6,
+      "range_semitones": 10.3,
+      "voiced_high_ratio": 0.0
+    },
+    "315_5.3_focus__04-single-retake-r2-b.wav": {
+      "frames": 44,
+      "p10": 115.3,
+      "median": 139.1,
+      "p90": 222.2,
+      "range_semitones": 11.4,
+      "voiced_high_ratio": 0.023
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_retakes05.zip": {
+    "251_4.4_normandy__08-single-retake-r3-a.wav": {
+      "frames": 62,
+      "p10": 99.0,
+      "median": 124.0,
+      "p90": 169.9,
+      "range_semitones": 9.3,
+      "voiced_high_ratio": 0.0
+    },
+    "251_4.4_normandy__08-single-retake-r3-b.wav": {
+      "frames": 39,
+      "p10": 96.9,
+      "median": 123.1,
+      "p90": 137.9,
+      "range_semitones": 6.1,
+      "voiced_high_ratio": 0.077
+    }
+  }
+}

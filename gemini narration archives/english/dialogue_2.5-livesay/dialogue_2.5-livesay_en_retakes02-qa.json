@@ -1,0 +1,713 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.5-livesay_en_retakes02.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.5-livesay_en/dialogue_2.5-livesay_en_retakes02.zip",
+  "archive_sha256": "6b67fe7c0b710638b6fcdd65f8d1fbda86b7dee16f3ecab354c8f6c331b7e259",
+  "spec": "dialogue_2.5-livesay_en_retakes02-generation.json",
+  "spec_sha256": "d7687bb2aa891c09920fbdc162f233c9d1790d4053b0134943795654a7092d0b",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "livesay_office__01-female-retake-r2-a.wav",
+      "text": "Hi, you're Professor von Neumann's girl.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_office_female"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "a7799916e5b9461bd4650fb47725dd56dbbf5b9acc9ada2f33d04aa415295a7c",
+      "bytes": 146444,
+      "metrics": {
+        "duration_seconds": 3.05,
+        "active_span_seconds": 2.74,
+        "active_seconds": 2.0,
+        "lead_seconds": 0.16,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.56,
+        "interior_silences": [
+          {
+            "start": 0.72,
+            "duration": 0.56
+          },
+          {
+            "start": 1.48,
+            "duration": 0.14
+          },
+          {
+            "start": 2.62,
+            "duration": 0.02
+          },
+          {
+            "start": 2.66,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -0.9731,
+        "rms_dbfs": -15.5432,
+        "speech_span_rms_dbfs": -15.0778,
+        "activity_threshold_dbfs": -36.5267,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 159.42,
+          "median": 205.13,
+          "p90": 296.3,
+          "p90_p10_semitones": 10.73,
+          "frames": 55,
+          "contour_approx": [
+            [
+              0.34,
+              347.83
+            ],
+            [
+              0.36,
+              347.83
+            ],
+            [
+              0.52,
+              140.35
+            ],
+            [
+              0.54,
+              145.45
+            ],
+            [
+              0.56,
+              148.15
+            ],
+            [
+              0.58,
+              148.15
+            ],
+            [
+              0.6,
+              150.94
+            ],
+            [
+              0.62,
+              156.86
+            ],
+            [
+              0.64,
+              163.27
+            ],
+            [
+              1.28,
+              210.53
+            ],
+            [
+              1.3,
+              195.12
+            ],
+            [
+              1.32,
+              205.13
+            ],
+            [
+              1.34,
+              235.29
+            ],
+            [
+              1.36,
+              258.06
+            ],
+            [
+              1.38,
+              275.86
+            ],
+            [
+              1.4,
+              296.3
+            ],
+            [
+              1.42,
+              296.3
+            ],
+            [
+              1.44,
+              307.69
+            ],
+            [
+              1.46,
+              296.3
+            ],
+            [
+              1.66,
+              296.3
+            ],
+            [
+              1.68,
+              285.71
+            ],
+            [
+              1.7,
+              266.67
+            ],
+            [
+              1.8,
+              258.06
+            ],
+            [
+              1.82,
+              250.0
+            ],
+            [
+              1.84,
+              250.0
+            ],
+            [
+              1.86,
+              250.0
+            ],
+            [
+              1.96,
+              250.0
+            ],
+            [
+              1.98,
+              235.29
+            ],
+            [
+              2.0,
+              222.22
+            ],
+            [
+              2.02,
+              210.53
+            ],
+            [
+              2.04,
+              181.82
+            ],
+            [
+              2.1,
+              186.05
+            ],
+            [
+              2.12,
+              186.05
+            ],
+            [
+              2.14,
+              181.82
+            ],
+            [
+              2.16,
+              181.82
+            ],
+            [
+              2.18,
+              173.91
+            ],
+            [
+              2.2,
+              170.21
+            ],
+            [
+              2.22,
+              170.21
+            ],
+            [
+              2.24,
+              170.21
+            ],
+            [
+              2.26,
+              170.21
+            ],
+            [
+              2.28,
+              170.21
+            ],
+            [
+              2.3,
+              173.91
+            ],
+            [
+              2.32,
+              181.82
+            ],
+            [
+              2.36,
+              205.13
+            ],
+            [
+              2.38,
+              216.22
+            ],
+            [
+              2.4,
+              216.22
+            ],
+            [
+              2.42,
+              222.22
+            ],
+            [
+              2.44,
+              216.22
+            ],
+            [
+              2.46,
+              210.53
+            ],
+            [
+              2.48,
+              195.12
+            ],
+            [
+              2.5,
+              177.78
+            ],
+            [
+              2.52,
+              173.91
+            ],
+            [
+              2.54,
+              170.21
+            ],
+            [
+              2.86,
+              181.82
+            ],
+            [
+              2.88,
+              166.67
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.55,
+        "approx_words_per_second": 2.555
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.5,
+          "word_error_rate": 0.5,
+          "expected_tokens": [
+            "hi",
+            "you're",
+            "professor",
+            "von",
+            "neumann's",
+            "girl"
+          ],
+          "asr_tokens": [
+            "hi",
+            "your",
+            "professor",
+            "of",
+            "annoyman's",
+            "girl"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "you're",
+              "asr": "your",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "von",
+              "asr": "of",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "neumann's",
+              "asr": "annoyman's",
+              "pos": 4
+            }
+          ],
+          "transcript": "Hi, your professor of Annoyman's Girl.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.6351188506398883,
+              "no_speech_prob": 0.004729134496301413
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.4286,
+          "expected_tokens": [
+            "hi",
+            "you",
+            "are",
+            "professor",
+            "von",
+            "neumann's",
+            "girl"
+          ],
+          "asr_tokens": [
+            "hi",
+            "you",
+            "are",
+            "a",
+            "professor",
+            "of",
+            "anoyman's",
+            "girl"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "a",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "von",
+              "asr": "of",
+              "pos": 4
+            },
+            {
+              "kind": "substitute",
+              "expected": "neumann's",
+              "asr": "anoyman's",
+              "pos": 5
+            }
+          ],
+          "transcript": "Hi! You're a professor of Anoyman's Girl.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.6824291869997978,
+              "no_speech_prob": 0.01891741156578064
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "livesay_office__01-female-retake-r2-b.wav",
+      "text": "Hi, you're Professor von Neumann's girl.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_office_female"
+      ],
+      "flags": [],
+      "sha256": "0e66b8323aa84c2d78826e6751e7f38050c00720da9cb9db7d1dd0265371c166",
+      "bytes": 135884,
+      "metrics": {
+        "duration_seconds": 2.83,
+        "active_span_seconds": 2.56,
+        "active_seconds": 2.04,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.4,
+        "interior_silences": [
+          {
+            "start": 0.58,
+            "duration": 0.4
+          },
+          {
+            "start": 1.18,
+            "duration": 0.1
+          },
+          {
+            "start": 2.42,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.2445,
+        "rms_dbfs": -16.1872,
+        "speech_span_rms_dbfs": -15.7519,
+        "activity_threshold_dbfs": -37.6934,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 190.03,
+          "median": 208.11,
+          "p90": 266.67,
+          "p90_p10_semitones": 5.87,
+          "frames": 40,
+          "contour_approx": [
+            [
+              0.22,
+              307.69
+            ],
+            [
+              0.96,
+              235.29
+            ],
+            [
+              0.98,
+              228.57
+            ],
+            [
+              1.0,
+              235.29
+            ],
+            [
+              1.02,
+              250.0
+            ],
+            [
+              1.04,
+              258.06
+            ],
+            [
+              1.06,
+              258.06
+            ],
+            [
+              1.08,
+              266.67
+            ],
+            [
+              1.1,
+              266.67
+            ],
+            [
+              1.12,
+              275.86
+            ],
+            [
+              1.14,
+              275.86
+            ],
+            [
+              1.16,
+              266.67
+            ],
+            [
+              1.48,
+              222.22
+            ],
+            [
+              1.5,
+              222.22
+            ],
+            [
+              1.52,
+              222.22
+            ],
+            [
+              1.64,
+              242.42
+            ],
+            [
+              1.66,
+              235.29
+            ],
+            [
+              1.68,
+              228.57
+            ],
+            [
+              1.7,
+              222.22
+            ],
+            [
+              1.72,
+              216.22
+            ],
+            [
+              1.74,
+              200.0
+            ],
+            [
+              1.76,
+              195.12
+            ],
+            [
+              1.84,
+              190.48
+            ],
+            [
+              1.86,
+              190.48
+            ],
+            [
+              1.88,
+              190.48
+            ],
+            [
+              1.9,
+              190.48
+            ],
+            [
+              1.92,
+              195.12
+            ],
+            [
+              1.94,
+              195.12
+            ],
+            [
+              1.96,
+              190.48
+            ],
+            [
+              1.98,
+              190.48
+            ],
+            [
+              2.0,
+              190.48
+            ],
+            [
+              2.02,
+              190.48
+            ],
+            [
+              2.04,
+              190.48
+            ],
+            [
+              2.06,
+              190.48
+            ],
+            [
+              2.08,
+              190.48
+            ],
+            [
+              2.1,
+              190.48
+            ],
+            [
+              2.12,
+              186.05
+            ],
+            [
+              2.14,
+              186.05
+            ],
+            [
+              2.16,
+              181.82
+            ],
+            [
+              2.18,
+              173.91
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.39215686274509803,
+        "approx_words_per_second": 2.734
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "hi",
+            "you",
+            "are",
+            "professor",
+            "von",
+            "neumann's",
+            "girl"
+          ],
+          "asr_tokens": [
+            "hi",
+            "you",
+            "are",
+            "professor",
+            "von",
+            "neumann's",
+            "girl"
+          ],
+          "differences": [],
+          "transcript": "Hi, you're Professor Von Neumann's girl.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.4143634523664202,
+              "no_speech_prob": 0.002474679844453931
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "hi",
+            "you",
+            "are",
+            "professor",
+            "von",
+            "neumann's",
+            "girl"
+          ],
+          "asr_tokens": [
+            "hi",
+            "you",
+            "are",
+            "professor",
+            "von",
+            "neumann's",
+            "girl"
+          ],
+          "differences": [],
+          "transcript": "Hi, you're Professor Von Neumann's girl.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.72,
+              "avg_logprob": -0.5003567380564553,
+              "no_speech_prob": 0.01886468008160591
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 1,
+    "screened": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    "livesay_office__01-female-retake-r2-a.wav"
+  ]
+}

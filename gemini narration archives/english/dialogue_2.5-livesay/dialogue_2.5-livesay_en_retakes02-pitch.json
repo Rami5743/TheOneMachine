@@ -1,0 +1,20 @@
+{
+  "english-production/archives/dialogue_2.5-livesay_en/dialogue_2.5-livesay_en_retakes02.zip": {
+    "livesay_office__01-female-retake-r2-a.wav": {
+      "frames": 55,
+      "p10": 159.4,
+      "median": 205.1,
+      "p90": 296.3,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.327
+    },
+    "livesay_office__01-female-retake-r2-b.wav": {
+      "frames": 40,
+      "p10": 190.0,
+      "median": 208.1,
+      "p90": 266.7,
+      "range_semitones": 5.9,
+      "voiced_high_ratio": 0.325
+    }
+  }
+}

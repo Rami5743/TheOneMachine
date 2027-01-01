@@ -1,0 +1,9 @@
+Generate exactly 2 actual English WAVs with Gemini TTS, voice Puck, 24 kHz PCM16 mono, in flat ZIP dialogue_4.2-4.4_en_retakes06.zip, existing private folder dialogue_4.2-4.4_en; exact text, no extra words, natural tone, no whisper. Verify both files, SHA-256 and real link.
+
+251_4.4_normandy__08-single-retake-finalcheck-a.wav (Puck)
+Unspoken direction: Determined humane conclusion, no heroic speech. Articulate the full contracted subject “we’ll” as /wiːl/ (wheel), with a clearly long ee vowel, as opposed to will /wɪl/. Do not drop the subject. Ordinary humane serious ending. Independent whole sentence take; no changes to other words.
+Exact English text: The sooner we finish, the more people we'll save.
+
+251_4.4_normandy__08-single-retake-finalcheck-b.wav (Puck)
+Unspoken direction: Determined humane conclusion, no heroic speech. Articulate the full contracted subject “we’ll” as /wiːl/ (wheel), with a clearly long ee vowel, as opposed to will /wɪl/. Do not drop the subject. Ordinary humane serious ending. Independent whole sentence take; no changes to other words.
+Exact English text: The sooner we finish, the more people we'll save.

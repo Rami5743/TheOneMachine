@@ -1,0 +1,60 @@
+{
+  "english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_retakes03.zip": {
+    "084_2.1_nand-workshop-1943__01-single-retake-r2-a.wav": {
+      "frames": 61,
+      "p10": 127.0,
+      "median": 160.0,
+      "p90": 222.2,
+      "range_semitones": 9.7,
+      "voiced_high_ratio": 0.066
+    },
+    "084_2.1_nand-workshop-1943__01-single-retake-r2-b.wav": {
+      "frames": 77,
+      "p10": 115.3,
+      "median": 166.7,
+      "p90": 224.8,
+      "range_semitones": 11.6,
+      "voiced_high_ratio": 0.091
+    },
+    "ui_nand_003__04-single-retake-r2-a.wav": {
+      "frames": 96,
+      "p10": 113.5,
+      "median": 166.7,
+      "p90": 216.2,
+      "range_semitones": 11.2,
+      "voiced_high_ratio": 0.052
+    },
+    "ui_nand_003__04-single-retake-r2-b.wav": {
+      "frames": 75,
+      "p10": 106.7,
+      "median": 135.6,
+      "p90": 228.6,
+      "range_semitones": 13.2,
+      "voiced_high_ratio": 0.067
+    },
+    "ui_gnome_003__01-single-retake-r2-a.wav": {
+      "frames": 152,
+      "p10": 94.1,
+      "median": 136.8,
+      "p90": 215.6,
+      "range_semitones": 14.4,
+      "voiced_high_ratio": 0.079
+    },
+    "ui_gnome_003__01-single-retake-r2-b.wav": {
+      "frames": 186,
+      "p10": 83.8,
+      "median": 112.7,
+      "p90": 197.6,
+      "range_semitones": 14.9,
+      "voiced_high_ratio": 0.054
+    },
+    "ui_gnome_009__01-single-retake-r2-a.wav": {
+      "frames": 32,
+      "p10": 90.1,
+      "median": 123.2,
+      "p90": 150.4,
+      "range_semitones": 8.9,
+      "voiced_high_ratio": 0.0
+    }
+  }
+}

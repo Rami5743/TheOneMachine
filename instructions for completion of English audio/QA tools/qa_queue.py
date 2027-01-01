@@ -118,7 +118,7 @@ def main():
   for row,q,why,rounds in requests:
    prefix=re.sub(r'_part\d+\.zip$','',qrows[row['filename']][0]['archive'])
    prefix=re.sub(r'_retakes\d+\.zip$','',prefix)
-   prefix=P(prefix).stem
+   prefix=re.sub(r'\.zip$','',prefix)
    if rounds>=3:continue
    for i in range(2 if rounds or len(tokenize(row['text']))<=4 else 1):
     suffix=f"-retake-{'r'+str(rounds+1)+'-' if rounds else ''}{chr(97+i)}"

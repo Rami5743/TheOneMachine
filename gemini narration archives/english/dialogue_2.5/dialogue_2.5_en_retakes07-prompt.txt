@@ -1,0 +1,9 @@
+Generate exactly 2 actual English WAVs with Gemini TTS, voice Puck, 24 kHz PCM16 mono, in flat ZIP dialogue_2.5_en_retakes07.zip, existing private folder dialogue_2.5_en; exact text, no extra words, natural tone, no whisper. Verify both files, SHA-256 and real link.
+
+125_2.5_bits-2__02-single-retake-finalcheck-a.wav (Puck)
+Unspoken direction: Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning. Speak the FIVE individual digit names distinctly at a normal pace: ONE ZERO ZERO ZERO ZERO. Four zeros after one; not one thousand, ten thousand, or a million. Keep a small ordinary separation between adjacent digit names. Then “in binary, which is actually sixteen.” The text is already expanded. Independent whole sentence take; no changes to other words.
+Exact English text: The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.
+
+125_2.5_bits-2__02-single-retake-finalcheck-b.wav (Puck)
+Unspoken direction: Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning. Speak the FIVE individual digit names distinctly at a normal pace: ONE ZERO ZERO ZERO ZERO. Four zeros after one; not one thousand, ten thousand, or a million. Keep a small ordinary separation between adjacent digit names. Then “in binary, which is actually sixteen.” The text is already expanded. Independent whole sentence take; no changes to other words.
+Exact English text: The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.

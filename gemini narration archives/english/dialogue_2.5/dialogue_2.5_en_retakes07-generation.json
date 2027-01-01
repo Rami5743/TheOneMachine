@@ -1,0 +1,42 @@
+[
+  {
+    "id": "125_2.5_bits-2__02-single-retake-finalcheck-a",
+    "filename": "125_2.5_bits-2__02-single-retake-finalcheck-a.wav",
+    "text": "The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "125_2.5_bits-2"
+    ],
+    "direction": "Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning. Speak the FIVE individual digit names distinctly at a normal pace: ONE ZERO ZERO ZERO ZERO. Four zeros after one; not one thousand, ten thousand, or a million. Keep a small ordinary separation between adjacent digit names. Then “in binary, which is actually sixteen.” The text is already expanded. Independent whole sentence take; no changes to other words.",
+    "whole_utterance": "Right. The smallest five-digit number is one zero zero zero zero in binary, which is actually 16. So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "preceding_context": "Von Neumann: Excellent, I see you've understood the principle. Now we need to teach it to our computer. We can represent numbers using a sequence of bits. If we want to build a card that performs an operation on numbers, we'll feed it buses that represent numbers. A bus 4 bits wide can represent a 4-digit number in binary. I'm not sure that's enough for us. What's the largest number that can be represented this way?",
+    "following_context": "Von Neumann: That's really not enough for us. Sometimes we need numbers in the tens of thousands. I suppose numbers up to 50,000 will be enough for us. How many bits will we need for that?",
+    "sentence_before": "Right.",
+    "sentence_after": "So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "sentence_direction": "Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning.",
+    "original_filename": "125_2.5_bits-2__02-single.wav",
+    "retake_reason": "Speak the FIVE individual digit names distinctly at a normal pace: ONE ZERO ZERO ZERO ZERO. Four zeros after one; not one thousand, ten thousand, or a million. Keep a small ordinary separation between adjacent digit names. Then “in binary, which is actually sixteen.” The text is already expanded."
+  },
+  {
+    "id": "125_2.5_bits-2__02-single-retake-finalcheck-b",
+    "filename": "125_2.5_bits-2__02-single-retake-finalcheck-b.wav",
+    "text": "The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "125_2.5_bits-2"
+    ],
+    "direction": "Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning. Speak the FIVE individual digit names distinctly at a normal pace: ONE ZERO ZERO ZERO ZERO. Four zeros after one; not one thousand, ten thousand, or a million. Keep a small ordinary separation between adjacent digit names. Then “in binary, which is actually sixteen.” The text is already expanded. Independent whole sentence take; no changes to other words.",
+    "whole_utterance": "Right. The smallest five-digit number is one zero zero zero zero in binary, which is actually 16. So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "preceding_context": "Von Neumann: Excellent, I see you've understood the principle. Now we need to teach it to our computer. We can represent numbers using a sequence of bits. If we want to build a card that performs an operation on numbers, we'll feed it buses that represent numbers. A bus 4 bits wide can represent a 4-digit number in binary. I'm not sure that's enough for us. What's the largest number that can be represented this way?",
+    "following_context": "Von Neumann: That's really not enough for us. Sometimes we need numbers in the tens of thousands. I suppose numbers up to 50,000 will be enough for us. How many bits will we need for that?",
+    "sentence_before": "Right.",
+    "sentence_after": "So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "sentence_direction": "Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning.",
+    "original_filename": "125_2.5_bits-2__02-single.wav",
+    "retake_reason": "Speak the FIVE individual digit names distinctly at a normal pace: ONE ZERO ZERO ZERO ZERO. Four zeros after one; not one thousand, ten thousand, or a million. Keep a small ordinary separation between adjacent digit names. Then “in binary, which is actually sixteen.” The text is already expanded."
+  }
+]

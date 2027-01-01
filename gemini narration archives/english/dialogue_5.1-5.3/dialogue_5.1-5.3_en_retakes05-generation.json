@@ -1,0 +1,42 @@
+[
+  {
+    "id": "314_5.3_you-dont-count__01-single-retake-r3-a",
+    "filename": "314_5.3_you-dont-count__01-single-retake-r3-a.wav",
+    "text": "Aha-a, well, you don't count...",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "314_5.3_you-dont-count"
+    ],
+    "direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"Aha! Well, you don't count.\"; tiny.en: \"Uh-huh. Well, you don't count.\"",
+    "whole_utterance": "Aha-a, well, you don't count...",
+    "preceding_context": "Von Neumann: You know that I studied math too?",
+    "following_context": "Oppenheimer: Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending.",
+    "original_filename": "314_5.3_you-dont-count__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"Aha! Well, you don't count.\"; tiny.en: \"Uh-huh. Well, you don't count.\""
+  },
+  {
+    "id": "314_5.3_you-dont-count__01-single-retake-r3-b",
+    "filename": "314_5.3_you-dont-count__01-single-retake-r3-b.wav",
+    "text": "Aha-a, well, you don't count...",
+    "speaker": "Feynman",
+    "voice": "Sadachbia",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "314_5.3_you-dont-count"
+    ],
+    "direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"Aha! Well, you don't count.\"; tiny.en: \"Uh-huh. Well, you don't count.\"",
+    "whole_utterance": "Aha-a, well, you don't count...",
+    "preceding_context": "Von Neumann: You know that I studied math too?",
+    "following_context": "Oppenheimer: Folks, let's focus. Dick, you'll work with Livesay on the programs for this amazing machine. I assume Julius Ashkin can take over from you as head of team 4. But I need someone to replace Livesay.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Brief embarrassed hesitation and excuse; Feynman is not laughing. No dismissive mockery or breathy ending.",
+    "original_filename": "314_5.3_you-dont-count__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"Aha! Well, you don't count.\"; tiny.en: \"Uh-huh. Well, you don't count.\""
+  }
+]

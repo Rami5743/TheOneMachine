@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ui_nand_003__04-single-retake-r3-a",
+    "filename": "ui_nand_003__04-single-retake-r3-a.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_nand_003"
+    ],
+    "direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"So my output is high, only if Ann's output would be low in the same state.\"; tiny.en: \"So my output is high, only if Anne's output would be low in the same state.\"",
+    "whole_utterance": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high — just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And's output would be low in the same state.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "The N in my name is short for the word Not.",
+    "sentence_after": null,
+    "sentence_direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation.",
+    "original_filename": "ui_nand_003__04-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"So my output is high, only if Ann's output would be low in the same state.\"; tiny.en: \"So my output is high, only if Anne's output would be low in the same state.\""
+  },
+  {
+    "id": "ui_nand_003__04-single-retake-r3-b",
+    "filename": "ui_nand_003__04-single-retake-r3-b.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_nand_003"
+    ],
+    "direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"So my output is high, only if Ann's output would be low in the same state.\"; tiny.en: \"So my output is high, only if Anne's output would be low in the same state.\"",
+    "whole_utterance": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high — just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And's output would be low in the same state.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "The N in my name is short for the word Not.",
+    "sentence_after": null,
+    "sentence_direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation.",
+    "original_filename": "ui_nand_003__04-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"So my output is high, only if Ann's output would be low in the same state.\"; tiny.en: \"So my output is high, only if Anne's output would be low in the same state.\""
+  }
+]
