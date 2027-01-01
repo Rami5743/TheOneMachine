@@ -1,0 +1,11 @@
+Produce exactly 2 actual English Gemini TTS WAV recordings using Puck, independent whole-sentence retakes. Read only exact text, natural ordinary speaking voice, no added words or whisper/acting/effects. Mono PCM16 24000Hz. Save flat ZIP dialogue_4.2-4.4_en_retakes02.zip in existing private dialogue_4.2-4.4_en Drive folder without changing permission or overwriting other files. Verify all files, return link with README and SHA256SUMS.
+
+251_4.4_normandy__08-single-retake-a.wav (Puck)
+Unspoken context: Good morning, have you heard the news? Our forces have landed in Normandy. That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win. But that doesn't make our project unnecessary. On the contrary, it's only more urgent. In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet. Every day, many thousands of people are killed. The sooner we finish, the more people we'll save.
+Unspoken direction: Determined humane conclusion, no heroic speech. Articulate these expected words distinctly in their ordinary connected phrase: we. Independent natural first take.
+Exact English text: The sooner we finish, the more people we'll save.
+
+254_4.4_conditional-jump__03-single-retake-a.wav (Puck)
+Unspoken context: It turns out that all we need to add to our machine so that it can carry out any computation is what's called a conditional jump ability. That means we need to add an instruction saying that instead of carrying out the next instruction, the machine will jump to another place in the program and continue from there. What's more, we need to let the machine decide whether it does this, based on the result of the calculation.
+Unspoken direction: Important conceptual result explained directly, modestly interested. Do not dramatize “all we need” or “any computation,” keep subsequent sentences explanatory. Articulate result singular, no final plural s; natural voiced speech.
+Exact English text: What's more, we need to let the machine decide whether it does this, based on the result of the calculation.

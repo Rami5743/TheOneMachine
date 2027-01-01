@@ -1,0 +1,8594 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_4.2-4.4_en_part02.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_part02.zip",
+  "archive_sha256": "40d76f718a9ea2ed58cb93fad02ae0d4f82548182e699157a0d7755f7a1bc160",
+  "spec": "dialogue_4.2-4.4_en_part02-generation.json",
+  "spec_sha256": "cbd1239f1880db6bc6534ade0ab80bb590ce2d5aa39db3da02f193a941c3ce04",
+  "expected_count": 23,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "249_4.3_see-you-tomorrow__01-single.wav",
+      "text": "See you tomorrow at 07:00",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "249_4.3_see-you-tomorrow"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 19.3 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"See you tomorrow at 7 o'clock.\". Expected: 'See you tomorrow at 07:00'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "769e3d9d5e7751b13ce3aedb525c56348cd47513568350e145300c70852b2f12",
+      "bytes": 79244,
+      "metrics": {
+        "duration_seconds": 1.65,
+        "active_span_seconds": 1.36,
+        "active_seconds": 1.25,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.19,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 1.36,
+            "duration": 0.06
+          },
+          {
+            "start": 1.12,
+            "duration": 0.03
+          },
+          {
+            "start": 0.8,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.304,
+        "rms_dbfs": -14.664,
+        "speech_span_rms_dbfs": -13.8247,
+        "activity_threshold_dbfs": -37.3744,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 128.6495,
+          "median": 145.4545,
+          "p90": 392.381,
+          "p90_p10_semitones": 19.3057,
+          "frames": 45,
+          "contour_approx": [
+            [
+              0.16,
+              400.0
+            ],
+            [
+              0.18,
+              400.0
+            ],
+            [
+              0.2,
+              117.6471
+            ],
+            [
+              0.22,
+              103.8961
+            ],
+            [
+              0.24,
+              307.6923
+            ],
+            [
+              0.26,
+              320.0
+            ],
+            [
+              0.28,
+              333.3333
+            ],
+            [
+              0.3,
+              363.6364
+            ],
+            [
+              0.32,
+              363.6364
+            ],
+            [
+              0.34,
+              114.2857
+            ],
+            [
+              0.36,
+              109.589
+            ],
+            [
+              0.4,
+              444.4444
+            ],
+            [
+              0.44,
+              150.9434
+            ],
+            [
+              0.46,
+              145.4545
+            ],
+            [
+              0.48,
+              145.4545
+            ],
+            [
+              0.5,
+              142.8571
+            ],
+            [
+              0.52,
+              140.3509
+            ],
+            [
+              0.54,
+              140.3509
+            ],
+            [
+              0.56,
+              142.8571
+            ],
+            [
+              0.58,
+              145.4545
+            ],
+            [
+              0.6,
+              148.1481
+            ],
+            [
+              0.62,
+              150.9434
+            ],
+            [
+              0.64,
+              153.8462
+            ],
+            [
+              0.66,
+              153.8462
+            ],
+            [
+              0.68,
+              156.8627
+            ],
+            [
+              0.7,
+              156.8627
+            ],
+            [
+              0.72,
+              156.8627
+            ],
+            [
+              0.74,
+              148.1481
+            ],
+            [
+              0.76,
+              135.5932
+            ],
+            [
+              0.9,
+              137.931
+            ],
+            [
+              0.92,
+              131.1475
+            ],
+            [
+              0.94,
+              133.3333
+            ],
+            [
+              0.96,
+              131.1475
+            ],
+            [
+              0.98,
+              133.3333
+            ],
+            [
+              1.0,
+              140.3509
+            ],
+            [
+              1.02,
+              145.4545
+            ],
+            [
+              1.04,
+              148.1481
+            ],
+            [
+              1.06,
+              145.4545
+            ],
+            [
+              1.08,
+              131.1475
+            ],
+            [
+              1.1,
+              126.9841
+            ],
+            [
+              1.18,
+              131.1475
+            ],
+            [
+              1.22,
+              347.8261
+            ],
+            [
+              1.24,
+              380.9524
+            ],
+            [
+              1.26,
+              400.0
+            ],
+            [
+              1.28,
+              400.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8333,
+        "approx_words_per_second": 5.1471
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.7143,
+          "word_error_rate": 0.2857,
+          "expected_tokens": [
+            "see",
+            "you",
+            "tomorrow",
+            "at",
+            "seven",
+            "o",
+            "clock"
+          ],
+          "asr_tokens": [
+            "see",
+            "you",
+            "tomorrow",
+            "at",
+            "seven",
+            "o'clock"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "o",
+              "asr": null,
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "clock",
+              "asr": "o'clock",
+              "pos": 6
+            }
+          ],
+          "transcript": "See you tomorrow at 7 o'clock.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3279,
+              "no_speech_prob": 0.0058
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.7143,
+          "word_error_rate": 0.2857,
+          "expected_tokens": [
+            "see",
+            "you",
+            "tomorrow",
+            "at",
+            "seven",
+            "o",
+            "clock"
+          ],
+          "asr_tokens": [
+            "see",
+            "you",
+            "tomorrow",
+            "at",
+            "seven",
+            "o'clock"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "o",
+              "asr": null,
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "clock",
+              "asr": "o'clock",
+              "pos": 6
+            }
+          ],
+          "transcript": "See you tomorrow at 7 o'clock.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3858,
+              "no_speech_prob": 0.0211
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "251_4.4_normandy__01-single.wav",
+      "text": "Good morning, have you heard the news?",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.1 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "94821b2475e70f8bb8234d742643c0e1fe10276593a42eb7c1ca9458ab319efa",
+      "bytes": 110924,
+      "metrics": {
+        "duration_seconds": 2.31,
+        "active_span_seconds": 2.09,
+        "active_seconds": 1.67,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.35,
+        "interior_silences": [
+          {
+            "start": 0.57,
+            "duration": 0.35
+          },
+          {
+            "start": 1.4,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.7866,
+        "rms_dbfs": -18.0094,
+        "speech_span_rms_dbfs": -17.5748,
+        "activity_threshold_dbfs": -40.3704,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 129.2438,
+          "median": 173.913,
+          "p90": 346.3768,
+          "p90_p10_semitones": 17.067,
+          "frames": 72,
+          "contour_approx": [
+            [
+              0.08,
+              400.0
+            ],
+            [
+              0.1,
+              170.2128
+            ],
+            [
+              0.12,
+              153.8462
+            ],
+            [
+              0.14,
+              148.1481
+            ],
+            [
+              0.16,
+              156.8627
+            ],
+            [
+              0.18,
+              166.6667
+            ],
+            [
+              0.2,
+              190.4762
+            ],
+            [
+              0.22,
+              205.1282
+            ],
+            [
+              0.24,
+              235.2941
+            ],
+            [
+              0.26,
+              285.7143
+            ],
+            [
+              0.28,
+              320.0
+            ],
+            [
+              0.3,
+              347.8261
+            ],
+            [
+              0.32,
+              380.9524
+            ],
+            [
+              0.34,
+              380.9524
+            ],
+            [
+              0.36,
+              363.6364
+            ],
+            [
+              0.38,
+              242.4242
+            ],
+            [
+              0.42,
+              123.0769
+            ],
+            [
+              0.44,
+              111.1111
+            ],
+            [
+              0.46,
+              105.2632
+            ],
+            [
+              0.48,
+              108.1081
+            ],
+            [
+              0.5,
+              106.6667
+            ],
+            [
+              0.52,
+              108.1081
+            ],
+            [
+              0.54,
+              103.8961
+            ],
+            [
+              0.92,
+              444.4444
+            ],
+            [
+              0.98,
+              333.3333
+            ],
+            [
+              1.02,
+              173.913
+            ],
+            [
+              1.04,
+              170.2128
+            ],
+            [
+              1.06,
+              163.2653
+            ],
+            [
+              1.08,
+              148.1481
+            ],
+            [
+              1.1,
+              153.8462
+            ],
+            [
+              1.12,
+              173.913
+            ],
+            [
+              1.14,
+              173.913
+            ],
+            [
+              1.16,
+              177.7778
+            ],
+            [
+              1.18,
+              186.0465
+            ],
+            [
+              1.2,
+              190.4762
+            ],
+            [
+              1.22,
+              195.122
+            ],
+            [
+              1.24,
+              200.0
+            ],
+            [
+              1.26,
+              205.1282
+            ],
+            [
+              1.28,
+              210.5263
+            ],
+            [
+              1.3,
+              210.5263
+            ],
+            [
+              1.32,
+              205.1282
+            ],
+            [
+              1.34,
+              200.0
+            ],
+            [
+              1.36,
+              190.4762
+            ],
+            [
+              1.38,
+              250.0
+            ],
+            [
+              1.46,
+              444.4444
+            ],
+            [
+              1.48,
+              142.8571
+            ],
+            [
+              1.54,
+              163.2653
+            ],
+            [
+              1.56,
+              163.2653
+            ],
+            [
+              1.58,
+              163.2653
+            ],
+            [
+              1.6,
+              166.6667
+            ],
+            [
+              1.62,
+              166.6667
+            ],
+            [
+              1.64,
+              160.0
+            ],
+            [
+              1.66,
+              160.0
+            ],
+            [
+              1.68,
+              163.2653
+            ],
+            [
+              1.7,
+              166.6667
+            ],
+            [
+              1.72,
+              160.0
+            ],
+            [
+              1.74,
+              148.1481
+            ],
+            [
+              1.76,
+              145.4545
+            ],
+            [
+              1.78,
+              137.931
+            ],
+            [
+              1.8,
+              135.5932
+            ],
+            [
+              1.82,
+              131.1475
+            ],
+            [
+              1.84,
+              129.0323
+            ],
+            [
+              1.86,
+              131.1475
+            ],
+            [
+              1.88,
+              145.4545
+            ],
+            [
+              1.9,
+              173.913
+            ],
+            [
+              1.92,
+              222.2222
+            ],
+            [
+              1.94,
+              275.8621
+            ],
+            [
+              1.96,
+              320.0
+            ],
+            [
+              1.98,
+              333.3333
+            ],
+            [
+              2.0,
+              347.8261
+            ],
+            [
+              2.02,
+              333.3333
+            ],
+            [
+              2.08,
+              195.122
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8889,
+        "approx_words_per_second": 3.3493
+      },
+      "context_review_markers": [
+        "question/reaction"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "morning",
+            "have",
+            "you",
+            "heard",
+            "the",
+            "news"
+          ],
+          "asr_tokens": [
+            "good",
+            "morning",
+            "have",
+            "you",
+            "heard",
+            "the",
+            "news"
+          ],
+          "differences": [],
+          "transcript": "Good morning. Have you heard the news?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.24,
+              "avg_logprob": -0.2876,
+              "no_speech_prob": 0.0036
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "good",
+            "morning",
+            "have",
+            "you",
+            "heard",
+            "the",
+            "news"
+          ],
+          "asr_tokens": [
+            "good",
+            "morning",
+            "have",
+            "you",
+            "heard",
+            "the",
+            "news"
+          ],
+          "differences": [],
+          "transcript": "Good morning. Have you heard the news?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.24,
+              "avg_logprob": -0.4079,
+              "no_speech_prob": 0.0284
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "251_4.4_normandy__02-single.wav",
+      "text": "Our forces have landed in Normandy.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [],
+      "sha256": "495c7fbe13624caa569f1eb59ab44e746a159e938b87d64cc33e1ba67e1004d3",
+      "bytes": 125324,
+      "metrics": {
+        "duration_seconds": 2.61,
+        "active_span_seconds": 2.31,
+        "active_seconds": 2.22,
+        "lead_seconds": 0.15,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.07,
+        "interior_silences": [
+          {
+            "start": 1.72,
+            "duration": 0.07
+          },
+          {
+            "start": 1.02,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.7775,
+        "rms_dbfs": -18.2517,
+        "speech_span_rms_dbfs": -17.7215,
+        "activity_threshold_dbfs": -41.4045,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 96.9733,
+          "median": 160.0,
+          "p90": 202.5641,
+          "p90_p10_semitones": 12.7526,
+          "frames": 86,
+          "contour_approx": [
+            [
+              0.22,
+              170.2128
+            ],
+            [
+              0.26,
+              195.122
+            ],
+            [
+              0.3,
+              216.2162
+            ],
+            [
+              0.34,
+              222.2222
+            ],
+            [
+              0.38,
+              195.122
+            ],
+            [
+              0.52,
+              177.7778
+            ],
+            [
+              0.56,
+              186.0465
+            ],
+            [
+              0.6,
+              181.8182
+            ],
+            [
+              0.64,
+              163.2653
+            ],
+            [
+              0.78,
+              190.4762
+            ],
+            [
+              0.82,
+              186.0465
+            ],
+            [
+              0.86,
+              190.4762
+            ],
+            [
+              0.9,
+              186.0465
+            ],
+            [
+              1.08,
+              115.942
+            ],
+            [
+              1.12,
+              96.3855
+            ],
+            [
+              1.16,
+              83.3333
+            ],
+            [
+              1.2,
+              97.561
+            ],
+            [
+              1.24,
+              101.2658
+            ],
+            [
+              1.28,
+              117.6471
+            ],
+            [
+              1.32,
+              137.931
+            ],
+            [
+              1.36,
+              156.8627
+            ],
+            [
+              1.4,
+              166.6667
+            ],
+            [
+              1.44,
+              173.913
+            ],
+            [
+              1.48,
+              170.2128
+            ],
+            [
+              1.52,
+              160.0
+            ],
+            [
+              1.56,
+              166.6667
+            ],
+            [
+              1.6,
+              166.6667
+            ],
+            [
+              1.64,
+              145.4545
+            ],
+            [
+              1.68,
+              296.2963
+            ],
+            [
+              1.78,
+              173.913
+            ],
+            [
+              1.82,
+              153.8462
+            ],
+            [
+              1.86,
+              153.8462
+            ],
+            [
+              1.9,
+              148.1481
+            ],
+            [
+              1.94,
+              133.3333
+            ],
+            [
+              1.98,
+              125.0
+            ],
+            [
+              2.02,
+              106.6667
+            ],
+            [
+              2.06,
+              105.2632
+            ],
+            [
+              2.1,
+              101.2658
+            ],
+            [
+              2.14,
+              98.7654
+            ],
+            [
+              2.18,
+              95.2381
+            ],
+            [
+              2.22,
+              87.9121
+            ],
+            [
+              2.26,
+              76.9231
+            ],
+            [
+              2.32,
+              69.5652
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8269,
+        "approx_words_per_second": 2.5974
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "our",
+            "forces",
+            "have",
+            "landed",
+            "in",
+            "normandy"
+          ],
+          "asr_tokens": [
+            "our",
+            "forces",
+            "have",
+            "landed",
+            "in",
+            "normandy"
+          ],
+          "differences": [],
+          "transcript": "Our forces have landed in Normandy.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.4,
+              "avg_logprob": -0.3498,
+              "no_speech_prob": 0.0024
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "our",
+            "forces",
+            "have",
+            "landed",
+            "in",
+            "normandy"
+          ],
+          "asr_tokens": [
+            "our",
+            "forces",
+            "have",
+            "landed",
+            "in",
+            "normandy"
+          ],
+          "differences": [],
+          "transcript": "Our forces have landed in Normandy.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.56,
+              "avg_logprob": -0.363,
+              "no_speech_prob": 0.0421
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "251_4.4_normandy__03-single.wav",
+      "text": "That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.0 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "af018d3409a05d108513f4237b0649f01f85c1918a506e181b8b9f20056900e9",
+      "bytes": 309644,
+      "metrics": {
+        "duration_seconds": 6.45,
+        "active_span_seconds": 6.18,
+        "active_seconds": 5.02,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.54,
+        "interior_silences": [
+          {
+            "start": 1.55,
+            "duration": 0.54
+          },
+          {
+            "start": 4.6,
+            "duration": 0.24
+          },
+          {
+            "start": 4.96,
+            "duration": 0.21
+          },
+          {
+            "start": 0.46,
+            "duration": 0.09
+          },
+          {
+            "start": 3.04,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.472,
+        "rms_dbfs": -18.5915,
+        "speech_span_rms_dbfs": -18.4059,
+        "activity_threshold_dbfs": -40.4349,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 86.863,
+          "median": 158.4314,
+          "p90": 275.8621,
+          "p90_p10_semitones": 20.0056,
+          "frames": 170,
+          "contour_approx": [
+            [
+              0.08,
+              421.0526
+            ],
+            [
+              0.18,
+              222.2222
+            ],
+            [
+              0.54,
+              133.3333
+            ],
+            [
+              0.62,
+              195.122
+            ],
+            [
+              0.7,
+              200.0
+            ],
+            [
+              0.8,
+              216.2162
+            ],
+            [
+              0.88,
+              275.8621
+            ],
+            [
+              0.98,
+              114.2857
+            ],
+            [
+              1.18,
+              153.8462
+            ],
+            [
+              1.26,
+              156.8627
+            ],
+            [
+              2.16,
+              421.0526
+            ],
+            [
+              2.28,
+              115.942
+            ],
+            [
+              2.5,
+              140.3509
+            ],
+            [
+              2.58,
+              173.913
+            ],
+            [
+              2.66,
+              153.8462
+            ],
+            [
+              2.74,
+              163.2653
+            ],
+            [
+              2.82,
+              163.2653
+            ],
+            [
+              2.9,
+              150.9434
+            ],
+            [
+              2.98,
+              115.942
+            ],
+            [
+              3.12,
+              444.4444
+            ],
+            [
+              3.22,
+              153.8462
+            ],
+            [
+              3.42,
+              137.931
+            ],
+            [
+              3.5,
+              97.561
+            ],
+            [
+              3.58,
+              85.1064
+            ],
+            [
+              3.92,
+              101.2658
+            ],
+            [
+              4.0,
+              160.0
+            ],
+            [
+              4.08,
+              163.2653
+            ],
+            [
+              4.16,
+              177.7778
+            ],
+            [
+              4.24,
+              181.8182
+            ],
+            [
+              4.32,
+              166.6667
+            ],
+            [
+              4.4,
+              177.7778
+            ],
+            [
+              4.48,
+              216.2162
+            ],
+            [
+              4.56,
+              228.5714
+            ],
+            [
+              4.88,
+              129.0323
+            ],
+            [
+              5.18,
+              444.4444
+            ],
+            [
+              5.28,
+              95.2381
+            ],
+            [
+              5.42,
+              80.8081
+            ],
+            [
+              5.5,
+              190.4762
+            ],
+            [
+              5.6,
+              131.1475
+            ],
+            [
+              5.68,
+              114.2857
+            ],
+            [
+              5.76,
+              86.9565
+            ],
+            [
+              5.84,
+              79.2079
+            ],
+            [
+              5.94,
+              76.9231
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7424,
+        "approx_words_per_second": 3.3981
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "that",
+            "is",
+            "wonderful",
+            "news",
+            "it",
+            "is",
+            "no",
+            "longer",
+            "a",
+            "question",
+            "of",
+            "whether",
+            "we",
+            "will",
+            "win",
+            "but",
+            "of",
+            "when",
+            "we",
+            "will",
+            "win"
+          ],
+          "asr_tokens": [
+            "that",
+            "is",
+            "wonderful",
+            "news",
+            "it",
+            "is",
+            "no",
+            "longer",
+            "a",
+            "question",
+            "of",
+            "whether",
+            "we",
+            "will",
+            "win",
+            "but",
+            "of",
+            "when",
+            "we",
+            "will",
+            "win"
+          ],
+          "differences": [],
+          "transcript": "That's wonderful news. It's no longer a question of whether we'll win, but of when we'll win.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.24,
+              "avg_logprob": -0.2297,
+              "no_speech_prob": 0.0053
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "that",
+            "is",
+            "wonderful",
+            "news",
+            "it",
+            "is",
+            "no",
+            "longer",
+            "a",
+            "question",
+            "of",
+            "whether",
+            "we",
+            "will",
+            "win",
+            "but",
+            "of",
+            "when",
+            "we",
+            "will",
+            "win"
+          ],
+          "asr_tokens": [
+            "that",
+            "is",
+            "wonderful",
+            "news",
+            "it",
+            "is",
+            "no",
+            "longer",
+            "a",
+            "question",
+            "of",
+            "whether",
+            "we",
+            "will",
+            "win",
+            "but",
+            "of",
+            "when",
+            "we",
+            "will",
+            "win"
+          ],
+          "differences": [],
+          "transcript": "That's wonderful news. It's no longer a question of whether we'll win, but of when we'll win.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.4,
+              "avg_logprob": -0.2552,
+              "no_speech_prob": 0.0385
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "251_4.4_normandy__04-single.wav",
+      "text": "But that doesn't make our project unnecessary.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [],
+      "sha256": "e0a3511f86a50e51d208215e27421b77c5690c6519520d3223e95d0f9263217e",
+      "bytes": 133004,
+      "metrics": {
+        "duration_seconds": 2.77,
+        "active_span_seconds": 2.42,
+        "active_seconds": 2.15,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.26,
+        "longest_interior_silence_seconds": 0.07,
+        "interior_silences": [
+          {
+            "start": 0.92,
+            "duration": 0.07
+          },
+          {
+            "start": 1.55,
+            "duration": 0.07
+          },
+          {
+            "start": 1.67,
+            "duration": 0.05
+          },
+          {
+            "start": 0.32,
+            "duration": 0.04
+          },
+          {
+            "start": 0.75,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.2115,
+        "rms_dbfs": -19.1129,
+        "speech_span_rms_dbfs": -18.5265,
+        "activity_threshold_dbfs": -41.7309,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 109.589,
+          "median": 177.7778,
+          "p90": 258.0645,
+          "p90_p10_semitones": 14.8275,
+          "frames": 61,
+          "contour_approx": [
+            [
+              0.12,
+              121.2121
+            ],
+            [
+              0.16,
+              200.0
+            ],
+            [
+              0.22,
+              153.8462
+            ],
+            [
+              0.24,
+              153.8462
+            ],
+            [
+              0.28,
+              177.7778
+            ],
+            [
+              0.36,
+              228.5714
+            ],
+            [
+              0.38,
+              228.5714
+            ],
+            [
+              0.4,
+              228.5714
+            ],
+            [
+              0.42,
+              228.5714
+            ],
+            [
+              0.44,
+              222.2222
+            ],
+            [
+              0.46,
+              210.5263
+            ],
+            [
+              0.48,
+              222.2222
+            ],
+            [
+              0.5,
+              222.2222
+            ],
+            [
+              0.52,
+              216.2162
+            ],
+            [
+              0.54,
+              181.8182
+            ],
+            [
+              0.56,
+              148.1481
+            ],
+            [
+              0.58,
+              129.0323
+            ],
+            [
+              0.6,
+              114.2857
+            ],
+            [
+              0.62,
+              235.2941
+            ],
+            [
+              0.64,
+              117.6471
+            ],
+            [
+              0.66,
+              115.942
+            ],
+            [
+              0.68,
+              119.403
+            ],
+            [
+              0.7,
+              115.942
+            ],
+            [
+              0.76,
+              400.0
+            ],
+            [
+              0.8,
+              133.3333
+            ],
+            [
+              0.84,
+              285.7143
+            ],
+            [
+              0.86,
+              105.2632
+            ],
+            [
+              1.04,
+              333.3333
+            ],
+            [
+              1.06,
+              363.6364
+            ],
+            [
+              1.08,
+              181.8182
+            ],
+            [
+              1.1,
+              177.7778
+            ],
+            [
+              1.14,
+              119.403
+            ],
+            [
+              1.16,
+              126.9841
+            ],
+            [
+              1.2,
+              150.9434
+            ],
+            [
+              1.22,
+              166.6667
+            ],
+            [
+              1.24,
+              177.7778
+            ],
+            [
+              1.26,
+              181.8182
+            ],
+            [
+              1.28,
+              166.6667
+            ],
+            [
+              1.3,
+              140.3509
+            ],
+            [
+              1.32,
+              111.1111
+            ],
+            [
+              1.44,
+              285.7143
+            ],
+            [
+              1.46,
+              285.7143
+            ],
+            [
+              1.76,
+              103.8961
+            ],
+            [
+              1.78,
+              105.2632
+            ],
+            [
+              1.8,
+              105.2632
+            ],
+            [
+              1.82,
+              210.5263
+            ],
+            [
+              1.84,
+              205.1282
+            ],
+            [
+              1.86,
+              200.0
+            ],
+            [
+              1.88,
+              98.7654
+            ],
+            [
+              1.9,
+              195.122
+            ],
+            [
+              1.92,
+              109.589
+            ],
+            [
+              1.98,
+              173.913
+            ],
+            [
+              2.0,
+              177.7778
+            ],
+            [
+              2.02,
+              181.8182
+            ],
+            [
+              2.12,
+              123.0769
+            ],
+            [
+              2.14,
+              105.2632
+            ],
+            [
+              2.28,
+              228.5714
+            ],
+            [
+              2.3,
+              258.0645
+            ],
+            [
+              2.32,
+              258.0645
+            ],
+            [
+              2.34,
+              250.0
+            ],
+            [
+              2.44,
+              242.4242
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.604,
+        "approx_words_per_second": 3.3058
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "but",
+            "that",
+            "does",
+            "not",
+            "make",
+            "our",
+            "project",
+            "unnecessary"
+          ],
+          "asr_tokens": [
+            "but",
+            "that",
+            "does",
+            "not",
+            "make",
+            "our",
+            "project",
+            "unnecessary"
+          ],
+          "differences": [],
+          "transcript": "But that doesn't make our project unnecessary.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.6,
+              "avg_logprob": -0.2854,
+              "no_speech_prob": 0.0013
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "but",
+            "that",
+            "does",
+            "not",
+            "make",
+            "our",
+            "project",
+            "unnecessary"
+          ],
+          "asr_tokens": [
+            "but",
+            "that",
+            "does",
+            "not",
+            "make",
+            "our",
+            "project",
+            "unnecessary"
+          ],
+          "differences": [],
+          "transcript": "But that doesn't make our project unnecessary.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.3477,
+              "no_speech_prob": 0.0113
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "251_4.4_normandy__05-single.wav",
+      "text": "On the contrary, it's only more urgent.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [],
+      "sha256": "4a428f4c2800b2cf59f9e38946b4e93d933172b2cc48b4d57218f8e0b09835f0",
+      "bytes": 135884,
+      "metrics": {
+        "duration_seconds": 2.83,
+        "active_span_seconds": 2.61,
+        "active_seconds": 2.39,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.12,
+        "longest_interior_silence_seconds": 0.12,
+        "interior_silences": [
+          {
+            "start": 1.24,
+            "duration": 0.12
+          },
+          {
+            "start": 1.03,
+            "duration": 0.04
+          },
+          {
+            "start": 2.6,
+            "duration": 0.03
+          },
+          {
+            "start": 0.31,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.6592,
+        "rms_dbfs": -19.6943,
+        "speech_span_rms_dbfs": -19.3429,
+        "activity_threshold_dbfs": -43.209,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 114.309,
+          "median": 150.9434,
+          "p90": 266.9633,
+          "p90_p10_semitones": 14.6844,
+          "frames": 86,
+          "contour_approx": [
+            [
+              0.1,
+              275.8621
+            ],
+            [
+              0.14,
+              145.4545
+            ],
+            [
+              0.18,
+              153.8462
+            ],
+            [
+              0.22,
+              156.8627
+            ],
+            [
+              0.26,
+              129.0323
+            ],
+            [
+              0.3,
+              444.4444
+            ],
+            [
+              0.42,
+              160.0
+            ],
+            [
+              0.46,
+              380.9524
+            ],
+            [
+              0.5,
+              177.7778
+            ],
+            [
+              0.54,
+              166.6667
+            ],
+            [
+              0.68,
+              444.4444
+            ],
+            [
+              0.74,
+              91.954
+            ],
+            [
+              0.78,
+              85.1064
+            ],
+            [
+              0.84,
+              421.0526
+            ],
+            [
+              0.88,
+              421.0526
+            ],
+            [
+              1.06,
+              235.2941
+            ],
+            [
+              1.1,
+              125.0
+            ],
+            [
+              1.14,
+              106.6667
+            ],
+            [
+              1.22,
+              444.4444
+            ],
+            [
+              1.38,
+              258.0645
+            ],
+            [
+              1.42,
+              153.8462
+            ],
+            [
+              1.46,
+              177.7778
+            ],
+            [
+              1.5,
+              190.4762
+            ],
+            [
+              1.54,
+              195.122
+            ],
+            [
+              1.58,
+              195.122
+            ],
+            [
+              1.62,
+              186.0465
+            ],
+            [
+              1.66,
+              177.7778
+            ],
+            [
+              1.7,
+              163.2653
+            ],
+            [
+              1.74,
+              137.931
+            ],
+            [
+              1.78,
+              119.403
+            ],
+            [
+              1.82,
+              115.942
+            ],
+            [
+              1.86,
+              119.403
+            ],
+            [
+              1.9,
+              131.1475
+            ],
+            [
+              1.94,
+              129.0323
+            ],
+            [
+              1.98,
+              137.931
+            ],
+            [
+              2.02,
+              145.4545
+            ],
+            [
+              2.06,
+              148.1481
+            ],
+            [
+              2.1,
+              148.1481
+            ],
+            [
+              2.26,
+              133.3333
+            ],
+            [
+              2.3,
+              150.9434
+            ],
+            [
+              2.34,
+              156.8627
+            ],
+            [
+              2.38,
+              135.5932
+            ],
+            [
+              2.48,
+              91.954
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7107,
+        "approx_words_per_second": 3.0651
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "on",
+            "the",
+            "contrary",
+            "it",
+            "is",
+            "only",
+            "more",
+            "urgent"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "contrary",
+            "it",
+            "is",
+            "only",
+            "more",
+            "urgent"
+          ],
+          "differences": [],
+          "transcript": "On the contrary, it's only more urgent.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.64,
+              "avg_logprob": -0.2466,
+              "no_speech_prob": 0.0037
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "on",
+            "the",
+            "contrary",
+            "it",
+            "is",
+            "only",
+            "more",
+            "urgent"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "contrary",
+            "it",
+            "is",
+            "only",
+            "more",
+            "urgent"
+          ],
+          "differences": [],
+          "transcript": "On the contrary, it's only more urgent.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.8,
+              "avg_logprob": -0.2856,
+              "no_speech_prob": 0.0293
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "251_4.4_normandy__06-single.wav",
+      "text": "In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [],
+      "sha256": "8a6be176c46f6159c835ddf0f78793ac86b1aeb99b4ad2082150a856df46bc68",
+      "bytes": 270284,
+      "metrics": {
+        "duration_seconds": 5.63,
+        "active_span_seconds": 5.2,
+        "active_seconds": 4.25,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.34,
+        "longest_interior_silence_seconds": 0.49,
+        "interior_silences": [
+          {
+            "start": 3.41,
+            "duration": 0.49
+          },
+          {
+            "start": 1.5,
+            "duration": 0.23
+          },
+          {
+            "start": 3.26,
+            "duration": 0.07
+          },
+          {
+            "start": 4.52,
+            "duration": 0.05
+          },
+          {
+            "start": 3.01,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -3.936,
+        "rms_dbfs": -21.7363,
+        "speech_span_rms_dbfs": -21.3913,
+        "activity_threshold_dbfs": -43.544,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 80.0,
+          "median": 101.2658,
+          "p90": 176.6184,
+          "p90_p10_semitones": 13.7108,
+          "frames": 154,
+          "contour_approx": [
+            [
+              0.08,
+              153.8462
+            ],
+            [
+              0.14,
+              153.8462
+            ],
+            [
+              0.2,
+              160.0
+            ],
+            [
+              0.26,
+              177.7778
+            ],
+            [
+              0.32,
+              166.6667
+            ],
+            [
+              0.38,
+              148.1481
+            ],
+            [
+              0.44,
+              242.4242
+            ],
+            [
+              0.5,
+              87.9121
+            ],
+            [
+              0.56,
+              117.6471
+            ],
+            [
+              0.62,
+              129.0323
+            ],
+            [
+              0.68,
+              135.5932
+            ],
+            [
+              0.78,
+              112.6761
+            ],
+            [
+              0.84,
+              103.8961
+            ],
+            [
+              0.9,
+              100.0
+            ],
+            [
+              0.96,
+              89.8876
+            ],
+            [
+              1.26,
+              363.6364
+            ],
+            [
+              1.84,
+              114.2857
+            ],
+            [
+              1.9,
+              101.2658
+            ],
+            [
+              1.96,
+              106.6667
+            ],
+            [
+              2.04,
+              84.2105
+            ],
+            [
+              2.1,
+              98.7654
+            ],
+            [
+              2.16,
+              89.8876
+            ],
+            [
+              2.22,
+              94.1176
+            ],
+            [
+              2.3,
+              77.6699
+            ],
+            [
+              2.38,
+              91.954
+            ],
+            [
+              2.46,
+              400.0
+            ],
+            [
+              2.56,
+              96.3855
+            ],
+            [
+              2.62,
+              88.8889
+            ],
+            [
+              2.68,
+              80.0
+            ],
+            [
+              2.74,
+              83.3333
+            ],
+            [
+              2.8,
+              79.2079
+            ],
+            [
+              2.94,
+              86.9565
+            ],
+            [
+              3.14,
+              444.4444
+            ],
+            [
+              3.36,
+              380.9524
+            ],
+            [
+              3.92,
+              102.5641
+            ],
+            [
+              4.0,
+              121.2121
+            ],
+            [
+              4.06,
+              125.0
+            ],
+            [
+              4.12,
+              123.0769
+            ],
+            [
+              4.18,
+              117.6471
+            ],
+            [
+              4.24,
+              100.0
+            ],
+            [
+              4.3,
+              87.9121
+            ],
+            [
+              4.36,
+              101.2658
+            ],
+            [
+              4.42,
+              89.8876
+            ],
+            [
+              4.56,
+              101.2658
+            ],
+            [
+              4.62,
+              421.0526
+            ],
+            [
+              4.78,
+              75.4717
+            ],
+            [
+              4.84,
+              81.6327
+            ],
+            [
+              4.9,
+              80.0
+            ],
+            [
+              4.96,
+              81.6327
+            ],
+            [
+              5.02,
+              78.4314
+            ],
+            [
+              5.08,
+              72.7273
+            ],
+            [
+              5.14,
+              421.0526
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7857,
+        "approx_words_per_second": 3.4615
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "in",
+            "the",
+            "invasion",
+            "itself",
+            "thousands",
+            "of",
+            "our",
+            "soldiers",
+            "were",
+            "killed",
+            "we",
+            "do",
+            "not",
+            "know",
+            "exactly",
+            "how",
+            "many",
+            "yet"
+          ],
+          "asr_tokens": [
+            "in",
+            "the",
+            "invasion",
+            "itself",
+            "thousands",
+            "of",
+            "our",
+            "soldiers",
+            "were",
+            "killed",
+            "we",
+            "do",
+            "not",
+            "know",
+            "exactly",
+            "how",
+            "many",
+            "yet"
+          ],
+          "differences": [],
+          "transcript": "In the invasion itself, thousands of our soldiers were killed. We don't know exactly how many yet.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.84,
+              "avg_logprob": -0.2025,
+              "no_speech_prob": 0.0013
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "in",
+            "the",
+            "invasion",
+            "itself",
+            "thousands",
+            "of",
+            "our",
+            "soldiers",
+            "were",
+            "killed",
+            "we",
+            "do",
+            "not",
+            "know",
+            "exactly",
+            "how",
+            "many",
+            "yet"
+          ],
+          "asr_tokens": [
+            "in",
+            "the",
+            "invasion",
+            "itself",
+            "thousands",
+            "of",
+            "our",
+            "soldiers",
+            "were",
+            "killed",
+            "we",
+            "do",
+            "not",
+            "know",
+            "exactly",
+            "how",
+            "many",
+            "yet"
+          ],
+          "differences": [],
+          "transcript": "In the invasion itself, thousands of our soldiers were killed. We don't know exactly how many yet.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.8,
+              "avg_logprob": -0.2332,
+              "no_speech_prob": 0.0125
+            },
+            {
+              "start": 3.8,
+              "end": 5.5,
+              "avg_logprob": -0.2332,
+              "no_speech_prob": 0.0125
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "251_4.4_normandy__07-single.wav",
+      "text": "Every day, many thousands of people are killed.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [],
+      "sha256": "3d388c9c82a645c0fa72080c4b78045e48759b540e5c015b10b7b1271044fa94",
+      "bytes": 190124,
+      "metrics": {
+        "duration_seconds": 3.96,
+        "active_span_seconds": 3.69,
+        "active_seconds": 3.06,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.21,
+        "interior_silences": [
+          {
+            "start": 1.02,
+            "duration": 0.21
+          },
+          {
+            "start": 2.99,
+            "duration": 0.16
+          },
+          {
+            "start": 2.43,
+            "duration": 0.08
+          },
+          {
+            "start": 3.27,
+            "duration": 0.07
+          },
+          {
+            "start": 2.7,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -3.6324,
+        "rms_dbfs": -21.4822,
+        "speech_span_rms_dbfs": -21.1755,
+        "activity_threshold_dbfs": -43.3664,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 76.1905,
+          "median": 106.6667,
+          "p90": 135.5932,
+          "p90_p10_semitones": 9.9792,
+          "frames": 124,
+          "contour_approx": [
+            [
+              0.1,
+              114.2857
+            ],
+            [
+              0.16,
+              135.5932
+            ],
+            [
+              0.22,
+              133.3333
+            ],
+            [
+              0.28,
+              135.5932
+            ],
+            [
+              0.34,
+              153.8462
+            ],
+            [
+              0.4,
+              150.9434
+            ],
+            [
+              0.46,
+              112.6761
+            ],
+            [
+              0.56,
+              117.6471
+            ],
+            [
+              0.62,
+              97.561
+            ],
+            [
+              0.68,
+              83.3333
+            ],
+            [
+              0.74,
+              79.2079
+            ],
+            [
+              0.8,
+              76.9231
+            ],
+            [
+              0.86,
+              78.4314
+            ],
+            [
+              0.92,
+              77.6699
+            ],
+            [
+              0.98,
+              74.0741
+            ],
+            [
+              1.26,
+              114.2857
+            ],
+            [
+              1.32,
+              111.1111
+            ],
+            [
+              1.38,
+              119.403
+            ],
+            [
+              1.44,
+              125.0
+            ],
+            [
+              1.5,
+              121.2121
+            ],
+            [
+              1.56,
+              121.2121
+            ],
+            [
+              1.62,
+              108.1081
+            ],
+            [
+              1.84,
+              117.6471
+            ],
+            [
+              1.9,
+              126.9841
+            ],
+            [
+              1.96,
+              125.0
+            ],
+            [
+              2.02,
+              112.6761
+            ],
+            [
+              2.1,
+              102.5641
+            ],
+            [
+              2.16,
+              105.2632
+            ],
+            [
+              2.22,
+              100.0
+            ],
+            [
+              2.28,
+              109.589
+            ],
+            [
+              2.34,
+              102.5641
+            ],
+            [
+              2.58,
+              131.1475
+            ],
+            [
+              2.64,
+              106.6667
+            ],
+            [
+              2.82,
+              70.1754
+            ],
+            [
+              2.92,
+              69.5652
+            ],
+            [
+              3.2,
+              93.0233
+            ],
+            [
+              3.42,
+              106.6667
+            ],
+            [
+              3.48,
+              80.8081
+            ],
+            [
+              3.54,
+              73.3945
+            ],
+            [
+              3.6,
+              74.0741
+            ],
+            [
+              3.66,
+              95.2381
+            ],
+            [
+              3.74,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8158,
+        "approx_words_per_second": 2.168
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "every",
+            "day",
+            "many",
+            "thousands",
+            "of",
+            "people",
+            "are",
+            "killed"
+          ],
+          "asr_tokens": [
+            "every",
+            "day",
+            "many",
+            "thousands",
+            "of",
+            "people",
+            "are",
+            "killed"
+          ],
+          "differences": [],
+          "transcript": "Every day, many thousands of people are killed.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.2592,
+              "no_speech_prob": 0.0029
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "every",
+            "day",
+            "many",
+            "thousands",
+            "of",
+            "people",
+            "are",
+            "killed"
+          ],
+          "asr_tokens": [
+            "every",
+            "day",
+            "many",
+            "thousands",
+            "of",
+            "people",
+            "are",
+            "killed"
+          ],
+          "differences": [],
+          "transcript": "Every day, many thousands of people are killed.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.2957,
+              "no_speech_prob": 0.0438
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "251_4.4_normandy__08-single.wav",
+      "text": "The sooner we finish, the more people we'll save.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "251_4.4_normandy"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The sooner we finish, the more people will save.'. Expected: \"The sooner we finish, the more people we'll save.\". Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "9869fa6ff1cebbe8758dfba90303a3c207329b734961c11116e3925248d39589",
+      "bytes": 163244,
+      "metrics": {
+        "duration_seconds": 3.4,
+        "active_span_seconds": 3.16,
+        "active_seconds": 2.65,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.3,
+        "interior_silences": [
+          {
+            "start": 1.28,
+            "duration": 0.3
+          },
+          {
+            "start": 2.51,
+            "duration": 0.1
+          },
+          {
+            "start": 2.01,
+            "duration": 0.05
+          },
+          {
+            "start": 3.13,
+            "duration": 0.03
+          },
+          {
+            "start": 0.11,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.2567,
+        "rms_dbfs": -16.3372,
+        "speech_span_rms_dbfs": -16.0194,
+        "activity_threshold_dbfs": -38.5378,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 105.8246,
+          "median": 177.7778,
+          "p90": 235.2941,
+          "p90_p10_semitones": 13.8335,
+          "frames": 85,
+          "contour_approx": [
+            [
+              0.14,
+              126.9841
+            ],
+            [
+              0.18,
+              105.2632
+            ],
+            [
+              0.36,
+              173.913
+            ],
+            [
+              0.4,
+              205.1282
+            ],
+            [
+              0.44,
+              222.2222
+            ],
+            [
+              0.48,
+              235.2941
+            ],
+            [
+              0.52,
+              228.5714
+            ],
+            [
+              0.56,
+              205.1282
+            ],
+            [
+              0.6,
+              195.122
+            ],
+            [
+              0.64,
+              210.5263
+            ],
+            [
+              0.68,
+              200.0
+            ],
+            [
+              0.72,
+              160.0
+            ],
+            [
+              0.9,
+              156.8627
+            ],
+            [
+              0.94,
+              131.1475
+            ],
+            [
+              0.98,
+              266.6667
+            ],
+            [
+              1.02,
+              129.0323
+            ],
+            [
+              1.06,
+              129.0323
+            ],
+            [
+              1.58,
+              129.0323
+            ],
+            [
+              1.62,
+              109.589
+            ],
+            [
+              1.66,
+              108.1081
+            ],
+            [
+              1.7,
+              106.6667
+            ],
+            [
+              1.74,
+              111.1111
+            ],
+            [
+              1.78,
+              119.403
+            ],
+            [
+              1.82,
+              135.5932
+            ],
+            [
+              1.86,
+              170.2128
+            ],
+            [
+              1.9,
+              190.4762
+            ],
+            [
+              1.94,
+              195.122
+            ],
+            [
+              2.04,
+              333.3333
+            ],
+            [
+              2.16,
+              228.5714
+            ],
+            [
+              2.2,
+              186.0465
+            ],
+            [
+              2.24,
+              173.913
+            ],
+            [
+              2.28,
+              181.8182
+            ],
+            [
+              2.34,
+              97.561
+            ],
+            [
+              2.38,
+              85.1064
+            ],
+            [
+              2.42,
+              82.4742
+            ],
+            [
+              2.46,
+              88.8889
+            ],
+            [
+              2.62,
+              117.6471
+            ],
+            [
+              2.66,
+              119.403
+            ],
+            [
+              2.88,
+              181.8182
+            ],
+            [
+              2.92,
+              177.7778
+            ],
+            [
+              2.96,
+              200.0
+            ],
+            [
+              3.0,
+              177.7778
+            ],
+            [
+              3.08,
+              266.6667
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7589,
+        "approx_words_per_second": 3.1646
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "will",
+            "save"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "we",
+              "asr": null,
+              "pos": 7
+            }
+          ],
+          "transcript": "The sooner we finish, the more people will save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.28,
+              "avg_logprob": -0.2725,
+              "no_speech_prob": 0.0023
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "we",
+            "will",
+            "save"
+          ],
+          "asr_tokens": [
+            "the",
+            "sooner",
+            "we",
+            "finish",
+            "the",
+            "more",
+            "people",
+            "will",
+            "save"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "we",
+              "asr": null,
+              "pos": 7
+            }
+          ],
+          "transcript": "The sooner we finish, the more people will save.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.36,
+              "avg_logprob": -0.3004,
+              "no_speech_prob": 0.0226
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "252_4.4_hungary__01-single.wav",
+      "text": "A few months ago the Nazis occupied Hungary.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "252_4.4_hungary"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 25.1 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "0bf4e9431ab30d9f56357fcf2663370f7a643161d598efc3110a42c0605d6e8f",
+      "bytes": 177644,
+      "metrics": {
+        "duration_seconds": 3.7,
+        "active_span_seconds": 3.4,
+        "active_seconds": 2.82,
+        "lead_seconds": 0.15,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.37,
+        "interior_silences": [
+          {
+            "start": 1.07,
+            "duration": 0.37
+          },
+          {
+            "start": 2.13,
+            "duration": 0.1
+          },
+          {
+            "start": 1.01,
+            "duration": 0.04
+          },
+          {
+            "start": 2.55,
+            "duration": 0.03
+          },
+          {
+            "start": 1.79,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.231,
+        "rms_dbfs": -19.4379,
+        "speech_span_rms_dbfs": -19.0708,
+        "activity_threshold_dbfs": -41.0,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 81.7168,
+          "median": 110.3501,
+          "p90": 347.8261,
+          "p90_p10_semitones": 25.0759,
+          "frames": 82,
+          "contour_approx": [
+            [
+              0.14,
+              131.1475
+            ],
+            [
+              0.18,
+              94.1176
+            ],
+            [
+              0.32,
+              150.9434
+            ],
+            [
+              0.36,
+              160.0
+            ],
+            [
+              0.4,
+              148.1481
+            ],
+            [
+              0.44,
+              135.5932
+            ],
+            [
+              0.48,
+              131.1475
+            ],
+            [
+              0.52,
+              129.0323
+            ],
+            [
+              0.56,
+              125.0
+            ],
+            [
+              0.6,
+              102.5641
+            ],
+            [
+              0.76,
+              72.0721
+            ],
+            [
+              0.82,
+              444.4444
+            ],
+            [
+              0.88,
+              320.0
+            ],
+            [
+              1.48,
+              87.9121
+            ],
+            [
+              1.52,
+              95.2381
+            ],
+            [
+              1.56,
+              97.561
+            ],
+            [
+              1.6,
+              101.2658
+            ],
+            [
+              1.64,
+              97.561
+            ],
+            [
+              1.68,
+              114.2857
+            ],
+            [
+              1.72,
+              123.0769
+            ],
+            [
+              1.76,
+              100.0
+            ],
+            [
+              1.94,
+              250.0
+            ],
+            [
+              1.98,
+              228.5714
+            ],
+            [
+              2.02,
+              103.8961
+            ],
+            [
+              2.24,
+              111.1111
+            ],
+            [
+              2.28,
+              112.6761
+            ],
+            [
+              2.32,
+              112.6761
+            ],
+            [
+              2.36,
+              101.2658
+            ],
+            [
+              2.46,
+              119.403
+            ],
+            [
+              2.52,
+              87.9121
+            ],
+            [
+              2.64,
+              83.3333
+            ],
+            [
+              2.68,
+              81.6327
+            ],
+            [
+              2.72,
+              80.0
+            ],
+            [
+              2.86,
+              76.1905
+            ],
+            [
+              3.14,
+              103.8961
+            ],
+            [
+              3.18,
+              97.561
+            ],
+            [
+              3.22,
+              86.0215
+            ],
+            [
+              3.26,
+              79.2079
+            ],
+            [
+              3.32,
+              421.0526
+            ],
+            [
+              3.44,
+              380.9524
+            ],
+            [
+              3.48,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6508,
+        "approx_words_per_second": 2.3529
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "a",
+            "few",
+            "months",
+            "ago",
+            "the",
+            "nazis",
+            "occupied",
+            "hungary"
+          ],
+          "asr_tokens": [
+            "a",
+            "few",
+            "months",
+            "ago",
+            "the",
+            "nazis",
+            "occupied",
+            "hungary"
+          ],
+          "differences": [],
+          "transcript": "A few months ago, the Nazis occupied Hungary.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.2844,
+              "no_speech_prob": 0.0017
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "a",
+            "few",
+            "months",
+            "ago",
+            "the",
+            "nazis",
+            "occupied",
+            "hungary"
+          ],
+          "asr_tokens": [
+            "a",
+            "few",
+            "months",
+            "ago",
+            "the",
+            "nazis",
+            "occupied",
+            "hungary"
+          ],
+          "differences": [],
+          "transcript": "A few months ago, the Nazis occupied Hungary.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.3206,
+              "no_speech_prob": 0.0235
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "252_4.4_hungary__02-single.wav",
+      "text": "I've lost contact with my family there.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "252_4.4_hungary"
+      ],
+      "flags": [],
+      "sha256": "710a3c4f09599dae3f147a5946824b880a22d66629a9db8bf8f6e3d68015c286",
+      "bytes": 142124,
+      "metrics": {
+        "duration_seconds": 2.96,
+        "active_span_seconds": 2.65,
+        "active_seconds": 2.48,
+        "lead_seconds": 0.11,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 1.27,
+            "duration": 0.08
+          },
+          {
+            "start": 0.62,
+            "duration": 0.05
+          },
+          {
+            "start": 1.64,
+            "duration": 0.02
+          },
+          {
+            "start": 1.0,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -3.2669,
+        "rms_dbfs": -22.2963,
+        "speech_span_rms_dbfs": -21.8161,
+        "activity_threshold_dbfs": -44.4739,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 85.5835,
+          "median": 125.0,
+          "p90": 166.6667,
+          "p90_p10_semitones": 11.5387,
+          "frames": 86,
+          "contour_approx": [
+            [
+              0.16,
+              131.1475
+            ],
+            [
+              0.2,
+              131.1475
+            ],
+            [
+              0.24,
+              133.3333
+            ],
+            [
+              0.28,
+              133.3333
+            ],
+            [
+              0.32,
+              142.8571
+            ],
+            [
+              0.36,
+              145.4545
+            ],
+            [
+              0.4,
+              137.931
+            ],
+            [
+              0.44,
+              145.4545
+            ],
+            [
+              0.48,
+              142.8571
+            ],
+            [
+              0.72,
+              266.6667
+            ],
+            [
+              0.78,
+              363.6364
+            ],
+            [
+              0.82,
+              133.3333
+            ],
+            [
+              0.86,
+              148.1481
+            ],
+            [
+              0.9,
+              166.6667
+            ],
+            [
+              0.94,
+              170.2128
+            ],
+            [
+              1.02,
+              444.4444
+            ],
+            [
+              1.14,
+              125.0
+            ],
+            [
+              1.18,
+              115.942
+            ],
+            [
+              1.22,
+              115.942
+            ],
+            [
+              1.42,
+              125.0
+            ],
+            [
+              1.46,
+              121.2121
+            ],
+            [
+              1.5,
+              111.1111
+            ],
+            [
+              1.64,
+              170.2128
+            ],
+            [
+              1.68,
+              121.2121
+            ],
+            [
+              1.72,
+              112.6761
+            ],
+            [
+              1.76,
+              112.6761
+            ],
+            [
+              1.8,
+              103.8961
+            ],
+            [
+              2.02,
+              121.2121
+            ],
+            [
+              2.06,
+              137.931
+            ],
+            [
+              2.1,
+              160.0
+            ],
+            [
+              2.14,
+              166.6667
+            ],
+            [
+              2.18,
+              150.9434
+            ],
+            [
+              2.22,
+              121.2121
+            ],
+            [
+              2.26,
+              103.8961
+            ],
+            [
+              2.3,
+              98.7654
+            ],
+            [
+              2.34,
+              90.9091
+            ],
+            [
+              2.4,
+              97.561
+            ],
+            [
+              2.48,
+              84.2105
+            ],
+            [
+              2.52,
+              83.3333
+            ],
+            [
+              2.56,
+              82.4742
+            ],
+            [
+              2.6,
+              80.0
+            ],
+            [
+              2.64,
+              83.3333
+            ],
+            [
+              2.68,
+              93.0233
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7167,
+        "approx_words_per_second": 3.0189
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "i",
+            "have",
+            "lost",
+            "contact",
+            "with",
+            "my",
+            "family",
+            "there"
+          ],
+          "asr_tokens": [
+            "i",
+            "have",
+            "lost",
+            "contact",
+            "with",
+            "my",
+            "family",
+            "there"
+          ],
+          "differences": [],
+          "transcript": "I've lost contact with my family there.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.8,
+              "avg_logprob": -0.3069,
+              "no_speech_prob": 0.0011
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "i",
+            "have",
+            "lost",
+            "contact",
+            "with",
+            "my",
+            "family",
+            "there"
+          ],
+          "asr_tokens": [
+            "i",
+            "have",
+            "lost",
+            "contact",
+            "with",
+            "my",
+            "family",
+            "there"
+          ],
+          "differences": [],
+          "transcript": "I've lost contact with my family there.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.0,
+              "avg_logprob": -0.3349,
+              "no_speech_prob": 0.0142
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "252_4.4_hungary__03-single.wav",
+      "text": "I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "252_4.4_hungary"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "047d091d2251072006654c155ac38fd0950e2ad067a5d69eb77d9ec4af583e81",
+      "bytes": 361004,
+      "metrics": {
+        "duration_seconds": 7.52,
+        "active_span_seconds": 7.15,
+        "active_seconds": 5.63,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.28,
+        "longest_interior_silence_seconds": 0.47,
+        "interior_silences": [
+          {
+            "start": 2.42,
+            "duration": 0.47
+          },
+          {
+            "start": 4.94,
+            "duration": 0.41
+          },
+          {
+            "start": 2.12,
+            "duration": 0.16
+          },
+          {
+            "start": 4.63,
+            "duration": 0.09
+          },
+          {
+            "start": 6.17,
+            "duration": 0.07
+          }
+        ],
+        "peak_dbfs": -2.7713,
+        "rms_dbfs": -20.9167,
+        "speech_span_rms_dbfs": -20.6976,
+        "activity_threshold_dbfs": -43.2145,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 106.6667,
+          "median": 133.3333,
+          "p90": 297.7667,
+          "p90_p10_semitones": 17.7729,
+          "frames": 203,
+          "contour_approx": [
+            [
+              0.08,
+              347.8261
+            ],
+            [
+              0.22,
+              163.2653
+            ],
+            [
+              0.32,
+              166.6667
+            ],
+            [
+              0.42,
+              133.3333
+            ],
+            [
+              0.52,
+              131.1475
+            ],
+            [
+              0.62,
+              115.942
+            ],
+            [
+              0.82,
+              140.3509
+            ],
+            [
+              0.92,
+              142.8571
+            ],
+            [
+              1.02,
+              114.2857
+            ],
+            [
+              1.12,
+              91.954
+            ],
+            [
+              1.24,
+              106.6667
+            ],
+            [
+              1.46,
+              117.6471
+            ],
+            [
+              1.56,
+              115.942
+            ],
+            [
+              1.66,
+              129.0323
+            ],
+            [
+              1.76,
+              101.2658
+            ],
+            [
+              2.02,
+              119.403
+            ],
+            [
+              2.92,
+              444.4444
+            ],
+            [
+              3.24,
+              307.6923
+            ],
+            [
+              3.34,
+              160.0
+            ],
+            [
+              3.44,
+              133.3333
+            ],
+            [
+              3.54,
+              115.942
+            ],
+            [
+              3.7,
+              108.1081
+            ],
+            [
+              4.0,
+              106.6667
+            ],
+            [
+              4.1,
+              142.8571
+            ],
+            [
+              4.34,
+              126.9841
+            ],
+            [
+              4.44,
+              160.0
+            ],
+            [
+              4.54,
+              195.122
+            ],
+            [
+              5.38,
+              125.0
+            ],
+            [
+              5.48,
+              125.0
+            ],
+            [
+              5.58,
+              129.0323
+            ],
+            [
+              5.68,
+              166.6667
+            ],
+            [
+              5.88,
+              150.9434
+            ],
+            [
+              6.06,
+              137.931
+            ],
+            [
+              6.26,
+              115.942
+            ],
+            [
+              6.36,
+              125.0
+            ],
+            [
+              6.46,
+              195.122
+            ],
+            [
+              6.56,
+              153.8462
+            ],
+            [
+              6.68,
+              125.0
+            ],
+            [
+              6.82,
+              380.9524
+            ],
+            [
+              6.96,
+              181.8182
+            ],
+            [
+              7.16,
+              421.0526
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7748,
+        "approx_words_per_second": 3.4965
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "many",
+            "of",
+            "them",
+            "survived",
+            "but",
+            "i",
+            "do",
+            "know",
+            "that",
+            "if",
+            "we",
+            "do",
+            "not",
+            "hurry",
+            "the",
+            "nazis",
+            "will",
+            "murder",
+            "them",
+            "all"
+          ],
+          "asr_tokens": [
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "many",
+            "of",
+            "them",
+            "survived",
+            "but",
+            "i",
+            "do",
+            "know",
+            "that",
+            "if",
+            "we",
+            "do",
+            "not",
+            "hurry",
+            "the",
+            "nazis",
+            "will",
+            "murder",
+            "them",
+            "all"
+          ],
+          "differences": [],
+          "transcript": "I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.24,
+              "avg_logprob": -0.2291,
+              "no_speech_prob": 0.0016
+            },
+            {
+              "start": 6.24,
+              "end": 7.44,
+              "avg_logprob": -0.2291,
+              "no_speech_prob": 0.0016
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "many",
+            "of",
+            "them",
+            "survived",
+            "but",
+            "i",
+            "do",
+            "know",
+            "that",
+            "if",
+            "we",
+            "do",
+            "not",
+            "hurry",
+            "the",
+            "nazis",
+            "will",
+            "murder",
+            "them",
+            "all"
+          ],
+          "asr_tokens": [
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "many",
+            "of",
+            "them",
+            "survived",
+            "but",
+            "i",
+            "do",
+            "know",
+            "that",
+            "if",
+            "we",
+            "do",
+            "not",
+            "hurry",
+            "the",
+            "nazis",
+            "will",
+            "murder",
+            "them",
+            "all"
+          ],
+          "differences": [],
+          "transcript": "I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.48,
+              "avg_logprob": -0.2554,
+              "no_speech_prob": 0.0204
+            },
+            {
+              "start": 5.2,
+              "end": 9.36,
+              "avg_logprob": -0.2554,
+              "no_speech_prob": 0.0204
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "252_4.4_hungary__04-single.wav",
+      "text": "Talking about it won't help.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "252_4.4_hungary"
+      ],
+      "flags": [],
+      "sha256": "1054d2a66ce9bc23d2acf23954993900707df25c13029e69c97acea27de343fe",
+      "bytes": 113324,
+      "metrics": {
+        "duration_seconds": 2.36,
+        "active_span_seconds": 1.92,
+        "active_seconds": 1.6,
+        "lead_seconds": 0.13,
+        "tail_seconds": 0.31,
+        "longest_interior_silence_seconds": 0.09,
+        "interior_silences": [
+          {
+            "start": 0.16,
+            "duration": 0.09
+          },
+          {
+            "start": 1.52,
+            "duration": 0.08
+          },
+          {
+            "start": 1.11,
+            "duration": 0.05
+          },
+          {
+            "start": 1.87,
+            "duration": 0.04
+          },
+          {
+            "start": 0.5,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -2.2192,
+        "rms_dbfs": -19.3147,
+        "speech_span_rms_dbfs": -18.419,
+        "activity_threshold_dbfs": -40.8377,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 115.942,
+          "median": 168.4397,
+          "p90": 285.7143,
+          "p90_p10_semitones": 15.614,
+          "frames": 56,
+          "contour_approx": [
+            [
+              0.32,
+              285.7143
+            ],
+            [
+              0.36,
+              101.2658
+            ],
+            [
+              0.38,
+              333.3333
+            ],
+            [
+              0.4,
+              242.4242
+            ],
+            [
+              0.46,
+              142.8571
+            ],
+            [
+              0.48,
+              150.9434
+            ],
+            [
+              0.56,
+              190.4762
+            ],
+            [
+              0.58,
+              190.4762
+            ],
+            [
+              0.6,
+              190.4762
+            ],
+            [
+              0.62,
+              186.0465
+            ],
+            [
+              0.64,
+              181.8182
+            ],
+            [
+              0.66,
+              177.7778
+            ],
+            [
+              0.68,
+              170.2128
+            ],
+            [
+              0.7,
+              160.0
+            ],
+            [
+              0.72,
+              156.8627
+            ],
+            [
+              0.74,
+              166.6667
+            ],
+            [
+              0.76,
+              173.913
+            ],
+            [
+              0.78,
+              170.2128
+            ],
+            [
+              0.8,
+              166.6667
+            ],
+            [
+              0.82,
+              163.2653
+            ],
+            [
+              0.84,
+              163.2653
+            ],
+            [
+              0.86,
+              166.6667
+            ],
+            [
+              0.88,
+              170.2128
+            ],
+            [
+              0.9,
+              170.2128
+            ],
+            [
+              0.92,
+              166.6667
+            ],
+            [
+              0.94,
+              173.913
+            ],
+            [
+              0.96,
+              177.7778
+            ],
+            [
+              0.98,
+              177.7778
+            ],
+            [
+              1.0,
+              177.7778
+            ],
+            [
+              1.02,
+              177.7778
+            ],
+            [
+              1.04,
+              166.6667
+            ],
+            [
+              1.08,
+              200.0
+            ],
+            [
+              1.16,
+              103.8961
+            ],
+            [
+              1.18,
+              112.6761
+            ],
+            [
+              1.2,
+              117.6471
+            ],
+            [
+              1.22,
+              115.942
+            ],
+            [
+              1.24,
+              114.2857
+            ],
+            [
+              1.26,
+              115.942
+            ],
+            [
+              1.28,
+              123.0769
+            ],
+            [
+              1.3,
+              126.9841
+            ],
+            [
+              1.32,
+              129.0323
+            ],
+            [
+              1.34,
+              131.1475
+            ],
+            [
+              1.36,
+              133.3333
+            ],
+            [
+              1.38,
+              131.1475
+            ],
+            [
+              1.4,
+              126.9841
+            ],
+            [
+              1.42,
+              125.0
+            ],
+            [
+              1.44,
+              125.0
+            ],
+            [
+              1.46,
+              114.2857
+            ],
+            [
+              1.74,
+              285.7143
+            ],
+            [
+              1.76,
+              296.2963
+            ],
+            [
+              1.78,
+              275.8621
+            ],
+            [
+              1.8,
+              258.0645
+            ],
+            [
+              1.82,
+              242.4242
+            ],
+            [
+              1.94,
+              444.4444
+            ],
+            [
+              1.98,
+              444.4444
+            ],
+            [
+              2.0,
+              421.0526
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7273,
+        "approx_words_per_second": 3.125
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "talking",
+            "about",
+            "it",
+            "will",
+            "not",
+            "help"
+          ],
+          "asr_tokens": [
+            "talking",
+            "about",
+            "it",
+            "will",
+            "not",
+            "help"
+          ],
+          "differences": [],
+          "transcript": "Talking about it won't help.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3053,
+              "no_speech_prob": 0.0019
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "talking",
+            "about",
+            "it",
+            "will",
+            "not",
+            "help"
+          ],
+          "asr_tokens": [
+            "talking",
+            "about",
+            "it",
+            "will",
+            "not",
+            "help"
+          ],
+          "differences": [],
+          "transcript": "Talking about it won't help",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2053,
+              "no_speech_prob": 0.0138
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "252_4.4_hungary__05-single.wav",
+      "text": "The only thing we can do for them now is to keep working with all our might.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "252_4.4_hungary"
+      ],
+      "flags": [],
+      "sha256": "d8f119be63196957540f110089706d469f746f5bbced3be18164374f00759f2d",
+      "bytes": 209804,
+      "metrics": {
+        "duration_seconds": 4.37,
+        "active_span_seconds": 4.04,
+        "active_seconds": 3.39,
+        "lead_seconds": 0.11,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.13,
+        "interior_silences": [
+          {
+            "start": 1.99,
+            "duration": 0.13
+          },
+          {
+            "start": 2.15,
+            "duration": 0.09
+          },
+          {
+            "start": 2.72,
+            "duration": 0.09
+          },
+          {
+            "start": 3.36,
+            "duration": 0.09
+          },
+          {
+            "start": 2.44,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.5328,
+        "rms_dbfs": -16.9594,
+        "speech_span_rms_dbfs": -16.6184,
+        "activity_threshold_dbfs": -38.779,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 105.2632,
+          "median": 133.3333,
+          "p90": 250.0,
+          "p90_p10_semitones": 14.9751,
+          "frames": 140,
+          "contour_approx": [
+            [
+              0.1,
+              307.6923
+            ],
+            [
+              0.16,
+              307.6923
+            ],
+            [
+              0.28,
+              186.0465
+            ],
+            [
+              0.34,
+              200.0
+            ],
+            [
+              0.4,
+              235.2941
+            ],
+            [
+              0.46,
+              250.0
+            ],
+            [
+              0.52,
+              258.0645
+            ],
+            [
+              0.58,
+              210.5263
+            ],
+            [
+              0.72,
+              400.0
+            ],
+            [
+              0.78,
+              181.8182
+            ],
+            [
+              0.84,
+              160.0
+            ],
+            [
+              0.9,
+              160.0
+            ],
+            [
+              0.96,
+              131.1475
+            ],
+            [
+              1.08,
+              133.3333
+            ],
+            [
+              1.14,
+              112.6761
+            ],
+            [
+              1.2,
+              129.0323
+            ],
+            [
+              1.26,
+              117.6471
+            ],
+            [
+              1.4,
+              119.403
+            ],
+            [
+              1.46,
+              115.942
+            ],
+            [
+              1.52,
+              109.589
+            ],
+            [
+              1.58,
+              112.6761
+            ],
+            [
+              1.64,
+              131.1475
+            ],
+            [
+              1.7,
+              135.5932
+            ],
+            [
+              1.78,
+              105.2632
+            ],
+            [
+              1.84,
+              95.2381
+            ],
+            [
+              1.9,
+              89.8876
+            ],
+            [
+              2.24,
+              142.8571
+            ],
+            [
+              2.42,
+              109.589
+            ],
+            [
+              2.62,
+              205.1282
+            ],
+            [
+              2.68,
+              205.1282
+            ],
+            [
+              2.84,
+              142.8571
+            ],
+            [
+              2.9,
+              131.1475
+            ],
+            [
+              3.02,
+              142.8571
+            ],
+            [
+              3.08,
+              131.1475
+            ],
+            [
+              3.14,
+              131.1475
+            ],
+            [
+              3.2,
+              114.2857
+            ],
+            [
+              3.26,
+              210.5263
+            ],
+            [
+              3.46,
+              140.3509
+            ],
+            [
+              3.52,
+              142.8571
+            ],
+            [
+              3.58,
+              148.1481
+            ],
+            [
+              3.64,
+              142.8571
+            ],
+            [
+              3.7,
+              131.1475
+            ],
+            [
+              3.76,
+              125.0
+            ],
+            [
+              3.82,
+              117.6471
+            ],
+            [
+              3.88,
+              114.2857
+            ],
+            [
+              3.94,
+              103.8961
+            ],
+            [
+              4.0,
+              93.0233
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.9032,
+        "approx_words_per_second": 4.2079
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "only",
+            "thing",
+            "we",
+            "can",
+            "do",
+            "for",
+            "them",
+            "now",
+            "is",
+            "to",
+            "keep",
+            "working",
+            "with",
+            "all",
+            "our",
+            "might"
+          ],
+          "asr_tokens": [
+            "the",
+            "only",
+            "thing",
+            "we",
+            "can",
+            "do",
+            "for",
+            "them",
+            "now",
+            "is",
+            "to",
+            "keep",
+            "working",
+            "with",
+            "all",
+            "our",
+            "might"
+          ],
+          "differences": [],
+          "transcript": "The only thing we can do for them now is to keep working with all our might.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.24,
+              "avg_logprob": -0.1829,
+              "no_speech_prob": 0.0021
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "only",
+            "thing",
+            "we",
+            "can",
+            "do",
+            "for",
+            "them",
+            "now",
+            "is",
+            "to",
+            "keep",
+            "working",
+            "with",
+            "all",
+            "our",
+            "might"
+          ],
+          "asr_tokens": [
+            "the",
+            "only",
+            "thing",
+            "we",
+            "can",
+            "do",
+            "for",
+            "them",
+            "now",
+            "is",
+            "to",
+            "keep",
+            "working",
+            "with",
+            "all",
+            "our",
+            "might"
+          ],
+          "differences": [],
+          "transcript": "The only thing we can do for them now is to keep working with all our might.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.32,
+              "avg_logprob": -0.2246,
+              "no_speech_prob": 0.0205
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "253_4.4_turing-limits__01-single.wav",
+      "text": "When Turing analyzed what a computing machine can do, he realized that for one machine to be able to carry out every computation, it needs to have a number of basic abilities.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "253_4.4_turing-limits"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "7364bd0d55caa9822a3444f9d51759dae7e79c2ff203c3a90cf32d0be024b324",
+      "bytes": 563564,
+      "metrics": {
+        "duration_seconds": 11.74,
+        "active_span_seconds": 11.49,
+        "active_seconds": 9.82,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.48,
+        "interior_silences": [
+          {
+            "start": 8.4,
+            "duration": 0.48
+          },
+          {
+            "start": 3.39,
+            "duration": 0.42
+          },
+          {
+            "start": 7.15,
+            "duration": 0.12
+          },
+          {
+            "start": 4.48,
+            "duration": 0.1
+          },
+          {
+            "start": 6.41,
+            "duration": 0.08
+          }
+        ],
+        "peak_dbfs": -1.6746,
+        "rms_dbfs": -19.3182,
+        "speech_span_rms_dbfs": -19.2247,
+        "activity_threshold_dbfs": -41.9964,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 101.2658,
+          "median": 148.1481,
+          "p90": 277.8325,
+          "p90_p10_semitones": 17.4728,
+          "frames": 369,
+          "contour_approx": [
+            [
+              0.08,
+              160.0
+            ],
+            [
+              0.28,
+              170.2128
+            ],
+            [
+              0.62,
+              250.0
+            ],
+            [
+              0.84,
+              123.0769
+            ],
+            [
+              1.02,
+              145.4545
+            ],
+            [
+              1.24,
+              86.0215
+            ],
+            [
+              1.54,
+              108.1081
+            ],
+            [
+              1.86,
+              111.1111
+            ],
+            [
+              2.18,
+              190.4762
+            ],
+            [
+              2.36,
+              129.0323
+            ],
+            [
+              2.7,
+              117.6471
+            ],
+            [
+              2.98,
+              90.9091
+            ],
+            [
+              3.18,
+              156.8627
+            ],
+            [
+              3.82,
+              173.913
+            ],
+            [
+              4.0,
+              205.1282
+            ],
+            [
+              4.22,
+              121.2121
+            ],
+            [
+              4.4,
+              114.2857
+            ],
+            [
+              4.94,
+              114.2857
+            ],
+            [
+              5.12,
+              210.5263
+            ],
+            [
+              5.3,
+              242.4242
+            ],
+            [
+              5.64,
+              125.0
+            ],
+            [
+              5.86,
+              133.3333
+            ],
+            [
+              6.04,
+              421.0526
+            ],
+            [
+              6.22,
+              150.9434
+            ],
+            [
+              6.54,
+              148.1481
+            ],
+            [
+              6.82,
+              140.3509
+            ],
+            [
+              7.0,
+              131.1475
+            ],
+            [
+              7.34,
+              148.1481
+            ],
+            [
+              7.52,
+              333.3333
+            ],
+            [
+              7.78,
+              111.1111
+            ],
+            [
+              8.06,
+              380.9524
+            ],
+            [
+              8.92,
+              135.5932
+            ],
+            [
+              9.12,
+              210.5263
+            ],
+            [
+              9.4,
+              190.4762
+            ],
+            [
+              9.58,
+              166.6667
+            ],
+            [
+              9.84,
+              153.8462
+            ],
+            [
+              10.02,
+              173.913
+            ],
+            [
+              10.2,
+              216.2162
+            ],
+            [
+              10.42,
+              106.6667
+            ],
+            [
+              10.82,
+              145.4545
+            ],
+            [
+              11.1,
+              96.3855
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7656,
+        "approx_words_per_second": 2.785
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "when",
+            "turing",
+            "analyzed",
+            "what",
+            "a",
+            "computing",
+            "machine",
+            "can",
+            "do",
+            "he",
+            "realized",
+            "that",
+            "for",
+            "one",
+            "machine",
+            "to",
+            "be",
+            "able",
+            "to",
+            "carry",
+            "out",
+            "every",
+            "computation",
+            "it",
+            "needs",
+            "to",
+            "have",
+            "a",
+            "number",
+            "of",
+            "basic",
+            "abilities"
+          ],
+          "asr_tokens": [
+            "when",
+            "turing",
+            "analyzed",
+            "what",
+            "a",
+            "computing",
+            "machine",
+            "can",
+            "do",
+            "he",
+            "realized",
+            "that",
+            "for",
+            "one",
+            "machine",
+            "to",
+            "be",
+            "able",
+            "to",
+            "carry",
+            "out",
+            "every",
+            "computation",
+            "it",
+            "needs",
+            "to",
+            "have",
+            "a",
+            "number",
+            "of",
+            "basic",
+            "abilities"
+          ],
+          "differences": [],
+          "transcript": "When Turing analyzed what a computing machine can do, he realized that for one machine to be able to carry out every computation, it needs to have a number of basic abilities.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 11.7,
+              "avg_logprob": -0.1539,
+              "no_speech_prob": 0.001
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "when",
+            "turing",
+            "analyzed",
+            "what",
+            "a",
+            "computing",
+            "machine",
+            "can",
+            "do",
+            "he",
+            "realized",
+            "that",
+            "for",
+            "one",
+            "machine",
+            "to",
+            "be",
+            "able",
+            "to",
+            "carry",
+            "out",
+            "every",
+            "computation",
+            "it",
+            "needs",
+            "to",
+            "have",
+            "a",
+            "number",
+            "of",
+            "basic",
+            "abilities"
+          ],
+          "asr_tokens": [
+            "when",
+            "turing",
+            "analyzed",
+            "what",
+            "a",
+            "computing",
+            "machine",
+            "can",
+            "do",
+            "he",
+            "realized",
+            "that",
+            "for",
+            "one",
+            "machine",
+            "to",
+            "be",
+            "able",
+            "to",
+            "carry",
+            "out",
+            "every",
+            "computation",
+            "it",
+            "needs",
+            "to",
+            "have",
+            "a",
+            "number",
+            "of",
+            "basic",
+            "abilities"
+          ],
+          "differences": [],
+          "transcript": "When Turing analyzed what a computing machine can do, he realized that for one machine to be able to carry out every computation, it needs to have a number of basic abilities.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.1781,
+              "no_speech_prob": 0.0078
+            },
+            {
+              "start": 3.6,
+              "end": 8.72,
+              "avg_logprob": -0.1781,
+              "no_speech_prob": 0.0078
+            },
+            {
+              "start": 8.72,
+              "end": 12.24,
+              "avg_logprob": -0.1781,
+              "no_speech_prob": 0.0078
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "253_4.4_turing-limits__02-single.wav",
+      "text": "The computer we built doesn't have all of those abilities.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "253_4.4_turing-limits"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.0 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "b54f27ca3fb39fd943a0f21c2ee03c04384733df13e3a486c9ac3c0c50af16ba",
+      "bytes": 166124,
+      "metrics": {
+        "duration_seconds": 3.46,
+        "active_span_seconds": 3.21,
+        "active_seconds": 2.92,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.17,
+        "interior_silences": [
+          {
+            "start": 1.35,
+            "duration": 0.17
+          },
+          {
+            "start": 0.21,
+            "duration": 0.05
+          },
+          {
+            "start": 0.4,
+            "duration": 0.01
+          },
+          {
+            "start": 0.5,
+            "duration": 0.01
+          },
+          {
+            "start": 1.07,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.5943,
+        "rms_dbfs": -19.1524,
+        "speech_span_rms_dbfs": -18.8268,
+        "activity_threshold_dbfs": -41.5721,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 98.7654,
+          "median": 153.8462,
+          "p90": 264.086,
+          "p90_p10_semitones": 17.0272,
+          "frames": 114,
+          "contour_approx": [
+            [
+              0.08,
+              170.2128
+            ],
+            [
+              0.12,
+              150.9434
+            ],
+            [
+              0.16,
+              181.8182
+            ],
+            [
+              0.2,
+              153.8462
+            ],
+            [
+              0.28,
+              222.2222
+            ],
+            [
+              0.32,
+              205.1282
+            ],
+            [
+              0.36,
+              200.0
+            ],
+            [
+              0.44,
+              421.0526
+            ],
+            [
+              0.5,
+              275.8621
+            ],
+            [
+              0.54,
+              258.0645
+            ],
+            [
+              0.58,
+              285.7143
+            ],
+            [
+              0.62,
+              275.8621
+            ],
+            [
+              0.66,
+              275.8621
+            ],
+            [
+              0.7,
+              250.0
+            ],
+            [
+              0.74,
+              205.1282
+            ],
+            [
+              0.78,
+              166.6667
+            ],
+            [
+              0.82,
+              150.9434
+            ],
+            [
+              0.86,
+              160.0
+            ],
+            [
+              0.9,
+              173.913
+            ],
+            [
+              0.94,
+              177.7778
+            ],
+            [
+              0.98,
+              150.9434
+            ],
+            [
+              1.02,
+              126.9841
+            ],
+            [
+              1.08,
+              153.8462
+            ],
+            [
+              1.12,
+              148.1481
+            ],
+            [
+              1.16,
+              135.5932
+            ],
+            [
+              1.2,
+              109.589
+            ],
+            [
+              1.24,
+              102.5641
+            ],
+            [
+              1.28,
+              105.2632
+            ],
+            [
+              1.52,
+              235.2941
+            ],
+            [
+              1.58,
+              210.5263
+            ],
+            [
+              1.64,
+              228.5714
+            ],
+            [
+              1.68,
+              205.1282
+            ],
+            [
+              1.72,
+              222.2222
+            ],
+            [
+              1.76,
+              216.2162
+            ],
+            [
+              1.92,
+              166.6667
+            ],
+            [
+              1.96,
+              173.913
+            ],
+            [
+              2.0,
+              153.8462
+            ],
+            [
+              2.04,
+              150.9434
+            ],
+            [
+              2.08,
+              140.3509
+            ],
+            [
+              2.12,
+              119.403
+            ],
+            [
+              2.18,
+              320.0
+            ],
+            [
+              2.22,
+              112.6761
+            ],
+            [
+              2.26,
+              119.403
+            ],
+            [
+              2.3,
+              115.942
+            ],
+            [
+              2.34,
+              111.1111
+            ],
+            [
+              2.38,
+              109.589
+            ],
+            [
+              2.42,
+              102.5641
+            ],
+            [
+              2.46,
+              100.0
+            ],
+            [
+              2.5,
+              102.5641
+            ],
+            [
+              2.54,
+              103.8961
+            ],
+            [
+              2.58,
+              97.561
+            ],
+            [
+              2.62,
+              86.9565
+            ],
+            [
+              2.66,
+              109.589
+            ],
+            [
+              2.7,
+              96.3855
+            ],
+            [
+              2.74,
+              79.2079
+            ],
+            [
+              2.84,
+              82.4742
+            ],
+            [
+              2.88,
+              76.9231
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8028,
+        "approx_words_per_second": 3.4268
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "computer",
+            "we",
+            "built",
+            "does",
+            "not",
+            "have",
+            "all",
+            "of",
+            "those",
+            "abilities"
+          ],
+          "asr_tokens": [
+            "the",
+            "computer",
+            "we",
+            "built",
+            "does",
+            "not",
+            "have",
+            "all",
+            "of",
+            "those",
+            "abilities"
+          ],
+          "differences": [],
+          "transcript": "The computer we built doesn't have all of those abilities.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.36,
+              "avg_logprob": -0.2547,
+              "no_speech_prob": 0.0017
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "computer",
+            "we",
+            "built",
+            "does",
+            "not",
+            "have",
+            "all",
+            "of",
+            "those",
+            "abilities"
+          ],
+          "asr_tokens": [
+            "the",
+            "computer",
+            "we",
+            "built",
+            "does",
+            "not",
+            "have",
+            "all",
+            "of",
+            "those",
+            "abilities"
+          ],
+          "differences": [],
+          "transcript": "The computer we built doesn't have all of those abilities.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.36,
+              "avg_logprob": -0.2707,
+              "no_speech_prob": 0.0141
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "253_4.4_turing-limits__03-single.wav",
+      "text": "The ALU's basic operations are enough to carry out any computation, but the fact that the instructions it receives are fixed in advance and can't depend on intermediate results of the computation limits us too much",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "253_4.4_turing-limits"
+      ],
+      "flags": [],
+      "sha256": "25ed695bcfa8499a909a7c915155633bd506eef6aa3efdeec8390aed247148ca",
+      "bytes": 665804,
+      "metrics": {
+        "duration_seconds": 13.87,
+        "active_span_seconds": 13.63,
+        "active_seconds": 10.91,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 0.77,
+        "interior_silences": [
+          {
+            "start": 4.85,
+            "duration": 0.77
+          },
+          {
+            "start": 12.26,
+            "duration": 0.42
+          },
+          {
+            "start": 8.97,
+            "duration": 0.19
+          },
+          {
+            "start": 3.72,
+            "duration": 0.1
+          },
+          {
+            "start": 6.09,
+            "duration": 0.1
+          }
+        ],
+        "peak_dbfs": -1.1248,
+        "rms_dbfs": -19.7259,
+        "speech_span_rms_dbfs": -19.6501,
+        "activity_threshold_dbfs": -41.6688,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 83.3333,
+          "median": 119.403,
+          "p90": 222.2222,
+          "p90_p10_semitones": 16.9804,
+          "frames": 338,
+          "contour_approx": [
+            [
+              0.1,
+              115.942
+            ],
+            [
+              0.3,
+              148.1481
+            ],
+            [
+              0.46,
+              235.2941
+            ],
+            [
+              0.62,
+              166.6667
+            ],
+            [
+              0.78,
+              111.1111
+            ],
+            [
+              0.94,
+              242.4242
+            ],
+            [
+              1.1,
+              101.2658
+            ],
+            [
+              1.32,
+              108.1081
+            ],
+            [
+              1.56,
+              123.0769
+            ],
+            [
+              1.9,
+              82.4742
+            ],
+            [
+              2.28,
+              65.0407
+            ],
+            [
+              2.68,
+              112.6761
+            ],
+            [
+              2.84,
+              160.0
+            ],
+            [
+              3.12,
+              163.2653
+            ],
+            [
+              3.42,
+              123.0769
+            ],
+            [
+              3.58,
+              108.1081
+            ],
+            [
+              3.88,
+              126.9841
+            ],
+            [
+              4.04,
+              115.942
+            ],
+            [
+              4.38,
+              84.2105
+            ],
+            [
+              4.64,
+              380.9524
+            ],
+            [
+              6.0,
+              166.6667
+            ],
+            [
+              6.38,
+              96.3855
+            ],
+            [
+              6.72,
+              177.7778
+            ],
+            [
+              7.0,
+              109.589
+            ],
+            [
+              7.42,
+              89.8876
+            ],
+            [
+              7.64,
+              205.1282
+            ],
+            [
+              8.04,
+              135.5932
+            ],
+            [
+              8.34,
+              81.6327
+            ],
+            [
+              8.5,
+              115.942
+            ],
+            [
+              9.18,
+              85.1064
+            ],
+            [
+              9.48,
+              114.2857
+            ],
+            [
+              9.84,
+              126.9841
+            ],
+            [
+              10.06,
+              86.9565
+            ],
+            [
+              10.38,
+              117.6471
+            ],
+            [
+              10.54,
+              103.8961
+            ],
+            [
+              10.7,
+              95.2381
+            ],
+            [
+              10.98,
+              79.2079
+            ],
+            [
+              11.14,
+              111.1111
+            ],
+            [
+              11.6,
+              86.9565
+            ],
+            [
+              11.96,
+              205.1282
+            ],
+            [
+              12.72,
+              140.3509
+            ],
+            [
+              12.88,
+              145.4545
+            ],
+            [
+              13.42,
+              67.7966
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6667,
+        "approx_words_per_second": 2.7146
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "alu's",
+            "basic",
+            "operations",
+            "are",
+            "enough",
+            "to",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "but",
+            "the",
+            "fact",
+            "that",
+            "the",
+            "instructions",
+            "it",
+            "receives",
+            "are",
+            "fixed",
+            "in",
+            "advance",
+            "and",
+            "can",
+            "not",
+            "depend",
+            "on",
+            "intermediate",
+            "results",
+            "of",
+            "the",
+            "computation",
+            "limits",
+            "us",
+            "too",
+            "much"
+          ],
+          "asr_tokens": [
+            "the",
+            "alu's",
+            "basic",
+            "operations",
+            "are",
+            "enough",
+            "to",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "but",
+            "the",
+            "fact",
+            "that",
+            "the",
+            "instructions",
+            "it",
+            "receives",
+            "are",
+            "fixed",
+            "in",
+            "advance",
+            "and",
+            "can",
+            "not",
+            "depend",
+            "on",
+            "intermediate",
+            "results",
+            "of",
+            "the",
+            "computation",
+            "limits",
+            "us",
+            "too",
+            "much"
+          ],
+          "differences": [],
+          "transcript": "The ALU's basic operations are enough to carry out any computation, but the fact that the instructions it receives are fixed in advance and can't depend on intermediate results of the computation limits us too much.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.52,
+              "avg_logprob": -0.1852,
+              "no_speech_prob": 0.0019
+            },
+            {
+              "start": 5.52,
+              "end": 9.08,
+              "avg_logprob": -0.1852,
+              "no_speech_prob": 0.0019
+            },
+            {
+              "start": 9.08,
+              "end": 13.8,
+              "avg_logprob": -0.1852,
+              "no_speech_prob": 0.0019
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "alu's",
+            "basic",
+            "operations",
+            "are",
+            "enough",
+            "to",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "but",
+            "the",
+            "fact",
+            "that",
+            "the",
+            "instructions",
+            "it",
+            "receives",
+            "are",
+            "fixed",
+            "in",
+            "advance",
+            "and",
+            "can",
+            "not",
+            "depend",
+            "on",
+            "intermediate",
+            "results",
+            "of",
+            "the",
+            "computation",
+            "limits",
+            "us",
+            "too",
+            "much"
+          ],
+          "asr_tokens": [
+            "the",
+            "alu's",
+            "basic",
+            "operations",
+            "are",
+            "enough",
+            "to",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "but",
+            "the",
+            "fact",
+            "that",
+            "the",
+            "instructions",
+            "it",
+            "receives",
+            "are",
+            "fixed",
+            "in",
+            "advance",
+            "and",
+            "can",
+            "not",
+            "depend",
+            "on",
+            "intermediate",
+            "results",
+            "of",
+            "the",
+            "computation",
+            "limits",
+            "us",
+            "too",
+            "much"
+          ],
+          "differences": [],
+          "transcript": "The ALU's basic operations are enough to carry out any computation. But the fact that the instructions it receives are fixed in advance and can't depend on intermediate results of the computation limits us too much.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.5,
+              "avg_logprob": -0.1839,
+              "no_speech_prob": 0.0045
+            },
+            {
+              "start": 5.5,
+              "end": 9.1,
+              "avg_logprob": -0.1839,
+              "no_speech_prob": 0.0045
+            },
+            {
+              "start": 9.1,
+              "end": 14.0,
+              "avg_logprob": -0.1839,
+              "no_speech_prob": 0.0045
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "254_4.4_conditional-jump__01-single.wav",
+      "text": "It turns out that all we need to add to our machine so that it can carry out any computation is what's called a conditional jump ability.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "254_4.4_conditional-jump"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "6cb3ec761dafcd5b86a45cbd58899eaa298c19517b807539a42ff13ab086aa21",
+      "bytes": 442124,
+      "metrics": {
+        "duration_seconds": 9.21,
+        "active_span_seconds": 8.87,
+        "active_seconds": 7.0,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.51,
+        "interior_silences": [
+          {
+            "start": 5.8,
+            "duration": 0.51
+          },
+          {
+            "start": 0.87,
+            "duration": 0.24
+          },
+          {
+            "start": 1.23,
+            "duration": 0.18
+          },
+          {
+            "start": 3.34,
+            "duration": 0.17
+          },
+          {
+            "start": 4.63,
+            "duration": 0.12
+          }
+        ],
+        "peak_dbfs": -1.8483,
+        "rms_dbfs": -19.9087,
+        "speech_span_rms_dbfs": -19.7454,
+        "activity_threshold_dbfs": -42.2863,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 110.9589,
+          "median": 164.966,
+          "p90": 307.6923,
+          "p90_p10_semitones": 17.6576,
+          "frames": 250,
+          "contour_approx": [
+            [
+              0.14,
+              320.0
+            ],
+            [
+              0.3,
+              216.2162
+            ],
+            [
+              0.42,
+              320.0
+            ],
+            [
+              0.58,
+              205.1282
+            ],
+            [
+              0.78,
+              68.3761
+            ],
+            [
+              1.4,
+              285.7143
+            ],
+            [
+              1.52,
+              177.7778
+            ],
+            [
+              1.66,
+              307.6923
+            ],
+            [
+              1.78,
+              250.0
+            ],
+            [
+              1.9,
+              222.2222
+            ],
+            [
+              2.22,
+              126.9841
+            ],
+            [
+              2.34,
+              181.8182
+            ],
+            [
+              2.6,
+              129.0323
+            ],
+            [
+              2.72,
+              101.2658
+            ],
+            [
+              3.02,
+              242.4242
+            ],
+            [
+              3.14,
+              125.0
+            ],
+            [
+              3.26,
+              181.8182
+            ],
+            [
+              3.6,
+              140.3509
+            ],
+            [
+              3.72,
+              129.0323
+            ],
+            [
+              3.84,
+              181.8182
+            ],
+            [
+              4.22,
+              160.0
+            ],
+            [
+              4.34,
+              160.0
+            ],
+            [
+              4.46,
+              133.3333
+            ],
+            [
+              4.6,
+              250.0
+            ],
+            [
+              4.86,
+              148.1481
+            ],
+            [
+              5.08,
+              163.2653
+            ],
+            [
+              5.2,
+              129.0323
+            ],
+            [
+              5.42,
+              177.7778
+            ],
+            [
+              5.54,
+              205.1282
+            ],
+            [
+              6.36,
+              150.9434
+            ],
+            [
+              6.52,
+              166.6667
+            ],
+            [
+              6.8,
+              181.8182
+            ],
+            [
+              6.92,
+              186.0465
+            ],
+            [
+              7.32,
+              444.4444
+            ],
+            [
+              7.44,
+              103.8961
+            ],
+            [
+              7.64,
+              177.7778
+            ],
+            [
+              7.86,
+              186.0465
+            ],
+            [
+              7.98,
+              170.2128
+            ],
+            [
+              8.2,
+              111.1111
+            ],
+            [
+              8.32,
+              119.403
+            ],
+            [
+              8.7,
+              235.2941
+            ],
+            [
+              8.86,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7003,
+        "approx_words_per_second": 3.1567
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "it",
+            "turns",
+            "out",
+            "that",
+            "all",
+            "we",
+            "need",
+            "to",
+            "add",
+            "to",
+            "our",
+            "machine",
+            "so",
+            "that",
+            "it",
+            "can",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "is",
+            "what",
+            "is",
+            "called",
+            "a",
+            "conditional",
+            "jump",
+            "ability"
+          ],
+          "asr_tokens": [
+            "it",
+            "turns",
+            "out",
+            "that",
+            "all",
+            "we",
+            "need",
+            "to",
+            "add",
+            "to",
+            "our",
+            "machine",
+            "so",
+            "that",
+            "it",
+            "can",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "is",
+            "what",
+            "is",
+            "called",
+            "a",
+            "conditional",
+            "jump",
+            "ability"
+          ],
+          "differences": [],
+          "transcript": "It turns out that all we need to add to our machine so that it can carry out any computation is what's called a conditional jump ability.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.16,
+              "avg_logprob": -0.1969,
+              "no_speech_prob": 0.0008
+            },
+            {
+              "start": 6.16,
+              "end": 9.36,
+              "avg_logprob": -0.1969,
+              "no_speech_prob": 0.0008
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "it",
+            "turns",
+            "out",
+            "that",
+            "all",
+            "we",
+            "need",
+            "to",
+            "add",
+            "to",
+            "our",
+            "machine",
+            "so",
+            "that",
+            "it",
+            "can",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "is",
+            "what",
+            "is",
+            "called",
+            "a",
+            "conditional",
+            "jump",
+            "ability"
+          ],
+          "asr_tokens": [
+            "it",
+            "turns",
+            "out",
+            "that",
+            "all",
+            "we",
+            "need",
+            "to",
+            "add",
+            "to",
+            "our",
+            "machine",
+            "so",
+            "that",
+            "it",
+            "can",
+            "carry",
+            "out",
+            "any",
+            "computation",
+            "is",
+            "what",
+            "is",
+            "called",
+            "a",
+            "conditional",
+            "jump",
+            "ability"
+          ],
+          "differences": [],
+          "transcript": "It turns out that all we need to add to our machine so that it can carry out any computation is what's called a conditional jump ability.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.24,
+              "avg_logprob": -0.1877,
+              "no_speech_prob": 0.0046
+            },
+            {
+              "start": 6.24,
+              "end": 9.24,
+              "avg_logprob": -0.3512,
+              "no_speech_prob": 0.0032
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "254_4.4_conditional-jump__02-single.wav",
+      "text": "That means we need to add an instruction saying that instead of carrying out the next instruction, the machine will jump to another place in the program and continue from there.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "254_4.4_conditional-jump"
+      ],
+      "flags": [],
+      "sha256": "3126363ddd2180a79f04991034b81ea3de59d6bd6c4610d1881f2e0d7f32e374",
+      "bytes": 514604,
+      "metrics": {
+        "duration_seconds": 10.72,
+        "active_span_seconds": 10.37,
+        "active_seconds": 8.78,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.25,
+        "longest_interior_silence_seconds": 0.41,
+        "interior_silences": [
+          {
+            "start": 5.72,
+            "duration": 0.41
+          },
+          {
+            "start": 9.01,
+            "duration": 0.36
+          },
+          {
+            "start": 7.12,
+            "duration": 0.29
+          },
+          {
+            "start": 4.44,
+            "duration": 0.1
+          },
+          {
+            "start": 2.96,
+            "duration": 0.05
+          }
+        ],
+        "peak_dbfs": -1.1224,
+        "rms_dbfs": -18.6246,
+        "speech_span_rms_dbfs": -18.4804,
+        "activity_threshold_dbfs": -41.2084,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 97.561,
+          "median": 133.3333,
+          "p90": 258.0645,
+          "p90_p10_semitones": 16.8403,
+          "frames": 317,
+          "contour_approx": [
+            [
+              0.08,
+              200.0
+            ],
+            [
+              0.24,
+              186.0465
+            ],
+            [
+              0.38,
+              250.0
+            ],
+            [
+              0.52,
+              119.403
+            ],
+            [
+              0.66,
+              121.2121
+            ],
+            [
+              0.84,
+              250.0
+            ],
+            [
+              0.98,
+              177.7778
+            ],
+            [
+              1.12,
+              210.5263
+            ],
+            [
+              1.3,
+              181.8182
+            ],
+            [
+              1.5,
+              131.1475
+            ],
+            [
+              1.64,
+              123.0769
+            ],
+            [
+              1.78,
+              108.1081
+            ],
+            [
+              2.04,
+              133.3333
+            ],
+            [
+              2.38,
+              114.2857
+            ],
+            [
+              2.66,
+              111.1111
+            ],
+            [
+              2.8,
+              106.6667
+            ],
+            [
+              3.02,
+              170.2128
+            ],
+            [
+              3.2,
+              347.8261
+            ],
+            [
+              3.56,
+              186.0465
+            ],
+            [
+              3.7,
+              222.2222
+            ],
+            [
+              3.98,
+              131.1475
+            ],
+            [
+              4.12,
+              114.2857
+            ],
+            [
+              4.26,
+              100.0
+            ],
+            [
+              4.42,
+              275.8621
+            ],
+            [
+              4.66,
+              84.2105
+            ],
+            [
+              4.8,
+              250.0
+            ],
+            [
+              4.98,
+              444.4444
+            ],
+            [
+              5.32,
+              111.1111
+            ],
+            [
+              5.64,
+              177.7778
+            ],
+            [
+              6.2,
+              210.5263
+            ],
+            [
+              6.5,
+              190.4762
+            ],
+            [
+              6.64,
+              153.8462
+            ],
+            [
+              6.78,
+              222.2222
+            ],
+            [
+              6.96,
+              307.6923
+            ],
+            [
+              7.56,
+              102.5641
+            ],
+            [
+              7.7,
+              126.9841
+            ],
+            [
+              7.88,
+              170.2128
+            ],
+            [
+              8.16,
+              106.6667
+            ],
+            [
+              8.54,
+              363.6364
+            ],
+            [
+              8.72,
+              258.0645
+            ],
+            [
+              8.86,
+              77.6699
+            ],
+            [
+              9.44,
+              235.2941
+            ],
+            [
+              9.64,
+              125.0
+            ],
+            [
+              9.86,
+              266.6667
+            ],
+            [
+              10.12,
+              117.6471
+            ],
+            [
+              10.26,
+              103.8961
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7459,
+        "approx_words_per_second": 2.9894
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "that",
+            "means",
+            "we",
+            "need",
+            "to",
+            "add",
+            "an",
+            "instruction",
+            "saying",
+            "that",
+            "instead",
+            "of",
+            "carrying",
+            "out",
+            "the",
+            "next",
+            "instruction",
+            "the",
+            "machine",
+            "will",
+            "jump",
+            "to",
+            "another",
+            "place",
+            "in",
+            "the",
+            "program",
+            "and",
+            "continue",
+            "from",
+            "there"
+          ],
+          "asr_tokens": [
+            "that",
+            "means",
+            "we",
+            "need",
+            "to",
+            "add",
+            "an",
+            "instruction",
+            "saying",
+            "that",
+            "instead",
+            "of",
+            "carrying",
+            "out",
+            "the",
+            "next",
+            "instruction",
+            "the",
+            "machine",
+            "will",
+            "jump",
+            "to",
+            "another",
+            "place",
+            "in",
+            "the",
+            "program",
+            "and",
+            "continue",
+            "from",
+            "there"
+          ],
+          "differences": [],
+          "transcript": "That means we need to add an instruction saying that instead of carrying out the next instruction, the machine will jump to another place in the program and continue from there.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.94,
+              "avg_logprob": -0.1666,
+              "no_speech_prob": 0.0016
+            },
+            {
+              "start": 5.94,
+              "end": 10.64,
+              "avg_logprob": -0.1666,
+              "no_speech_prob": 0.0016
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "that",
+            "means",
+            "we",
+            "need",
+            "to",
+            "add",
+            "an",
+            "instruction",
+            "saying",
+            "that",
+            "instead",
+            "of",
+            "carrying",
+            "out",
+            "the",
+            "next",
+            "instruction",
+            "the",
+            "machine",
+            "will",
+            "jump",
+            "to",
+            "another",
+            "place",
+            "in",
+            "the",
+            "program",
+            "and",
+            "continue",
+            "from",
+            "there"
+          ],
+          "asr_tokens": [
+            "that",
+            "means",
+            "we",
+            "need",
+            "to",
+            "add",
+            "an",
+            "instruction",
+            "saying",
+            "that",
+            "instead",
+            "of",
+            "carrying",
+            "out",
+            "the",
+            "next",
+            "instruction",
+            "the",
+            "machine",
+            "will",
+            "jump",
+            "to",
+            "another",
+            "place",
+            "in",
+            "the",
+            "program",
+            "and",
+            "continue",
+            "from",
+            "there"
+          ],
+          "differences": [],
+          "transcript": "That means we need to add an instruction saying that instead of carrying out the next instruction, the machine will jump to another place in the program and continue from there.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.96,
+              "avg_logprob": -0.1895,
+              "no_speech_prob": 0.0086
+            },
+            {
+              "start": 5.96,
+              "end": 10.64,
+              "avg_logprob": -0.1895,
+              "no_speech_prob": 0.0086
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "254_4.4_conditional-jump__03-single.wav",
+      "text": "What's more, we need to let the machine decide whether it does this, based on the result of the calculation.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "254_4.4_conditional-jump"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: tiny.en"
+        }
+      ],
+      "sha256": "b5c998cdfcf416c30cc27f7890023332bd0b6697d79fe4e693d615779cf32cf9",
+      "bytes": 309644,
+      "metrics": {
+        "duration_seconds": 6.45,
+        "active_span_seconds": 6.12,
+        "active_seconds": 5.09,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.24,
+        "longest_interior_silence_seconds": 0.36,
+        "interior_silences": [
+          {
+            "start": 3.9,
+            "duration": 0.36
+          },
+          {
+            "start": 0.68,
+            "duration": 0.32
+          },
+          {
+            "start": 1.64,
+            "duration": 0.08
+          },
+          {
+            "start": 3.3,
+            "duration": 0.07
+          },
+          {
+            "start": 1.33,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -1.6278,
+        "rms_dbfs": -19.6876,
+        "speech_span_rms_dbfs": -19.4596,
+        "activity_threshold_dbfs": -42.9497,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 84.5745,
+          "median": 133.3333,
+          "p90": 224.127,
+          "p90_p10_semitones": 16.8723,
+          "frames": 178,
+          "contour_approx": [
+            [
+              0.08,
+              186.0465
+            ],
+            [
+              0.18,
+              76.9231
+            ],
+            [
+              0.4,
+              163.2653
+            ],
+            [
+              0.48,
+              135.5932
+            ],
+            [
+              0.58,
+              103.8961
+            ],
+            [
+              0.66,
+              129.0323
+            ],
+            [
+              1.1,
+              123.0769
+            ],
+            [
+              1.18,
+              177.7778
+            ],
+            [
+              1.26,
+              250.0
+            ],
+            [
+              1.44,
+              205.1282
+            ],
+            [
+              1.52,
+              181.8182
+            ],
+            [
+              1.6,
+              181.8182
+            ],
+            [
+              1.76,
+              150.9434
+            ],
+            [
+              1.84,
+              140.3509
+            ],
+            [
+              2.1,
+              307.6923
+            ],
+            [
+              2.18,
+              186.0465
+            ],
+            [
+              2.26,
+              173.913
+            ],
+            [
+              2.34,
+              131.1475
+            ],
+            [
+              2.42,
+              88.8889
+            ],
+            [
+              2.52,
+              90.9091
+            ],
+            [
+              2.78,
+              88.8889
+            ],
+            [
+              2.88,
+              83.3333
+            ],
+            [
+              2.96,
+              87.9121
+            ],
+            [
+              3.12,
+              83.3333
+            ],
+            [
+              3.2,
+              81.6327
+            ],
+            [
+              3.42,
+              103.8961
+            ],
+            [
+              3.5,
+              101.2658
+            ],
+            [
+              3.58,
+              77.6699
+            ],
+            [
+              3.66,
+              266.6667
+            ],
+            [
+              4.28,
+              156.8627
+            ],
+            [
+              4.36,
+              228.5714
+            ],
+            [
+              4.46,
+              235.2941
+            ],
+            [
+              4.6,
+              153.8462
+            ],
+            [
+              4.68,
+              148.1481
+            ],
+            [
+              4.76,
+              125.0
+            ],
+            [
+              4.84,
+              126.9841
+            ],
+            [
+              4.92,
+              114.2857
+            ],
+            [
+              5.0,
+              150.9434
+            ],
+            [
+              5.08,
+              150.9434
+            ],
+            [
+              5.32,
+              444.4444
+            ],
+            [
+              5.4,
+              195.122
+            ],
+            [
+              5.6,
+              105.2632
+            ],
+            [
+              5.8,
+              102.5641
+            ],
+            [
+              5.88,
+              133.3333
+            ],
+            [
+              5.96,
+              140.3509
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7355,
+        "approx_words_per_second": 3.4314
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "result",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "asr_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "result",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "differences": [],
+          "transcript": "What's more, we need to let the machine decide whether it does this, based on the result of the calculation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.32,
+              "avg_logprob": -0.198,
+              "no_speech_prob": 0.0015
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9524,
+          "word_error_rate": 0.0476,
+          "expected_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "result",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "asr_tokens": [
+            "what",
+            "is",
+            "more",
+            "we",
+            "need",
+            "to",
+            "let",
+            "the",
+            "machine",
+            "decide",
+            "whether",
+            "it",
+            "does",
+            "this",
+            "based",
+            "on",
+            "the",
+            "results",
+            "of",
+            "the",
+            "calculation"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "result",
+              "asr": "results",
+              "pos": 17
+            }
+          ],
+          "transcript": "What's more, we need to let the machine decide whether it does this, based on the results of the calculation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.4,
+              "avg_logprob": -0.1974,
+              "no_speech_prob": 0.0093
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "255_4.4_a-as-address__01-single.wav",
+      "text": "Since we don't have room in the instruction both to say where we're jumping to and to carry out a calculation, we'll use the contents of register A as the jump address.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "255_4.4_a-as-address"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "4e6d3e84e4b4f6625472f5dd058b1be2f161434dc27f4c4239a97c0aa0bf5a85",
+      "bytes": 529964,
+      "metrics": {
+        "duration_seconds": 11.04,
+        "active_span_seconds": 10.8,
+        "active_seconds": 9.14,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 0.48,
+        "interior_silences": [
+          {
+            "start": 6.86,
+            "duration": 0.48
+          },
+          {
+            "start": 4.79,
+            "duration": 0.25
+          },
+          {
+            "start": 2.4,
+            "duration": 0.18
+          },
+          {
+            "start": 9.7,
+            "duration": 0.14
+          },
+          {
+            "start": 9.26,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.5299,
+        "rms_dbfs": -18.6899,
+        "speech_span_rms_dbfs": -18.5945,
+        "activity_threshold_dbfs": -41.2516,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 90.9091,
+          "median": 145.4545,
+          "p90": 250.0,
+          "p90_p10_semitones": 17.5132,
+          "frames": 324,
+          "contour_approx": [
+            [
+              0.2,
+              148.1481
+            ],
+            [
+              0.44,
+              235.2941
+            ],
+            [
+              0.62,
+              205.1282
+            ],
+            [
+              0.8,
+              210.5263
+            ],
+            [
+              0.96,
+              135.5932
+            ],
+            [
+              1.12,
+              145.4545
+            ],
+            [
+              1.28,
+              177.7778
+            ],
+            [
+              1.44,
+              126.9841
+            ],
+            [
+              1.6,
+              100.0
+            ],
+            [
+              1.94,
+              170.2128
+            ],
+            [
+              2.62,
+              275.8621
+            ],
+            [
+              2.96,
+              170.2128
+            ],
+            [
+              3.2,
+              121.2121
+            ],
+            [
+              3.36,
+              380.9524
+            ],
+            [
+              3.52,
+              96.3855
+            ],
+            [
+              3.68,
+              173.913
+            ],
+            [
+              3.84,
+              153.8462
+            ],
+            [
+              4.0,
+              123.0769
+            ],
+            [
+              4.24,
+              228.5714
+            ],
+            [
+              4.6,
+              400.0
+            ],
+            [
+              4.76,
+              100.0
+            ],
+            [
+              5.18,
+              200.0
+            ],
+            [
+              5.46,
+              145.4545
+            ],
+            [
+              5.68,
+              123.0769
+            ],
+            [
+              5.84,
+              108.1081
+            ],
+            [
+              6.14,
+              119.403
+            ],
+            [
+              6.48,
+              109.589
+            ],
+            [
+              6.82,
+              66.6667
+            ],
+            [
+              7.46,
+              242.4242
+            ],
+            [
+              7.62,
+              205.1282
+            ],
+            [
+              7.92,
+              444.4444
+            ],
+            [
+              8.26,
+              200.0
+            ],
+            [
+              8.5,
+              275.8621
+            ],
+            [
+              8.66,
+              97.561
+            ],
+            [
+              8.82,
+              125.0
+            ],
+            [
+              8.98,
+              108.1081
+            ],
+            [
+              9.38,
+              307.6923
+            ],
+            [
+              9.56,
+              82.4742
+            ],
+            [
+              9.9,
+              106.6667
+            ],
+            [
+              10.12,
+              77.6699
+            ],
+            [
+              10.46,
+              103.8961
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7483,
+        "approx_words_per_second": 3.2407
+      },
+      "context_review_markers": [
+        "tone_context",
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "since",
+            "we",
+            "do",
+            "not",
+            "have",
+            "room",
+            "in",
+            "the",
+            "instruction",
+            "both",
+            "to",
+            "say",
+            "where",
+            "we",
+            "are",
+            "jumping",
+            "to",
+            "and",
+            "to",
+            "carry",
+            "out",
+            "a",
+            "calculation",
+            "we",
+            "will",
+            "use",
+            "the",
+            "contents",
+            "of",
+            "register",
+            "a",
+            "as",
+            "the",
+            "jump",
+            "address"
+          ],
+          "asr_tokens": [
+            "since",
+            "we",
+            "do",
+            "not",
+            "have",
+            "room",
+            "in",
+            "the",
+            "instruction",
+            "both",
+            "to",
+            "say",
+            "where",
+            "we",
+            "are",
+            "jumping",
+            "to",
+            "and",
+            "to",
+            "carry",
+            "out",
+            "a",
+            "calculation",
+            "we",
+            "will",
+            "use",
+            "the",
+            "contents",
+            "of",
+            "register",
+            "a",
+            "as",
+            "the",
+            "jump",
+            "address"
+          ],
+          "differences": [],
+          "transcript": "Since we don't have room in the instruction, both to say where we're jumping to and to carry out a calculation, we'll use the contents of register A as the jump address.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.22,
+              "avg_logprob": -0.2233,
+              "no_speech_prob": 0.0007
+            },
+            {
+              "start": 7.22,
+              "end": 11.0,
+              "avg_logprob": -0.2233,
+              "no_speech_prob": 0.0007
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "since",
+            "we",
+            "do",
+            "not",
+            "have",
+            "room",
+            "in",
+            "the",
+            "instruction",
+            "both",
+            "to",
+            "say",
+            "where",
+            "we",
+            "are",
+            "jumping",
+            "to",
+            "and",
+            "to",
+            "carry",
+            "out",
+            "a",
+            "calculation",
+            "we",
+            "will",
+            "use",
+            "the",
+            "contents",
+            "of",
+            "register",
+            "a",
+            "as",
+            "the",
+            "jump",
+            "address"
+          ],
+          "asr_tokens": [
+            "since",
+            "we",
+            "do",
+            "not",
+            "have",
+            "room",
+            "in",
+            "the",
+            "instruction",
+            "both",
+            "to",
+            "say",
+            "where",
+            "we",
+            "are",
+            "jumping",
+            "to",
+            "and",
+            "to",
+            "carry",
+            "out",
+            "a",
+            "calculation",
+            "we",
+            "will",
+            "use",
+            "the",
+            "contents",
+            "of",
+            "register",
+            "a",
+            "as",
+            "the",
+            "jump",
+            "address"
+          ],
+          "differences": [],
+          "transcript": "Since we don't have room in the instruction, both to say where we're jumping to, and to carry out a calculation, we'll use the contents of register A as the jump address.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.96,
+              "avg_logprob": -0.197,
+              "no_speech_prob": 0.0109
+            },
+            {
+              "start": 4.96,
+              "end": 11.2,
+              "avg_logprob": -0.197,
+              "no_speech_prob": 0.0109
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "255_4.4_a-as-address__02-single.wav",
+      "text": "Notice that register A usually serves us as an address in RAM, but we can also use it as an address in program memory.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "255_4.4_a-as-address"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "64fb0638252a4444616456760520e80c59dba708d601d7e40449b964dbf004d8",
+      "bytes": 406124,
+      "metrics": {
+        "duration_seconds": 8.46,
+        "active_span_seconds": 8.22,
+        "active_seconds": 6.66,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.61,
+        "interior_silences": [
+          {
+            "start": 4.51,
+            "duration": 0.61
+          },
+          {
+            "start": 1.92,
+            "duration": 0.18
+          },
+          {
+            "start": 1.36,
+            "duration": 0.16
+          },
+          {
+            "start": 5.54,
+            "duration": 0.13
+          },
+          {
+            "start": 5.14,
+            "duration": 0.07
+          }
+        ],
+        "peak_dbfs": -3.795,
+        "rms_dbfs": -20.153,
+        "speech_span_rms_dbfs": -20.0281,
+        "activity_threshold_dbfs": -42.411,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 89.899,
+          "median": 125.9921,
+          "p90": 266.6667,
+          "p90_p10_semitones": 18.8239,
+          "frames": 256,
+          "contour_approx": [
+            [
+              0.1,
+              133.3333
+            ],
+            [
+              0.24,
+              285.7143
+            ],
+            [
+              0.36,
+              125.0
+            ],
+            [
+              0.66,
+              115.942
+            ],
+            [
+              0.8,
+              111.1111
+            ],
+            [
+              0.92,
+              200.0
+            ],
+            [
+              1.2,
+              216.2162
+            ],
+            [
+              1.32,
+              250.0
+            ],
+            [
+              1.62,
+              235.2941
+            ],
+            [
+              1.76,
+              80.0
+            ],
+            [
+              1.88,
+              77.6699
+            ],
+            [
+              2.18,
+              228.5714
+            ],
+            [
+              2.34,
+              380.9524
+            ],
+            [
+              2.46,
+              190.4762
+            ],
+            [
+              2.7,
+              119.403
+            ],
+            [
+              2.82,
+              108.1081
+            ],
+            [
+              2.94,
+              102.5641
+            ],
+            [
+              3.26,
+              111.1111
+            ],
+            [
+              3.52,
+              153.8462
+            ],
+            [
+              3.64,
+              135.5932
+            ],
+            [
+              3.76,
+              88.8889
+            ],
+            [
+              4.0,
+              123.0769
+            ],
+            [
+              4.12,
+              103.8961
+            ],
+            [
+              4.24,
+              121.2121
+            ],
+            [
+              4.44,
+              200.0
+            ],
+            [
+              5.32,
+              125.0
+            ],
+            [
+              5.7,
+              117.6471
+            ],
+            [
+              5.82,
+              250.0
+            ],
+            [
+              6.0,
+              137.931
+            ],
+            [
+              6.12,
+              114.2857
+            ],
+            [
+              6.24,
+              150.9434
+            ],
+            [
+              6.52,
+              142.8571
+            ],
+            [
+              6.64,
+              166.6667
+            ],
+            [
+              6.86,
+              101.2658
+            ],
+            [
+              6.98,
+              112.6761
+            ],
+            [
+              7.1,
+              105.2632
+            ],
+            [
+              7.32,
+              135.5932
+            ],
+            [
+              7.52,
+              363.6364
+            ],
+            [
+              7.64,
+              363.6364
+            ],
+            [
+              7.76,
+              129.0323
+            ],
+            [
+              7.88,
+              95.2381
+            ],
+            [
+              8.0,
+              84.2105
+            ],
+            [
+              8.12,
+              74.0741
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8179,
+        "approx_words_per_second": 2.9197
+      },
+      "context_review_markers": [
+        "tone_context",
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "notice",
+            "that",
+            "register",
+            "a",
+            "usually",
+            "serves",
+            "us",
+            "as",
+            "an",
+            "address",
+            "in",
+            "ram",
+            "but",
+            "we",
+            "can",
+            "also",
+            "use",
+            "it",
+            "as",
+            "an",
+            "address",
+            "in",
+            "program",
+            "memory"
+          ],
+          "asr_tokens": [
+            "notice",
+            "that",
+            "register",
+            "a",
+            "usually",
+            "serves",
+            "us",
+            "as",
+            "an",
+            "address",
+            "in",
+            "ram",
+            "but",
+            "we",
+            "can",
+            "also",
+            "use",
+            "it",
+            "as",
+            "an",
+            "address",
+            "in",
+            "program",
+            "memory"
+          ],
+          "differences": [],
+          "transcript": "Notice that register A usually serves us as an address in RAM, but we can also use it as an address in program memory.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.36,
+              "avg_logprob": -0.2074,
+              "no_speech_prob": 0.0008
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "notice",
+            "that",
+            "register",
+            "a",
+            "usually",
+            "serves",
+            "us",
+            "as",
+            "an",
+            "address",
+            "in",
+            "ram",
+            "but",
+            "we",
+            "can",
+            "also",
+            "use",
+            "it",
+            "as",
+            "an",
+            "address",
+            "in",
+            "program",
+            "memory"
+          ],
+          "asr_tokens": [
+            "notice",
+            "that",
+            "register",
+            "a",
+            "usually",
+            "serves",
+            "us",
+            "as",
+            "an",
+            "address",
+            "in",
+            "ram",
+            "but",
+            "we",
+            "can",
+            "also",
+            "use",
+            "it",
+            "as",
+            "an",
+            "address",
+            "in",
+            "program",
+            "memory"
+          ],
+          "differences": [],
+          "transcript": "Notice that Register A usually serves us as an address in RAM, but we can also use it as an address in program memory.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.04,
+              "avg_logprob": -0.2302,
+              "no_speech_prob": 0.0159
+            },
+            {
+              "start": 5.04,
+              "end": 9.36,
+              "avg_logprob": -0.2302,
+              "no_speech_prob": 0.0159
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "255_4.4_a-as-address__03-single.wav",
+      "text": "That's what we'll do here.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.2-4.4",
+      "route_ids": [
+        "255_4.4_a-as-address"
+      ],
+      "flags": [],
+      "sha256": "49a67ca129b7217c83331bdf35ea551734814533663c6e22bfa4bdd10d3fc980",
+      "bytes": 69164,
+      "metrics": {
+        "duration_seconds": 1.44,
+        "active_span_seconds": 1.13,
+        "active_seconds": 1.04,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.03,
+        "interior_silences": [
+          {
+            "start": 0.39,
+            "duration": 0.03
+          },
+          {
+            "start": 0.49,
+            "duration": 0.02
+          },
+          {
+            "start": 1.17,
+            "duration": 0.02
+          },
+          {
+            "start": 0.3,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -5.7395,
+        "rms_dbfs": -21.1263,
+        "speech_span_rms_dbfs": -20.0738,
+        "activity_threshold_dbfs": -41.9061,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 101.3621,
+          "median": 129.0323,
+          "p90": 215.2047,
+          "p90_p10_semitones": 13.0343,
+          "frames": 37,
+          "contour_approx": [
+            [
+              0.1,
+              103.8961
+            ],
+            [
+              0.12,
+              97.561
+            ],
+            [
+              0.14,
+              114.2857
+            ],
+            [
+              0.16,
+              105.2632
+            ],
+            [
+              0.18,
+              105.2632
+            ],
+            [
+              0.2,
+              111.1111
+            ],
+            [
+              0.22,
+              121.2121
+            ],
+            [
+              0.24,
+              148.1481
+            ],
+            [
+              0.26,
+              163.2653
+            ],
+            [
+              0.28,
+              163.2653
+            ],
+            [
+              0.4,
+              228.5714
+            ],
+            [
+              0.42,
+              210.5263
+            ],
+            [
+              0.46,
+              444.4444
+            ],
+            [
+              0.48,
+              421.0526
+            ],
+            [
+              0.5,
+              222.2222
+            ],
+            [
+              0.52,
+              153.8462
+            ],
+            [
+              0.54,
+              150.9434
+            ],
+            [
+              0.56,
+              153.8462
+            ],
+            [
+              0.58,
+              150.9434
+            ],
+            [
+              0.6,
+              133.3333
+            ],
+            [
+              0.62,
+              133.3333
+            ],
+            [
+              0.64,
+              126.9841
+            ],
+            [
+              0.66,
+              115.942
+            ],
+            [
+              0.7,
+              126.9841
+            ],
+            [
+              0.72,
+              126.9841
+            ],
+            [
+              0.74,
+              126.9841
+            ],
+            [
+              0.76,
+              129.0323
+            ],
+            [
+              0.78,
+              129.0323
+            ],
+            [
+              0.8,
+              129.0323
+            ],
+            [
+              0.82,
+              129.0323
+            ],
+            [
+              0.84,
+              125.0
+            ],
+            [
+              0.86,
+              133.3333
+            ],
+            [
+              0.98,
+              121.2121
+            ],
+            [
+              1.0,
+              108.1081
+            ],
+            [
+              1.02,
+              97.561
+            ],
+            [
+              1.04,
+              80.8081
+            ],
+            [
+              1.06,
+              79.2079
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.74,
+        "approx_words_per_second": 6.1947
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "that",
+            "is",
+            "what",
+            "we",
+            "will",
+            "do",
+            "here"
+          ],
+          "asr_tokens": [
+            "that",
+            "is",
+            "what",
+            "we",
+            "will",
+            "do",
+            "here"
+          ],
+          "differences": [],
+          "transcript": "That's what we'll do here.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2998,
+              "no_speech_prob": 0.0063
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "that",
+            "is",
+            "what",
+            "we",
+            "will",
+            "do",
+            "here"
+          ],
+          "asr_tokens": [
+            "that",
+            "is",
+            "what",
+            "we",
+            "will",
+            "do",
+            "here"
+          ],
+          "differences": [],
+          "transcript": "That's what we'll do here.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3091,
+              "no_speech_prob": 0.0281
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 23,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 52,
+      "median_pitch_proxy_hz": 140.4762,
+      "median_rms_dbfs": -18.8316
+    }
+  },
+  "summary": {
+    "candidate": 2,
+    "uncertain": 10,
+    "screened": 11
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "249_4.3_see-you-tomorrow__01-single.wav",
+      "text": "See you tomorrow at 07:00",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"See you tomorrow at 7 o'clock.\". Expected: 'See you tomorrow at 07:00'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "251_4.4_normandy__08-single.wav",
+      "text": "The sooner we finish, the more people we'll save.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The sooner we finish, the more people will save.'. Expected: \"The sooner we finish, the more people we'll save.\". Inspect differences / retake if justified."
+        }
+      ]
+    }
+  ],
+  "uncertain": [
+    {
+      "filename": "251_4.4_normandy__01-single.wav",
+      "text": "Good morning, have you heard the news?",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.1 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "251_4.4_normandy__03-single.wav",
+      "text": "That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.0 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "252_4.4_hungary__01-single.wav",
+      "text": "A few months ago the Nazis occupied Hungary.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 25.1 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "252_4.4_hungary__03-single.wav",
+      "text": "I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "253_4.4_turing-limits__01-single.wav",
+      "text": "When Turing analyzed what a computing machine can do, he realized that for one machine to be able to carry out every computation, it needs to have a number of basic abilities.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "253_4.4_turing-limits__02-single.wav",
+      "text": "The computer we built doesn't have all of those abilities.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.0 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "254_4.4_conditional-jump__01-single.wav",
+      "text": "It turns out that all we need to add to our machine so that it can carry out any computation is what's called a conditional jump ability.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "254_4.4_conditional-jump__03-single.wav",
+      "text": "What's more, we need to let the machine decide whether it does this, based on the result of the calculation.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: tiny.en"
+        }
+      ]
+    },
+    {
+      "filename": "255_4.4_a-as-address__01-single.wav",
+      "text": "Since we don't have room in the instruction both to say where we're jumping to and to carry out a calculation, we'll use the contents of register A as the jump address.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "255_4.4_a-as-address__02-single.wav",
+      "text": "Notice that register A usually serves us as an address in RAM, but we can also use it as an address in program memory.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    }
+  ]
+}

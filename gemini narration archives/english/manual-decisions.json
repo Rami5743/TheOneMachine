@@ -208,5 +208,11 @@
     "selected_member": "192_4.1_fetch-execute__03-single-retake-a.wav",
     "sha256": "a886ef59bf085974b6158528e7bb76256c88793acc4e3522d979ca1e389651cc",
     "reason": "Both ASR exact They'll work and remainder."
+  },
+  "249_4.3_see-you-tomorrow__01-single.wav": {
+    "status": "pass",
+    "selected_member": "249_4.3_see-you-tomorrow__01-single.wav",
+    "sha256": "769e3d9d5e7751b13ce3aedb525c56348cd47513568350e145300c70852b2f12",
+    "reason": "07:00 spoken seven o'clock; both ASRs exact audio meaning, no issue."
   }
 }
