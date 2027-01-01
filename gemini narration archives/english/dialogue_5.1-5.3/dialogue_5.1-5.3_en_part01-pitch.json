@@ -1,0 +1,244 @@
+{
+  "english-production/archives/dialogue_5.1-5.3_en/dialogue_5.1-5.3_en_part01.zip": {
+    "266_5.1_we-will-demonstrate__01-single.wav": {
+      "frames": 74,
+      "p10": 105.8,
+      "median": 148.2,
+      "p90": 228.8,
+      "range_semitones": 13.4,
+      "voiced_high_ratio": 0.108
+    },
+    "266_5.1_we-will-demonstrate__02-single.wav": {
+      "frames": 8,
+      "p10": 75.7,
+      "median": 114.6,
+      "p90": 232.7,
+      "range_semitones": 19.4,
+      "voiced_high_ratio": 0.375
+    },
+    "266_5.1_we-will-demonstrate__03-single.wav": {
+      "frames": 111,
+      "p10": 114.8,
+      "median": 178.9,
+      "p90": 217.6,
+      "range_semitones": 11.1,
+      "voiced_high_ratio": 0.081
+    },
+    "267_5.1_ibm-machines__01-single.wav": {
+      "frames": 59,
+      "p10": 90.9,
+      "median": 167.3,
+      "p90": 206.0,
+      "range_semitones": 14.2,
+      "voiced_high_ratio": 0.0
+    },
+    "267_5.1_ibm-machines__02-single.wav": {
+      "frames": 51,
+      "p10": 85.6,
+      "median": 106.9,
+      "p90": 159.7,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.0
+    },
+    "268_5.1_babbage-lovelace__01-single.wav": {
+      "frames": 158,
+      "p10": 106.1,
+      "median": 127.0,
+      "p90": 183.0,
+      "range_semitones": 9.4,
+      "voiced_high_ratio": 0.0
+    },
+    "268_5.1_babbage-lovelace__02-single.wav": {
+      "frames": 82,
+      "p10": 91.9,
+      "median": 129.8,
+      "p90": 186.4,
+      "range_semitones": 12.3,
+      "voiced_high_ratio": 0.024
+    },
+    "268_5.1_babbage-lovelace__03-single.wav": {
+      "frames": 275,
+      "p10": 106.6,
+      "median": 144.5,
+      "p90": 236.9,
+      "range_semitones": 13.8,
+      "voiced_high_ratio": 0.138
+    },
+    "269_5.1_jump-back-loop__01-single.wav": {
+      "frames": 228,
+      "p10": 86.6,
+      "median": 128.1,
+      "p90": 193.6,
+      "range_semitones": 13.9,
+      "voiced_high_ratio": 0.075
+    },
+    "269_5.1_jump-back-loop__02-single.wav": {
+      "frames": 142,
+      "p10": 108.6,
+      "median": 164.5,
+      "p90": 202.7,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.063
+    },
+    "269_5.1_jump-back-loop__03-single.wav": {
+      "frames": 47,
+      "p10": 96.8,
+      "median": 186.9,
+      "p90": 214.7,
+      "range_semitones": 13.8,
+      "voiced_high_ratio": 0.0
+    },
+    "269_5.1_jump-back-loop__04-single.wav": {
+      "frames": 37,
+      "p10": 141.8,
+      "median": 152.4,
+      "p90": 243.3,
+      "range_semitones": 9.4,
+      "voiced_high_ratio": 0.216
+    },
+    "270_5.1_memory-changes__01-single.wav": {
+      "frames": 241,
+      "p10": 101.2,
+      "median": 133.0,
+      "p90": 250.4,
+      "range_semitones": 15.7,
+      "voiced_high_ratio": 0.116
+    },
+    "270_5.1_memory-changes__02-single.wav": {
+      "frames": 186,
+      "p10": 107.6,
+      "median": 155.3,
+      "p90": 238.8,
+      "range_semitones": 13.8,
+      "voiced_high_ratio": 0.167
+    },
+    "270_5.1_memory-changes__03-single.wav": {
+      "frames": 327,
+      "p10": 94.7,
+      "median": 127.7,
+      "p90": 199.6,
+      "range_semitones": 12.9,
+      "voiced_high_ratio": 0.067
+    },
+    "271_5.1_conditional-jump__01-single.wav": {
+      "frames": 138,
+      "p10": 98.4,
+      "median": 145.6,
+      "p90": 193.7,
+      "range_semitones": 11.7,
+      "voiced_high_ratio": 0.087
+    },
+    "271_5.1_conditional-jump__02-single.wav": {
+      "frames": 128,
+      "p10": 96.0,
+      "median": 148.3,
+      "p90": 233.4,
+      "range_semitones": 15.4,
+      "voiced_high_ratio": 0.141
+    },
+    "271_5.1_conditional-jump__03-single.wav": {
+      "frames": 95,
+      "p10": 106.9,
+      "median": 197.2,
+      "p90": 229.0,
+      "range_semitones": 13.2,
+      "voiced_high_ratio": 0.232
+    },
+    "271_5.1_conditional-jump__04-single.wav": {
+      "frames": 64,
+      "p10": 91.7,
+      "median": 100.4,
+      "p90": 113.7,
+      "range_semitones": 3.7,
+      "voiced_high_ratio": 0.016
+    },
+    "271_5.1_conditional-jump__05-single.wav": {
+      "frames": 127,
+      "p10": 93.8,
+      "median": 123.6,
+      "p90": 206.0,
+      "range_semitones": 13.6,
+      "voiced_high_ratio": 0.063
+    },
+    "272_5.1_why-loops__01-single.wav": {
+      "frames": 170,
+      "p10": 113.6,
+      "median": 164.2,
+      "p90": 251.1,
+      "range_semitones": 13.7,
+      "voiced_high_ratio": 0.206
+    },
+    "272_5.1_why-loops__02-single.wav": {
+      "frames": 102,
+      "p10": 116.2,
+      "median": 162.5,
+      "p90": 222.7,
+      "range_semitones": 11.3,
+      "voiced_high_ratio": 0.127
+    },
+    "272_5.1_why-loops__03-single.wav": {
+      "frames": 62,
+      "p10": 114.8,
+      "median": 147.8,
+      "p90": 221.4,
+      "range_semitones": 11.4,
+      "voiced_high_ratio": 0.113
+    },
+    "272_5.1_why-loops__04-single.wav": {
+      "frames": 145,
+      "p10": 96.8,
+      "median": 124.1,
+      "p90": 204.6,
+      "range_semitones": 12.9,
+      "voiced_high_ratio": 0.069
+    },
+    "272_5.1_why-loops__05-single.wav": {
+      "frames": 100,
+      "p10": 99.8,
+      "median": 119.5,
+      "p90": 167.4,
+      "range_semitones": 9.0,
+      "voiced_high_ratio": 0.01
+    },
+    "272_5.1_why-loops__06-single.wav": {
+      "frames": 229,
+      "p10": 96.8,
+      "median": 117.7,
+      "p90": 202.3,
+      "range_semitones": 12.8,
+      "voiced_high_ratio": 0.066
+    },
+    "272_5.1_why-loops__07-single.wav": {
+      "frames": 83,
+      "p10": 93.8,
+      "median": 118.2,
+      "p90": 167.8,
+      "range_semitones": 10.1,
+      "voiced_high_ratio": 0.0
+    },
+    "272_5.1_why-loops__08-single.wav": {
+      "frames": 51,
+      "p10": 107.2,
+      "median": 117.1,
+      "p90": 265.7,
+      "range_semitones": 15.7,
+      "voiced_high_ratio": 0.216
+    },
+    "273_5.1_reset-keeps-memory__01-single.wav": {
+      "frames": 12,
+      "p10": 135.1,
+      "median": 164.2,
+      "p90": 190.3,
+      "range_semitones": 5.9,
+      "voiced_high_ratio": 0.0
+    },
+    "273_5.1_reset-keeps-memory__02-single.wav": {
+      "frames": 123,
+      "p10": 103.8,
+      "median": 161.2,
+      "p90": 207.7,
+      "range_semitones": 12.0,
+      "voiced_high_ratio": 0.057
+    }
+  }
+}

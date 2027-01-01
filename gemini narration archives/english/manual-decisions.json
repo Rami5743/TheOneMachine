@@ -226,5 +226,11 @@
     "selected_member": "258_4.4_pc-and-control__02-single.wav",
     "sha256": "269447fc4d8ebd1435df5268d4c97f226d76c9d32d58fbf3d3d47b5a83a13e7f",
     "reason": "write/right homophones, no actual difference, YIN median 129.6."
+  },
+  "268_5.1_babbage-lovelace__01-single.wav": {
+    "status": "pass",
+    "selected_member": "268_5.1_babbage-lovelace__01-single.wav",
+    "sha256": "2279e3739a00ae3a9aaa7fb4028ae22c881ddb380ce68dc8e28ceb30e8e65230",
+    "reason": "ASRs serialize a hundred as 100, not evidence of added or missing article. Both exact Babbage and Ada Lovelace; YIN middle 127.0, ordinary RMS."
   }
 }

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "272_5.1_why-loops__04-single-retake-a",
+    "filename": "272_5.1_why-loops__04-single-retake-a.wav",
+    "text": "But what if you had to multiply by a bigger number, say 1017?",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "272_5.1_why-loops"
+    ],
+    "direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant. Pronounce number 1017 exactly as one thousand seventeen, not two thousand seventeen or one hundred seventeen. Keep natural speech, all syllables audible. Independent take a.",
+    "whole_utterance": "You'll see that with loops you can do quite a few calculations that would otherwise be much harder to do. For example, you already wrote a program that multiplies a number by 8. For that, you had to repeat the same instruction 8 times. But what if you had to multiply by a bigger number, say 1017? Would you have to write a program with 1017 identical lines? What if you didn't know in advance what you had to multiply by, and instead it was another piece of data that someone feeds into the computer? After all, you don't want to change the program every time the data changes. That's exactly where loops can help you.",
+    "preceding_context": "Von Neumann: A lot of the time we don't really want the loop to go on forever. So instead of jumping from the end of the loop back to its start, we can do a conditional jump. We'll check a certain condition and jump to the start of the loop only if it holds. If not, we'll move on, and that way we'll end the loop. That means the loop will actually run a certain number of times, and then the program will continue.",
+    "following_context": "Von Neumann: One last thing. Notice that when we connect the reset, the memory and the registers aren't erased. Since we run all sorts of programs on the computer, we can't know what the previous ones did, so we can no longer assume that everything was at 0 before the program started running.",
+    "sentence_before": "For that, you had to repeat the same instruction 8 times.",
+    "sentence_after": "Would you have to write a program with 1017 identical lines?",
+    "sentence_direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant.",
+    "original_filename": "272_5.1_why-loops__04-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "ASR disagreement about 1017."
+  },
+  {
+    "id": "272_5.1_why-loops__04-single-retake-b",
+    "filename": "272_5.1_why-loops__04-single-retake-b.wav",
+    "text": "But what if you had to multiply by a bigger number, say 1017?",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "272_5.1_why-loops"
+    ],
+    "direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant. Pronounce number 1017 exactly as one thousand seventeen, not two thousand seventeen or one hundred seventeen. Keep natural speech, all syllables audible. Independent take b.",
+    "whole_utterance": "You'll see that with loops you can do quite a few calculations that would otherwise be much harder to do. For example, you already wrote a program that multiplies a number by 8. For that, you had to repeat the same instruction 8 times. But what if you had to multiply by a bigger number, say 1017? Would you have to write a program with 1017 identical lines? What if you didn't know in advance what you had to multiply by, and instead it was another piece of data that someone feeds into the computer? After all, you don't want to change the program every time the data changes. That's exactly where loops can help you.",
+    "preceding_context": "Von Neumann: A lot of the time we don't really want the loop to go on forever. So instead of jumping from the end of the loop back to its start, we can do a conditional jump. We'll check a certain condition and jump to the start of the loop only if it holds. If not, we'll move on, and that way we'll end the loop. That means the loop will actually run a certain number of times, and then the program will continue.",
+    "following_context": "Von Neumann: One last thing. Notice that when we connect the reset, the memory and the registers aren't erased. Since we run all sorts of programs on the computer, we can't know what the previous ones did, so we can no longer assume that everything was at 0 before the program started running.",
+    "sentence_before": "For that, you had to repeat the same instruction 8 times.",
+    "sentence_after": "Would you have to write a program with 1017 identical lines?",
+    "sentence_direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant.",
+    "original_filename": "272_5.1_why-loops__04-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "ASR disagreement about 1017."
+  },
+  {
+    "id": "272_5.1_why-loops__05-single-retake-a",
+    "filename": "272_5.1_why-loops__05-single-retake-a.wav",
+    "text": "Would you have to write a program with 1017 identical lines?",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "272_5.1_why-loops"
+    ],
+    "direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant. Pronounce number 1017 exactly as one thousand seventeen, not two thousand seventeen or one hundred seventeen. Keep natural speech, all syllables audible. Independent take a.",
+    "whole_utterance": "You'll see that with loops you can do quite a few calculations that would otherwise be much harder to do. For example, you already wrote a program that multiplies a number by 8. For that, you had to repeat the same instruction 8 times. But what if you had to multiply by a bigger number, say 1017? Would you have to write a program with 1017 identical lines? What if you didn't know in advance what you had to multiply by, and instead it was another piece of data that someone feeds into the computer? After all, you don't want to change the program every time the data changes. That's exactly where loops can help you.",
+    "preceding_context": "Von Neumann: A lot of the time we don't really want the loop to go on forever. So instead of jumping from the end of the loop back to its start, we can do a conditional jump. We'll check a certain condition and jump to the start of the loop only if it holds. If not, we'll move on, and that way we'll end the loop. That means the loop will actually run a certain number of times, and then the program will continue.",
+    "following_context": "Von Neumann: One last thing. Notice that when we connect the reset, the memory and the registers aren't erased. Since we run all sorts of programs on the computer, we can't know what the previous ones did, so we can no longer assume that everything was at 0 before the program started running.",
+    "sentence_before": "But what if you had to multiply by a bigger number, say 1017?",
+    "sentence_after": "What if you didn't know in advance what you had to multiply by, and instead it was another piece of data that someone feeds into the computer?",
+    "sentence_direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant.",
+    "original_filename": "272_5.1_why-loops__05-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "ASR disagreement about 1017."
+  },
+  {
+    "id": "272_5.1_why-loops__05-single-retake-b",
+    "filename": "272_5.1_why-loops__05-single-retake-b.wav",
+    "text": "Would you have to write a program with 1017 identical lines?",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "272_5.1_why-loops"
+    ],
+    "direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant. Pronounce number 1017 exactly as one thousand seventeen, not two thousand seventeen or one hundred seventeen. Keep natural speech, all syllables audible. Independent take b.",
+    "whole_utterance": "You'll see that with loops you can do quite a few calculations that would otherwise be much harder to do. For example, you already wrote a program that multiplies a number by 8. For that, you had to repeat the same instruction 8 times. But what if you had to multiply by a bigger number, say 1017? Would you have to write a program with 1017 identical lines? What if you didn't know in advance what you had to multiply by, and instead it was another piece of data that someone feeds into the computer? After all, you don't want to change the program every time the data changes. That's exactly where loops can help you.",
+    "preceding_context": "Von Neumann: A lot of the time we don't really want the loop to go on forever. So instead of jumping from the end of the loop back to its start, we can do a conditional jump. We'll check a certain condition and jump to the start of the loop only if it holds. If not, we'll move on, and that way we'll end the loop. That means the loop will actually run a certain number of times, and then the program will continue.",
+    "following_context": "Von Neumann: One last thing. Notice that when we connect the reset, the memory and the registers aren't erased. Since we run all sorts of programs on the computer, we can't know what the previous ones did, so we can no longer assume that everything was at 0 before the program started running.",
+    "sentence_before": "But what if you had to multiply by a bigger number, say 1017?",
+    "sentence_after": "What if you didn't know in advance what you had to multiply by, and instead it was another piece of data that someone feeds into the computer?",
+    "sentence_direction": "Illustrative rhetorical questions meant to get learner thinking, not disbelief or interrogating. Numbers clear, small amused contrast on repeated identical lines. End helpful not triumphant.",
+    "original_filename": "272_5.1_why-loops__05-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "ASR disagreement about 1017."
+  }
+]
