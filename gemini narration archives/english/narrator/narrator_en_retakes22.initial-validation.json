@@ -1,0 +1,58 @@
+{
+  "archive": "narrator_en_retakes22.zip",
+  "sha256": "541af8f1de38ed776947b169dc963a339338b8113a19d4bd75af389a2dac6135",
+  "bytes": 3199102,
+  "expected_count": 8,
+  "actual_count": 8,
+  "entries": [
+    {
+      "filename": "tasks-10_027__01-single-retake-r2-a.wav",
+      "sha256": "fc25bd1ea8a1e666e7e1211e63cebc974656d002f310de89df06f23cf070a784",
+      "bytes": 381164,
+      "duration_seconds": 7.94
+    },
+    {
+      "filename": "tasks-10_027__01-single-retake-r2-b.wav",
+      "sha256": "d016ae5b9d89fcd23574e601ad2de518b69dac5c512575771d2baedbd380435f",
+      "bytes": 373484,
+      "duration_seconds": 7.78
+    },
+    {
+      "filename": "tasks-7_043__05-single-retake-r4-a.wav",
+      "sha256": "c1bdebc27429c16eb16a2d5f4eb01428f1f86fbf226dcd6c1206f6304de94455",
+      "bytes": 880364,
+      "duration_seconds": 18.34
+    },
+    {
+      "filename": "tasks-7_043__05-single-retake-r4-b.wav",
+      "sha256": "ceaf8dc580936d98d503915e17cd522b55d4c266b46b0b82af57631a07fe04ea",
+      "bytes": 805964,
+      "duration_seconds": 16.79
+    },
+    {
+      "filename": "tasks-8_007__01-single-retake-r4-a.wav",
+      "sha256": "866d027a28dfae0291cf2d16fd050186764240d43c2533b3d2d3be3224bb5105",
+      "bytes": 227564,
+      "duration_seconds": 4.74
+    },
+    {
+      "filename": "tasks-8_007__01-single-retake-r4-b.wav",
+      "sha256": "54c9e784f339dc5b04ad0f692326eb660330a8714d99b208ea23ce93a6648cb6",
+      "bytes": 242444,
+      "duration_seconds": 5.05
+    },
+    {
+      "filename": "hints-2_038__01-single-retake-r2-a.wav",
+      "sha256": "378b7c82da955a36fe1cfd09c0355503cc2904ed5de4d8b1026d636b58badea1",
+      "bytes": 494444,
+      "duration_seconds": 10.3
+    },
+    {
+      "filename": "hints-2_038__01-single-retake-r2-b.wav",
+      "sha256": "83211de1aed1b0c2846d86807d60c4398b7ee7b2fb1dac5cb5559b042d342d5f",
+      "bytes": 476684,
+      "duration_seconds": 9.93
+    }
+  ],
+  "archive_structurally_valid": true
+}
