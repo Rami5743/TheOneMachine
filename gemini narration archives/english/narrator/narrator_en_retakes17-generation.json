@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tasks-2_007__03-single-retake-r4-a",
+    "wav": "tasks-2_007__03-single.wav",
+    "filename": "tasks-2_007__03-single-retake-r4-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "That's tedious and wastes a lot of Nands.",
+    "source_text": "That's tedious and wastes a lot of Nands.",
+    "spoken_text": "That's tedious and wastes a lot of Nands.",
+    "group": "tasks-2",
+    "batch": "tasks-2",
+    "route_id": "tasks-2_007",
+    "route_ids": [
+      "tasks-2_007"
+    ],
+    "whole_utterance": "We want the ALU to be able to do lots of operations. In principle we could implement each of them and then choose between them with one big mux. That's tedious and wastes a lot of Nands. So we'll do the operations in 3 stages. We apply a simple operation to each of the inputs (with this card), then do the ALU0 operation, and then apply a simple operation to the output again. That gives us a variety of operations: some are useless, some are identical to each other, but some will be very useful.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "In principle we could implement each of them and then choose between them with one big mux.",
+    "sentence_after": "So we'll do the operations in 3 stages.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"That's tedious and wastes a lot of nans.\"; tiny.en: \"That's tedious and wastes a lot of nans.\" Full sentence; use Nandz in phonetic synthesis input (same intended plural noun), with an unmistakable d closure/release before z and no extra vowel. Keep normal speed and neutral delivery.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Final Nands: /nændz/; clear final d closure before voiced z, no extra syllable.",
+    "original_filename": "tasks-2_007__03-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"That's tedious and wastes a lot of nans.\"; tiny.en: \"That's tedious and wastes a lot of nans.\""
+  },
+  {
+    "id": "tasks-2_007__03-single-retake-r4-b",
+    "wav": "tasks-2_007__03-single.wav",
+    "filename": "tasks-2_007__03-single-retake-r4-b.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "That's tedious and wastes a lot of Nands.",
+    "source_text": "That's tedious and wastes a lot of Nands.",
+    "spoken_text": "That's tedious and wastes a lot of Nands.",
+    "group": "tasks-2",
+    "batch": "tasks-2",
+    "route_id": "tasks-2_007",
+    "route_ids": [
+      "tasks-2_007"
+    ],
+    "whole_utterance": "We want the ALU to be able to do lots of operations. In principle we could implement each of them and then choose between them with one big mux. That's tedious and wastes a lot of Nands. So we'll do the operations in 3 stages. We apply a simple operation to each of the inputs (with this card), then do the ALU0 operation, and then apply a simple operation to the output again. That gives us a variety of operations: some are useless, some are identical to each other, but some will be very useful.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "In principle we could implement each of them and then choose between them with one big mux.",
+    "sentence_after": "So we'll do the operations in 3 stages.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"That's tedious and wastes a lot of nans.\"; tiny.en: \"That's tedious and wastes a lot of nans.\" Full sentence; use Nandz in phonetic synthesis input (same intended plural noun), with an unmistakable d closure/release before z and no extra vowel. Keep normal speed and neutral delivery.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Final Nands: /nændz/; clear final d closure before voiced z, no extra syllable.",
+    "original_filename": "tasks-2_007__03-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"That's tedious and wastes a lot of nans.\"; tiny.en: \"That's tedious and wastes a lot of nans.\""
+  }
+]

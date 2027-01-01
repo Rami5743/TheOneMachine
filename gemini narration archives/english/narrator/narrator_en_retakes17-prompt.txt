@@ -1,0 +1,7 @@
+Generate both actual whole-sentence WAVs using Gemini TTS Erinome only, ordinary American English. Mono PCM16 24000 Hz. Flat ZIP narrator_en_retakes17.zip in private narrator_en folder, no overwrite or permission change. Verify 2/2 and report SHA-256 and link. Final Nands must include the d consonant before z. Nandz phonetic spelling in synthesis input only, one syllable. No extra words or artificial pause.
+
+tasks-2_007__03-single-retake-r4-a.wav: That's tedious and wastes a lot of Nands.
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Final Nands: /nændz/; clear final d closure before voiced z, no extra syllable.
+
+tasks-2_007__03-single-retake-r4-b.wav: That's tedious and wastes a lot of Nands.
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Final Nands: /nændz/; clear final d closure before voiced z, no extra syllable.
