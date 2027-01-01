@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tasks-4_014__04-single-retake-a",
+    "wav": "tasks-4_014__04-single.wav",
+    "filename": "tasks-4_014__04-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Alternatively, you can write the name of a label there and let the gnome fill in the number himself.",
+    "source_text": "Alternatively, you can write the name of a label there and let the gnome fill in the number himself.",
+    "spoken_text": "Alternatively, you can write the name of a label there and let the gnome fill in the number himself.",
+    "group": "tasks-4",
+    "batch": "tasks-4",
+    "route_id": "tasks-4_014",
+    "route_ids": [
+      "tasks-4_014"
+    ],
+    "whole_utterance": "You need to write in register A the number of the instruction you want to jump to. For example, this is instruction 1, because we started programming at register number 1. You can simply put the number 1 there. Alternatively, you can write the name of a label there and let the gnome fill in the number himself. That has quite a few advantages — your choice.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "You can simply put the number 1 there.",
+    "sentence_after": "That has quite a few advantages — your choice.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Alternatively, you can write the name of a label there and let the known fill in the number himself.'; tiny.en: 'Alternatively, you can write the name of a label there and let the known fill in the number himself.' Pronounce gnome as “nome”, with a clear final m rather than n; the g is silent.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress.",
+    "original_filename": "tasks-4_014__04-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Alternatively, you can write the name of a label there and let the known fill in the number himself.'; tiny.en: 'Alternatively, you can write the name of a label there and let the known fill in the number himself.'"
+  },
+  {
+    "id": "tasks-5_006__01-single-retake-a",
+    "wav": "tasks-5_006__01-single.wav",
+    "filename": "tasks-5_006__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "And the reset: the ALU computes 0 and the result is written to *A, that is, to Out0.",
+    "source_text": "And the reset: the ALU computes 0 and the result is written to *A, that is, to Out0.",
+    "spoken_text": "And the reset: the ALU computes 0 and the result is written to *A, that is, to Out0.",
+    "group": "tasks-5",
+    "batch": "tasks-5",
+    "route_id": "tasks-5_006",
+    "route_ids": [
+      "tasks-5_006"
+    ],
+    "whole_utterance": "And the reset: the ALU computes 0 and the result is written to *A, that is, to Out0. This has to be done explicitly — a reset doesn't erase memory, so you can't assume Out0 starts at 0.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "This has to be done explicitly — a reset doesn't erase memory, so you can't assume Out0 starts at 0.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'and the reset, the ALU Compute 0, and the result is written to star A, that is, to out 0.'; tiny.en: 'and the reset. The ALU Compute 0 and the result is written to star A. That is to out 0.' Clearly complete the final /s/ in “computes”, before zero; the ALU computes, not compute.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone.",
+    "original_filename": "tasks-5_006__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'and the reset, the ALU Compute 0, and the result is written to star A, that is, to out 0.'; tiny.en: 'and the reset. The ALU Compute 0 and the result is written to star A. That is to out 0.'"
+  }
+]
