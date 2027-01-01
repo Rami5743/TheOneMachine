@@ -1,0 +1,44 @@
+[
+  {
+    "id": "119_2.5_workshop-vn__05-single-retake-a",
+    "filename": "119_2.5_workshop-vn__05-single-retake-a.wav",
+    "text": "Lucky he managed to get out of Denmark at the last minute.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "119_2.5_workshop-vn"
+    ],
+    "direction": "Read the sentence exactly, beginning directly with Lucky; no sigh, whew, or extra word, and articulate he distinctly without a forced pause.",
+    "whole_utterance": "Here are some exercises on the binary system. Before you teach the computer to work with the binary system, you'd better get to know it well yourself. I'm going to meet Niels Bohr now. He came from England. Lucky he managed to get out of Denmark at the last minute.",
+    "preceding_context": "Von Neumann: To show that we're writing a number in binary, we add a small 2 at the bottom of the number. For example, one-one-zero in binary equals 6.",
+    "following_context": "Von Neumann: If you get stuck, you can go to Naomi Livesay in the next room. She's in charge of training our computers. She'll be able to help you.",
+    "sentence_before": "He came from England.",
+    "sentence_after": null,
+    "sentence_direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh.",
+    "original_filename": "119_2.5_workshop-vn__05-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "Both ASRs report an extra unwritten Whew interjection, and one drops he."
+  },
+  {
+    "id": "125_2.5_bits-2__02-single-retake-a",
+    "filename": "125_2.5_bits-2__02-single-retake-a.wav",
+    "text": "The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "125_2.5_bits-2"
+    ],
+    "direction": "Read one zero zero zero zero as FIVE separate spoken digits in ordinary paced sequence: one followed by four zeroes. Distinguish each digit; do not read as one million or drop a zero. Read 16 as sixteen.",
+    "whole_utterance": "Right. The smallest five-digit number is one zero zero zero zero in binary, which is actually 16. So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "preceding_context": "Von Neumann: Excellent, I see you've understood the principle. Now we need to teach it to our computer. We can represent numbers using a sequence of bits. If we want to build a card that performs an operation on numbers, we'll feed it buses that represent numbers. A bus 4 bits wide can represent a 4-digit number in binary. I'm not sure that's enough for us. What's the largest number that can be represented this way?",
+    "following_context": "Von Neumann: That's really not enough for us. Sometimes we need numbers in the tens of thousands. I suppose numbers up to 50,000 will be enough for us. How many bits will we need for that?",
+    "sentence_before": "Right.",
+    "sentence_after": "So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "sentence_direction": "Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning.",
+    "original_filename": "125_2.5_bits-2__02-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "Neither ASR confirms exact count of four spoken zeroes; number transcription often normalizes digit strings, so record an alternative with exact count."
+  }
+]

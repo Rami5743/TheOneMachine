@@ -1,0 +1,23 @@
+[
+  {
+    "id": "108_2.4_fermi__01-single-retake-a",
+    "filename": "108_2.4_fermi__01-single-retake-a.wav",
+    "text": "Here are your tasks.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.1-2.4",
+    "route_ids": [
+      "108_2.4_fermi"
+    ],
+    "direction": "Read Here are your tasks in a short natural spoken sentence; ensure here and are are distinct, no pause or exaggerated stress.",
+    "whole_utterance": "Here are your tasks. I need to meet Enrico Fermi; he just got here from Chicago. Now they need to copy the reactor he built there over here, and on a bigger scale.",
+    "preceding_context": "Von Neumann: Try to think how many bits you need to choose between 8 options...",
+    "following_context": "Von Neumann: Excellent work. It's already midnight. You can go to sleep. We'll keep working tomorrow at 8 in the morning. We need to teach our computer to work with numbers, and not just with bits. I need you to remember how to do arithmetic with big numbers.",
+    "sentence_before": null,
+    "sentence_after": "I need to meet Enrico Fermi; he just got here from Chicago.",
+    "sentence_direction": "Practical work handover then brief historical news; normal pace and volume independent of secrecy in the storyline.",
+    "original_filename": "108_2.4_fermi__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "One ASR exact, one hears Hear your tasks; here are may be reduced excessively."
+  }
+]

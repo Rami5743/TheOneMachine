@@ -59,3 +59,17 @@ Exact English text: The problem is that a card that adds 2 digits isn't enough f
 Unspoken context: Von Neumann: I'm leaving you some devices here that convert buses with binary numbers into decimal numbers. You can use them to check what you're doing. I need to get back to Niels. He has a crazy idea of sharing our project with the communists. I need to talk him out of it, and fast. True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little. On the other hand, it's hard to judge Niels. He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar. Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.
 Unspoken direction: Natural humane shift, not melodramatic. Articulate these expected words distinctly in their ordinary connected phrase: niels. Do not substitute the mistranscribed words meals. Independent natural first take.
 Exact English text: On the other hand, it's hard to judge Niels.
+
+
+===== SUB-BATCH 5 =====
+Produce exactly 2 actual English Gemini TTS WAV recordings, as independent whole-sentence retakes in the same named voices. Read only exact source text, not filename, context or directions. Normal conversational speech; no whisper, theatrical acting, stretched words, additions, music or effects. One WAV per filename, 24kHz mono PCM16. Save in existing private Drive folder dialogue_2.5_en as flat ZIP dialogue_2.5_en_retakes05.zip, separate README and SHA256SUMS; no permissions or file changes. Verify all requested WAVs and return actual link.
+
+119_2.5_workshop-vn__05-single-retake-a.wav (Puck)
+Unspoken context: Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh.
+Unspoken direction: Read the sentence exactly, beginning directly with Lucky; no sigh, whew, or extra word, and articulate he distinctly without a forced pause.
+Exact English text: Lucky he managed to get out of Denmark at the last minute.
+
+125_2.5_bits-2__02-single-retake-a.wav (Puck)
+Unspoken context: Brief correctness acknowledgment (“Right”), immediate explanation without special emphasis. Distinguish the digit sequence and its numeric meaning.
+Unspoken direction: Read one zero zero zero zero as FIVE separate spoken digits in ordinary paced sequence: one followed by four zeroes. Distinguish each digit; do not read as one million or drop a zero. Read 16 as sixteen.
+Exact English text: The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.

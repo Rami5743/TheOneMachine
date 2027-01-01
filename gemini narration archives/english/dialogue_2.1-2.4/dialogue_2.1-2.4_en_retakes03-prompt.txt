@@ -1,0 +1,6 @@
+Produce exactly 1 actual English Gemini TTS WAV recordings, as independent whole-sentence retakes in the same named voices. Read only exact source text, not filename, context or directions. Normal conversational speech; no whisper, theatrical acting, stretched words, additions, music or effects. One WAV per filename, 24kHz mono PCM16. Save in existing private Drive folder dialogue_2.1-2.4_en as flat ZIP dialogue_2.1-2.4_en_retakes03.zip, separate README and SHA256SUMS; no permissions or file changes. Verify all requested WAVs and return actual link.
+
+108_2.4_fermi__01-single-retake-a.wav (Puck)
+Unspoken context: Practical work handover then brief historical news; normal pace and volume independent of secrecy in the storyline.
+Unspoken direction: Read Here are your tasks in a short natural spoken sentence; ensure here and are are distinct, no pause or exaggerated stress.
+Exact English text: Here are your tasks.
