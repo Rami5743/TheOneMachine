@@ -1,0 +1,44 @@
+[
+  {
+    "id": "139_2.6_alu-2__04-single-retake-a",
+    "filename": "139_2.6_alu-2__04-single-retake-a.wav",
+    "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "139_2.6_alu-2"
+    ],
+    "direction": "Clarifying teacher explanation; quoted “choose” and “tell” get only subtle distinction, not air-quote drama. Contrast calculator with goal clearly. End in 'one-step ones', where ones means calculations. Pronounce ones /wʌnz/ clearly, not once or another 'one step'. Only a short natural clause pause after calculations; no extra words. Independent natural first take.",
+    "whole_utterance": "Remember, in practice the machine doesn't really choose anything. It does all the calculations, and in the end only one of them comes out. As you remember, we have a card that can \"choose\" between options. This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones. And we have to \"tell\" it to do each calculation separately. It's more like a calculator. But it's an important step in building the computer. In the end, every complex calculation is made up of many simple steps.",
+    "preceding_context": "Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "following_context": "Von Neumann: We'll call it the A L U, which stands for \"Arithmetic Logic Unit.\" It will be able to do arithmetic operations like addition, and logical operations like AND.",
+    "sentence_before": "As you remember, we have a card that can \"choose\" between options.",
+    "sentence_after": "And we have to \"tell\" it to do each calculation separately.",
+    "sentence_direction": "Clarifying teacher explanation; quoted “choose” and “tell” get only subtle distinction, not air-quote drama. Contrast calculator with goal clearly.",
+    "original_filename": "139_2.6_alu-2__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['ones']; recognized ['once', 'one', 'step']. base.en: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step, one step.\"; tiny.en: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step, once.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "147_2.6_alu-progress__01-single-retake-a",
+    "filename": "147_2.6_alu-progress__01-single-retake-a.wav",
+    "text": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.6-3.3",
+    "route_ids": [
+      "147_2.6_alu-progress"
+    ],
+    "direction": "Single understated progress acknowledgment. Not disappointment or applause. Read exactly 'but it's progress' (not 'but that's progress'). Brief ordinary pause at the comma, no long pause or emphasized hesitation. Independent natural first take.",
+    "whole_utterance": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+    "preceding_context": "Von Neumann: Some of these 64 operations are identical to each other, some are strange and probably not useful, but after all that, we're still left with quite a few useful operations that will let us do complicated calculations.",
+    "following_context": "Von Neumann: You may have asked yourself how we do subtraction; after all, it's an operation no less important than addition. Here, look at something cool:",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Single understated progress acknowledgment. Not disappointment or applause.",
+    "original_filename": "147_2.6_alu-progress__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['it']; recognized ['that']. base.en: \"The ALU is still not a computer that can do multi-step calculations, but that's progress.\"; tiny.en: \"The ALU is still not a computer that can do multi-step calculations, but that's progress.\" Longest internal near-silence 0.98 s; check against context and punctuation."
+  }
+]
