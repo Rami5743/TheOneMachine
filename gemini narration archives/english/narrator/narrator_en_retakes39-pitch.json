@@ -1,0 +1,20 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes39.zip": {
+    "messages-1_010__01-single-retake-focused-39-a.wav": {
+      "frames": 44,
+      "p10": 171.3,
+      "median": 222.2,
+      "p90": 235.3,
+      "range_semitones": 5.5,
+      "voiced_high_ratio": 0.136
+    },
+    "tests_011__01-single-retake-focused-39-a.wav": {
+      "frames": 116,
+      "p10": 153.8,
+      "median": 192.8,
+      "p90": 246.2,
+      "range_semitones": 8.1,
+      "voiced_high_ratio": 0.181
+    }
+  }
+}

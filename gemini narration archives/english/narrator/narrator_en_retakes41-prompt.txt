@@ -1,0 +1,17 @@
+Generate 4 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes41.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+messages-2_020__01-single-retake-focused-41-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Read is present-tense reed /riːd/, distinct D before address. Tiny natural word boundary, not readdress.
+Exact synthesis script: Internal read, address input.
+
+messages-2_041__04-single-retake-focused-41-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. This is a continuation of a sentence, ending at taking, without adding it or anything. Do not finish the thought. Natural continuation intonation, all original words exactly.
+Exact synthesis script: The game is suitable for adults too, but if you have the maturity and attention span to take a university-level course, you'd be better off taking
+
+messages-2_053__01-single-retake-focused-41-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Read want and to separately but naturally. Audible T of want, no contraction wanna or added I. Natural question tone.
+Exact synthesis script: Want to test cards?
+
+messages-2_054__01-single-retake-focused-41-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Clear imperative, not cleared. Finish sheet with audible T, not team. Natural question tone, no extra words.
+Exact synthesis script: Clear the progress on the instruction sheet?

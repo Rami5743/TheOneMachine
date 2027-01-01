@@ -856,5 +856,29 @@
     "selected_member": "explain-2_003__05-single-retake-final-technical-38-a.wav",
     "sha256": "1f12861c81ab8fec98bb0fa2886374a5784ae6ad076c90d312ce388dd4383ce9",
     "reason": "Across several whole-sentence retakes, both independent transcriptions consistently recognize surrounding words but render plural NAND as nans/nan’s. Latest take uses explicit NAND’s synthesis with D-before-Z instruction, more moderate pitch and ordinary pace. Exact D consonant not independently established; include for human review."
+  },
+  "messages-1_010__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-1_010__01-single-retake-focused-39-a.wav",
+    "sha256": "3327d8b178fe29724a0c0b53edfea8bd4364bdc548299ac7e6572f7529f24566",
+    "reason": "Whisper base.en exact DMUX, unconstrained Vosk hears the mucks rather than earlier marks. Acoustic check 0.85 s closure (-54.6 dBFS), abrupt event at 0.86 s (-24.1 dBFS), followed by high-front vowel (F1 ~303–329 Hz, F2 ~2395–2797 Hz), supporting dee /diː/ not unstressed the. Remaining words agree; no clipping or marked tone defect."
+  },
+  "messages-2_016__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-2_016__01-single.wav",
+    "sha256": "d2a8953e05904d746457deaaf3159db80331090f01f191a7ddde062bdf297eba",
+    "reason": "Both independent transcripts match all phonemes and words; right is a homophone of write, correctly spoken in English. No extra or missing words and no corroborating signal issue."
+  },
+  "messages-2_021__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-2_021__01-single.wav",
+    "sha256": "fa9ad608faf29f7659f00559b2b25d04642a8b3b154c5d0f6e2ea335bcebb2e3",
+    "reason": "Both independent transcripts match all phonemes and words; right is a homophone of write, correctly spoken in English. No extra or missing words and no corroborating signal issue."
+  },
+  "messages-2_022__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-2_022__01-single.wav",
+    "sha256": "a125508f53de6725c54ac6428d4ff183936b123bbc5499347d3d247d460d9104",
+    "reason": "Both independent transcripts match all phonemes and words; right is a homophone of write, correctly spoken in English. No extra or missing words and no corroborating signal issue."
   }
 }
