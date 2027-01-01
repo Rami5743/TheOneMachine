@@ -10,7 +10,15 @@ def ortho(s,expected):
  # Proper-name spelling variants only when the source explicitly contains the name.
  for name,variants in {'szilard':'szilard|silard|sillard|zilard|zalard|salard|zillard|selard|zelard|seelard','klara':'klara|clara','turing':'turing|turring|touring','livesay':'livesay|livesey|livsay|libsay|livease|livese|live say'}.items():
   if re.search(r'\b'+name+r'\b',expected.lower()):s=re.sub(r'\b(?:'+variants+r')\b',name,s)
- if re.search(r'\bNOT\b',expected) and 'knot' not in expected.lower():s=re.sub(r'\bknot\b','not',s)
+ # ASR typography and exact homophones in named game labels do not establish an audio error.
+ if re.search(r"\bnot(?:[’']s)?\b",expected,re.I) and 'knot' not in expected.lower():s=re.sub(r"\bknot(s|[’']s)?\b",lambda m:"not's" if m.group(1) else 'not',s)
+ if re.search(r'\bnots\b',expected,re.I):s=re.sub(r"\bknots\b","nots",s).replace("not's","nots")
+ if re.search(r'\bors\b',expected,re.I):s=re.sub(r'\boars\b','ors',s)
+ for gate in ('not','and','or','xor','nand'):
+  if re.search(r'\b'+gate+r'4\b',expected,re.I):s=re.sub(r'\b'+gate+r' (?:for|fore|four)\b',gate+'4',s)
+ if re.search(r'\bhalfadder\b',expected,re.I):s=re.sub(r'\bhalf[ -]?adder\b','halfadder',s)
+ if re.search(r'\bfulladder\b',expected,re.I):s=re.sub(r'\bfull[ -]?adder\b','fulladder',s)
+ if re.search(r'\bline of thought 2\s*:',expected,re.I):s=re.sub(r'\bline of thought (?:to|too|two)\b','line of thought 2',s)
  for number,word in [(1,'one'),(2,'two'),(4,'four'),(8,'eight'),(10,'ten')]:
   s=re.sub(r"\b(?:"+str(number)+"|"+word+r")[’']?s(?=\s+(?:digit|place|column)\b)",word+'s',s)
  return s

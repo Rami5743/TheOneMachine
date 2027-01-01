@@ -1,0 +1,29 @@
+Generate 7 actual whole-sentence WAVs using Gemini TTS only in exact voices, PCM16 mono 24kHz, no music or effects. Save a flat ZIP narrator_en_retakes01.zip in the existing private folder narrator_en; verify counts, real links, SHA256, no permission change or overwriting. Read only exact English text below, not directions or context.
+
+hints-1_004__01-single-retake-a.wav (Erinome)
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Think about how AND and AND are related.'; tiny.en: 'Think about how and and and and are related.'
+Exact English text: Think about how And and Nand are related.
+
+hints-1_008__01-single-retake-a.wav (Erinome)
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Line of thought 1, or output 0 in only one case.'; tiny.en: 'line of thought 1, or output 0 in only one case.'
+Exact English text: Line of thought 1: Or outputs 0 in only one case.
+
+hints-1_010__01-single-retake-a.wav (Erinome)
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Line of thought one. What do you need to feed into the NAND so it gives the results the OR should give?'; tiny.en: 'Line of thought 1. What do you need to feed into the NAND so it gives the results the OR should give?'
+Exact English text: Line of thought 1: what do you need to feed into the Nand so it gives the result the Or should give?
+
+hints-1_026__01-single-retake-a.wav (Erinome)
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Split each input into four separate wires, apply the ends you need, and join the wires back together with another splitter.'; tiny.en: 'Split each input into four separate wires, apply the ends you need and join the wires back together with another splitter.'
+Exact English text: Split each input into four separate wires, apply the Ands you need, and join the wires back together with another splitter.
+
+supplement_004__01-single-retake-a.wav (Erinome)
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Short line: normal brisk pace, no theatrical stretch or heightened pitch. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Substantial discrepancy in one recognizer. base.en: 'You can use half-atter.'; tiny.en: 'You can use half adder.'
+Exact English text: You can use halfAdder.
+
+supplement_004__01-single-retake-b.wav (Erinome)
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Short line: normal brisk pace, no theatrical stretch or heightened pitch. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Substantial discrepancy in one recognizer. base.en: 'You can use half-atter.'; tiny.en: 'You can use half adder.'
+Exact English text: You can use halfAdder.
+
+supplement_005__01-single-retake-a.wav (Erinome)
+Unspoken direction: Supportive educational hint; sound matter-of-fact rather than conducting a theatrical conversation. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'You can use prepper num and ALU0.'; tiny.en: 'You can use Preppernam and ALU-0.'
+Exact English text: You can use PreperNum and ALU0.
