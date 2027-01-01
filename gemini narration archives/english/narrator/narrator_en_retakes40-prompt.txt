@@ -1,0 +1,29 @@
+Generate 7 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes40.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+explain-2_059__01-single-retake-focused-40-a.wav (Erinome)
+Unspoken direction: Same Erinome voice, natural fully voiced English. Read A, L, U as distinct letter names /eɪ ɛl juː/ in normal pace, tiny boundaries only; make the L consonant clear. Then say three slash four (not three-quarter) and instruction format. No dramatic stretch or whisper.
+Exact synthesis script: A, L, U, three slash four instruction format.
+
+messages-1_040__01-single-retake-focused-40-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Say MUX /mʌks/, clear short central vowel and audible /ks/, no possessive S after MUX, then four way sixteen. Natural tiny separation.
+Exact synthesis script: Mucks, four way sixteen control input
+
+messages-1_046__01-single-retake-focused-40-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Binary label 11: one one, both digits distinct and no word slash; no eleven. Brief natural boundary only.
+Exact synthesis script: Port one, one input
+
+messages-1_059__01-single-retake-focused-40-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Exact label ng is two letter names /ɛn dʒiː/, N G, not energy or and G. Distinct second letter onset without extra pause.
+Exact synthesis script: Internal N, G input
+
+messages-1_070__01-single-retake-focused-40-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Label In2: in and then number two, with tiny natural boundary, not the word into.
+Exact synthesis script: Internal port in, two input
+
+messages-2_007__01-single-retake-focused-40-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Label Out2: out then number two; pronounce out final t distinctly and a small boundary before two.
+Exact synthesis script: Internal port out, two output
+
+messages-2_008__01-single-retake-focused-40-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome, normal pace, no theatrical emphasis or whisper. Label Out2: out then number two; pronounce out final t distinctly and a small boundary before two.
+Exact synthesis script: Port out, two output
