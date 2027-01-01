@@ -718,5 +718,23 @@
     "selected_member": "solutions-5_044__01-single.wav",
     "sha256": "55b4db3780588f132c6931d0fab1d89d7b9d2a478812d02e2ea2c417e60bbe3e",
     "reason": "Both recognizers agree on all audible words: A too / A2 / A to differ only in spelling of the sound /tu\u02d0/. No corroborating signal defect; context fixes the intended word."
+  },
+  "explain-1_015__02-single.wav": {
+    "status": "pass",
+    "selected_member": "explain-1_015__02-single.wav",
+    "sha256": "5db83c6cd2d1a8b7a875b39f9cb2681a3b2b6fa6625a0ae26b3c4410de845e5b",
+    "reason": "Both independent transcripts reproduce all audible words; write/right are homophones and the context fixes write. No other signal issue."
+  },
+  "explain-1_029__04-single.wav": {
+    "status": "pass",
+    "selected_member": "explain-1_029__04-single.wav",
+    "sha256": "8eaa0b451d279c0e10840831d17385ba7a12c2039e3c16c172fbaf579c893810",
+    "reason": "Both recognizers reproduce negative 32768 to 32767. write/right, lets/let\u2019s and written numbers versus words are sound-equivalent; no corroborating signal defect."
+  },
+  "explain-1_031__09-single.wav": {
+    "status": "pass",
+    "selected_member": "explain-1_031__09-single.wav",
+    "sha256": "8b29ba23a36918b142cba24667437de272db00cc11da66d8200f37e9b14c07e5",
+    "reason": "Vosk independently reproduces every word, including repeated numbers of different numbers; bytes/bites are homophones. Whisper collapses the repetition but no corroborating signal defect. Context and Vosk support exact wording."
   }
 }

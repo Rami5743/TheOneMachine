@@ -1,0 +1,21 @@
+Generate 5 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes35.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken; directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+explain-1_016__01-single-retake-focused-35-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, extra words or unnecessary pauses. We'd with audible contracted D and mess with /ɛ/ (not mass); ordinary sentence stress.
+Exact synthesis script: But if we did that, we'd get a big mess.
+
+explain-1_016__02-single-retake-focused-35-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, extra words or unnecessary pauses. Inc is pronounced exactly like ink, final K fully audible, no extra ending.
+Exact synthesis script: Different parts of the ink work at different speeds, and some bits are computed before others.
+
+explain-1_016__04-single-retake-focused-35-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, extra words or unnecessary pauses. The component Inc is pronounced ink /ɪŋk/; possessive ink's /ɪŋks/, one syllable, no additional vowel or syllable.
+Exact synthesis script: But here, some of the ink's outputs would change before the others and so affect the inputs.
+
+explain-1_016__07-single-retake-focused-35-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, extra words or unnecessary pauses. They'd change: make the contracted d audible, not they changed. Use (not used) in present tense.
+Exact synthesis script: On top of that, they'd change too fast, so the other parts of the computer that use the PC register couldn't keep up.
+
+explain-1_031__10-single-retake-focused-35-a.wav (Erinome)
+Unspoken direction: Neutral, natural, fully voiced Erinome en-US. No whisper, overacting, extra words or unnecessary pauses. All three numbers clearly distinct, two, four, eight; byte rhymes with white. Eight /eɪt/ not eat. Natural even list.
+Exact synthesis script: There are two-byte, four-byte and eight-byte numbers.
