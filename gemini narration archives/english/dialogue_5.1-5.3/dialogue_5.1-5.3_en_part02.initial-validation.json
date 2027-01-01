@@ -1,0 +1,314 @@
+[
+  {
+    "filename": "273_5.1_reset-keeps-memory__03-single.wav",
+    "text": "Since we run all sorts of programs on the computer, we can't know what the previous ones did, so we can no longer assume that everything was at 0 before the program started running.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ac2439ee34055bfc9b5d9fed7b1a6bb838966ea7cc4f4319af6152b2d3b02a98",
+    "duration_seconds": 11.03
+  },
+  {
+    "filename": "275_5.1_here-are-the-tasks__01-single.wav",
+    "text": "Here are your tasks.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ae8e3a2ece547adf53012f4d73036e64d4a40fd62a27fd5f2f97ddf049082241",
+    "duration_seconds": 1.27
+  },
+  {
+    "filename": "278_5.2_choose-operation__01-single.wav",
+    "text": "Excellent.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6dc011cb024b136cd04f85b95a18e3da8a052c4f04b4575a5a0fff538c6ba206",
+    "duration_seconds": 0.89
+  },
+  {
+    "filename": "278_5.2_choose-operation__02-single.wav",
+    "text": "Looks like everything works.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0b8546023f28a82dea06ee2e7e8994e4da3b8f1c98fc85756d55657fb00f706d",
+    "duration_seconds": 1.64
+  },
+  {
+    "filename": "278_5.2_choose-operation__03-single.wav",
+    "text": "Now we want to demonstrate that our machine can do lots of different things.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8283f6c0cce3b70a634766e1200f26f78f3d8e2fab1d3bc257ab641e1df4cd8a",
+    "duration_seconds": 4.23
+  },
+  {
+    "filename": "278_5.2_choose-operation__04-single.wav",
+    "text": "We want to make it possible to choose which operation to do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0bcc37fbf79801a6ec7c09c9224ad78076fd4e2f420e13e7c68bb2cfd546d8d6",
+    "duration_seconds": 4.68
+  },
+  {
+    "filename": "278_5.2_choose-operation__05-single.wav",
+    "text": "We'll connect another port, where we'll feed the operation into the machine.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "25d802050fa231e01467cd315663849951025d5b96dfc0716ec77ed93445b1e4",
+    "duration_seconds": 5.09
+  },
+  {
+    "filename": "278_5.2_choose-operation__06-single.wav",
+    "text": "It'll be something like our ALU, but with more advanced operations, like multiplication and division.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "aca439dc6933b936ac4b550186e36f00b62ea9d78297d35b9ca26744e0864fd0",
+    "duration_seconds": 7.98
+  },
+  {
+    "filename": "279_5.2_two-cases__01-single.wav",
+    "text": "For that, we'll need to make the machine work differently in different cases.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7944432482ee98bec794fadd4cb7f60071c7feabece718cb2ae72b270ebc6b2e",
+    "duration_seconds": 5.17
+  },
+  {
+    "filename": "279_5.2_two-cases__02-single.wav",
+    "text": "This is another case where we'll use a conditional jump.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7e8fcbf530a15ae544bfe70f170017063717656d72a6b820064ba856b1a477f0",
+    "duration_seconds": 4.23
+  },
+  {
+    "filename": "279_5.2_two-cases__03-single.wav",
+    "text": "Let's say we have 2 cases, and in each of them we want to do something different.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bf9ae37c9af283eaa2ed412fe432731d09d23d5656ec78699d97247cae91860d",
+    "duration_seconds": 6.07
+  },
+  {
+    "filename": "279_5.2_two-cases__04-single.wav",
+    "text": "We can do a calculation that checks whether we're in the first case, and if so, jump to the place where the first case is done.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "222c6d4979e76250e01bdaeb6261112e83a8def57e7f86048c3d319106447ad5",
+    "duration_seconds": 8.55
+  },
+  {
+    "filename": "279_5.2_two-cases__05-single.wav",
+    "text": "If not, carry on and do the second one.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9ff1229675db50a6ef2d7c8d937a7e6f4d0f6475e6489b5007187e9b9e87e83b",
+    "duration_seconds": 3.13
+  },
+  {
+    "filename": "279_5.2_two-cases__06-single.wav",
+    "text": "At the end, we need to remember to skip over the first case if we did the second, so we don't do both of them.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "675a2fe2597593e67f90d75966fcf9bcb27ed7aba5ce852573341b20b7c78260",
+    "duration_seconds": 8.42
+  },
+  {
+    "filename": "281_5.2_good-luck__01-single.wav",
+    "text": "Good luck",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3072f3e86784b3e2d8c7746681089e263a60ae2f4bcb36e8b458204eb1bbae52",
+    "duration_seconds": 0.8
+  },
+  {
+    "filename": "283_5.2_all-works__01-single.wav",
+    "text": "Excellent!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2e17e733e46ffe993ca607d8da73d92b36ab6a5e8334e5610ff199d47ed91487",
+    "duration_seconds": 1.0
+  },
+  {
+    "filename": "283_5.2_all-works__02-single.wav",
+    "text": "Everything works.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e1ad368ca8f88c6f57cb19c4918bfa4566602da7d508cec58aa2537813c4b603",
+    "duration_seconds": 1.2
+  },
+  {
+    "filename": "283_5.2_all-works__03-single.wav",
+    "text": "Tomorrow morning we'll present it all to Robert.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c675f6ab7c2cb8437b8fa93651fe1bdb6eee14ece64c2b6938ab715fb0153d8b",
+    "duration_seconds": 2.49
+  },
+  {
+    "filename": "283_5.2_all-works__04-single.wav",
+    "text": "Come at eight to make sure everything is ready.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "888334c69067af4c0318d4fe2968e9abaa8f72041e925f9a1f85d08e06142bd7",
+    "duration_seconds": 2.77
+  },
+  {
+    "filename": "283_5.2_all-works__05-single.wav",
+    "text": "I'll come with Robert around eight thirty.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "499120b01a491ed5523215906977029d392fb8f4acec812783fc09bd27a5deb4",
+    "duration_seconds": 2.69
+  },
+  {
+    "filename": "286_5.3_who-is-he__01-male.wav",
+    "text": "John, who is this guy, and why don't I see an entry pass on him?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "67ec27d156ae24b3b8dbbcd52b980083c5796dcfb4c3fe9f8bdcdbf5a166fad5",
+    "duration_seconds": 4.05
+  },
+  {
+    "filename": "286_5.3_who-is-he__01-female.wav",
+    "text": "John, who is this girl, and why don't I see an entry pass on her?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "f1304cfa827639c282c8ad3c4bbf49545f7685c6a753203a10d9004f5ce27224",
+    "duration_seconds": 4.48
+  },
+  {
+    "filename": "287_5.3_recruited__01-male.wav",
+    "text": "He was wandering around here, so I recruited him to build this machine.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5ba554f696e7e99f9f3149112cecd66f120e679202efe6af95c3b06d9574b0e6",
+    "duration_seconds": 4.73
+  },
+  {
+    "filename": "287_5.3_recruited__01-female.wav",
+    "text": "She was wandering around here, so I recruited her to build this machine.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "03ed4924d0248e416500a2ed6e2e97c7b0af8213f891b939faf14f26f8dc4eb0",
+    "duration_seconds": 4.69
+  },
+  {
+    "filename": "288_5.3_no-clearance__01-single.wav",
+    "text": "You brought a civilian here with no clearance at all?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "b383a2984f3c6b6cd564624e00e2c7d19e399ca6362c284342a6339f5561e270",
+    "duration_seconds": 3.83
+  },
+  {
+    "filename": "288_5.3_no-clearance__02-single.wav",
+    "text": "And into a radioactive room, no less?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "0a4474d8dc42ca295bd54ddabf68b3cdbe4e193f8bfb2fb8e57bf078eb08a04a",
+    "duration_seconds": 2.94
+  },
+  {
+    "filename": "288_5.3_no-clearance__03-single.wav",
+    "text": "Do you know what General Groves will do to us if he finds out?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "bcdb9dd3ae5a43f7f339b22b2e194acc32c6a0f489defafe3bb1df4d3ea0ffcb",
+    "duration_seconds": 3.77
+  },
+  {
+    "filename": "289_5.3_keep-quiet__01-single.wav",
+    "text": "Then maybe it's better if he doesn't find out for now?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "48238e4037bf1cd1a18ac0bf87f36bf31255de79c10e039744255bc42576583c",
+    "duration_seconds": 3.94
+  },
+  {
+    "filename": "290_5.3_groves-security__01-male.wav",
+    "text": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "26a2ad8bb2643a530769781b20695e6dbd681d0072747cadbc3fc2c83a3198ec",
+    "duration_seconds": 12.02
+  },
+  {
+    "filename": "290_5.3_groves-security__02-shared.wav",
+    "text": "It's not my responsibility to do a security check.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fb9d2e1aa694d99f42190536bf5d228a409f3337cb653ad6c7264e338b7b5c97",
+    "duration_seconds": 4.11
+  },
+  {
+    "filename": "290_5.3_groves-security__01-female.wav",
+    "text": "Anyway, security is his responsibility, so if this girl got in here without clearance, then that's Groves's responsibility, and if she has clearance, then there's no problem.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a995bf0571a7de0570baabc229b9b971d50e7d94d2f5113726b64855a7f85a1f",
+    "duration_seconds": 13.14
+  },
+  {
+    "filename": "291_5.3_groves-radiation__01-single.wav",
+    "text": "Radioactivity, by the way, never worried Groves.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2892b863167f1cc908f388028f27f0bdafe21a3002dd3cc3b0289e9a1580110f",
+    "duration_seconds": 3.94
+  },
+  {
+    "filename": "291_5.3_groves-radiation__02-single.wav",
+    "text": "He always says it's something scientists made up so that military people won't get underfoot.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8833895da48f791aa8dd0ec8410396cacc6c1a7bbd037770f346213a3a0c1823",
+    "duration_seconds": 5.33
+  },
+  {
+    "filename": "292_5.3_not-how-it-works__01-single.wav",
+    "text": "John, you know it doesn't work like that...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "0b98cbaf6278f75cd3dc3abe6561061ecc03c43d33118dc81e90b2bee4cbcaf2",
+    "duration_seconds": 2.51
+  },
+  {
+    "filename": "293_5.3_let-me-show__01-single.wav",
+    "text": "Fine, but before you hang me, will you let me show you the machine?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a9cab0d694189e9ec2454a36593d2f4e85f1d4d8c18d49a143adb39cea20c85d",
+    "duration_seconds": 4.95
+  },
+  {
+    "filename": "294_5.3_well__01-single.wav",
+    "text": "Well...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "0ac4d6e00a40f1bbf13ca18c828d8f72c40a2f3e14551e8dbe6ae48f7c4c0d7a",
+    "duration_seconds": 1.79
+  },
+  {
+    "filename": "295_5.3_show-instructions__01-single.wav",
+    "text": "Look, this is where we put its instructions.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3bf707932b7ad2e9e8b0ac98b53e6810f86583a0e362ca156fa88ec9b562d33b",
+    "duration_seconds": 2.49
+  },
+  {
+    "filename": "296_5.3_show-operation__01-single.wav",
+    "text": "Here, the operation we want to do.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "55dd3122b279e9564be277cd4496464bd8f34dcefd668ac22c9964c1165cf44b",
+    "duration_seconds": 2.51
+  },
+  {
+    "filename": "297_5.3_show-multiply__01-single.wav",
+    "text": "Right now it's set to multiplication.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "91bf93e5cb0ce91f91b5b2959d27241188982efadb8004c6bb1436c5571bb2d6",
+    "duration_seconds": 2.16
+  }
+]
