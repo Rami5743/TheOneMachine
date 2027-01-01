@@ -1,0 +1,91 @@
+Produce exactly 18 actual English Gemini TTS WAV recordings, independent whole-sentence retakes using the exact voice for each. Read only exact text, fully voiced normal speech, no added words, whisper, overacting, effects or interruptions. Mono PCM16 24000Hz. Save flat ZIP dialogue_5.1-5.3_en_retakes02.zip in existing private dialogue_5.1-5.3_en folder, no permission change or overwrite. Verify all WAV, return real link, separate README and SHA256SUMS.
+
+283_5.2_all-works__01-single-retake-a.wav (Puck)
+Unspoken context: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.
+Unspoken direction: “Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Brief matter-of-fact pleased Excellent, mid voice, natural not theatrical or high. All syllables clear. Independent take a.
+Exact English text: Excellent!
+
+283_5.2_all-works__01-single-retake-b.wav (Puck)
+Unspoken context: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.
+Unspoken direction: “Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Brief matter-of-fact pleased Excellent, mid voice, natural not theatrical or high. All syllables clear. Independent take b.
+Exact English text: Excellent!
+
+283_5.2_all-works__02-single-retake-a.wav (Puck)
+Unspoken context: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.
+Unspoken direction: “Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Ordinary satisfied statement, no high pitched triumph or strain. Independent take a.
+Exact English text: Everything works.
+
+283_5.2_all-works__02-single-retake-b.wav (Puck)
+Unspoken context: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.
+Unspoken direction: “Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Ordinary satisfied statement, no high pitched triumph or strain. Independent take b.
+Exact English text: Everything works.
+
+283_5.2_all-works__04-single-retake-a.wav (Puck)
+Unspoken context: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.
+Unspoken direction: “Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Come at eight, distinguish Come at from comment; keep ordinary natural flow. Independent take a.
+Exact English text: Come at eight to make sure everything is ready.
+
+286_5.3_who-is-he__01-male-retake-a.wav (Orus)
+Unspoken context: John, who is this guy, and why don't I see an entry pass on him?
+Unspoken direction: Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match female version delivery, only pronouns differ. Independent take a.
+Exact English text: John, who is this guy, and why don't I see an entry pass on him?
+
+286_5.3_who-is-he__01-male-retake-b.wav (Orus)
+Unspoken context: John, who is this guy, and why don't I see an entry pass on him?
+Unspoken direction: Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match female version delivery, only pronouns differ. Independent take b.
+Exact English text: John, who is this guy, and why don't I see an entry pass on him?
+
+286_5.3_who-is-he__01-female-retake-a.wav (Orus)
+Unspoken context: John, who is this girl, and why don't I see an entry pass on her?
+Unspoken direction: Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match male version delivery, only pronouns differ. Independent take a.
+Exact English text: John, who is this girl, and why don't I see an entry pass on her?
+
+286_5.3_who-is-he__01-female-retake-b.wav (Orus)
+Unspoken context: John, who is this girl, and why don't I see an entry pass on her?
+Unspoken direction: Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match male version delivery, only pronouns differ. Independent take b.
+Exact English text: John, who is this girl, and why don't I see an entry pass on her?
+
+288_5.3_no-clearance__01-single-retake-a.wav (Orus)
+Unspoken context: You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!
+Unspoken direction: Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take a.
+Exact English text: You brought a civilian here with no clearance at all?!
+
+288_5.3_no-clearance__01-single-retake-b.wav (Orus)
+Unspoken context: You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!
+Unspoken direction: Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take b.
+Exact English text: You brought a civilian here with no clearance at all?!
+
+288_5.3_no-clearance__02-single-retake-a.wav (Orus)
+Unspoken context: You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!
+Unspoken direction: Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take a.
+Exact English text: And into a radioactive room, no less?!
+
+288_5.3_no-clearance__02-single-retake-b.wav (Orus)
+Unspoken context: You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!
+Unspoken direction: Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take b.
+Exact English text: And into a radioactive room, no less?!
+
+288_5.3_no-clearance__03-single-retake-a.wav (Orus)
+Unspoken context: You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!
+Unspoken direction: Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, concerned and confident, low-middle conversational voice, no shouting or theatrical alarm. Independent take a.
+Exact English text: Do you know what General Groves will do to us if he finds out?!
+
+289_5.3_keep-quiet__01-single-retake-a.wav (Puck)
+Unspoken context: Then maybe it's better if he doesn't find out for now?
+Unspoken direction: John calmly proposes the obvious loophole with dry humor; a normal voiced gently rising yes/no question, not conspiratorial whisper or malicious sneer. Puck, dry matter-of-fact suggestion, slight question rise, never high-pitched or caricatured, no whisper. Independent take a.
+Exact English text: Then maybe it's better if he doesn't find out for now?
+
+290_5.3_groves-security__01-male-retake-a.wav (Puck)
+Unspoken context: Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.
+Unspoken direction: John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants. Groves’s pronounced GROHV-ziz, clearly possessive two syllables, no extra his. No long pauses. Ordinary flowing voice. Independent take a.
+Exact English text: Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.
+
+290_5.3_groves-security__01-female-retake-a.wav (Puck)
+Unspoken context: Anyway, security is his responsibility, so if this girl got in here without clearance, then that's Groves's responsibility, and if she has clearance, then there's no problem. It's not my responsibility to do a security check.
+Unspoken direction: John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants. Groves’s pronounced GROHV-ziz, clearly possessive two syllables, no extra his. Ordinary flowing voice, match male tone. Independent take a.
+Exact English text: Anyway, security is his responsibility, so if this girl got in here without clearance, then that's Groves's responsibility, and if she has clearance, then there's no problem.
+
+291_5.3_groves-radiation__02-single-retake-a.wav (Puck)
+Unspoken context: Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.
+Unspoken direction: John's dry remark about Groves. No mimicry of another voice, eye-rolling sound, exaggerated laughter or snark. Normal pace and volume. Normal fully voiced conversational volume, no mumbling or whispering, stable middle register; dry aside not a joke. Independent take a.
+Exact English text: He always says it's something scientists made up so that military people won't get underfoot.

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "283_5.2_all-works__01-single-retake-a",
+    "filename": "283_5.2_all-works__01-single-retake-a.wav",
+    "text": "Excellent!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "283_5.2_all-works"
+    ],
+    "direction": "“Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Brief matter-of-fact pleased Excellent, mid voice, natural not theatrical or high. All syllables clear. Independent take a.",
+    "whole_utterance": "Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "preceding_context": "Von Neumann: Good luck",
+    "following_context": "Oppenheimer: John, who is this guy, and why don't I see an entry pass on him?",
+    "sentence_before": null,
+    "sentence_after": "Everything works.",
+    "sentence_direction": "Quick restrained “Excellent!” no overacting.",
+    "original_filename": "283_5.2_all-works__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Brief matter-of-fact pleased Excellent, mid voice, natural not theatrical or high. All syllables clear."
+  },
+  {
+    "id": "283_5.2_all-works__01-single-retake-b",
+    "filename": "283_5.2_all-works__01-single-retake-b.wav",
+    "text": "Excellent!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "283_5.2_all-works"
+    ],
+    "direction": "“Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Brief matter-of-fact pleased Excellent, mid voice, natural not theatrical or high. All syllables clear. Independent take b.",
+    "whole_utterance": "Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "preceding_context": "Von Neumann: Good luck",
+    "following_context": "Oppenheimer: John, who is this guy, and why don't I see an entry pass on him?",
+    "sentence_before": null,
+    "sentence_after": "Everything works.",
+    "sentence_direction": "Quick restrained “Excellent!” no overacting.",
+    "original_filename": "283_5.2_all-works__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Brief matter-of-fact pleased Excellent, mid voice, natural not theatrical or high. All syllables clear."
+  },
+  {
+    "id": "283_5.2_all-works__02-single-retake-a",
+    "filename": "283_5.2_all-works__02-single-retake-a.wav",
+    "text": "Everything works.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "283_5.2_all-works"
+    ],
+    "direction": "“Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Ordinary satisfied statement, no high pitched triumph or strain. Independent take a.",
+    "whole_utterance": "Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "preceding_context": "Von Neumann: Good luck",
+    "following_context": "Oppenheimer: John, who is this guy, and why don't I see an entry pass on him?",
+    "sentence_before": "Excellent!",
+    "sentence_after": "Tomorrow morning we'll present it all to Robert.",
+    "sentence_direction": "Plain factual satisfaction.",
+    "original_filename": "283_5.2_all-works__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Ordinary satisfied statement, no high pitched triumph or strain."
+  },
+  {
+    "id": "283_5.2_all-works__02-single-retake-b",
+    "filename": "283_5.2_all-works__02-single-retake-b.wav",
+    "text": "Everything works.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "283_5.2_all-works"
+    ],
+    "direction": "“Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Ordinary satisfied statement, no high pitched triumph or strain. Independent take b.",
+    "whole_utterance": "Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "preceding_context": "Von Neumann: Good luck",
+    "following_context": "Oppenheimer: John, who is this guy, and why don't I see an entry pass on him?",
+    "sentence_before": "Excellent!",
+    "sentence_after": "Tomorrow morning we'll present it all to Robert.",
+    "sentence_direction": "Plain factual satisfaction.",
+    "original_filename": "283_5.2_all-works__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Ordinary satisfied statement, no high pitched triumph or strain."
+  },
+  {
+    "id": "283_5.2_all-works__04-single-retake-a",
+    "filename": "283_5.2_all-works__04-single-retake-a.wav",
+    "text": "Come at eight to make sure everything is ready.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "283_5.2_all-works"
+    ],
+    "direction": "“Excellent!” quick restrained satisfaction, no overacting. “Everything works” factual confidence; schedule then flows in businesslike tone. Every ending consonant audible, including in “Robert”; no swallowed end. Come at eight, distinguish Come at from comment; keep ordinary natural flow. Independent take a.",
+    "whole_utterance": "Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "preceding_context": "Von Neumann: Good luck",
+    "following_context": "Oppenheimer: John, who is this guy, and why don't I see an entry pass on him?",
+    "sentence_before": "Tomorrow morning we'll present it all to Robert.",
+    "sentence_after": "I'll come with Robert around eight thirty.",
+    "sentence_direction": "Practical schedule and clear instructions.",
+    "original_filename": "283_5.2_all-works__04-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Come at eight, distinguish Come at from comment; keep ordinary natural flow."
+  },
+  {
+    "id": "286_5.3_who-is-he__01-male-retake-a",
+    "filename": "286_5.3_who-is-he__01-male-retake-a.wav",
+    "text": "John, who is this guy, and why don't I see an entry pass on him?",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "286_5.3_who-is-he"
+    ],
+    "direction": "Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match female version delivery, only pronouns differ. Independent take a.",
+    "whole_utterance": "John, who is this guy, and why don't I see an entry pass on him?",
+    "preceding_context": "Von Neumann: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "following_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Robert is confident, somewhat angry, direct and authoritative; not embarrassed or panic-stricken.",
+    "original_filename": "286_5.3_who-is-he__01-male.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match female version delivery, only pronouns differ."
+  },
+  {
+    "id": "286_5.3_who-is-he__01-male-retake-b",
+    "filename": "286_5.3_who-is-he__01-male-retake-b.wav",
+    "text": "John, who is this guy, and why don't I see an entry pass on him?",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "286_5.3_who-is-he"
+    ],
+    "direction": "Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match female version delivery, only pronouns differ. Independent take b.",
+    "whole_utterance": "John, who is this guy, and why don't I see an entry pass on him?",
+    "preceding_context": "Von Neumann: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "following_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Robert is confident, somewhat angry, direct and authoritative; not embarrassed or panic-stricken.",
+    "original_filename": "286_5.3_who-is-he__01-male.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match female version delivery, only pronouns differ."
+  },
+  {
+    "id": "286_5.3_who-is-he__01-female-retake-a",
+    "filename": "286_5.3_who-is-he__01-female-retake-a.wav",
+    "text": "John, who is this girl, and why don't I see an entry pass on her?",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "286_5.3_who-is-he_female"
+    ],
+    "direction": "Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match male version delivery, only pronouns differ. Independent take a.",
+    "whole_utterance": "John, who is this girl, and why don't I see an entry pass on her?",
+    "preceding_context": "Von Neumann: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "following_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Robert is confident, somewhat angry, direct and authoritative; not embarrassed or panic-stricken.",
+    "original_filename": "286_5.3_who-is-he__01-female.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match male version delivery, only pronouns differ."
+  },
+  {
+    "id": "286_5.3_who-is-he__01-female-retake-b",
+    "filename": "286_5.3_who-is-he__01-female-retake-b.wav",
+    "text": "John, who is this girl, and why don't I see an entry pass on her?",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "286_5.3_who-is-he_female"
+    ],
+    "direction": "Oppenheimer is confident and somewhat angry, not embarrassed, flustered or timid. Direct question to John with professional authority; slight suspicion. Same actor/tone, wording-only male/female variant. Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match male version delivery, only pronouns differ. Independent take b.",
+    "whole_utterance": "John, who is this girl, and why don't I see an entry pass on her?",
+    "preceding_context": "Von Neumann: Excellent! Everything works. Tomorrow morning we'll present it all to Robert. Come at eight to make sure everything is ready. I'll come with Robert around eight thirty.",
+    "following_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Robert is confident, somewhat angry, direct and authoritative; not embarrassed or panic-stricken.",
+    "original_filename": "286_5.3_who-is-he__01-female.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, confident authoritative, controlled mild suspicion, lower-middle normal speaking register, no squeak or shouting. Match male version delivery, only pronouns differ."
+  },
+  {
+    "id": "288_5.3_no-clearance__01-single-retake-a",
+    "filename": "288_5.3_no-clearance__01-single-retake-a.wav",
+    "text": "You brought a civilian here with no clearance at all?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "288_5.3_no-clearance"
+    ],
+    "direction": "Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take a.",
+    "whole_utterance": "You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!",
+    "preceding_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "following_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "sentence_before": null,
+    "sentence_after": "And into a radioactive room, no less?!",
+    "sentence_direction": "Robert’s firm indignation, fully voiced, modest rise, not shriek.",
+    "original_filename": "288_5.3_no-clearance__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap."
+  },
+  {
+    "id": "288_5.3_no-clearance__01-single-retake-b",
+    "filename": "288_5.3_no-clearance__01-single-retake-b.wav",
+    "text": "You brought a civilian here with no clearance at all?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "288_5.3_no-clearance"
+    ],
+    "direction": "Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take b.",
+    "whole_utterance": "You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!",
+    "preceding_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "following_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "sentence_before": null,
+    "sentence_after": "And into a radioactive room, no less?!",
+    "sentence_direction": "Robert’s firm indignation, fully voiced, modest rise, not shriek.",
+    "original_filename": "288_5.3_no-clearance__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap."
+  },
+  {
+    "id": "288_5.3_no-clearance__02-single-retake-a",
+    "filename": "288_5.3_no-clearance__02-single-retake-a.wav",
+    "text": "And into a radioactive room, no less?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "288_5.3_no-clearance"
+    ],
+    "direction": "Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take a.",
+    "whole_utterance": "You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!",
+    "preceding_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "following_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "sentence_before": "You brought a civilian here with no clearance at all?!",
+    "sentence_after": "Do you know what General Groves will do to us if he finds out?!",
+    "sentence_direction": "Increases urgency slightly, still controlled director, not shouting.",
+    "original_filename": "288_5.3_no-clearance__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap."
+  },
+  {
+    "id": "288_5.3_no-clearance__02-single-retake-b",
+    "filename": "288_5.3_no-clearance__02-single-retake-b.wav",
+    "text": "And into a radioactive room, no less?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "288_5.3_no-clearance"
+    ],
+    "direction": "Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap. Independent take b.",
+    "whole_utterance": "You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!",
+    "preceding_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "following_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "sentence_before": "You brought a civilian here with no clearance at all?!",
+    "sentence_after": "Do you know what General Groves will do to us if he finds out?!",
+    "sentence_direction": "Increases urgency slightly, still controlled director, not shouting.",
+    "original_filename": "288_5.3_no-clearance__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, controlled firm anger, fully voiced ordinary volume, no shout or pitch leap."
+  },
+  {
+    "id": "288_5.3_no-clearance__03-single-retake-a",
+    "filename": "288_5.3_no-clearance__03-single-retake-a.wav",
+    "text": "Do you know what General Groves will do to us if he finds out?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "288_5.3_no-clearance"
+    ],
+    "direction": "Robert is firm and indignant as director; two successive incredulous questions and third warning may rise modestly in urgency, but never escalate to squeals or panic. Confident, slightly angry delivery; John remains a male addressee even on female-player route. No duplicated English version unless wording truly differs. Orus, concerned and confident, low-middle conversational voice, no shouting or theatrical alarm. Independent take a.",
+    "whole_utterance": "You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!",
+    "preceding_context": "Von Neumann: He was wandering around here, so I recruited him to build this machine.",
+    "following_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "sentence_before": "And into a radioactive room, no less?!",
+    "sentence_after": null,
+    "sentence_direction": "Confident angry warning, not fearful or whiny.",
+    "original_filename": "288_5.3_no-clearance__03-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Orus, concerned and confident, low-middle conversational voice, no shouting or theatrical alarm."
+  },
+  {
+    "id": "289_5.3_keep-quiet__01-single-retake-a",
+    "filename": "289_5.3_keep-quiet__01-single-retake-a.wav",
+    "text": "Then maybe it's better if he doesn't find out for now?",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "289_5.3_keep-quiet"
+    ],
+    "direction": "John calmly proposes the obvious loophole with dry humor; a normal voiced gently rising yes/no question, not conspiratorial whisper or malicious sneer. Puck, dry matter-of-fact suggestion, slight question rise, never high-pitched or caricatured, no whisper. Independent take a.",
+    "whole_utterance": "Then maybe it's better if he doesn't find out for now?",
+    "preceding_context": "Oppenheimer: You brought a civilian here with no clearance at all?! And into a radioactive room, no less?! Do you know what General Groves will do to us if he finds out?!",
+    "following_context": "Von Neumann: Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Dry gently rising suggestion as an obvious loophole, normal speech, not whispering.",
+    "original_filename": "289_5.3_keep-quiet__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Puck, dry matter-of-fact suggestion, slight question rise, never high-pitched or caricatured, no whisper."
+  },
+  {
+    "id": "290_5.3_groves-security__01-male-retake-a",
+    "filename": "290_5.3_groves-security__01-male-retake-a.wav",
+    "text": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "290_5.3_groves-security"
+    ],
+    "direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants. Groves’s pronounced GROHV-ziz, clearly possessive two syllables, no extra his. No long pauses. Ordinary flowing voice. Independent take a.",
+    "whole_utterance": "Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "preceding_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "following_context": "Von Neumann: Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.",
+    "sentence_before": null,
+    "sentence_after": "It's not my responsibility to do a security check.",
+    "sentence_direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants.",
+    "original_filename": "290_5.3_groves-security__01-male.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Groves’s pronounced GROHV-ziz, clearly possessive two syllables, no extra his. No long pauses. Ordinary flowing voice."
+  },
+  {
+    "id": "290_5.3_groves-security__01-female-retake-a",
+    "filename": "290_5.3_groves-security__01-female-retake-a.wav",
+    "text": "Anyway, security is his responsibility, so if this girl got in here without clearance, then that's Groves's responsibility, and if she has clearance, then there's no problem.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "290_5.3_groves-security_female"
+    ],
+    "direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants. Groves’s pronounced GROHV-ziz, clearly possessive two syllables, no extra his. Ordinary flowing voice, match male tone. Independent take a.",
+    "whole_utterance": "Anyway, security is his responsibility, so if this girl got in here without clearance, then that's Groves's responsibility, and if she has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "preceding_context": "Von Neumann: Then maybe it's better if he doesn't find out for now?",
+    "following_context": "Von Neumann: Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.",
+    "sentence_before": null,
+    "sentence_after": "It's not my responsibility to do a security check.",
+    "sentence_direction": "John's calm mock-lawyer logic, understated and straight-faced. Do not overemphasize every reference to responsibility or overplay the final point; same voice on both wording variants.",
+    "original_filename": "290_5.3_groves-security__01-female.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Groves’s pronounced GROHV-ziz, clearly possessive two syllables, no extra his. Ordinary flowing voice, match male tone."
+  },
+  {
+    "id": "291_5.3_groves-radiation__02-single-retake-a",
+    "filename": "291_5.3_groves-radiation__02-single-retake-a.wav",
+    "text": "He always says it's something scientists made up so that military people won't get underfoot.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "5.1-5.3",
+    "route_ids": [
+      "291_5.3_groves-radiation"
+    ],
+    "direction": "John's dry remark about Groves. No mimicry of another voice, eye-rolling sound, exaggerated laughter or snark. Normal pace and volume. Normal fully voiced conversational volume, no mumbling or whispering, stable middle register; dry aside not a joke. Independent take a.",
+    "whole_utterance": "Radioactivity, by the way, never worried Groves. He always says it's something scientists made up so that military people won't get underfoot.",
+    "preceding_context": "Von Neumann: Anyway, security is his responsibility, so if this guy got in here without clearance, then that's Groves's responsibility, and if he has clearance, then there's no problem. It's not my responsibility to do a security check.",
+    "following_context": "Oppenheimer: John, you know it doesn't work like that...",
+    "sentence_before": "Radioactivity, by the way, never worried Groves.",
+    "sentence_after": null,
+    "sentence_direction": "John's dry remark about Groves. No mimicry of another voice, eye-rolling sound, exaggerated laughter or snark. Normal pace and volume.",
+    "original_filename": "291_5.3_groves-radiation__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Normal fully voiced conversational volume, no mumbling or whispering, stable middle register; dry aside not a joke."
+  }
+]

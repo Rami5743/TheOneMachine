@@ -304,5 +304,17 @@
     "selected_member": "248_4.3_groves-message__02-single.wav",
     "sha256": "ecb9f02646aa218d5d03a217c652ea6aca238d76ea83745b843265f8e048f6d6",
     "reason": "Both ASRs exact; original 166.5 Hz median and 1.23 s, less extreme than retake A very low/quiet and B high."
+  },
+  "283_5.2_all-works__05-single.wav": {
+    "status": "pass",
+    "selected_member": "283_5.2_all-works__05-single.wav",
+    "sha256": "499120b01a491ed5523215906977029d392fb8f4acec812783fc09bd27a5deb4",
+    "reason": "Both ASRs render eight thirty as 8.30, expected clock time. No spoken-text discrepancy."
+  },
+  "294_5.3_well__01-single.wav": {
+    "status": "pass",
+    "selected_member": "294_5.3_well__01-single.wav",
+    "sha256": "0ac4d6e00a40f1bbf13ca18c828d8f72c40a2f3e14551e8dbe6ae48f7c4c0d7a",
+    "reason": "Explicit earlier user direction Well... slow, quiet and tense at the end; 1.79s duration, exact ASR, moderate level -19.65, no high voiced frames, stable F0."
   }
 }
