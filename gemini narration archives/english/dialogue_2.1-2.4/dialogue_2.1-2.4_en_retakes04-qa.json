@@ -1,0 +1,3741 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.1-2.4_en/dialogue_2.1-2.4_en_retakes04.zip",
+  "archive_sha256": "8bac9c5f096e3a8d0e5827fa4b98795d5b87149eb1973bbc021e686eeeb32500",
+  "spec": "dialogue_2.1-2.4_en_retakes04-generation.json",
+  "spec_sha256": "9c84574c20d527f5c677e55b9bde20afc323b58c2b0e31c7936dbfc2a60867e4",
+  "expected_count": 10,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "086_2.2_simple-gates-01__04-single-retake-r2-a.wav",
+      "text": "The cards are made of several Nands wired together to perform a certain operation.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The cards are made of several nans wired together to perform a certain operation.'. Expected: 'The cards are made of several Nands wired together to perform a certain operation.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "e2223fd49adc54fadf54a79124f3863aabdc434eab5e646102a034e38ba501ae",
+      "bytes": 259244,
+      "metrics": {
+        "duration_seconds": 5.4,
+        "active_span_seconds": 5.06,
+        "active_seconds": 4.67,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.25,
+        "longest_interior_silence_seconds": 0.18,
+        "interior_silences": [
+          {
+            "start": 3.24,
+            "duration": 0.18
+          },
+          {
+            "start": 0.23,
+            "duration": 0.04
+          },
+          {
+            "start": 2.25,
+            "duration": 0.04
+          },
+          {
+            "start": 3.51,
+            "duration": 0.04
+          },
+          {
+            "start": 4.65,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -2.7106,
+        "rms_dbfs": -19.1868,
+        "speech_span_rms_dbfs": -18.9044,
+        "activity_threshold_dbfs": -41.9835,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 102.7273,
+          "median": 140.3509,
+          "p90": 266.3594,
+          "p90_p10_semitones": 16.4947,
+          "frames": 168,
+          "contour_approx": [
+            [
+              0.08,
+              170.2128
+            ],
+            [
+              0.16,
+              140.3509
+            ],
+            [
+              0.38,
+              242.4242
+            ],
+            [
+              0.46,
+              285.7143
+            ],
+            [
+              0.54,
+              285.7143
+            ],
+            [
+              0.62,
+              235.2941
+            ],
+            [
+              0.72,
+              133.3333
+            ],
+            [
+              0.8,
+              242.4242
+            ],
+            [
+              0.88,
+              121.2121
+            ],
+            [
+              0.96,
+              114.2857
+            ],
+            [
+              1.04,
+              115.942
+            ],
+            [
+              1.12,
+              103.8961
+            ],
+            [
+              1.38,
+              106.6667
+            ],
+            [
+              1.46,
+              200.0
+            ],
+            [
+              1.54,
+              145.4545
+            ],
+            [
+              1.62,
+              133.3333
+            ],
+            [
+              1.7,
+              112.6761
+            ],
+            [
+              1.78,
+              112.6761
+            ],
+            [
+              1.86,
+              121.2121
+            ],
+            [
+              1.94,
+              82.4742
+            ],
+            [
+              2.16,
+              114.2857
+            ],
+            [
+              2.36,
+              81.6327
+            ],
+            [
+              2.56,
+              150.9434
+            ],
+            [
+              2.64,
+              190.4762
+            ],
+            [
+              2.72,
+              186.0465
+            ],
+            [
+              2.86,
+              121.2121
+            ],
+            [
+              2.98,
+              320.0
+            ],
+            [
+              3.14,
+              81.6327
+            ],
+            [
+              3.42,
+              421.0526
+            ],
+            [
+              3.54,
+              333.3333
+            ],
+            [
+              3.62,
+              119.403
+            ],
+            [
+              3.78,
+              166.6667
+            ],
+            [
+              3.86,
+              170.2128
+            ],
+            [
+              3.94,
+              166.6667
+            ],
+            [
+              4.02,
+              135.5932
+            ],
+            [
+              4.26,
+              173.913
+            ],
+            [
+              4.34,
+              170.2128
+            ],
+            [
+              4.42,
+              156.8627
+            ],
+            [
+              4.54,
+              112.6761
+            ],
+            [
+              4.7,
+              142.8571
+            ],
+            [
+              4.78,
+              133.3333
+            ],
+            [
+              4.86,
+              150.9434
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.785,
+        "approx_words_per_second": 2.7668
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nands",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "asr_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nans",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 6
+            }
+          ],
+          "transcript": "The cards are made of several nans wired together to perform a certain operation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.52,
+              "avg_logprob": -0.283,
+              "no_speech_prob": 0.0009
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nands",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "asr_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nans",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 6
+            }
+          ],
+          "transcript": "The cards are made of several nans wired together to perform a certain operation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.44,
+              "avg_logprob": -0.2931,
+              "no_speech_prob": 0.0083
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__04-single-retake-r2-b.wav",
+      "text": "The cards are made of several Nands wired together to perform a certain operation.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The cards are made of several nans wired together to perform a certain operation.'. Expected: 'The cards are made of several Nands wired together to perform a certain operation.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "848b10d430a3a9b0799520c9d06081f05c909e2dc6666349ebce8f152db55927",
+      "bytes": 240524,
+      "metrics": {
+        "duration_seconds": 5.01,
+        "active_span_seconds": 4.61,
+        "active_seconds": 4.26,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.31,
+        "longest_interior_silence_seconds": 0.12,
+        "interior_silences": [
+          {
+            "start": 2.06,
+            "duration": 0.12
+          },
+          {
+            "start": 0.21,
+            "duration": 0.05
+          },
+          {
+            "start": 3.12,
+            "duration": 0.04
+          },
+          {
+            "start": 3.25,
+            "duration": 0.04
+          },
+          {
+            "start": 2.59,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.8444,
+        "rms_dbfs": -18.7461,
+        "speech_span_rms_dbfs": -18.3849,
+        "activity_threshold_dbfs": -41.3497,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 91.3271,
+          "median": 160.0,
+          "p90": 213.9403,
+          "p90_p10_semitones": 14.7371,
+          "frames": 155,
+          "contour_approx": [
+            [
+              0.08,
+              205.1282
+            ],
+            [
+              0.16,
+              121.2121
+            ],
+            [
+              0.36,
+              150.9434
+            ],
+            [
+              0.44,
+              242.4242
+            ],
+            [
+              0.5,
+              275.8621
+            ],
+            [
+              0.56,
+              186.0465
+            ],
+            [
+              0.66,
+              163.2653
+            ],
+            [
+              0.72,
+              133.3333
+            ],
+            [
+              0.78,
+              126.9841
+            ],
+            [
+              0.84,
+              123.0769
+            ],
+            [
+              0.9,
+              103.8961
+            ],
+            [
+              0.98,
+              89.8876
+            ],
+            [
+              1.24,
+              163.2653
+            ],
+            [
+              1.3,
+              170.2128
+            ],
+            [
+              1.36,
+              173.913
+            ],
+            [
+              1.42,
+              140.3509
+            ],
+            [
+              1.48,
+              114.2857
+            ],
+            [
+              1.54,
+              105.2632
+            ],
+            [
+              1.6,
+              115.942
+            ],
+            [
+              1.66,
+              117.6471
+            ],
+            [
+              1.82,
+              80.0
+            ],
+            [
+              1.88,
+              85.1064
+            ],
+            [
+              2.18,
+              85.1064
+            ],
+            [
+              2.24,
+              84.2105
+            ],
+            [
+              2.32,
+              115.942
+            ],
+            [
+              2.44,
+              181.8182
+            ],
+            [
+              2.5,
+              210.5263
+            ],
+            [
+              2.56,
+              160.0
+            ],
+            [
+              2.66,
+              170.2128
+            ],
+            [
+              2.72,
+              135.5932
+            ],
+            [
+              2.8,
+              163.2653
+            ],
+            [
+              2.86,
+              190.4762
+            ],
+            [
+              2.94,
+              108.1081
+            ],
+            [
+              3.02,
+              86.0215
+            ],
+            [
+              3.08,
+              91.954
+            ],
+            [
+              3.22,
+              109.589
+            ],
+            [
+              3.34,
+              114.2857
+            ],
+            [
+              3.5,
+              156.8627
+            ],
+            [
+              3.56,
+              160.0
+            ],
+            [
+              3.62,
+              160.0
+            ],
+            [
+              3.68,
+              153.8462
+            ],
+            [
+              3.74,
+              131.1475
+            ],
+            [
+              3.9,
+              166.6667
+            ],
+            [
+              3.96,
+              400.0
+            ],
+            [
+              4.02,
+              170.2128
+            ],
+            [
+              4.08,
+              177.7778
+            ],
+            [
+              4.16,
+              160.0
+            ],
+            [
+              4.22,
+              173.913
+            ],
+            [
+              4.32,
+              173.913
+            ],
+            [
+              4.38,
+              170.2128
+            ],
+            [
+              4.44,
+              186.0465
+            ],
+            [
+              4.5,
+              205.1282
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.799,
+        "approx_words_per_second": 3.0369
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nands",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "asr_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nans",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 6
+            }
+          ],
+          "transcript": "The cards are made of several nans wired together to perform a certain operation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.8,
+              "avg_logprob": -0.2601,
+              "no_speech_prob": 0.0009
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nands",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "asr_tokens": [
+            "the",
+            "cards",
+            "are",
+            "made",
+            "of",
+            "several",
+            "nans",
+            "wired",
+            "together",
+            "to",
+            "perform",
+            "a",
+            "certain",
+            "operation"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 6
+            }
+          ],
+          "transcript": "The cards are made of several nans wired together to perform a certain operation.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.96,
+              "avg_logprob": -0.2838,
+              "no_speech_prob": 0.0076
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__07-single-retake-r2-a.wav",
+      "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Each card has its own inputs and outputs that connect to the nans inside.'. Expected: 'Each card has its own inputs and outputs that connect to the Nands inside.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "c4b131d4405f995d7a2a8a1d6d94ab631349b66612c82035213d37651e120ba4",
+      "bytes": 228524,
+      "metrics": {
+        "duration_seconds": 4.76,
+        "active_span_seconds": 4.48,
+        "active_seconds": 3.86,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.16,
+        "interior_silences": [
+          {
+            "start": 2.78,
+            "duration": 0.16
+          },
+          {
+            "start": 3.36,
+            "duration": 0.1
+          },
+          {
+            "start": 2.39,
+            "duration": 0.06
+          },
+          {
+            "start": 3.02,
+            "duration": 0.06
+          },
+          {
+            "start": 1.91,
+            "duration": 0.05
+          }
+        ],
+        "peak_dbfs": -1.3438,
+        "rms_dbfs": -18.4333,
+        "speech_span_rms_dbfs": -18.1701,
+        "activity_threshold_dbfs": -41.2149,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 95.3528,
+          "median": 145.4545,
+          "p90": 235.2941,
+          "p90_p10_semitones": 15.6374,
+          "frames": 132,
+          "contour_approx": [
+            [
+              0.1,
+              186.0465
+            ],
+            [
+              0.16,
+              222.2222
+            ],
+            [
+              0.22,
+              242.4242
+            ],
+            [
+              0.52,
+              126.9841
+            ],
+            [
+              0.58,
+              121.2121
+            ],
+            [
+              0.66,
+              153.8462
+            ],
+            [
+              0.72,
+              195.122
+            ],
+            [
+              0.78,
+              200.0
+            ],
+            [
+              0.92,
+              145.4545
+            ],
+            [
+              0.98,
+              133.3333
+            ],
+            [
+              1.04,
+              126.9841
+            ],
+            [
+              1.1,
+              115.942
+            ],
+            [
+              1.22,
+              181.8182
+            ],
+            [
+              1.28,
+              173.913
+            ],
+            [
+              1.34,
+              205.1282
+            ],
+            [
+              1.4,
+              200.0
+            ],
+            [
+              1.46,
+              421.0526
+            ],
+            [
+              1.54,
+              140.3509
+            ],
+            [
+              1.6,
+              153.8462
+            ],
+            [
+              1.66,
+              173.913
+            ],
+            [
+              1.78,
+              106.6667
+            ],
+            [
+              1.84,
+              177.7778
+            ],
+            [
+              2.04,
+              111.1111
+            ],
+            [
+              2.1,
+              235.2941
+            ],
+            [
+              2.32,
+              235.2941
+            ],
+            [
+              2.54,
+              296.2963
+            ],
+            [
+              2.96,
+              119.403
+            ],
+            [
+              3.14,
+              126.9841
+            ],
+            [
+              3.2,
+              133.3333
+            ],
+            [
+              3.26,
+              166.6667
+            ],
+            [
+              3.32,
+              205.1282
+            ],
+            [
+              3.54,
+              117.6471
+            ],
+            [
+              3.6,
+              117.6471
+            ],
+            [
+              3.66,
+              235.2941
+            ],
+            [
+              3.72,
+              123.0769
+            ],
+            [
+              3.78,
+              135.5932
+            ],
+            [
+              3.84,
+              145.4545
+            ],
+            [
+              3.9,
+              111.1111
+            ],
+            [
+              3.96,
+              89.8876
+            ],
+            [
+              4.02,
+              83.3333
+            ],
+            [
+              4.08,
+              95.2381
+            ],
+            [
+              4.14,
+              90.9091
+            ],
+            [
+              4.22,
+              222.2222
+            ],
+            [
+              4.32,
+              105.2632
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7097,
+        "approx_words_per_second": 3.125
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nands",
+            "inside"
+          ],
+          "asr_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nans",
+            "inside"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 12
+            }
+          ],
+          "transcript": "Each card has its own inputs and outputs that connect to the nans inside.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.64,
+              "avg_logprob": -0.2415,
+              "no_speech_prob": 0.0006
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nands",
+            "inside"
+          ],
+          "asr_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nans",
+            "inside"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 12
+            }
+          ],
+          "transcript": "Each card has its own inputs and outputs that connect to the nans inside.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.8,
+              "avg_logprob": -0.2297,
+              "no_speech_prob": 0.0071
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__07-single-retake-r2-b.wav",
+      "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Each card has its own inputs and outputs that connect to the nans inside. //'. Expected: 'Each card has its own inputs and outputs that connect to the Nands inside.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "d3bfce45c295a0efdc23212a64deaf174611cf03bf79631a6cdd1e6be14e1f1f",
+      "bytes": 222764,
+      "metrics": {
+        "duration_seconds": 4.64,
+        "active_span_seconds": 4.34,
+        "active_seconds": 3.89,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.12,
+        "interior_silences": [
+          {
+            "start": 2.67,
+            "duration": 0.12
+          },
+          {
+            "start": 2.3,
+            "duration": 0.05
+          },
+          {
+            "start": 1.75,
+            "duration": 0.04
+          },
+          {
+            "start": 2.89,
+            "duration": 0.04
+          },
+          {
+            "start": 2.51,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -3.7117,
+        "rms_dbfs": -20.7982,
+        "speech_span_rms_dbfs": -20.508,
+        "activity_threshold_dbfs": -43.8152,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 96.8615,
+          "median": 131.1475,
+          "p90": 233.9496,
+          "p90_p10_semitones": 15.2664,
+          "frames": 123,
+          "contour_approx": [
+            [
+              0.08,
+              166.6667
+            ],
+            [
+              0.14,
+              205.1282
+            ],
+            [
+              0.2,
+              228.5714
+            ],
+            [
+              0.42,
+              156.8627
+            ],
+            [
+              0.5,
+              125.0
+            ],
+            [
+              0.56,
+              150.9434
+            ],
+            [
+              0.62,
+              195.122
+            ],
+            [
+              0.68,
+              190.4762
+            ],
+            [
+              0.82,
+              137.931
+            ],
+            [
+              0.88,
+              115.942
+            ],
+            [
+              0.94,
+              133.3333
+            ],
+            [
+              1.0,
+              109.589
+            ],
+            [
+              1.12,
+              131.1475
+            ],
+            [
+              1.18,
+              125.0
+            ],
+            [
+              1.24,
+              119.403
+            ],
+            [
+              1.36,
+              117.6471
+            ],
+            [
+              1.42,
+              126.9841
+            ],
+            [
+              1.48,
+              137.931
+            ],
+            [
+              1.6,
+              363.6364
+            ],
+            [
+              1.68,
+              148.1481
+            ],
+            [
+              1.88,
+              380.9524
+            ],
+            [
+              1.98,
+              137.931
+            ],
+            [
+              2.04,
+              140.3509
+            ],
+            [
+              2.22,
+              111.1111
+            ],
+            [
+              2.44,
+              258.0645
+            ],
+            [
+              3.0,
+              111.1111
+            ],
+            [
+              3.06,
+              222.2222
+            ],
+            [
+              3.12,
+              123.0769
+            ],
+            [
+              3.3,
+              173.913
+            ],
+            [
+              3.36,
+              123.0769
+            ],
+            [
+              3.42,
+              112.6761
+            ],
+            [
+              3.48,
+              109.589
+            ],
+            [
+              3.54,
+              115.942
+            ],
+            [
+              3.6,
+              125.0
+            ],
+            [
+              3.66,
+              121.2121
+            ],
+            [
+              3.72,
+              102.5641
+            ],
+            [
+              3.78,
+              93.0233
+            ],
+            [
+              3.84,
+              86.9565
+            ],
+            [
+              3.98,
+              94.1176
+            ],
+            [
+              4.06,
+              93.0233
+            ],
+            [
+              4.24,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6833,
+        "approx_words_per_second": 3.2258
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nands",
+            "inside"
+          ],
+          "asr_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nans",
+            "inside"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 12
+            }
+          ],
+          "transcript": "Each card has its own inputs and outputs that connect to the nans inside. //",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.64,
+              "avg_logprob": -0.3374,
+              "no_speech_prob": 0.0006
+            },
+            {
+              "start": 4.64,
+              "end": 5.64,
+              "avg_logprob": -0.3374,
+              "no_speech_prob": 0.0006
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9286,
+          "word_error_rate": 0.0714,
+          "expected_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nands",
+            "inside"
+          ],
+          "asr_tokens": [
+            "each",
+            "card",
+            "has",
+            "its",
+            "own",
+            "inputs",
+            "and",
+            "outputs",
+            "that",
+            "connect",
+            "to",
+            "the",
+            "nans",
+            "inside"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 12
+            }
+          ],
+          "transcript": "Each card has its own inputs and outputs that connect to the nans inside.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.8,
+              "avg_logprob": -0.2562,
+              "no_speech_prob": 0.0055
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__08-single-retake-r2-a.wav",
+      "text": "You can use as many Nands as you need.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'You can use as many nans as you need.'. Expected: 'You can use as many Nands as you need.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "d02e34e79c43c99dc6592ea7b8a9cd5670ef516800e4fdf5ba5b12bf64f78189",
+      "bytes": 107084,
+      "metrics": {
+        "duration_seconds": 2.23,
+        "active_span_seconds": 1.94,
+        "active_seconds": 1.93,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.19,
+        "longest_interior_silence_seconds": 0,
+        "interior_silences": [],
+        "peak_dbfs": -7.4525,
+        "rms_dbfs": -20.3776,
+        "speech_span_rms_dbfs": -19.7729,
+        "activity_threshold_dbfs": -43.7711,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 108.1081,
+          "median": 160.0,
+          "p90": 226.1004,
+          "p90_p10_semitones": 12.7739,
+          "frames": 93,
+          "contour_approx": [
+            [
+              0.08,
+              131.1475
+            ],
+            [
+              0.12,
+              235.2941
+            ],
+            [
+              0.16,
+              148.1481
+            ],
+            [
+              0.2,
+              181.8182
+            ],
+            [
+              0.24,
+              173.913
+            ],
+            [
+              0.3,
+              242.4242
+            ],
+            [
+              0.34,
+              228.5714
+            ],
+            [
+              0.38,
+              195.122
+            ],
+            [
+              0.42,
+              150.9434
+            ],
+            [
+              0.46,
+              153.8462
+            ],
+            [
+              0.5,
+              173.913
+            ],
+            [
+              0.54,
+              103.8961
+            ],
+            [
+              0.58,
+              205.1282
+            ],
+            [
+              0.64,
+              163.2653
+            ],
+            [
+              0.68,
+              125.0
+            ],
+            [
+              0.72,
+              106.6667
+            ],
+            [
+              0.76,
+              94.1176
+            ],
+            [
+              0.8,
+              102.5641
+            ],
+            [
+              0.84,
+              109.589
+            ],
+            [
+              0.88,
+              108.1081
+            ],
+            [
+              0.92,
+              111.1111
+            ],
+            [
+              0.96,
+              115.942
+            ],
+            [
+              1.0,
+              133.3333
+            ],
+            [
+              1.04,
+              153.8462
+            ],
+            [
+              1.08,
+              177.7778
+            ],
+            [
+              1.12,
+              177.7778
+            ],
+            [
+              1.16,
+              160.0
+            ],
+            [
+              1.2,
+              123.0769
+            ],
+            [
+              1.24,
+              115.942
+            ],
+            [
+              1.28,
+              115.942
+            ],
+            [
+              1.32,
+              121.2121
+            ],
+            [
+              1.36,
+              129.0323
+            ],
+            [
+              1.4,
+              148.1481
+            ],
+            [
+              1.44,
+              166.6667
+            ],
+            [
+              1.48,
+              177.7778
+            ],
+            [
+              1.52,
+              163.2653
+            ],
+            [
+              1.56,
+              173.913
+            ],
+            [
+              1.6,
+              163.2653
+            ],
+            [
+              1.64,
+              148.1481
+            ],
+            [
+              1.68,
+              148.1481
+            ],
+            [
+              1.72,
+              166.6667
+            ],
+            [
+              1.76,
+              170.2128
+            ],
+            [
+              1.8,
+              163.2653
+            ],
+            [
+              1.84,
+              166.6667
+            ],
+            [
+              1.88,
+              205.1282
+            ],
+            [
+              1.92,
+              242.4242
+            ],
+            [
+              1.96,
+              186.0465
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.949,
+        "approx_words_per_second": 4.6392
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nands",
+            "as",
+            "you",
+            "need"
+          ],
+          "asr_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nans",
+            "as",
+            "you",
+            "need"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 5
+            }
+          ],
+          "transcript": "You can use as many nans as you need.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.286,
+              "no_speech_prob": 0.0062
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nands",
+            "as",
+            "you",
+            "need"
+          ],
+          "asr_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nans",
+            "as",
+            "you",
+            "need"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 5
+            }
+          ],
+          "transcript": "You can use as many nans as you need.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.16,
+              "avg_logprob": -0.2993,
+              "no_speech_prob": 0.0514
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__08-single-retake-r2-b.wav",
+      "text": "You can use as many Nands as you need.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "086_2.2_simple-gates-01"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.7 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'You can use as many nans as you need.'. Expected: 'You can use as many Nands as you need.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "7db52dc5898a45de87798933b58b0f7cdd88f67bfb0d9dc1f03d03f29924924d",
+      "bytes": 129164,
+      "metrics": {
+        "duration_seconds": 2.69,
+        "active_span_seconds": 2.35,
+        "active_seconds": 2.17,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.25,
+        "longest_interior_silence_seconds": 0.09,
+        "interior_silences": [
+          {
+            "start": 2.32,
+            "duration": 0.09
+          },
+          {
+            "start": 1.77,
+            "duration": 0.05
+          },
+          {
+            "start": 0.24,
+            "duration": 0.02
+          },
+          {
+            "start": 2.29,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.8743,
+        "rms_dbfs": -18.6383,
+        "speech_span_rms_dbfs": -18.0515,
+        "activity_threshold_dbfs": -41.4969,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 82.2218,
+          "median": 114.2857,
+          "p90": 228.5714,
+          "p90_p10_semitones": 17.7006,
+          "frames": 88,
+          "contour_approx": [
+            [
+              0.08,
+              228.5714
+            ],
+            [
+              0.12,
+              133.3333
+            ],
+            [
+              0.16,
+              181.8182
+            ],
+            [
+              0.2,
+              216.2162
+            ],
+            [
+              0.28,
+              250.0
+            ],
+            [
+              0.32,
+              205.1282
+            ],
+            [
+              0.36,
+              153.8462
+            ],
+            [
+              0.4,
+              126.9841
+            ],
+            [
+              0.44,
+              121.2121
+            ],
+            [
+              0.48,
+              114.2857
+            ],
+            [
+              0.52,
+              103.8961
+            ],
+            [
+              0.56,
+              86.0215
+            ],
+            [
+              0.62,
+              400.0
+            ],
+            [
+              0.68,
+              200.0
+            ],
+            [
+              0.72,
+              86.9565
+            ],
+            [
+              0.76,
+              82.4742
+            ],
+            [
+              0.8,
+              94.1176
+            ],
+            [
+              0.84,
+              96.3855
+            ],
+            [
+              0.88,
+              97.561
+            ],
+            [
+              0.92,
+              100.0
+            ],
+            [
+              0.96,
+              103.8961
+            ],
+            [
+              1.0,
+              112.6761
+            ],
+            [
+              1.04,
+              142.8571
+            ],
+            [
+              1.08,
+              150.9434
+            ],
+            [
+              1.12,
+              150.9434
+            ],
+            [
+              1.16,
+              148.1481
+            ],
+            [
+              1.2,
+              142.8571
+            ],
+            [
+              1.24,
+              145.4545
+            ],
+            [
+              1.28,
+              145.4545
+            ],
+            [
+              1.32,
+              133.3333
+            ],
+            [
+              1.36,
+              114.2857
+            ],
+            [
+              1.4,
+              96.3855
+            ],
+            [
+              1.44,
+              85.1064
+            ],
+            [
+              1.48,
+              76.9231
+            ],
+            [
+              1.54,
+              78.4314
+            ],
+            [
+              1.58,
+              83.3333
+            ],
+            [
+              1.62,
+              79.2079
+            ],
+            [
+              1.86,
+              83.3333
+            ],
+            [
+              2.0,
+              97.561
+            ],
+            [
+              2.04,
+              93.0233
+            ],
+            [
+              2.08,
+              94.1176
+            ],
+            [
+              2.12,
+              93.0233
+            ],
+            [
+              2.16,
+              90.9091
+            ],
+            [
+              2.2,
+              80.8081
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8713,
+        "approx_words_per_second": 3.8298
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nands",
+            "as",
+            "you",
+            "need"
+          ],
+          "asr_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nans",
+            "as",
+            "you",
+            "need"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 5
+            }
+          ],
+          "transcript": "You can use as many nans as you need.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.56,
+              "avg_logprob": -0.3423,
+              "no_speech_prob": 0.0027
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8889,
+          "word_error_rate": 0.1111,
+          "expected_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nands",
+            "as",
+            "you",
+            "need"
+          ],
+          "asr_tokens": [
+            "you",
+            "can",
+            "use",
+            "as",
+            "many",
+            "nans",
+            "as",
+            "you",
+            "need"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "nands",
+              "asr": "nans",
+              "pos": 5
+            }
+          ],
+          "transcript": "You can use as many nans as you need.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.56,
+              "avg_logprob": -0.295,
+              "no_speech_prob": 0.0161
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "095_2.3_feynman-meeting__03-shared-retake-r2-a.wav",
+      "text": "Maybe I should introduce you two sometime.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "095_2.3_feynman-meeting",
+        "095_2.3_feynman-meeting_baby",
+        "095_2.3_feynman-meeting_older"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 22.1 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'Maybe I should introduce you to sometime.'; tiny: 'Maybe I should introduce you to some time.'. Expected: 'Maybe I should introduce you two sometime.'."
+        }
+      ],
+      "sha256": "1fee6c19bcbcd74f85ff2007ee161ca8b912290db85a8cecc4dc7de3360f4194",
+      "bytes": 109004,
+      "metrics": {
+        "duration_seconds": 2.27,
+        "active_span_seconds": 1.93,
+        "active_seconds": 1.86,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.25,
+        "longest_interior_silence_seconds": 0.05,
+        "interior_silences": [
+          {
+            "start": 0.78,
+            "duration": 0.05
+          },
+          {
+            "start": 1.75,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -4.657,
+        "rms_dbfs": -20.551,
+        "speech_span_rms_dbfs": -19.8464,
+        "activity_threshold_dbfs": -43.7679,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 89.0886,
+          "median": 177.7778,
+          "p90": 320.0,
+          "p90_p10_semitones": 22.1371,
+          "frames": 63,
+          "contour_approx": [
+            [
+              0.08,
+              258.0645
+            ],
+            [
+              0.1,
+              266.6667
+            ],
+            [
+              0.12,
+              275.8621
+            ],
+            [
+              0.14,
+              296.2963
+            ],
+            [
+              0.16,
+              114.2857
+            ],
+            [
+              0.18,
+              126.9841
+            ],
+            [
+              0.2,
+              296.2963
+            ],
+            [
+              0.22,
+              166.6667
+            ],
+            [
+              0.24,
+              307.6923
+            ],
+            [
+              0.26,
+              296.2963
+            ],
+            [
+              0.28,
+              320.0
+            ],
+            [
+              0.3,
+              333.3333
+            ],
+            [
+              0.32,
+              320.0
+            ],
+            [
+              0.34,
+              320.0
+            ],
+            [
+              0.36,
+              320.0
+            ],
+            [
+              0.38,
+              320.0
+            ],
+            [
+              0.4,
+              296.2963
+            ],
+            [
+              0.42,
+              296.2963
+            ],
+            [
+              0.44,
+              296.2963
+            ],
+            [
+              0.46,
+              285.7143
+            ],
+            [
+              0.48,
+              275.8621
+            ],
+            [
+              0.5,
+              400.0
+            ],
+            [
+              0.62,
+              307.6923
+            ],
+            [
+              0.64,
+              275.8621
+            ],
+            [
+              0.66,
+              266.6667
+            ],
+            [
+              0.68,
+              228.5714
+            ],
+            [
+              0.7,
+              190.4762
+            ],
+            [
+              0.72,
+              170.2128
+            ],
+            [
+              0.74,
+              156.8627
+            ],
+            [
+              0.76,
+              160.0
+            ],
+            [
+              0.82,
+              296.2963
+            ],
+            [
+              0.84,
+              307.6923
+            ],
+            [
+              0.86,
+              177.7778
+            ],
+            [
+              0.88,
+              156.8627
+            ],
+            [
+              0.9,
+              145.4545
+            ],
+            [
+              0.92,
+              137.931
+            ],
+            [
+              0.94,
+              125.0
+            ],
+            [
+              0.96,
+              140.3509
+            ],
+            [
+              0.98,
+              142.8571
+            ],
+            [
+              1.0,
+              137.931
+            ],
+            [
+              1.02,
+              129.0323
+            ],
+            [
+              1.04,
+              114.2857
+            ],
+            [
+              1.06,
+              112.6761
+            ],
+            [
+              1.08,
+              115.942
+            ],
+            [
+              1.1,
+              112.6761
+            ],
+            [
+              1.12,
+              109.589
+            ],
+            [
+              1.14,
+              103.8961
+            ],
+            [
+              1.2,
+              400.0
+            ],
+            [
+              1.22,
+              285.7143
+            ],
+            [
+              1.24,
+              444.4444
+            ],
+            [
+              1.26,
+              444.4444
+            ],
+            [
+              1.28,
+              103.8961
+            ],
+            [
+              1.3,
+              96.3855
+            ],
+            [
+              1.32,
+              87.9121
+            ],
+            [
+              1.34,
+              81.6327
+            ],
+            [
+              1.46,
+              90.9091
+            ],
+            [
+              1.48,
+              80.0
+            ],
+            [
+              1.52,
+              444.4444
+            ],
+            [
+              1.66,
+              77.6699
+            ],
+            [
+              1.68,
+              82.4742
+            ],
+            [
+              1.8,
+              88.8889
+            ],
+            [
+              1.86,
+              72.7273
+            ],
+            [
+              1.96,
+              89.8876
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6848,
+        "approx_words_per_second": 3.6269
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "two",
+            "sometime"
+          ],
+          "asr_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "to",
+            "sometime"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 5
+            }
+          ],
+          "transcript": "Maybe I should introduce you to sometime.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3569,
+              "no_speech_prob": 0.0013
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.625,
+          "word_error_rate": 0.4286,
+          "expected_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "two",
+            "sometime"
+          ],
+          "asr_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "to",
+            "some",
+            "time"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "to",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "some",
+              "pos": 5
+            },
+            {
+              "kind": "substitute",
+              "expected": "sometime",
+              "asr": "time",
+              "pos": 6
+            }
+          ],
+          "transcript": "Maybe I should introduce you to some time.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3123,
+              "no_speech_prob": 0.016
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "095_2.3_feynman-meeting__03-shared-retake-r2-b.wav",
+      "text": "Maybe I should introduce you two sometime.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "095_2.3_feynman-meeting",
+        "095_2.3_feynman-meeting_baby",
+        "095_2.3_feynman-meeting_older"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 22.0 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Maybe I should introduce you to sometime.'. Expected: 'Maybe I should introduce you two sometime.'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "732ede3626fd6b1f49feb33afee8fa567a719bb39edeebce5ca6c7ac28e615c3",
+      "bytes": 98924,
+      "metrics": {
+        "duration_seconds": 2.06,
+        "active_span_seconds": 1.8,
+        "active_seconds": 1.77,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.01,
+        "interior_silences": [
+          {
+            "start": 1.32,
+            "duration": 0.01
+          },
+          {
+            "start": 1.69,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -2.655,
+        "rms_dbfs": -19.081,
+        "speech_span_rms_dbfs": -18.4953,
+        "activity_threshold_dbfs": -41.2741,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 83.2474,
+          "median": 152.5054,
+          "p90": 296.2963,
+          "p90_p10_semitones": 21.9788,
+          "frames": 60,
+          "contour_approx": [
+            [
+              0.08,
+              166.6667
+            ],
+            [
+              0.1,
+              135.5932
+            ],
+            [
+              0.12,
+              135.5932
+            ],
+            [
+              0.14,
+              148.1481
+            ],
+            [
+              0.16,
+              160.0
+            ],
+            [
+              0.18,
+              186.0465
+            ],
+            [
+              0.2,
+              210.5263
+            ],
+            [
+              0.22,
+              235.2941
+            ],
+            [
+              0.24,
+              235.2941
+            ],
+            [
+              0.26,
+              235.2941
+            ],
+            [
+              0.28,
+              296.2963
+            ],
+            [
+              0.3,
+              285.7143
+            ],
+            [
+              0.32,
+              285.7143
+            ],
+            [
+              0.34,
+              285.7143
+            ],
+            [
+              0.36,
+              296.2963
+            ],
+            [
+              0.38,
+              296.2963
+            ],
+            [
+              0.4,
+              296.2963
+            ],
+            [
+              0.42,
+              296.2963
+            ],
+            [
+              0.44,
+              285.7143
+            ],
+            [
+              0.46,
+              266.6667
+            ],
+            [
+              0.48,
+              235.2941
+            ],
+            [
+              0.54,
+              421.0526
+            ],
+            [
+              0.6,
+              190.4762
+            ],
+            [
+              0.62,
+              186.0465
+            ],
+            [
+              0.64,
+              173.913
+            ],
+            [
+              0.66,
+              163.2653
+            ],
+            [
+              0.68,
+              166.6667
+            ],
+            [
+              0.7,
+              166.6667
+            ],
+            [
+              0.72,
+              163.2653
+            ],
+            [
+              0.74,
+              160.0
+            ],
+            [
+              0.76,
+              156.8627
+            ],
+            [
+              0.78,
+              148.1481
+            ],
+            [
+              0.8,
+              119.403
+            ],
+            [
+              0.88,
+              156.8627
+            ],
+            [
+              0.9,
+              140.3509
+            ],
+            [
+              0.92,
+              131.1475
+            ],
+            [
+              0.94,
+              125.0
+            ],
+            [
+              0.96,
+              133.3333
+            ],
+            [
+              0.98,
+              131.1475
+            ],
+            [
+              1.0,
+              129.0323
+            ],
+            [
+              1.02,
+              129.0323
+            ],
+            [
+              1.04,
+              126.9841
+            ],
+            [
+              1.06,
+              125.0
+            ],
+            [
+              1.08,
+              114.2857
+            ],
+            [
+              1.1,
+              100.0
+            ],
+            [
+              1.2,
+              108.1081
+            ],
+            [
+              1.22,
+              103.8961
+            ],
+            [
+              1.24,
+              102.5641
+            ],
+            [
+              1.26,
+              96.3855
+            ],
+            [
+              1.28,
+              80.0
+            ],
+            [
+              1.38,
+              91.954
+            ],
+            [
+              1.4,
+              86.0215
+            ],
+            [
+              1.42,
+              83.3333
+            ],
+            [
+              1.44,
+              79.2079
+            ],
+            [
+              1.58,
+              80.8081
+            ],
+            [
+              1.6,
+              82.4742
+            ],
+            [
+              1.62,
+              79.2079
+            ],
+            [
+              1.64,
+              76.1905
+            ],
+            [
+              1.74,
+              85.1064
+            ],
+            [
+              1.84,
+              380.9524
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7229,
+        "approx_words_per_second": 3.8889
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "two",
+            "sometime"
+          ],
+          "asr_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "to",
+            "sometime"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 5
+            }
+          ],
+          "transcript": "Maybe I should introduce you to sometime.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3095,
+              "no_speech_prob": 0.0019
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "two",
+            "sometime"
+          ],
+          "asr_tokens": [
+            "maybe",
+            "i",
+            "should",
+            "introduce",
+            "you",
+            "to",
+            "sometime"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 5
+            }
+          ],
+          "transcript": "Maybe I should introduce you to sometime.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2775,
+              "no_speech_prob": 0.0218
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "104_2.4_vn-done__01-single-retake-r2-a.wav",
+      "text": "Ahh, you finished everything.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "104_2.4_vn-done"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'Huh, you finished everything!'; tiny: 'You finished everything.'. Expected: 'Ahh, you finished everything.'."
+        },
+        {
+          "level": "uncertain",
+          "reason": "pitch_voice_outlier",
+          "detail": "Pitch proxy 9.9 semitones from same-character baseline; octave errors possible."
+        }
+      ],
+      "sha256": "29aae662745d273a4b84cc697200eb2f38514ec3c6e4ef250cb8f338dfe2415f",
+      "bytes": 88844,
+      "metrics": {
+        "duration_seconds": 1.85,
+        "active_span_seconds": 1.54,
+        "active_seconds": 1.06,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.39,
+        "interior_silences": [
+          {
+            "start": 0.36,
+            "duration": 0.39
+          },
+          {
+            "start": 0.2,
+            "duration": 0.05
+          },
+          {
+            "start": 1.45,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -0.9161,
+        "rms_dbfs": -15.9848,
+        "speech_span_rms_dbfs": -15.1884,
+        "activity_threshold_dbfs": -37.3301,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 156.8627,
+          "median": 258.0645,
+          "p90": 368.8312,
+          "p90_p10_semitones": 14.8015,
+          "frames": 38,
+          "contour_approx": [
+            [
+              0.08,
+              235.2941
+            ],
+            [
+              0.1,
+              250.0
+            ],
+            [
+              0.12,
+              266.6667
+            ],
+            [
+              0.14,
+              333.3333
+            ],
+            [
+              0.16,
+              363.6364
+            ],
+            [
+              0.24,
+              320.0
+            ],
+            [
+              0.26,
+              266.6667
+            ],
+            [
+              0.3,
+              156.8627
+            ],
+            [
+              0.32,
+              125.0
+            ],
+            [
+              0.74,
+              186.0465
+            ],
+            [
+              0.76,
+              142.8571
+            ],
+            [
+              0.78,
+              156.8627
+            ],
+            [
+              0.8,
+              181.8182
+            ],
+            [
+              0.82,
+              190.4762
+            ],
+            [
+              0.84,
+              181.8182
+            ],
+            [
+              0.86,
+              170.2128
+            ],
+            [
+              0.96,
+              258.0645
+            ],
+            [
+              0.98,
+              250.0
+            ],
+            [
+              1.0,
+              250.0
+            ],
+            [
+              1.02,
+              258.0645
+            ],
+            [
+              1.04,
+              258.0645
+            ],
+            [
+              1.06,
+              250.0
+            ],
+            [
+              1.08,
+              228.5714
+            ],
+            [
+              1.18,
+              285.7143
+            ],
+            [
+              1.2,
+              296.2963
+            ],
+            [
+              1.22,
+              320.0
+            ],
+            [
+              1.24,
+              363.6364
+            ],
+            [
+              1.26,
+              380.9524
+            ],
+            [
+              1.28,
+              380.9524
+            ],
+            [
+              1.3,
+              400.0
+            ],
+            [
+              1.32,
+              380.9524
+            ],
+            [
+              1.34,
+              363.6364
+            ],
+            [
+              1.36,
+              333.3333
+            ],
+            [
+              1.38,
+              258.0645
+            ],
+            [
+              1.4,
+              200.0
+            ],
+            [
+              1.46,
+              235.2941
+            ],
+            [
+              1.48,
+              150.9434
+            ],
+            [
+              1.52,
+              266.6667
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7755,
+        "approx_words_per_second": 2.5974
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.75,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "ahh",
+            "you",
+            "finished",
+            "everything"
+          ],
+          "asr_tokens": [
+            "huh",
+            "you",
+            "finished",
+            "everything"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ahh",
+              "asr": "huh",
+              "pos": 0
+            }
+          ],
+          "transcript": "Huh, you finished everything!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5509,
+              "no_speech_prob": 0.009
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.75,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "ahh",
+            "you",
+            "finished",
+            "everything"
+          ],
+          "asr_tokens": [
+            "you",
+            "finished",
+            "everything"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "ahh",
+              "asr": null,
+              "pos": 0
+            }
+          ],
+          "transcript": "You finished everything.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5636,
+              "no_speech_prob": 0.0918
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "104_2.4_vn-done__01-single-retake-r2-b.wav",
+      "text": "Ahh, you finished everything.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "104_2.4_vn-done"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 23.9 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Ah, you finished everything!'. Expected: 'Ahh, you finished everything.'. Inspect differences / retake if justified."
+        },
+        {
+          "level": "uncertain",
+          "reason": "pitch_voice_outlier",
+          "detail": "Pitch proxy 11.1 semitones from same-character baseline; octave errors possible."
+        }
+      ],
+      "sha256": "22bcb1ae4871e8bc077d989f5523187dc113b31944e5d7a69ab6f805dba683ca",
+      "bytes": 105164,
+      "metrics": {
+        "duration_seconds": 2.19,
+        "active_span_seconds": 1.91,
+        "active_seconds": 1.39,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.37,
+        "interior_silences": [
+          {
+            "start": 0.51,
+            "duration": 0.37
+          },
+          {
+            "start": 1.73,
+            "duration": 0.08
+          },
+          {
+            "start": 0.9,
+            "duration": 0.02
+          },
+          {
+            "start": 1.06,
+            "duration": 0.02
+          },
+          {
+            "start": 1.34,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.17,
+        "rms_dbfs": -19.4939,
+        "speech_span_rms_dbfs": -18.9,
+        "activity_threshold_dbfs": -40.9696,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 94.6718,
+          "median": 275.8621,
+          "p90": 377.4892,
+          "p90_p10_semitones": 23.9451,
+          "frames": 53,
+          "contour_approx": [
+            [
+              0.08,
+              363.6364
+            ],
+            [
+              0.1,
+              347.8261
+            ],
+            [
+              0.12,
+              320.0
+            ],
+            [
+              0.14,
+              307.6923
+            ],
+            [
+              0.16,
+              296.2963
+            ],
+            [
+              0.18,
+              296.2963
+            ],
+            [
+              0.2,
+              307.6923
+            ],
+            [
+              0.22,
+              296.2963
+            ],
+            [
+              0.24,
+              285.7143
+            ],
+            [
+              0.26,
+              114.2857
+            ],
+            [
+              0.3,
+              150.9434
+            ],
+            [
+              0.32,
+              131.1475
+            ],
+            [
+              0.34,
+              119.403
+            ],
+            [
+              0.36,
+              109.589
+            ],
+            [
+              0.9,
+              166.6667
+            ],
+            [
+              0.94,
+              137.931
+            ],
+            [
+              0.96,
+              166.6667
+            ],
+            [
+              0.98,
+              181.8182
+            ],
+            [
+              1.0,
+              195.122
+            ],
+            [
+              1.02,
+              205.1282
+            ],
+            [
+              1.04,
+              222.2222
+            ],
+            [
+              1.1,
+              347.8261
+            ],
+            [
+              1.12,
+              400.0
+            ],
+            [
+              1.16,
+              307.6923
+            ],
+            [
+              1.18,
+              307.6923
+            ],
+            [
+              1.2,
+              320.0
+            ],
+            [
+              1.22,
+              307.6923
+            ],
+            [
+              1.24,
+              296.2963
+            ],
+            [
+              1.26,
+              275.8621
+            ],
+            [
+              1.3,
+              307.6923
+            ],
+            [
+              1.42,
+              320.0
+            ],
+            [
+              1.44,
+              347.8261
+            ],
+            [
+              1.46,
+              200.0
+            ],
+            [
+              1.48,
+              216.2162
+            ],
+            [
+              1.5,
+              444.4444
+            ],
+            [
+              1.52,
+              421.0526
+            ],
+            [
+              1.54,
+              380.9524
+            ],
+            [
+              1.56,
+              333.3333
+            ],
+            [
+              1.58,
+              222.2222
+            ],
+            [
+              1.6,
+              421.0526
+            ],
+            [
+              1.62,
+              363.6364
+            ],
+            [
+              1.64,
+              156.8627
+            ],
+            [
+              1.66,
+              137.931
+            ],
+            [
+              1.68,
+              121.2121
+            ],
+            [
+              1.78,
+              421.0526
+            ],
+            [
+              1.82,
+              117.6471
+            ],
+            [
+              1.84,
+              101.2658
+            ],
+            [
+              1.86,
+              93.0233
+            ],
+            [
+              1.88,
+              88.8889
+            ],
+            [
+              1.9,
+              86.9565
+            ],
+            [
+              1.92,
+              85.1064
+            ],
+            [
+              1.94,
+              82.4742
+            ],
+            [
+              1.96,
+              80.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7794,
+        "approx_words_per_second": 2.0942
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.75,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "ahh",
+            "you",
+            "finished",
+            "everything"
+          ],
+          "asr_tokens": [
+            "ah",
+            "you",
+            "finished",
+            "everything"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ahh",
+              "asr": "ah",
+              "pos": 0
+            }
+          ],
+          "transcript": "Ah, you finished everything!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5111,
+              "no_speech_prob": 0.0075
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.75,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "ahh",
+            "you",
+            "finished",
+            "everything"
+          ],
+          "asr_tokens": [
+            "ah",
+            "you",
+            "finished",
+            "everything"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ahh",
+              "asr": "ah",
+              "pos": 0
+            }
+          ],
+          "transcript": "Ah, you finished everything!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5657,
+              "no_speech_prob": 0.0881
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    }
+  ],
+  "actual_count": 10,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 45,
+      "median_pitch_proxy_hz": 145.5026,
+      "median_rms_dbfs": -18.9
+    }
+  },
+  "summary": {
+    "candidate": 10
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "086_2.2_simple-gates-01__04-single-retake-r2-a.wav",
+      "text": "The cards are made of several Nands wired together to perform a certain operation.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The cards are made of several nans wired together to perform a certain operation.'. Expected: 'The cards are made of several Nands wired together to perform a certain operation.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__04-single-retake-r2-b.wav",
+      "text": "The cards are made of several Nands wired together to perform a certain operation.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'The cards are made of several nans wired together to perform a certain operation.'. Expected: 'The cards are made of several Nands wired together to perform a certain operation.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__07-single-retake-r2-a.wav",
+      "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Each card has its own inputs and outputs that connect to the nans inside.'. Expected: 'Each card has its own inputs and outputs that connect to the Nands inside.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__07-single-retake-r2-b.wav",
+      "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Each card has its own inputs and outputs that connect to the nans inside. //'. Expected: 'Each card has its own inputs and outputs that connect to the Nands inside.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__08-single-retake-r2-a.wav",
+      "text": "You can use as many Nands as you need.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'You can use as many nans as you need.'. Expected: 'You can use as many Nands as you need.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "086_2.2_simple-gates-01__08-single-retake-r2-b.wav",
+      "text": "You can use as many Nands as you need.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'You can use as many nans as you need.'. Expected: 'You can use as many Nands as you need.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "095_2.3_feynman-meeting__03-shared-retake-r2-a.wav",
+      "text": "Maybe I should introduce you two sometime.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'Maybe I should introduce you to sometime.'; tiny: 'Maybe I should introduce you to some time.'. Expected: 'Maybe I should introduce you two sometime.'."
+        }
+      ]
+    },
+    {
+      "filename": "095_2.3_feynman-meeting__03-shared-retake-r2-b.wav",
+      "text": "Maybe I should introduce you two sometime.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Maybe I should introduce you to sometime.'. Expected: 'Maybe I should introduce you two sometime.'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "104_2.4_vn-done__01-single-retake-r2-a.wav",
+      "text": "Ahh, you finished everything.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'Huh, you finished everything!'; tiny: 'You finished everything.'. Expected: 'Ahh, you finished everything.'."
+        }
+      ]
+    },
+    {
+      "filename": "104_2.4_vn-done__01-single-retake-r2-b.wav",
+      "text": "Ahh, you finished everything.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'Ah, you finished everything!'. Expected: 'Ahh, you finished everything.'. Inspect differences / retake if justified."
+        }
+      ]
+    }
+  ],
+  "uncertain": []
+}

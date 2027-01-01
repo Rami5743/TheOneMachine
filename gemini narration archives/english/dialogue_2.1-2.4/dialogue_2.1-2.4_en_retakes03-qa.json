@@ -1,0 +1,307 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.1-2.4_en_retakes03.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.1-2.4_en/dialogue_2.1-2.4_en_retakes03.zip",
+  "archive_sha256": "13b3d8657407bd65f0b230577bdc5cbe26d901430121eb00e88e98f366a60c7c",
+  "spec": "dialogue_2.1-2.4_en_retakes03-generation.json",
+  "spec_sha256": "85def789dda65f778793c0652caca9583c0707e0c988f4b8d43173b1d5104f09",
+  "expected_count": 1,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "108_2.4_fermi__01-single-retake-a.wav",
+      "text": "Here are your tasks.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.1-2.4",
+      "route_ids": [
+        "108_2.4_fermi"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 21.6 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "81a711311af5a8eb39bc157375b017b224f8e0f4253546b13a10715ae833713a",
+      "bytes": 63884,
+      "metrics": {
+        "duration_seconds": 1.33,
+        "active_span_seconds": 1.09,
+        "active_seconds": 0.96,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.12,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 1.02,
+            "duration": 0.06
+          },
+          {
+            "start": 0.91,
+            "duration": 0.04
+          },
+          {
+            "start": 0.7,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.649,
+        "rms_dbfs": -15.0543,
+        "speech_span_rms_dbfs": -14.1901,
+        "activity_threshold_dbfs": -36.4845,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 120.8726,
+          "median": 177.7778,
+          "p90": 421.0526,
+          "p90_p10_semitones": 21.6062,
+          "frames": 35,
+          "contour_approx": [
+            [
+              0.1,
+              106.6667
+            ],
+            [
+              0.12,
+              148.1481
+            ],
+            [
+              0.14,
+              137.931
+            ],
+            [
+              0.16,
+              135.5932
+            ],
+            [
+              0.18,
+              145.4545
+            ],
+            [
+              0.2,
+              160.0
+            ],
+            [
+              0.22,
+              170.2128
+            ],
+            [
+              0.24,
+              177.7778
+            ],
+            [
+              0.26,
+              347.8261
+            ],
+            [
+              0.28,
+              190.4762
+            ],
+            [
+              0.3,
+              190.4762
+            ],
+            [
+              0.32,
+              190.4762
+            ],
+            [
+              0.34,
+              195.122
+            ],
+            [
+              0.36,
+              190.4762
+            ],
+            [
+              0.38,
+              186.0465
+            ],
+            [
+              0.4,
+              275.8621
+            ],
+            [
+              0.42,
+              163.2653
+            ],
+            [
+              0.44,
+              160.0
+            ],
+            [
+              0.46,
+              156.8627
+            ],
+            [
+              0.48,
+              153.8462
+            ],
+            [
+              0.5,
+              421.0526
+            ],
+            [
+              0.52,
+              142.8571
+            ],
+            [
+              0.54,
+              135.5932
+            ],
+            [
+              0.56,
+              123.0769
+            ],
+            [
+              0.58,
+              119.403
+            ],
+            [
+              0.6,
+              380.9524
+            ],
+            [
+              0.62,
+              363.6364
+            ],
+            [
+              0.64,
+              111.1111
+            ],
+            [
+              0.66,
+              102.5641
+            ],
+            [
+              0.68,
+              186.0465
+            ],
+            [
+              0.8,
+              421.0526
+            ],
+            [
+              0.82,
+              421.0526
+            ],
+            [
+              0.84,
+              421.0526
+            ],
+            [
+              0.86,
+              400.0
+            ],
+            [
+              0.9,
+              421.0526
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8974,
+        "approx_words_per_second": 3.6697
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "are",
+            "your",
+            "tasks"
+          ],
+          "asr_tokens": [
+            "here",
+            "are",
+            "your",
+            "tasks"
+          ],
+          "differences": [],
+          "transcript": "Here are your tasks.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.4005,
+              "no_speech_prob": 0.0051
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "are",
+            "your",
+            "tasks"
+          ],
+          "asr_tokens": [
+            "here",
+            "are",
+            "your",
+            "tasks"
+          ],
+          "differences": [],
+          "transcript": "Here are your tasks.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.424,
+              "no_speech_prob": 0.0231
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 1,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 36,
+      "median_pitch_proxy_hz": 140.5479,
+      "median_rms_dbfs": -18.8984
+    }
+  },
+  "summary": {
+    "uncertain": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    {
+      "filename": "108_2.4_fermi__01-single-retake-a.wav",
+      "text": "Here are your tasks.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 21.6 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    }
+  ]
+}
