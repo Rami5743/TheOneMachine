@@ -1,0 +1,102 @@
+[
+  {
+    "id": "tasks-6_007__01-single-retake-a",
+    "wav": "tasks-6_007__01-single.wav",
+    "filename": "tasks-6_007__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "If multiplication is repeated addition, division is repeated subtraction: how many times can you take In1 away from In0 before it runs out.",
+    "source_text": "If multiplication is repeated addition, division is repeated subtraction: how many times can you take In1 away from In0 before it runs out.",
+    "spoken_text": "If multiplication is repeated addition, division is repeated subtraction: how many times can you take In1 away from In0 before it runs out.",
+    "group": "tasks-6",
+    "batch": "tasks-6",
+    "route_id": "tasks-6_007",
+    "route_ids": [
+      "tasks-6_007"
+    ],
+    "whole_utterance": "If multiplication is repeated addition, division is repeated subtraction: how many times can you take In1 away from In0 before it runs out.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'If multiplication is repeated addition, division is repeated subtraction. How many times can you take n1 away from n0 before it runs out?'; tiny.en: 'If multiplication is repeated addition, division is repeated subtraction. How many times can you take n1 away from n0 before it runs out?' For synthesis input only, expand the game labels into their spoken words, never the written uppercase tokens. Exact pronunciation rendering (same intended words): If multiplication is repeated addition, division is repeated subtraction: how many times can you take in one away from in zero before it runs out.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary.",
+    "original_filename": "tasks-6_007__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'If multiplication is repeated addition, division is repeated subtraction. How many times can you take n1 away from n0 before it runs out?'; tiny.en: 'If multiplication is repeated addition, division is repeated subtraction. How many times can you take n1 away from n0 before it runs out?'"
+  },
+  {
+    "id": "tasks-6_034__03-single-retake-a",
+    "wav": "tasks-6_034__03-single.wav",
+    "filename": "tasks-6_034__03-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "So to ask \"is In2 equal to 2\", compute In2 minus 2, and jump if the result is 0.",
+    "source_text": "So to ask \"is In2 equal to 2\", compute In2 minus 2, and jump if the result is 0.",
+    "spoken_text": "So to ask \"is In2 equal to 2\", compute In2 minus 2, and jump if the result is 0.",
+    "group": "tasks-6",
+    "batch": "tasks-6",
+    "route_id": "tasks-6_034",
+    "route_ids": [
+      "tasks-6_034"
+    ],
+    "whole_utterance": "The decision itself is a chain of checks. A jump instruction can't compare two numbers — it only checks whether the ALU result is 0 or negative. So to ask \"is In2 equal to 2\", compute In2 minus 2, and jump if the result is 0.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "A jump instruction can't compare two numbers — it only checks whether the ALU result is 0 or negative.",
+    "sentence_after": null,
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. This continues the previous line; no isolated dramatic opening. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'So to ask is n2 equal to 2, compute n2 minus 2, and jump if the result is 0.'; tiny.en: 'So to ask is n2 equal to 2, compute n2 minus 2, and jump if the result is 0.' For synthesis input only, expand the game labels into their spoken words, never the written uppercase tokens. Exact pronunciation rendering (same intended words): So to ask \"is in two equal to 2\", compute in two minus 2, and jump if the result is 0.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. This continues the previous line; no isolated dramatic opening. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone.",
+    "original_filename": "tasks-6_034__03-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'So to ask is n2 equal to 2, compute n2 minus 2, and jump if the result is 0.'; tiny.en: 'So to ask is n2 equal to 2, compute n2 minus 2, and jump if the result is 0.'"
+  },
+  {
+    "id": "tasks-6_036__01-single-retake-a",
+    "wav": "tasks-6_036__01-single.wav",
+    "filename": "tasks-6_036__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Addition and subtraction don't need a loop at all: bring In0 into D, set A to the address of In1, and compute D+*A (or D-*A).",
+    "source_text": "Addition and subtraction don't need a loop at all: bring In0 into D, set A to the address of In1, and compute D+*A (or D-*A).",
+    "spoken_text": "Addition and subtraction don't need a loop at all: bring In0 into D, set A to the address of In1, and compute D+*A (or D-*A).",
+    "group": "tasks-6",
+    "batch": "tasks-6",
+    "route_id": "tasks-6_036",
+    "route_ids": [
+      "tasks-6_036"
+    ],
+    "whole_utterance": "Addition and subtraction don't need a loop at all: bring In0 into D, set A to the address of In1, and compute D+*A (or D-*A). Just watch where the result goes — at that moment A holds the address of an input, and you can't write there. Keep the result in D, and only then set A to Out0 and write it there. That's the whole program — six instructions.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "Just watch where the result goes — at that moment A holds the address of an input, and you can't write there.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"Addition and subtraction don't need a loop at all. Bring in 0 into D, set A to the address of N1, and compute D plus star A, or D minus star A.\"; tiny.en: \"Addition and subtraction don't need a loop at all. Bring in zero into D, set A to the address of N1, and compute D plus star A, or D minus star A.\" For synthesis input only, expand the game labels into their spoken words, never the written uppercase tokens. Exact pronunciation rendering (same intended words): Addition and subtraction don't need a loop at all: bring in zero into D, set A to the address of in one, and compute D+*A (or D-*A).",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary.",
+    "original_filename": "tasks-6_036__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"Addition and subtraction don't need a loop at all. Bring in 0 into D, set A to the address of N1, and compute D plus star A, or D minus star A.\"; tiny.en: \"Addition and subtraction don't need a loop at all. Bring in zero into D, set A to the address of N1, and compute D plus star A, or D minus star A.\""
+  },
+  {
+    "id": "tasks-6_038__01-single-retake-a",
+    "wav": "tasks-6_038__01-single.wav",
+    "filename": "tasks-6_038__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Square is In0 multiplied by itself.",
+    "source_text": "Square is In0 multiplied by itself.",
+    "spoken_text": "Square is In0 multiplied by itself.",
+    "group": "tasks-6",
+    "batch": "tasks-6",
+    "route_id": "tasks-6_038",
+    "route_ids": [
+      "tasks-6_038"
+    ],
+    "whole_utterance": "Square is In0 multiplied by itself. Exactly the same code as the multiplication, except that instead of bringing In1 as the counter — how many times to add — you bring In0.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "Exactly the same code as the multiplication, except that instead of bringing In1 as the counter — how many times to add — you bring In0.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Square is N0 multiplied by itself.'; tiny.en: 'Square is N0 multiplied by itself.' For synthesis input only, expand the game labels into their spoken words, never the written uppercase tokens. Exact pronunciation rendering (same intended words): Square is in zero multiplied by itself.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read every In/Out port label as “in” or “out” plus its exact number, with the vowel and final consonant audible; do not say the letter N alone. At each In0 or In1 label, explicitly articulate the short /ɪ/ vowel and /n/ before saying zero or one; do not reduce In to the letter N, “int”, or “and”. If the previous word is “in”, distinguish both occurrences with a tiny natural boundary.",
+    "original_filename": "tasks-6_038__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'Square is N0 multiplied by itself.'; tiny.en: 'Square is N0 multiplied by itself.'"
+  }
+]
