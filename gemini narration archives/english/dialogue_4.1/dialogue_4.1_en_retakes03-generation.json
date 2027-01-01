@@ -1,0 +1,212 @@
+[
+  {
+    "id": "233_4.1_back-to-work__02-single-retake-a",
+    "filename": "233_4.1_back-to-work__02-single-retake-a.wav",
+    "text": "I'm going back to work.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "233_4.1_back-to-work"
+    ],
+    "direction": "Matter-of-fact departure. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent natural first take.",
+    "whole_utterance": "OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...",
+    "preceding_context": "Von Neumann: Here you have a number of instructions. Next to each one, you need to write down for me what was in the processor's registers and in the first 3 registers of memory after it ran. Remember that all the registers start out at 0, and that the instructions are carried out one after another, so they affect each other. Don't bother writing the numbers in binary. We think of each register as a number; it's enough if you write me its decimal form.",
+    "following_context": "Von Neumann: Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "sentence_before": "OK.",
+    "sentence_after": "The guys working on the other mechanism are getting ahead of us.",
+    "sentence_direction": "Matter-of-fact departure.",
+    "original_filename": "233_4.1_back-to-work__02-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Exact normalized English text in all available ASRs. About 7.2 words/s; possible missing or rushed words."
+  },
+  {
+    "id": "233_4.1_back-to-work__02-single-retake-b",
+    "filename": "233_4.1_back-to-work__02-single-retake-b.wav",
+    "text": "I'm going back to work.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "233_4.1_back-to-work"
+    ],
+    "direction": "Matter-of-fact departure. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent second take, slightly different natural timing.",
+    "whole_utterance": "OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...",
+    "preceding_context": "Von Neumann: Here you have a number of instructions. Next to each one, you need to write down for me what was in the processor's registers and in the first 3 registers of memory after it ran. Remember that all the registers start out at 0, and that the instructions are carried out one after another, so they affect each other. Don't bother writing the numbers in binary. We think of each register as a number; it's enough if you write me its decimal form.",
+    "following_context": "Von Neumann: Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "sentence_before": "OK.",
+    "sentence_after": "The guys working on the other mechanism are getting ahead of us.",
+    "sentence_direction": "Matter-of-fact departure.",
+    "original_filename": "233_4.1_back-to-work__02-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Exact normalized English text in all available ASRs. About 7.2 words/s; possible missing or rushed words."
+  },
+  {
+    "id": "219_4.1_example-mem__01-single-retake-a",
+    "filename": "219_4.1_example-mem__01-single-retake-a.wav",
+    "text": "Another example: this instruction says: add D and *A and write the result to *A",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "219_4.1_example-mem"
+    ],
+    "direction": "Another example, same rhythm, read *A as “star A”. Clearly distinguish add D as two words, ADD DEE, not ID; say star A; no extra pause except intended colon. Independent natural take a.",
+    "whole_utterance": "Another example: this instruction says: add D and *A and write the result to *A",
+    "preceding_context": "Von Neumann: These 2 bits say that we write the answer to D.",
+    "following_context": "Von Neumann: This bit says that we're working on the ALU's first and third inputs, which are none other than D and *A.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Another example, same rhythm, read *A as “star A”.",
+    "original_filename": "219_4.1_example-mem__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Clearly distinguish add D as two words, ADD DEE, not ID; say star A; no extra pause except intended colon."
+  },
+  {
+    "id": "219_4.1_example-mem__01-single-retake-b",
+    "filename": "219_4.1_example-mem__01-single-retake-b.wav",
+    "text": "Another example: this instruction says: add D and *A and write the result to *A",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "219_4.1_example-mem"
+    ],
+    "direction": "Another example, same rhythm, read *A as “star A”. Clearly distinguish add D as two words, ADD DEE, not ID; say star A; no extra pause except intended colon. Independent natural take b.",
+    "whole_utterance": "Another example: this instruction says: add D and *A and write the result to *A",
+    "preceding_context": "Von Neumann: These 2 bits say that we write the answer to D.",
+    "following_context": "Von Neumann: This bit says that we're working on the ALU's first and third inputs, which are none other than D and *A.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Another example, same rhythm, read *A as “star A”.",
+    "original_filename": "219_4.1_example-mem__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Clearly distinguish add D as two words, ADD DEE, not ID; say star A; no extra pause except intended colon."
+  },
+  {
+    "id": "226_4.1_example-sub-op-bits__02-single-retake-a",
+    "filename": "226_4.1_example-sub-op-bits__02-single-retake-a.wav",
+    "text": "These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "226_4.1_example-sub-op-bits"
+    ],
+    "direction": "Clear binary bit sequence, then remind why order matters. Do not make the warning sound angry or alarmed. Read all six bits distinctly, one one zero zero one zero, with two audible consecutive zeroes. Never omit a digit. Independent natural take a.",
+    "whole_utterance": "These six bits mean subtraction. These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract. The order matters: they subtract the second input from the first, that is, A from D.",
+    "preceding_context": "Von Neumann: This bit says that we're once again working on the first two inputs, D and A.",
+    "following_context": "Von Neumann: Together, these 12 bits are the ALU's instruction: \"Subtract A from D.\"",
+    "sentence_before": "These six bits mean subtraction.",
+    "sentence_after": "The order matters: they subtract the second input from the first, that is, A from D.",
+    "sentence_direction": "Clear binary bit sequence, then remind why order matters. Do not make the warning sound angry or alarmed.",
+    "original_filename": "226_4.1_example-sub-op-bits__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Read all six bits distinctly, one one zero zero one zero, with two audible consecutive zeroes. Never omit a digit."
+  },
+  {
+    "id": "226_4.1_example-sub-op-bits__02-single-retake-b",
+    "filename": "226_4.1_example-sub-op-bits__02-single-retake-b.wav",
+    "text": "These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "226_4.1_example-sub-op-bits"
+    ],
+    "direction": "Clear binary bit sequence, then remind why order matters. Do not make the warning sound angry or alarmed. Read all six bits distinctly, one one zero zero one zero, with two audible consecutive zeroes. Never omit a digit. Independent natural take b.",
+    "whole_utterance": "These six bits mean subtraction. These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract. The order matters: they subtract the second input from the first, that is, A from D.",
+    "preceding_context": "Von Neumann: This bit says that we're once again working on the first two inputs, D and A.",
+    "following_context": "Von Neumann: Together, these 12 bits are the ALU's instruction: \"Subtract A from D.\"",
+    "sentence_before": "These six bits mean subtraction.",
+    "sentence_after": "The order matters: they subtract the second input from the first, that is, A from D.",
+    "sentence_direction": "Clear binary bit sequence, then remind why order matters. Do not make the warning sound angry or alarmed.",
+    "original_filename": "226_4.1_example-sub-op-bits__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Read all six bits distinctly, one one zero zero one zero, with two audible consecutive zeroes. Never omit a digit."
+  },
+  {
+    "id": "229_4.1_dont-worry__01-single-retake-a",
+    "filename": "229_4.1_dont-worry__01-single-retake-a.wav",
+    "text": "Okay, I'll stop rambling.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "229_4.1_dont-worry"
+    ],
+    "direction": "Self-deprecating “Okay, I'll stop rambling” lightly wry, not a rant, apology or laugh. Reassure the learner confidently, not patronizing or whispering. Normal fully voiced conversational speech; no whisper or creaky trailing phrase. Casual, brief, mildly self-deprecating. Independent natural take a.",
+    "whole_utterance": "Okay, I'll stop rambling. I don't expect you to understand this right away. It's complicated, but if you rack your brain over it enough, you'll get it.",
+    "preceding_context": "Von Neumann: These two bits say that we write the answer to D.",
+    "following_context": "Von Neumann: Before we start building the simple computer, we need to be able to test it. The way to do that will be to feed it a few instructions and make sure the result is what it should be. For that, we need to know what it should be.",
+    "sentence_before": null,
+    "sentence_after": "I don't expect you to understand this right away.",
+    "sentence_direction": "Short self-deprecating joke, ordinary voice, no laugh.",
+    "original_filename": "229_4.1_dont-worry__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Normal fully voiced conversational speech; no whisper or creaky trailing phrase. Casual, brief, mildly self-deprecating."
+  },
+  {
+    "id": "229_4.1_dont-worry__01-single-retake-b",
+    "filename": "229_4.1_dont-worry__01-single-retake-b.wav",
+    "text": "Okay, I'll stop rambling.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "229_4.1_dont-worry"
+    ],
+    "direction": "Self-deprecating “Okay, I'll stop rambling” lightly wry, not a rant, apology or laugh. Reassure the learner confidently, not patronizing or whispering. Normal fully voiced conversational speech; no whisper or creaky trailing phrase. Casual, brief, mildly self-deprecating. Independent natural take b.",
+    "whole_utterance": "Okay, I'll stop rambling. I don't expect you to understand this right away. It's complicated, but if you rack your brain over it enough, you'll get it.",
+    "preceding_context": "Von Neumann: These two bits say that we write the answer to D.",
+    "following_context": "Von Neumann: Before we start building the simple computer, we need to be able to test it. The way to do that will be to feed it a few instructions and make sure the result is what it should be. For that, we need to know what it should be.",
+    "sentence_before": null,
+    "sentence_after": "I don't expect you to understand this right away.",
+    "sentence_direction": "Short self-deprecating joke, ordinary voice, no laugh.",
+    "original_filename": "229_4.1_dont-worry__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Normal fully voiced conversational speech; no whisper or creaky trailing phrase. Casual, brief, mildly self-deprecating."
+  },
+  {
+    "id": "233_4.1_back-to-work__06-single-retake-a",
+    "filename": "233_4.1_back-to-work__06-single-retake-a.wav",
+    "text": "Well, never mind, I'm not supposed to talk to you about that...",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "233_4.1_back-to-work"
+    ],
+    "direction": "“OK” ordinary segue, competitive concern modest; last “Well, never mind” is a spontaneous self-correction, not a whisper, mumble or long trailing breath. Keep every word fully voiced at ordinary volume, natural brief trailing ellipsis, no whisper or rush, no theatrical secrecy. Independent natural take a.",
+    "whole_utterance": "OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...",
+    "preceding_context": "Von Neumann: Here you have a number of instructions. Next to each one, you need to write down for me what was in the processor's registers and in the first 3 registers of memory after it ran. Remember that all the registers start out at 0, and that the instructions are carried out one after another, so they affect each other. Don't bother writing the numbers in binary. We think of each register as a number; it's enough if you write me its decimal form.",
+    "following_context": "Von Neumann: Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "sentence_before": "They don't need calculations, just lots and lots of centrifuges.",
+    "sentence_after": null,
+    "sentence_direction": "Spontaneous self-correction, no whisper or theatrical fading.",
+    "original_filename": "233_4.1_back-to-work__06-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Keep every word fully voiced at ordinary volume, natural brief trailing ellipsis, no whisper or rush, no theatrical secrecy."
+  },
+  {
+    "id": "233_4.1_back-to-work__06-single-retake-b",
+    "filename": "233_4.1_back-to-work__06-single-retake-b.wav",
+    "text": "Well, never mind, I'm not supposed to talk to you about that...",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "233_4.1_back-to-work"
+    ],
+    "direction": "“OK” ordinary segue, competitive concern modest; last “Well, never mind” is a spontaneous self-correction, not a whisper, mumble or long trailing breath. Keep every word fully voiced at ordinary volume, natural brief trailing ellipsis, no whisper or rush, no theatrical secrecy. Independent natural take b.",
+    "whole_utterance": "OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...",
+    "preceding_context": "Von Neumann: Here you have a number of instructions. Next to each one, you need to write down for me what was in the processor's registers and in the first 3 registers of memory after it ran. Remember that all the registers start out at 0, and that the instructions are carried out one after another, so they affect each other. Don't bother writing the numbers in binary. We think of each register as a number; it's enough if you write me its decimal form.",
+    "following_context": "Von Neumann: Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "sentence_before": "They don't need calculations, just lots and lots of centrifuges.",
+    "sentence_after": null,
+    "sentence_direction": "Spontaneous self-correction, no whisper or theatrical fading.",
+    "original_filename": "233_4.1_back-to-work__06-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Keep every word fully voiced at ordinary volume, natural brief trailing ellipsis, no whisper or rush, no theatrical secrecy."
+  }
+]

@@ -142,5 +142,17 @@
     "selected_member": "206_4.1_dest-field__05-single.wav",
     "sha256": "8b50560f308b437e025595b193f3c5fde6f8102f97fad86b3bbcffecd0485d54",
     "reason": "Both ASRs exact number and letter. 0.82-second gap is at the specified colon, list-label separation, no inside-word issue."
+  },
+  "220_4.1_example-mem-input-bit__01-single.wav": {
+    "status": "pass",
+    "selected_member": "220_4.1_example-mem-input-bit__01-single.wav",
+    "sha256": "bbf9b23ff25bb3e71f756b88c8bfdd77657820a8b67ea191423c4d539fc5c4cf",
+    "reason": "ASR apostrophe only; identical acoustic reading, YIN median 114.8."
+  },
+  "233_4.1_back-to-work__01-single.wav": {
+    "status": "pass",
+    "selected_member": "233_4.1_back-to-work__01-single.wav",
+    "sha256": "b7fba8d8b52c78b2d468cad35605af9e9d0aa8eeedda416d23a3e0189ee4c7b7",
+    "reason": "OK and Okay are identical spoken text; both ASRs agree; YIN 162.5 and ordinary duration."
   }
 }

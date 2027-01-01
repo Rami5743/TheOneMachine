@@ -1,0 +1,51 @@
+Produce exactly 10 actual English Gemini TTS WAV recordings using Puck, as independent whole-sentence retakes. Read only the exact source text; no effects, breath, whispered or theatrical acting or changed words. Mono PCM16 24000Hz. Save one flat ZIP dialogue_4.1_en_retakes03.zip in the existing private dialogue_4.1_en folder, no permission or file changes, separate README and SHA256SUMS. Verify all WAVs, return actual link.
+
+233_4.1_back-to-work__02-single-retake-a.wav (Puck)
+Unspoken context: OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...
+Unspoken direction: Matter-of-fact departure. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent natural first take.
+Exact English text: I'm going back to work.
+
+233_4.1_back-to-work__02-single-retake-b.wav (Puck)
+Unspoken context: OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...
+Unspoken direction: Matter-of-fact departure. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent second take, slightly different natural timing.
+Exact English text: I'm going back to work.
+
+219_4.1_example-mem__01-single-retake-a.wav (Puck)
+Unspoken context: Another example: this instruction says: add D and *A and write the result to *A
+Unspoken direction: Another example, same rhythm, read *A as “star A”. Clearly distinguish add D as two words, ADD DEE, not ID; say star A; no extra pause except intended colon. Independent natural take a.
+Exact English text: Another example: this instruction says: add D and *A and write the result to *A
+
+219_4.1_example-mem__01-single-retake-b.wav (Puck)
+Unspoken context: Another example: this instruction says: add D and *A and write the result to *A
+Unspoken direction: Another example, same rhythm, read *A as “star A”. Clearly distinguish add D as two words, ADD DEE, not ID; say star A; no extra pause except intended colon. Independent natural take b.
+Exact English text: Another example: this instruction says: add D and *A and write the result to *A
+
+226_4.1_example-sub-op-bits__02-single-retake-a.wav (Puck)
+Unspoken context: These six bits mean subtraction. These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract. The order matters: they subtract the second input from the first, that is, A from D.
+Unspoken direction: Clear binary bit sequence, then remind why order matters. Do not make the warning sound angry or alarmed. Read all six bits distinctly, one one zero zero one zero, with two audible consecutive zeroes. Never omit a digit. Independent natural take a.
+Exact English text: These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract.
+
+226_4.1_example-sub-op-bits__02-single-retake-b.wav (Puck)
+Unspoken context: These six bits mean subtraction. These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract. The order matters: they subtract the second input from the first, that is, A from D.
+Unspoken direction: Clear binary bit sequence, then remind why order matters. Do not make the warning sound angry or alarmed. Read all six bits distinctly, one one zero zero one zero, with two audible consecutive zeroes. Never omit a digit. Independent natural take b.
+Exact English text: These are exactly the bits 110010 that we put into the ALU's control input when I showed you how to subtract.
+
+229_4.1_dont-worry__01-single-retake-a.wav (Puck)
+Unspoken context: Okay, I'll stop rambling. I don't expect you to understand this right away. It's complicated, but if you rack your brain over it enough, you'll get it.
+Unspoken direction: Self-deprecating “Okay, I'll stop rambling” lightly wry, not a rant, apology or laugh. Reassure the learner confidently, not patronizing or whispering. Normal fully voiced conversational speech; no whisper or creaky trailing phrase. Casual, brief, mildly self-deprecating. Independent natural take a.
+Exact English text: Okay, I'll stop rambling.
+
+229_4.1_dont-worry__01-single-retake-b.wav (Puck)
+Unspoken context: Okay, I'll stop rambling. I don't expect you to understand this right away. It's complicated, but if you rack your brain over it enough, you'll get it.
+Unspoken direction: Self-deprecating “Okay, I'll stop rambling” lightly wry, not a rant, apology or laugh. Reassure the learner confidently, not patronizing or whispering. Normal fully voiced conversational speech; no whisper or creaky trailing phrase. Casual, brief, mildly self-deprecating. Independent natural take b.
+Exact English text: Okay, I'll stop rambling.
+
+233_4.1_back-to-work__06-single-retake-a.wav (Puck)
+Unspoken context: OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...
+Unspoken direction: “OK” ordinary segue, competitive concern modest; last “Well, never mind” is a spontaneous self-correction, not a whisper, mumble or long trailing breath. Keep every word fully voiced at ordinary volume, natural brief trailing ellipsis, no whisper or rush, no theatrical secrecy. Independent natural take a.
+Exact English text: Well, never mind, I'm not supposed to talk to you about that...
+
+233_4.1_back-to-work__06-single-retake-b.wav (Puck)
+Unspoken context: OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...
+Unspoken direction: “OK” ordinary segue, competitive concern modest; last “Well, never mind” is a spontaneous self-correction, not a whisper, mumble or long trailing breath. Keep every word fully voiced at ordinary volume, natural brief trailing ellipsis, no whisper or rush, no theatrical secrecy. Independent natural take b.
+Exact English text: Well, never mind, I'm not supposed to talk to you about that...
