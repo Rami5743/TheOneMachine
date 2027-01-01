@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "086_2.2_simple-gates-01__04-single-retake-a.wav",
+    "text": "The cards are made of several Nands wired together to perform a certain operation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a0d5c314feabe027f966ae2de9aa4af4e1b1124c183555f0841fac7c9d059a24",
+    "duration_seconds": 5.69
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__07-single-retake-a.wav",
+    "text": "Each card has its own inputs and outputs that connect to the Nands inside.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "450e23c0380ca3d513d4f289dbac997d29f57d339b65727dd5298bb5fd5778ee",
+    "duration_seconds": 4.88
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__08-single-retake-a.wav",
+    "text": "You can use as many Nands as you need.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3fda2358d0fa68afd92a0e77d59ef973ff5f8ec82059f490e539f73307a0577a",
+    "duration_seconds": 2.8
+  },
+  {
+    "filename": "086_2.2_simple-gates-01__11-single-retake-a.wav",
+    "text": "When you finish a card, you can use it in other cards you make, just like you use a Nand.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "66d491d8d61102bb68d0e64dfc107f38248ca5e0ffd6e85ef2a08d2ddc167897",
+    "duration_seconds": 5.09
+  },
+  {
+    "filename": "089_2.2_simple-gates-04__01-single-retake-a.wav",
+    "text": "I'm running to a meeting with Ed Teller.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5da44bdb80d57bc0a0f0ab1fc9847dba8303fe69c4432787d513c9fc1b3040e1",
+    "duration_seconds": 1.93
+  },
+  {
+    "filename": "089_2.2_simple-gates-04__03-single-retake-a.wav",
+    "text": "Oops... forget that last sentence I said.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8062c3e22afdf32ca191a7d7f4e0bb94280e2c0bb45b48ad9c8bcb0ce9130c5f",
+    "duration_seconds": 2.33
+  }
+]

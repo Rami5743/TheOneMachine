@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "095_2.3_feynman-meeting__03-shared-retake-a.wav",
+    "text": "Maybe I should introduce you two sometime.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7d3314279233d20c5ddd7cfbf2656a6c9c3a5c1b9fde52ce3fd7d94916594a20",
+    "duration_seconds": 2.31
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__02-baby-retake-a.wav",
+    "text": "He's an unbearable character, behaves like a baby and is convinced he's the smartest man in the world; the problem is, he's probably right...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "21bf2055095d7f9aebd51e593ec12a21f88768ece2c4944fd5f367b08518b072",
+    "duration_seconds": 12.38
+  },
+  {
+    "filename": "104_2.4_vn-done__01-single-retake-a.wav",
+    "text": "Ahh, you finished everything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5148ba0ed02c44f5928e41dd1e45f5a54e126ada4fd66561499fd2f6a2422770",
+    "duration_seconds": 2.53
+  },
+  {
+    "filename": "104_2.4_vn-done__01-single-retake-b.wav",
+    "text": "Ahh, you finished everything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0fccbe78b96585ee51707d573b6708f9c747e1a6c66b530525719d972e67ac4d",
+    "duration_seconds": 2.5
+  },
+  {
+    "filename": "104_2.4_vn-done__02-single-retake-a.wav",
+    "text": "Well, good work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "a827cfbf3c090cb0bce59c57cd837a60737a6c56484507142c14eff7e75e735d",
+    "duration_seconds": 1.46
+  },
+  {
+    "filename": "104_2.4_vn-done__02-single-retake-b.wav",
+    "text": "Well, good work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3d959d9aca42e23f3b88338787f4b040397372af765677fa2250dc22038253a3",
+    "duration_seconds": 0.88
+  }
+]
