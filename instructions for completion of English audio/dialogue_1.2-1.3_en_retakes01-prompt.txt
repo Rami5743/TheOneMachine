@@ -1,0 +1,71 @@
+Produce exactly 14 actual independent English Gemini TTS WAV retakes using the same named voices as earlier takes. Read the exact English text only; context and directions are unspoken. Normal natural fully voiced speech at conversational pace, preserving written punctuation and complete words. No extra effects, music, commentary, changed script, whisper, forced acting or inserted words. Each WAV 24 kHz mono PCM16. Save flat ZIP dialogue_1.2-1.3_en_retakes01.zip to the existing private Drive folder dialogue_1.2-1.3_en, no permission changes. Verify exactly 14 WAV members and return real link with separate README and SHA256SUMS.
+
+021_1.2_berkeley-1942__01-single-retake-a.wav (Kore)
+Unspoken context: Berkeley secretary: Physics Department, University of California, Berkeley. Hello, this is the President's office calling. Berkeley secretary: What can I do for Professor Sproul?
+Unspoken direction: Both transcribers heard hauling instead of calling; pronounce calling clearly, ordinary phone greeting. First take: matter-of-fact.
+Exact text: Hello, this is the President's office calling.
+
+021_1.2_berkeley-1942__01-single-retake-b.wav (Kore)
+Unspoken context: Berkeley secretary: Physics Department, University of California, Berkeley. Hello, this is the President's office calling. Berkeley secretary: What can I do for Professor Sproul?
+Unspoken direction: Both transcribers heard hauling instead of calling; pronounce calling clearly, ordinary phone greeting. Second take: same intent, slightly different natural delivery.
+Exact text: Hello, this is the President's office calling.
+
+026_1.2_berkeley-1942__01-single-retake-a.wav (Leda)
+Unspoken context: White House caller: This is the office of the President of the United States calling. Ahh... uh... sorry. How can I help? White House caller: The President wants to speak with Professor Oppenheimer.
+Unspoken direction: Make both written hesitation sounds distinct: Ahh, uh, sorry. No inserted words. Brief genuine embarrassment, no theatrical stutter. First take: matter-of-fact.
+Exact text: Ahh... uh... sorry.
+
+026_1.2_berkeley-1942__01-single-retake-b.wav (Leda)
+Unspoken context: White House caller: This is the office of the President of the United States calling. Ahh... uh... sorry. How can I help? White House caller: The President wants to speak with Professor Oppenheimer.
+Unspoken direction: Make both written hesitation sounds distinct: Ahh, uh, sorry. No inserted words. Brief genuine embarrassment, no theatrical stutter. Second take: same intent, slightly different natural delivery.
+Exact text: Ahh... uh... sorry.
+
+030_1.2_berkeley-1942__01-single-retake-a.wav (Orus)
+Unspoken context: Berkeley secretary: Professor Oppenheimer, the President of the United States wants to speak with you. What?! Berkeley secretary: Can you talk to him?
+Unspoken direction: Short natural surprise, no shriek or jump to very high pitch; do not overdo punctuation. First take: matter-of-fact.
+Exact text: What?!
+
+030_1.2_berkeley-1942__01-single-retake-b.wav (Orus)
+Unspoken context: Berkeley secretary: Professor Oppenheimer, the President of the United States wants to speak with you. What?! Berkeley secretary: Can you talk to him?
+Unspoken direction: Short natural surprise, no shriek or jump to very high pitch; do not overdo punctuation. Second take: same intent, slightly different natural delivery.
+Exact text: What?!
+
+032_1.2_berkeley-1942__01-single-retake-a.wav (Orus)
+Unspoken context: Berkeley secretary: Can you talk to him? Yes... Oppenheimer: Hello?
+Unspoken direction: Short normal voiced hesitant assent, no elongated vowel or whisper; retain gentle open ending. First take: matter-of-fact.
+Exact text: Yes...
+
+032_1.2_berkeley-1942__01-single-retake-b.wav (Orus)
+Unspoken context: Berkeley secretary: Can you talk to him? Yes... Oppenheimer: Hello?
+Unspoken direction: Short normal voiced hesitant assent, no elongated vowel or whisper; retain gentle open ending. Second take: same intent, slightly different natural delivery.
+Exact text: Yes...
+
+050_1.2_berkeley-1942__01-single-retake-a.wav (Orus)
+Unspoken context: Berkeley secretary: Professor Oppenheimer, is everything all right? Uh... yes... they... they just want me to analyze the results of a strange weather experiment. Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.
+Unspoken direction: Both ASRs omitted the opening written hesitation Uh and the first of the repeated they. The existing recording also has an unusually long pause in the middle of the ordinary explanation. Say Uh, then yes, then they, then they, all present, as brief natural hesitation sounds. Then flow directly into the normal voiced cover-story sentence. No extra words, no whisper, dramatic stutter or long intervening pause. Independent first take.
+Exact text: Uh... yes... they... they just want me to analyze the results of a strange weather experiment.
+
+050_1.2_berkeley-1942__01-single-retake-b.wav (Orus)
+Unspoken context: Berkeley secretary: Professor Oppenheimer, is everything all right? Uh... yes... they... they just want me to analyze the results of a strange weather experiment. Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.
+Unspoken direction: Both ASRs omitted the opening written hesitation Uh and the first of the repeated they. The existing recording also has an unusually long pause in the middle of the ordinary explanation. Say Uh, then yes, then they, then they, all present, as brief natural hesitation sounds. Then flow directly into the normal voiced cover-story sentence. No extra words, no whisper, dramatic stutter or long intervening pause. Independent second take with slightly different natural timing, same intent.
+Exact text: Uh... yes... they... they just want me to analyze the results of a strange weather experiment.
+
+051_1.2_berkeley-1942__01-shared-retake-a.wav (Orus)
+Unspoken context: Oppenheimer: Uh... yes... they... they just want me to analyze the results of a strange weather experiment. To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches. Oppenheimer: Hello John, this is Robert. Robert Oppenheimer.
+Unspoken direction: Private controlled frustration, not a theatrical performance or shout. Use a continuous rhythm of four list clauses; keep commas short rather than separate .8-second dramatic gaps. Clear, naturally spoken Roosevelt, Einstein and Szilard; retain and before the final self-directed clause. Slight emphasis at the end but ordinary speaking volume. Independent first take.
+Exact text: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.
+
+051_1.2_berkeley-1942__01-shared-retake-b.wav (Orus)
+Unspoken context: Oppenheimer: Uh... yes... they... they just want me to analyze the results of a strange weather experiment. To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches. Oppenheimer: Hello John, this is Robert. Robert Oppenheimer.
+Unspoken direction: Private controlled frustration, not a theatrical performance or shout. Use a continuous rhythm of four list clauses; keep commas short rather than separate .8-second dramatic gaps. Clear, naturally spoken Roosevelt, Einstein and Szilard; retain and before the final self-directed clause. Slight emphasis at the end but ordinary speaking volume. Independent second take with slightly different natural timing, same intent.
+Exact text: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.
+
+058_1.3_oppenheimer-von-neumann-1943__05-single-retake-a.wav (Puck)
+Unspoken context: Oppenheimer: Well, that's just it, that's what I wanted to talk to you about. I need your help with a national project of the utmost importance. I can't tell you at this stage what it's about, but... Drop the formalities. I know exactly what this is about. Who do you think convinced Szilard to talk to Einstein? Do you know how much I had to nag him? You people and your pacifist attitude got us into this mess. I'm glad you've finally come to your senses. Of course I'll be glad to help. It's either us, or Hitler, or Stalin. I'd rather it be us. It's not really my field, but I can try. Oppenheimer: When can you come to Los Alamos, New Mexico?
+Unspoken direction: Both ASRs recognized 'when' for the intended 'and'. Pronounce and clearly within 'You people and your pacifist attitude' (not when), then finish naturally and matter-of-factly. Mild irritation, not fury; don't overemphasize the connective. Independent first take.
+Exact text: You people and your pacifist attitude got us into this mess.
+
+058_1.3_oppenheimer-von-neumann-1943__05-single-retake-b.wav (Puck)
+Unspoken context: Oppenheimer: Well, that's just it, that's what I wanted to talk to you about. I need your help with a national project of the utmost importance. I can't tell you at this stage what it's about, but... Drop the formalities. I know exactly what this is about. Who do you think convinced Szilard to talk to Einstein? Do you know how much I had to nag him? You people and your pacifist attitude got us into this mess. I'm glad you've finally come to your senses. Of course I'll be glad to help. It's either us, or Hitler, or Stalin. I'd rather it be us. It's not really my field, but I can try. Oppenheimer: When can you come to Los Alamos, New Mexico?
+Unspoken direction: Both ASRs recognized 'when' for the intended 'and'. Pronounce and clearly within 'You people and your pacifist attitude' (not when), then finish naturally and matter-of-factly. Mild irritation, not fury; don't overemphasize the connective. Independent second take with slightly different natural articulation, same intent.
+Exact text: You people and your pacifist attitude got us into this mess.

@@ -1,0 +1,276 @@
+[
+  {
+    "id": "021_1.2_berkeley-1942__01-single-retake-a",
+    "filename": "021_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Hello, this is the President's office calling.",
+    "speaker": "White House caller",
+    "voice": "Kore",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "021_1.2_berkeley-1942"
+    ],
+    "direction": "Both transcribers heard hauling instead of calling; pronounce calling clearly, ordinary phone greeting. First take: matter-of-fact.",
+    "whole_utterance": "Hello, this is the President's office calling.",
+    "preceding_context": "Berkeley secretary: Physics Department, University of California, Berkeley.",
+    "following_context": "Berkeley secretary: What can I do for Professor Sproul?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Formal, politely matter-of-fact White House caller, not a mysterious announcement; no telephone effect.",
+    "original_filename": "021_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "021_1.2_berkeley-1942__01-single-retake-b",
+    "filename": "021_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Hello, this is the President's office calling.",
+    "speaker": "White House caller",
+    "voice": "Kore",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "021_1.2_berkeley-1942"
+    ],
+    "direction": "Both transcribers heard hauling instead of calling; pronounce calling clearly, ordinary phone greeting. Second take: same intent, slightly different natural delivery.",
+    "whole_utterance": "Hello, this is the President's office calling.",
+    "preceding_context": "Berkeley secretary: Physics Department, University of California, Berkeley.",
+    "following_context": "Berkeley secretary: What can I do for Professor Sproul?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Formal, politely matter-of-fact White House caller, not a mysterious announcement; no telephone effect.",
+    "original_filename": "021_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "026_1.2_berkeley-1942__01-single-retake-a",
+    "filename": "026_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Ahh... uh... sorry.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "026_1.2_berkeley-1942"
+    ],
+    "direction": "Make both written hesitation sounds distinct: Ahh, uh, sorry. No inserted words. Brief genuine embarrassment, no theatrical stutter. First take: matter-of-fact.",
+    "whole_utterance": "Ahh... uh... sorry. How can I help?",
+    "preceding_context": "White House caller: This is the office of the President of the United States calling.",
+    "following_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "How can I help?",
+    "sentence_direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic.",
+    "original_filename": "026_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "026_1.2_berkeley-1942__01-single-retake-b",
+    "filename": "026_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Ahh... uh... sorry.",
+    "speaker": "Berkeley secretary",
+    "voice": "Leda",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "026_1.2_berkeley-1942"
+    ],
+    "direction": "Make both written hesitation sounds distinct: Ahh, uh, sorry. No inserted words. Brief genuine embarrassment, no theatrical stutter. Second take: same intent, slightly different natural delivery.",
+    "whole_utterance": "Ahh... uh... sorry. How can I help?",
+    "preceding_context": "White House caller: This is the office of the President of the United States calling.",
+    "following_context": "White House caller: The President wants to speak with Professor Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "How can I help?",
+    "sentence_direction": "Short ordinary written hesitations, then a quick sincere apology; do not elongate the vowels or act panic.",
+    "original_filename": "026_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "030_1.2_berkeley-1942__01-single-retake-a",
+    "filename": "030_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "What?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "030_1.2_berkeley-1942"
+    ],
+    "direction": "Short natural surprise, no shriek or jump to very high pitch; do not overdo punctuation. First take: matter-of-fact.",
+    "whole_utterance": "What?!",
+    "preceding_context": "Berkeley secretary: Professor Oppenheimer, the President of the United States wants to speak with you.",
+    "following_context": "Berkeley secretary: Can you talk to him?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Sudden genuine surprise; a quick upward reaction, not shrieking, dragging the vowel, or comical disbelief.",
+    "original_filename": "030_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "030_1.2_berkeley-1942__01-single-retake-b",
+    "filename": "030_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "What?!",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "030_1.2_berkeley-1942"
+    ],
+    "direction": "Short natural surprise, no shriek or jump to very high pitch; do not overdo punctuation. Second take: same intent, slightly different natural delivery.",
+    "whole_utterance": "What?!",
+    "preceding_context": "Berkeley secretary: Professor Oppenheimer, the President of the United States wants to speak with you.",
+    "following_context": "Berkeley secretary: Can you talk to him?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Sudden genuine surprise; a quick upward reaction, not shrieking, dragging the vowel, or comical disbelief.",
+    "original_filename": "030_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "032_1.2_berkeley-1942__01-single-retake-a",
+    "filename": "032_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Yes...",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "032_1.2_berkeley-1942"
+    ],
+    "direction": "Short normal voiced hesitant assent, no elongated vowel or whisper; retain gentle open ending. First take: matter-of-fact.",
+    "whole_utterance": "Yes...",
+    "preceding_context": "Berkeley secretary: Can you talk to him?",
+    "following_context": "Oppenheimer: Hello?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Hesitant assent while absorbing the news; speak “Yes” briefly and fully, trailing openness rather than a long breath or whispered ending.",
+    "original_filename": "032_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "032_1.2_berkeley-1942__01-single-retake-b",
+    "filename": "032_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Yes...",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "032_1.2_berkeley-1942"
+    ],
+    "direction": "Short normal voiced hesitant assent, no elongated vowel or whisper; retain gentle open ending. Second take: same intent, slightly different natural delivery.",
+    "whole_utterance": "Yes...",
+    "preceding_context": "Berkeley secretary: Can you talk to him?",
+    "following_context": "Oppenheimer: Hello?",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Hesitant assent while absorbing the news; speak “Yes” briefly and fully, trailing openness rather than a long breath or whispered ending.",
+    "original_filename": "032_1.2_berkeley-1942__01-single.wav"
+  },
+  {
+    "id": "050_1.2_berkeley-1942__01-single-retake-a",
+    "filename": "050_1.2_berkeley-1942__01-single-retake-a.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "050_1.2_berkeley-1942"
+    ],
+    "direction": "Both ASRs omitted the opening written hesitation Uh and the first of the repeated they. The existing recording also has an unusually long pause in the middle of the ordinary explanation. Say Uh, then yes, then they, then they, all present, as brief natural hesitation sounds. Then flow directly into the normal voiced cover-story sentence. No extra words, no whisper, dramatic stutter or long intervening pause. Independent first take.",
+    "whole_utterance": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "preceding_context": "Berkeley secretary: Professor Oppenheimer, is everything all right?",
+    "following_context": "Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation.",
+    "original_filename": "050_1.2_berkeley-1942__01-single.wav",
+    "retake_type": "exact-text-and-tone"
+  },
+  {
+    "id": "050_1.2_berkeley-1942__01-single-retake-b",
+    "filename": "050_1.2_berkeley-1942__01-single-retake-b.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "050_1.2_berkeley-1942"
+    ],
+    "direction": "Both ASRs omitted the opening written hesitation Uh and the first of the repeated they. The existing recording also has an unusually long pause in the middle of the ordinary explanation. Say Uh, then yes, then they, then they, all present, as brief natural hesitation sounds. Then flow directly into the normal voiced cover-story sentence. No extra words, no whisper, dramatic stutter or long intervening pause. Independent second take with slightly different natural timing, same intent.",
+    "whole_utterance": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "preceding_context": "Berkeley secretary: Professor Oppenheimer, is everything all right?",
+    "following_context": "Oppenheimer: To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "He is improvising a cover story: scripted hesitations are short and distinct; then return to a steady factual explanation.",
+    "original_filename": "050_1.2_berkeley-1942__01-single.wav",
+    "retake_type": "exact-text-and-tone"
+  },
+  {
+    "id": "051_1.2_berkeley-1942__01-shared-retake-a",
+    "filename": "051_1.2_berkeley-1942__01-shared-retake-a.wav",
+    "text": "To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "051_1.2_berkeley-1942",
+      "051_1.2_berkeley-1942_young"
+    ],
+    "direction": "Private controlled frustration, not a theatrical performance or shout. Use a continuous rhythm of four list clauses; keep commas short rather than separate .8-second dramatic gaps. Clear, naturally spoken Roosevelt, Einstein and Szilard; retain and before the final self-directed clause. Slight emphasis at the end but ordinary speaking volume. Independent first take.",
+    "whole_utterance": "To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.",
+    "preceding_context": "Oppenheimer: Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "following_context": "Oppenheimer: Hello John, this is Robert. Robert Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "We're all sons of bitches.",
+    "sentence_direction": "Controlled private bitter frustration, not shouted; natural short rhythm in the repeated clauses and slight inward emphasis at the end.",
+    "original_filename": "051_1.2_berkeley-1942__01-shared.wav",
+    "retake_type": "tone-and-name"
+  },
+  {
+    "id": "051_1.2_berkeley-1942__01-shared-retake-b",
+    "filename": "051_1.2_berkeley-1942__01-shared-retake-b.wav",
+    "text": "To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.",
+    "speaker": "Oppenheimer",
+    "voice": "Orus",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "051_1.2_berkeley-1942",
+      "051_1.2_berkeley-1942_young"
+    ],
+    "direction": "Private controlled frustration, not a theatrical performance or shout. Use a continuous rhythm of four list clauses; keep commas short rather than separate .8-second dramatic gaps. Clear, naturally spoken Roosevelt, Einstein and Szilard; retain and before the final self-directed clause. Slight emphasis at the end but ordinary speaking volume. Independent second take with slightly different natural timing, same intent.",
+    "whole_utterance": "To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me. We're all sons of bitches.",
+    "preceding_context": "Oppenheimer: Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "following_context": "Oppenheimer: Hello John, this is Robert. Robert Oppenheimer.",
+    "sentence_before": null,
+    "sentence_after": "We're all sons of bitches.",
+    "sentence_direction": "Controlled private bitter frustration, not shouted; natural short rhythm in the repeated clauses and slight inward emphasis at the end.",
+    "original_filename": "051_1.2_berkeley-1942__01-shared.wav",
+    "retake_type": "tone-and-name"
+  },
+  {
+    "id": "058_1.3_oppenheimer-von-neumann-1943__05-single-retake-a",
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__05-single-retake-a.wav",
+    "text": "You people and your pacifist attitude got us into this mess.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "058_1.3_oppenheimer-von-neumann-1943"
+    ],
+    "direction": "Both ASRs recognized 'when' for the intended 'and'. Pronounce and clearly within 'You people and your pacifist attitude' (not when), then finish naturally and matter-of-factly. Mild irritation, not fury; don't overemphasize the connective. Independent first take.",
+    "whole_utterance": "Drop the formalities. I know exactly what this is about. Who do you think convinced Szilard to talk to Einstein? Do you know how much I had to nag him? You people and your pacifist attitude got us into this mess. I'm glad you've finally come to your senses. Of course I'll be glad to help. It's either us, or Hitler, or Stalin. I'd rather it be us. It's not really my field, but I can try.",
+    "preceding_context": "Oppenheimer: Well, that's just it, that's what I wanted to talk to you about. I need your help with a national project of the utmost importance. I can't tell you at this stage what it's about, but...",
+    "following_context": "Oppenheimer: When can you come to Los Alamos, New Mexico?",
+    "sentence_before": "Do you know how much I had to nag him?",
+    "sentence_after": "I'm glad you've finally come to your senses.",
+    "sentence_direction": "Mild irritation, not fury.",
+    "original_filename": "058_1.3_oppenheimer-von-neumann-1943__05-single.wav",
+    "retake_type": "exact-text"
+  },
+  {
+    "id": "058_1.3_oppenheimer-von-neumann-1943__05-single-retake-b",
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__05-single-retake-b.wav",
+    "text": "You people and your pacifist attitude got us into this mess.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "1.2-1.3",
+    "route_ids": [
+      "058_1.3_oppenheimer-von-neumann-1943"
+    ],
+    "direction": "Both ASRs recognized 'when' for the intended 'and'. Pronounce and clearly within 'You people and your pacifist attitude' (not when), then finish naturally and matter-of-factly. Mild irritation, not fury; don't overemphasize the connective. Independent second take with slightly different natural articulation, same intent.",
+    "whole_utterance": "Drop the formalities. I know exactly what this is about. Who do you think convinced Szilard to talk to Einstein? Do you know how much I had to nag him? You people and your pacifist attitude got us into this mess. I'm glad you've finally come to your senses. Of course I'll be glad to help. It's either us, or Hitler, or Stalin. I'd rather it be us. It's not really my field, but I can try.",
+    "preceding_context": "Oppenheimer: Well, that's just it, that's what I wanted to talk to you about. I need your help with a national project of the utmost importance. I can't tell you at this stage what it's about, but...",
+    "following_context": "Oppenheimer: When can you come to Los Alamos, New Mexico?",
+    "sentence_before": "Do you know how much I had to nag him?",
+    "sentence_after": "I'm glad you've finally come to your senses.",
+    "sentence_direction": "Mild irritation, not fury.",
+    "original_filename": "058_1.3_oppenheimer-von-neumann-1943__05-single.wav",
+    "retake_type": "exact-text"
+  }
+]
