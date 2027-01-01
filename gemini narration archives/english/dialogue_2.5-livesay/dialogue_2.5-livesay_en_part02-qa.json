@@ -1,0 +1,6707 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.5-livesay_en_part02.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.5-livesay_en/dialogue_2.5-livesay_en_part02.zip",
+  "archive_sha256": "84b4fb783efab002c92acca1601e83c05572060925585b78447c90d36985b7eb",
+  "spec": "dialogue_2.5-livesay_en_part02-generation.json",
+  "spec_sha256": "ce0141d4eb90538fd134fbaa47d3a785bc45fff93ea0bad4c2cffd6f68c4f004",
+  "expected_count": 19,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "livesay_bin2dec_44__02-single.wav",
+      "text": "Here the bits that are on are 32 + 8 + 4.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_44"
+      ],
+      "flags": [],
+      "sha256": "97cae6bbbdb61eb10dcbb59a8c3bfbe812f1c5df94c7113025444366270b86bf",
+      "bytes": 364364,
+      "metrics": {
+        "duration_seconds": 7.59,
+        "active_span_seconds": 7.02,
+        "active_seconds": 4.56,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.48,
+        "longest_interior_silence_seconds": 0.45,
+        "interior_silences": [
+          {
+            "start": 5.93,
+            "duration": 0.45
+          },
+          {
+            "start": 4.46,
+            "duration": 0.38
+          },
+          {
+            "start": 0.66,
+            "duration": 0.27
+          },
+          {
+            "start": 2.88,
+            "duration": 0.22
+          },
+          {
+            "start": 3.11,
+            "duration": 0.22
+          }
+        ],
+        "peak_dbfs": -1.5521,
+        "rms_dbfs": -17.7251,
+        "speech_span_rms_dbfs": -17.3861,
+        "activity_threshold_dbfs": -39.4434,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 153.8462,
+          "median": 205.1282,
+          "p90": 320.0,
+          "p90_p10_semitones": 12.679,
+          "frames": 175,
+          "contour_approx": [
+            [
+              0.22,
+              333.3333
+            ],
+            [
+              0.3,
+              333.3333
+            ],
+            [
+              0.38,
+              205.1282
+            ],
+            [
+              0.46,
+              170.2128
+            ],
+            [
+              0.54,
+              81.6327
+            ],
+            [
+              0.62,
+              170.2128
+            ],
+            [
+              0.98,
+              210.5263
+            ],
+            [
+              1.06,
+              200.0
+            ],
+            [
+              1.14,
+              205.1282
+            ],
+            [
+              1.22,
+              275.8621
+            ],
+            [
+              1.48,
+              285.7143
+            ],
+            [
+              1.56,
+              285.7143
+            ],
+            [
+              1.66,
+              250.0
+            ],
+            [
+              1.86,
+              177.7778
+            ],
+            [
+              1.94,
+              166.6667
+            ],
+            [
+              2.02,
+              166.6667
+            ],
+            [
+              2.1,
+              200.0
+            ],
+            [
+              2.18,
+              235.2941
+            ],
+            [
+              2.26,
+              258.0645
+            ],
+            [
+              2.58,
+              170.2128
+            ],
+            [
+              2.66,
+              170.2128
+            ],
+            [
+              2.74,
+              163.2653
+            ],
+            [
+              3.36,
+              210.5263
+            ],
+            [
+              3.44,
+              205.1282
+            ],
+            [
+              3.52,
+              210.5263
+            ],
+            [
+              3.6,
+              195.122
+            ],
+            [
+              3.9,
+              421.0526
+            ],
+            [
+              4.0,
+              307.6923
+            ],
+            [
+              4.08,
+              205.1282
+            ],
+            [
+              4.16,
+              148.1481
+            ],
+            [
+              4.24,
+              79.2079
+            ],
+            [
+              4.32,
+              97.561
+            ],
+            [
+              4.4,
+              266.6667
+            ],
+            [
+              4.92,
+              210.5263
+            ],
+            [
+              5.04,
+              160.0
+            ],
+            [
+              5.46,
+              250.0
+            ],
+            [
+              5.54,
+              228.5714
+            ],
+            [
+              5.62,
+              150.9434
+            ],
+            [
+              5.7,
+              275.8621
+            ],
+            [
+              5.86,
+              400.0
+            ],
+            [
+              6.46,
+              173.913
+            ],
+            [
+              6.54,
+              163.2653
+            ],
+            [
+              6.84,
+              285.7143
+            ],
+            [
+              6.92,
+              258.0645
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8333,
+        "approx_words_per_second": 1.8519
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.5,
+              "avg_logprob": -0.235,
+              "no_speech_prob": 0.004
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.36,
+              "avg_logprob": -0.284,
+              "no_speech_prob": 0.0126
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_45__02-single.wav",
+      "text": "Here the bits that are on are 32 + 8 + 4 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_45"
+      ],
+      "flags": [],
+      "sha256": "f334f6588ad56a50746c29a626f75b4a683b0c41a6373aa68d8b228bedfc6cfe",
+      "bytes": 401324,
+      "metrics": {
+        "duration_seconds": 8.36,
+        "active_span_seconds": 8.13,
+        "active_seconds": 5.03,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 0.52,
+        "interior_silences": [
+          {
+            "start": 5.63,
+            "duration": 0.52
+          },
+          {
+            "start": 4.17,
+            "duration": 0.5
+          },
+          {
+            "start": 7.11,
+            "duration": 0.46
+          },
+          {
+            "start": 0.66,
+            "duration": 0.4
+          },
+          {
+            "start": 2.46,
+            "duration": 0.35
+          }
+        ],
+        "peak_dbfs": -1.2794,
+        "rms_dbfs": -18.1556,
+        "speech_span_rms_dbfs": -18.0345,
+        "activity_threshold_dbfs": -39.9871,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 160.0,
+          "median": 200.0,
+          "p90": 320.0,
+          "p90_p10_semitones": 12.0,
+          "frames": 197,
+          "contour_approx": [
+            [
+              0.08,
+              275.8621
+            ],
+            [
+              0.26,
+              320.0
+            ],
+            [
+              0.34,
+              275.8621
+            ],
+            [
+              0.42,
+              166.6667
+            ],
+            [
+              0.5,
+              166.6667
+            ],
+            [
+              0.58,
+              186.0465
+            ],
+            [
+              1.04,
+              250.0
+            ],
+            [
+              1.12,
+              210.5263
+            ],
+            [
+              1.2,
+              205.1282
+            ],
+            [
+              1.32,
+              250.0
+            ],
+            [
+              1.4,
+              296.2963
+            ],
+            [
+              1.66,
+              320.0
+            ],
+            [
+              1.74,
+              285.7143
+            ],
+            [
+              1.84,
+              320.0
+            ],
+            [
+              2.02,
+              235.2941
+            ],
+            [
+              2.1,
+              242.4242
+            ],
+            [
+              2.18,
+              160.0
+            ],
+            [
+              2.26,
+              150.9434
+            ],
+            [
+              2.34,
+              166.6667
+            ],
+            [
+              2.42,
+              222.2222
+            ],
+            [
+              2.84,
+              173.913
+            ],
+            [
+              2.92,
+              163.2653
+            ],
+            [
+              3.0,
+              156.8627
+            ],
+            [
+              3.08,
+              145.4545
+            ],
+            [
+              3.48,
+              160.0
+            ],
+            [
+              3.56,
+              177.7778
+            ],
+            [
+              3.64,
+              275.8621
+            ],
+            [
+              3.8,
+              114.2857
+            ],
+            [
+              3.94,
+              173.913
+            ],
+            [
+              4.02,
+              210.5263
+            ],
+            [
+              4.1,
+              363.6364
+            ],
+            [
+              4.78,
+              181.8182
+            ],
+            [
+              4.86,
+              186.0465
+            ],
+            [
+              5.02,
+              400.0
+            ],
+            [
+              5.28,
+              166.6667
+            ],
+            [
+              5.36,
+              186.0465
+            ],
+            [
+              5.44,
+              296.2963
+            ],
+            [
+              6.24,
+              186.0465
+            ],
+            [
+              6.32,
+              170.2128
+            ],
+            [
+              6.72,
+              190.4762
+            ],
+            [
+              6.8,
+              156.8627
+            ],
+            [
+              6.88,
+              160.0
+            ],
+            [
+              6.96,
+              177.7778
+            ],
+            [
+              7.04,
+              296.2963
+            ],
+            [
+              7.66,
+              170.2128
+            ],
+            [
+              7.74,
+              200.0
+            ],
+            [
+              7.94,
+              266.6667
+            ],
+            [
+              8.02,
+              421.0526
+            ],
+            [
+              8.1,
+              166.6667
+            ],
+            [
+              8.2,
+              150.9434
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8874,
+        "approx_words_per_second": 1.845
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.4,
+              "avg_logprob": -0.22,
+              "no_speech_prob": 0.0043
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.28,
+              "avg_logprob": -0.2491,
+              "no_speech_prob": 0.0206
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_46__02-single.wav",
+      "text": "Here the bits that are on are 32 + 8 + 4 + 2.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_46"
+      ],
+      "flags": [],
+      "sha256": "6314e5ee9ea10fcd2c3cba320f0a9b6a06e06d04589c4d54ccf0c297b45b9055",
+      "bytes": 399884,
+      "metrics": {
+        "duration_seconds": 8.33,
+        "active_span_seconds": 8.02,
+        "active_seconds": 5.63,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.47,
+        "interior_silences": [
+          {
+            "start": 5.55,
+            "duration": 0.47
+          },
+          {
+            "start": 3.77,
+            "duration": 0.42
+          },
+          {
+            "start": 7.04,
+            "duration": 0.38
+          },
+          {
+            "start": 4.84,
+            "duration": 0.23
+          },
+          {
+            "start": 0.7,
+            "duration": 0.19
+          }
+        ],
+        "peak_dbfs": -1.5192,
+        "rms_dbfs": -18.5806,
+        "speech_span_rms_dbfs": -18.4159,
+        "activity_threshold_dbfs": -40.8224,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.2653,
+          "median": 195.122,
+          "p90": 298.5755,
+          "p90_p10_semitones": 10.4505,
+          "frames": 199,
+          "contour_approx": [
+            [
+              0.22,
+              275.8621
+            ],
+            [
+              0.3,
+              285.7143
+            ],
+            [
+              0.38,
+              200.0
+            ],
+            [
+              0.46,
+              170.2128
+            ],
+            [
+              0.54,
+              170.2128
+            ],
+            [
+              0.62,
+              216.2162
+            ],
+            [
+              0.88,
+              235.2941
+            ],
+            [
+              0.96,
+              181.8182
+            ],
+            [
+              1.04,
+              177.7778
+            ],
+            [
+              1.16,
+              200.0
+            ],
+            [
+              1.24,
+              210.5263
+            ],
+            [
+              1.46,
+              181.8182
+            ],
+            [
+              1.54,
+              186.0465
+            ],
+            [
+              1.62,
+              156.8627
+            ],
+            [
+              1.8,
+              163.2653
+            ],
+            [
+              1.88,
+              173.913
+            ],
+            [
+              1.96,
+              210.5263
+            ],
+            [
+              2.04,
+              275.8621
+            ],
+            [
+              2.12,
+              333.3333
+            ],
+            [
+              2.2,
+              363.6364
+            ],
+            [
+              2.42,
+              181.8182
+            ],
+            [
+              2.5,
+              173.913
+            ],
+            [
+              2.58,
+              170.2128
+            ],
+            [
+              2.66,
+              170.2128
+            ],
+            [
+              3.0,
+              200.0
+            ],
+            [
+              3.08,
+              186.0465
+            ],
+            [
+              3.16,
+              210.5263
+            ],
+            [
+              3.24,
+              275.8621
+            ],
+            [
+              3.46,
+              228.5714
+            ],
+            [
+              3.54,
+              148.1481
+            ],
+            [
+              3.62,
+              135.5932
+            ],
+            [
+              3.72,
+              228.5714
+            ],
+            [
+              4.32,
+              186.0465
+            ],
+            [
+              4.4,
+              166.6667
+            ],
+            [
+              4.48,
+              163.2653
+            ],
+            [
+              4.56,
+              163.2653
+            ],
+            [
+              5.1,
+              190.4762
+            ],
+            [
+              5.18,
+              195.122
+            ],
+            [
+              5.26,
+              275.8621
+            ],
+            [
+              6.08,
+              235.2941
+            ],
+            [
+              6.16,
+              173.913
+            ],
+            [
+              6.24,
+              166.6667
+            ],
+            [
+              6.7,
+              210.5263
+            ],
+            [
+              6.78,
+              216.2162
+            ],
+            [
+              6.86,
+              242.4242
+            ],
+            [
+              6.94,
+              275.8621
+            ],
+            [
+              7.02,
+              320.0
+            ],
+            [
+              7.54,
+              190.4762
+            ],
+            [
+              7.62,
+              177.7778
+            ],
+            [
+              8.02,
+              400.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8432,
+        "approx_words_per_second": 1.8703
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.2,
+              "avg_logprob": -0.2426,
+              "no_speech_prob": 0.0047
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.28,
+              "avg_logprob": -0.284,
+              "no_speech_prob": 0.0199
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_47__02-single.wav",
+      "text": "Here the bits that are on are 32 + 8 + 4 + 2 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_47"
+      ],
+      "flags": [],
+      "sha256": "7c2523097e1882d9c86b71e1883b524b8d7b479ca5ca0f07a758b2f39c5d4309",
+      "bytes": 489644,
+      "metrics": {
+        "duration_seconds": 10.2,
+        "active_span_seconds": 9.75,
+        "active_seconds": 5.8,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.33,
+        "longest_interior_silence_seconds": 0.61,
+        "interior_silences": [
+          {
+            "start": 4.0,
+            "duration": 0.61
+          },
+          {
+            "start": 5.7,
+            "duration": 0.58
+          },
+          {
+            "start": 8.49,
+            "duration": 0.56
+          },
+          {
+            "start": 7.25,
+            "duration": 0.54
+          },
+          {
+            "start": 2.35,
+            "duration": 0.45
+          }
+        ],
+        "peak_dbfs": -1.2846,
+        "rms_dbfs": -16.883,
+        "speech_span_rms_dbfs": -16.687,
+        "activity_threshold_dbfs": -38.7497,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 170.2128,
+          "median": 197.561,
+          "p90": 320.0,
+          "p90_p10_semitones": 10.9288,
+          "frames": 218,
+          "contour_approx": [
+            [
+              0.22,
+              333.3333
+            ],
+            [
+              0.32,
+              320.0
+            ],
+            [
+              0.42,
+              181.8182
+            ],
+            [
+              0.52,
+              177.7778
+            ],
+            [
+              0.62,
+              222.2222
+            ],
+            [
+              1.1,
+              216.2162
+            ],
+            [
+              1.2,
+              186.0465
+            ],
+            [
+              1.3,
+              444.4444
+            ],
+            [
+              1.56,
+              307.6923
+            ],
+            [
+              1.66,
+              228.5714
+            ],
+            [
+              1.76,
+              190.4762
+            ],
+            [
+              1.96,
+              190.4762
+            ],
+            [
+              2.06,
+              181.8182
+            ],
+            [
+              2.16,
+              228.5714
+            ],
+            [
+              2.26,
+              275.8621
+            ],
+            [
+              2.82,
+              186.0465
+            ],
+            [
+              2.92,
+              173.913
+            ],
+            [
+              3.02,
+              170.2128
+            ],
+            [
+              3.28,
+              190.4762
+            ],
+            [
+              3.38,
+              181.8182
+            ],
+            [
+              3.48,
+              250.0
+            ],
+            [
+              3.68,
+              421.0526
+            ],
+            [
+              3.78,
+              190.4762
+            ],
+            [
+              3.88,
+              186.0465
+            ],
+            [
+              3.98,
+              285.7143
+            ],
+            [
+              4.78,
+              177.7778
+            ],
+            [
+              4.88,
+              166.6667
+            ],
+            [
+              5.28,
+              177.7778
+            ],
+            [
+              5.38,
+              216.2162
+            ],
+            [
+              5.62,
+              400.0
+            ],
+            [
+              6.4,
+              173.913
+            ],
+            [
+              6.86,
+              296.2963
+            ],
+            [
+              6.96,
+              250.0
+            ],
+            [
+              7.06,
+              173.913
+            ],
+            [
+              7.16,
+              186.0465
+            ],
+            [
+              7.88,
+              177.7778
+            ],
+            [
+              7.98,
+              163.2653
+            ],
+            [
+              8.32,
+              275.8621
+            ],
+            [
+              8.42,
+              363.6364
+            ],
+            [
+              9.14,
+              205.1282
+            ],
+            [
+              9.24,
+              200.0
+            ],
+            [
+              9.52,
+              166.6667
+            ],
+            [
+              9.62,
+              163.2653
+            ],
+            [
+              9.8,
+              200.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.9046,
+        "approx_words_per_second": 1.7436
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 10.0,
+              "avg_logprob": -0.2121,
+              "no_speech_prob": 0.0066
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 8 plus 4 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 10.0,
+              "avg_logprob": -0.2163,
+              "no_speech_prob": 0.0141
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_49__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_49"
+      ],
+      "flags": [],
+      "sha256": "1a17fedb874504913d620f49fc69107e6d4b044a424972d163d355999b541b14",
+      "bytes": 349964,
+      "metrics": {
+        "duration_seconds": 7.29,
+        "active_span_seconds": 7.05,
+        "active_seconds": 4.88,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 0.5,
+        "interior_silences": [
+          {
+            "start": 4.32,
+            "duration": 0.5
+          },
+          {
+            "start": 6.1,
+            "duration": 0.41
+          },
+          {
+            "start": 2.65,
+            "duration": 0.34
+          },
+          {
+            "start": 0.67,
+            "duration": 0.26
+          },
+          {
+            "start": 1.85,
+            "duration": 0.24
+          }
+        ],
+        "peak_dbfs": -0.6784,
+        "rms_dbfs": -16.4033,
+        "speech_span_rms_dbfs": -16.2579,
+        "activity_threshold_dbfs": -39.193,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.2653,
+          "median": 195.122,
+          "p90": 320.0,
+          "p90_p10_semitones": 11.6502,
+          "frames": 181,
+          "contour_approx": [
+            [
+              0.18,
+              444.4444
+            ],
+            [
+              0.3,
+              363.6364
+            ],
+            [
+              0.38,
+              250.0
+            ],
+            [
+              0.46,
+              173.913
+            ],
+            [
+              0.54,
+              186.0465
+            ],
+            [
+              0.62,
+              242.4242
+            ],
+            [
+              0.98,
+              190.4762
+            ],
+            [
+              1.06,
+              200.0
+            ],
+            [
+              1.16,
+              228.5714
+            ],
+            [
+              1.24,
+              205.1282
+            ],
+            [
+              1.5,
+              101.2658
+            ],
+            [
+              1.58,
+              93.0233
+            ],
+            [
+              1.66,
+              173.913
+            ],
+            [
+              1.74,
+              163.2653
+            ],
+            [
+              1.84,
+              333.3333
+            ],
+            [
+              2.14,
+              200.0
+            ],
+            [
+              2.22,
+              200.0
+            ],
+            [
+              2.32,
+              133.3333
+            ],
+            [
+              2.4,
+              150.9434
+            ],
+            [
+              2.48,
+              222.2222
+            ],
+            [
+              2.56,
+              296.2963
+            ],
+            [
+              2.64,
+              333.3333
+            ],
+            [
+              3.1,
+              177.7778
+            ],
+            [
+              3.18,
+              177.7778
+            ],
+            [
+              3.26,
+              177.7778
+            ],
+            [
+              3.34,
+              177.7778
+            ],
+            [
+              3.58,
+              216.2162
+            ],
+            [
+              3.66,
+              190.4762
+            ],
+            [
+              3.74,
+              228.5714
+            ],
+            [
+              3.82,
+              242.4242
+            ],
+            [
+              4.08,
+              216.2162
+            ],
+            [
+              4.16,
+              250.0
+            ],
+            [
+              4.24,
+              363.6364
+            ],
+            [
+              4.88,
+              210.5263
+            ],
+            [
+              4.96,
+              186.0465
+            ],
+            [
+              5.04,
+              205.1282
+            ],
+            [
+              5.52,
+              210.5263
+            ],
+            [
+              5.8,
+              195.122
+            ],
+            [
+              5.88,
+              177.7778
+            ],
+            [
+              5.96,
+              216.2162
+            ],
+            [
+              6.04,
+              307.6923
+            ],
+            [
+              6.6,
+              85.1064
+            ],
+            [
+              6.68,
+              181.8182
+            ],
+            [
+              6.9,
+              307.6923
+            ],
+            [
+              6.98,
+              242.4242
+            ],
+            [
+              7.08,
+              142.8571
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8498,
+        "approx_words_per_second": 1.844
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.2,
+              "avg_logprob": -0.2545,
+              "no_speech_prob": 0.0043
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.2,
+              "avg_logprob": -0.2776,
+              "no_speech_prob": 0.0122
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_50__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 2.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_50"
+      ],
+      "flags": [],
+      "sha256": "2c0c171d23217dbf9b84bfe6c366d4be35b15a586e6401b102ac47c922fcca78",
+      "bytes": 381164,
+      "metrics": {
+        "duration_seconds": 7.94,
+        "active_span_seconds": 7.41,
+        "active_seconds": 4.74,
+        "lead_seconds": 0.35,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.7,
+        "interior_silences": [
+          {
+            "start": 4.09,
+            "duration": 0.7
+          },
+          {
+            "start": 6.16,
+            "duration": 0.64
+          },
+          {
+            "start": 2.44,
+            "duration": 0.4
+          },
+          {
+            "start": 7.22,
+            "duration": 0.2
+          },
+          {
+            "start": 0.97,
+            "duration": 0.13
+          }
+        ],
+        "peak_dbfs": -1.5838,
+        "rms_dbfs": -17.0665,
+        "speech_span_rms_dbfs": -16.7666,
+        "activity_threshold_dbfs": -39.0309,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 160.0,
+          "median": 210.5263,
+          "p90": 301.9943,
+          "p90_p10_semitones": 10.9974,
+          "frames": 176,
+          "contour_approx": [
+            [
+              0.42,
+              285.7143
+            ],
+            [
+              0.5,
+              333.3333
+            ],
+            [
+              0.58,
+              242.4242
+            ],
+            [
+              0.66,
+              166.6667
+            ],
+            [
+              0.74,
+              177.7778
+            ],
+            [
+              0.82,
+              250.0
+            ],
+            [
+              0.92,
+              68.3761
+            ],
+            [
+              1.14,
+              228.5714
+            ],
+            [
+              1.22,
+              200.0
+            ],
+            [
+              1.3,
+              222.2222
+            ],
+            [
+              1.38,
+              228.5714
+            ],
+            [
+              1.62,
+              222.2222
+            ],
+            [
+              1.7,
+              216.2162
+            ],
+            [
+              1.78,
+              222.2222
+            ],
+            [
+              2.0,
+              205.1282
+            ],
+            [
+              2.08,
+              156.8627
+            ],
+            [
+              2.16,
+              131.1475
+            ],
+            [
+              2.24,
+              153.8462
+            ],
+            [
+              2.32,
+              235.2941
+            ],
+            [
+              2.4,
+              296.2963
+            ],
+            [
+              2.88,
+              186.0465
+            ],
+            [
+              2.96,
+              170.2128
+            ],
+            [
+              3.04,
+              166.6667
+            ],
+            [
+              3.12,
+              160.0
+            ],
+            [
+              3.38,
+              166.6667
+            ],
+            [
+              3.46,
+              170.2128
+            ],
+            [
+              3.54,
+              235.2941
+            ],
+            [
+              3.62,
+              296.2963
+            ],
+            [
+              3.84,
+              166.6667
+            ],
+            [
+              3.92,
+              85.1064
+            ],
+            [
+              4.0,
+              275.8621
+            ],
+            [
+              4.8,
+              347.8261
+            ],
+            [
+              4.94,
+              195.122
+            ],
+            [
+              5.02,
+              181.8182
+            ],
+            [
+              5.46,
+              190.4762
+            ],
+            [
+              5.82,
+              333.3333
+            ],
+            [
+              5.9,
+              258.0645
+            ],
+            [
+              5.98,
+              177.7778
+            ],
+            [
+              6.06,
+              205.1282
+            ],
+            [
+              6.14,
+              258.0645
+            ],
+            [
+              6.92,
+              216.2162
+            ],
+            [
+              7.0,
+              228.5714
+            ],
+            [
+              7.56,
+              190.4762
+            ],
+            [
+              7.64,
+              380.9524
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.867,
+        "approx_words_per_second": 1.7544
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.0,
+              "avg_logprob": -0.2471,
+              "no_speech_prob": 0.0049
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32, plus 16, plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.0,
+              "avg_logprob": -0.3311,
+              "no_speech_prob": 0.028
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_51__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 2 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_51"
+      ],
+      "flags": [],
+      "sha256": "a6b2822b45b42b52d1277d4d4a3b8faf8086f4ebc0569473100cbb78be242301",
+      "bytes": 455564,
+      "metrics": {
+        "duration_seconds": 9.49,
+        "active_span_seconds": 9.13,
+        "active_seconds": 5.87,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.26,
+        "longest_interior_silence_seconds": 0.57,
+        "interior_silences": [
+          {
+            "start": 7.99,
+            "duration": 0.57
+          },
+          {
+            "start": 6.61,
+            "duration": 0.56
+          },
+          {
+            "start": 4.37,
+            "duration": 0.53
+          },
+          {
+            "start": 2.4,
+            "duration": 0.47
+          },
+          {
+            "start": 0.63,
+            "duration": 0.34
+          }
+        ],
+        "peak_dbfs": -1.7872,
+        "rms_dbfs": -19.8572,
+        "speech_span_rms_dbfs": -19.6893,
+        "activity_threshold_dbfs": -42.0447,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 156.8627,
+          "median": 181.8182,
+          "p90": 307.6923,
+          "p90_p10_semitones": 11.6638,
+          "frames": 220,
+          "contour_approx": [
+            [
+              0.14,
+              380.9524
+            ],
+            [
+              0.3,
+              307.6923
+            ],
+            [
+              0.4,
+              160.0
+            ],
+            [
+              0.5,
+              205.1282
+            ],
+            [
+              0.6,
+              275.8621
+            ],
+            [
+              1.04,
+              181.8182
+            ],
+            [
+              1.14,
+              170.2128
+            ],
+            [
+              1.28,
+              210.5263
+            ],
+            [
+              1.52,
+              275.8621
+            ],
+            [
+              1.62,
+              210.5263
+            ],
+            [
+              1.72,
+              163.2653
+            ],
+            [
+              2.02,
+              160.0
+            ],
+            [
+              2.12,
+              170.2128
+            ],
+            [
+              2.22,
+              250.0
+            ],
+            [
+              2.32,
+              333.3333
+            ],
+            [
+              2.88,
+              186.0465
+            ],
+            [
+              2.98,
+              177.7778
+            ],
+            [
+              3.08,
+              177.7778
+            ],
+            [
+              3.18,
+              173.913
+            ],
+            [
+              3.28,
+              173.913
+            ],
+            [
+              3.38,
+              210.5263
+            ],
+            [
+              3.64,
+              173.913
+            ],
+            [
+              3.74,
+              210.5263
+            ],
+            [
+              3.84,
+              242.4242
+            ],
+            [
+              4.1,
+              150.9434
+            ],
+            [
+              4.2,
+              150.9434
+            ],
+            [
+              4.3,
+              242.4242
+            ],
+            [
+              5.0,
+              186.0465
+            ],
+            [
+              5.1,
+              173.913
+            ],
+            [
+              5.2,
+              163.2653
+            ],
+            [
+              5.76,
+              166.6667
+            ],
+            [
+              6.18,
+              173.913
+            ],
+            [
+              6.28,
+              145.4545
+            ],
+            [
+              6.38,
+              153.8462
+            ],
+            [
+              6.48,
+              242.4242
+            ],
+            [
+              6.58,
+              347.8261
+            ],
+            [
+              7.26,
+              177.7778
+            ],
+            [
+              7.68,
+              190.4762
+            ],
+            [
+              7.78,
+              181.8182
+            ],
+            [
+              7.88,
+              285.7143
+            ],
+            [
+              8.58,
+              222.2222
+            ],
+            [
+              8.68,
+              195.122
+            ],
+            [
+              8.88,
+              166.6667
+            ],
+            [
+              8.98,
+              150.9434
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8661,
+        "approx_words_per_second": 1.6429
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.46,
+              "avg_logprob": -0.2349,
+              "no_speech_prob": 0.0025
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.36,
+              "avg_logprob": -0.2569,
+              "no_speech_prob": 0.0127
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_52__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 4.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_52"
+      ],
+      "flags": [],
+      "sha256": "3fff286b105d31d0cc48e805cec419851eeb54c643a7dfaf6333aafe08f6b7d5",
+      "bytes": 379244,
+      "metrics": {
+        "duration_seconds": 7.9,
+        "active_span_seconds": 7.65,
+        "active_seconds": 5.19,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.56,
+        "interior_silences": [
+          {
+            "start": 6.28,
+            "duration": 0.56
+          },
+          {
+            "start": 0.65,
+            "duration": 0.5
+          },
+          {
+            "start": 4.33,
+            "duration": 0.49
+          },
+          {
+            "start": 2.69,
+            "duration": 0.27
+          },
+          {
+            "start": 1.98,
+            "duration": 0.15
+          }
+        ],
+        "peak_dbfs": -1.162,
+        "rms_dbfs": -17.5529,
+        "speech_span_rms_dbfs": -17.4133,
+        "activity_threshold_dbfs": -40.0223,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 160.0,
+          "median": 205.1282,
+          "p90": 289.9471,
+          "p90_p10_semitones": 10.2926,
+          "frames": 177,
+          "contour_approx": [
+            [
+              0.14,
+              242.4242
+            ],
+            [
+              0.28,
+              380.9524
+            ],
+            [
+              0.36,
+              275.8621
+            ],
+            [
+              0.44,
+              186.0465
+            ],
+            [
+              0.52,
+              186.0465
+            ],
+            [
+              0.6,
+              242.4242
+            ],
+            [
+              1.16,
+              210.5263
+            ],
+            [
+              1.24,
+              222.2222
+            ],
+            [
+              1.32,
+              205.1282
+            ],
+            [
+              1.42,
+              250.0
+            ],
+            [
+              1.5,
+              275.8621
+            ],
+            [
+              1.74,
+              216.2162
+            ],
+            [
+              1.82,
+              200.0
+            ],
+            [
+              1.9,
+              177.7778
+            ],
+            [
+              2.18,
+              242.4242
+            ],
+            [
+              2.26,
+              228.5714
+            ],
+            [
+              2.34,
+              160.0
+            ],
+            [
+              2.42,
+              153.8462
+            ],
+            [
+              2.5,
+              160.0
+            ],
+            [
+              2.58,
+              205.1282
+            ],
+            [
+              2.66,
+              235.2941
+            ],
+            [
+              3.04,
+              177.7778
+            ],
+            [
+              3.12,
+              173.913
+            ],
+            [
+              3.2,
+              166.6667
+            ],
+            [
+              3.28,
+              160.0
+            ],
+            [
+              3.6,
+              210.5263
+            ],
+            [
+              3.68,
+              200.0
+            ],
+            [
+              3.76,
+              250.0
+            ],
+            [
+              3.84,
+              296.2963
+            ],
+            [
+              4.1,
+              160.0
+            ],
+            [
+              4.18,
+              153.8462
+            ],
+            [
+              4.26,
+              205.1282
+            ],
+            [
+              4.88,
+              235.2941
+            ],
+            [
+              4.96,
+              181.8182
+            ],
+            [
+              5.04,
+              195.122
+            ],
+            [
+              5.56,
+              166.6667
+            ],
+            [
+              5.92,
+              307.6923
+            ],
+            [
+              6.0,
+              228.5714
+            ],
+            [
+              6.08,
+              173.913
+            ],
+            [
+              6.16,
+              195.122
+            ],
+            [
+              6.24,
+              235.2941
+            ],
+            [
+              6.96,
+              258.0645
+            ],
+            [
+              7.04,
+              250.0
+            ],
+            [
+              7.48,
+              181.8182
+            ],
+            [
+              7.68,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7832,
+        "approx_words_per_second": 1.6993
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 4.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.0,
+              "avg_logprob": -0.2401,
+              "no_speech_prob": 0.0068
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 4.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.8,
+              "avg_logprob": -0.2957,
+              "no_speech_prob": 0.0116
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_53__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 4 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_53"
+      ],
+      "flags": [],
+      "sha256": "529761423bc522370502cab998d7d839c69ff482dca8792feb403ceb97ad786c",
+      "bytes": 396044,
+      "metrics": {
+        "duration_seconds": 8.25,
+        "active_span_seconds": 7.81,
+        "active_seconds": 4.84,
+        "lead_seconds": 0.27,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.62,
+        "interior_silences": [
+          {
+            "start": 5.75,
+            "duration": 0.62
+          },
+          {
+            "start": 3.81,
+            "duration": 0.56
+          },
+          {
+            "start": 7.13,
+            "duration": 0.48
+          },
+          {
+            "start": 2.78,
+            "duration": 0.33
+          },
+          {
+            "start": 0.8,
+            "duration": 0.21
+          }
+        ],
+        "peak_dbfs": -1.5985,
+        "rms_dbfs": -17.577,
+        "speech_span_rms_dbfs": -17.3391,
+        "activity_threshold_dbfs": -39.5469,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 160.0,
+          "median": 216.2162,
+          "p90": 296.2963,
+          "p90_p10_semitones": 10.6676,
+          "frames": 184,
+          "contour_approx": [
+            [
+              0.32,
+              444.4444
+            ],
+            [
+              0.42,
+              285.7143
+            ],
+            [
+              0.5,
+              363.6364
+            ],
+            [
+              0.58,
+              205.1282
+            ],
+            [
+              0.66,
+              177.7778
+            ],
+            [
+              0.74,
+              235.2941
+            ],
+            [
+              1.02,
+              186.0465
+            ],
+            [
+              1.1,
+              205.1282
+            ],
+            [
+              1.18,
+              216.2162
+            ],
+            [
+              1.26,
+              285.7143
+            ],
+            [
+              1.48,
+              296.2963
+            ],
+            [
+              1.56,
+              266.6667
+            ],
+            [
+              1.64,
+              216.2162
+            ],
+            [
+              1.72,
+              166.6667
+            ],
+            [
+              1.92,
+              242.4242
+            ],
+            [
+              2.02,
+              181.8182
+            ],
+            [
+              2.16,
+              250.0
+            ],
+            [
+              2.24,
+              242.4242
+            ],
+            [
+              2.48,
+              421.0526
+            ],
+            [
+              2.56,
+              166.6667
+            ],
+            [
+              2.64,
+              160.0
+            ],
+            [
+              2.72,
+              153.8462
+            ],
+            [
+              3.18,
+              190.4762
+            ],
+            [
+              3.26,
+              250.0
+            ],
+            [
+              3.34,
+              285.7143
+            ],
+            [
+              3.54,
+              181.8182
+            ],
+            [
+              3.62,
+              156.8627
+            ],
+            [
+              3.7,
+              186.0465
+            ],
+            [
+              3.78,
+              275.8621
+            ],
+            [
+              4.46,
+              195.122
+            ],
+            [
+              4.56,
+              258.0645
+            ],
+            [
+              5.14,
+              258.0645
+            ],
+            [
+              5.42,
+              228.5714
+            ],
+            [
+              5.5,
+              160.0
+            ],
+            [
+              5.58,
+              150.9434
+            ],
+            [
+              5.66,
+              200.0
+            ],
+            [
+              5.74,
+              250.0
+            ],
+            [
+              6.48,
+              150.9434
+            ],
+            [
+              6.8,
+              195.122
+            ],
+            [
+              6.88,
+              205.1282
+            ],
+            [
+              6.96,
+              228.5714
+            ],
+            [
+              7.04,
+              275.8621
+            ],
+            [
+              7.62,
+              242.4242
+            ],
+            [
+              7.7,
+              186.0465
+            ],
+            [
+              7.84,
+              285.7143
+            ],
+            [
+              7.92,
+              285.7143
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.872,
+        "approx_words_per_second": 1.9206
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 4 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.2,
+              "avg_logprob": -0.2184,
+              "no_speech_prob": 0.007
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 4 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.2,
+              "avg_logprob": -0.2844,
+              "no_speech_prob": 0.0175
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_54__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 4 + 2.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_54"
+      ],
+      "flags": [],
+      "sha256": "8c3457dc73a027cf091a0d485b5dc1c9a6ca1418b2aa434ef83d29e2e5cd91ed",
+      "bytes": 428684,
+      "metrics": {
+        "duration_seconds": 8.93,
+        "active_span_seconds": 8.68,
+        "active_seconds": 5.99,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.53,
+        "interior_silences": [
+          {
+            "start": 5.9,
+            "duration": 0.53
+          },
+          {
+            "start": 4.0,
+            "duration": 0.49
+          },
+          {
+            "start": 7.45,
+            "duration": 0.43
+          },
+          {
+            "start": 0.6,
+            "duration": 0.29
+          },
+          {
+            "start": 2.52,
+            "duration": 0.25
+          }
+        ],
+        "peak_dbfs": -2.6072,
+        "rms_dbfs": -19.5148,
+        "speech_span_rms_dbfs": -19.3915,
+        "activity_threshold_dbfs": -42.0513,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 160.0,
+          "median": 190.4762,
+          "p90": 285.7143,
+          "p90_p10_semitones": 10.038,
+          "frames": 209,
+          "contour_approx": [
+            [
+              0.2,
+              307.6923
+            ],
+            [
+              0.3,
+              307.6923
+            ],
+            [
+              0.4,
+              186.0465
+            ],
+            [
+              0.5,
+              186.0465
+            ],
+            [
+              0.86,
+              347.8261
+            ],
+            [
+              0.96,
+              216.2162
+            ],
+            [
+              1.06,
+              181.8182
+            ],
+            [
+              1.16,
+              250.0
+            ],
+            [
+              1.42,
+              242.4242
+            ],
+            [
+              1.52,
+              200.0
+            ],
+            [
+              1.7,
+              166.6667
+            ],
+            [
+              1.96,
+              333.3333
+            ],
+            [
+              2.06,
+              285.7143
+            ],
+            [
+              2.16,
+              242.4242
+            ],
+            [
+              2.26,
+              181.8182
+            ],
+            [
+              2.36,
+              195.122
+            ],
+            [
+              2.46,
+              235.2941
+            ],
+            [
+              2.82,
+              170.2128
+            ],
+            [
+              2.92,
+              163.2653
+            ],
+            [
+              3.2,
+              200.0
+            ],
+            [
+              3.3,
+              190.4762
+            ],
+            [
+              3.4,
+              250.0
+            ],
+            [
+              3.5,
+              275.8621
+            ],
+            [
+              3.74,
+              160.0
+            ],
+            [
+              3.84,
+              153.8462
+            ],
+            [
+              3.94,
+              222.2222
+            ],
+            [
+              4.56,
+              190.4762
+            ],
+            [
+              4.66,
+              166.6667
+            ],
+            [
+              4.76,
+              160.0
+            ],
+            [
+              5.34,
+              421.0526
+            ],
+            [
+              5.64,
+              190.4762
+            ],
+            [
+              5.74,
+              195.122
+            ],
+            [
+              5.84,
+              275.8621
+            ],
+            [
+              6.52,
+              177.7778
+            ],
+            [
+              6.62,
+              163.2653
+            ],
+            [
+              7.06,
+              186.0465
+            ],
+            [
+              7.16,
+              160.0
+            ],
+            [
+              7.26,
+              156.8627
+            ],
+            [
+              7.36,
+              195.122
+            ],
+            [
+              8.0,
+              170.2128
+            ],
+            [
+              8.1,
+              163.2653
+            ],
+            [
+              8.6,
+              266.6667
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8294,
+        "approx_words_per_second": 1.7281
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 4 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.9,
+              "avg_logprob": -0.224,
+              "no_speech_prob": 0.0032
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 4 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.8,
+              "avg_logprob": -0.2551,
+              "no_speech_prob": 0.0155
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_55__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 4 + 2 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_55"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "long_internal_pause",
+          "detail": "Longest internal near-silence 0.83 s; check against context and punctuation."
+        }
+      ],
+      "sha256": "d04864ad183591de48b5a90034b7b412af15c93411836acfc778415fa25f2276",
+      "bytes": 565004,
+      "metrics": {
+        "duration_seconds": 11.77,
+        "active_span_seconds": 11.03,
+        "active_seconds": 6.6,
+        "lead_seconds": 0.53,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.83,
+        "interior_silences": [
+          {
+            "start": 4.4,
+            "duration": 0.83
+          },
+          {
+            "start": 6.6,
+            "duration": 0.83
+          },
+          {
+            "start": 8.41,
+            "duration": 0.8
+          },
+          {
+            "start": 10.11,
+            "duration": 0.58
+          },
+          {
+            "start": 2.76,
+            "duration": 0.27
+          }
+        ],
+        "peak_dbfs": -1.8851,
+        "rms_dbfs": -18.5546,
+        "speech_span_rms_dbfs": -18.2727,
+        "activity_threshold_dbfs": -40.1374,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.2653,
+          "median": 216.2162,
+          "p90": 347.8261,
+          "p90_p10_semitones": 13.0938,
+          "frames": 234,
+          "contour_approx": [
+            [
+              0.62,
+              363.6364
+            ],
+            [
+              0.76,
+              363.6364
+            ],
+            [
+              0.86,
+              181.8182
+            ],
+            [
+              0.96,
+              222.2222
+            ],
+            [
+              1.06,
+              307.6923
+            ],
+            [
+              1.26,
+              333.3333
+            ],
+            [
+              1.4,
+              250.0
+            ],
+            [
+              1.5,
+              216.2162
+            ],
+            [
+              1.6,
+              347.8261
+            ],
+            [
+              1.9,
+              228.5714
+            ],
+            [
+              2.0,
+              200.0
+            ],
+            [
+              2.2,
+              347.8261
+            ],
+            [
+              2.32,
+              186.0465
+            ],
+            [
+              2.42,
+              170.2128
+            ],
+            [
+              2.52,
+              190.4762
+            ],
+            [
+              2.62,
+              307.6923
+            ],
+            [
+              3.06,
+              200.0
+            ],
+            [
+              3.16,
+              186.0465
+            ],
+            [
+              3.26,
+              177.7778
+            ],
+            [
+              3.36,
+              173.913
+            ],
+            [
+              3.72,
+              210.5263
+            ],
+            [
+              3.82,
+              258.0645
+            ],
+            [
+              3.92,
+              363.6364
+            ],
+            [
+              4.18,
+              166.6667
+            ],
+            [
+              4.28,
+              181.8182
+            ],
+            [
+              5.3,
+              250.0
+            ],
+            [
+              5.4,
+              210.5263
+            ],
+            [
+              5.92,
+              242.4242
+            ],
+            [
+              6.26,
+              242.4242
+            ],
+            [
+              6.36,
+              160.0
+            ],
+            [
+              6.46,
+              190.4762
+            ],
+            [
+              6.56,
+              347.8261
+            ],
+            [
+              7.6,
+              170.2128
+            ],
+            [
+              8.04,
+              363.6364
+            ],
+            [
+              8.14,
+              170.2128
+            ],
+            [
+              8.28,
+              131.1475
+            ],
+            [
+              8.38,
+              421.0526
+            ],
+            [
+              9.34,
+              275.8621
+            ],
+            [
+              9.74,
+              285.7143
+            ],
+            [
+              9.84,
+              242.4242
+            ],
+            [
+              9.94,
+              242.4242
+            ],
+            [
+              10.04,
+              266.6667
+            ],
+            [
+              10.78,
+              216.2162
+            ],
+            [
+              10.88,
+              186.0465
+            ],
+            [
+              11.1,
+              163.2653
+            ],
+            [
+              11.2,
+              160.0
+            ],
+            [
+              11.32,
+              101.2658
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8239,
+        "approx_words_per_second": 1.5413
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here the bits that are on are 32 plus 16 plus 4 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 13.36,
+              "avg_logprob": -0.2528,
+              "no_speech_prob": 0.0088
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32, plus 16, plus 4, plus 2, plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 12.0,
+              "avg_logprob": -0.2747,
+              "no_speech_prob": 0.0402
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "livesay_bin2dec_56__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_56"
+      ],
+      "flags": [],
+      "sha256": "b5282d0469b1dab0533e932a3dc88d07c6c674ca679d89591082371fe9c026e3",
+      "bytes": 342764,
+      "metrics": {
+        "duration_seconds": 7.14,
+        "active_span_seconds": 6.82,
+        "active_seconds": 4.57,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.18,
+        "longest_interior_silence_seconds": 0.53,
+        "interior_silences": [
+          {
+            "start": 3.71,
+            "duration": 0.53
+          },
+          {
+            "start": 5.8,
+            "duration": 0.38
+          },
+          {
+            "start": 0.69,
+            "duration": 0.2
+          },
+          {
+            "start": 4.68,
+            "duration": 0.19
+          },
+          {
+            "start": 2.21,
+            "duration": 0.18
+          }
+        ],
+        "peak_dbfs": -1.7853,
+        "rms_dbfs": -18.1467,
+        "speech_span_rms_dbfs": -17.9477,
+        "activity_threshold_dbfs": -40.7472,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 156.5611,
+          "median": 181.8182,
+          "p90": 320.0,
+          "p90_p10_semitones": 12.3762,
+          "frames": 160,
+          "contour_approx": [
+            [
+              0.24,
+              400.0
+            ],
+            [
+              0.32,
+              363.6364
+            ],
+            [
+              0.4,
+              216.2162
+            ],
+            [
+              0.48,
+              153.8462
+            ],
+            [
+              0.56,
+              163.2653
+            ],
+            [
+              0.88,
+              307.6923
+            ],
+            [
+              1.0,
+              205.1282
+            ],
+            [
+              1.08,
+              173.913
+            ],
+            [
+              1.2,
+              296.2963
+            ],
+            [
+              1.48,
+              186.0465
+            ],
+            [
+              1.56,
+              166.6667
+            ],
+            [
+              1.64,
+              170.2128
+            ],
+            [
+              1.84,
+              296.2963
+            ],
+            [
+              1.94,
+              166.6667
+            ],
+            [
+              2.02,
+              156.8627
+            ],
+            [
+              2.1,
+              222.2222
+            ],
+            [
+              2.18,
+              250.0
+            ],
+            [
+              2.46,
+              166.6667
+            ],
+            [
+              2.54,
+              160.0
+            ],
+            [
+              2.62,
+              153.8462
+            ],
+            [
+              2.7,
+              142.8571
+            ],
+            [
+              2.98,
+              177.7778
+            ],
+            [
+              3.06,
+              163.2653
+            ],
+            [
+              3.16,
+              103.8961
+            ],
+            [
+              3.4,
+              195.122
+            ],
+            [
+              3.48,
+              160.0
+            ],
+            [
+              3.56,
+              170.2128
+            ],
+            [
+              3.64,
+              296.2963
+            ],
+            [
+              4.32,
+              181.8182
+            ],
+            [
+              4.4,
+              160.0
+            ],
+            [
+              4.48,
+              153.8462
+            ],
+            [
+              5.08,
+              156.8627
+            ],
+            [
+              5.46,
+              333.3333
+            ],
+            [
+              5.54,
+              186.0465
+            ],
+            [
+              5.62,
+              153.8462
+            ],
+            [
+              5.7,
+              205.1282
+            ],
+            [
+              5.78,
+              228.5714
+            ],
+            [
+              6.3,
+              205.1282
+            ],
+            [
+              6.38,
+              216.2162
+            ],
+            [
+              6.74,
+              285.7143
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8205,
+        "approx_words_per_second": 1.9062
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.0,
+              "avg_logprob": -0.2059,
+              "no_speech_prob": 0.0098
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.0,
+              "avg_logprob": -0.2364,
+              "no_speech_prob": 0.0119
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_57__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_57"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "peak_near_full_scale",
+          "detail": "2 samples near full-scale; not necessarily audible distortion."
+        }
+      ],
+      "sha256": "b4f22f450ea9104e3fbd20b51f43465a52f9d7befd91b3104c31150104f35acf",
+      "bytes": 382124,
+      "metrics": {
+        "duration_seconds": 7.96,
+        "active_span_seconds": 7.39,
+        "active_seconds": 4.74,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.45,
+        "longest_interior_silence_seconds": 0.53,
+        "interior_silences": [
+          {
+            "start": 3.67,
+            "duration": 0.53
+          },
+          {
+            "start": 5.28,
+            "duration": 0.5
+          },
+          {
+            "start": 0.67,
+            "duration": 0.41
+          },
+          {
+            "start": 6.61,
+            "duration": 0.37
+          },
+          {
+            "start": 2.38,
+            "duration": 0.17
+          }
+        ],
+        "peak_dbfs": -0.0003,
+        "rms_dbfs": -15.8888,
+        "speech_span_rms_dbfs": -15.5662,
+        "activity_threshold_dbfs": -37.5765,
+        "clipped_samples": 2,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 1,
+        "pitch_hz": {
+          "p10": 170.2128,
+          "median": 210.5263,
+          "p90": 317.5385,
+          "p90_p10_semitones": 10.7951,
+          "frames": 183,
+          "contour_approx": [
+            [
+              0.22,
+              275.8621
+            ],
+            [
+              0.3,
+              307.6923
+            ],
+            [
+              0.38,
+              216.2162
+            ],
+            [
+              0.46,
+              166.6667
+            ],
+            [
+              0.54,
+              181.8182
+            ],
+            [
+              0.62,
+              235.2941
+            ],
+            [
+              1.12,
+              210.5263
+            ],
+            [
+              1.2,
+              210.5263
+            ],
+            [
+              1.3,
+              333.3333
+            ],
+            [
+              1.52,
+              307.6923
+            ],
+            [
+              1.6,
+              228.5714
+            ],
+            [
+              1.68,
+              195.122
+            ],
+            [
+              1.88,
+              333.3333
+            ],
+            [
+              1.96,
+              242.4242
+            ],
+            [
+              2.06,
+              173.913
+            ],
+            [
+              2.14,
+              160.0
+            ],
+            [
+              2.22,
+              190.4762
+            ],
+            [
+              2.3,
+              216.2162
+            ],
+            [
+              2.58,
+              177.7778
+            ],
+            [
+              2.66,
+              173.913
+            ],
+            [
+              2.74,
+              177.7778
+            ],
+            [
+              2.96,
+              166.6667
+            ],
+            [
+              3.04,
+              173.913
+            ],
+            [
+              3.12,
+              242.4242
+            ],
+            [
+              3.2,
+              296.2963
+            ],
+            [
+              3.36,
+              258.0645
+            ],
+            [
+              3.44,
+              186.0465
+            ],
+            [
+              3.52,
+              205.1282
+            ],
+            [
+              3.6,
+              296.2963
+            ],
+            [
+              4.28,
+              205.1282
+            ],
+            [
+              4.36,
+              181.8182
+            ],
+            [
+              4.62,
+              190.4762
+            ],
+            [
+              4.96,
+              216.2162
+            ],
+            [
+              5.04,
+              173.913
+            ],
+            [
+              5.12,
+              186.0465
+            ],
+            [
+              5.2,
+              285.7143
+            ],
+            [
+              5.8,
+              275.8621
+            ],
+            [
+              5.88,
+              181.8182
+            ],
+            [
+              6.16,
+              242.4242
+            ],
+            [
+              6.24,
+              173.913
+            ],
+            [
+              6.32,
+              170.2128
+            ],
+            [
+              6.4,
+              296.2963
+            ],
+            [
+              7.08,
+              216.2162
+            ],
+            [
+              7.26,
+              228.5714
+            ],
+            [
+              7.34,
+              363.6364
+            ],
+            [
+              7.42,
+              235.2941
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8632,
+        "approx_words_per_second": 2.0298
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.0,
+              "avg_logprob": -0.2555,
+              "no_speech_prob": 0.0076
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.0,
+              "avg_logprob": -0.2832,
+              "no_speech_prob": 0.0163
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "livesay_bin2dec_58__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 2.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_58"
+      ],
+      "flags": [],
+      "sha256": "d1053dea47c41dfb30c4d105d99672dfed66627039600164c845bec6bc6d5368",
+      "bytes": 451724,
+      "metrics": {
+        "duration_seconds": 9.41,
+        "active_span_seconds": 9.06,
+        "active_seconds": 5.63,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.56,
+        "interior_silences": [
+          {
+            "start": 4.16,
+            "duration": 0.56
+          },
+          {
+            "start": 6.29,
+            "duration": 0.47
+          },
+          {
+            "start": 7.94,
+            "duration": 0.46
+          },
+          {
+            "start": 2.55,
+            "duration": 0.32
+          },
+          {
+            "start": 7.29,
+            "duration": 0.26
+          }
+        ],
+        "peak_dbfs": -1.6737,
+        "rms_dbfs": -17.8579,
+        "speech_span_rms_dbfs": -17.6933,
+        "activity_threshold_dbfs": -40.0378,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 166.6667,
+          "median": 205.1282,
+          "p90": 296.2963,
+          "p90_p10_semitones": 9.9609,
+          "frames": 205,
+          "contour_approx": [
+            [
+              0.16,
+              285.7143
+            ],
+            [
+              0.3,
+              333.3333
+            ],
+            [
+              0.4,
+              195.122
+            ],
+            [
+              0.5,
+              181.8182
+            ],
+            [
+              0.6,
+              222.2222
+            ],
+            [
+              0.94,
+              200.0
+            ],
+            [
+              1.04,
+              177.7778
+            ],
+            [
+              1.2,
+              222.2222
+            ],
+            [
+              1.48,
+              285.7143
+            ],
+            [
+              1.58,
+              222.2222
+            ],
+            [
+              1.68,
+              177.7778
+            ],
+            [
+              1.8,
+              320.0
+            ],
+            [
+              2.06,
+              258.0645
+            ],
+            [
+              2.16,
+              275.8621
+            ],
+            [
+              2.26,
+              173.913
+            ],
+            [
+              2.36,
+              177.7778
+            ],
+            [
+              2.46,
+              228.5714
+            ],
+            [
+              2.9,
+              177.7778
+            ],
+            [
+              3.0,
+              170.2128
+            ],
+            [
+              3.1,
+              163.2653
+            ],
+            [
+              3.2,
+              156.8627
+            ],
+            [
+              3.48,
+              186.0465
+            ],
+            [
+              3.58,
+              177.7778
+            ],
+            [
+              3.68,
+              258.0645
+            ],
+            [
+              3.9,
+              181.8182
+            ],
+            [
+              4.0,
+              195.122
+            ],
+            [
+              4.1,
+              296.2963
+            ],
+            [
+              4.84,
+              181.8182
+            ],
+            [
+              4.94,
+              163.2653
+            ],
+            [
+              5.58,
+              210.5263
+            ],
+            [
+              5.92,
+              242.4242
+            ],
+            [
+              6.02,
+              170.2128
+            ],
+            [
+              6.12,
+              181.8182
+            ],
+            [
+              6.22,
+              275.8621
+            ],
+            [
+              6.9,
+              177.7778
+            ],
+            [
+              7.0,
+              166.6667
+            ],
+            [
+              7.56,
+              205.1282
+            ],
+            [
+              7.66,
+              258.0645
+            ],
+            [
+              8.46,
+              235.2941
+            ],
+            [
+              8.56,
+              228.5714
+            ],
+            [
+              9.04,
+              205.1282
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8506,
+        "approx_words_per_second": 1.6556
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.4,
+              "avg_logprob": -0.2413,
+              "no_speech_prob": 0.0038
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.36,
+              "avg_logprob": -0.2687,
+              "no_speech_prob": 0.0162
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_59__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 2 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_59"
+      ],
+      "flags": [],
+      "sha256": "b5ddc143f9b8a0edfdb96c06732ac45b170e04323e342bdb20a7425e85a5b61c",
+      "bytes": 460844,
+      "metrics": {
+        "duration_seconds": 9.6,
+        "active_span_seconds": 9.29,
+        "active_seconds": 6.03,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.45,
+        "interior_silences": [
+          {
+            "start": 5.57,
+            "duration": 0.45
+          },
+          {
+            "start": 6.91,
+            "duration": 0.44
+          },
+          {
+            "start": 3.84,
+            "duration": 0.42
+          },
+          {
+            "start": 8.29,
+            "duration": 0.35
+          },
+          {
+            "start": 0.6,
+            "duration": 0.28
+          }
+        ],
+        "peak_dbfs": -1.0688,
+        "rms_dbfs": -16.1077,
+        "speech_span_rms_dbfs": -15.9652,
+        "activity_threshold_dbfs": -37.8168,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 160.0,
+          "median": 186.0465,
+          "p90": 307.6923,
+          "p90_p10_semitones": 11.321,
+          "frames": 223,
+          "contour_approx": [
+            [
+              0.14,
+              121.2121
+            ],
+            [
+              0.3,
+              347.8261
+            ],
+            [
+              0.4,
+              181.8182
+            ],
+            [
+              0.5,
+              177.7778
+            ],
+            [
+              0.94,
+              235.2941
+            ],
+            [
+              1.04,
+              205.1282
+            ],
+            [
+              1.14,
+              200.0
+            ],
+            [
+              1.24,
+              250.0
+            ],
+            [
+              1.5,
+              222.2222
+            ],
+            [
+              1.6,
+              195.122
+            ],
+            [
+              1.84,
+              320.0
+            ],
+            [
+              1.94,
+              266.6667
+            ],
+            [
+              2.04,
+              170.2128
+            ],
+            [
+              2.14,
+              173.913
+            ],
+            [
+              2.36,
+              173.913
+            ],
+            [
+              2.46,
+              170.2128
+            ],
+            [
+              2.56,
+              160.0
+            ],
+            [
+              2.66,
+              163.2653
+            ],
+            [
+              3.12,
+              166.6667
+            ],
+            [
+              3.22,
+              190.4762
+            ],
+            [
+              3.32,
+              307.6923
+            ],
+            [
+              3.6,
+              156.8627
+            ],
+            [
+              3.7,
+              173.913
+            ],
+            [
+              3.8,
+              258.0645
+            ],
+            [
+              4.34,
+              210.5263
+            ],
+            [
+              4.44,
+              177.7778
+            ],
+            [
+              4.94,
+              320.0
+            ],
+            [
+              5.26,
+              222.2222
+            ],
+            [
+              5.36,
+              177.7778
+            ],
+            [
+              5.46,
+              200.0
+            ],
+            [
+              6.02,
+              444.4444
+            ],
+            [
+              6.18,
+              150.9434
+            ],
+            [
+              6.56,
+              216.2162
+            ],
+            [
+              6.66,
+              275.8621
+            ],
+            [
+              7.4,
+              228.5714
+            ],
+            [
+              7.5,
+              166.6667
+            ],
+            [
+              7.96,
+              275.8621
+            ],
+            [
+              8.06,
+              170.2128
+            ],
+            [
+              8.16,
+              160.0
+            ],
+            [
+              8.26,
+              181.8182
+            ],
+            [
+              8.78,
+              170.2128
+            ],
+            [
+              9.0,
+              186.0465
+            ],
+            [
+              9.1,
+              186.0465
+            ],
+            [
+              9.2,
+              160.0
+            ],
+            [
+              9.3,
+              97.561
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8745,
+        "approx_words_per_second": 1.8299
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.6,
+              "avg_logprob": -0.2108,
+              "no_speech_prob": 0.0072
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.5,
+              "avg_logprob": -0.229,
+              "no_speech_prob": 0.0232
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_60__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 4.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_60"
+      ],
+      "flags": [],
+      "sha256": "718d6cbc352505ea3b490bd56ab1e932c6c5beef5d4292f9967a2ada2a93a636",
+      "bytes": 447404,
+      "metrics": {
+        "duration_seconds": 9.32,
+        "active_span_seconds": 9.08,
+        "active_seconds": 5.33,
+        "lead_seconds": 0.11,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.58,
+        "interior_silences": [
+          {
+            "start": 4.29,
+            "duration": 0.58
+          },
+          {
+            "start": 6.19,
+            "duration": 0.57
+          },
+          {
+            "start": 7.76,
+            "duration": 0.56
+          },
+          {
+            "start": 2.41,
+            "duration": 0.4
+          },
+          {
+            "start": 0.69,
+            "duration": 0.33
+          }
+        ],
+        "peak_dbfs": -1.2711,
+        "rms_dbfs": -18.2707,
+        "speech_span_rms_dbfs": -18.1574,
+        "activity_threshold_dbfs": -40.1437,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 160.0,
+          "median": 190.4762,
+          "p90": 307.6923,
+          "p90_p10_semitones": 11.321,
+          "frames": 194,
+          "contour_approx": [
+            [
+              0.26,
+              275.8621
+            ],
+            [
+              0.34,
+              347.8261
+            ],
+            [
+              0.42,
+              210.5263
+            ],
+            [
+              0.5,
+              163.2653
+            ],
+            [
+              0.58,
+              153.8462
+            ],
+            [
+              0.66,
+              150.9434
+            ],
+            [
+              1.08,
+              181.8182
+            ],
+            [
+              1.2,
+              235.2941
+            ],
+            [
+              1.28,
+              266.6667
+            ],
+            [
+              1.48,
+              222.2222
+            ],
+            [
+              1.56,
+              186.0465
+            ],
+            [
+              1.64,
+              173.913
+            ],
+            [
+              1.92,
+              275.8621
+            ],
+            [
+              2.0,
+              258.0645
+            ],
+            [
+              2.08,
+              173.913
+            ],
+            [
+              2.16,
+              163.2653
+            ],
+            [
+              2.24,
+              166.6667
+            ],
+            [
+              2.32,
+              190.4762
+            ],
+            [
+              2.4,
+              228.5714
+            ],
+            [
+              2.86,
+              170.2128
+            ],
+            [
+              2.94,
+              163.2653
+            ],
+            [
+              3.02,
+              163.2653
+            ],
+            [
+              3.48,
+              186.0465
+            ],
+            [
+              3.56,
+              177.7778
+            ],
+            [
+              3.64,
+              205.1282
+            ],
+            [
+              3.72,
+              296.2963
+            ],
+            [
+              3.94,
+              210.5263
+            ],
+            [
+              4.02,
+              170.2128
+            ],
+            [
+              4.1,
+              160.0
+            ],
+            [
+              4.18,
+              186.0465
+            ],
+            [
+              4.26,
+              266.6667
+            ],
+            [
+              4.98,
+              195.122
+            ],
+            [
+              5.06,
+              170.2128
+            ],
+            [
+              5.46,
+              186.0465
+            ],
+            [
+              5.82,
+              307.6923
+            ],
+            [
+              5.9,
+              235.2941
+            ],
+            [
+              5.98,
+              156.8627
+            ],
+            [
+              6.06,
+              166.6667
+            ],
+            [
+              6.14,
+              228.5714
+            ],
+            [
+              6.84,
+              170.2128
+            ],
+            [
+              6.92,
+              156.8627
+            ],
+            [
+              7.34,
+              320.0
+            ],
+            [
+              7.42,
+              222.2222
+            ],
+            [
+              7.5,
+              190.4762
+            ],
+            [
+              7.68,
+              421.0526
+            ],
+            [
+              8.4,
+              210.5263
+            ],
+            [
+              8.48,
+              228.5714
+            ],
+            [
+              8.9,
+              235.2941
+            ],
+            [
+              8.98,
+              163.2653
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8362,
+        "approx_words_per_second": 1.652
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 4.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.24,
+              "avg_logprob": -0.2632,
+              "no_speech_prob": 0.0053
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 4.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.24,
+              "avg_logprob": -0.2637,
+              "no_speech_prob": 0.0132
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_61__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 4 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_61"
+      ],
+      "flags": [],
+      "sha256": "8b9219c31ccd345c8da68c31becbfb442eca271d808c305132930331ac6114a5",
+      "bytes": 503564,
+      "metrics": {
+        "duration_seconds": 10.49,
+        "active_span_seconds": 10.22,
+        "active_seconds": 6.42,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.6,
+        "interior_silences": [
+          {
+            "start": 7.19,
+            "duration": 0.6
+          },
+          {
+            "start": 5.54,
+            "duration": 0.51
+          },
+          {
+            "start": 8.96,
+            "duration": 0.48
+          },
+          {
+            "start": 3.69,
+            "duration": 0.46
+          },
+          {
+            "start": 6.51,
+            "duration": 0.26
+          }
+        ],
+        "peak_dbfs": -1.3674,
+        "rms_dbfs": -17.2535,
+        "speech_span_rms_dbfs": -17.1402,
+        "activity_threshold_dbfs": -39.2861,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 173.913,
+          "median": 210.5263,
+          "p90": 333.3333,
+          "p90_p10_semitones": 11.2632,
+          "frames": 224,
+          "contour_approx": [
+            [
+              0.08,
+              347.8261
+            ],
+            [
+              0.3,
+              307.6923
+            ],
+            [
+              0.4,
+              333.3333
+            ],
+            [
+              0.5,
+              195.122
+            ],
+            [
+              0.6,
+              170.2128
+            ],
+            [
+              0.7,
+              177.7778
+            ],
+            [
+              1.02,
+              235.2941
+            ],
+            [
+              1.12,
+              200.0
+            ],
+            [
+              1.26,
+              235.2941
+            ],
+            [
+              1.52,
+              228.5714
+            ],
+            [
+              1.62,
+              170.2128
+            ],
+            [
+              1.9,
+              173.913
+            ],
+            [
+              2.0,
+              210.5263
+            ],
+            [
+              2.1,
+              333.3333
+            ],
+            [
+              2.46,
+              205.1282
+            ],
+            [
+              2.56,
+              186.0465
+            ],
+            [
+              2.66,
+              186.0465
+            ],
+            [
+              2.9,
+              222.2222
+            ],
+            [
+              3.0,
+              210.5263
+            ],
+            [
+              3.1,
+              296.2963
+            ],
+            [
+              3.38,
+              195.122
+            ],
+            [
+              3.48,
+              163.2653
+            ],
+            [
+              3.58,
+              190.4762
+            ],
+            [
+              4.14,
+              444.4444
+            ],
+            [
+              4.28,
+              181.8182
+            ],
+            [
+              4.38,
+              177.7778
+            ],
+            [
+              4.9,
+              222.2222
+            ],
+            [
+              5.24,
+              195.122
+            ],
+            [
+              5.34,
+              173.913
+            ],
+            [
+              5.44,
+              250.0
+            ],
+            [
+              6.12,
+              228.5714
+            ],
+            [
+              6.22,
+              181.8182
+            ],
+            [
+              6.32,
+              200.0
+            ],
+            [
+              6.82,
+              216.2162
+            ],
+            [
+              6.92,
+              235.2941
+            ],
+            [
+              7.88,
+              210.5263
+            ],
+            [
+              7.98,
+              181.8182
+            ],
+            [
+              8.64,
+              195.122
+            ],
+            [
+              8.74,
+              190.4762
+            ],
+            [
+              8.84,
+              242.4242
+            ],
+            [
+              8.94,
+              363.6364
+            ],
+            [
+              9.58,
+              210.5263
+            ],
+            [
+              9.68,
+              210.5263
+            ],
+            [
+              10.06,
+              170.2128
+            ],
+            [
+              10.24,
+              210.5263
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8327,
+        "approx_words_per_second": 1.6634
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 4 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 10.4,
+              "avg_logprob": -0.2132,
+              "no_speech_prob": 0.0037
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 4 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 10.4,
+              "avg_logprob": -0.2388,
+              "no_speech_prob": 0.0196
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_62__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 4 + 2.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_62"
+      ],
+      "flags": [],
+      "sha256": "be2e14ac3ff8798394b32efea58965eca8ea063d4df20bda8515b38d143a7cce",
+      "bytes": 438764,
+      "metrics": {
+        "duration_seconds": 9.14,
+        "active_span_seconds": 8.76,
+        "active_seconds": 5.58,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.26,
+        "longest_interior_silence_seconds": 0.57,
+        "interior_silences": [
+          {
+            "start": 7.75,
+            "duration": 0.57
+          },
+          {
+            "start": 6.46,
+            "duration": 0.54
+          },
+          {
+            "start": 5.2,
+            "duration": 0.49
+          },
+          {
+            "start": 2.27,
+            "duration": 0.22
+          },
+          {
+            "start": 3.61,
+            "duration": 0.21
+          }
+        ],
+        "peak_dbfs": -1.4415,
+        "rms_dbfs": -17.8925,
+        "speech_span_rms_dbfs": -17.7081,
+        "activity_threshold_dbfs": -40.2097,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.2653,
+          "median": 200.0,
+          "p90": 288.8889,
+          "p90_p10_semitones": 9.8796,
+          "frames": 208,
+          "contour_approx": [
+            [
+              0.18,
+              129.0323
+            ],
+            [
+              0.28,
+              333.3333
+            ],
+            [
+              0.38,
+              186.0465
+            ],
+            [
+              0.48,
+              163.2653
+            ],
+            [
+              0.58,
+              200.0
+            ],
+            [
+              0.92,
+              205.1282
+            ],
+            [
+              1.02,
+              173.913
+            ],
+            [
+              1.16,
+              177.7778
+            ],
+            [
+              1.26,
+              216.2162
+            ],
+            [
+              1.52,
+              205.1282
+            ],
+            [
+              1.62,
+              195.122
+            ],
+            [
+              1.84,
+              166.6667
+            ],
+            [
+              1.94,
+              156.8627
+            ],
+            [
+              2.04,
+              181.8182
+            ],
+            [
+              2.14,
+              266.6667
+            ],
+            [
+              2.24,
+              296.2963
+            ],
+            [
+              2.58,
+              173.913
+            ],
+            [
+              2.84,
+              222.2222
+            ],
+            [
+              2.94,
+              235.2941
+            ],
+            [
+              3.04,
+              275.8621
+            ],
+            [
+              3.3,
+              200.0
+            ],
+            [
+              3.4,
+              170.2128
+            ],
+            [
+              3.5,
+              195.122
+            ],
+            [
+              3.6,
+              205.1282
+            ],
+            [
+              4.12,
+              210.5263
+            ],
+            [
+              4.22,
+              266.6667
+            ],
+            [
+              4.6,
+              266.6667
+            ],
+            [
+              4.94,
+              170.2128
+            ],
+            [
+              5.04,
+              156.8627
+            ],
+            [
+              5.14,
+              216.2162
+            ],
+            [
+              5.8,
+              173.913
+            ],
+            [
+              6.08,
+              195.122
+            ],
+            [
+              6.18,
+              250.0
+            ],
+            [
+              6.28,
+              400.0
+            ],
+            [
+              7.1,
+              173.913
+            ],
+            [
+              7.44,
+              190.4762
+            ],
+            [
+              7.54,
+              210.5263
+            ],
+            [
+              7.64,
+              250.0
+            ],
+            [
+              8.34,
+              421.0526
+            ],
+            [
+              8.44,
+              258.0645
+            ],
+            [
+              8.72,
+              380.9524
+            ],
+            [
+              8.82,
+              170.2128
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8189,
+        "approx_words_per_second": 1.9406
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 4 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.0,
+              "avg_logprob": -0.2129,
+              "no_speech_prob": 0.0019
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 4 plus 2.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 9.0,
+              "avg_logprob": -0.2444,
+              "no_speech_prob": 0.0109
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "livesay_bin2dec_63__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 4 + 2 + 1.",
+      "speaker": "Naomi Livesay",
+      "voice": "Sulafat",
+      "batch": "2.5-livesay",
+      "route_ids": [
+        "livesay_bin2dec_63"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: tiny.en"
+        }
+      ],
+      "sha256": "3b77b94674df3aa267f89445c06e3b8963f4f66fb44b71d559701155407adce6",
+      "bytes": 551564,
+      "metrics": {
+        "duration_seconds": 11.49,
+        "active_span_seconds": 11.04,
+        "active_seconds": 6.39,
+        "lead_seconds": 0.22,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.73,
+        "interior_silences": [
+          {
+            "start": 5.51,
+            "duration": 0.73
+          },
+          {
+            "start": 7.16,
+            "duration": 0.69
+          },
+          {
+            "start": 8.66,
+            "duration": 0.66
+          },
+          {
+            "start": 3.64,
+            "duration": 0.64
+          },
+          {
+            "start": 10.1,
+            "duration": 0.64
+          }
+        ],
+        "peak_dbfs": -1.64,
+        "rms_dbfs": -18.0539,
+        "speech_span_rms_dbfs": -17.8804,
+        "activity_threshold_dbfs": -39.8024,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.2653,
+          "median": 200.0,
+          "p90": 320.0,
+          "p90_p10_semitones": 11.6502,
+          "frames": 218,
+          "contour_approx": [
+            [
+              0.28,
+              333.3333
+            ],
+            [
+              0.38,
+              296.2963
+            ],
+            [
+              0.48,
+              200.0
+            ],
+            [
+              0.58,
+              200.0
+            ],
+            [
+              0.96,
+              205.1282
+            ],
+            [
+              1.06,
+              210.5263
+            ],
+            [
+              1.18,
+              235.2941
+            ],
+            [
+              1.28,
+              242.4242
+            ],
+            [
+              1.56,
+              320.0
+            ],
+            [
+              1.66,
+              320.0
+            ],
+            [
+              1.86,
+              181.8182
+            ],
+            [
+              1.96,
+              163.2653
+            ],
+            [
+              2.06,
+              163.2653
+            ],
+            [
+              2.16,
+              166.6667
+            ],
+            [
+              2.58,
+              181.8182
+            ],
+            [
+              2.68,
+              173.913
+            ],
+            [
+              2.78,
+              166.6667
+            ],
+            [
+              3.04,
+              195.122
+            ],
+            [
+              3.14,
+              285.7143
+            ],
+            [
+              3.38,
+              235.2941
+            ],
+            [
+              3.48,
+              216.2162
+            ],
+            [
+              3.58,
+              320.0
+            ],
+            [
+              4.4,
+              177.7778
+            ],
+            [
+              4.5,
+              210.5263
+            ],
+            [
+              4.9,
+              228.5714
+            ],
+            [
+              5.22,
+              190.4762
+            ],
+            [
+              5.32,
+              170.2128
+            ],
+            [
+              5.42,
+              242.4242
+            ],
+            [
+              6.32,
+              190.4762
+            ],
+            [
+              6.42,
+              160.0
+            ],
+            [
+              6.82,
+              285.7143
+            ],
+            [
+              6.92,
+              200.0
+            ],
+            [
+              7.96,
+              210.5263
+            ],
+            [
+              8.06,
+              222.2222
+            ],
+            [
+              8.38,
+              190.4762
+            ],
+            [
+              8.48,
+              173.913
+            ],
+            [
+              8.58,
+              126.9841
+            ],
+            [
+              9.44,
+              163.2653
+            ],
+            [
+              9.8,
+              333.3333
+            ],
+            [
+              9.9,
+              228.5714
+            ],
+            [
+              10.0,
+              190.4762
+            ],
+            [
+              10.82,
+              195.122
+            ],
+            [
+              11.04,
+              181.8182
+            ],
+            [
+              11.16,
+              421.0526
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8165,
+        "approx_words_per_second": 1.721
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "thirty",
+            "two",
+            "plus",
+            "sixteen",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [],
+          "transcript": "Here, the bits that are on are 32 plus 16 plus 8 plus 4 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 11.5,
+              "avg_logprob": -0.2375,
+              "no_speech_prob": 0.0063
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.95,
+          "word_error_rate": 0.05,
+          "expected_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "are",
+            "three",
+            "two",
+            "plus",
+            "one",
+            "six",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "asr_tokens": [
+            "here",
+            "the",
+            "bits",
+            "that",
+            "are",
+            "on",
+            "r",
+            "three",
+            "two",
+            "plus",
+            "one",
+            "six",
+            "plus",
+            "eight",
+            "plus",
+            "four",
+            "plus",
+            "two",
+            "plus",
+            "one"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "are",
+              "asr": "r",
+              "pos": 6
+            }
+          ],
+          "transcript": "Here, the bits that are on R32 plus 16 plus 8 plus 4 plus 2 plus 1.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 11.4,
+              "avg_logprob": -0.2603,
+              "no_speech_prob": 0.0174
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 19,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Sulafat": {
+      "n": 19,
+      "median_pitch_proxy_hz": 200.0,
+      "median_rms_dbfs": -17.6933
+    }
+  },
+  "summary": {
+    "screened": 16,
+    "candidate": 1,
+    "uncertain": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "livesay_bin2dec_55__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 4 + 2 + 1.",
+      "voice": "Sulafat",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "long_internal_pause",
+          "detail": "Longest internal near-silence 0.83 s; check against context and punctuation."
+        }
+      ]
+    }
+  ],
+  "uncertain": [
+    {
+      "filename": "livesay_bin2dec_57__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 1.",
+      "voice": "Sulafat",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "peak_near_full_scale",
+          "detail": "2 samples near full-scale; not necessarily audible distortion."
+        }
+      ]
+    },
+    {
+      "filename": "livesay_bin2dec_63__02-single.wav",
+      "text": "Here the bits that are on are 32 + 16 + 8 + 4 + 2 + 1.",
+      "voice": "Sulafat",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: tiny.en"
+        }
+      ]
+    }
+  ]
+}

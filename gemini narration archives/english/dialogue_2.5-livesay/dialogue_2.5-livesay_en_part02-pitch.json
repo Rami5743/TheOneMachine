@@ -1,0 +1,156 @@
+{
+  "english-production/archives/dialogue_2.5-livesay_en/dialogue_2.5-livesay_en_part02.zip": {
+    "livesay_bin2dec_44__02-single.wav": {
+      "frames": 155,
+      "p10": 161.7,
+      "median": 201.2,
+      "p90": 288.5,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.368
+    },
+    "livesay_bin2dec_45__02-single.wav": {
+      "frames": 183,
+      "p10": 157.9,
+      "median": 193.4,
+      "p90": 302.3,
+      "range_semitones": 11.2,
+      "voiced_high_ratio": 0.344
+    },
+    "livesay_bin2dec_46__02-single.wav": {
+      "frames": 191,
+      "p10": 166.4,
+      "median": 194.8,
+      "p90": 290.2,
+      "range_semitones": 9.6,
+      "voiced_high_ratio": 0.33
+    },
+    "livesay_bin2dec_47__02-single.wav": {
+      "frames": 212,
+      "p10": 170.7,
+      "median": 195.2,
+      "p90": 291.3,
+      "range_semitones": 9.3,
+      "voiced_high_ratio": 0.368
+    },
+    "livesay_bin2dec_49__02-single.wav": {
+      "frames": 177,
+      "p10": 175.3,
+      "median": 201.9,
+      "p90": 311.6,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.362
+    },
+    "livesay_bin2dec_50__02-single.wav": {
+      "frames": 172,
+      "p10": 165.8,
+      "median": 218.2,
+      "p90": 301.1,
+      "range_semitones": 10.3,
+      "voiced_high_ratio": 0.436
+    },
+    "livesay_bin2dec_51__02-single.wav": {
+      "frames": 225,
+      "p10": 156.3,
+      "median": 181.7,
+      "p90": 298.9,
+      "range_semitones": 11.2,
+      "voiced_high_ratio": 0.289
+    },
+    "livesay_bin2dec_52__02-single.wav": {
+      "frames": 187,
+      "p10": 160.6,
+      "median": 199.6,
+      "p90": 258.2,
+      "range_semitones": 8.2,
+      "voiced_high_ratio": 0.321
+    },
+    "livesay_bin2dec_53__02-single.wav": {
+      "frames": 173,
+      "p10": 158.5,
+      "median": 216.4,
+      "p90": 290.8,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.486
+    },
+    "livesay_bin2dec_54__02-single.wav": {
+      "frames": 205,
+      "p10": 160.2,
+      "median": 187.8,
+      "p90": 277.2,
+      "range_semitones": 9.5,
+      "voiced_high_ratio": 0.307
+    },
+    "livesay_bin2dec_55__02-single.wav": {
+      "frames": 220,
+      "p10": 166.0,
+      "median": 212.1,
+      "p90": 306.4,
+      "range_semitones": 10.6,
+      "voiced_high_ratio": 0.432
+    },
+    "livesay_bin2dec_56__02-single.wav": {
+      "frames": 145,
+      "p10": 156.1,
+      "median": 172.2,
+      "p90": 302.5,
+      "range_semitones": 11.5,
+      "voiced_high_ratio": 0.255
+    },
+    "livesay_bin2dec_57__02-single.wav": {
+      "frames": 163,
+      "p10": 168.4,
+      "median": 200.9,
+      "p90": 300.1,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.38
+    },
+    "livesay_bin2dec_58__02-single.wav": {
+      "frames": 221,
+      "p10": 165.5,
+      "median": 195.3,
+      "p90": 284.4,
+      "range_semitones": 9.4,
+      "voiced_high_ratio": 0.344
+    },
+    "livesay_bin2dec_59__02-single.wav": {
+      "frames": 217,
+      "p10": 162.6,
+      "median": 184.7,
+      "p90": 299.6,
+      "range_semitones": 10.6,
+      "voiced_high_ratio": 0.29
+    },
+    "livesay_bin2dec_60__02-single.wav": {
+      "frames": 189,
+      "p10": 160.5,
+      "median": 182.9,
+      "p90": 298.6,
+      "range_semitones": 10.7,
+      "voiced_high_ratio": 0.328
+    },
+    "livesay_bin2dec_61__02-single.wav": {
+      "frames": 219,
+      "p10": 172.3,
+      "median": 200.0,
+      "p90": 298.0,
+      "range_semitones": 9.5,
+      "voiced_high_ratio": 0.338
+    },
+    "livesay_bin2dec_62__02-single.wav": {
+      "frames": 216,
+      "p10": 164.3,
+      "median": 202.3,
+      "p90": 287.3,
+      "range_semitones": 9.7,
+      "voiced_high_ratio": 0.347
+    },
+    "livesay_bin2dec_63__02-single.wav": {
+      "frames": 204,
+      "p10": 166.2,
+      "median": 201.3,
+      "p90": 319.3,
+      "range_semitones": 11.3,
+      "voiced_high_ratio": 0.358
+    }
+  }
+}

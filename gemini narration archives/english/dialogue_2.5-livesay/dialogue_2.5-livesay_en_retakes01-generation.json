@@ -1,0 +1,107 @@
+[
+  {
+    "id": "livesay_office__01-female-retake-a",
+    "filename": "livesay_office__01-female-retake-a.wav",
+    "text": "Hi, you're Professor von Neumann's girl.",
+    "speaker": "Naomi Livesay",
+    "voice": "Sulafat",
+    "batch": "2.5-livesay",
+    "route_ids": [
+      "livesay_office_female"
+    ],
+    "direction": "Friendly busy colleague recognizes the player, then professionally gives short instruction and promises to come over. Not secretive or flustered. Use the identical delivery for guy/girl address variants; share the unchanged second sentence. Articulate these expected words distinctly in their ordinary connected phrase: girl, neumann's, von, you're. Do not substitute the mistranscribed words anointments, anoyman's, group, of, your. Independent natural first take. Say the whole sentence clearly, especially von Neumann’s girl (not group), Neumann like NOY-man.",
+    "whole_utterance": "Hi, you're Professor von Neumann's girl. You can go back to your station — I'll come over to you in a few minutes.",
+    "preceding_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "following_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate. Next: Next time, try to manage on your own. We don't want people to start asking questions.",
+    "sentence_before": null,
+    "sentence_after": "You can go back to your station — I'll come over to you in a few minutes.",
+    "sentence_direction": "Friendly busy colleague recognizes the player, then professionally gives short instruction and promises to come over. Not secretive or flustered. Use the identical delivery for guy/girl address variants; share the unchanged second sentence.",
+    "original_filename": "livesay_office__01-female.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['girl', \"neumann's\", 'von', \"you're\"]; recognized ['anointments', \"anoyman's\", 'group', 'of', 'your']. base.en: 'Hi, your professor of anointments group.'; tiny.en: \"Hi, you're Professor of Anoyman's Group.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "livesay_bin2dec_55__02-single-retake-a",
+    "filename": "livesay_bin2dec_55__02-single-retake-a.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4 + 2 + 1.",
+    "speaker": "Naomi Livesay",
+    "voice": "Sulafat",
+    "batch": "2.5-livesay",
+    "route_ids": [
+      "livesay_bin2dec_55"
+    ],
+    "direction": "Speak powers as quantities in an arithmetic sum, with plus signs pronounced “plus”, not pauses only. Same patient pace as the shared lead-in and conclusion. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent natural first take. All plus signs are spoken plus. Keep the paced sequence contiguous, avoiding repeated pauses of a full second.",
+    "whole_utterance": "Each bit that is on (1) stands for a power of 2 according to its position. Here the bits that are on are 32 + 16 + 4 + 2 + 1. Add them up to get the number.",
+    "preceding_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "following_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "sentence_before": "Each bit that is on (1) stands for a power of 2 according to its position.",
+    "sentence_after": "Add them up to get the number.",
+    "sentence_direction": "Speak powers as quantities in an arithmetic sum, with plus signs pronounced “plus”, not pauses only. Same patient pace as the shared lead-in and conclusion.",
+    "original_filename": "livesay_bin2dec_55__02-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Exact normalized English text in all available ASRs. Longest internal near-silence 0.83 s; check against context and punctuation."
+  },
+  {
+    "id": "livesay_bin2dec_55__02-single-retake-b",
+    "filename": "livesay_bin2dec_55__02-single-retake-b.wav",
+    "text": "Here the bits that are on are 32 + 16 + 4 + 2 + 1.",
+    "speaker": "Naomi Livesay",
+    "voice": "Sulafat",
+    "batch": "2.5-livesay",
+    "route_ids": [
+      "livesay_bin2dec_55"
+    ],
+    "direction": "Speak powers as quantities in an arithmetic sum, with plus signs pronounced “plus”, not pauses only. Same patient pace as the shared lead-in and conclusion. Use a normal, flowing pace and ordinary fully voiced conversational volume; place pauses only at actual sentence/phrase boundaries, no stretched words or theatrical gaps. Independent second take, slightly different natural timing. All plus signs are spoken plus. Keep the paced sequence contiguous, avoiding repeated pauses of a full second.",
+    "whole_utterance": "Each bit that is on (1) stands for a power of 2 according to its position. Here the bits that are on are 32 + 16 + 4 + 2 + 1. Add them up to get the number.",
+    "preceding_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "following_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "sentence_before": "Each bit that is on (1) stands for a power of 2 according to its position.",
+    "sentence_after": "Add them up to get the number.",
+    "sentence_direction": "Speak powers as quantities in an arithmetic sum, with plus signs pronounced “plus”, not pauses only. Same patient pace as the shared lead-in and conclusion.",
+    "original_filename": "livesay_bin2dec_55__02-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Exact normalized English text in all available ASRs. Longest internal near-silence 0.83 s; check against context and punctuation."
+  },
+  {
+    "id": "livesay_alone__01-single-retake-a",
+    "filename": "livesay_alone__01-single-retake-a.wav",
+    "text": "Next time, try to manage on your own.",
+    "speaker": "Naomi Livesay",
+    "voice": "Sulafat",
+    "batch": "2.5-livesay",
+    "route_ids": [
+      "livesay_alone"
+    ],
+    "direction": "Discretion reminder after the first hint. Ordinary speaking volume, no whisper, not scolding; her intention is to avoid needless attention. Speak in normal fully voiced conversational Sulafat, no confidentiality whisper or murmur. The preceding office lines have substantially higher volume; maintain normal speaking energy while keeping the delivery calm.",
+    "whole_utterance": "Next time, try to manage on your own. We don't want people to start asking questions.",
+    "preceding_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate. Previous: Hi, you're Professor von Neumann's guy. You can go back to your station — I'll come over to you in a few minutes.",
+    "following_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "sentence_before": null,
+    "sentence_after": "We don't want people to start asking questions.",
+    "sentence_direction": "Discretion reminder after the first hint. Ordinary speaking volume, no whisper, not scolding; her intention is to avoid needless attention.",
+    "original_filename": "livesay_alone__01-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Lower speech level and pitch / sparse voiced frames in secrecy cue; targeted retake to preserve normal voice."
+  },
+  {
+    "id": "livesay_alone__02-single-retake-a",
+    "filename": "livesay_alone__02-single-retake-a.wav",
+    "text": "We don't want people to start asking questions.",
+    "speaker": "Naomi Livesay",
+    "voice": "Sulafat",
+    "batch": "2.5-livesay",
+    "route_ids": [
+      "livesay_alone"
+    ],
+    "direction": "Discretion reminder after the first hint. Ordinary speaking volume, no whisper, not scolding; her intention is to avoid needless attention. Speak in normal fully voiced conversational Sulafat, no confidentiality whisper or murmur. The preceding office lines have substantially higher volume; maintain normal speaking energy while keeping the delivery calm.",
+    "whole_utterance": "Next time, try to manage on your own. We don't want people to start asking questions.",
+    "preceding_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate. Previous: Hi, you're Professor von Neumann's guy. You can go back to your station — I'll come over to you in a few minutes.",
+    "following_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "sentence_before": "Next time, try to manage on your own.",
+    "sentence_after": null,
+    "sentence_direction": "Discretion reminder after the first hint. Ordinary speaking volume, no whisper, not scolding; her intention is to avoid needless attention.",
+    "original_filename": "livesay_alone__02-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Lower speech level and pitch / sparse voiced frames in secrecy cue; targeted retake to preserve normal voice."
+  }
+]
