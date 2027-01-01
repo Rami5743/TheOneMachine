@@ -1,0 +1,118 @@
+{
+  "archive": "narrator_en_retakes29.zip",
+  "sha256": "61c0170e819e8035284ffedb06bbe3c140692d8cd9e1483e5449e85d6e4a6b22",
+  "bytes": 5451424,
+  "expected_count": 18,
+  "actual_count": 18,
+  "entries": [
+    {
+      "filename": "solutions-1_044__01-single-retake-focused-29-a.wav",
+      "sha256": "93cf07e3455aa244f7dd41f25b15574bd05b73316783ba46bee4407319cb9b29",
+      "bytes": 506924,
+      "duration_seconds": 10.56
+    },
+    {
+      "filename": "solutions-1_044__01-single-retake-focused-29-b.wav",
+      "sha256": "51bee3ffe5b0c25caa1ce42d2fc9c201f30c59e52182c185b33a50f12f9ae748",
+      "bytes": 564524,
+      "duration_seconds": 11.76
+    },
+    {
+      "filename": "solutions-1_045__02-single-retake-focused-29-a.wav",
+      "sha256": "d676508831598232aae40bbfb24e80fd12df971ce84c7e6beafa7df61c1195b8",
+      "bytes": 236204,
+      "duration_seconds": 4.92
+    },
+    {
+      "filename": "solutions-1_052__03-single-retake-focused-29-a.wav",
+      "sha256": "88018d490db79316dbce4aefb81c2793bf5c13872db4b52b0ac642f7721ed1af",
+      "bytes": 388844,
+      "duration_seconds": 8.1
+    },
+    {
+      "filename": "solutions-1_052__03-single-retake-focused-29-b.wav",
+      "sha256": "28e38c71172085846f1637a16515a095880c3161338881bf53c3b111d30944a1",
+      "bytes": 367724,
+      "duration_seconds": 7.66
+    },
+    {
+      "filename": "solutions-1_057__01-single-retake-focused-29-a.wav",
+      "sha256": "493cc2acf951bffc8918f6dbaca70437587e8f2744a18f47b8914cc7bd0ccaa1",
+      "bytes": 622124,
+      "duration_seconds": 12.96
+    },
+    {
+      "filename": "solutions-1_057__01-single-retake-focused-29-b.wav",
+      "sha256": "a0b41fc9b3b03a67a1018a4a158967178605c365ba82b8cdbd1c004f49d3fa6b",
+      "bytes": 781004,
+      "duration_seconds": 16.27
+    },
+    {
+      "filename": "solutions-2_036__01-single-retake-focused-29-a.wav",
+      "sha256": "6c6b701f2b0c2cf86cbe43832ee340d6ad37651558a789f29fc9662a94dee559",
+      "bytes": 174764,
+      "duration_seconds": 3.64
+    },
+    {
+      "filename": "solutions-2_036__01-single-retake-focused-29-b.wav",
+      "sha256": "ee39053c6a4207142a5bfff43ad3d0ef61d19795949e752fe27b54248e3fbffc",
+      "bytes": 205004,
+      "duration_seconds": 4.27
+    },
+    {
+      "filename": "solutions-3_008__01-single-retake-focused-29-a.wav",
+      "sha256": "95e5ddd3835db40f64b8922c1f97b7437b58ed95505cfdbae22cb9601b327df0",
+      "bytes": 587084,
+      "duration_seconds": 12.23
+    },
+    {
+      "filename": "solutions-3_009__01-single-retake-focused-29-a.wav",
+      "sha256": "d7cc27a07109bf34b3e0d4f8e53ef64f52e1174419fb74d0507d234d085e066c",
+      "bytes": 484364,
+      "duration_seconds": 10.09
+    },
+    {
+      "filename": "solutions-3_055__01-single-retake-focused-29-a.wav",
+      "sha256": "01274198df197465b36ed176f12b917bfeed6e836ade98d405ab6a663f0aa17b",
+      "bytes": 233804,
+      "duration_seconds": 4.87
+    },
+    {
+      "filename": "solutions-3_058__01-single-retake-focused-29-a.wav",
+      "sha256": "6e2c9f94e920a4d8a415579c15fdbe9abaf632da075b496d9b247fb94c9dcabe",
+      "bytes": 616364,
+      "duration_seconds": 12.84
+    },
+    {
+      "filename": "solutions-3_063__02-single-retake-focused-29-a.wav",
+      "sha256": "9e34fa1df7696c75106f690be8e7782af2e386153a4dda10d75c55e647f4613a",
+      "bytes": 147404,
+      "duration_seconds": 3.07
+    },
+    {
+      "filename": "solutions-3_066__01-single-retake-focused-29-a.wav",
+      "sha256": "3d3fe59304947bde22824d4291af0f802b6bee10ec96e3ff58cee35c17df502a",
+      "bytes": 94604,
+      "duration_seconds": 1.97
+    },
+    {
+      "filename": "solutions-3_067__01-single-retake-focused-29-a.wav",
+      "sha256": "c8d0e59151ef808b94d72a159ae55ce0f696d80e816cf9ffcb6318e3b1a29c74",
+      "bytes": 228524,
+      "duration_seconds": 4.76
+    },
+    {
+      "filename": "tasks-11_056__01-single-retake-focused-29-a.wav",
+      "sha256": "524b6055e061228a683618b4f09d4e7c4dd8a7ccb5a71bd1d93483f057ba7790",
+      "bytes": 130604,
+      "duration_seconds": 2.72
+    },
+    {
+      "filename": "tasks-11_056__01-single-retake-focused-29-b.wav",
+      "sha256": "9cef4bc3fb1537784541ef612d6575cd95bb2a3bd2a8b2e73f46c691905bf9f8",
+      "bytes": 151724,
+      "duration_seconds": 3.16
+    }
+  ],
+  "archive_structurally_valid": true
+}
