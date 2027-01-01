@@ -1,0 +1,40 @@
+{
+  "archive": "narrator_en_retakes35.zip",
+  "sha256": "b3456de8c17d0be82bfb8e37cd4bedeff1140ca2f128839c6c11e19dbcc52ce1",
+  "bytes": 960380,
+  "expected_count": 5,
+  "actual_count": 5,
+  "entries": [
+    {
+      "filename": "explain-1_016__01-single-retake-focused-35-a.wav",
+      "sha256": "d134d5d3d359a7f864bb60169cadb327cd3fc5138213fe7678c8ae6387240dbe",
+      "bytes": 129164,
+      "duration_seconds": 2.69
+    },
+    {
+      "filename": "explain-1_016__02-single-retake-focused-35-a.wav",
+      "sha256": "0207cc92dae8ba665a204a7baee6fb705215c26d476d0cd004c9c6d0fbf1d97f",
+      "bytes": 256364,
+      "duration_seconds": 5.34
+    },
+    {
+      "filename": "explain-1_016__04-single-retake-focused-35-a.wav",
+      "sha256": "d5350758ea3e66f693880d6b2a210f4e4eb764f300452c995d853543b5d1c189",
+      "bytes": 291884,
+      "duration_seconds": 6.08
+    },
+    {
+      "filename": "explain-1_016__07-single-retake-focused-35-a.wav",
+      "sha256": "c2a88dfeb998ae9f4af73de151722907cf4cefff0b83ca13ecf56496cf196929",
+      "bytes": 289964,
+      "duration_seconds": 6.04
+    },
+    {
+      "filename": "explain-1_031__10-single-retake-focused-35-a.wav",
+      "sha256": "3fac798c104309191e83f8134ef9e5ae46d669afb109441cea51bd9a6d05b430",
+      "bytes": 172844,
+      "duration_seconds": 3.6
+    }
+  ],
+  "archive_structurally_valid": true
+}
