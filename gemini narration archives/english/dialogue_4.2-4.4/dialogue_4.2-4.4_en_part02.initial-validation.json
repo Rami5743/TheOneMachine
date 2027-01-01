@@ -1,0 +1,186 @@
+[
+  {
+    "filename": "249_4.3_see-you-tomorrow__01-single.wav",
+    "text": "See you tomorrow at 07:00",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "769e3d9d5e7751b13ce3aedb525c56348cd47513568350e145300c70852b2f12",
+    "duration_seconds": 1.65
+  },
+  {
+    "filename": "251_4.4_normandy__01-single.wav",
+    "text": "Good morning, have you heard the news?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "94821b2475e70f8bb8234d742643c0e1fe10276593a42eb7c1ca9458ab319efa",
+    "duration_seconds": 2.31
+  },
+  {
+    "filename": "251_4.4_normandy__02-single.wav",
+    "text": "Our forces have landed in Normandy.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "495c7fbe13624caa569f1eb59ab44e746a159e938b87d64cc33e1ba67e1004d3",
+    "duration_seconds": 2.61
+  },
+  {
+    "filename": "251_4.4_normandy__03-single.wav",
+    "text": "That's wonderful news: it's no longer a question of whether we'll win, but of when we'll win.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "af018d3409a05d108513f4237b0649f01f85c1918a506e181b8b9f20056900e9",
+    "duration_seconds": 6.45
+  },
+  {
+    "filename": "251_4.4_normandy__04-single.wav",
+    "text": "But that doesn't make our project unnecessary.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e0a3511f86a50e51d208215e27421b77c5690c6519520d3223e95d0f9263217e",
+    "duration_seconds": 2.77
+  },
+  {
+    "filename": "251_4.4_normandy__05-single.wav",
+    "text": "On the contrary, it's only more urgent.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4a428f4c2800b2cf59f9e38946b4e93d933172b2cc48b4d57218f8e0b09835f0",
+    "duration_seconds": 2.83
+  },
+  {
+    "filename": "251_4.4_normandy__06-single.wav",
+    "text": "In the invasion itself, thousands of our soldiers were killed; we don't know exactly how many yet.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8a6be176c46f6159c835ddf0f78793ac86b1aeb99b4ad2082150a856df46bc68",
+    "duration_seconds": 5.63
+  },
+  {
+    "filename": "251_4.4_normandy__07-single.wav",
+    "text": "Every day, many thousands of people are killed.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3d388c9c82a645c0fa72080c4b78045e48759b540e5c015b10b7b1271044fa94",
+    "duration_seconds": 3.96
+  },
+  {
+    "filename": "251_4.4_normandy__08-single.wav",
+    "text": "The sooner we finish, the more people we'll save.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9869fa6ff1cebbe8758dfba90303a3c207329b734961c11116e3925248d39589",
+    "duration_seconds": 3.4
+  },
+  {
+    "filename": "252_4.4_hungary__01-single.wav",
+    "text": "A few months ago the Nazis occupied Hungary.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "0bf4e9431ab30d9f56357fcf2663370f7a643161d598efc3110a42c0605d6e8f",
+    "duration_seconds": 3.7
+  },
+  {
+    "filename": "252_4.4_hungary__02-single.wav",
+    "text": "I've lost contact with my family there.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "710a3c4f09599dae3f147a5946824b880a22d66629a9db8bf8f6e3d68015c286",
+    "duration_seconds": 2.96
+  },
+  {
+    "filename": "252_4.4_hungary__03-single.wav",
+    "text": "I don't know how many of them survived, but I do know that if we don't hurry, the Nazis will murder them all.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "047d091d2251072006654c155ac38fd0950e2ad067a5d69eb77d9ec4af583e81",
+    "duration_seconds": 7.52
+  },
+  {
+    "filename": "252_4.4_hungary__04-single.wav",
+    "text": "Talking about it won't help.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1054d2a66ce9bc23d2acf23954993900707df25c13029e69c97acea27de343fe",
+    "duration_seconds": 2.36
+  },
+  {
+    "filename": "252_4.4_hungary__05-single.wav",
+    "text": "The only thing we can do for them now is to keep working with all our might.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "d8f119be63196957540f110089706d469f746f5bbced3be18164374f00759f2d",
+    "duration_seconds": 4.37
+  },
+  {
+    "filename": "253_4.4_turing-limits__01-single.wav",
+    "text": "When Turing analyzed what a computing machine can do, he realized that for one machine to be able to carry out every computation, it needs to have a number of basic abilities.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7364bd0d55caa9822a3444f9d51759dae7e79c2ff203c3a90cf32d0be024b324",
+    "duration_seconds": 11.74
+  },
+  {
+    "filename": "253_4.4_turing-limits__02-single.wav",
+    "text": "The computer we built doesn't have all of those abilities.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b54f27ca3fb39fd943a0f21c2ee03c04384733df13e3a486c9ac3c0c50af16ba",
+    "duration_seconds": 3.46
+  },
+  {
+    "filename": "253_4.4_turing-limits__03-single.wav",
+    "text": "The ALU's basic operations are enough to carry out any computation, but the fact that the instructions it receives are fixed in advance and can't depend on intermediate results of the computation limits us too much",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "25ed695bcfa8499a909a7c915155633bd506eef6aa3efdeec8390aed247148ca",
+    "duration_seconds": 13.87
+  },
+  {
+    "filename": "254_4.4_conditional-jump__01-single.wav",
+    "text": "It turns out that all we need to add to our machine so that it can carry out any computation is what's called a conditional jump ability.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6cb3ec761dafcd5b86a45cbd58899eaa298c19517b807539a42ff13ab086aa21",
+    "duration_seconds": 9.21
+  },
+  {
+    "filename": "254_4.4_conditional-jump__02-single.wav",
+    "text": "That means we need to add an instruction saying that instead of carrying out the next instruction, the machine will jump to another place in the program and continue from there.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3126363ddd2180a79f04991034b81ea3de59d6bd6c4610d1881f2e0d7f32e374",
+    "duration_seconds": 10.72
+  },
+  {
+    "filename": "254_4.4_conditional-jump__03-single.wav",
+    "text": "What's more, we need to let the machine decide whether it does this, based on the result of the calculation.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b5c998cdfcf416c30cc27f7890023332bd0b6697d79fe4e693d615779cf32cf9",
+    "duration_seconds": 6.45
+  },
+  {
+    "filename": "255_4.4_a-as-address__01-single.wav",
+    "text": "Since we don't have room in the instruction both to say where we're jumping to and to carry out a calculation, we'll use the contents of register A as the jump address.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4e6d3e84e4b4f6625472f5dd058b1be2f161434dc27f4c4239a97c0aa0bf5a85",
+    "duration_seconds": 11.04
+  },
+  {
+    "filename": "255_4.4_a-as-address__02-single.wav",
+    "text": "Notice that register A usually serves us as an address in RAM, but we can also use it as an address in program memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "64fb0638252a4444616456760520e80c59dba708d601d7e40449b964dbf004d8",
+    "duration_seconds": 8.46
+  },
+  {
+    "filename": "255_4.4_a-as-address__03-single.wav",
+    "text": "That's what we'll do here.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "49a67ca129b7217c83331bdf35ea551734814533663c6e22bfa4bdd10d3fc980",
+    "duration_seconds": 1.44
+  }
+]
