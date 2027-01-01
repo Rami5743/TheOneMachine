@@ -1,0 +1,44 @@
+[
+  {
+    "id": "206_4.1_dest-field__04-single-retake-r2-a",
+    "filename": "206_4.1_dest-field__04-single-retake-r2-a.wav",
+    "text": "An unnecessary instruction, but a possible one.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "206_4.1_dest-field"
+    ],
+    "direction": "Factual list of destination meanings. Keep 0, 1, 2, 3 distinctions intelligible; “unnecessary” dry aside, not ridicule. Articulate these expected words distinctly in their ordinary connected phrase: an, unnecessary. Do not substitute the mistranscribed words a, and, necessary. Independent natural first take.",
+    "whole_utterance": "The next 2 bits say where we write the result of the ALU's calculation. They represent a binary number between 0 and 3, which decides: 0: don't write at all. Just calculate and ignore the result. An unnecessary instruction, but a possible one. 1: D. 2: A. 3: star A.",
+    "preceding_context": "Von Neumann: The first 12 bits are the instruction for the ALU. You remember that our ALU has 3 inputs (not counting the instructions). We'll connect these inputs permanently to the three buses that hold the following: the contents of register D, we'll mark it D; the contents of register A, we'll mark it A; and the contents of the register in memory whose address is the contents of A, we'll mark it star A.",
+    "following_context": "Von Neumann: We'll ignore the last two bits. We don't need them in the simple computer.",
+    "sentence_before": "Just calculate and ignore the result.",
+    "sentence_after": "1: D.",
+    "sentence_direction": "Factual list of destination meanings. Keep 0, 1, 2, 3 distinctions intelligible; “unnecessary” dry aside, not ridicule.",
+    "original_filename": "206_4.1_dest-field__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['an', 'unnecessary']; recognized ['a', 'and', 'necessary']. base.en: 'and unnecessary instruction, but a possible one.'; tiny.en: 'and a necessary instruction, but a possible one.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "206_4.1_dest-field__04-single-retake-r2-b",
+    "filename": "206_4.1_dest-field__04-single-retake-r2-b.wav",
+    "text": "An unnecessary instruction, but a possible one.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.1",
+    "route_ids": [
+      "206_4.1_dest-field"
+    ],
+    "direction": "Factual list of destination meanings. Keep 0, 1, 2, 3 distinctions intelligible; “unnecessary” dry aside, not ridicule. Articulate these expected words distinctly in their ordinary connected phrase: an, unnecessary. Do not substitute the mistranscribed words a, and, necessary. Independent second take, slightly different natural timing.",
+    "whole_utterance": "The next 2 bits say where we write the result of the ALU's calculation. They represent a binary number between 0 and 3, which decides: 0: don't write at all. Just calculate and ignore the result. An unnecessary instruction, but a possible one. 1: D. 2: A. 3: star A.",
+    "preceding_context": "Von Neumann: The first 12 bits are the instruction for the ALU. You remember that our ALU has 3 inputs (not counting the instructions). We'll connect these inputs permanently to the three buses that hold the following: the contents of register D, we'll mark it D; the contents of register A, we'll mark it A; and the contents of the register in memory whose address is the contents of A, we'll mark it star A.",
+    "following_context": "Von Neumann: We'll ignore the last two bits. We don't need them in the simple computer.",
+    "sentence_before": "Just calculate and ignore the result.",
+    "sentence_after": "1: D.",
+    "sentence_direction": "Factual list of destination meanings. Keep 0, 1, 2, 3 distinctions intelligible; “unnecessary” dry aside, not ridicule.",
+    "original_filename": "206_4.1_dest-field__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['an', 'unnecessary']; recognized ['a', 'and', 'necessary']. base.en: 'and unnecessary instruction, but a possible one.'; tiny.en: 'and a necessary instruction, but a possible one.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  }
+]

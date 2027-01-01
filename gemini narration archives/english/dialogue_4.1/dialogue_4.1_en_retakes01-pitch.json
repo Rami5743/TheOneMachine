@@ -1,0 +1,12 @@
+{
+  "english-production/archives/dialogue_4.1_en/dialogue_4.1_en_retakes01.zip": {
+    "192_4.1_fetch-execute__03-single-retake-a.wav": {
+      "frames": 212,
+      "p10": 96.3,
+      "median": 170.8,
+      "p90": 244.2,
+      "range_semitones": 16.1,
+      "voiced_high_ratio": 0.226
+    }
+  }
+}

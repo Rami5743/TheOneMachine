@@ -166,5 +166,47 @@
     "selected_member": "248_4.3_groves-message__06-single.wav",
     "sha256": "dfa3b3f3c3ee238da0bfcc7e4b7a81e84907777ffa36e31cd44a601b2467d476",
     "reason": "Bass/base homophone; no actual acoustic disagreement. YIN median 115.7."
+  },
+  "179_3.6_production-intro__07-single.wav": {
+    "status": "pass",
+    "selected_member": "179_3.6_production-intro__07-single-retake-r2-a.wav",
+    "sha256": "9a12788cad16f02666213497623de80caca8adc1896194ece84df11db8dd5e60",
+    "reason": "Both ASR exact They'll notice; YIN middle voice F0 132.3 and ordinary volume."
+  },
+  "233_4.1_back-to-work__02-single.wav": {
+    "status": "pass",
+    "selected_member": "233_4.1_back-to-work__02-single-retake-b.wav",
+    "sha256": "58e33af7660e50047d1fedf9f46352d884bbacbdefbbb4e8763e1eda349d9bdc",
+    "reason": "Both ASR exact; longest alternate with ordinary 1.44 second duration and no flags."
+  },
+  "219_4.1_example-mem__01-single.wav": {
+    "status": "pass",
+    "selected_member": "219_4.1_example-mem__01-single-retake-b.wav",
+    "sha256": "8fce7cf30abef1b11c55080d1bc1faad2fb8cebc392577e23c3921003474604c",
+    "reason": "Both ASRs exact add D and star A; YIN median 151, less extreme pitch than take A."
+  },
+  "226_4.1_example-sub-op-bits__02-single.wav": {
+    "status": "pass",
+    "selected_member": "226_4.1_example-sub-op-bits__02-single-retake-a.wav",
+    "sha256": "a23656111b5b7fa87e5c6292a4fedb848e211412115e2c75260a570aa7d7778d",
+    "reason": "Both ASRs explicitly confirm all six bits 1 1 0 0 1 0; YIN median 121.4."
+  },
+  "229_4.1_dont-worry__01-single.wav": {
+    "status": "pass",
+    "selected_member": "229_4.1_dont-worry__01-single-retake-b.wav",
+    "sha256": "d36b3d19e5691762916e4cd8ae78d99b9f08cf4c07da7639345d90ffc5837a05",
+    "reason": "Exact both ASR; F0 median 138.5 and ordinary RMS -17.8 versus original -24.6."
+  },
+  "233_4.1_back-to-work__06-single.wav": {
+    "status": "pass",
+    "selected_member": "233_4.1_back-to-work__06-single-retake-b.wav",
+    "sha256": "b772bf15fe85bdf2f0bf89b203a537e68bb2408f7708858690619dab1f37d055",
+    "reason": "Exact both ASR, improved duration 3.52 s and RMS -17.5 vs original -24.8; YIN median 133.6."
+  },
+  "192_4.1_fetch-execute__03-single.wav": {
+    "status": "pass",
+    "selected_member": "192_4.1_fetch-execute__03-single-retake-a.wav",
+    "sha256": "a886ef59bf085974b6158528e7bb76256c88793acc4e3522d979ca1e389651cc",
+    "reason": "Both ASR exact They'll work and remainder."
   }
 }

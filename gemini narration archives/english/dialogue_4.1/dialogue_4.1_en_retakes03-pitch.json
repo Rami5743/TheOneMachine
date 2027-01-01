@@ -1,0 +1,84 @@
+{
+  "english-production/archives/dialogue_4.1_en/dialogue_4.1_en_retakes03.zip": {
+    "233_4.1_back-to-work__02-single-retake-a.wav": {
+      "frames": 16,
+      "p10": 90.8,
+      "median": 141.1,
+      "p90": 156.1,
+      "range_semitones": 9.4,
+      "voiced_high_ratio": 0.0
+    },
+    "233_4.1_back-to-work__02-single-retake-b.wav": {
+      "frames": 19,
+      "p10": 105.8,
+      "median": 191.7,
+      "p90": 212.4,
+      "range_semitones": 12.1,
+      "voiced_high_ratio": 0.105
+    },
+    "219_4.1_example-mem__01-single-retake-a.wav": {
+      "frames": 128,
+      "p10": 104.9,
+      "median": 135.3,
+      "p90": 259.1,
+      "range_semitones": 15.7,
+      "voiced_high_ratio": 0.32
+    },
+    "219_4.1_example-mem__01-single-retake-b.wav": {
+      "frames": 100,
+      "p10": 101.5,
+      "median": 151.0,
+      "p90": 204.2,
+      "range_semitones": 12.1,
+      "voiced_high_ratio": 0.06
+    },
+    "226_4.1_example-sub-op-bits__02-single-retake-a.wav": {
+      "frames": 297,
+      "p10": 94.1,
+      "median": 121.4,
+      "p90": 213.1,
+      "range_semitones": 14.1,
+      "voiced_high_ratio": 0.074
+    },
+    "226_4.1_example-sub-op-bits__02-single-retake-b.wav": {
+      "frames": 272,
+      "p10": 97.1,
+      "median": 129.7,
+      "p90": 198.5,
+      "range_semitones": 12.4,
+      "voiced_high_ratio": 0.037
+    },
+    "229_4.1_dont-worry__01-single-retake-a.wav": {
+      "frames": 19,
+      "p10": 88.3,
+      "median": 92.4,
+      "p90": 109.6,
+      "range_semitones": 3.7,
+      "voiced_high_ratio": 0.0
+    },
+    "229_4.1_dont-worry__01-single-retake-b.wav": {
+      "frames": 10,
+      "p10": 105.6,
+      "median": 138.5,
+      "p90": 174.4,
+      "range_semitones": 8.7,
+      "voiced_high_ratio": 0.1
+    },
+    "233_4.1_back-to-work__06-single-retake-a.wav": {
+      "frames": 13,
+      "p10": 78.3,
+      "median": 103.0,
+      "p90": 114.5,
+      "range_semitones": 6.6,
+      "voiced_high_ratio": 0.0
+    },
+    "233_4.1_back-to-work__06-single-retake-b.wav": {
+      "frames": 21,
+      "p10": 87.2,
+      "median": 133.6,
+      "p90": 169.5,
+      "range_semitones": 11.5,
+      "voiced_high_ratio": 0.048
+    }
+  }
+}

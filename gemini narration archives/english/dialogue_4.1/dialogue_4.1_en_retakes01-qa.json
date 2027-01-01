@@ -1,0 +1,432 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_4.1_en_retakes01.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_4.1_en/dialogue_4.1_en_retakes01.zip",
+  "archive_sha256": "07585e49a6ac5dc60776a4d658e16fa01582fdb9e673ba2876c34df9b9d277ab",
+  "spec": "dialogue_4.1_en_retakes01-generation.json",
+  "spec_sha256": "036ce15cfa7d1046a0f7626efc6f0e646e5140f9da4e4a03005a04720b2b9b33",
+  "expected_count": 1,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "192_4.1_fetch-execute__03-single-retake-a.wav",
+      "text": "They'll work in an operating cycle: the processor reads an instruction from memory, the processor carries out the instruction, and so on, over and over.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "4.1",
+      "route_ids": [
+        "192_4.1_fetch-execute"
+      ],
+      "flags": [],
+      "sha256": "a886ef59bf085974b6158528e7bb76256c88793acc4e3522d979ca1e389651cc",
+      "bytes": 524684,
+      "metrics": {
+        "duration_seconds": 10.93,
+        "active_span_seconds": 10.6,
+        "active_seconds": 7.93,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.24,
+        "longest_interior_silence_seconds": 0.65,
+        "interior_silences": [
+          {
+            "start": 5.34,
+            "duration": 0.65
+          },
+          {
+            "start": 2.16,
+            "duration": 0.63
+          },
+          {
+            "start": 9.29,
+            "duration": 0.43
+          },
+          {
+            "start": 8.16,
+            "duration": 0.37
+          },
+          {
+            "start": 1.03,
+            "duration": 0.09
+          }
+        ],
+        "peak_dbfs": -1.6965,
+        "rms_dbfs": -18.3392,
+        "speech_span_rms_dbfs": -18.2061,
+        "activity_threshold_dbfs": -40.5607,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 94.1176,
+          "median": 148.1481,
+          "p90": 250.0,
+          "p90_p10_semitones": 16.9127,
+          "frames": 282,
+          "contour_approx": [
+            [
+              0.08,
+              195.122
+            ],
+            [
+              0.22,
+              200.0
+            ],
+            [
+              0.36,
+              266.6667
+            ],
+            [
+              0.5,
+              170.2128
+            ],
+            [
+              0.7,
+              380.9524
+            ],
+            [
+              0.9,
+              126.9841
+            ],
+            [
+              1.14,
+              166.6667
+            ],
+            [
+              1.36,
+              140.3509
+            ],
+            [
+              1.5,
+              106.6667
+            ],
+            [
+              1.66,
+              105.2632
+            ],
+            [
+              1.94,
+              90.9091
+            ],
+            [
+              3.02,
+              101.2658
+            ],
+            [
+              3.22,
+              166.6667
+            ],
+            [
+              3.42,
+              205.1282
+            ],
+            [
+              3.56,
+              115.942
+            ],
+            [
+              3.7,
+              173.913
+            ],
+            [
+              3.86,
+              205.1282
+            ],
+            [
+              4.0,
+              242.4242
+            ],
+            [
+              4.52,
+              91.954
+            ],
+            [
+              4.78,
+              94.1176
+            ],
+            [
+              4.94,
+              86.0215
+            ],
+            [
+              5.08,
+              86.9565
+            ],
+            [
+              5.24,
+              160.0
+            ],
+            [
+              6.04,
+              103.8961
+            ],
+            [
+              6.42,
+              123.0769
+            ],
+            [
+              6.82,
+              126.9841
+            ],
+            [
+              6.96,
+              98.7654
+            ],
+            [
+              7.14,
+              131.1475
+            ],
+            [
+              7.38,
+              285.7143
+            ],
+            [
+              7.52,
+              101.2658
+            ],
+            [
+              7.96,
+              89.8876
+            ],
+            [
+              8.1,
+              145.4545
+            ],
+            [
+              8.62,
+              181.8182
+            ],
+            [
+              8.76,
+              222.2222
+            ],
+            [
+              9.02,
+              266.6667
+            ],
+            [
+              9.76,
+              140.3509
+            ],
+            [
+              9.9,
+              200.0
+            ],
+            [
+              10.04,
+              250.0
+            ],
+            [
+              10.26,
+              177.7778
+            ],
+            [
+              10.4,
+              205.1282
+            ],
+            [
+              10.54,
+              131.1475
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7306,
+        "approx_words_per_second": 2.4528
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "they",
+            "will",
+            "work",
+            "in",
+            "an",
+            "operating",
+            "cycle",
+            "the",
+            "processor",
+            "reads",
+            "an",
+            "instruction",
+            "from",
+            "memory",
+            "the",
+            "processor",
+            "carries",
+            "out",
+            "the",
+            "instruction",
+            "and",
+            "so",
+            "on",
+            "over",
+            "and",
+            "over"
+          ],
+          "asr_tokens": [
+            "they",
+            "will",
+            "work",
+            "in",
+            "an",
+            "operating",
+            "cycle",
+            "the",
+            "processor",
+            "reads",
+            "an",
+            "instruction",
+            "from",
+            "memory",
+            "the",
+            "processor",
+            "carries",
+            "out",
+            "the",
+            "instruction",
+            "and",
+            "so",
+            "on",
+            "over",
+            "and",
+            "over"
+          ],
+          "differences": [],
+          "transcript": "They'll work in an operating cycle. The processor reads an instruction from memory, the processor carries out the instruction, and so on, over and over.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.64,
+              "avg_logprob": -0.2774,
+              "no_speech_prob": 0.0036
+            },
+            {
+              "start": 2.64,
+              "end": 5.84,
+              "avg_logprob": -0.2774,
+              "no_speech_prob": 0.0036
+            },
+            {
+              "start": 5.84,
+              "end": 10.8,
+              "avg_logprob": -0.2774,
+              "no_speech_prob": 0.0036
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "they",
+            "will",
+            "work",
+            "in",
+            "an",
+            "operating",
+            "cycle",
+            "the",
+            "processor",
+            "reads",
+            "an",
+            "instruction",
+            "from",
+            "memory",
+            "the",
+            "processor",
+            "carries",
+            "out",
+            "the",
+            "instruction",
+            "and",
+            "so",
+            "on",
+            "over",
+            "and",
+            "over"
+          ],
+          "asr_tokens": [
+            "they",
+            "will",
+            "work",
+            "in",
+            "an",
+            "operating",
+            "cycle",
+            "the",
+            "processor",
+            "reads",
+            "an",
+            "instruction",
+            "from",
+            "memory",
+            "the",
+            "processor",
+            "carries",
+            "out",
+            "the",
+            "instruction",
+            "and",
+            "so",
+            "on",
+            "over",
+            "and",
+            "over"
+          ],
+          "differences": [],
+          "transcript": "They'll work in an operating cycle. The processor reads an instruction from memory, the processor carries out the instruction, and so on, over and over.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.72,
+              "avg_logprob": -0.314,
+              "no_speech_prob": 0.0115
+            },
+            {
+              "start": 2.72,
+              "end": 5.9,
+              "avg_logprob": -0.314,
+              "no_speech_prob": 0.0115
+            },
+            {
+              "start": 5.9,
+              "end": 10.8,
+              "avg_logprob": -0.314,
+              "no_speech_prob": 0.0115
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 1,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 1,
+      "median_pitch_proxy_hz": 148.1481,
+      "median_rms_dbfs": -18.2061
+    }
+  },
+  "summary": {
+    "screened": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": []
+}

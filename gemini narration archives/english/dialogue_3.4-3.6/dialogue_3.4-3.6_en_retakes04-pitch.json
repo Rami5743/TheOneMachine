@@ -1,0 +1,20 @@
+{
+  "english-production/archives/dialogue_3.4-3.6_en/dialogue_3.4-3.6_en_retakes04.zip": {
+    "179_3.6_production-intro__07-single-retake-r2-a.wav": {
+      "frames": 12,
+      "p10": 131.2,
+      "median": 132.3,
+      "p90": 174.4,
+      "range_semitones": 4.9,
+      "voiced_high_ratio": 0.0
+    },
+    "179_3.6_production-intro__07-single-retake-r2-b.wav": {
+      "frames": 12,
+      "p10": 105.2,
+      "median": 148.7,
+      "p90": 196.7,
+      "range_semitones": 10.8,
+      "voiced_high_ratio": 0.0
+    }
+  }
+}

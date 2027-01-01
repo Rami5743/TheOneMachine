@@ -1,0 +1,12 @@
+{
+  "english-production/archives/dialogue_4.1_en/dialogue_4.1_en_retakes02.zip": {
+    "206_4.1_dest-field__04-single-retake-a.wav": {
+      "frames": 53,
+      "p10": 84.4,
+      "median": 174.2,
+      "p90": 214.4,
+      "range_semitones": 16.1,
+      "voiced_high_ratio": 0.075
+    }
+  }
+}
