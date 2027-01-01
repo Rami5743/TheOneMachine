@@ -1,0 +1,242 @@
+[
+  {
+    "filename": "078_2.1_nand-workshop-1943__01-single.wav",
+    "text": "Hi, I'm Nand.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "804498c9b17d5995bbd330be3f62018f548847f1010548e442111ea2f34e26b0",
+    "duration_seconds": 1.27
+  },
+  {
+    "filename": "078_2.1_nand-workshop-1943__02-single.wav",
+    "text": "I'm one of the simplest circuits there is.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "5e38a859562befd802ff5d391d1be5911ab6d7ade8841c8c786f1680bf598fd9",
+    "duration_seconds": 2.38
+  },
+  {
+    "filename": "078_2.1_nand-workshop-1943__03-single.wav",
+    "text": "I'm made of just two triodes and a resistor.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "55effff8b7648b8c630df8b622b8ea87516822eb40136558116e6345cc72b6ff",
+    "duration_seconds": 3.15
+  },
+  {
+    "filename": "078_2.1_nand-workshop-1943__04-single.wav",
+    "text": "But any computing machine can be built out of me, even the computer you and John are trying to build.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "de5b323aeb3547428eb428dd2e5b31ceb2b3cb31c690261ba926a0b1939e0adc",
+    "duration_seconds": 5.81
+  },
+  {
+    "filename": "079_2.1_nand-workshop-1943__01-single.wav",
+    "text": "I have two inputs.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "a49a7cb379e8d6121fcf34bd5986d2b08382c6cbaa04a6c46c977f65721a2153",
+    "duration_seconds": 1.4
+  },
+  {
+    "filename": "080_2.1_nand-workshop-1943__01-single.wav",
+    "text": "And one output.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "00d98713fdd45af85bf2b63773e95b2a536816d6c7694af02b98b2d4a9fc9b4e",
+    "duration_seconds": 1.24
+  },
+  {
+    "filename": "081_2.1_nand-workshop-1943__01-single.wav",
+    "text": "Well, the truth is, I also need a permanent connection to a power source.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "212aafc091a2116fa42cf911aa4bc1f0a099a26e4426ca38e5c03c03cb9904a5",
+    "duration_seconds": 4.74
+  },
+  {
+    "filename": "082_2.1_nand-workshop-1943__01-single.wav",
+    "text": "But you don't need to worry about that; John has people who take care of it.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "b04c17a66cede3fe2efe0414a97852deb8e585fe90105f13e8fa28b141ee3078",
+    "duration_seconds": 3.59
+  },
+  {
+    "filename": "083_2.1_nand-workshop-1943__01-single.wav",
+    "text": "Want to know what I do?",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "bcbefc99704e0c7e09a4d1e24ad776112bac563b1188ec12d57f6dbec33101c2",
+    "duration_seconds": 1.31
+  },
+  {
+    "filename": "083_2.1_nand-workshop-1943__02-single.wav",
+    "text": "Try connecting some of my inputs to a power source and the output to a lamp.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "8cbaf8ff8e9e4ad4320595567bce07383ae4566481e8a2a0bd16c7bb77853510",
+    "duration_seconds": 6.33
+  },
+  {
+    "filename": "083_2.1_nand-workshop-1943__03-single.wav",
+    "text": "Just don't mix them up.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "3f48bd07348b0ea9f39dea98c78e59cf0e8c4bdda3abb0da489d100af0a671b7",
+    "duration_seconds": 1.54
+  },
+  {
+    "filename": "083_2.1_nand-workshop-1943__04-single.wav",
+    "text": "That could burn me out.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "b876b33267c13b97ddd5682d1d048664df112876342438c5f99265694142721d",
+    "duration_seconds": 1.49
+  },
+  {
+    "filename": "084_2.1_nand-workshop-1943__01-single.wav",
+    "text": "Today, to put several electronic components together, you have to arrange us on a card and solder.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "c230ad5a0b3687e1ed73a3f53312d77fc216379567a5bfeaf8fd8c5aa8ecb7b0",
+    "duration_seconds": 5.29
+  },
+  {
+    "filename": "084_2.1_nand-workshop-1943__02-single.wav",
+    "text": "In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "782c685e4655ab596082b3a62fdd9a168219b4a41687f911b747c8c11a41d0ec",
+    "duration_seconds": 13.71
+  },
+  {
+    "filename": "084_2.1_nand-workshop-1943__03-single.wav",
+    "text": "These chips will be mounted on cards, and computers will be built from them.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "a9b467b6157c0e08aed356bd7d4dc951132caa088bda307e930ac8ee1a378810",
+    "duration_seconds": 4.06
+  },
+  {
+    "filename": "085_2.1_nand-workshop-1943__01-single.wav",
+    "text": "Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "db90a37b5fb05a7a0b8fe594da0ad31bd7676f51a1b1a4da29d7839e74b4e447",
+    "duration_seconds": 8.88
+  },
+  {
+    "filename": "085_2.1_nand-workshop-1943__02-single.wav",
+    "text": "They're called transistors.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "91a2b68a0a7bd8ea04e02d75cd2f2ac8753b102d29a01c2e550d0113cb2b6fc9",
+    "duration_seconds": 1.53
+  },
+  {
+    "filename": "085_2.1_nand-workshop-1943__03-single.wav",
+    "text": "They're much smaller, so I'll get much smaller too, and much faster as well.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "48ae5e4ce675770d8feea77197c9cacd487eb7174ebb595ebf4749e497318f2c",
+    "duration_seconds": 4.73
+  },
+  {
+    "filename": "085_2.1_nand-workshop-1943__04-single.wav",
+    "text": "Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "99607371508147b327865e114c562cf21d4f35106a062f1bfd8c4dc89a2c3eae",
+    "duration_seconds": 9.32
+  },
+  {
+    "filename": "085_2.1_nand-workshop-1943__05-single.wav",
+    "text": "That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "768f5388ec1fe1826a9a8b8cf3853c79111e9ec1cab343d9746c8e1578dac83d",
+    "duration_seconds": 6.32
+  },
+  {
+    "filename": "ui_nand_001__01-single.wav",
+    "text": "As you've probably noticed, my output is high in every state unless both my inputs are high.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "92dbfed30f86b4f52db17c5ea15ff381a196c2c497d20e9affe198adfbf5adcf",
+    "duration_seconds": 6.33
+  },
+  {
+    "filename": "ui_nand_001__02-single.wav",
+    "text": "You can check whether the output is high by connecting it to a lamp.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "b7b71d4678971380a3f76d039651653e9b8ac97cb27e0a19f467f82bde04c237",
+    "duration_seconds": 4.37
+  },
+  {
+    "filename": "ui_nand_001__03-single.wav",
+    "text": "My behavior can be summed up with a truth table:",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "9f0ce9d23c0ae99ad082155632a5ec2451453136a600448c91b1c73aac24b230",
+    "duration_seconds": 2.89
+  },
+  {
+    "filename": "ui_nand_002__01-single.wav",
+    "text": "Each row shows one possibility for the two inputs, and what the output will be in that case.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "795e1060cba90c7c2198b79c0a6d9042d777f30ea06eb64df8c0d36aa94da061",
+    "duration_seconds": 6.24
+  },
+  {
+    "filename": "ui_nand_002__02-single.wav",
+    "text": "0 means a low logic level and 1 means a high logic level.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "0313312ce32f4afcd042e75d46db9291f4b1c09a52464aca9b9bf050550a9eb0",
+    "duration_seconds": 5.4
+  },
+  {
+    "filename": "ui_nand_002__03-single.wav",
+    "text": "There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "52ef6ade1629646111ba598aed2662e77184b57b003d866c66a98086f9178820",
+    "duration_seconds": 4.95
+  },
+  {
+    "filename": "ui_nand_003__01-single.wav",
+    "text": "My name is Nand because I do the opposite of my brother And.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "96bddfbabd5ef62290e99b27d1486894c2d0e3ff4c7c38e6c14e62e6c9ce5d2d",
+    "duration_seconds": 4.65
+  },
+  {
+    "filename": "ui_nand_003__02-single.wav",
+    "text": "His output is high only if both of his inputs are high \u2014 just like his name says: And outputs 1 only if the first input AND the second input are both 1.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "6cb54d973755d52be502ef499ffc642d0c1b398277ef78d26c29f20129b5dc71",
+    "duration_seconds": 10.64
+  },
+  {
+    "filename": "ui_nand_003__03-single.wav",
+    "text": "The N in my name is short for the word Not.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "6d8e44f2f1904505c42623ea6862c8b84f7ae2dc53a35b6f55038313fdef5e05",
+    "duration_seconds": 3.47
+  },
+  {
+    "filename": "ui_nand_003__04-single.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "voice": "Achird",
+    "speaker": "Nand",
+    "sha256": "304104260c2483a19efa4cf2ffcbb61c376361b89750388c109014c02b632d70",
+    "duration_seconds": 4.96
+  }
+]
