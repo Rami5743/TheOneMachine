@@ -6,10 +6,10 @@
     "reason": "Two rerecording rounds did not settle exact vowel/filler identity. This take has brief natural timing and base.en recognized two interjections and sorry; tiny.en suppressed one. Exact Ahh vs Oh and uh remain uncertain."
   },
   "050_1.2_berkeley-1942__01-single.wav": {
-    "status": "uncertain",
+    "status": "pass",
     "selected_member": "050_1.2_berkeley-1942__01-single-retake-a.wav",
     "sha256": "a8b630afccafa01bc8a074d9085f621cea8ae36cb81f31e3ba53be9c9649b9f2",
-    "reason": "After two rerecording rounds, all content words are consistently recognized. This take has base.en recognition of Uh, yes and the full proposition; tiny.en suppresses Uh; neither confirms the written repeated they. Select as residual uncertainty pending sample review."
+    "reason": "Unconstrained Vosk recognizes both repeated “they” at confidence 1.0 and exact rest of sentence, while base.en recognizes initial Uh, yes; Vosk writes the filler as “the” and Whisper omits a repetition. These independent complementary readings establish the intended sequence, with no structural or strong prosodic defect."
   },
   "157_3.2_good-work__06-single.wav": {
     "status": "pass",
@@ -48,16 +48,16 @@
     "reason": "Both ASRs recognized Ah and exact content after two retake rounds. Independent pitch screen still flags elevated delivery, especially the interjection, so mark tone uncertain rather than reading text failure."
   },
   "119_2.5_workshop-vn__03-single.wav": {
-    "status": "uncertain",
-    "selected_member": "119_2.5_workshop-vn__03-single.wav",
-    "sha256": "1390f1188e33d335f0a21c9638748e9a2110eee5a816c5af45fb437df7353c53",
-    "reason": "Original has full going to recognized by base and no acoustic flags. Both ASRs vary on Bohr (boy/bore); later takes retain the same mismatch after explicit phonetic guidance. Name pronunciation remains uncertain."
+    "status": "pass",
+    "selected_member": "119_2.5_workshop-vn__03-single-retake-r2-b.wav",
+    "sha256": "bf6150c9f823d502e3a01266b286d2922341bc2eb3b00266ca0a76443711f3e2",
+    "reason": "Vosk independently and without grammar prompt recognizes “I’m going to meet Niels Bohr now,” including Niels and Bohr with 1.0 word confidence. Tiny.en matches the name phonetically as Neil’s bore, and both Whisper models have all remaining content. No corroborating acoustic defect. Prefer this exact take."
   },
   "127_2.5_bits-4__04-single.wav": {
-    "status": "uncertain",
+    "status": "pass",
     "selected_member": "127_2.5_bits-4__04-single.wav",
     "sha256": "8e9e28dadce8d4cc75367eabe74f1e94c85309fa63e82ccc1e56586ad42d6227",
-    "reason": "All versions recognize correct number and other words. ASR repeatedly hears which we'll instead of which will; reduced vowel ambiguity persists after two explicit retake rounds. Original has the smallest pitch spread of the compared versions."
+    "reason": "Unconstrained Vosk confirms exact which will and both full quantities; the two Whisper transcriptions use which we’ll, a close reduction/orthographic confusion. This is the original with smallest pitch spread among compared takes; pitch-only octave-sensitive flag does not indicate established overacting."
   },
   "128_2.5_bits-5__03-single.wav": {
     "status": "pass",
@@ -366,15 +366,27 @@
     "reason": "After three retake rounds, the second-round B take has base recognition of “its sum” and complete content, but “an Add4” versus “and add four” remains unresolved; the compound sum bus may also sound too joined. Sample review needed."
   },
   "hints-4_011__01-single.wav": {
-    "status": "uncertain",
+    "status": "pass",
     "selected_member": "hints-4_011__01-single-retake-r3-b.wav",
     "sha256": "f0eca280a3aefdee32c9e5e387d0ab8be1cd37d016d37eb7db92a6d9a565e676",
-    "reason": "Three retake rounds still transcribed the spoken port label In0 as N0 in both recognizers. Third-round B has clear level, moderate pace and edge timing; exact vowel remains unverified. Include for review."
+    "reason": "Unconstrained Vosk independently transcribes in zero rather than N0, with exact rest of the sentence; the same form is consistently recognized by Vosk in four other takes. This addresses the specific vowel ambiguity of the two Whisper recognizers, with no acoustic flags besides ASR mismatch."
   },
   "tasks-2_007__03-single.wav": {
     "status": "uncertain",
     "selected_member": "tasks-2_007__03-single-retake-r4-a.wav",
     "sha256": "c96cfe0dc90c5f064dbbd80409f6e01dc0ce632523e60a40a2d48b27cf91d118",
     "reason": "Four whole-sentence retake rounds still yielded ASR “nans” rather than Nands. Fourth round A uses explicit Nandz synthesis input and has ordinary timing and clear level, but the final d is not independently verified; include for sample review."
+  },
+  "hints-3_014__02-single.wav": {
+    "status": "pass",
+    "selected_member": "hints-3_014__02-single.wav",
+    "sha256": "4a33f8a7cedcf2abd486b890ee591ff98da007d707c3ccf48abde81ef960e02a",
+    "reason": "Both Whisper recognizers captured 0001 but typography concealed whether it was digit by digit. Independent unconstrained Vosk explicitly transcribes zero zero zero one, and word timing records four separate digits. No other errors."
+  },
+  "supplement_004__01-single.wav": {
+    "status": "pass",
+    "selected_member": "supplement_004__01-single.wav",
+    "sha256": "761c6f781b0c0146c5706b6d6bcca9084fa52129b65dbf704764bb49825f78c5",
+    "reason": "Unconstrained Vosk and tiny.en both recognize “You can use half adder.” Only base.en interprets the d as t. Two distinct architectures match; no concrete signal defect."
   }
 }

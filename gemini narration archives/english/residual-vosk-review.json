@@ -1,0 +1,5823 @@
+{
+  "model": "vosk-model-small-en-us-0.15",
+  "grammar": "unconstrained",
+  "entries": [
+    {
+      "member": "026_1.2_berkeley-1942__01-single-retake-a.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+      "sha256": "81ced0f767cf51f4e42a5222262c3cca00e3301df62b67571434ee82ea61f008",
+      "expected": "Ahh... uh... sorry.",
+      "transcript": "ah i'm sorry",
+      "words": [
+        {
+          "conf": 0.834665,
+          "end": 0.39,
+          "start": 0.09,
+          "word": "ah"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.38,
+          "start": 1.2,
+          "word": "i'm"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.55,
+          "start": 2.01,
+          "word": "sorry"
+        }
+      ],
+      "existing": {
+        "base.en": "Ugh, uh, sorry.",
+        "tiny.en": "Ugh, ugh, ugh, sorry."
+      }
+    },
+    {
+      "member": "026_1.2_berkeley-1942__01-single-retake-b.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+      "sha256": "51dbe553fd3f06dfe10703fd69c2352a57e59b92003617ee74dd04da90d222b8",
+      "expected": "Ahh... uh... sorry.",
+      "transcript": "oh i'm sorry",
+      "words": [
+        {
+          "conf": 0.623205,
+          "end": 0.479913,
+          "start": 0.260544,
+          "word": "oh"
+        },
+        {
+          "conf": 0.90268,
+          "end": 1.29,
+          "start": 1.02,
+          "word": "i'm"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.44,
+          "word": "sorry"
+        }
+      ],
+      "existing": {
+        "base.en": "Oh, uh, uh, sorry.",
+        "tiny.en": "I'm sorry"
+      }
+    },
+    {
+      "member": "050_1.2_berkeley-1942__01-single-retake-a.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+      "sha256": "a8b630afccafa01bc8a074d9085f621cea8ae36cb81f31e3ba53be9c9649b9f2",
+      "expected": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+      "transcript": "the yes they they just want me to analyze the results of a strange weather experiment",
+      "words": [
+        {
+          "conf": 0.868734,
+          "end": 0.66,
+          "start": 0.0,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.32,
+          "word": "yes"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 1.89,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.55,
+          "start": 2.4,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.73,
+          "start": 2.55,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.88,
+          "start": 2.73,
+          "word": "want"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.97,
+          "start": 2.88,
+          "word": "me"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.06,
+          "start": 2.97,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.66,
+          "start": 3.06,
+          "word": "analyze"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.75,
+          "start": 3.66,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.23,
+          "start": 3.75,
+          "word": "results"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.32,
+          "start": 4.23,
+          "word": "of"
+        },
+        {
+          "conf": 0.713835,
+          "end": 4.44,
+          "start": 4.32,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.07,
+          "start": 4.56,
+          "word": "strange"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.34,
+          "start": 5.07,
+          "word": "weather"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.91,
+          "start": 5.34,
+          "word": "experiment"
+        }
+      ],
+      "existing": {
+        "base.en": "Uh, yes, they just want me to analyze the results of a strange weather experiment.",
+        "tiny.en": "Yes, they just want me to analyze the results of a strange weather experiment."
+      }
+    },
+    {
+      "member": "050_1.2_berkeley-1942__01-single-retake-b.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes01.zip",
+      "sha256": "39d6568f98b60479924c10ba0303ae696ba738464420a8cac7437a4a7e2bbe7d",
+      "expected": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+      "transcript": "ah yes they they just want me to analyze the results of a strange weather experiment",
+      "words": [
+        {
+          "conf": 0.721751,
+          "end": 0.36,
+          "start": 0.15,
+          "word": "ah"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.9,
+          "start": 0.45,
+          "word": "yes"
+        },
+        {
+          "conf": 0.866062,
+          "end": 1.29,
+          "start": 0.96,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.56,
+          "start": 1.35,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 1.56,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.92,
+          "start": 1.74,
+          "word": "want"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.92,
+          "word": "me"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 2.04,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.58,
+          "start": 2.13,
+          "word": "analyze"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.67,
+          "start": 2.58,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.09,
+          "start": 2.67,
+          "word": "results"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.21,
+          "start": 3.09,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.33,
+          "start": 3.21,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.78,
+          "start": 3.33,
+          "word": "strange"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.05,
+          "start": 3.78,
+          "word": "weather"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.68,
+          "start": 4.05,
+          "word": "experiment"
+        }
+      ],
+      "existing": {
+        "base.en": "Yes, they just want me to analyze the results of a strange weather experiment.",
+        "tiny.en": "Yes, they just want me to analyze the results of a strange weather experiment."
+      }
+    },
+    {
+      "member": "026_1.2_berkeley-1942__01-single-retake-r2-a.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes02.zip",
+      "sha256": "0d4a98715ecc752116dcc5e61f8d8b896100aec384cbaed9f0dcba8e231e0c55",
+      "expected": "Ahh... uh... sorry.",
+      "transcript": "oh i'm sorry",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.09,
+          "word": "oh"
+        },
+        {
+          "conf": 0.615997,
+          "end": 0.9,
+          "start": 0.57,
+          "word": "i'm"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.44,
+          "start": 0.93,
+          "word": "sorry"
+        }
+      ],
+      "existing": {
+        "base.en": "Oh, ah, sorry.",
+        "tiny.en": "Oh, oh, it's sorry."
+      }
+    },
+    {
+      "member": "026_1.2_berkeley-1942__01-single-retake-r2-b.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes02.zip",
+      "sha256": "7a6f34a87a60cfaaefa16f226a58347bd6041533846095252739535f46107ed1",
+      "expected": "Ahh... uh... sorry.",
+      "transcript": "ah sorry",
+      "words": [
+        {
+          "conf": 0.928173,
+          "end": 0.39,
+          "start": 0.09,
+          "word": "ah"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 0.87,
+          "word": "sorry"
+        }
+      ],
+      "existing": {
+        "base.en": "Oh, uh, sorry.",
+        "tiny.en": "Oh, sorry."
+      }
+    },
+    {
+      "member": "050_1.2_berkeley-1942__01-single-retake-r2-a.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes02.zip",
+      "sha256": "30cb663ba2c10651b332f611b74c18aa567f06755bad0e839ba21bcaa0174df8",
+      "expected": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+      "transcript": "oh yes they just want me to analyze the results of a strange weather experiment",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.09,
+          "word": "oh"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.26,
+          "start": 0.69,
+          "word": "yes"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.729572,
+          "start": 1.32,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.8,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.37,
+          "start": 2.1,
+          "word": "want"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.49,
+          "start": 2.37,
+          "word": "me"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.73,
+          "start": 2.49,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.36,
+          "start": 2.73,
+          "word": "analyze"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.45,
+          "start": 3.36,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.17,
+          "start": 3.45,
+          "word": "results"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.47,
+          "start": 4.23,
+          "word": "of"
+        },
+        {
+          "conf": 0.796939,
+          "end": 4.62,
+          "start": 4.47,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.37,
+          "start": 4.65,
+          "word": "strange"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.7,
+          "start": 5.37,
+          "word": "weather"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.33,
+          "start": 5.7,
+          "word": "experiment"
+        }
+      ],
+      "existing": {
+        "base.en": "Yes, they just want me to analyze the results of a strange weather experiment.",
+        "tiny.en": "Yes, they just want me to analyze the results of a strange weather experiment."
+      }
+    },
+    {
+      "member": "050_1.2_berkeley-1942__01-single-retake-r2-b.wav",
+      "archive": "dialogue_1.2-1.3_en_retakes02.zip",
+      "sha256": "b6941e1e2307082a36373ed08d06cebfa5e0f4ea33e1237f307656c39c49382c",
+      "expected": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+      "transcript": "yes they they just want me to analyze the results of a strange weather experiment",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.27,
+          "word": "yes"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.17,
+          "start": 0.72,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.59,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.86,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 2.01,
+          "word": "want"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 2.13,
+          "word": "me"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.58,
+          "start": 2.22,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.06,
+          "start": 2.58,
+          "word": "analyze"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.15,
+          "start": 3.06,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.54,
+          "start": 3.15,
+          "word": "results"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.66,
+          "start": 3.54,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.9,
+          "start": 3.66,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.41,
+          "start": 3.93,
+          "word": "strange"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.68,
+          "start": 4.41,
+          "word": "weather"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.4,
+          "start": 4.68,
+          "word": "experiment"
+        }
+      ],
+      "existing": {
+        "base.en": "Yes, they just want me to analyze the results of a strange weather experiment.",
+        "tiny.en": "Yes, they just want me to analyze the results of a strange weather experiment."
+      }
+    },
+    {
+      "member": "086_2.2_simple-gates-01__04-single-retake-r2-a.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "e2223fd49adc54fadf54a79124f3863aabdc434eab5e646102a034e38ba501ae",
+      "expected": "The cards are made of several Nands wired together to perform a certain operation.",
+      "transcript": "the cards are made of several nan's wired together to perform a certain operation",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.24,
+          "start": 0.09,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.24,
+          "word": "cards"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.69,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.14,
+          "start": 0.78,
+          "word": "made"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.26,
+          "start": 1.14,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.68,
+          "start": 1.26,
+          "word": "several"
+        },
+        {
+          "conf": 0.825084,
+          "end": 2.28,
+          "start": 1.68,
+          "word": "nan's"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.79,
+          "start": 2.28,
+          "word": "wired"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.3,
+          "start": 2.79,
+          "word": "together"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.54,
+          "start": 3.39,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.02,
+          "start": 3.54,
+          "word": "perform"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.08,
+          "start": 4.02,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.53,
+          "start": 4.08,
+          "word": "certain"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.22,
+          "start": 4.53,
+          "word": "operation"
+        }
+      ],
+      "existing": {
+        "base.en": "The cards are made of several nans wired together to perform a certain operation.",
+        "tiny.en": "The cards are made of several nans wired together to perform a certain operation."
+      }
+    },
+    {
+      "member": "086_2.2_simple-gates-01__04-single-retake-r2-b.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "848b10d430a3a9b0799520c9d06081f05c909e2dc6666349ebce8f152db55927",
+      "expected": "The cards are made of several Nands wired together to perform a certain operation.",
+      "transcript": "the cards are made of several nan's wired together to perform a certain operation",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.24,
+          "start": 0.09,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.24,
+          "word": "cards"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.66,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.96,
+          "start": 0.72,
+          "word": "made"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.05,
+          "start": 0.96,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.05,
+          "word": "several"
+        },
+        {
+          "conf": 0.825085,
+          "end": 2.1,
+          "start": 1.5,
+          "word": "nan's"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.61,
+          "start": 2.16,
+          "word": "wired"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.12,
+          "start": 2.61,
+          "word": "together"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.27,
+          "start": 3.12,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.72,
+          "start": 3.27,
+          "word": "perform"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.78,
+          "start": 3.72,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.17,
+          "start": 3.78,
+          "word": "certain"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.86,
+          "start": 4.17,
+          "word": "operation"
+        }
+      ],
+      "existing": {
+        "base.en": "The cards are made of several nans wired together to perform a certain operation.",
+        "tiny.en": "The cards are made of several nans wired together to perform a certain operation."
+      }
+    },
+    {
+      "member": "086_2.2_simple-gates-01__07-single-retake-r2-a.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "c4b131d4405f995d7a2a8a1d6d94ab631349b66612c82035213d37651e120ba4",
+      "expected": "Each card has its own inputs and outputs that connect to the Nands inside.",
+      "transcript": "each card has it's own inputs and outputs that connect to the nan's inside",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.09,
+          "word": "each"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.39,
+          "word": "card"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.08,
+          "start": 0.87,
+          "word": "has"
+        },
+        {
+          "conf": 0.551796,
+          "end": 1.23,
+          "start": 1.08,
+          "word": "it's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.23,
+          "word": "own"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.5,
+          "word": "inputs"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.19,
+          "start": 2.07,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.82,
+          "start": 2.22,
+          "word": "outputs"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.06,
+          "start": 2.91,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.48,
+          "start": 3.06,
+          "word": "connect"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.57,
+          "start": 3.48,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.69,
+          "start": 3.57,
+          "word": "the"
+        },
+        {
+          "conf": 0.825084,
+          "end": 4.11,
+          "start": 3.69,
+          "word": "nan's"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.65,
+          "start": 4.11,
+          "word": "inside"
+        }
+      ],
+      "existing": {
+        "base.en": "Each card has its own inputs and outputs that connect to the nans inside.",
+        "tiny.en": "Each card has its own inputs and outputs that connect to the nans inside."
+      }
+    },
+    {
+      "member": "086_2.2_simple-gates-01__07-single-retake-r2-b.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "d3bfce45c295a0efdc23212a64deaf174611cf03bf79631a6cdd1e6be14e1f1f",
+      "expected": "Each card has its own inputs and outputs that connect to the Nands inside.",
+      "transcript": "each card has it's own inputs and outputs that connect to the nan's inside",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.33,
+          "start": 0.09,
+          "word": "each"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.33,
+          "word": "card"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.96,
+          "start": 0.75,
+          "word": "has"
+        },
+        {
+          "conf": 0.551798,
+          "end": 1.11,
+          "start": 0.96,
+          "word": "it's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 1.11,
+          "word": "own"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.92,
+          "start": 1.32,
+          "word": "inputs"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.16,
+          "start": 1.92,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.7,
+          "start": 2.16,
+          "word": "outputs"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.94,
+          "start": 2.79,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.3,
+          "start": 2.94,
+          "word": "connect"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.39,
+          "start": 3.3,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.48,
+          "start": 3.39,
+          "word": "the"
+        },
+        {
+          "conf": 0.825084,
+          "end": 3.96,
+          "start": 3.48,
+          "word": "nan's"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.5,
+          "start": 3.96,
+          "word": "inside"
+        }
+      ],
+      "existing": {
+        "base.en": "Each card has its own inputs and outputs that connect to the nans inside. //",
+        "tiny.en": "Each card has its own inputs and outputs that connect to the nans inside."
+      }
+    },
+    {
+      "member": "086_2.2_simple-gates-01__08-single-retake-r2-a.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "d02e34e79c43c99dc6592ea7b8a9cd5670ef516800e4fdf5ba5b12bf64f78189",
+      "expected": "You can use as many Nands as you need.",
+      "transcript": "you can use as many nan's as you need",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.27,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.42,
+          "word": "use"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.69,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.84,
+          "word": "many"
+        },
+        {
+          "conf": 0.825085,
+          "end": 1.59,
+          "start": 1.2,
+          "word": "nan's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 1.59,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.83,
+          "start": 1.74,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 1.83,
+          "word": "need"
+        }
+      ],
+      "existing": {
+        "base.en": "You can use as many nans as you need.",
+        "tiny.en": "You can use as many nans as you need."
+      }
+    },
+    {
+      "member": "086_2.2_simple-gates-01__08-single-retake-r2-b.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "7db52dc5898a45de87798933b58b0f7cdd88f67bfb0d9dc1f03d03f29924924d",
+      "expected": "You can use as many Nands as you need.",
+      "transcript": "you can use as many man's as you need",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.27,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.39,
+          "word": "use"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.81,
+          "start": 0.66,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.17,
+          "start": 0.81,
+          "word": "many"
+        },
+        {
+          "conf": 0.780517,
+          "end": 1.8,
+          "start": 1.17,
+          "word": "man's"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.8,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.16,
+          "start": 2.04,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.52,
+          "start": 2.16,
+          "word": "need"
+        }
+      ],
+      "existing": {
+        "base.en": "You can use as many nans as you need.",
+        "tiny.en": "You can use as many nans as you need."
+      }
+    },
+    {
+      "member": "095_2.3_feynman-meeting__03-shared-retake-r2-a.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "1fee6c19bcbcd74f85ff2007ee161ca8b912290db85a8cecc4dc7de3360f4194",
+      "expected": "Maybe I should introduce you two sometime.",
+      "transcript": "maybe i should introduce you to some time",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.09,
+          "word": "maybe"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.42,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.51,
+          "word": "should"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.29,
+          "start": 0.87,
+          "word": "introduce"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.38,
+          "start": 1.29,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.56,
+          "start": 1.38,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.77,
+          "start": 1.56,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.77,
+          "word": "time"
+        }
+      ],
+      "existing": {
+        "base.en": "Maybe I should introduce you to sometime.",
+        "tiny.en": "Maybe I should introduce you to some time."
+      }
+    },
+    {
+      "member": "095_2.3_feynman-meeting__03-shared-retake-r2-b.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "732ede3626fd6b1f49feb33afee8fa567a719bb39edeebce5ca6c7ac28e615c3",
+      "expected": "Maybe I should introduce you two sometime.",
+      "transcript": "maybe i should introduce you to some time",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.09,
+          "word": "maybe"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.39,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.51,
+          "word": "should"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.72,
+          "word": "introduce"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 1.2,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.32,
+          "word": "to"
+        },
+        {
+          "conf": 0.828579,
+          "end": 1.71,
+          "start": 1.5,
+          "word": "some"
+        },
+        {
+          "conf": 0.828579,
+          "end": 1.98,
+          "start": 1.71,
+          "word": "time"
+        }
+      ],
+      "existing": {
+        "base.en": "Maybe I should introduce you to sometime.",
+        "tiny.en": "Maybe I should introduce you to sometime."
+      }
+    },
+    {
+      "member": "104_2.4_vn-done__01-single-retake-r2-a.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "29aae662745d273a4b84cc697200eb2f38514ec3c6e4ef250cb8f338dfe2415f",
+      "expected": "Ahh, you finished everything.",
+      "transcript": "you finished everything",
+      "words": [
+        {
+          "conf": 0.847858,
+          "end": 0.9,
+          "start": 0.72,
+          "word": "you"
+        },
+        {
+          "conf": 0.894236,
+          "end": 1.228782,
+          "start": 0.910208,
+          "word": "finished"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 1.228782,
+          "word": "everything"
+        }
+      ],
+      "existing": {
+        "base.en": "Huh, you finished everything!",
+        "tiny.en": "You finished everything."
+      }
+    },
+    {
+      "member": "104_2.4_vn-done__01-single-retake-r2-b.wav",
+      "archive": "dialogue_2.1-2.4_en_retakes04.zip",
+      "sha256": "22bcb1ae4871e8bc077d989f5523187dc113b31944e5d7a69ab6f805dba683ca",
+      "expected": "Ahh, you finished everything.",
+      "transcript": "ah you finished everything",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.09,
+          "word": "ah"
+        },
+        {
+          "conf": 0.617049,
+          "end": 1.05,
+          "start": 0.9,
+          "word": "you"
+        },
+        {
+          "conf": 0.920582,
+          "end": 1.4092,
+          "start": 1.074959,
+          "word": "finished"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.4092,
+          "word": "everything"
+        }
+      ],
+      "existing": {
+        "base.en": "Ah, you finished everything!",
+        "tiny.en": "Ah, you finished everything!"
+      }
+    },
+    {
+      "member": "119_2.5_workshop-vn__03-single.wav",
+      "archive": "dialogue_2.5_en_part01.zip",
+      "sha256": "1390f1188e33d335f0a21c9638748e9a2110eee5a816c5af45fb437df7353c53",
+      "expected": "I'm going to meet Niels Bohr now.",
+      "transcript": "i'm gonna meet niels bohr now",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.18,
+          "word": "i'm"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.63,
+          "start": 0.39,
+          "word": "gonna"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.63,
+          "word": "meet"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.11,
+          "start": 0.84,
+          "word": "niels"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.35,
+          "start": 1.11,
+          "word": "bohr"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.62,
+          "start": 1.35,
+          "word": "now"
+        }
+      ],
+      "existing": {
+        "base.en": "I'm going to meet Neil's boy now.",
+        "tiny.en": "I'm gonna meet Neil's bore now."
+      }
+    },
+    {
+      "member": "127_2.5_bits-4__04-single.wav",
+      "archive": "dialogue_2.5_en_part02.zip",
+      "sha256": "8e9e28dadce8d4cc75367eabe74f1e94c85309fa63e82ccc1e56586ad42d6227",
+      "expected": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+      "transcript": "but with sixteen bits you can represent sixty four thousand numbers which will do just fine for now",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.36,
+          "start": 0.15,
+          "word": "but"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.36,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.23,
+          "start": 0.54,
+          "word": "sixteen"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.71,
+          "start": 1.23,
+          "word": "bits"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.83,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 2.04,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.79,
+          "start": 2.22,
+          "word": "represent"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.33,
+          "start": 2.79,
+          "word": "sixty"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.63,
+          "start": 3.33,
+          "word": "four"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.2,
+          "start": 3.63,
+          "word": "thousand"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.74,
+          "start": 4.2,
+          "word": "numbers"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.22,
+          "start": 4.92,
+          "word": "which"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.34,
+          "start": 5.22,
+          "word": "will"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.58,
+          "start": 5.34,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.97,
+          "start": 5.58,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.27,
+          "start": 5.97,
+          "word": "fine"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.39,
+          "start": 6.27,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.69,
+          "start": 6.39,
+          "word": "now"
+        }
+      ],
+      "existing": {
+        "base.en": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.",
+        "tiny.en": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now."
+      }
+    },
+    {
+      "member": "119_2.5_workshop-vn__03-single-retake-r2-a.wav",
+      "archive": "dialogue_2.5_en_retakes06.zip",
+      "sha256": "ba3697f6c224d95f94e91fadcf1d56b024d6624512c72cb8f92c50125f75d5fd",
+      "expected": "I'm going to meet Niels Bohr now.",
+      "transcript": "i'm gonna meet niels bohr now",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.09,
+          "word": "i'm"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.54,
+          "word": "gonna"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.08,
+          "start": 0.84,
+          "word": "meet"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.35,
+          "start": 1.08,
+          "word": "niels"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.68,
+          "start": 1.35,
+          "word": "bohr"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.68,
+          "word": "now"
+        }
+      ],
+      "existing": {
+        "base.en": "I'm gonna meet Neil's boy now.",
+        "tiny.en": "I'm gonna meet Neil's bore now."
+      }
+    },
+    {
+      "member": "119_2.5_workshop-vn__03-single-retake-r2-b.wav",
+      "archive": "dialogue_2.5_en_retakes06.zip",
+      "sha256": "bf6150c9f823d502e3a01266b286d2922341bc2eb3b00266ca0a76443711f3e2",
+      "expected": "I'm going to meet Niels Bohr now.",
+      "transcript": "i'm going to meet niels bohr now",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.36,
+          "start": 0.12,
+          "word": "i'm"
+        },
+        {
+          "conf": 0.812265,
+          "end": 0.51,
+          "start": 0.36,
+          "word": "going"
+        },
+        {
+          "conf": 0.812265,
+          "end": 0.57,
+          "start": 0.51,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.57,
+          "word": "meet"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.17,
+          "start": 0.78,
+          "word": "niels"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.17,
+          "word": "bohr"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.83,
+          "start": 1.5,
+          "word": "now"
+        }
+      ],
+      "existing": {
+        "base.en": "I'm gonna meet Neil's boy now.",
+        "tiny.en": "I'm gonna meet Neil's bore now."
+      }
+    },
+    {
+      "member": "127_2.5_bits-4__04-single-retake-r2-a.wav",
+      "archive": "dialogue_2.5_en_retakes06.zip",
+      "sha256": "27cf3e05ee36f543c6861555e9731cb144fddce995ce14abb29c0d3b32c529c7",
+      "expected": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+      "transcript": "but with sixteen bits you can represent sixty four thousand numbers which will do just fine for now",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.33,
+          "start": 0.12,
+          "word": "but"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.33,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.51,
+          "word": "sixteen"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.71,
+          "start": 1.2,
+          "word": "bits"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.86,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.19,
+          "start": 2.04,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.7,
+          "start": 2.19,
+          "word": "represent"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.24,
+          "start": 2.7,
+          "word": "sixty"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.57,
+          "start": 3.24,
+          "word": "four"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.139083,
+          "start": 3.57,
+          "word": "thousand"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.77,
+          "start": 4.17,
+          "word": "numbers"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.28,
+          "start": 4.89,
+          "word": "which"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.43,
+          "start": 5.28,
+          "word": "will"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.58,
+          "start": 5.43,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.79,
+          "start": 5.58,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.0,
+          "start": 5.79,
+          "word": "fine"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.15,
+          "start": 6.0,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.42,
+          "start": 6.15,
+          "word": "now"
+        }
+      ],
+      "existing": {
+        "base.en": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.",
+        "tiny.en": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now."
+      }
+    },
+    {
+      "member": "127_2.5_bits-4__04-single-retake-r2-b.wav",
+      "archive": "dialogue_2.5_en_retakes06.zip",
+      "sha256": "1ef7ac28f728bea9b76c19b0b2449ae7ea67b2d8a8a1ee3b4e50d31b2323f62b",
+      "expected": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+      "transcript": "but with sixteen bits you can represent sixty four thousand numbers which will do just fine for now",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.06,
+          "word": "but"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.27,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.02,
+          "start": 0.42,
+          "word": "sixteen"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.53,
+          "start": 1.02,
+          "word": "bits"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.59,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.86,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.55,
+          "start": 2.01,
+          "word": "represent"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.03,
+          "start": 2.55,
+          "word": "sixty"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.3,
+          "start": 3.03,
+          "word": "four"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.87,
+          "start": 3.3,
+          "word": "thousand"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.38,
+          "start": 3.87,
+          "word": "numbers"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.77,
+          "start": 4.5,
+          "word": "which"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.86,
+          "start": 4.77,
+          "word": "will"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.01,
+          "start": 4.86,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.28,
+          "start": 5.01,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.58,
+          "start": 5.28,
+          "word": "fine"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.7,
+          "start": 5.58,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.91,
+          "start": 5.7,
+          "word": "now"
+        }
+      ],
+      "existing": {
+        "base.en": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.",
+        "tiny.en": "But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now."
+      }
+    },
+    {
+      "member": "136_2.5_farewell__05-single-retake-r2-a.wav",
+      "archive": "dialogue_2.5_en_retakes06.zip",
+      "sha256": "5c7404f80ff9d769d6111d66cdc350d26ad4011ea0a1bc5c75b4449a69ef129c",
+      "expected": "On the other hand, it's hard to judge Niels.",
+      "transcript": "on the other hand it's hard to judge neil's",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.33,
+          "start": 0.09,
+          "word": "on"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.33,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.45,
+          "word": "other"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.69,
+          "word": "hand"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.65,
+          "word": "it's"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.16,
+          "start": 1.86,
+          "word": "hard"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.25,
+          "start": 2.16,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.64,
+          "start": 2.25,
+          "word": "judge"
+        },
+        {
+          "conf": 0.269649,
+          "end": 3.15,
+          "start": 2.67,
+          "word": "neil's"
+        }
+      ],
+      "existing": {
+        "base.en": "On the other hand, it's hard to judge needles.",
+        "tiny.en": "On the other hand, it's hard to judge nails."
+      }
+    },
+    {
+      "member": "136_2.5_farewell__05-single-retake-r2-b.wav",
+      "archive": "dialogue_2.5_en_retakes06.zip",
+      "sha256": "13ba9e6d4e5079a855dbbb284a8aed36006f1a16541e1e1c51ad46ab91aec990",
+      "expected": "On the other hand, it's hard to judge Niels.",
+      "transcript": "on the other hand it's hard to judge nails",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.12,
+          "word": "on"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.3,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.39,
+          "word": "other"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.05,
+          "start": 0.57,
+          "word": "hand"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.71,
+          "start": 1.47,
+          "word": "it's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.98,
+          "start": 1.71,
+          "word": "hard"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.98,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.52,
+          "start": 2.1,
+          "word": "judge"
+        },
+        {
+          "conf": 0.575338,
+          "end": 3.03,
+          "start": 2.52,
+          "word": "nails"
+        }
+      ],
+      "existing": {
+        "base.en": "On the other hand, it's hard to judge nails.",
+        "tiny.en": "On the other hand, it's hard to judge nails."
+      }
+    },
+    {
+      "member": "150_3.1_feedback__02-single-retake-r2-a.wav",
+      "archive": "dialogue_2.6-3.3_en_retakes04.zip",
+      "sha256": "5cb8df249bb2ab5e8b51481b5ee38161e9dd80558842d3a6a07c820a24ea20e7",
+      "expected": "Note, the NANDs in the various components don't react immediately.",
+      "transcript": "note the man's in the various components don't react immediately",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.6,
+          "start": 0.15,
+          "word": "note"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.9,
+          "start": 0.72,
+          "word": "the"
+        },
+        {
+          "conf": 0.54263,
+          "end": 1.56,
+          "start": 0.9,
+          "word": "man's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 1.56,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.83,
+          "start": 1.74,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.19,
+          "start": 1.83,
+          "word": "various"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.91,
+          "start": 2.19,
+          "word": "components"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.24,
+          "start": 3.0,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.66,
+          "start": 3.24,
+          "word": "react"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.32,
+          "start": 3.66,
+          "word": "immediately"
+        }
+      ],
+      "existing": {
+        "base.en": "Note, the nans in the various components don't react immediately.",
+        "tiny.en": "Note, the nans in the various components don't react immediately."
+      }
+    },
+    {
+      "member": "150_3.1_feedback__02-single-retake-r2-b.wav",
+      "archive": "dialogue_2.6-3.3_en_retakes04.zip",
+      "sha256": "eb34fff90ff0a04596a66f7e13a9f00f271d1cb2f03cf5f925206d5854695694",
+      "expected": "Note, the NANDs in the various components don't react immediately.",
+      "transcript": "note the nan's in the various components don't react immediately",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.21,
+          "word": "note"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.93,
+          "start": 0.78,
+          "word": "the"
+        },
+        {
+          "conf": 0.825085,
+          "end": 1.5,
+          "start": 0.93,
+          "word": "nan's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.65,
+          "start": 1.5,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.77,
+          "start": 1.65,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.28,
+          "start": 1.77,
+          "word": "various"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.94,
+          "start": 2.28,
+          "word": "components"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.39,
+          "start": 2.94,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.96,
+          "start": 3.42,
+          "word": "react"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.65,
+          "start": 3.96,
+          "word": "immediately"
+        }
+      ],
+      "existing": {
+        "base.en": "Note, the nans in the various components don't react immediately.",
+        "tiny.en": "Note, the nans in the various components don't react immediately."
+      }
+    },
+    {
+      "member": "314_5.3_you-dont-count__01-single-retake-r2-a.wav",
+      "archive": "dialogue_5.1-5.3_en_retakes04.zip",
+      "sha256": "3a931fcdf6b6d7b312bb8b838d30b09062c095a93744f5fae94fcf37cce73d0b",
+      "expected": "Aha-a, well, you don't count...",
+      "transcript": "her her whoa whoa you don't count",
+      "words": [
+        {
+          "conf": 0.615861,
+          "end": 0.799173,
+          "start": 0.57,
+          "word": "her"
+        },
+        {
+          "conf": 0.956748,
+          "end": 1.11,
+          "start": 0.799173,
+          "word": "her"
+        },
+        {
+          "conf": 0.589783,
+          "end": 1.59,
+          "start": 1.41,
+          "word": "whoa"
+        },
+        {
+          "conf": 0.589783,
+          "end": 1.86,
+          "start": 1.59,
+          "word": "whoa"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.49,
+          "start": 2.13,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.67,
+          "start": 2.49,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.18,
+          "start": 2.67,
+          "word": "count"
+        }
+      ],
+      "existing": {
+        "base.en": "Uh-huh. Well, you don't count.",
+        "tiny.en": "Uh-huh. Well, you don't count."
+      }
+    },
+    {
+      "member": "314_5.3_you-dont-count__01-single-retake-r2-b.wav",
+      "archive": "dialogue_5.1-5.3_en_retakes04.zip",
+      "sha256": "a14ef78afa71d01b0fd75bfb9ef47532489a36312bfafce14b442599298b16e8",
+      "expected": "Aha-a, well, you don't count...",
+      "transcript": "the ha were you don't count",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.9,
+          "start": 0.72,
+          "word": "the"
+        },
+        {
+          "conf": 0.490422,
+          "end": 1.35,
+          "start": 0.9,
+          "word": "ha"
+        },
+        {
+          "conf": 0.440065,
+          "end": 1.98,
+          "start": 1.56,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.73,
+          "start": 2.52,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.94,
+          "start": 2.73,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.33,
+          "start": 2.94,
+          "word": "count"
+        }
+      ],
+      "existing": {
+        "base.en": "Aha! Well, you don't count.",
+        "tiny.en": "Uh-huh. Well, you don't count."
+      }
+    },
+    {
+      "member": "314_5.3_you-dont-count__01-single-retake-r3-a.wav",
+      "archive": "dialogue_5.1-5.3_en_retakes05.zip",
+      "sha256": "adcc95c7f2986c24115e9685f5b7a2615aa5f7c7f9d3dc4b7dc1a77f31aae1be",
+      "expected": "Aha-a, well, you don't count...",
+      "transcript": "oh who have you don't count",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.09,
+          "word": "oh"
+        },
+        {
+          "conf": 0.594602,
+          "end": 0.96,
+          "start": 0.75,
+          "word": "who"
+        },
+        {
+          "conf": 0.594602,
+          "end": 1.11,
+          "start": 0.96,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.74,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 2.01,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.67,
+          "start": 2.22,
+          "word": "count"
+        }
+      ],
+      "existing": {
+        "base.en": "Oh well, you don't count.",
+        "tiny.en": "Oh, well, you don't count."
+      }
+    },
+    {
+      "member": "314_5.3_you-dont-count__01-single-retake-r3-b.wav",
+      "archive": "dialogue_5.1-5.3_en_retakes05.zip",
+      "sha256": "efafd96e6d40419aa821cb673eab7f650619052bb910cf3cefa5c902f115e1db",
+      "expected": "Aha-a, well, you don't count...",
+      "transcript": "well you don't count",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.48,
+          "word": "well"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.71,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.98,
+          "start": 1.86,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.4,
+          "start": 1.98,
+          "word": "count"
+        }
+      ],
+      "existing": {
+        "base.en": "Well, you don't count.",
+        "tiny.en": "Well, you don't count."
+      }
+    },
+    {
+      "member": "ui_nand_003__04-single-retake-r2-a.wav",
+      "archive": "dialogue_nonhuman_en_retakes03.zip",
+      "sha256": "562ab6a9953d05e5ca35dd7d8ca9e3dd19cc0e3c8c5277840cf3f852ac8378a9",
+      "expected": "So my output is high only if And's output would be low in the same state.",
+      "transcript": "so my output is high only if ands output would be low in the same state",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.09,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.6,
+          "start": 0.36,
+          "word": "my"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.96,
+          "start": 0.6,
+          "word": "output"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.11,
+          "start": 0.96,
+          "word": "is"
+        },
+        {
+          "conf": 0.709799,
+          "end": 1.56,
+          "start": 1.11,
+          "word": "high"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.65,
+          "word": "only"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.25,
+          "start": 2.07,
+          "word": "if"
+        },
+        {
+          "conf": 0.864847,
+          "end": 2.73,
+          "start": 2.28,
+          "word": "ands"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.18,
+          "start": 2.73,
+          "word": "output"
+        },
+        {
+          "conf": 0.908545,
+          "end": 3.328641,
+          "start": 3.18,
+          "word": "would"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.48,
+          "start": 3.328641,
+          "word": "be"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.99,
+          "start": 3.48,
+          "word": "low"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.11,
+          "start": 3.99,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.17,
+          "start": 4.11,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.44,
+          "start": 4.17,
+          "word": "same"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.8,
+          "start": 4.44,
+          "word": "state"
+        }
+      ],
+      "existing": {
+        "base.en": "So my output is high, only if Ann's output would be low in the same state.",
+        "tiny.en": "So my output is high, only if Anne's output would be low in the same state."
+      }
+    },
+    {
+      "member": "ui_nand_003__04-single-retake-r2-b.wav",
+      "archive": "dialogue_nonhuman_en_retakes03.zip",
+      "sha256": "2a1573e62a9fb39e0b370e22ef4bf6e66ae043c8021d26319cddc9dfdc25b48f",
+      "expected": "So my output is high only if And's output would be low in the same state.",
+      "transcript": "so my output is high only of and output would be low in the same state",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.06,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.754523,
+          "start": 0.45,
+          "word": "my"
+        },
+        {
+          "conf": 0.708153,
+          "end": 1.08,
+          "start": 0.754523,
+          "word": "output"
+        },
+        {
+          "conf": 0.708153,
+          "end": 1.2,
+          "start": 1.08,
+          "word": "is"
+        },
+        {
+          "conf": 0.683237,
+          "end": 1.62,
+          "start": 1.2,
+          "word": "high"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.68,
+          "word": "only"
+        },
+        {
+          "conf": 0.679785,
+          "end": 2.19,
+          "start": 2.04,
+          "word": "of"
+        },
+        {
+          "conf": 0.255275,
+          "end": 2.58,
+          "start": 2.22,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.06,
+          "start": 2.58,
+          "word": "output"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.24,
+          "start": 3.06,
+          "word": "would"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.36,
+          "start": 3.24,
+          "word": "be"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.84,
+          "start": 3.36,
+          "word": "low"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.02,
+          "start": 3.87,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.08,
+          "start": 4.02,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.29,
+          "start": 4.08,
+          "word": "same"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.59,
+          "start": 4.29,
+          "word": "state"
+        }
+      ],
+      "existing": {
+        "base.en": "So, my output is high only if Ann's output would be low in the same state.",
+        "tiny.en": "So my output is high, only if Ant output would be low in the same state."
+      }
+    },
+    {
+      "member": "ui_nand_003__04-single-retake-r3-a.wav",
+      "archive": "dialogue_nonhuman_en_retakes04.zip",
+      "sha256": "b4ea3a6c1c3f58aa0488cf23b8e29e9e0f77731a55585bd08b3e1f6373a10cd0",
+      "expected": "So my output is high only if And's output would be low in the same state.",
+      "transcript": "so my output is high only if ands output would be low in the same state",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.15,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.692579,
+          "start": 0.42,
+          "word": "my"
+        },
+        {
+          "conf": 0.857912,
+          "end": 1.11,
+          "start": 0.692579,
+          "word": "output"
+        },
+        {
+          "conf": 0.83802,
+          "end": 1.2,
+          "start": 1.11,
+          "word": "is"
+        },
+        {
+          "conf": 0.756747,
+          "end": 1.62,
+          "start": 1.2,
+          "word": "high"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.31,
+          "start": 1.83,
+          "word": "only"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.52,
+          "start": 2.31,
+          "word": "if"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.91,
+          "start": 2.55,
+          "word": "ands"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.3,
+          "start": 2.91,
+          "word": "output"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.45,
+          "start": 3.3,
+          "word": "would"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.6,
+          "start": 3.45,
+          "word": "be"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.29,
+          "start": 3.6,
+          "word": "low"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.47,
+          "start": 4.32,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.56,
+          "start": 4.47,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.77,
+          "start": 4.56,
+          "word": "same"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.22,
+          "start": 4.77,
+          "word": "state"
+        }
+      ],
+      "existing": {
+        "base.en": "So my output is high, only if Ann's output would be low in the same state.",
+        "tiny.en": "So my output is high only if ads output would be low in the same state."
+      }
+    },
+    {
+      "member": "ui_nand_003__04-single-retake-r3-b.wav",
+      "archive": "dialogue_nonhuman_en_retakes04.zip",
+      "sha256": "9efa519bb46937f8d5c1633b17ece4e428fa1d4c27ee759e9e4eda0e1b90c1e7",
+      "expected": "So my output is high only if And's output would be low in the same state.",
+      "transcript": "so my output is high only if ands output will be low in the same state",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.06,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.42,
+          "word": "my"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.05,
+          "start": 0.66,
+          "word": "output"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.17,
+          "start": 1.05,
+          "word": "is"
+        },
+        {
+          "conf": 0.709173,
+          "end": 1.5,
+          "start": 1.17,
+          "word": "high"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.98,
+          "start": 1.56,
+          "word": "only"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 1.98,
+          "word": "if"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.55,
+          "start": 2.16,
+          "word": "ands"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.97,
+          "start": 2.55,
+          "word": "output"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.09,
+          "start": 2.97,
+          "word": "will"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.24,
+          "start": 3.09,
+          "word": "be"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.81,
+          "start": 3.24,
+          "word": "low"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.99,
+          "start": 3.84,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.08,
+          "start": 3.99,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.29,
+          "start": 4.08,
+          "word": "same"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.65,
+          "start": 4.29,
+          "word": "state"
+        }
+      ],
+      "existing": {
+        "base.en": "So my output is high only if Ann's output would be low in the same state.",
+        "tiny.en": "So my output is high only if and output would be low in the same state."
+      }
+    },
+    {
+      "member": "supplement_004__01-single.wav",
+      "archive": "narrator_en_part01.zip",
+      "sha256": "761c6f781b0c0146c5706b6d6bcca9084fa52129b65dbf704764bb49825f78c5",
+      "expected": "You can use halfAdder.",
+      "transcript": "you can use half adder",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.27,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.42,
+          "word": "use"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.055116,
+          "start": 0.69,
+          "word": "half"
+        },
+        {
+          "conf": 0.350955,
+          "end": 1.44,
+          "start": 1.055116,
+          "word": "adder"
+        }
+      ],
+      "existing": {
+        "base.en": "You can use half-atter.",
+        "tiny.en": "You can use half adder."
+      }
+    },
+    {
+      "member": "hints-2_038__01-single.wav",
+      "archive": "narrator_en_part04.zip",
+      "sha256": "a1a37349d0822b44a2cbb154c242e2901ff25b4e3c21e4c3cfd68bdc0264fd4c",
+      "expected": "I'll do the addition for the next digit: a fullAdder that adds the next two digits with the previous carry, and I'll send its sum to the next digit of the sum bus.",
+      "transcript": "i'll do the addition for the next digit a full adder that adds the next two digits with the previous carry and also ended some to the next digit of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.33,
+          "start": 0.09,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.33,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.51,
+          "word": "the"
+        },
+        {
+          "conf": 0.586899,
+          "end": 1.11,
+          "start": 0.66,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.23,
+          "start": 1.11,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.35,
+          "start": 1.23,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.65,
+          "start": 1.35,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.65,
+          "word": "digit"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.64,
+          "start": 2.52,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.0,
+          "start": 2.64,
+          "word": "full"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.45,
+          "start": 3.0,
+          "word": "adder"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.78,
+          "start": 3.54,
+          "word": "that"
+        },
+        {
+          "conf": 0.798364,
+          "end": 4.08,
+          "start": 3.78,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.17,
+          "start": 4.08,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.47,
+          "start": 4.17,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.65,
+          "start": 4.47,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.13,
+          "start": 4.65,
+          "word": "digits"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.34,
+          "start": 5.13,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.43,
+          "start": 5.34,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.85,
+          "start": 5.43,
+          "word": "previous"
+        },
+        {
+          "conf": 0.624856,
+          "end": 6.3,
+          "start": 5.85,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.81,
+          "start": 6.63,
+          "word": "and"
+        },
+        {
+          "conf": 0.891275,
+          "end": 7.08,
+          "start": 6.81,
+          "word": "also"
+        },
+        {
+          "conf": 0.543391,
+          "end": 7.32,
+          "start": 7.08,
+          "word": "ended"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.68,
+          "start": 7.32,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.86,
+          "start": 7.68,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.98,
+          "start": 7.86,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.28,
+          "start": 7.98,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.64,
+          "start": 8.28,
+          "word": "digit"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.82,
+          "start": 8.67,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.91,
+          "start": 8.82,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.21,
+          "start": 8.91,
+          "word": "some"
+        },
+        {
+          "conf": 0.792319,
+          "end": 9.6,
+          "start": 9.21,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next digit, a full adder that adds the next two digits with the previous carry, and I'll send it some to the next digit of the sumbus.",
+        "tiny.en": "I'll do the addition for the next digit, a full adder that adds the next two digits with the previous carry and also ended some to the next digit of the sum bus."
+      }
+    },
+    {
+      "member": "hints-3_008__01-single.wav",
+      "archive": "narrator_en_part05.zip",
+      "sha256": "864cbe114572e7c25b51f7d65a29af0cbb3f1033488878eef66dba4e1e137f32",
+      "expected": "I'll do the addition for the next group: an Add4 that adds the next two groups with the previous carry, and I'll send its sum to the next group of the sum bus.",
+      "transcript": "i'll do the addition for the next group and ad for that adds the next two groups with the previous carry and i'll send it some to the next group of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.09,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.3,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.63,
+          "start": 0.45,
+          "word": "the"
+        },
+        {
+          "conf": 0.586899,
+          "end": 1.08,
+          "start": 0.63,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 1.08,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 1.2,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.71,
+          "start": 1.32,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 1.71,
+          "word": "group"
+        },
+        {
+          "conf": 0.56384,
+          "end": 2.49,
+          "start": 2.31,
+          "word": "and"
+        },
+        {
+          "conf": 0.824566,
+          "end": 2.79,
+          "start": 2.49,
+          "word": "ad"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.24,
+          "start": 2.79,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.42,
+          "start": 3.24,
+          "word": "that"
+        },
+        {
+          "conf": 0.798448,
+          "end": 3.75,
+          "start": 3.42,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.87,
+          "start": 3.75,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.26,
+          "start": 3.87,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.47,
+          "start": 4.26,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.92,
+          "start": 4.47,
+          "word": "groups"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.07,
+          "start": 4.92,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.16,
+          "start": 5.07,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.67,
+          "start": 5.16,
+          "word": "previous"
+        },
+        {
+          "conf": 0.624923,
+          "end": 6.09,
+          "start": 5.67,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.72,
+          "start": 6.48,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.84,
+          "start": 6.72,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.14,
+          "start": 6.84,
+          "word": "send"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.35,
+          "start": 7.17,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.71,
+          "start": 7.35,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.83,
+          "start": 7.71,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.95,
+          "start": 7.83,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.28,
+          "start": 7.95,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.61,
+          "start": 8.28,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.76,
+          "start": 8.64,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.88,
+          "start": 8.76,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.18,
+          "start": 8.88,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.57,
+          "start": 9.18,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next group and add four that adds the next two groups with the previous carry. And I'll send its sum to the next group of the sumbus.",
+        "tiny.en": "I'll do the addition for the next group and add four that adds the next two groups with the previous carry. And I'll send it some to the next group of the some bus."
+      }
+    },
+    {
+      "member": "hints-3_014__02-single.wav",
+      "archive": "narrator_en_part05.zip",
+      "sha256": "4a33f8a7cedcf2abd486b890ee591ff98da007d707c3ccf48abde81ef960e02a",
+      "expected": "That way the combined side is a 16-bit-wide bus that represents exactly 0001.",
+      "transcript": "that way the combined side is a sixteen bit wide bus that represents exactly zero zero zero one",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.0,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.3,
+          "word": "way"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.72,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.38,
+          "start": 0.84,
+          "word": "combined"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.38,
+          "word": "side"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.89,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 2.07,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.76,
+          "start": 2.13,
+          "word": "sixteen"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.0,
+          "start": 2.76,
+          "word": "bit"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.27,
+          "start": 3.0,
+          "word": "wide"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.78,
+          "start": 3.27,
+          "word": "bus"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.02,
+          "start": 3.81,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.62,
+          "start": 4.02,
+          "word": "represents"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.37,
+          "start": 4.65,
+          "word": "exactly"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.09,
+          "start": 5.67,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.54,
+          "start": 6.09,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.87,
+          "start": 6.57,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.23,
+          "start": 6.87,
+          "word": "one"
+        }
+      ],
+      "existing": {
+        "base.en": "That way, the combined side is a 16-bit wide bus that represents exactly 0001.",
+        "tiny.en": "That way, the combined side is a 16-bit wide bus that represents exactly 0001."
+      }
+    },
+    {
+      "member": "hints-4_011__01-single.wav",
+      "archive": "narrator_en_part06.zip",
+      "sha256": "f15649eeb4a72cf15d306f27353caf076a07a41af08eb70e6cd0a5cc54552cbd",
+      "expected": "For that you'll need to set A to the address of In0.",
+      "transcript": "for that you'll need to set a to the address of in zero",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.27,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.87,
+          "start": 0.69,
+          "word": "you'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.08,
+          "start": 0.87,
+          "word": "need"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 1.08,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.59,
+          "start": 1.2,
+          "word": "set"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.68,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.28,
+          "start": 2.07,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.43,
+          "start": 2.28,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.03,
+          "start": 2.43,
+          "word": "address"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.36,
+          "start": 3.09,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.72,
+          "start": 3.42,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.2,
+          "start": 3.72,
+          "word": "zero"
+        }
+      ],
+      "existing": {
+        "base.en": "For that, you'll need to set A to the address of N0.",
+        "tiny.en": "For that, you'll need to set A to the address of N0."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single.wav",
+      "archive": "narrator_en_part10.zip",
+      "sha256": "eb9e3654be59469267ba271b2e075ac9c51c6aeb7819340daf00c63823ee6648",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of nan's",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.21,
+          "word": "that's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 0.6,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.47,
+          "start": 1.32,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.89,
+          "start": 1.47,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.95,
+          "start": 1.89,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.34,
+          "start": 1.95,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.43,
+          "start": 2.34,
+          "word": "of"
+        },
+        {
+          "conf": 0.825085,
+          "end": 2.94,
+          "start": 2.43,
+          "word": "nan's"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of nans.",
+        "tiny.en": "That's tedious and wastes a lot of nans."
+      }
+    },
+    {
+      "member": "supplement_004__01-single-retake-a.wav",
+      "archive": "narrator_en_retakes01.zip",
+      "sha256": "5e05d99937b2070e6bd6728a878022f34697b3d00c3ed49a42d5b698f18b4d8b",
+      "expected": "You can use halfAdder.",
+      "transcript": "you can use half hours",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.27,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.42,
+          "word": "use"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.93,
+          "start": 0.66,
+          "word": "half"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 0.93,
+          "word": "hours"
+        }
+      ],
+      "existing": {
+        "base.en": "You can use half-outers.",
+        "tiny.en": "You can use half adders."
+      }
+    },
+    {
+      "member": "supplement_004__01-single-retake-b.wav",
+      "archive": "narrator_en_retakes01.zip",
+      "sha256": "cb9e12105dcf2c29b2b3e3d92e55e8597be99f59fbcad6dd482dd5f736efba08",
+      "expected": "You can use halfAdder.",
+      "transcript": "you can use half outer",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.24,
+          "start": 0.06,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.24,
+          "word": "can"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.63,
+          "start": 0.39,
+          "word": "use"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.99,
+          "start": 0.63,
+          "word": "half"
+        },
+        {
+          "conf": 0.816257,
+          "end": 1.41,
+          "start": 0.99,
+          "word": "outer"
+        }
+      ],
+      "existing": {
+        "base.en": "You can use half batter.",
+        "tiny.en": "You can use half batter."
+      }
+    },
+    {
+      "member": "hints-2_038__01-single-retake-a.wav",
+      "archive": "narrator_en_retakes02.zip",
+      "sha256": "8c64a528b1d0c4c85ac513cfcb322ad4f50e052f9556161ba227ed9b15755cbb",
+      "expected": "I'll do the addition for the next digit: a fullAdder that adds the next two digits with the previous carry, and I'll send its sum to the next digit of the sum bus.",
+      "transcript": "i'll do the addition for the next digit a full outer that adds the next two digits with the previous carry and i'll send it some to the next digit of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.27,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.6,
+          "start": 0.45,
+          "word": "the"
+        },
+        {
+          "conf": 0.5869,
+          "end": 1.14,
+          "start": 0.6,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.29,
+          "start": 1.14,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 1.29,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.77,
+          "start": 1.41,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.28,
+          "start": 1.77,
+          "word": "digit"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.76,
+          "start": 2.67,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.15,
+          "start": 2.76,
+          "word": "full"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.6,
+          "start": 3.18,
+          "word": "outer"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.84,
+          "start": 3.6,
+          "word": "that"
+        },
+        {
+          "conf": 0.798391,
+          "end": 4.23,
+          "start": 3.87,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.35,
+          "start": 4.23,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.68,
+          "start": 4.35,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.86,
+          "start": 4.68,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.43,
+          "start": 4.86,
+          "word": "digits"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.7,
+          "start": 5.46,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.79,
+          "start": 5.7,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.33,
+          "start": 5.79,
+          "word": "previous"
+        },
+        {
+          "conf": 0.62531,
+          "end": 6.78,
+          "start": 6.33,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.44,
+          "start": 7.26,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.53,
+          "start": 7.44,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.89,
+          "start": 7.53,
+          "word": "send"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.07,
+          "start": 7.92,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.49,
+          "start": 8.07,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.76,
+          "start": 8.58,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.85,
+          "start": 8.76,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.21,
+          "start": 8.85,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.66,
+          "start": 9.21,
+          "word": "digit"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.9,
+          "start": 9.72,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.99,
+          "start": 9.9,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.26,
+          "start": 9.99,
+          "word": "some"
+        },
+        {
+          "conf": 0.820676,
+          "end": 10.68,
+          "start": 10.26,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next digit, a full adder that adds the next two digits with the previous carry, and I'll send it some to the next digit of the sumbus.",
+        "tiny.en": "I'll do the addition for the next digit, a full adder that adds the next two digits with the previous carry, and I'll send it some to the next digit of the sun bus."
+      }
+    },
+    {
+      "member": "hints-3_008__01-single-retake-a.wav",
+      "archive": "narrator_en_retakes03.zip",
+      "sha256": "98e64b82a228e4798c19277699854c663999818fd9276ed5fe8f953e9b22248b",
+      "expected": "I'll do the addition for the next group: an Add4 that adds the next two groups with the previous carry, and I'll send its sum to the next group of the sum bus.",
+      "transcript": "i'll do the addition for the next group an ad for that adds the next two groups with the previous carry and i'll send it some to the next group of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.24,
+          "start": 0.09,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.24,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.42,
+          "word": "the"
+        },
+        {
+          "conf": 0.586899,
+          "end": 1.14,
+          "start": 0.57,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 1.17,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 1.32,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.71,
+          "start": 1.41,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.71,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.55,
+          "start": 2.31,
+          "word": "an"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.91,
+          "start": 2.61,
+          "word": "ad"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.36,
+          "start": 2.91,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.93,
+          "start": 3.72,
+          "word": "that"
+        },
+        {
+          "conf": 0.798527,
+          "end": 4.32,
+          "start": 3.93,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.41,
+          "start": 4.32,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.77,
+          "start": 4.41,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.98,
+          "start": 4.77,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.43,
+          "start": 4.98,
+          "word": "groups"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.7,
+          "start": 5.46,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.79,
+          "start": 5.7,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.27,
+          "start": 5.79,
+          "word": "previous"
+        },
+        {
+          "conf": 0.624684,
+          "end": 6.72,
+          "start": 6.27,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.29,
+          "start": 7.02,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.47,
+          "start": 7.32,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.77,
+          "start": 7.47,
+          "word": "send"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.95,
+          "start": 7.77,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.34,
+          "start": 7.95,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.49,
+          "start": 8.34,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.58,
+          "start": 8.49,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.97,
+          "start": 8.58,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.27,
+          "start": 8.97,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.45,
+          "start": 9.3,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.54,
+          "start": 9.45,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.81,
+          "start": 9.54,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.2,
+          "start": 9.81,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next group and add 4 that adds the next two groups with the previous carry. And I'll send it some to the next group of the sombus.",
+        "tiny.en": "I'll do the addition for the next group and add four that adds the next two groups with the previous carry. And I'll send it some to the next group of the sun bus."
+      }
+    },
+    {
+      "member": "hints-3_014__02-single-retake-a.wav",
+      "archive": "narrator_en_retakes03.zip",
+      "sha256": "fad3f9357074cbc233f5022899dcb60be37d840fedb1499fe59a68843ee48c29",
+      "expected": "That way the combined side is a 16-bit-wide bus that represents exactly 0001.",
+      "transcript": "that way the combined side is a sixteen bit wide bus that represents exactly zero zero zero one",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.18,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.81,
+          "start": 0.48,
+          "word": "way"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.11,
+          "start": 0.99,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.68,
+          "start": 1.11,
+          "word": "combined"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.71,
+          "word": "side"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.31,
+          "start": 2.13,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.34,
+          "start": 2.31,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.21,
+          "start": 2.34,
+          "word": "sixteen"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.45,
+          "start": 3.21,
+          "word": "bit"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.81,
+          "start": 3.45,
+          "word": "wide"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.23,
+          "start": 3.81,
+          "word": "bus"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.56,
+          "start": 4.35,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.16,
+          "start": 4.56,
+          "word": "represents"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.0,
+          "start": 5.16,
+          "word": "exactly"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.72,
+          "start": 6.18,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.26,
+          "start": 6.75,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.77,
+          "start": 7.35,
+          "word": "zero"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.1,
+          "start": 7.77,
+          "word": "one"
+        }
+      ],
+      "existing": {
+        "base.en": "That way, the combined side is a 16-bit wide bus that represents exactly 0001.",
+        "tiny.en": "That way, the combined side is a 16-bit wide bus that represents exactly 0001."
+      }
+    },
+    {
+      "member": "hints-4_011__01-single-retake-a.wav",
+      "archive": "narrator_en_retakes03.zip",
+      "sha256": "a200bf26cd40a6d75f1399ae4f3160517924c7dca98af479b5fbc3a5a107cbd2",
+      "expected": "For that you'll need to set A to the address of In0.",
+      "transcript": "for that you'll need to set a to the address of in zero",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.27,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.93,
+          "start": 0.75,
+          "word": "you'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.93,
+          "word": "need"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.29,
+          "start": 1.2,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.56,
+          "start": 1.29,
+          "word": "set"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.07,
+          "start": 1.65,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.31,
+          "start": 2.16,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.46,
+          "start": 2.31,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.06,
+          "start": 2.46,
+          "word": "address"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.3,
+          "start": 3.09,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.66,
+          "start": 3.36,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.17,
+          "start": 3.66,
+          "word": "zero"
+        }
+      ],
+      "existing": {
+        "base.en": "For that, you'll need to set A to the address of N0.",
+        "tiny.en": "For that, you'll need to set A to the address of N0."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single-retake-a.wav",
+      "archive": "narrator_en_retakes05.zip",
+      "sha256": "5f746e6d79cc8df624c07d0cc25f590cc6f862053134f7dfedbcb6ae75a5e587",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of nan's",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.09,
+          "word": "that's"
+        },
+        {
+          "conf": 0.773422,
+          "end": 1.29,
+          "start": 0.51,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.53,
+          "start": 1.38,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.92,
+          "start": 1.53,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.92,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.4,
+          "start": 2.01,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.49,
+          "start": 2.4,
+          "word": "of"
+        },
+        {
+          "conf": 0.275396,
+          "end": 3.03,
+          "start": 2.49,
+          "word": "nan's"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of nans.",
+        "tiny.en": "That's tedious and wastes a lot of nans."
+      }
+    },
+    {
+      "member": "hints-3_008__01-single-retake-r2-a.wav",
+      "archive": "narrator_en_retakes06.zip",
+      "sha256": "247cec7ab6b2b9a0402366aba45146d96ae3853ce9cc136e5e37129ba0b92618",
+      "expected": "I'll do the addition for the next group: an Add4 that adds the next two groups with the previous carry, and I'll send its sum to the next group of the sum bus.",
+      "transcript": "i'll do the addition for the next group an ad for that adds the next two groups with the previous carry and i'll send it some to the next group of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.18,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.39,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.54,
+          "word": "the"
+        },
+        {
+          "conf": 0.586899,
+          "end": 1.17,
+          "start": 0.69,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.29,
+          "start": 1.17,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 1.29,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.65,
+          "start": 1.41,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.98,
+          "start": 1.65,
+          "word": "group"
+        },
+        {
+          "conf": 0.554295,
+          "end": 2.605922,
+          "start": 2.4,
+          "word": "an"
+        },
+        {
+          "conf": 0.861306,
+          "end": 2.94,
+          "start": 2.605922,
+          "word": "ad"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.57,
+          "start": 2.94,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.84,
+          "start": 3.66,
+          "word": "that"
+        },
+        {
+          "conf": 0.798325,
+          "end": 4.14,
+          "start": 3.84,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.26,
+          "start": 4.14,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.65,
+          "start": 4.26,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.83,
+          "start": 4.65,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.25,
+          "start": 4.83,
+          "word": "groups"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.49,
+          "start": 5.25,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.61,
+          "start": 5.49,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.03,
+          "start": 5.61,
+          "word": "previous"
+        },
+        {
+          "conf": 0.625372,
+          "end": 6.48,
+          "start": 6.03,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.2,
+          "start": 6.99,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.35,
+          "start": 7.23,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.68,
+          "start": 7.35,
+          "word": "send"
+        },
+        {
+          "conf": 0.835093,
+          "end": 7.89,
+          "start": 7.71,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.31,
+          "start": 7.899894,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.43,
+          "start": 8.31,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.55,
+          "start": 8.43,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.85,
+          "start": 8.55,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.21,
+          "start": 8.85,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.39,
+          "start": 9.24,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.48,
+          "start": 9.39,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.75,
+          "start": 9.48,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.14,
+          "start": 9.75,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next group and add 4 that adds the next two groups with the previous carry. And I'll send it some to the next group of the sumbus.",
+        "tiny.en": "I'll do the addition for the next group, and add four that adds the next two groups with the previous carry. And I'll send it some to the next group of the somebas."
+      }
+    },
+    {
+      "member": "hints-3_008__01-single-retake-r2-b.wav",
+      "archive": "narrator_en_retakes06.zip",
+      "sha256": "d7cf7161af339a238c5af10405eaf7a2f1ca4551596b30013dee97bcf9e891f4",
+      "expected": "I'll do the addition for the next group: an Add4 that adds the next two groups with the previous carry, and I'll send its sum to the next group of the sum bus.",
+      "transcript": "i'll do the addition for the next group an ad for that adds the next two groups with the previous carry and i'll send it some to the next group of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.09,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.3,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.48,
+          "word": "the"
+        },
+        {
+          "conf": 0.586899,
+          "end": 1.26,
+          "start": 0.66,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 1.26,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.41,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.95,
+          "start": 1.5,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.31,
+          "start": 1.95,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.09,
+          "start": 2.76,
+          "word": "an"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.54,
+          "start": 3.24,
+          "word": "ad"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.05,
+          "start": 3.54,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.5,
+          "start": 4.26,
+          "word": "that"
+        },
+        {
+          "conf": 0.798267,
+          "end": 4.86,
+          "start": 4.53,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.95,
+          "start": 4.86,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.34,
+          "start": 4.95,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.55,
+          "start": 5.34,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.0,
+          "start": 5.55,
+          "word": "groups"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.21,
+          "start": 6.03,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.27,
+          "start": 6.21,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.75,
+          "start": 6.27,
+          "word": "previous"
+        },
+        {
+          "conf": 0.625128,
+          "end": 7.17,
+          "start": 6.75,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.77,
+          "start": 7.59,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.86,
+          "start": 7.77,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.16,
+          "start": 7.86,
+          "word": "send"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.4,
+          "start": 8.19,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.82,
+          "start": 8.4,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.09,
+          "start": 8.91,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.21,
+          "start": 9.09,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.57,
+          "start": 9.21,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.9,
+          "start": 9.57,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.08,
+          "start": 9.93,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.17,
+          "start": 10.08,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.44,
+          "start": 10.17,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.83,
+          "start": 10.44,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next group and add 4 that adds the next 2 groups with the previous carry and I'll send its sum to the next group of the sumbus.",
+        "tiny.en": "I'll do the addition for the next group, and add four that adds the next two groups with the previous carry, and I'll send it some to the next group of the somebus."
+      }
+    },
+    {
+      "member": "hints-4_011__01-single-retake-r2-a.wav",
+      "archive": "narrator_en_retakes06.zip",
+      "sha256": "7a09bf3354721c1d789214f81d4e4ecbefd5df3eeb060da58043a5d5ff827ae4",
+      "expected": "For that you'll need to set A to the address of In0.",
+      "transcript": "for that the only to set a to the address of in zero",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.24,
+          "start": 0.09,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.24,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.9,
+          "start": 0.81,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.11,
+          "start": 0.9,
+          "word": "only"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.26,
+          "start": 1.11,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.53,
+          "start": 1.26,
+          "word": "set"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.95,
+          "start": 1.59,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.13,
+          "start": 1.95,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.28,
+          "start": 2.13,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.85,
+          "start": 2.28,
+          "word": "address"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.15,
+          "start": 2.88,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.39,
+          "start": 3.21,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.9,
+          "start": 3.39,
+          "word": "zero"
+        }
+      ],
+      "existing": {
+        "base.en": "For that, you'll need to set A to the address of N0.",
+        "tiny.en": "For that, you'll need to set A to the address of N0."
+      }
+    },
+    {
+      "member": "hints-4_011__01-single-retake-r2-b.wav",
+      "archive": "narrator_en_retakes06.zip",
+      "sha256": "ba182c6f956fc256027f85ca2552498c2a148defd9216779c696995d44a0e3c2",
+      "expected": "For that you'll need to set A to the address of In0.",
+      "transcript": "for that you'll need to set a to the address of in zero",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.09,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.3,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.96,
+          "start": 0.75,
+          "word": "you'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.96,
+          "word": "need"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.29,
+          "start": 1.2,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.59,
+          "start": 1.29,
+          "word": "set"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 1.68,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.37,
+          "start": 2.22,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.49,
+          "start": 2.37,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.03,
+          "start": 2.49,
+          "word": "address"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.24,
+          "start": 3.06,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.69,
+          "start": 3.33,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.26,
+          "start": 3.75,
+          "word": "zero"
+        }
+      ],
+      "existing": {
+        "base.en": "For that, you'll need to set A to the address of N0.",
+        "tiny.en": "For that, you'll need to set A to the address of N0."
+      }
+    },
+    {
+      "member": "hints-3_008__01-single-retake-r3-a.wav",
+      "archive": "narrator_en_retakes10.zip",
+      "sha256": "e579cd77c998983b65333754772a65cb703f4daeaf7878a54bfa098b0cf9784d",
+      "expected": "I'll do the addition for the next group: an Add4 that adds the next two groups with the previous carry, and I'll send its sum to the next group of the sum bus.",
+      "transcript": "i'll do the addition for the next group and ad for that adds the next two groups with the previous carry and i'll send it some to the next group of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.09,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.45,
+          "start": 0.3,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.45,
+          "word": "the"
+        },
+        {
+          "conf": 0.586899,
+          "end": 1.11,
+          "start": 0.57,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.26,
+          "start": 1.11,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.35,
+          "start": 1.26,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.65,
+          "start": 1.35,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.65,
+          "word": "group"
+        },
+        {
+          "conf": 0.616779,
+          "end": 2.52,
+          "start": 2.34,
+          "word": "and"
+        },
+        {
+          "conf": 0.807994,
+          "end": 2.82,
+          "start": 2.534229,
+          "word": "ad"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.24,
+          "start": 2.82,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.42,
+          "start": 3.24,
+          "word": "that"
+        },
+        {
+          "conf": 0.798232,
+          "end": 3.75,
+          "start": 3.45,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.84,
+          "start": 3.75,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.2,
+          "start": 3.84,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.44,
+          "start": 4.2,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.83,
+          "start": 4.44,
+          "word": "groups"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.07,
+          "start": 4.86,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.16,
+          "start": 5.07,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.73,
+          "start": 5.16,
+          "word": "previous"
+        },
+        {
+          "conf": 0.625297,
+          "end": 6.15,
+          "start": 5.73,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.81,
+          "start": 6.63,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.93,
+          "start": 6.81,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.23,
+          "start": 6.93,
+          "word": "send"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.35,
+          "start": 7.23,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.83,
+          "start": 7.35,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.01,
+          "start": 7.86,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.13,
+          "start": 8.01,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.46,
+          "start": 8.13,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.76,
+          "start": 8.46,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.88,
+          "start": 8.76,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.97,
+          "start": 8.88,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.18,
+          "start": 8.97,
+          "word": "some"
+        },
+        {
+          "conf": 0.535983,
+          "end": 9.6,
+          "start": 9.18,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next group, and add four that adds the next two groups with the previous carry. And I'll send it some to the next group of the sumbus.",
+        "tiny.en": "I'll do the addition for the next group and add four that adds the next two groups with the previous carry. And I'll send it some to the next group of the some bus."
+      }
+    },
+    {
+      "member": "hints-3_008__01-single-retake-r3-b.wav",
+      "archive": "narrator_en_retakes10.zip",
+      "sha256": "c1229827b6aa3e351a746c91392ba6c81b1cdc7f46edbb962dc8a78fadf15d58",
+      "expected": "I'll do the addition for the next group: an Add4 that adds the next two groups with the previous carry, and I'll send its sum to the next group of the sum bus.",
+      "transcript": "i'll do the addition for the next group and ad for that adds the next two groups with the previous carry and i'll send it some to the next group of the some bus",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.09,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.27,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.42,
+          "word": "the"
+        },
+        {
+          "conf": 0.586899,
+          "end": 1.02,
+          "start": 0.57,
+          "word": "addition"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.17,
+          "start": 1.02,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.26,
+          "start": 1.17,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.53,
+          "start": 1.26,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.92,
+          "start": 1.53,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.52,
+          "start": 2.31,
+          "word": "and"
+        },
+        {
+          "conf": 0.688865,
+          "end": 2.85,
+          "start": 2.52,
+          "word": "ad"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.42,
+          "start": 2.85,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.69,
+          "start": 3.48,
+          "word": "that"
+        },
+        {
+          "conf": 0.798254,
+          "end": 3.93,
+          "start": 3.69,
+          "word": "adds"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.02,
+          "start": 3.93,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.26,
+          "start": 4.02,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.5,
+          "start": 4.26,
+          "word": "two"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.92,
+          "start": 4.5,
+          "word": "groups"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.07,
+          "start": 4.92,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.16,
+          "start": 5.07,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.58,
+          "start": 5.16,
+          "word": "previous"
+        },
+        {
+          "conf": 0.624966,
+          "end": 6.06,
+          "start": 5.58,
+          "word": "carry"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.57,
+          "start": 6.42,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.69,
+          "start": 6.57,
+          "word": "i'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.96,
+          "start": 6.69,
+          "word": "send"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.2,
+          "start": 6.99,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.56,
+          "start": 7.2,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.71,
+          "start": 7.56,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.8,
+          "start": 7.71,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.1,
+          "start": 7.8,
+          "word": "next"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.37,
+          "start": 8.1,
+          "word": "group"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.49,
+          "start": 8.37,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.58,
+          "start": 8.49,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.79,
+          "start": 8.58,
+          "word": "some"
+        },
+        {
+          "conf": 0.831774,
+          "end": 9.15,
+          "start": 8.79,
+          "word": "bus"
+        }
+      ],
+      "existing": {
+        "base.en": "I'll do the addition for the next group, and add four that adds the next two groups with the previous carry. And I'll send it some to the next group of the sumbus.",
+        "tiny.en": "I'll do the addition for the next group, and add 4 that adds the next 2 groups with the previous carry, and I'll send it some to the next group of disambas."
+      }
+    },
+    {
+      "member": "hints-4_011__01-single-retake-r3-a.wav",
+      "archive": "narrator_en_retakes10.zip",
+      "sha256": "1ff3373912e44944995cc103650579d6f518c9ac7ba10417919c76d90f1a1ebb",
+      "expected": "For that you'll need to set A to the address of In0.",
+      "transcript": "the for that you'll need to set a to the address of in zero",
+      "words": [
+        {
+          "conf": 0.532454,
+          "end": 0.146243,
+          "start": 0.09,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.146243,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.3,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.08,
+          "start": 0.81,
+          "word": "you'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.29,
+          "start": 1.08,
+          "word": "need"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.38,
+          "start": 1.29,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.71,
+          "start": 1.38,
+          "word": "set"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.25,
+          "start": 1.8,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.46,
+          "start": 2.31,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.61,
+          "start": 2.46,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.12,
+          "start": 2.61,
+          "word": "address"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.3,
+          "start": 3.12,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.45,
+          "start": 3.3,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.9,
+          "start": 3.45,
+          "word": "zero"
+        }
+      ],
+      "existing": {
+        "base.en": "For that, you'll need to set A to the address of N0.",
+        "tiny.en": "For that, you'll need to set A to the address of N0."
+      }
+    },
+    {
+      "member": "hints-4_011__01-single-retake-r3-b.wav",
+      "archive": "narrator_en_retakes10.zip",
+      "sha256": "f0eca280a3aefdee32c9e5e387d0ab8be1cd37d016d37eb7db92a6d9a565e676",
+      "expected": "For that you'll need to set A to the address of In0.",
+      "transcript": "for that you'll need to set a to the address of in zero",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.12,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.75,
+          "start": 0.3,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.11,
+          "start": 0.87,
+          "word": "you'll"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 1.11,
+          "word": "need"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.41,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.83,
+          "start": 1.5,
+          "word": "set"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.43,
+          "start": 1.95,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.7,
+          "start": 2.55,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.88,
+          "start": 2.7,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.54,
+          "start": 2.91,
+          "word": "address"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.81,
+          "start": 3.6,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.05,
+          "start": 3.84,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.53,
+          "start": 4.05,
+          "word": "zero"
+        }
+      ],
+      "existing": {
+        "base.en": "For that, you'll need to set A to the address of N0.",
+        "tiny.en": "For that, you'll need to set A to the address of N0."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single-retake-r2-a.wav",
+      "archive": "narrator_en_retakes10.zip",
+      "sha256": "2bfecf2d98fe2356068efacba15564685385df165a1021474de4673d57a09194",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of nan's",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.09,
+          "word": "that's"
+        },
+        {
+          "conf": 0.597666,
+          "end": 1.47,
+          "start": 0.54,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.77,
+          "start": 1.53,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.28,
+          "start": 1.77,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.4,
+          "start": 2.28,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.82,
+          "start": 2.4,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.94,
+          "start": 2.82,
+          "word": "of"
+        },
+        {
+          "conf": 0.494776,
+          "end": 3.48,
+          "start": 2.94,
+          "word": "nan's"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of nans.",
+        "tiny.en": "That's tedious, and wastes a lot of nans."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single-retake-r2-b.wav",
+      "archive": "narrator_en_retakes10.zip",
+      "sha256": "3d95817d7c71cd3b9a7eec66175bd608c80154600b303eae2e938e37d966e2e9",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of names",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.09,
+          "word": "that's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.35,
+          "start": 0.48,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.68,
+          "start": 1.5,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.19,
+          "start": 1.68,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.31,
+          "start": 2.22,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.67,
+          "start": 2.31,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.79,
+          "start": 2.67,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.33,
+          "start": 2.79,
+          "word": "names"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of nans.",
+        "tiny.en": "That's tedious and wastes a lot of nans."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single-retake-r3-a.wav",
+      "archive": "narrator_en_retakes14.zip",
+      "sha256": "8fe32c579d58a214951848bd79cd13e0f778a43f1586b8017d8426199a24682c",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of names",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.0,
+          "word": "that's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 0.45,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.35,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.5,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.89,
+          "start": 1.86,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 1.89,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.31,
+          "start": 2.22,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.94,
+          "start": 2.31,
+          "word": "names"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of names.",
+        "tiny.en": "That's tedious and wastes a lot of nans."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single-retake-r3-b.wav",
+      "archive": "narrator_en_retakes14.zip",
+      "sha256": "a241422998f4b1697a8336a4d92057fe410689dc11714e141fcb54bc51e6dfa7",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of names",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.42,
+          "start": 0.0,
+          "word": "that's"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.45,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.2,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.95,
+          "start": 1.5,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.95,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.34,
+          "start": 2.01,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.46,
+          "start": 2.34,
+          "word": "of"
+        },
+        {
+          "conf": 0.595834,
+          "end": 3.0,
+          "start": 2.46,
+          "word": "names"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of nans.",
+        "tiny.en": "That's tedious and wastes a lot of nans."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single-retake-r4-a.wav",
+      "archive": "narrator_en_retakes17.zip",
+      "sha256": "c96cfe0dc90c5f064dbbd80409f6e01dc0ce632523e60a40a2d48b27cf91d118",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of nan's",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.39,
+          "start": 0.0,
+          "word": "that's"
+        },
+        {
+          "conf": 0.671381,
+          "end": 1.2,
+          "start": 0.42,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.53,
+          "start": 1.38,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.92,
+          "start": 1.53,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.98,
+          "start": 1.92,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.46,
+          "start": 1.98,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.61,
+          "start": 2.46,
+          "word": "of"
+        },
+        {
+          "conf": 0.567969,
+          "end": 3.21,
+          "start": 2.61,
+          "word": "nan's"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of nans.",
+        "tiny.en": "That's tedious and wastes a lot of nans."
+      }
+    },
+    {
+      "member": "tasks-2_007__03-single-retake-r4-b.wav",
+      "archive": "narrator_en_retakes17.zip",
+      "sha256": "bc801c73657b0d59877f546660d536a527d421476b30712104f45aaa70765a87",
+      "expected": "That's tedious and wastes a lot of Nands.",
+      "transcript": "that's tedious and wastes a lot of nan's",
+      "words": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.09,
+          "word": "that's"
+        },
+        {
+          "conf": 0.826334,
+          "end": 1.35,
+          "start": 0.54,
+          "word": "tedious"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.56,
+          "start": 1.35,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.56,
+          "word": "wastes"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.1,
+          "start": 2.01,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.61,
+          "start": 2.1,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.73,
+          "start": 2.61,
+          "word": "of"
+        },
+        {
+          "conf": 0.700763,
+          "end": 3.27,
+          "start": 2.73,
+          "word": "nan's"
+        }
+      ],
+      "existing": {
+        "base.en": "That's tedious and wastes a lot of nans.",
+        "tiny.en": "That's tedious and wastes a lot of nans."
+      }
+    }
+  ]
+}
