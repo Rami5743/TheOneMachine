@@ -1,0 +1,234 @@
+[
+  {
+    "filename": "235_4.2_checked-it__01-single.wav",
+    "text": "Very good.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "18d3b128ca6e22f23105c6322dc5c803491dab3034bbdfe8178857131a57ad08",
+    "duration_seconds": 0.97
+  },
+  {
+    "filename": "235_4.2_checked-it__02-single.wav",
+    "text": "We'll use this to test the computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5a6c3a4d8b4a0e7508db32e9de045ea55cb0b17b1b613f102d9d4ebd2cae48f1",
+    "duration_seconds": 2.28
+  },
+  {
+    "filename": "235_4.2_checked-it__03-single.wav",
+    "text": "I really hope you checked it with eagle eyes.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ed382c1f24d7c4e0d4ccc305be11e947bce85e3b8987e95e502b7f52cd0e1dc1",
+    "duration_seconds": 2.56
+  },
+  {
+    "filename": "235_4.2_checked-it__04-single.wav",
+    "text": "If we have a mistake, we won't be able to tell what's going on with the computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "aa48b2cff3217e21b283b8bb9b418bf3799fb98ecad96d098e202d49984a93c2",
+    "duration_seconds": 4.01
+  },
+  {
+    "filename": "235_4.2_checked-it__05-single.wav",
+    "text": "I'll check it myself too, just to be on the safe side.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "51a163aae5c5dd700221e3997e0466469b133ba6317ae3569ed44c427fb4db34",
+    "duration_seconds": 2.77
+  },
+  {
+    "filename": "237_4.2_here-are-the-tasks__01-single.wav",
+    "text": "Here are the tasks for building the simple computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b18f8222b6978911c49c734ebba61baeaf9557ab824d8f275a546fb44db0ebad",
+    "duration_seconds": 2.88
+  },
+  {
+    "filename": "237_4.2_here-are-the-tasks__02-single.wav",
+    "text": "I'm going back to work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fa1f6a1b3e0544f1fac92e240857eea899c0537ec4ebd99190636a3f1e7639a7",
+    "duration_seconds": 1.46
+  },
+  {
+    "filename": "239_4.3_fantastic__01-single.wav",
+    "text": "Fantastic!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e1be3a917ec9f4cb15fbcfe3e7d4089a9b96d64a9ad36567ff6859d87213a1bb",
+    "duration_seconds": 1.27
+  },
+  {
+    "filename": "239_4.3_fantastic__02-single.wav",
+    "text": "We have a simple computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2764e1de5de8e6bff8f5f314fd110266a503a15a663f409c672507435f44dfa8",
+    "duration_seconds": 1.77
+  },
+  {
+    "filename": "239_4.3_fantastic__03-single.wav",
+    "text": "It's not yet the One Machine that will replace them all, but we're already close.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "59982d605ab681f2320ed604da0fdedb58740b633c8fb5498b90278c9ae9f951",
+    "duration_seconds": 5.18
+  },
+  {
+    "filename": "240_4.3_not-enough-tests__01-single.wav",
+    "text": "We need to test it really thoroughly before we move on.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b271313fc2683d051f74af2a936dd889321136eb4005ed2a3367953f020d7177",
+    "duration_seconds": 3.5
+  },
+  {
+    "filename": "240_4.3_not-enough-tests__02-single.wav",
+    "text": "The tests you wrote earlier are good, but they're not enough.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "74a4e7d66eea2230d1076f02c0274a9f99266714d143fd5ae729db7d4044f20a",
+    "duration_seconds": 3.38
+  },
+  {
+    "filename": "240_4.3_not-enough-tests__03-single.wav",
+    "text": "We want to write a program that will also test the input and the output, and in general the whole process from start to finish.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cb3d8854490634d9dec63aabdd11c3666d82cacabd3a1be89aa1e5076f29817c",
+    "duration_seconds": 7.78
+  },
+  {
+    "filename": "241_4.3_you-will-write__01-single.wav",
+    "text": "You'll write this program.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8c11dd4d535f1e576168139798bd14fcb45bcc26b4f0c235a22bae3d859ac3e1",
+    "duration_seconds": 1.45
+  },
+  {
+    "filename": "241_4.3_you-will-write__02-single.wav",
+    "text": "That means you'll write the program's sequence of instructions on a sheet of paper.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7e68ef753a08ee9140d813d99351a481d7edbacc2146bae7f11cfb60a26c00be",
+    "duration_seconds": 4.68
+  },
+  {
+    "filename": "242_4.3_punch-and-reader__01-single.wav",
+    "text": "I'll give you a device that punches paper tapes with rows of holes, 16 long each.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "7d95e53af6258f6651e682c9c8848b4ab3b12980e0a615f710983646b6db79d4",
+    "duration_seconds": 6.39
+  },
+  {
+    "filename": "242_4.3_punch-and-reader__02-single.wav",
+    "text": "I'll also give you a device that reads tapes like that and outputs their contents to two buses.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "502791873fdd77beca9c50ba1cf22970ba72e4be0f6008cee532467cbd21a907",
+    "duration_seconds": 6.07
+  },
+  {
+    "filename": "243_4.3_connect-the-buses__01-single.wav",
+    "text": "You'll connect these buses to the buses that write into program memory.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "774156c22a4a43dbeed87422891831529be57cedc7b6c5e3b1ab12f7d3059a3b",
+    "duration_seconds": 4.57
+  },
+  {
+    "filename": "243_4.3_connect-the-buses__02-single.wav",
+    "text": "Don't forget to make sure reset is pressed while you're feeding the program into the computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "295b208ee232bcfe43ec3edf9053987ce21cf086f2d1dc4a85052e25552fb2aa",
+    "duration_seconds": 4.86
+  },
+  {
+    "filename": "244_4.3_release-the-reset__01-single.wav",
+    "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b268e68a89f44a437fe2c188c2b4ea1f3e3f7115543d419b7367e8652714c9a9",
+    "duration_seconds": 6.37
+  },
+  {
+    "filename": "246_4.3_here-is-the-description__01-single.wav",
+    "text": "Here is the description of the program you'll need to write.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b79125062c092b8d27c87535458bde09d0bb4e042c1a73c21b8a6e9992888ef0",
+    "duration_seconds": 3.02
+  },
+  {
+    "filename": "246_4.3_here-is-the-description__02-single.wav",
+    "text": "I also put in a table for you that tells you how to do a few common calculations on the ALU.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bbba9760e973c67d62c8b611e9a7166c066255058e0a8b02b0d2f2a506cc50c5",
+    "duration_seconds": 5.93
+  },
+  {
+    "filename": "246_4.3_here-is-the-description__03-single.wav",
+    "text": "Good luck!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "778398e5edd2a86a331313c0264339f3c083f160d18468fc9fd2afa67ff13040",
+    "duration_seconds": 0.83
+  },
+  {
+    "filename": "248_4.3_groves-message__01-single.wav",
+    "text": "Great!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "655c7760494112369d96ace6c7a5dddfa7a4252e419a1b5a4f89c24ac3a20491",
+    "duration_seconds": 0.83
+  },
+  {
+    "filename": "248_4.3_groves-message__02-single.wav",
+    "text": "It all worked.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ecb9f02646aa218d5d03a217c652ea6aca238d76ea83745b843265f8e048f6d6",
+    "duration_seconds": 1.23
+  },
+  {
+    "filename": "248_4.3_groves-message__03-single.wav",
+    "text": "We'll continue tomorrow.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5971e98b1f640999d20ffcd672b41ad632004b4a7ae07db2bced5f4f09c75754",
+    "duration_seconds": 1.56
+  },
+  {
+    "filename": "248_4.3_groves-message__04-single.wav",
+    "text": "It's only 11 p.m. now, but General Groves wants to tell us something urgent.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f20e7f4a1720874cdfb1216b26c72fd6380428b0f13675247f386305ce61973b",
+    "duration_seconds": 5.16
+  },
+  {
+    "filename": "248_4.3_groves-message__05-single.wav",
+    "text": "Lucky for you, you're spared these time-wasters; I'm not.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "00be4cedf926cd55c7235e668c95695528710c5c95a830e7c7c713d3adc60e39",
+    "duration_seconds": 5.13
+  },
+  {
+    "filename": "248_4.3_groves-message__06-single.wav",
+    "text": "Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "dfa3b3f3c3ee238da0bfcc7e4b7a81e84907777ffa36e31cd44a601b2467d476",
+    "duration_seconds": 7.57
+  }
+]
