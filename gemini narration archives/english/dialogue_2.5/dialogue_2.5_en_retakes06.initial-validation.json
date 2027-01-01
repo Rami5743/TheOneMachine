@@ -1,0 +1,66 @@
+[
+  {
+    "filename": "119_2.5_workshop-vn__03-single-retake-r2-a.wav",
+    "text": "I'm going to meet Niels Bohr now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ba3697f6c224d95f94e91fadcf1d56b024d6624512c72cb8f92c50125f75d5fd",
+    "duration_seconds": 2.14
+  },
+  {
+    "filename": "119_2.5_workshop-vn__03-single-retake-r2-b.wav",
+    "text": "I'm going to meet Niels Bohr now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bf6150c9f823d502e3a01266b286d2922341bc2eb3b00266ca0a76443711f3e2",
+    "duration_seconds": 1.94
+  },
+  {
+    "filename": "127_2.5_bits-4__04-single-retake-r2-a.wav",
+    "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "27cf3e05ee36f543c6861555e9731cb144fddce995ce14abb29c0d3b32c529c7",
+    "duration_seconds": 6.49
+  },
+  {
+    "filename": "127_2.5_bits-4__04-single-retake-r2-b.wav",
+    "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1ef7ac28f728bea9b76c19b0b2449ae7ea67b2d8a8a1ee3b4e50d31b2323f62b",
+    "duration_seconds": 6.01
+  },
+  {
+    "filename": "128_2.5_bits-5__03-single-retake-r2-a.wav",
+    "text": "For example, writing zero thirty-two instead of thirty-two.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b4f86913321df2716ed387b40773578c051ad9e15df319e81302f8158dd8d8d3",
+    "duration_seconds": 4.57
+  },
+  {
+    "filename": "128_2.5_bits-5__03-single-retake-r2-b.wav",
+    "text": "For example, writing zero thirty-two instead of thirty-two.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3d5766c1b35e5a5c5c7f9705daa6b0833de6d457e281349920f2505d6299e6da",
+    "duration_seconds": 4.86
+  },
+  {
+    "filename": "136_2.5_farewell__05-single-retake-r2-a.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5c7404f80ff9d769d6111d66cdc350d26ad4011ea0a1bc5c75b4449a69ef129c",
+    "duration_seconds": 3.25
+  },
+  {
+    "filename": "136_2.5_farewell__05-single-retake-r2-b.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "13ba9e6d4e5079a855dbbb284a8aed36006f1a16541e1e1c51ad46ab91aec990",
+    "duration_seconds": 3.21
+  }
+]
