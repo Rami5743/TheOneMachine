@@ -1,0 +1,46 @@
+{
+  "archive": "narrator_en_retakes02.zip",
+  "sha256": "9c108dfce748ff73152fe43f8fbc79442cc2a238921c1308f57420b78efd2cf3",
+  "bytes": 1691041,
+  "expected_count": 6,
+  "actual_count": 6,
+  "entries": [
+    {
+      "filename": "hints-2_030__02-single-retake-a.wav",
+      "sha256": "c478a6a66f1b827581c3270f0db6457296ca99363057d16a1e6bf04babd0d8c4",
+      "bytes": 245804,
+      "duration_seconds": 5.12
+    },
+    {
+      "filename": "hints-2_035__02-single-retake-a.wav",
+      "sha256": "ab501287d1b23e571b3b82ae879578f7182fc035e83a58115cd7f9543476e75a",
+      "bytes": 210284,
+      "duration_seconds": 4.38
+    },
+    {
+      "filename": "hints-2_038__01-single-retake-a.wav",
+      "sha256": "8c64a528b1d0c4c85ac513cfcb322ad4f50e052f9556161ba227ed9b15755cbb",
+      "bytes": 517004,
+      "duration_seconds": 10.77
+    },
+    {
+      "filename": "hints-2_039__02-single-retake-a.wav",
+      "sha256": "bd253a4b1ff3fe4927113b95b82cae0841ea3aa45c9b31d87360f72d6d22f88d",
+      "bytes": 165164,
+      "duration_seconds": 3.44
+    },
+    {
+      "filename": "hints-3_006__01-single-retake-a.wav",
+      "sha256": "e5d5287c532ff4b779f5a3080a7bc5b02da4565b940c09ac5719832941fdb1b7",
+      "bytes": 445964,
+      "duration_seconds": 9.29
+    },
+    {
+      "filename": "ui_2.5_notebook_15__01-single-retake-a.wav",
+      "sha256": "4dd306ad302d3e7800d7748e38f2017a1b702d12169cbc85666c626b2719a986",
+      "bytes": 509324,
+      "duration_seconds": 10.61
+    }
+  ],
+  "archive_structurally_valid": true
+}

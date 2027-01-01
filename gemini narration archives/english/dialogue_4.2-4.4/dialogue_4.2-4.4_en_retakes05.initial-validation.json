@@ -1,0 +1,22 @@
+{
+  "archive": "dialogue_4.2-4.4_en_retakes05.zip",
+  "sha256": "18285e4673f010a19b033a0cfc1a7952b117efa803d99cb19af102272181d8e6",
+  "bytes": 246923,
+  "expected_count": 2,
+  "actual_count": 2,
+  "entries": [
+    {
+      "filename": "251_4.4_normandy__08-single-retake-r3-a.wav",
+      "sha256": "977014c2d67f671a94be5f77706a8d22260b7f34a674f10506cdb40e6c22de33",
+      "bytes": 158924,
+      "duration_seconds": 3.31
+    },
+    {
+      "filename": "251_4.4_normandy__08-single-retake-r3-b.wav",
+      "sha256": "51d1780c694beb32b3acf257d6336e52514c0c9239dc755a78e71484cd40f66a",
+      "bytes": 144044,
+      "duration_seconds": 3.0
+    }
+  ],
+  "archive_structurally_valid": true
+}

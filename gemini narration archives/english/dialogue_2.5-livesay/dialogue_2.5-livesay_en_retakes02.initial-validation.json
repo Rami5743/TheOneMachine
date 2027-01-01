@@ -1,0 +1,22 @@
+{
+  "archive": "dialogue_2.5-livesay_en_retakes02.zip",
+  "sha256": "6b67fe7c0b710638b6fcdd65f8d1fbda86b7dee16f3ecab354c8f6c331b7e259",
+  "bytes": 228340,
+  "expected_count": 2,
+  "actual_count": 2,
+  "entries": [
+    {
+      "filename": "livesay_office__01-female-retake-r2-a.wav",
+      "sha256": "a7799916e5b9461bd4650fb47725dd56dbbf5b9acc9ada2f33d04aa415295a7c",
+      "bytes": 146444,
+      "duration_seconds": 3.05
+    },
+    {
+      "filename": "livesay_office__01-female-retake-r2-b.wav",
+      "sha256": "0e66b8323aa84c2d78826e6751e7f38050c00720da9cb9db7d1dd0265371c166",
+      "bytes": 135884,
+      "duration_seconds": 2.83
+    }
+  ],
+  "archive_structurally_valid": true
+}

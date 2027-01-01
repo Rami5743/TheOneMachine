@@ -1,0 +1,64 @@
+{
+  "archive": "narrator_en_retakes03.zip",
+  "sha256": "f75bfb8b846bec23a3d17dcc3a4b0364f316f7c406740707b471fa95ea89d823",
+  "bytes": 2193437,
+  "expected_count": 9,
+  "actual_count": 9,
+  "entries": [
+    {
+      "filename": "hints-3_007__01-single-retake-a.wav",
+      "sha256": "23ea4664c8e00d6993f2b69ffca84c383a77289565f178ef48a0c394f4b5960e",
+      "bytes": 368204,
+      "duration_seconds": 7.67
+    },
+    {
+      "filename": "hints-3_008__01-single-retake-a.wav",
+      "sha256": "98e64b82a228e4798c19277699854c663999818fd9276ed5fe8f953e9b22248b",
+      "bytes": 494444,
+      "duration_seconds": 10.3
+    },
+    {
+      "filename": "hints-3_010__01-single-retake-a.wav",
+      "sha256": "bd05a5e29a4359f918dc60c87899957ee8cc91f89e64272bf6dd94429f8cf290",
+      "bytes": 252524,
+      "duration_seconds": 5.26
+    },
+    {
+      "filename": "hints-3_010__02-single-retake-a.wav",
+      "sha256": "746c686776923ded55435377abad2254af615f2aa6780798022f43abdfb55bfb",
+      "bytes": 302924,
+      "duration_seconds": 6.31
+    },
+    {
+      "filename": "hints-3_014__02-single-retake-a.wav",
+      "sha256": "fad3f9357074cbc233f5022899dcb60be37d840fedb1499fe59a68843ee48c29",
+      "bytes": 395564,
+      "duration_seconds": 8.24
+    },
+    {
+      "filename": "hints-3_023__02-single-retake-a.wav",
+      "sha256": "a5bac286faf8c7b0ab86bad8806ddea9f2a827cc709c866aa37603d4d3eaa355",
+      "bytes": 333164,
+      "duration_seconds": 6.94
+    },
+    {
+      "filename": "hints-3_038__01-single-retake-a.wav",
+      "sha256": "c29c3c38c74cf857c2ec01981251ff3a0796405eeb69f1bf8f49cb4538dbfe40",
+      "bytes": 114764,
+      "duration_seconds": 2.39
+    },
+    {
+      "filename": "hints-4_009__01-single-retake-a.wav",
+      "sha256": "e240487aacc92959430daa9e5c386c6386e7a8ba659b3b340f912e6286813443",
+      "bytes": 187244,
+      "duration_seconds": 3.9
+    },
+    {
+      "filename": "hints-4_011__01-single-retake-a.wav",
+      "sha256": "a200bf26cd40a6d75f1399ae4f3160517924c7dca98af479b5fbc3a5a107cbd2",
+      "bytes": 205964,
+      "duration_seconds": 4.29
+    }
+  ],
+  "archive_structurally_valid": true
+}

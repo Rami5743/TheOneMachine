@@ -1,0 +1,52 @@
+{
+  "archive": "dialogue_nonhuman_en_retakes03.zip",
+  "sha256": "52778a7780e872a08cb4b55ae9991c27bab18d15d4ad54e6550e0da22a3cd8ab",
+  "bytes": 1914324,
+  "expected_count": 7,
+  "actual_count": 7,
+  "entries": [
+    {
+      "filename": "084_2.1_nand-workshop-1943__01-single-retake-r2-a.wav",
+      "sha256": "89c187786e3298ef7eee6a9bd5b48dde5e78aa7681d1d541b344543144ed219f",
+      "bytes": 295244,
+      "duration_seconds": 6.15
+    },
+    {
+      "filename": "084_2.1_nand-workshop-1943__01-single-retake-r2-b.wav",
+      "sha256": "555ee0b136be070a0e3132473c309964b91a05c6c77318a3dfd6da29b94cacbf",
+      "bytes": 277004,
+      "duration_seconds": 5.77
+    },
+    {
+      "filename": "ui_nand_003__04-single-retake-r2-a.wav",
+      "sha256": "562ab6a9953d05e5ca35dd7d8ca9e3dd19cc0e3c8c5277840cf3f852ac8378a9",
+      "bytes": 244364,
+      "duration_seconds": 5.09
+    },
+    {
+      "filename": "ui_nand_003__04-single-retake-r2-b.wav",
+      "sha256": "2a1573e62a9fb39e0b370e22ef4bf6e66ae043c8021d26319cddc9dfdc25b48f",
+      "bytes": 229484,
+      "duration_seconds": 4.78
+    },
+    {
+      "filename": "ui_gnome_003__01-single-retake-r2-a.wav",
+      "sha256": "f0db9042410014015a4307189e13fbfa01503baedddaab807adaeeb5e9ecc937",
+      "bytes": 535724,
+      "duration_seconds": 11.16
+    },
+    {
+      "filename": "ui_gnome_003__01-single-retake-r2-b.wav",
+      "sha256": "f2d6184e3bf1cdce9ba44e98c1a891d2dc2cdc9497acc41ed8789f2fd0b8fc73",
+      "bytes": 558284,
+      "duration_seconds": 11.63
+    },
+    {
+      "filename": "ui_gnome_009__01-single-retake-r2-a.wav",
+      "sha256": "1d02d37a9f6c7e920ed6f1fb54e3b862f005fb98be4e6026f43a446f9cbbdd03",
+      "bytes": 99884,
+      "duration_seconds": 2.08
+    }
+  ],
+  "archive_structurally_valid": true
+}
