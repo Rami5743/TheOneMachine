@@ -1,0 +1,16 @@
+{
+  "archive": "narrator_en_retakes15.zip",
+  "sha256": "1fb402286068a08bbac396ab613a09e5d261599bfbe532cee6c822d9011a6f13",
+  "bytes": 611566,
+  "expected_count": 1,
+  "actual_count": 1,
+  "entries": [
+    {
+      "filename": "tasks-8_022__03-single-retake-a.wav",
+      "sha256": "5380193303de05050ffb17debc56b80028992fe4c9503052551bf36c00197724",
+      "bytes": 817484,
+      "duration_seconds": 17.03
+    }
+  ],
+  "archive_structurally_valid": true
+}
