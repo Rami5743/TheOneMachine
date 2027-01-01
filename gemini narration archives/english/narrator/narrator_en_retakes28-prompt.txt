@@ -1,0 +1,74 @@
+Generate 18 actual whole-sentence WAVs using Gemini TTS only, English Erinome, mono PCM16 24kHz. Save flat narrator_en_retakes28.zip in private narrator_en folder. Read only Exact synthesis script. Context/direction unspoken. No change to permissions or older files. Verify all files, real link and SHA256.
+
+solutions-1_039__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end.
+Exact synthesis script: The second difference: instead of KONT zero, a KONT sits here, and it gets all four bits.
+
+solutions-1_039__01-single-retake-focused-28-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end. Independent alternate, slight precision but natural speech.
+Exact synthesis script: The second difference: instead of konnt zero, a konnt sits here, and it gets all four bits.
+
+solutions-1_041__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the KONT — the one that says whether to jump — is its control input.
+
+solutions-1_041__01-single-retake-focused-28-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end. Independent alternate, slight precision but natural speech.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the konnt — the one that says whether to jump — is its control input.
+
+solutions-2_014__03-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. The verbs outputs have the final /ts/ BOTH times, never singular output.
+Exact synthesis script: Control 0 outputs what we read, control 1 outputs 0.
+
+solutions-2_027__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Ram fours: labiodental f, never cores.
+Exact synthesis script: The 2 inner address bits go to all four ram fours in parallel.
+
+solutions-2_027__01-single-retake-focused-28-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Ram fours: labiodental f, never cores. Independent alternate, slight precision but natural speech.
+Exact synthesis script: The 2 inner address bits go to all four ram fours in parallel.
+
+solutions-3_015__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Result singular (no final s).
+Exact synthesis script: This part applies NOT as needed, using another prepare num on the result of the A L U zero.
+
+solutions-3_016__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Mucks sixteen: make the final /ks/ audible, do not say muck or max.
+Exact synthesis script: Another solution: instead of the last prepare num, you can simply use a mucks sixteen that chooses between the A L U zero result (when the first bit is 0) and its NOT (when it is 1).
+
+solutions-3_021__02-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. After unconnected, brief pause then zero. No added to.
+Exact synthesis script: We put together a 16-bit-wide bus using a splitter-merger with two unequal legs: the bottom leg is 12 bits wide and connected directly to the control input, and the top leg is 4 bits wide and stays unconnected , zero.
+
+solutions-3_023__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. Mucks sixteen: make the final /ks/ audible, do not say muck or max.
+Exact synthesis script: Finally, using mucks sixteen we choose between the two options according to the top control bit (the top leg): when it is 0 the first option comes out, and when it is 1 the A L U two result comes out.
+
+solutions-3_028__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. OR is the English word or, with full rhotic vowel, distinct from a.
+Exact synthesis script: We connect all 4 wires to OR four way.
+
+solutions-3_037__02-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. NOT with short o as in not, not note.
+Exact synthesis script: It's similar to NOT four, except you need to split into 16 parts instead of 4.
+
+solutions-3_039__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. AND as in hand without h, articulate an and AND distinctly.
+Exact synthesis script: We connect each pair of matching wires (one from each input) to an AND.
+
+tasks-11_029__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end.
+Exact synthesis script: KONT has 4 outputs that say:
+
+tasks-11_029__01-single-retake-focused-28-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end. Independent alternate, slight precision but natural speech.
+Exact synthesis script: konnt has 4 outputs that say:
+
+tasks-8_007__01-single-retake-focused-28-a.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end.
+Exact synthesis script: Notice that the KONT needs more information than the KONT zero needed.
+
+tasks-8_007__01-single-retake-focused-28-b.wav (Erinome)
+Unspoken direction: Ordinary clear natural English, same Erinome voice; no whispering, emphasis or stretching. Read the exact full script, no extra words. KONT one syllable /kɑnt/; n and t both pronounced, with ah vowel and no diphthong; no extra vowel at end. Independent alternate, slight precision but natural speech.
+Exact synthesis script: Notice that the konnt needs more information than the konnt zero needed.
+

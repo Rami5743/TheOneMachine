@@ -580,5 +580,41 @@
     "selected_member": "solutions-2_011__02-single-retake-a.wav",
     "sha256": "5ee5398b3402ca2b055258e60618fe3b5529e5b746f36eb36ec7bb2faf096e8d",
     "reason": "Vosk explicitly recognizes a mucks sixteen; Whisper writes Amux 16. Both match all remaining words, read/write, its and card’s; right/write and it’s/its are homophones. No acoustic flags beyond transcript normalization."
+  },
+  "solutions-3_018__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_018__01-single.wav",
+    "sha256": "dd0c604e00c3df7f84aaff23b7a27d6b584fb1b8bb2f1936241ef7ddf45a081e",
+    "reason": "Vosk recognizes mucks sixteen correctly; Whisper recognizes both second input and the select bit is zero, ALU1 and all other source words. Complementary recognition; no acoustic warning."
+  },
+  "solutions-3_020__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_020__02-single.wav",
+    "sha256": "4d3d831cd042e62067cc0b91ceee07ed8a78e84d3842fc51021aab6d3291d2a0",
+    "reason": "Vosk recognizes mucks sixteen; Whisper recognizes the initial contraction we’ll. Both preserve all remaining source words, complementary evidence."
+  },
+  "solutions-3_026__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_026__02-single.wav",
+    "sha256": "e2790d4ba782b0fc1ceca55007d421141024a31f6ad4b775c30c39f072238d39",
+    "reason": "Vosk confirms not equal to zero sixteen, Whisper recognizes ZR and a NOT. zero-sixteen vs 0.16 is ASR formatting; its/it’s is homophonic. Complementary transcript evidence matches source."
+  },
+  "solutions-1_020__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_020__01-single-retake-focused-26-b.wav",
+    "sha256": "594fcd23a1c45b8c55efbef71a95128cfdea3dea584db11c6ce311453235ef29",
+    "reason": "Vosk explicitly has a mucks sixteen, oh ports, eye ports and all remaining words. Whisper recognizes all other content. No additional waveform flags."
+  },
+  "tasks-10_027__01-single.wav": {
+    "status": "pass",
+    "selected_member": "tasks-10_027__01-single-retake-focused-26-a.wav",
+    "sha256": "f26506e7a35541c3be0012169d80bbd124783c7be7da3638a5dda5faffabb57a",
+    "reason": "Vosk explicitly recognizes binary range zero zero zero to zero one one, while Whisper writes 000 to 011. Both preserve four registers and OPorts; exact digit count is independently established."
+  },
+  "tasks-7_043__05-single.wav": {
+    "status": "pass",
+    "selected_member": "tasks-7_043__05-single-retake-focused-26-a.wav",
+    "sha256": "867c66f7ac561096d4cf343f6d13d664de6c86a9f1f738d63436d0c1e86cf909",
+    "reason": "Vosk spells J M P C N T as six letter names and Whisper confirms ALU, ZR and NG; remaining words corroborated. Vosk and and g is normal acoustic confusion with and en gee. No acoustic flags."
   }
 }
