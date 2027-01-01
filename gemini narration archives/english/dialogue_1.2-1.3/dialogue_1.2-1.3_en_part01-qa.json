@@ -1,0 +1,3986 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_1.2-1.3_en_part01.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_1.2-1.3_en/dialogue_1.2-1.3_en_part01.zip",
+  "archive_sha256": "f04c4237568d17b2c4156f6bfdb5a610b77fcb25c4f498c8b319b2a26ba78b3d",
+  "spec": "dialogue_1.2-1.3_en_part01-generation.json",
+  "spec_sha256": "fe5e9810a1e872ec40a1189fd2c4d728e7598dd71de1b4d1a4f8c7db83962da0",
+  "expected_count": 14,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "020_1.2_berkeley-1942__01-single.wav",
+      "text": "Physics Department, University of California, Berkeley.",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "020_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "c0f95794fb833381897d77bb759b39e9a2c50d83b72c4e4467919e00a1e3dc29",
+      "bytes": 149804,
+      "metrics": {
+        "duration_seconds": 3.12,
+        "active_span_seconds": 2.72,
+        "active_seconds": 2.16,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.3,
+        "longest_interior_silence_seconds": 0.36,
+        "interior_silences": [
+          {
+            "start": 0.96,
+            "duration": 0.36
+          },
+          {
+            "start": 2.57,
+            "duration": 0.06
+          },
+          {
+            "start": 1.82,
+            "duration": 0.05
+          },
+          {
+            "start": 0.37,
+            "duration": 0.03
+          },
+          {
+            "start": 0.58,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.2819,
+        "rms_dbfs": -15.5351,
+        "speech_span_rms_dbfs": -14.9393,
+        "activity_threshold_dbfs": -37.7828,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 190.4762,
+          "median": 216.2162,
+          "p90": 328.3478,
+          "p90_p10_semitones": 9.4274,
+          "frames": 88,
+          "contour_approx": [
+            [
+              0.18,
+              444.4444
+            ],
+            [
+              0.22,
+              421.0526
+            ],
+            [
+              0.26,
+              216.2162
+            ],
+            [
+              0.3,
+              285.7143
+            ],
+            [
+              0.34,
+              275.8621
+            ],
+            [
+              0.5,
+              444.4444
+            ],
+            [
+              0.54,
+              347.8261
+            ],
+            [
+              0.6,
+              296.2963
+            ],
+            [
+              0.64,
+              242.4242
+            ],
+            [
+              0.76,
+              205.1282
+            ],
+            [
+              0.8,
+              210.5263
+            ],
+            [
+              0.84,
+              250.0
+            ],
+            [
+              0.88,
+              285.7143
+            ],
+            [
+              0.92,
+              421.0526
+            ],
+            [
+              1.32,
+              222.2222
+            ],
+            [
+              1.36,
+              216.2162
+            ],
+            [
+              1.4,
+              216.2162
+            ],
+            [
+              1.44,
+              200.0
+            ],
+            [
+              1.48,
+              200.0
+            ],
+            [
+              1.52,
+              205.1282
+            ],
+            [
+              1.56,
+              210.5263
+            ],
+            [
+              1.68,
+              307.6923
+            ],
+            [
+              1.72,
+              421.0526
+            ],
+            [
+              1.76,
+              200.0
+            ],
+            [
+              1.8,
+              200.0
+            ],
+            [
+              1.9,
+              210.5263
+            ],
+            [
+              1.94,
+              190.4762
+            ],
+            [
+              1.98,
+              190.4762
+            ],
+            [
+              2.02,
+              190.4762
+            ],
+            [
+              2.12,
+              250.0
+            ],
+            [
+              2.16,
+              200.0
+            ],
+            [
+              2.2,
+              195.122
+            ],
+            [
+              2.24,
+              195.122
+            ],
+            [
+              2.28,
+              195.122
+            ],
+            [
+              2.32,
+              195.122
+            ],
+            [
+              2.36,
+              195.122
+            ],
+            [
+              2.4,
+              190.4762
+            ],
+            [
+              2.46,
+              222.2222
+            ],
+            [
+              2.5,
+              242.4242
+            ],
+            [
+              2.54,
+              285.7143
+            ],
+            [
+              2.66,
+              275.8621
+            ],
+            [
+              2.7,
+              242.4242
+            ],
+            [
+              2.74,
+              242.4242
+            ],
+            [
+              2.78,
+              235.2941
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8889,
+        "approx_words_per_second": 2.2059
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "physics",
+            "department",
+            "university",
+            "of",
+            "california",
+            "berkeley"
+          ],
+          "asr_tokens": [
+            "physics",
+            "department",
+            "university",
+            "of",
+            "california",
+            "berkeley"
+          ],
+          "differences": [],
+          "transcript": "Physics Department, University of California, Berkeley.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.96,
+              "avg_logprob": -0.4175,
+              "no_speech_prob": 0.0028
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "physics",
+            "department",
+            "university",
+            "of",
+            "california",
+            "berkeley"
+          ],
+          "asr_tokens": [
+            "physics",
+            "department",
+            "university",
+            "of",
+            "california",
+            "berkeley"
+          ],
+          "differences": [],
+          "transcript": "Physics Department, University of California, Berkeley.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.96,
+              "avg_logprob": -0.488,
+              "no_speech_prob": 0.0202
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "021_1.2_berkeley-1942__01-single.wav",
+      "text": "Hello, this is the President's office calling.",
+      "speaker": "White House caller",
+      "voice": "Kore",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "021_1.2_berkeley-1942"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"Hello, this is the president's office hauling.\". Expected: \"Hello, this is the President's office calling.\". Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "e8837429c6af7b225aafcb345f2d8aea9f0aeb7daf4feaa7d272f426a3e81c2e",
+      "bytes": 144524,
+      "metrics": {
+        "duration_seconds": 3.01,
+        "active_span_seconds": 2.79,
+        "active_seconds": 2.26,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.12,
+        "longest_interior_silence_seconds": 0.49,
+        "interior_silences": [
+          {
+            "start": 0.61,
+            "duration": 0.49
+          },
+          {
+            "start": 1.65,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.7843,
+        "rms_dbfs": -17.5301,
+        "speech_span_rms_dbfs": -17.2005,
+        "activity_threshold_dbfs": -39.9129,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 126.1905,
+          "median": 177.7778,
+          "p90": 227.451,
+          "p90_p10_semitones": 10.1994,
+          "frames": 87,
+          "contour_approx": [
+            [
+              0.16,
+              235.2941
+            ],
+            [
+              0.2,
+              250.0
+            ],
+            [
+              0.24,
+              235.2941
+            ],
+            [
+              0.28,
+              200.0
+            ],
+            [
+              0.32,
+              160.0
+            ],
+            [
+              0.36,
+              135.5932
+            ],
+            [
+              0.4,
+              126.9841
+            ],
+            [
+              0.44,
+              133.3333
+            ],
+            [
+              0.48,
+              160.0
+            ],
+            [
+              0.52,
+              200.0
+            ],
+            [
+              0.56,
+              205.1282
+            ],
+            [
+              1.1,
+              148.1481
+            ],
+            [
+              1.14,
+              170.2128
+            ],
+            [
+              1.18,
+              181.8182
+            ],
+            [
+              1.22,
+              181.8182
+            ],
+            [
+              1.26,
+              160.0
+            ],
+            [
+              1.34,
+              400.0
+            ],
+            [
+              1.38,
+              181.8182
+            ],
+            [
+              1.42,
+              166.6667
+            ],
+            [
+              1.46,
+              140.3509
+            ],
+            [
+              1.5,
+              142.8571
+            ],
+            [
+              1.54,
+              135.5932
+            ],
+            [
+              1.58,
+              163.2653
+            ],
+            [
+              1.62,
+              135.5932
+            ],
+            [
+              1.7,
+              347.8261
+            ],
+            [
+              1.74,
+              205.1282
+            ],
+            [
+              1.78,
+              195.122
+            ],
+            [
+              1.82,
+              186.0465
+            ],
+            [
+              1.86,
+              177.7778
+            ],
+            [
+              1.9,
+              200.0
+            ],
+            [
+              1.94,
+              186.0465
+            ],
+            [
+              1.98,
+              200.0
+            ],
+            [
+              2.02,
+              216.2162
+            ],
+            [
+              2.06,
+              210.5263
+            ],
+            [
+              2.1,
+              200.0
+            ],
+            [
+              2.16,
+              177.7778
+            ],
+            [
+              2.2,
+              145.4545
+            ],
+            [
+              2.24,
+              131.1475
+            ],
+            [
+              2.36,
+              111.1111
+            ],
+            [
+              2.4,
+              102.5641
+            ],
+            [
+              2.48,
+              250.0
+            ],
+            [
+              2.58,
+              100.0
+            ],
+            [
+              2.78,
+              216.2162
+            ],
+            [
+              2.84,
+              119.403
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8056,
+        "approx_words_per_second": 2.509
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "hello",
+            "this",
+            "is",
+            "the",
+            "president's",
+            "office",
+            "calling"
+          ],
+          "asr_tokens": [
+            "hello",
+            "this",
+            "is",
+            "the",
+            "president's",
+            "office",
+            "hauling"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "calling",
+              "asr": "hauling",
+              "pos": 6
+            }
+          ],
+          "transcript": "Hello, this is the president's office hauling.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.88,
+              "avg_logprob": -0.4251,
+              "no_speech_prob": 0.004
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "hello",
+            "this",
+            "is",
+            "the",
+            "president's",
+            "office",
+            "calling"
+          ],
+          "asr_tokens": [
+            "hello",
+            "this",
+            "is",
+            "the",
+            "president's",
+            "office",
+            "hauling"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "calling",
+              "asr": "hauling",
+              "pos": 6
+            }
+          ],
+          "transcript": "Hello, this is the president's office hauling.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.96,
+              "avg_logprob": -0.4451,
+              "no_speech_prob": 0.0177
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "022_1.2_berkeley-1942__01-single.wav",
+      "text": "What can I do for Professor Sproul?",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "022_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "d8f0bd632341c1d5329808fdd1fd0882754157990374aa2f95cd3e308d77605a",
+      "bytes": 109964,
+      "metrics": {
+        "duration_seconds": 2.29,
+        "active_span_seconds": 1.76,
+        "active_seconds": 1.59,
+        "lead_seconds": 0.11,
+        "tail_seconds": 0.42,
+        "longest_interior_silence_seconds": 0.05,
+        "interior_silences": [
+          {
+            "start": 1.57,
+            "duration": 0.05
+          },
+          {
+            "start": 1.03,
+            "duration": 0.04
+          },
+          {
+            "start": 0.31,
+            "duration": 0.03
+          },
+          {
+            "start": 0.83,
+            "duration": 0.03
+          },
+          {
+            "start": 0.62,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -0.3065,
+        "rms_dbfs": -12.4832,
+        "speech_span_rms_dbfs": -11.3403,
+        "activity_threshold_dbfs": -34.1987,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 150.9972,
+          "median": 228.5714,
+          "p90": 275.8621,
+          "p90_p10_semitones": 10.4331,
+          "frames": 56,
+          "contour_approx": [
+            [
+              0.12,
+              216.2162
+            ],
+            [
+              0.14,
+              200.0
+            ],
+            [
+              0.16,
+              200.0
+            ],
+            [
+              0.18,
+              210.5263
+            ],
+            [
+              0.2,
+              228.5714
+            ],
+            [
+              0.22,
+              235.2941
+            ],
+            [
+              0.24,
+              242.4242
+            ],
+            [
+              0.26,
+              250.0
+            ],
+            [
+              0.28,
+              242.4242
+            ],
+            [
+              0.36,
+              266.6667
+            ],
+            [
+              0.38,
+              275.8621
+            ],
+            [
+              0.4,
+              275.8621
+            ],
+            [
+              0.42,
+              275.8621
+            ],
+            [
+              0.44,
+              275.8621
+            ],
+            [
+              0.46,
+              275.8621
+            ],
+            [
+              0.48,
+              275.8621
+            ],
+            [
+              0.5,
+              275.8621
+            ],
+            [
+              0.52,
+              266.6667
+            ],
+            [
+              0.54,
+              266.6667
+            ],
+            [
+              0.56,
+              235.2941
+            ],
+            [
+              0.58,
+              216.2162
+            ],
+            [
+              0.6,
+              216.2162
+            ],
+            [
+              0.64,
+              258.0645
+            ],
+            [
+              0.66,
+              258.0645
+            ],
+            [
+              0.68,
+              258.0645
+            ],
+            [
+              0.7,
+              258.0645
+            ],
+            [
+              0.72,
+              258.0645
+            ],
+            [
+              0.74,
+              258.0645
+            ],
+            [
+              0.76,
+              250.0
+            ],
+            [
+              0.78,
+              235.2941
+            ],
+            [
+              0.88,
+              296.2963
+            ],
+            [
+              0.9,
+              250.0
+            ],
+            [
+              0.92,
+              242.4242
+            ],
+            [
+              0.94,
+              228.5714
+            ],
+            [
+              0.96,
+              222.2222
+            ],
+            [
+              0.98,
+              216.2162
+            ],
+            [
+              1.0,
+              195.122
+            ],
+            [
+              1.02,
+              216.2162
+            ],
+            [
+              1.1,
+              222.2222
+            ],
+            [
+              1.12,
+              205.1282
+            ],
+            [
+              1.14,
+              195.122
+            ],
+            [
+              1.16,
+              181.8182
+            ],
+            [
+              1.24,
+              173.913
+            ],
+            [
+              1.26,
+              166.6667
+            ],
+            [
+              1.28,
+              163.2653
+            ],
+            [
+              1.3,
+              160.0
+            ],
+            [
+              1.32,
+              153.8462
+            ],
+            [
+              1.42,
+              137.931
+            ],
+            [
+              1.44,
+              142.8571
+            ],
+            [
+              1.46,
+              145.4545
+            ],
+            [
+              1.64,
+              163.2653
+            ],
+            [
+              1.66,
+              148.1481
+            ],
+            [
+              1.72,
+              275.8621
+            ],
+            [
+              1.74,
+              78.4314
+            ],
+            [
+              1.76,
+              81.6327
+            ],
+            [
+              1.8,
+              177.7778
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7368,
+        "approx_words_per_second": 3.9773
+      },
+      "context_review_markers": [
+        "question/reaction"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "what",
+            "can",
+            "i",
+            "do",
+            "for",
+            "professor",
+            "sproul"
+          ],
+          "asr_tokens": [
+            "what",
+            "can",
+            "i",
+            "do",
+            "for",
+            "professor",
+            "sproul"
+          ],
+          "differences": [],
+          "transcript": "What can I do for Professor Sproul?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2311,
+              "no_speech_prob": 0.0035
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "what",
+            "can",
+            "i",
+            "do",
+            "for",
+            "professor",
+            "sproul"
+          ],
+          "asr_tokens": [
+            "what",
+            "can",
+            "i",
+            "do",
+            "for",
+            "professor",
+            "sproul"
+          ],
+          "differences": [],
+          "transcript": "What can I do for Professor Sproul?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3616,
+              "no_speech_prob": 0.0114
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "023_1.2_berkeley-1942__01-single.wav",
+      "text": "For whom?",
+      "speaker": "White House caller",
+      "voice": "Kore",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "023_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "ee3a43eb6c52d84016e4d08efe378195bd71fd8f3388281f35803ace74b8fe96",
+      "bytes": 57164,
+      "metrics": {
+        "duration_seconds": 1.19,
+        "active_span_seconds": 0.86,
+        "active_seconds": 0.75,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.24,
+            "duration": 0.06
+          },
+          {
+            "start": 0.15,
+            "duration": 0.02
+          },
+          {
+            "start": 0.21,
+            "duration": 0.01
+          },
+          {
+            "start": 0.92,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.8303,
+        "rms_dbfs": -18.6062,
+        "speech_span_rms_dbfs": -17.1966,
+        "activity_threshold_dbfs": -39.7727,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 130.0,
+          "median": 166.6667,
+          "p90": 274.2857,
+          "p90_p10_semitones": 12.926,
+          "frames": 27,
+          "contour_approx": [
+            [
+              0.18,
+              216.2162
+            ],
+            [
+              0.28,
+              444.4444
+            ],
+            [
+              0.3,
+              156.8627
+            ],
+            [
+              0.32,
+              163.2653
+            ],
+            [
+              0.34,
+              170.2128
+            ],
+            [
+              0.44,
+              166.6667
+            ],
+            [
+              0.46,
+              153.8462
+            ],
+            [
+              0.48,
+              142.8571
+            ],
+            [
+              0.5,
+              133.3333
+            ],
+            [
+              0.52,
+              121.2121
+            ],
+            [
+              0.6,
+              102.5641
+            ],
+            [
+              0.62,
+              125.0
+            ],
+            [
+              0.64,
+              137.931
+            ],
+            [
+              0.66,
+              153.8462
+            ],
+            [
+              0.68,
+              150.9434
+            ],
+            [
+              0.7,
+              150.9434
+            ],
+            [
+              0.72,
+              160.0
+            ],
+            [
+              0.74,
+              173.913
+            ],
+            [
+              0.76,
+              181.8182
+            ],
+            [
+              0.78,
+              210.5263
+            ],
+            [
+              0.8,
+              266.6667
+            ],
+            [
+              0.82,
+              285.7143
+            ],
+            [
+              0.84,
+              320.0
+            ],
+            [
+              0.86,
+              258.0645
+            ],
+            [
+              0.88,
+              266.6667
+            ],
+            [
+              0.92,
+              266.6667
+            ],
+            [
+              0.94,
+              266.6667
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7941,
+        "approx_words_per_second": 2.3256
+      },
+      "context_review_markers": [
+        "very_short",
+        "question/reaction"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "for",
+            "whom"
+          ],
+          "asr_tokens": [
+            "for",
+            "whom"
+          ],
+          "differences": [],
+          "transcript": "For whom?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3888,
+              "no_speech_prob": 0.0145
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "for",
+            "whom"
+          ],
+          "asr_tokens": [
+            "for",
+            "whom"
+          ],
+          "differences": [],
+          "transcript": "for whom?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.7437,
+              "no_speech_prob": 0.1301
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "024_1.2_berkeley-1942__01-single.wav",
+      "text": "For Professor Sproul, the president of the university.",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "024_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "f0ad3cc74d3bbee850488960ce893848d4cc1de9dee6bb9f96f983dba92ecc49",
+      "bytes": 159884,
+      "metrics": {
+        "duration_seconds": 3.33,
+        "active_span_seconds": 3.01,
+        "active_seconds": 2.55,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.31,
+        "interior_silences": [
+          {
+            "start": 1.42,
+            "duration": 0.31
+          },
+          {
+            "start": 1.04,
+            "duration": 0.06
+          },
+          {
+            "start": 0.45,
+            "duration": 0.05
+          },
+          {
+            "start": 1.92,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.8156,
+        "rms_dbfs": -17.1009,
+        "speech_span_rms_dbfs": -16.6621,
+        "activity_threshold_dbfs": -39.3604,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 145.4545,
+          "median": 170.2128,
+          "p90": 222.2222,
+          "p90_p10_semitones": 7.3372,
+          "frames": 91,
+          "contour_approx": [
+            [
+              0.22,
+              200.0
+            ],
+            [
+              0.26,
+              173.913
+            ],
+            [
+              0.3,
+              177.7778
+            ],
+            [
+              0.34,
+              166.6667
+            ],
+            [
+              0.38,
+              170.2128
+            ],
+            [
+              0.54,
+              228.5714
+            ],
+            [
+              0.58,
+              177.7778
+            ],
+            [
+              0.68,
+              205.1282
+            ],
+            [
+              0.72,
+              195.122
+            ],
+            [
+              0.84,
+              181.8182
+            ],
+            [
+              0.88,
+              173.913
+            ],
+            [
+              0.92,
+              160.0
+            ],
+            [
+              1.12,
+              173.913
+            ],
+            [
+              1.16,
+              156.8627
+            ],
+            [
+              1.2,
+              137.931
+            ],
+            [
+              1.24,
+              296.2963
+            ],
+            [
+              1.28,
+              285.7143
+            ],
+            [
+              1.34,
+              173.913
+            ],
+            [
+              1.38,
+              181.8182
+            ],
+            [
+              1.72,
+              258.0645
+            ],
+            [
+              1.76,
+              173.913
+            ],
+            [
+              1.8,
+              216.2162
+            ],
+            [
+              1.84,
+              186.0465
+            ],
+            [
+              1.88,
+              148.1481
+            ],
+            [
+              1.98,
+              421.0526
+            ],
+            [
+              2.02,
+              190.4762
+            ],
+            [
+              2.06,
+              173.913
+            ],
+            [
+              2.1,
+              156.8627
+            ],
+            [
+              2.14,
+              190.4762
+            ],
+            [
+              2.18,
+              170.2128
+            ],
+            [
+              2.22,
+              170.2128
+            ],
+            [
+              2.26,
+              163.2653
+            ],
+            [
+              2.3,
+              160.0
+            ],
+            [
+              2.34,
+              148.1481
+            ],
+            [
+              2.38,
+              156.8627
+            ],
+            [
+              2.42,
+              148.1481
+            ],
+            [
+              2.46,
+              166.6667
+            ],
+            [
+              2.5,
+              153.8462
+            ],
+            [
+              2.54,
+              150.9434
+            ],
+            [
+              2.58,
+              145.4545
+            ],
+            [
+              2.62,
+              145.4545
+            ],
+            [
+              2.66,
+              125.0
+            ],
+            [
+              2.74,
+              119.403
+            ],
+            [
+              2.78,
+              133.3333
+            ],
+            [
+              2.98,
+              70.7965
+            ],
+            [
+              3.08,
+              173.913
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7222,
+        "approx_words_per_second": 2.6578
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "for",
+            "professor",
+            "sproul",
+            "the",
+            "president",
+            "of",
+            "the",
+            "university"
+          ],
+          "asr_tokens": [
+            "for",
+            "professor",
+            "sproul",
+            "the",
+            "president",
+            "of",
+            "the",
+            "university"
+          ],
+          "differences": [],
+          "transcript": "for Professor Sproul, the president of the university.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2,
+              "avg_logprob": -0.3491,
+              "no_speech_prob": 0.0039
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "for",
+            "professor",
+            "sproul",
+            "the",
+            "president",
+            "of",
+            "the",
+            "university"
+          ],
+          "asr_tokens": [
+            "for",
+            "professor",
+            "sproul",
+            "the",
+            "president",
+            "of",
+            "the",
+            "university"
+          ],
+          "differences": [],
+          "transcript": "for Professor Sproul, the President of the University.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.3823,
+              "no_speech_prob": 0.0193
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "025_1.2_berkeley-1942__01-single.wav",
+      "text": "This is the office of the President of the United States calling.",
+      "speaker": "White House caller",
+      "voice": "Kore",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "025_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "a2ce0dfcd92e6fcd0f2c0b8a0e5e36f591332ede7d6b3aac00f1424f9174a4a2",
+      "bytes": 183884,
+      "metrics": {
+        "duration_seconds": 3.83,
+        "active_span_seconds": 3.6,
+        "active_seconds": 3.41,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.04,
+        "interior_silences": [
+          {
+            "start": 1.55,
+            "duration": 0.04
+          },
+          {
+            "start": 2.89,
+            "duration": 0.03
+          },
+          {
+            "start": 3.13,
+            "duration": 0.03
+          },
+          {
+            "start": 3.25,
+            "duration": 0.03
+          },
+          {
+            "start": 0.58,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -2.5779,
+        "rms_dbfs": -21.2566,
+        "speech_span_rms_dbfs": -20.9877,
+        "activity_threshold_dbfs": -44.0083,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 124.6154,
+          "median": 150.9434,
+          "p90": 320.0,
+          "p90_p10_semitones": 16.3271,
+          "frames": 119,
+          "contour_approx": [
+            [
+              0.1,
+              195.122
+            ],
+            [
+              0.14,
+              163.2653
+            ],
+            [
+              0.18,
+              137.931
+            ],
+            [
+              0.22,
+              140.3509
+            ],
+            [
+              0.26,
+              163.2653
+            ],
+            [
+              0.3,
+              177.7778
+            ],
+            [
+              0.34,
+              205.1282
+            ],
+            [
+              0.38,
+              200.0
+            ],
+            [
+              0.6,
+              363.6364
+            ],
+            [
+              0.64,
+              177.7778
+            ],
+            [
+              0.68,
+              160.0
+            ],
+            [
+              0.72,
+              148.1481
+            ],
+            [
+              0.76,
+              173.913
+            ],
+            [
+              0.8,
+              307.6923
+            ],
+            [
+              0.84,
+              400.0
+            ],
+            [
+              0.94,
+              142.8571
+            ],
+            [
+              0.98,
+              153.8462
+            ],
+            [
+              1.02,
+              153.8462
+            ],
+            [
+              1.06,
+              307.6923
+            ],
+            [
+              1.12,
+              166.6667
+            ],
+            [
+              1.16,
+              163.2653
+            ],
+            [
+              1.2,
+              163.2653
+            ],
+            [
+              1.36,
+              320.0
+            ],
+            [
+              1.4,
+              145.4545
+            ],
+            [
+              1.44,
+              140.3509
+            ],
+            [
+              1.48,
+              150.9434
+            ],
+            [
+              1.52,
+              123.0769
+            ],
+            [
+              1.68,
+              156.8627
+            ],
+            [
+              1.72,
+              150.9434
+            ],
+            [
+              1.76,
+              140.3509
+            ],
+            [
+              1.8,
+              170.2128
+            ],
+            [
+              1.84,
+              163.2653
+            ],
+            [
+              1.88,
+              150.9434
+            ],
+            [
+              1.92,
+              145.4545
+            ],
+            [
+              1.96,
+              140.3509
+            ],
+            [
+              2.0,
+              333.3333
+            ],
+            [
+              2.1,
+              140.3509
+            ],
+            [
+              2.14,
+              145.4545
+            ],
+            [
+              2.18,
+              148.1481
+            ],
+            [
+              2.22,
+              163.2653
+            ],
+            [
+              2.26,
+              156.8627
+            ],
+            [
+              2.3,
+              150.9434
+            ],
+            [
+              2.34,
+              148.1481
+            ],
+            [
+              2.38,
+              142.8571
+            ],
+            [
+              2.42,
+              140.3509
+            ],
+            [
+              2.46,
+              142.8571
+            ],
+            [
+              2.5,
+              135.5932
+            ],
+            [
+              2.54,
+              142.8571
+            ],
+            [
+              2.58,
+              140.3509
+            ],
+            [
+              2.62,
+              148.1481
+            ],
+            [
+              2.66,
+              135.5932
+            ],
+            [
+              2.7,
+              123.0769
+            ],
+            [
+              2.94,
+              123.0769
+            ],
+            [
+              2.98,
+              112.6761
+            ],
+            [
+              3.02,
+              111.1111
+            ],
+            [
+              3.06,
+              320.0
+            ],
+            [
+              3.2,
+              421.0526
+            ],
+            [
+              3.34,
+              129.0323
+            ],
+            [
+              3.38,
+              103.8961
+            ],
+            [
+              3.66,
+              150.9434
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7256,
+        "approx_words_per_second": 3.3333
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "this",
+            "is",
+            "the",
+            "office",
+            "of",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "calling"
+          ],
+          "asr_tokens": [
+            "this",
+            "is",
+            "the",
+            "office",
+            "of",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "calling"
+          ],
+          "differences": [],
+          "transcript": "This is the Office of the President of the United States Calling.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.2916,
+              "no_speech_prob": 0.0017
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "this",
+            "is",
+            "the",
+            "office",
+            "of",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "calling"
+          ],
+          "asr_tokens": [
+            "this",
+            "is",
+            "the",
+            "office",
+            "of",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "calling"
+          ],
+          "differences": [],
+          "transcript": "This is the office of the president of the United States calling.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.2969,
+              "no_speech_prob": 0.0118
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "026_1.2_berkeley-1942__01-single.wav",
+      "text": "Ahh... uh... sorry.",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "026_1.2_berkeley-1942"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'Oh, but, sorry.'; tiny: \"Oh, I'm sorry.\". Expected: 'Ahh... uh... sorry.'."
+        }
+      ],
+      "sha256": "e1bcd3d67cfebc570527a7575bff81385724c00ea59c9c29f7f1675c502e2204",
+      "bytes": 92204,
+      "metrics": {
+        "duration_seconds": 1.92,
+        "active_span_seconds": 1.58,
+        "active_seconds": 1.19,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.25,
+        "longest_interior_silence_seconds": 0.16,
+        "interior_silences": [
+          {
+            "start": 0.47,
+            "duration": 0.16
+          },
+          {
+            "start": 0.75,
+            "duration": 0.16
+          },
+          {
+            "start": 0.28,
+            "duration": 0.06
+          }
+        ],
+        "peak_dbfs": -1.9059,
+        "rms_dbfs": -18.3405,
+        "speech_span_rms_dbfs": -17.4942,
+        "activity_threshold_dbfs": -39.8011,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 173.913,
+          "median": 197.8022,
+          "p90": 308.9231,
+          "p90_p10_semitones": 9.9466,
+          "frames": 30,
+          "contour_approx": [
+            [
+              0.08,
+              296.2963
+            ],
+            [
+              0.1,
+              333.3333
+            ],
+            [
+              0.12,
+              320.0
+            ],
+            [
+              0.14,
+              307.6923
+            ],
+            [
+              0.16,
+              133.3333
+            ],
+            [
+              0.18,
+              205.1282
+            ],
+            [
+              0.2,
+              205.1282
+            ],
+            [
+              0.22,
+              205.1282
+            ],
+            [
+              0.24,
+              186.0465
+            ],
+            [
+              0.26,
+              210.5263
+            ],
+            [
+              0.32,
+              444.4444
+            ],
+            [
+              0.34,
+              210.5263
+            ],
+            [
+              0.36,
+              210.5263
+            ],
+            [
+              0.38,
+              205.1282
+            ],
+            [
+              0.4,
+              205.1282
+            ],
+            [
+              0.42,
+              216.2162
+            ],
+            [
+              1.22,
+              210.5263
+            ],
+            [
+              1.24,
+              190.4762
+            ],
+            [
+              1.26,
+              186.0465
+            ],
+            [
+              1.28,
+              181.8182
+            ],
+            [
+              1.3,
+              177.7778
+            ],
+            [
+              1.32,
+              173.913
+            ],
+            [
+              1.34,
+              177.7778
+            ],
+            [
+              1.36,
+              177.7778
+            ],
+            [
+              1.38,
+              170.2128
+            ],
+            [
+              1.4,
+              173.913
+            ],
+            [
+              1.42,
+              181.8182
+            ],
+            [
+              1.44,
+              190.4762
+            ],
+            [
+              1.46,
+              190.4762
+            ],
+            [
+              1.48,
+              186.0465
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5556,
+        "approx_words_per_second": 1.8987
+      },
+      "context_review_markers": [
+        "very_short",
+        "ellipsis",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.3333,
+          "word_error_rate": 0.6667,
+          "expected_tokens": [
+            "ahh",
+            "uh",
+            "sorry"
+          ],
+          "asr_tokens": [
+            "oh",
+            "but",
+            "sorry"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ahh",
+              "asr": "oh",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "uh",
+              "asr": "but",
+              "pos": 1
+            }
+          ],
+          "transcript": "Oh, but, sorry.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.545,
+              "no_speech_prob": 0.0035
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.3333,
+          "word_error_rate": 0.6667,
+          "expected_tokens": [
+            "ahh",
+            "uh",
+            "sorry"
+          ],
+          "asr_tokens": [
+            "oh",
+            "i'm",
+            "sorry"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ahh",
+              "asr": "oh",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "uh",
+              "asr": "i'm",
+              "pos": 1
+            }
+          ],
+          "transcript": "Oh, I'm sorry.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6354,
+              "no_speech_prob": 0.0488
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "026_1.2_berkeley-1942__02-single.wav",
+      "text": "How can I help?",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "026_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "6e011b314aac360731ad46a93963959ecb31b7ac0275f4074e676ed3a5377380",
+      "bytes": 53324,
+      "metrics": {
+        "duration_seconds": 1.11,
+        "active_span_seconds": 0.73,
+        "active_seconds": 0.6,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.24,
+        "longest_interior_silence_seconds": 0.09,
+        "interior_silences": [
+          {
+            "start": 0.75,
+            "duration": 0.09
+          },
+          {
+            "start": 0.31,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -0.9663,
+        "rms_dbfs": -15.1932,
+        "speech_span_rms_dbfs": -13.3733,
+        "activity_threshold_dbfs": -36.8926,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 173.913,
+          "median": 222.2222,
+          "p90": 377.4892,
+          "p90_p10_semitones": 13.4168,
+          "frames": 23,
+          "contour_approx": [
+            [
+              0.18,
+              186.0465
+            ],
+            [
+              0.2,
+              177.7778
+            ],
+            [
+              0.22,
+              173.913
+            ],
+            [
+              0.24,
+              170.2128
+            ],
+            [
+              0.26,
+              173.913
+            ],
+            [
+              0.28,
+              173.913
+            ],
+            [
+              0.3,
+              173.913
+            ],
+            [
+              0.36,
+              222.2222
+            ],
+            [
+              0.38,
+              216.2162
+            ],
+            [
+              0.4,
+              205.1282
+            ],
+            [
+              0.42,
+              210.5263
+            ],
+            [
+              0.44,
+              216.2162
+            ],
+            [
+              0.46,
+              222.2222
+            ],
+            [
+              0.48,
+              228.5714
+            ],
+            [
+              0.5,
+              242.4242
+            ],
+            [
+              0.52,
+              258.0645
+            ],
+            [
+              0.54,
+              275.8621
+            ],
+            [
+              0.56,
+              307.6923
+            ],
+            [
+              0.58,
+              363.6364
+            ],
+            [
+              0.6,
+              400.0
+            ],
+            [
+              0.62,
+              400.0
+            ],
+            [
+              0.64,
+              380.9524
+            ],
+            [
+              0.7,
+              320.0
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7419,
+        "approx_words_per_second": 5.4795
+      },
+      "context_review_markers": [
+        "question/reaction",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "how",
+            "can",
+            "i",
+            "help"
+          ],
+          "asr_tokens": [
+            "how",
+            "can",
+            "i",
+            "help"
+          ],
+          "differences": [],
+          "transcript": "How can I help?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3962,
+              "no_speech_prob": 0.0144
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "how",
+            "can",
+            "i",
+            "help"
+          ],
+          "asr_tokens": [
+            "how",
+            "can",
+            "i",
+            "help"
+          ],
+          "differences": [],
+          "transcript": "How can I help?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.4071,
+              "no_speech_prob": 0.0422
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "027_1.2_berkeley-1942__01-single.wav",
+      "text": "The President wants to speak with Professor Oppenheimer.",
+      "speaker": "White House caller",
+      "voice": "Kore",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "027_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "c0b1ef03aee59fc09e4c0a43986c133713801fa1c131dbe4cf9402ba82155251",
+      "bytes": 159884,
+      "metrics": {
+        "duration_seconds": 3.33,
+        "active_span_seconds": 3.04,
+        "active_seconds": 2.66,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 1.79,
+            "duration": 0.08
+          },
+          {
+            "start": 1.31,
+            "duration": 0.05
+          },
+          {
+            "start": 1.53,
+            "duration": 0.05
+          },
+          {
+            "start": 2.0,
+            "duration": 0.05
+          },
+          {
+            "start": 1.07,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -1.3988,
+        "rms_dbfs": -16.3965,
+        "speech_span_rms_dbfs": -16.0009,
+        "activity_threshold_dbfs": -38.4729,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 135.827,
+          "median": 183.9323,
+          "p90": 285.7143,
+          "p90_p10_semitones": 12.8736,
+          "frames": 102,
+          "contour_approx": [
+            [
+              0.08,
+              228.5714
+            ],
+            [
+              0.12,
+              195.122
+            ],
+            [
+              0.16,
+              216.2162
+            ],
+            [
+              0.2,
+              216.2162
+            ],
+            [
+              0.3,
+              250.0
+            ],
+            [
+              0.34,
+              258.0645
+            ],
+            [
+              0.38,
+              266.6667
+            ],
+            [
+              0.42,
+              275.8621
+            ],
+            [
+              0.46,
+              258.0645
+            ],
+            [
+              0.5,
+              285.7143
+            ],
+            [
+              0.54,
+              275.8621
+            ],
+            [
+              0.58,
+              258.0645
+            ],
+            [
+              0.62,
+              258.0645
+            ],
+            [
+              0.66,
+              235.2941
+            ],
+            [
+              0.7,
+              333.3333
+            ],
+            [
+              0.78,
+              117.6471
+            ],
+            [
+              0.82,
+              177.7778
+            ],
+            [
+              0.86,
+              186.0465
+            ],
+            [
+              0.9,
+              190.4762
+            ],
+            [
+              0.94,
+              190.4762
+            ],
+            [
+              0.98,
+              186.0465
+            ],
+            [
+              1.16,
+              186.0465
+            ],
+            [
+              1.2,
+              160.0
+            ],
+            [
+              1.38,
+              177.7778
+            ],
+            [
+              1.42,
+              170.2128
+            ],
+            [
+              1.46,
+              163.2653
+            ],
+            [
+              1.5,
+              153.8462
+            ],
+            [
+              1.64,
+              160.0
+            ],
+            [
+              1.68,
+              153.8462
+            ],
+            [
+              1.72,
+              148.1481
+            ],
+            [
+              1.92,
+              181.8182
+            ],
+            [
+              1.96,
+              160.0
+            ],
+            [
+              2.06,
+              195.122
+            ],
+            [
+              2.1,
+              170.2128
+            ],
+            [
+              2.14,
+              160.0
+            ],
+            [
+              2.26,
+              170.2128
+            ],
+            [
+              2.3,
+              156.8627
+            ],
+            [
+              2.34,
+              285.7143
+            ],
+            [
+              2.38,
+              363.6364
+            ],
+            [
+              2.42,
+              380.9524
+            ],
+            [
+              2.46,
+              156.8627
+            ],
+            [
+              2.5,
+              156.8627
+            ],
+            [
+              2.54,
+              148.1481
+            ],
+            [
+              2.62,
+              145.4545
+            ],
+            [
+              2.66,
+              137.931
+            ],
+            [
+              2.7,
+              135.5932
+            ],
+            [
+              2.74,
+              129.0323
+            ],
+            [
+              2.8,
+              135.5932
+            ],
+            [
+              2.86,
+              111.1111
+            ],
+            [
+              2.9,
+              106.6667
+            ],
+            [
+              2.94,
+              285.7143
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7907,
+        "approx_words_per_second": 2.6316
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "president",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "professor",
+            "oppenheimer"
+          ],
+          "asr_tokens": [
+            "the",
+            "president",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "professor",
+            "oppenheimer"
+          ],
+          "differences": [],
+          "transcript": "The president wants to speak with Professor Oppenheimer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.28,
+              "avg_logprob": -0.2965,
+              "no_speech_prob": 0.0014
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "president",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "professor",
+            "oppenheimer"
+          ],
+          "asr_tokens": [
+            "the",
+            "president",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "professor",
+            "oppenheimer"
+          ],
+          "differences": [],
+          "transcript": "The president wants to speak with Professor Oppenheimer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2,
+              "avg_logprob": -0.3458,
+              "no_speech_prob": 0.0151
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "028_1.2_berkeley-1942__01-single.wav",
+      "text": "Right away.",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "028_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "26f3bdeb27043aeeea63f1d0db68cc1b2aa674a2b9da043821ac8efec7921009",
+      "bytes": 49964,
+      "metrics": {
+        "duration_seconds": 1.04,
+        "active_span_seconds": 0.5,
+        "active_seconds": 0.49,
+        "lead_seconds": 0.15,
+        "tail_seconds": 0.39,
+        "longest_interior_silence_seconds": 0,
+        "interior_silences": [],
+        "peak_dbfs": -1.5302,
+        "rms_dbfs": -17.5696,
+        "speech_span_rms_dbfs": -14.3895,
+        "activity_threshold_dbfs": -38.8459,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 146.7181,
+          "median": 177.7778,
+          "p90": 195.122,
+          "p90_p10_semitones": 4.9359,
+          "frames": 18,
+          "contour_approx": [
+            [
+              0.14,
+              200.0
+            ],
+            [
+              0.16,
+              177.7778
+            ],
+            [
+              0.18,
+              173.913
+            ],
+            [
+              0.2,
+              181.8182
+            ],
+            [
+              0.22,
+              177.7778
+            ],
+            [
+              0.24,
+              170.2128
+            ],
+            [
+              0.26,
+              166.6667
+            ],
+            [
+              0.28,
+              163.2653
+            ],
+            [
+              0.3,
+              163.2653
+            ],
+            [
+              0.32,
+              166.6667
+            ],
+            [
+              0.34,
+              190.4762
+            ],
+            [
+              0.36,
+              195.122
+            ],
+            [
+              0.38,
+              195.122
+            ],
+            [
+              0.4,
+              190.4762
+            ],
+            [
+              0.42,
+              181.8182
+            ],
+            [
+              0.44,
+              177.7778
+            ],
+            [
+              0.5,
+              108.1081
+            ],
+            [
+              0.54,
+              89.8876
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.75,
+        "approx_words_per_second": 4.0
+      },
+      "context_review_markers": [
+        "very_short"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "right",
+            "away"
+          ],
+          "asr_tokens": [
+            "right",
+            "away"
+          ],
+          "differences": [],
+          "transcript": "Right away.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.5873,
+              "no_speech_prob": 0.0135
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "right",
+            "away"
+          ],
+          "asr_tokens": [
+            "right",
+            "away"
+          ],
+          "differences": [],
+          "transcript": "Right away.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 1.0,
+              "avg_logprob": -0.5724,
+              "no_speech_prob": 0.1719
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "029_1.2_berkeley-1942__01-single.wav",
+      "text": "Professor Oppenheimer, the President of the United States wants to speak with you.",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "029_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "50c2a1884124a0aabec6128a6797c226d21c1e1e54e0617641d772a782f91cbe",
+      "bytes": 202124,
+      "metrics": {
+        "duration_seconds": 4.21,
+        "active_span_seconds": 3.67,
+        "active_seconds": 3.15,
+        "lead_seconds": 0.37,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.11,
+        "interior_silences": [
+          {
+            "start": 1.34,
+            "duration": 0.11
+          },
+          {
+            "start": 3.7,
+            "duration": 0.08
+          },
+          {
+            "start": 1.58,
+            "duration": 0.05
+          },
+          {
+            "start": 2.15,
+            "duration": 0.05
+          },
+          {
+            "start": 3.56,
+            "duration": 0.05
+          }
+        ],
+        "peak_dbfs": -0.0364,
+        "rms_dbfs": -12.9862,
+        "speech_span_rms_dbfs": -12.3901,
+        "activity_threshold_dbfs": -35.3485,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 195.122,
+          "median": 242.4242,
+          "p90": 307.6923,
+          "p90_p10_semitones": 7.8853,
+          "frames": 131,
+          "contour_approx": [
+            [
+              0.38,
+              444.4444
+            ],
+            [
+              0.44,
+              242.4242
+            ],
+            [
+              0.52,
+              285.7143
+            ],
+            [
+              0.58,
+              266.6667
+            ],
+            [
+              0.68,
+              275.8621
+            ],
+            [
+              0.74,
+              400.0
+            ],
+            [
+              0.82,
+              242.4242
+            ],
+            [
+              0.92,
+              275.8621
+            ],
+            [
+              0.98,
+              275.8621
+            ],
+            [
+              1.04,
+              258.0645
+            ],
+            [
+              1.1,
+              275.8621
+            ],
+            [
+              1.16,
+              285.7143
+            ],
+            [
+              1.22,
+              307.6923
+            ],
+            [
+              1.28,
+              333.3333
+            ],
+            [
+              1.42,
+              250.0
+            ],
+            [
+              1.48,
+              200.0
+            ],
+            [
+              1.54,
+              216.2162
+            ],
+            [
+              1.74,
+              250.0
+            ],
+            [
+              1.8,
+              285.7143
+            ],
+            [
+              1.86,
+              258.0645
+            ],
+            [
+              1.92,
+              285.7143
+            ],
+            [
+              1.98,
+              296.2963
+            ],
+            [
+              2.04,
+              296.2963
+            ],
+            [
+              2.1,
+              275.8621
+            ],
+            [
+              2.24,
+              205.1282
+            ],
+            [
+              2.3,
+              250.0
+            ],
+            [
+              2.36,
+              235.2941
+            ],
+            [
+              2.42,
+              228.5714
+            ],
+            [
+              2.48,
+              222.2222
+            ],
+            [
+              2.54,
+              210.5263
+            ],
+            [
+              2.6,
+              228.5714
+            ],
+            [
+              2.66,
+              235.2941
+            ],
+            [
+              2.72,
+              195.122
+            ],
+            [
+              2.92,
+              228.5714
+            ],
+            [
+              2.98,
+              195.122
+            ],
+            [
+              3.16,
+              222.2222
+            ],
+            [
+              3.22,
+              200.0
+            ],
+            [
+              3.28,
+              200.0
+            ],
+            [
+              3.42,
+              205.1282
+            ],
+            [
+              3.48,
+              170.2128
+            ],
+            [
+              3.62,
+              195.122
+            ],
+            [
+              3.68,
+              160.0
+            ],
+            [
+              3.9,
+              148.1481
+            ],
+            [
+              3.96,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8912,
+        "approx_words_per_second": 3.5422
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "professor",
+            "oppenheimer",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "you"
+          ],
+          "asr_tokens": [
+            "professor",
+            "oppenheimer",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "you"
+          ],
+          "differences": [],
+          "transcript": "Professor Oppenheimer, the President of the United States wants to speak with you.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.2335,
+              "no_speech_prob": 0.0037
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "professor",
+            "oppenheimer",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "you"
+          ],
+          "asr_tokens": [
+            "professor",
+            "oppenheimer",
+            "the",
+            "president",
+            "of",
+            "the",
+            "united",
+            "states",
+            "wants",
+            "to",
+            "speak",
+            "with",
+            "you"
+          ],
+          "differences": [],
+          "transcript": "Professor Oppenheimer, the President of the United States wants to speak with you.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.2218,
+              "no_speech_prob": 0.0265
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "030_1.2_berkeley-1942__01-single.wav",
+      "text": "What?!",
+      "speaker": "Oppenheimer",
+      "voice": "Orus",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "030_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "7f00a604b1037db2494b81d69b1207283c7c91f024b354dee7ee76877b1bac48",
+      "bytes": 37004,
+      "metrics": {
+        "duration_seconds": 0.77,
+        "active_span_seconds": 0.44,
+        "active_seconds": 0.4,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.19,
+        "longest_interior_silence_seconds": 0.03,
+        "interior_silences": [
+          {
+            "start": 0.42,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -2.3214,
+        "rms_dbfs": -19.8523,
+        "speech_span_rms_dbfs": -17.4228,
+        "activity_threshold_dbfs": -39.933,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 222.2222,
+          "median": 333.3333,
+          "p90": 444.4444,
+          "p90_p10_semitones": 12.0,
+          "frames": 11,
+          "contour_approx": [
+            [
+              0.24,
+              195.122
+            ],
+            [
+              0.26,
+              222.2222
+            ],
+            [
+              0.28,
+              258.0645
+            ],
+            [
+              0.3,
+              296.2963
+            ],
+            [
+              0.32,
+              320.0
+            ],
+            [
+              0.34,
+              333.3333
+            ],
+            [
+              0.36,
+              347.8261
+            ],
+            [
+              0.38,
+              347.8261
+            ],
+            [
+              0.5,
+              444.4444
+            ],
+            [
+              0.52,
+              444.4444
+            ],
+            [
+              0.54,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6471,
+        "approx_words_per_second": 2.2727
+      },
+      "context_review_markers": [
+        "very_short",
+        "question/reaction",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "what"
+          ],
+          "asr_tokens": [
+            "what"
+          ],
+          "differences": [],
+          "transcript": "What?!",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 0.84,
+              "avg_logprob": -0.8192,
+              "no_speech_prob": 0.0229
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "what"
+          ],
+          "asr_tokens": [
+            "what"
+          ],
+          "differences": [],
+          "transcript": "What?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 0.5,
+              "avg_logprob": -0.7016,
+              "no_speech_prob": 0.1052
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "031_1.2_berkeley-1942__01-single.wav",
+      "text": "Can you talk to him?",
+      "speaker": "Berkeley secretary",
+      "voice": "Leda",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "031_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "691181a568dc905c4548b78b8216ade9d749fa60cc3c98f0fbf6f2c0b920126b",
+      "bytes": 96044,
+      "metrics": {
+        "duration_seconds": 2.0,
+        "active_span_seconds": 1.39,
+        "active_seconds": 1.2,
+        "lead_seconds": 0.22,
+        "tail_seconds": 0.39,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 1.15,
+            "duration": 0.1
+          },
+          {
+            "start": 0.91,
+            "duration": 0.04
+          },
+          {
+            "start": 0.57,
+            "duration": 0.03
+          },
+          {
+            "start": 0.54,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.7719,
+        "rms_dbfs": -14.9225,
+        "speech_span_rms_dbfs": -13.3425,
+        "activity_threshold_dbfs": -36.9573,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 206.2078,
+          "median": 258.0645,
+          "p90": 285.7143,
+          "p90_p10_semitones": 5.6457,
+          "frames": 53,
+          "contour_approx": [
+            [
+              0.3,
+              235.2941
+            ],
+            [
+              0.32,
+              242.4242
+            ],
+            [
+              0.34,
+              235.2941
+            ],
+            [
+              0.36,
+              235.2941
+            ],
+            [
+              0.38,
+              235.2941
+            ],
+            [
+              0.4,
+              235.2941
+            ],
+            [
+              0.42,
+              235.2941
+            ],
+            [
+              0.44,
+              235.2941
+            ],
+            [
+              0.46,
+              235.2941
+            ],
+            [
+              0.48,
+              222.2222
+            ],
+            [
+              0.5,
+              228.5714
+            ],
+            [
+              0.52,
+              250.0
+            ],
+            [
+              0.58,
+              258.0645
+            ],
+            [
+              0.6,
+              258.0645
+            ],
+            [
+              0.66,
+              190.4762
+            ],
+            [
+              0.68,
+              195.122
+            ],
+            [
+              0.7,
+              195.122
+            ],
+            [
+              0.72,
+              195.122
+            ],
+            [
+              0.74,
+              200.0
+            ],
+            [
+              0.76,
+              205.1282
+            ],
+            [
+              0.78,
+              210.5263
+            ],
+            [
+              0.8,
+              222.2222
+            ],
+            [
+              0.82,
+              235.2941
+            ],
+            [
+              0.84,
+              242.4242
+            ],
+            [
+              0.86,
+              250.0
+            ],
+            [
+              0.88,
+              266.6667
+            ],
+            [
+              0.96,
+              363.6364
+            ],
+            [
+              0.98,
+              285.7143
+            ],
+            [
+              1.0,
+              307.6923
+            ],
+            [
+              1.02,
+              333.3333
+            ],
+            [
+              1.04,
+              363.6364
+            ],
+            [
+              1.06,
+              275.8621
+            ],
+            [
+              1.08,
+              266.6667
+            ],
+            [
+              1.1,
+              266.6667
+            ],
+            [
+              1.12,
+              258.0645
+            ],
+            [
+              1.14,
+              258.0645
+            ],
+            [
+              1.26,
+              275.8621
+            ],
+            [
+              1.28,
+              266.6667
+            ],
+            [
+              1.3,
+              266.6667
+            ],
+            [
+              1.32,
+              258.0645
+            ],
+            [
+              1.34,
+              258.0645
+            ],
+            [
+              1.36,
+              266.6667
+            ],
+            [
+              1.38,
+              266.6667
+            ],
+            [
+              1.4,
+              266.6667
+            ],
+            [
+              1.42,
+              266.6667
+            ],
+            [
+              1.44,
+              266.6667
+            ],
+            [
+              1.46,
+              266.6667
+            ],
+            [
+              1.48,
+              275.8621
+            ],
+            [
+              1.5,
+              275.8621
+            ],
+            [
+              1.52,
+              285.7143
+            ],
+            [
+              1.54,
+              285.7143
+            ],
+            [
+              1.56,
+              275.8621
+            ],
+            [
+              1.58,
+              285.7143
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8413,
+        "approx_words_per_second": 3.5971
+      },
+      "context_review_markers": [
+        "question/reaction",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "can",
+            "you",
+            "talk",
+            "to",
+            "him"
+          ],
+          "asr_tokens": [
+            "can",
+            "you",
+            "talk",
+            "to",
+            "him"
+          ],
+          "differences": [],
+          "transcript": "Can you talk to him?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.236,
+              "no_speech_prob": 0.0051
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "can",
+            "you",
+            "talk",
+            "to",
+            "him"
+          ],
+          "asr_tokens": [
+            "can",
+            "you",
+            "talk",
+            "to",
+            "him"
+          ],
+          "differences": [],
+          "transcript": "Can you talk to him?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2357,
+              "no_speech_prob": 0.0464
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "032_1.2_berkeley-1942__01-single.wav",
+      "text": "Yes...",
+      "speaker": "Oppenheimer",
+      "voice": "Orus",
+      "batch": "1.2-1.3",
+      "route_ids": [
+        "032_1.2_berkeley-1942"
+      ],
+      "flags": [],
+      "sha256": "3793ade6cb30567f63174d49f91003d8a3b6fb8f9a3ba7701957adb90d89af15",
+      "bytes": 64364,
+      "metrics": {
+        "duration_seconds": 1.34,
+        "active_span_seconds": 1.11,
+        "active_seconds": 1.1,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0,
+        "interior_silences": [],
+        "peak_dbfs": -5.8132,
+        "rms_dbfs": -24.2494,
+        "speech_span_rms_dbfs": -23.4317,
+        "activity_threshold_dbfs": -46.5301,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 91.8495,
+          "median": 144.1558,
+          "p90": 180.0,
+          "p90_p10_semitones": 11.6478,
+          "frames": 30,
+          "contour_approx": [
+            [
+              0.2,
+              400.0
+            ],
+            [
+              0.22,
+              320.0
+            ],
+            [
+              0.24,
+              200.0
+            ],
+            [
+              0.42,
+              145.4545
+            ],
+            [
+              0.44,
+              137.931
+            ],
+            [
+              0.46,
+              115.942
+            ],
+            [
+              0.5,
+              117.6471
+            ],
+            [
+              0.52,
+              121.2121
+            ],
+            [
+              0.54,
+              125.0
+            ],
+            [
+              0.56,
+              129.0323
+            ],
+            [
+              0.58,
+              135.5932
+            ],
+            [
+              0.6,
+              142.8571
+            ],
+            [
+              0.62,
+              148.1481
+            ],
+            [
+              0.64,
+              153.8462
+            ],
+            [
+              0.66,
+              160.0
+            ],
+            [
+              0.68,
+              166.6667
+            ],
+            [
+              0.7,
+              170.2128
+            ],
+            [
+              0.72,
+              177.7778
+            ],
+            [
+              0.74,
+              177.7778
+            ],
+            [
+              0.76,
+              177.7778
+            ],
+            [
+              0.78,
+              177.7778
+            ],
+            [
+              0.8,
+              166.6667
+            ],
+            [
+              0.82,
+              150.9434
+            ],
+            [
+              0.84,
+              126.9841
+            ],
+            [
+              0.86,
+              109.589
+            ],
+            [
+              0.88,
+              91.954
+            ],
+            [
+              0.9,
+              89.8876
+            ],
+            [
+              0.92,
+              93.0233
+            ],
+            [
+              0.94,
+              90.9091
+            ],
+            [
+              0.96,
+              89.8876
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.566,
+        "approx_words_per_second": 0.9009
+      },
+      "context_review_markers": [
+        "very_short",
+        "ellipsis",
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "yes"
+          ],
+          "asr_tokens": [
+            "yes"
+          ],
+          "differences": [],
+          "transcript": "Yes.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.7566,
+              "no_speech_prob": 0.0235
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "yes"
+          ],
+          "asr_tokens": [
+            "yes"
+          ],
+          "differences": [],
+          "transcript": "Yes",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5585,
+              "no_speech_prob": 0.0983
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 14,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Leda": {
+      "n": 8,
+      "median_pitch_proxy_hz": 219.2192,
+      "median_rms_dbfs": -13.8814
+    },
+    "Kore": {
+      "n": 4,
+      "median_pitch_proxy_hz": 172.2223,
+      "median_rms_dbfs": -17.1986
+    },
+    "Orus": {
+      "n": 2,
+      "median_pitch_proxy_hz": 238.7446,
+      "median_rms_dbfs": -20.4273
+    }
+  },
+  "summary": {
+    "screened": 12,
+    "candidate": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "021_1.2_berkeley-1942__01-single.wav",
+      "text": "Hello, this is the President's office calling.",
+      "voice": "Kore",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"Hello, this is the president's office hauling.\". Expected: \"Hello, this is the President's office calling.\". Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "026_1.2_berkeley-1942__01-single.wav",
+      "text": "Ahh... uh... sorry.",
+      "voice": "Leda",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'Oh, but, sorry.'; tiny: \"Oh, I'm sorry.\". Expected: 'Ahh... uh... sorry.'."
+        }
+      ]
+    }
+  ],
+  "uncertain": []
+}

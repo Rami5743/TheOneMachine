@@ -1,0 +1,362 @@
+[
+  {
+    "filename": "033_1.2_berkeley-1942__01-single.wav",
+    "text": "Hello?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "e74c74d151210a2cf3b867aa28bc91351c432edd7ccc4e94a73bb27881f675dd",
+    "duration_seconds": 0.61
+  },
+  {
+    "filename": "034_1.2_berkeley-1942__01-single.wav",
+    "text": "This is the White House calling.",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "3bb409d3c1afdf018c30ce91d11ba565db4de791266ada8db6d07ac39d5e4bba",
+    "duration_seconds": 1.97
+  },
+  {
+    "filename": "034_1.2_berkeley-1942__02-single.wav",
+    "text": "Are you able to speak with the President?",
+    "voice": "Kore",
+    "speaker": "White House caller",
+    "sha256": "03ce452b12084329388eb97d332c32409b14cf0f086528ef243a2d5b366ab4c6",
+    "duration_seconds": 2.04
+  },
+  {
+    "filename": "035_1.2_berkeley-1942__01-single.wav",
+    "text": "Yes.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "f9da1a9403ec7635edaf22a9bfe4617a0a86afc41ed98da3aeea3a0bc8c6eaf0",
+    "duration_seconds": 0.71
+  },
+  {
+    "filename": "036_1.2_berkeley-1942__01-single.wav",
+    "text": "Hello, Professor Oppenheimer, this is President Roosevelt speaking.",
+    "voice": "Charon",
+    "speaker": "Roosevelt",
+    "sha256": "536c3f9cbde413cdd57e299aafd803811681261e4cea7c8a6f876f15c4c0850a",
+    "duration_seconds": 3.5
+  },
+  {
+    "filename": "037_1.2_berkeley-1942__01-single.wav",
+    "text": "Yes, Mr. President.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "c39cd681a53734aaeb0bac7b51dc1527a81e2c29e863613ea8b187342a1afd02",
+    "duration_seconds": 1.77
+  },
+  {
+    "filename": "038_1.2_berkeley-1942__01-single.wav",
+    "text": "Your country needs you to run a national project of supreme importance for it.",
+    "voice": "Charon",
+    "speaker": "Roosevelt",
+    "sha256": "8208f67c7feec4e968eb09317f6d203f75409c5322fec6bc5d5845264d0901fc",
+    "duration_seconds": 5.92
+  },
+  {
+    "filename": "039_1.2_berkeley-1942__01-single.wav",
+    "text": "What is this about, Mr. President?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "5aa53e981cf5a8b8e21e948a7246b88d1ff180623b20a530219d5ec20addc009",
+    "duration_seconds": 1.84
+  },
+  {
+    "filename": "040_1.2_berkeley-1942__01-single.wav",
+    "text": "I can't say it over the phone.",
+    "voice": "Charon",
+    "speaker": "Roosevelt",
+    "sha256": "02c001bdb04c4b190592ba88e0222c23dea2f9ee6eaea2bfa658d82c5cdbc5e8",
+    "duration_seconds": 2.21
+  },
+  {
+    "filename": "040_1.2_berkeley-1942__02-single.wav",
+    "text": "You'll get all the details by courier, but you have to commit to keeping absolute secrecy.",
+    "voice": "Charon",
+    "speaker": "Roosevelt",
+    "sha256": "56f12069df22557d77c01019ed3e975fc30891316db3ebb52e2c2f91a880b295",
+    "duration_seconds": 5.81
+  },
+  {
+    "filename": "041_1.2_berkeley-1942__01-single.wav",
+    "text": "Um...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "fa24e80eefc05d223c3340986d0f0e8239194140361460a5ba22169213b2d43e",
+    "duration_seconds": 0.69
+  },
+  {
+    "filename": "042_1.2_berkeley-1942__01-single.wav",
+    "text": "You can refuse, of course, but you won't be able to talk about it with anyone.",
+    "voice": "Charon",
+    "speaker": "Roosevelt",
+    "sha256": "e092ad364dd657f97f7e0cfdcc72b0282def2d6b1e00b6a336c31c7c0fc36e6e",
+    "duration_seconds": 4.05
+  },
+  {
+    "filename": "043_1.2_berkeley-1942__01-single.wav",
+    "text": "All right.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "8e07f22b4a5f05b6a7ff5e23eac918b647e983040d7daace4a99376d9b57c695",
+    "duration_seconds": 1.26
+  },
+  {
+    "filename": "048_1.2_berkeley-1942__01-single.wav",
+    "text": "What the hell?!",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "cd802246247f68594fbab21ac7864fcb4c3d5ff3f98608cc4a452e92b11895e6",
+    "duration_seconds": 1.0
+  },
+  {
+    "filename": "049_1.2_berkeley-1942__01-single.wav",
+    "text": "Professor Oppenheimer, is everything all right?",
+    "voice": "Leda",
+    "speaker": "Berkeley secretary",
+    "sha256": "bba719ff736694129b9b4b5b20a11840eda2d27e1ce95ac588caabd5b41ca7e9",
+    "duration_seconds": 3.06
+  },
+  {
+    "filename": "050_1.2_berkeley-1942__01-single.wav",
+    "text": "Uh... yes... they... they just want me to analyze the results of a strange weather experiment.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "8d67f1680e0c883589f0505560e28bcdf9c85d0959da05142bce006732d3f788",
+    "duration_seconds": 6.29
+  },
+  {
+    "filename": "051_1.2_berkeley-1942__01-shared.wav",
+    "text": "To hell with Roosevelt, to hell with Einstein, to hell with Szilard, and to hell with me.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "18f4ba0abb64c896ccfd60832feecdadba9f11b6cadb564c40a24dd644fa1c43",
+    "duration_seconds": 6.93
+  },
+  {
+    "filename": "051_1.2_berkeley-1942__02-base.wav",
+    "text": "We're all sons of bitches.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "679eea8d7e90da92734fb9d4e5e702bba47a530b99682573dc7dd0f6588698c8",
+    "duration_seconds": 3.18
+  },
+  {
+    "filename": "053_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "Hello John, this is Robert.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "b702dfd8d980f5215ef7922aa358e2b900d94bb5c899b2fd18fc0faa6bfa95ad",
+    "duration_seconds": 1.95
+  },
+  {
+    "filename": "053_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "text": "Robert Oppenheimer.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "cbbfa684d1d71d33e10e8077ae31ef1fa15e9d3e027db567b0c0fe54f9f8b613",
+    "duration_seconds": 1.4
+  },
+  {
+    "filename": "054_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "Hello Robert, we haven't talked in years.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "68dbbdefd42d4c16b1353f9bcf31c162c2d4cf3f6d18c0d9f1dea4673fec6854",
+    "duration_seconds": 2.91
+  },
+  {
+    "filename": "054_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "text": "How are you?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c264e9f702d0c3c47b201fb641141d17035eda42992c7272690ff4725887146a",
+    "duration_seconds": 1.03
+  },
+  {
+    "filename": "055_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "Could have been better.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "b4704fc6a3f6b3bfb1dedcda92990d95ee393bffbdb3793b1d75abe4d4bc89f3",
+    "duration_seconds": 1.57
+  },
+  {
+    "filename": "055_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "text": "I'm collapsing under all the work.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "f50ff0084783843e214546aed47c8c4b9ab5f33a41e2ac40be11a92a30487dc9",
+    "duration_seconds": 2.83
+  },
+  {
+    "filename": "056_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "What are you working on?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "41c049533e98d723ffbd95cbe0d5f3a1eb5080a9e6f80229f5c3f7c04024147b",
+    "duration_seconds": 1.32
+  },
+  {
+    "filename": "057_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "Well, that's just it, that's what I wanted to talk to you about.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "a522d3fd2b7948ea7f0fd70f60ae302df89c2888287228c5e58eb1975a40078c",
+    "duration_seconds": 4.5
+  },
+  {
+    "filename": "057_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "text": "I need your help with a national project of the utmost importance.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "7aebba053d0e31545ea2ec0dcc45af8167f3abeb6f1533355704bb1423febe33",
+    "duration_seconds": 4.26
+  },
+  {
+    "filename": "057_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "text": "I can't tell you at this stage what it's about, but...",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "6fcb1a7ba6c062c847a3043130c0f161fea8e653ef894cc83689d9bc4d97ae8a",
+    "duration_seconds": 5.02
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "Drop the formalities.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5fc974f8870c3683106018e945433369ae05eee44cb77ff6536c60afa43e26c4",
+    "duration_seconds": 1.61
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "text": "I know exactly what this is about.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "44a00ad5bae6a25efa3ad6e31f4f8776e11936a5ac373482ef74f800171ca7a2",
+    "duration_seconds": 2.61
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "text": "Who do you think convinced Szilard to talk to Einstein?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "95acae9202a684637fcf76cba9bc80c451fe9524d1696faadfd12c5e8edc71f8",
+    "duration_seconds": 4.44
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "text": "Do you know how much I had to nag him?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c7258fe3288996c4326ee3765e6f7795bb8db0f3b63aeaa6ede50dc47db9d7c2",
+    "duration_seconds": 2.48
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__05-single.wav",
+    "text": "You people and your pacifist attitude got us into this mess.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1436d1e960444488f7168fcf265d97d83bef841ea8051636d9d1e7e4fd84703d",
+    "duration_seconds": 4.33
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__06-single.wav",
+    "text": "I'm glad you've finally come to your senses.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "969c61d2f8c1cddba1f75cf86d2e828f72680fd1a372d7c5d53d87b72816b3e3",
+    "duration_seconds": 2.86
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__07-single.wav",
+    "text": "Of course I'll be glad to help.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "db21e7ca8431c7d99dd8603219f565468e7bcc1e93345c637541ed169795ab16",
+    "duration_seconds": 2.1
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__08-single.wav",
+    "text": "It's either us, or Hitler, or Stalin.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c4f62b125f4fac04ac2c9b01daa6705931fdc195ab98103d128939f96cb36171",
+    "duration_seconds": 3.63
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__09-single.wav",
+    "text": "I'd rather it be us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "21636ef3f7c17620e0fa0ba7cca4a997dae0b59dc1921bc195ce600f2156ff0c",
+    "duration_seconds": 1.91
+  },
+  {
+    "filename": "058_1.3_oppenheimer-von-neumann-1943__10-single.wav",
+    "text": "It's not really my field, but I can try.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "19fd179e49ff1711893b0df7d399883752079a03b38330d81e8a7eb60ad51570",
+    "duration_seconds": 3.56
+  },
+  {
+    "filename": "059_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "When can you come to Los Alamos, New Mexico?",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "83b1382fe1d9dc0b8fbe0872dee846a0bea2506a1ccd34bfc7a9b2644cb552c8",
+    "duration_seconds": 2.49
+  },
+  {
+    "filename": "060_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "New Mexico?!",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b508488e06b07cc97f680c170294f38dc02f246406eebd611eea884eebdae1e4",
+    "duration_seconds": 1.35
+  },
+  {
+    "filename": "060_1.3_oppenheimer-von-neumann-1943__02-single.wav",
+    "text": "Of all the places in the world, you had to pick New Mexico?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b3fa55a5f49b67bfa46a6593037f4f86ba877283fe06e3244fe060b93759a55d",
+    "duration_seconds": 4.85
+  },
+  {
+    "filename": "060_1.3_oppenheimer-von-neumann-1943__03-single.wav",
+    "text": "Well, so be it.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "5d1213751e81aec5b0d2a3b251249b2bd8779c66179f63327e56ac689a847579",
+    "duration_seconds": 1.85
+  },
+  {
+    "filename": "060_1.3_oppenheimer-von-neumann-1943__04-single.wav",
+    "text": "For how long?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "19b576f6b3ef1f3a2a63d038a6469f1326a6c81f1027eddabe8b39948796dff0",
+    "duration_seconds": 0.97
+  },
+  {
+    "filename": "061_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "Until the end of the war, or the end of the project, whichever comes first.",
+    "voice": "Orus",
+    "speaker": "Oppenheimer",
+    "sha256": "5eb1f8feb91a861f3e461d9ef31f4887b0ed20bfa6ae92651b6b8daef96743a0",
+    "duration_seconds": 4.41
+  },
+  {
+    "filename": "062_1.3_oppenheimer-von-neumann-1943__01-single.wav",
+    "text": "Umm... give me two weeks; I need to settle things with the Institute.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f11231af5a5696581f6f50403e2580bf98d4950eb3d67cab6dae1a4459643bd8",
+    "duration_seconds": 4.91
+  }
+]
