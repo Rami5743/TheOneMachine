@@ -22,11 +22,13 @@ def ortho(s,expected):
   if re.search(r"\b"+word+r"s digit\b",expected,re.I):s=re.sub(r"\b"+str(number)+r"s(?=\s+digit\b)",word+'s',s)
  if re.search(r'\bprepernum\b',expected,re.I):s=re.sub(r'\b(?:prepare[- ]?numb|prepare[- ]?num|preparenum)\b','prepare num',s)
  if re.search(r'\badding to D\b',expected):s=re.sub(r'\badding (?:2|two) ?d\b','adding to d',s)
+ if re.search(r'\bInc\b',expected) and 'ink' not in expected.lower():s=re.sub(r'\bink\b','inc',s)
+ if re.search(r"\bALU\d+[’']s\b",expected,re.I):s=re.sub(r"\balu[- ]?(\d+)[’']?s\b",r"alu\1's",s)
  if re.search(r'\bhalfadder\b',expected,re.I):s=re.sub(r'\bhalf[ -]?adder\b','halfadder',s)
  if re.search(r'\bfulladder\b',expected,re.I):s=re.sub(r'\bfull[ -]?adder\b','fulladder',s)
  if re.search(r'\bline of thought 2\s*:',expected,re.I):s=re.sub(r'\bline of thought (?:to|too|two)\b','line of thought 2',s)
  for number,word in [(1,'one'),(2,'two'),(4,'four'),(8,'eight'),(10,'ten')]:
-  s=re.sub(r"\b(?:"+str(number)+"|"+word+r")[’']?s(?=\s+(?:digit|place|column)\b)",word+'s',s)
+  s=re.sub(r"\b(?:"+str(number)+"|"+word+r")[’']?s(?=\s+(?:digit|place|column|bit|group)\b)",word+'s',s)
  return s
 def normal_matches(row):
  a=[]

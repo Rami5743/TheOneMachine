@@ -1,0 +1,9 @@
+Generate 2 actual whole-sentence WAVs using Gemini TTS only in exact voices, PCM16 mono 24kHz, no music or effects. Save a flat ZIP narrator_en_retakes05.zip in the existing private folder narrator_en; verify counts, real links, SHA256, no permission change or overwriting. Read only exact English text below, not directions or context.
+
+tasks-2_002__02-single-retake-a.wav (Erinome)
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: excessive edge silence. base.en: "Three of the inputs and the output are buses 16 bits wide. The fourth input is a bus 7 bits wide and it's a control input on top."; tiny.en: "Three of the inputs and the output are buses 16 bits wide. The fourth input is a bus 7 bits wide and it's a control input on top."
+Exact English text: Three of the inputs and the output are buses 16 bits wide; the fourth input is a bus 7 bits wide, and it's a control input (on top).
+
+tasks-2_007__03-single-retake-a.wav (Erinome)
+Unspoken direction: Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: "That's tedious and wastes a lot of nans."; tiny.en: "That's tedious and wastes a lot of nans."
+Exact English text: That's tedious and wastes a lot of Nands.
