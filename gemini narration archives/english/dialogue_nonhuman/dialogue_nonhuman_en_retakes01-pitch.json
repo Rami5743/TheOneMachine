@@ -1,0 +1,52 @@
+{
+  "english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_retakes01.zip": {
+    "078_2.1_nand-workshop-1943__03-single-retake-a.wav": {
+      "frames": 83,
+      "p10": 143.5,
+      "median": 184.6,
+      "p90": 245.3,
+      "range_semitones": 9.3,
+      "voiced_high_ratio": 0.313
+    },
+    "084_2.1_nand-workshop-1943__01-single-retake-a.wav": {
+      "frames": 121,
+      "p10": 109.9,
+      "median": 136.7,
+      "p90": 222.6,
+      "range_semitones": 12.2,
+      "voiced_high_ratio": 0.116
+    },
+    "ui_nand_003__04-single-retake-a.wav": {
+      "frames": 107,
+      "p10": 111.2,
+      "median": 160.9,
+      "p90": 272.5,
+      "range_semitones": 15.5,
+      "voiced_high_ratio": 0.215
+    },
+    "084_2.1_nand-workshop-1943__02-single-retake-a.wav": {
+      "frames": 334,
+      "p10": 136.0,
+      "median": 191.0,
+      "p90": 269.4,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.284
+    },
+    "079_2.1_nand-workshop-1943__01-single-retake-a.wav": {
+      "frames": 18,
+      "p10": 137.6,
+      "median": 162.2,
+      "p90": 203.0,
+      "range_semitones": 6.7,
+      "voiced_high_ratio": 0.0
+    },
+    "083_2.1_nand-workshop-1943__03-single-retake-a.wav": {
+      "frames": 34,
+      "p10": 105.3,
+      "median": 164.0,
+      "p90": 208.6,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.0
+    }
+  }
+}

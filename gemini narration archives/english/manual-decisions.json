@@ -340,5 +340,11 @@
     "selected_member": "290_5.3_groves-security__01-female-retake-a.wav",
     "sha256": "ffa46fc10bf7b721ab78a89d3041716f16bf39e4c2a6a0eb42ac7352dee39432",
     "reason": "Both recognizers identify the exact name and possessive (Groves’ is an alternative written possessive for this surname), gender and remaining words exactly; no corroborated timing defect."
+  },
+  "ui_splitter_001__03-single.wav": {
+    "status": "pass",
+    "selected_member": "ui_splitter_001__03-single.wav",
+    "sha256": "519bd3c8d93b75161a42630305cda8c30897395b72ad34454b386941e8567635",
+    "reason": "Both independent ASRs recognize exact pronounced wording; work table is an orthographic variant of worktable. Original has lower median pitch and fraction of high voiced frames than alternate; no confirmed performance defect."
   }
 }

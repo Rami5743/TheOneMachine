@@ -1,0 +1,9 @@
+Produce exactly 2 actual English Gemini TTS WAVs in voice Sulafat, flat ZIP dialogue_2.5-livesay_en_retakes02.zip in existing private dialogue_2.5-livesay_en. Preserve every word, no other words, natural pace, no changes to existing files or permissions; verify exact count and return real link and SHA256.
+
+livesay_office__01-female-retake-r2-a.wav (Sulafat)
+Unspoken direction: Naturally greet a female player, read the same full sentence in Sulafat. Enunciate the final word girl (one syllable, rhymes with pearl, clearly audible r and l), not group or grew. Professor von Neumann’s, with NOY-man pronunciation, all words clear. No exaggeration.
+Exact English text: Hi, you're Professor von Neumann's girl.
+
+livesay_office__01-female-retake-r2-b.wav (Sulafat)
+Unspoken direction: Naturally greet a female player, read the same full sentence in Sulafat. Enunciate the final word girl (one syllable, rhymes with pearl, clearly audible r and l), not group or grew. Professor von Neumann’s, with NOY-man pronunciation, all words clear. No exaggeration.
+Exact English text: Hi, you're Professor von Neumann's girl.

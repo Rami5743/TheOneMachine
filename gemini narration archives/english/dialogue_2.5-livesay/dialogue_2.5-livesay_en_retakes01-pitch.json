@@ -1,0 +1,44 @@
+{
+  "english-production/archives/dialogue_2.5-livesay_en/dialogue_2.5-livesay_en_retakes01.zip": {
+    "livesay_office__01-female-retake-a.wav": {
+      "frames": 65,
+      "p10": 184.3,
+      "median": 221.1,
+      "p90": 273.4,
+      "range_semitones": 6.8,
+      "voiced_high_ratio": 0.508
+    },
+    "livesay_bin2dec_55__02-single-retake-a.wav": {
+      "frames": 199,
+      "p10": 157.1,
+      "median": 182.6,
+      "p90": 314.0,
+      "range_semitones": 12.0,
+      "voiced_high_ratio": 0.352
+    },
+    "livesay_bin2dec_55__02-single-retake-b.wav": {
+      "frames": 216,
+      "p10": 162.8,
+      "median": 200.6,
+      "p90": 268.8,
+      "range_semitones": 8.7,
+      "voiced_high_ratio": 0.412
+    },
+    "livesay_alone__01-single-retake-a.wav": {
+      "frames": 83,
+      "p10": 91.6,
+      "median": 186.6,
+      "p90": 224.1,
+      "range_semitones": 15.5,
+      "voiced_high_ratio": 0.108
+    },
+    "livesay_alone__02-single-retake-a.wav": {
+      "frames": 53,
+      "p10": 185.6,
+      "median": 213.5,
+      "p90": 235.0,
+      "range_semitones": 4.1,
+      "voiced_high_ratio": 0.34
+    }
+  }
+}

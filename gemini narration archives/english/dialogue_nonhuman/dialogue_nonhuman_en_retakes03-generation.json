@@ -1,0 +1,149 @@
+[
+  {
+    "id": "084_2.1_nand-workshop-1943__01-single-retake-r2-a",
+    "filename": "084_2.1_nand-workshop-1943__01-single-retake-r2-a.wav",
+    "text": "Today, to put several electronic components together, you have to arrange us on a card and solder.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "084_2.1_nand-workshop-1943"
+    ],
+    "direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady. Articulate these expected words distinctly in their ordinary connected phrase: us. Do not substitute the mistranscribed words those. Independent natural first take. The character speaks of itself and components as us, not those or it. Distinct stressed us after arrange, with a brief connected release into on.",
+    "whole_utterance": "Today, to put several electronic components together, you have to arrange us on a card and solder. In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip. These chips will be mounted on cards, and computers will be built from them.",
+    "preceding_context": "Nand: Want to know what I do? Try connecting some of my inputs to a power source and the output to a lamp. Just don't mix them up. That could burn me out.",
+    "following_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "sentence_before": null,
+    "sentence_after": "In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip.",
+    "sentence_direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady.",
+    "original_filename": "084_2.1_nand-workshop-1943__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['us']; recognized ['those']. base.en: 'Today, to put several electronic components together, you have to arrange those on a card and solder.'; tiny.en: 'Today, to put several electronic components together, you have to arrange those on a card and solder.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "084_2.1_nand-workshop-1943__01-single-retake-r2-b",
+    "filename": "084_2.1_nand-workshop-1943__01-single-retake-r2-b.wav",
+    "text": "Today, to put several electronic components together, you have to arrange us on a card and solder.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "084_2.1_nand-workshop-1943"
+    ],
+    "direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady. Articulate these expected words distinctly in their ordinary connected phrase: us. Do not substitute the mistranscribed words those. Independent second take, slightly different natural timing. The character speaks of itself and components as us, not those or it. Distinct stressed us after arrange, with a brief connected release into on.",
+    "whole_utterance": "Today, to put several electronic components together, you have to arrange us on a card and solder. In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip. These chips will be mounted on cards, and computers will be built from them.",
+    "preceding_context": "Nand: Want to know what I do? Try connecting some of my inputs to a power source and the output to a lamp. Just don't mix them up. That could burn me out.",
+    "following_context": "Nand: Now, in 1943, I'm pretty big, but in a few years new triodes will appear, based on semiconductors instead of vacuum tubes. They're called transistors. They're much smaller, so I'll get much smaller too, and much faster as well. Over the years I'll become even smaller and faster, so that by the end of the 20th century I'll be so small you'll only be able to see me under a microscope. That matters, because it takes thousands of me to build a simple computer, and millions for a 21st-century computer.",
+    "sentence_before": null,
+    "sentence_after": "In a few more decades it will be possible to manufacture, really to print, thousands or even millions of me at once, connected together according to a design made in advance and packed into a small box called a chip.",
+    "sentence_direction": "Enthusiastic about technology in moderation: “really to print” a small clarification, not a pause for a dramatic reveal. Keep scale words intelligible and steady.",
+    "original_filename": "084_2.1_nand-workshop-1943__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['us']; recognized ['those']. base.en: 'Today, to put several electronic components together, you have to arrange those on a card and solder.'; tiny.en: 'Today, to put several electronic components together, you have to arrange those on a card and solder.' No corroborated signal/timing defect."
+  },
+  {
+    "id": "ui_nand_003__04-single-retake-r2-a",
+    "filename": "ui_nand_003__04-single-retake-r2-a.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_nand_003"
+    ],
+    "direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation. Articulate these expected words distinctly in their ordinary connected phrase: and's. Do not substitute the mistranscribed words ann's, anz. Independent natural first take. And is spoken as AND (the gate label, rhymes with hand) plus the possessive z ending, with a clear final d before z. Do not say Ann.",
+    "whole_utterance": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high — just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And's output would be low in the same state.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "The N in my name is short for the word Not.",
+    "sentence_after": null,
+    "sentence_direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation.",
+    "original_filename": "ui_nand_003__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words [\"and's\"]; recognized [\"ann's\", 'anz']. base.en: \"So, my output is high only if Ann's output would be low in the same state.\"; tiny.en: 'So, my output is high, only if ANZ output would be low in the same state.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "ui_nand_003__04-single-retake-r2-b",
+    "filename": "ui_nand_003__04-single-retake-r2-b.wav",
+    "text": "So my output is high only if And's output would be low in the same state.",
+    "speaker": "Nand",
+    "voice": "Achird",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_nand_003"
+    ],
+    "direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation. Articulate these expected words distinctly in their ordinary connected phrase: and's. Do not substitute the mistranscribed words ann's, anz. Independent second take, slightly different natural timing. And is spoken as AND (the gate label, rhymes with hand) plus the possessive z ending, with a clear final d before z. Do not say Ann.",
+    "whole_utterance": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high — just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And's output would be low in the same state.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": "The N in my name is short for the word Not.",
+    "sentence_after": null,
+    "sentence_direction": "Friendly explanation with light pride. The brother analogy is a small playful aside; not caricature or a second actor. State AND/NOT contrast clearly, then conclude matter-of-factly. Do not change the current English explanation.",
+    "original_filename": "ui_nand_003__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words [\"and's\"]; recognized [\"ann's\", 'anz']. base.en: \"So, my output is high only if Ann's output would be low in the same state.\"; tiny.en: 'So, my output is high, only if ANZ output would be low in the same state.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "ui_gnome_003__01-single-retake-r2-a",
+    "filename": "ui_gnome_003__01-single-retake-r2-a.wav",
+    "text": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "speaker": "Assembler gnome",
+    "voice": "Algenib",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_gnome_003"
+    ],
+    "direction": "Same style as previous line, clear contrast on zero, normal pace and volume. Do not substitute the mistranscribed words x. Both automated transcriptions disagreed with source; preserve every source word including written hesitations, repetitions, numbers and exact technical labels. Independent natural first take. Say \"zero\" and then \"at\" as separately articulated words; no x sound. A tiny perceptible separation after zero prevents \"zero at\" being heard as hex prefix. Make the semicolon pause short.",
+    "whole_utterance": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: If you want the ALU to perform a calculation, write 1 at the start of the instruction; then you can choose the calculation you want, and I'll fill in the matching bits.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Next: I can also help you choose what the ALU calculates on (besides D).",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Same style as previous line, clear contrast on zero, normal pace and volume.",
+    "original_filename": "ui_gnome_003__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['x']. base.en: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then, you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\"; tiny.en: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\" Longest internal near-silence 0.89 s; check against context and punctuation."
+  },
+  {
+    "id": "ui_gnome_003__01-single-retake-r2-b",
+    "filename": "ui_gnome_003__01-single-retake-r2-b.wav",
+    "text": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "speaker": "Assembler gnome",
+    "voice": "Algenib",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_gnome_003"
+    ],
+    "direction": "Same style as previous line, clear contrast on zero, normal pace and volume. Do not substitute the mistranscribed words x. Both automated transcriptions disagreed with source; preserve every source word including written hesitations, repetitions, numbers and exact technical labels. Independent second take, slightly different natural timing. Say \"zero\" and then \"at\" as separately articulated words; no x sound. A tiny perceptible separation after zero prevents \"zero at\" being heard as hex prefix. Make the semicolon pause short.",
+    "whole_utterance": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: If you want the ALU to perform a calculation, write 1 at the start of the instruction; then you can choose the calculation you want, and I'll fill in the matching bits.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Next: I can also help you choose what the ALU calculates on (besides D).",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Same style as previous line, clear contrast on zero, normal pace and volume.",
+    "original_filename": "ui_gnome_003__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['x']. base.en: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then, you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\"; tiny.en: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\" Longest internal near-silence 0.89 s; check against context and punctuation."
+  },
+  {
+    "id": "ui_gnome_009__01-single-retake-r2-a",
+    "filename": "ui_gnome_009__01-single-retake-r2-a.wav",
+    "text": "Just don't tell John I'm helping you.",
+    "speaker": "Assembler gnome",
+    "voice": "Algenib",
+    "batch": "nonhuman",
+    "route_ids": [
+      "ui_gnome_009"
+    ],
+    "direction": "Speak in a clear fully voiced ordinary Algenib tone with similar energy to the other regular instructions, as if stating a mundane fact, not conveying a secret. Avoid quietness, low murmur, whisper, or dramatic conspiratorial inflection.",
+    "whole_utterance": "Just don't tell John I'm helping you. He doesn't like people being lazy. He wants people to write the bits themselves",
+    "preceding_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character. Previous: I can also write the jump destination for you. Notice that to the left of your instructions there's room for labels. You can put a label next to any line, and when you want to write the line number in your instructions, you can write the label's name instead, and I'll take care of filling in the right number. It's always better to use labels and not line numbers. That way, when you move the line somewhere else, I'll go over every place you use the label and change the numbers.",
+    "following_context": "This component presents itself in first person on a workbench or Assembler help page. Use the stable character voice, not the narrator. The preceding/following speech is a friendly explanation of the same character.",
+    "sentence_before": null,
+    "sentence_after": "He doesn't like people being lazy.",
+    "sentence_direction": "Dry friendly aside about helping the player. Keep normal voiced speech and a compact, unobtrusive cadence. Old Hebrew instruction to whisper is not transferred automatically; only whisper if the English scene's approved direction explicitly requires it.",
+    "original_filename": "ui_gnome_009__01-single.wav",
+    "retake_type": "performance",
+    "retake_reason": "Two takes showed low pitch and low proportion of voiced frames relative to other Algenib speech."
+  }
+]

@@ -1,0 +1,2848 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_nonhuman_en_retakes02.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_nonhuman_en/dialogue_nonhuman_en_retakes02.zip",
+  "archive_sha256": "a148c05f15934c927ee6b9aca99d91c91be2e4a92e7c7224d65a4eaf537066b2",
+  "spec": "dialogue_nonhuman_en_retakes02-generation.json",
+  "spec_sha256": "24051cc1f8408a804395deaf74f0aad9779be27ab3acf0c9962f19f0f8a4c420",
+  "expected_count": 7,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "ui_bus_002__02-single-retake-a.wav",
+      "text": "I can be split into single wires or smaller buses with a splitter.",
+      "speaker": "Bus",
+      "voice": "Alnilam",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_bus_002"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: base.en"
+        }
+      ],
+      "sha256": "94f671c8e0f6e631a90e1421a8c635e339d85356b2ca33cadbb6e912d433fdf9",
+      "bytes": 216524,
+      "metrics": {
+        "duration_seconds": 4.51,
+        "active_span_seconds": 4.13,
+        "active_seconds": 3.85,
+        "lead_seconds": 0.16,
+        "tail_seconds": 0.22,
+        "longest_interior_silence_seconds": 0.07,
+        "interior_silences": [
+          {
+            "start": 1.0,
+            "duration": 0.07
+          },
+          {
+            "start": 3.94,
+            "duration": 0.06
+          },
+          {
+            "start": 1.24,
+            "duration": 0.05
+          },
+          {
+            "start": 0.19,
+            "duration": 0.02
+          },
+          {
+            "start": 0.37,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -0.8635,
+        "rms_dbfs": -13.9212,
+        "speech_span_rms_dbfs": -13.5389,
+        "activity_threshold_dbfs": -36.4378,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 101.2658,
+          "median": 141.604,
+          "p90": 295.2381,
+          "p90_p10_semitones": 18.5248,
+          "frames": 132,
+          "contour_approx": [
+            [
+              0.2,
+              421.0526
+            ],
+            [
+              0.3,
+              163.2653
+            ],
+            [
+              0.5,
+              163.2653
+            ],
+            [
+              0.56,
+              163.2653
+            ],
+            [
+              0.62,
+              210.5263
+            ],
+            [
+              0.68,
+              216.2162
+            ],
+            [
+              0.74,
+              190.4762
+            ],
+            [
+              0.8,
+              195.122
+            ],
+            [
+              0.86,
+              160.0
+            ],
+            [
+              1.12,
+              150.9434
+            ],
+            [
+              1.18,
+              444.4444
+            ],
+            [
+              1.28,
+              129.0323
+            ],
+            [
+              1.34,
+              112.6761
+            ],
+            [
+              1.42,
+              101.2658
+            ],
+            [
+              1.62,
+              135.5932
+            ],
+            [
+              1.68,
+              142.8571
+            ],
+            [
+              1.74,
+              142.8571
+            ],
+            [
+              1.8,
+              140.3509
+            ],
+            [
+              1.86,
+              114.2857
+            ],
+            [
+              1.92,
+              101.2658
+            ],
+            [
+              1.98,
+              102.5641
+            ],
+            [
+              2.04,
+              114.2857
+            ],
+            [
+              2.1,
+              117.6471
+            ],
+            [
+              2.16,
+              115.942
+            ],
+            [
+              2.22,
+              115.942
+            ],
+            [
+              2.28,
+              121.2121
+            ],
+            [
+              2.34,
+              126.9841
+            ],
+            [
+              2.48,
+              400.0
+            ],
+            [
+              2.54,
+              102.5641
+            ],
+            [
+              2.6,
+              89.8876
+            ],
+            [
+              2.84,
+              148.1481
+            ],
+            [
+              2.9,
+              133.3333
+            ],
+            [
+              2.96,
+              163.2653
+            ],
+            [
+              3.02,
+              200.0
+            ],
+            [
+              3.08,
+              150.9434
+            ],
+            [
+              3.14,
+              87.9121
+            ],
+            [
+              3.2,
+              148.1481
+            ],
+            [
+              3.28,
+              307.6923
+            ],
+            [
+              3.48,
+              82.4742
+            ],
+            [
+              3.54,
+              84.2105
+            ],
+            [
+              3.7,
+              109.589
+            ],
+            [
+              3.76,
+              181.8182
+            ],
+            [
+              4.0,
+              242.4242
+            ],
+            [
+              4.06,
+              181.8182
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7333,
+        "approx_words_per_second": 3.1477
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1538,
+          "expected_tokens": [
+            "i",
+            "can",
+            "be",
+            "split",
+            "into",
+            "single",
+            "wires",
+            "or",
+            "smaller",
+            "buses",
+            "with",
+            "a",
+            "splitter"
+          ],
+          "asr_tokens": [
+            "i",
+            "can",
+            "be",
+            "split",
+            "into",
+            "single",
+            "wires",
+            "or",
+            "smaller",
+            "buses",
+            "with",
+            "a",
+            "split",
+            "up"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "split",
+              "pos": 12
+            },
+            {
+              "kind": "substitute",
+              "expected": "splitter",
+              "asr": "up",
+              "pos": 12
+            }
+          ],
+          "transcript": "I can be split into single wires or smaller buses with a split up.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.44,
+              "avg_logprob": -0.2538,
+              "no_speech_prob": 0.0019
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "i",
+            "can",
+            "be",
+            "split",
+            "into",
+            "single",
+            "wires",
+            "or",
+            "smaller",
+            "buses",
+            "with",
+            "a",
+            "splitter"
+          ],
+          "asr_tokens": [
+            "i",
+            "can",
+            "be",
+            "split",
+            "into",
+            "single",
+            "wires",
+            "or",
+            "smaller",
+            "buses",
+            "with",
+            "a",
+            "splitter"
+          ],
+          "differences": [],
+          "transcript": "I can be split into single wires or smaller buses with a splitter.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.5,
+              "avg_logprob": -0.3001,
+              "no_speech_prob": 0.0038
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "ui_splitter_001__03-single-retake-a.wav",
+      "text": "On the worktable I look like this:",
+      "speaker": "Splitter",
+      "voice": "Zubenelgenubi",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_splitter_001"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 19.6 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'On the work table, I look like this.'. Expected: 'On the worktable I look like this:'. Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "254e9351e6122f6e8474bbf16d133d0935a811ceed1f6fe0c8c78055cbde7903",
+      "bytes": 128204,
+      "metrics": {
+        "duration_seconds": 2.67,
+        "active_span_seconds": 2.31,
+        "active_seconds": 1.81,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.27,
+        "longest_interior_silence_seconds": 0.37,
+        "interior_silences": [
+          {
+            "start": 1.02,
+            "duration": 0.37
+          },
+          {
+            "start": 1.68,
+            "duration": 0.06
+          },
+          {
+            "start": 0.57,
+            "duration": 0.05
+          },
+          {
+            "start": 0.54,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.3151,
+        "rms_dbfs": -16.0106,
+        "speech_span_rms_dbfs": -15.3817,
+        "activity_threshold_dbfs": -37.8043,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 80.8081,
+          "median": 163.2653,
+          "p90": 250.0,
+          "p90_p10_semitones": 19.5523,
+          "frames": 69,
+          "contour_approx": [
+            [
+              0.12,
+              86.0215
+            ],
+            [
+              0.14,
+              86.9565
+            ],
+            [
+              0.16,
+              85.1064
+            ],
+            [
+              0.18,
+              84.2105
+            ],
+            [
+              0.2,
+              83.3333
+            ],
+            [
+              0.22,
+              80.8081
+            ],
+            [
+              0.24,
+              82.4742
+            ],
+            [
+              0.26,
+              79.2079
+            ],
+            [
+              0.28,
+              78.4314
+            ],
+            [
+              0.3,
+              77.6699
+            ],
+            [
+              0.32,
+              76.9231
+            ],
+            [
+              0.34,
+              80.0
+            ],
+            [
+              0.36,
+              83.3333
+            ],
+            [
+              0.38,
+              94.1176
+            ],
+            [
+              0.4,
+              106.6667
+            ],
+            [
+              0.42,
+              380.9524
+            ],
+            [
+              0.44,
+              150.9434
+            ],
+            [
+              0.46,
+              173.913
+            ],
+            [
+              0.48,
+              190.4762
+            ],
+            [
+              0.5,
+              216.2162
+            ],
+            [
+              0.52,
+              222.2222
+            ],
+            [
+              0.64,
+              275.8621
+            ],
+            [
+              0.66,
+              242.4242
+            ],
+            [
+              0.68,
+              235.2941
+            ],
+            [
+              0.7,
+              228.5714
+            ],
+            [
+              0.72,
+              228.5714
+            ],
+            [
+              0.74,
+              235.2941
+            ],
+            [
+              0.76,
+              216.2162
+            ],
+            [
+              0.78,
+              205.1282
+            ],
+            [
+              0.8,
+              235.2941
+            ],
+            [
+              0.82,
+              250.0
+            ],
+            [
+              0.84,
+              250.0
+            ],
+            [
+              0.86,
+              250.0
+            ],
+            [
+              0.88,
+              258.0645
+            ],
+            [
+              0.9,
+              258.0645
+            ],
+            [
+              0.92,
+              242.4242
+            ],
+            [
+              0.94,
+              235.2941
+            ],
+            [
+              0.96,
+              228.5714
+            ],
+            [
+              0.98,
+              222.2222
+            ],
+            [
+              1.0,
+              222.2222
+            ],
+            [
+              1.38,
+              285.7143
+            ],
+            [
+              1.46,
+              133.3333
+            ],
+            [
+              1.48,
+              135.5932
+            ],
+            [
+              1.5,
+              135.5932
+            ],
+            [
+              1.52,
+              135.5932
+            ],
+            [
+              1.54,
+              135.5932
+            ],
+            [
+              1.56,
+              142.8571
+            ],
+            [
+              1.58,
+              160.0
+            ],
+            [
+              1.6,
+              186.0465
+            ],
+            [
+              1.62,
+              195.122
+            ],
+            [
+              1.64,
+              195.122
+            ],
+            [
+              1.66,
+              166.6667
+            ],
+            [
+              1.76,
+              170.2128
+            ],
+            [
+              1.78,
+              166.6667
+            ],
+            [
+              1.8,
+              163.2653
+            ],
+            [
+              1.82,
+              156.8627
+            ],
+            [
+              1.84,
+              140.3509
+            ],
+            [
+              1.86,
+              125.0
+            ],
+            [
+              1.88,
+              111.1111
+            ],
+            [
+              1.9,
+              96.3855
+            ],
+            [
+              1.92,
+              93.0233
+            ],
+            [
+              1.94,
+              86.0215
+            ],
+            [
+              1.96,
+              80.8081
+            ],
+            [
+              1.98,
+              78.4314
+            ],
+            [
+              2.02,
+              106.6667
+            ],
+            [
+              2.04,
+              100.0
+            ],
+            [
+              2.06,
+              242.4242
+            ],
+            [
+              2.08,
+              242.4242
+            ],
+            [
+              2.12,
+              258.0645
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8625,
+        "approx_words_per_second": 3.0303
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.75,
+          "word_error_rate": 0.2857,
+          "expected_tokens": [
+            "on",
+            "the",
+            "worktable",
+            "i",
+            "look",
+            "like",
+            "this"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "work",
+            "table",
+            "i",
+            "look",
+            "like",
+            "this"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "work",
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "worktable",
+              "asr": "table",
+              "pos": 2
+            }
+          ],
+          "transcript": "On the work table, I look like this.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.64,
+              "avg_logprob": -0.3078,
+              "no_speech_prob": 0.0035
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.75,
+          "word_error_rate": 0.2857,
+          "expected_tokens": [
+            "on",
+            "the",
+            "worktable",
+            "i",
+            "look",
+            "like",
+            "this"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "work",
+            "table",
+            "i",
+            "look",
+            "like",
+            "this"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "work",
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "worktable",
+              "asr": "table",
+              "pos": 2
+            }
+          ],
+          "transcript": "On the work table, I look like this.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.56,
+              "avg_logprob": -0.3152,
+              "no_speech_prob": 0.0237
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "ui_splitter_002__04-single-retake-a.wav",
+      "text": "If you flip me, I can be used the other way — I join several buses (or single wires) into one wider bus.",
+      "speaker": "Splitter",
+      "voice": "Zubenelgenubi",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_splitter_002"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "2408b0ab125d30189fd2eed01d017e61ca6c79b1286af265c63abe8c7309c3ff",
+      "bytes": 399884,
+      "metrics": {
+        "duration_seconds": 8.33,
+        "active_span_seconds": 8.0,
+        "active_seconds": 6.69,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.39,
+        "interior_silences": [
+          {
+            "start": 2.62,
+            "duration": 0.39
+          },
+          {
+            "start": 6.21,
+            "duration": 0.35
+          },
+          {
+            "start": 0.9,
+            "duration": 0.31
+          },
+          {
+            "start": 4.83,
+            "duration": 0.1
+          },
+          {
+            "start": 2.07,
+            "duration": 0.07
+          }
+        ],
+        "peak_dbfs": -1.3466,
+        "rms_dbfs": -16.0188,
+        "speech_span_rms_dbfs": -15.8433,
+        "activity_threshold_dbfs": -38.7539,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 87.9121,
+          "median": 126.9841,
+          "p90": 245.4545,
+          "p90_p10_semitones": 17.7759,
+          "frames": 257,
+          "contour_approx": [
+            [
+              0.1,
+              129.0323
+            ],
+            [
+              0.28,
+              98.7654
+            ],
+            [
+              0.5,
+              296.2963
+            ],
+            [
+              0.66,
+              126.9841
+            ],
+            [
+              0.78,
+              98.7654
+            ],
+            [
+              1.2,
+              421.0526
+            ],
+            [
+              1.36,
+              129.0323
+            ],
+            [
+              1.54,
+              145.4545
+            ],
+            [
+              1.66,
+              140.3509
+            ],
+            [
+              1.78,
+              119.403
+            ],
+            [
+              1.9,
+              95.2381
+            ],
+            [
+              2.04,
+              275.8621
+            ],
+            [
+              2.24,
+              242.4242
+            ],
+            [
+              2.36,
+              380.9524
+            ],
+            [
+              3.02,
+              100.0
+            ],
+            [
+              3.16,
+              133.3333
+            ],
+            [
+              3.28,
+              121.2121
+            ],
+            [
+              3.4,
+              125.0
+            ],
+            [
+              3.52,
+              112.6761
+            ],
+            [
+              3.64,
+              100.0
+            ],
+            [
+              3.92,
+              105.2632
+            ],
+            [
+              4.04,
+              98.7654
+            ],
+            [
+              4.16,
+              89.8876
+            ],
+            [
+              4.3,
+              148.1481
+            ],
+            [
+              4.56,
+              115.942
+            ],
+            [
+              4.74,
+              400.0
+            ],
+            [
+              5.02,
+              85.1064
+            ],
+            [
+              5.14,
+              82.4742
+            ],
+            [
+              5.44,
+              98.7654
+            ],
+            [
+              5.58,
+              87.9121
+            ],
+            [
+              5.7,
+              89.8876
+            ],
+            [
+              5.84,
+              173.913
+            ],
+            [
+              5.96,
+              126.9841
+            ],
+            [
+              6.08,
+              186.0465
+            ],
+            [
+              6.62,
+              307.6923
+            ],
+            [
+              6.8,
+              163.2653
+            ],
+            [
+              6.92,
+              119.403
+            ],
+            [
+              7.04,
+              131.1475
+            ],
+            [
+              7.16,
+              133.3333
+            ],
+            [
+              7.28,
+              135.5932
+            ],
+            [
+              7.4,
+              129.0323
+            ],
+            [
+              7.52,
+              421.0526
+            ],
+            [
+              7.64,
+              150.9434
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.8159,
+        "approx_words_per_second": 2.75
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "if",
+            "you",
+            "flip",
+            "me",
+            "i",
+            "can",
+            "be",
+            "used",
+            "the",
+            "other",
+            "way",
+            "i",
+            "join",
+            "several",
+            "buses",
+            "or",
+            "single",
+            "wires",
+            "into",
+            "one",
+            "wider",
+            "bus"
+          ],
+          "asr_tokens": [
+            "if",
+            "you",
+            "flip",
+            "me",
+            "i",
+            "can",
+            "be",
+            "used",
+            "the",
+            "other",
+            "way",
+            "i",
+            "join",
+            "several",
+            "buses",
+            "or",
+            "single",
+            "wires",
+            "into",
+            "one",
+            "wider",
+            "bus"
+          ],
+          "differences": [],
+          "transcript": "If you flip me, I can be used the other way. I join several buses or single wires into one wider bus.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.86,
+              "avg_logprob": -0.2309,
+              "no_speech_prob": 0.0007
+            },
+            {
+              "start": 2.86,
+              "end": 8.2,
+              "avg_logprob": -0.2309,
+              "no_speech_prob": 0.0007
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "if",
+            "you",
+            "flip",
+            "me",
+            "i",
+            "can",
+            "be",
+            "used",
+            "the",
+            "other",
+            "way",
+            "i",
+            "join",
+            "several",
+            "buses",
+            "or",
+            "single",
+            "wires",
+            "into",
+            "one",
+            "wider",
+            "bus"
+          ],
+          "asr_tokens": [
+            "if",
+            "you",
+            "flip",
+            "me",
+            "i",
+            "can",
+            "be",
+            "used",
+            "the",
+            "other",
+            "way",
+            "i",
+            "join",
+            "several",
+            "buses",
+            "or",
+            "single",
+            "wires",
+            "into",
+            "one",
+            "wider",
+            "bus"
+          ],
+          "differences": [],
+          "transcript": "If you flip me, I can be used the other way. I join several buses or single wires into one wider bus.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.88,
+              "avg_logprob": -0.2217,
+              "no_speech_prob": 0.0077
+            },
+            {
+              "start": 2.88,
+              "end": 8.24,
+              "avg_logprob": -0.2217,
+              "no_speech_prob": 0.0077
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "ui_gnome_003__01-single-retake-a.wav",
+      "text": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+      "speaker": "Assembler gnome",
+      "voice": "Algenib",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_gnome_003"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "long_internal_pause",
+          "detail": "Longest internal near-silence 0.89 s; check against context and punctuation."
+        },
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 19.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then, you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\". Expected: \"If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\". Inspect differences / retake if justified."
+        }
+      ],
+      "sha256": "ca8a51f46b97423b48ee011d7b1a71f5552c1d401579328d0ed208776072f365",
+      "bytes": 607244,
+      "metrics": {
+        "duration_seconds": 12.65,
+        "active_span_seconds": 12.39,
+        "active_seconds": 9.62,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.89,
+        "interior_silences": [
+          {
+            "start": 6.26,
+            "duration": 0.89
+          },
+          {
+            "start": 3.27,
+            "duration": 0.41
+          },
+          {
+            "start": 7.48,
+            "duration": 0.32
+          },
+          {
+            "start": 9.26,
+            "duration": 0.27
+          },
+          {
+            "start": 4.06,
+            "duration": 0.14
+          }
+        ],
+        "peak_dbfs": -1.2024,
+        "rms_dbfs": -19.1108,
+        "speech_span_rms_dbfs": -19.0206,
+        "activity_threshold_dbfs": -41.6293,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 79.2079,
+          "median": 115.942,
+          "p90": 243.9394,
+          "p90_p10_semitones": 19.4737,
+          "frames": 329,
+          "contour_approx": [
+            [
+              0.08,
+              145.4545
+            ],
+            [
+              0.32,
+              160.0
+            ],
+            [
+              0.48,
+              228.5714
+            ],
+            [
+              0.78,
+              106.6667
+            ],
+            [
+              0.94,
+              117.6471
+            ],
+            [
+              1.1,
+              102.5641
+            ],
+            [
+              1.26,
+              109.589
+            ],
+            [
+              1.68,
+              133.3333
+            ],
+            [
+              1.88,
+              117.6471
+            ],
+            [
+              2.04,
+              76.1905
+            ],
+            [
+              2.44,
+              140.3509
+            ],
+            [
+              2.74,
+              112.6761
+            ],
+            [
+              3.18,
+              170.2128
+            ],
+            [
+              3.76,
+              121.2121
+            ],
+            [
+              3.92,
+              150.9434
+            ],
+            [
+              4.3,
+              83.3333
+            ],
+            [
+              4.46,
+              133.3333
+            ],
+            [
+              4.62,
+              153.8462
+            ],
+            [
+              4.82,
+              84.2105
+            ],
+            [
+              5.44,
+              123.0769
+            ],
+            [
+              5.6,
+              97.561
+            ],
+            [
+              6.02,
+              421.0526
+            ],
+            [
+              7.28,
+              166.6667
+            ],
+            [
+              7.84,
+              78.4314
+            ],
+            [
+              8.14,
+              121.2121
+            ],
+            [
+              8.38,
+              119.403
+            ],
+            [
+              8.54,
+              105.2632
+            ],
+            [
+              8.74,
+              74.0741
+            ],
+            [
+              8.94,
+              148.1481
+            ],
+            [
+              9.6,
+              97.561
+            ],
+            [
+              9.8,
+              100.0
+            ],
+            [
+              10.06,
+              112.6761
+            ],
+            [
+              10.28,
+              98.7654
+            ],
+            [
+              10.54,
+              74.0741
+            ],
+            [
+              10.72,
+              131.1475
+            ],
+            [
+              10.88,
+              83.3333
+            ],
+            [
+              11.04,
+              82.4742
+            ],
+            [
+              11.3,
+              80.8081
+            ],
+            [
+              11.56,
+              125.0
+            ],
+            [
+              11.72,
+              70.1754
+            ],
+            [
+              11.94,
+              363.6364
+            ],
+            [
+              12.32,
+              444.4444
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.677,
+        "approx_words_per_second": 3.1477
+      },
+      "context_review_markers": [
+        "tone_context",
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.975,
+          "word_error_rate": 0.0256,
+          "expected_tokens": [
+            "if",
+            "you",
+            "want",
+            "the",
+            "alu",
+            "to",
+            "simply",
+            "return",
+            "its",
+            "instruction",
+            "write",
+            "zero",
+            "at",
+            "the",
+            "start",
+            "of",
+            "the",
+            "instruction",
+            "then",
+            "you",
+            "can",
+            "write",
+            "the",
+            "number",
+            "in",
+            "decimal",
+            "and",
+            "i",
+            "will",
+            "translate",
+            "it",
+            "to",
+            "binary",
+            "and",
+            "fill",
+            "in",
+            "the",
+            "matching",
+            "bits"
+          ],
+          "asr_tokens": [
+            "if",
+            "you",
+            "want",
+            "the",
+            "alu",
+            "to",
+            "simply",
+            "return",
+            "its",
+            "instruction",
+            "write",
+            "zero",
+            "x",
+            "at",
+            "the",
+            "start",
+            "of",
+            "the",
+            "instruction",
+            "then",
+            "you",
+            "can",
+            "write",
+            "the",
+            "number",
+            "in",
+            "decimal",
+            "and",
+            "i",
+            "will",
+            "translate",
+            "it",
+            "to",
+            "binary",
+            "and",
+            "fill",
+            "in",
+            "the",
+            "matching",
+            "bits"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "x",
+              "pos": 12
+            }
+          ],
+          "transcript": "If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then, you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.8,
+              "avg_logprob": -0.2106,
+              "no_speech_prob": 0.0016
+            },
+            {
+              "start": 6.8,
+              "end": 12.7,
+              "avg_logprob": -0.2106,
+              "no_speech_prob": 0.0016
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.975,
+          "word_error_rate": 0.0256,
+          "expected_tokens": [
+            "if",
+            "you",
+            "want",
+            "the",
+            "alu",
+            "to",
+            "simply",
+            "return",
+            "its",
+            "instruction",
+            "write",
+            "zero",
+            "at",
+            "the",
+            "start",
+            "of",
+            "the",
+            "instruction",
+            "then",
+            "you",
+            "can",
+            "write",
+            "the",
+            "number",
+            "in",
+            "decimal",
+            "and",
+            "i",
+            "will",
+            "translate",
+            "it",
+            "to",
+            "binary",
+            "and",
+            "fill",
+            "in",
+            "the",
+            "matching",
+            "bits"
+          ],
+          "asr_tokens": [
+            "if",
+            "you",
+            "want",
+            "the",
+            "alu",
+            "to",
+            "simply",
+            "return",
+            "its",
+            "instruction",
+            "write",
+            "zero",
+            "x",
+            "at",
+            "the",
+            "start",
+            "of",
+            "the",
+            "instruction",
+            "then",
+            "you",
+            "can",
+            "write",
+            "the",
+            "number",
+            "in",
+            "decimal",
+            "and",
+            "i",
+            "will",
+            "translate",
+            "it",
+            "to",
+            "binary",
+            "and",
+            "fill",
+            "in",
+            "the",
+            "matching",
+            "bits"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "x",
+              "pos": 12
+            }
+          ],
+          "transcript": "If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.0,
+              "avg_logprob": -0.1842,
+              "no_speech_prob": 0.0097
+            },
+            {
+              "start": 7.0,
+              "end": 13.0,
+              "avg_logprob": -0.1842,
+              "no_speech_prob": 0.0097
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "ui_gnome_009__01-single-retake-a.wav",
+      "text": "Just don't tell John I'm helping you.",
+      "speaker": "Assembler gnome",
+      "voice": "Algenib",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_gnome_009"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.2 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "cd5aea6a3191e10a28a1e7a4b7dc321f0b26fd2cf6ac389cd376d6149c851c5f",
+      "bytes": 91724,
+      "metrics": {
+        "duration_seconds": 1.91,
+        "active_span_seconds": 1.61,
+        "active_seconds": 1.37,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.2,
+        "interior_silences": [
+          {
+            "start": 0.41,
+            "duration": 0.2
+          },
+          {
+            "start": 0.81,
+            "duration": 0.02
+          },
+          {
+            "start": 0.11,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -4.6353,
+        "rms_dbfs": -22.7032,
+        "speech_span_rms_dbfs": -21.9613,
+        "activity_threshold_dbfs": -45.6641,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 76.351,
+          "median": 84.2105,
+          "p90": 218.1818,
+          "p90_p10_semitones": 18.1777,
+          "frames": 35,
+          "contour_approx": [
+            [
+              0.16,
+              173.913
+            ],
+            [
+              0.18,
+              181.8182
+            ],
+            [
+              0.2,
+              140.3509
+            ],
+            [
+              0.22,
+              133.3333
+            ],
+            [
+              0.24,
+              126.9841
+            ],
+            [
+              0.26,
+              123.0769
+            ],
+            [
+              0.62,
+              129.0323
+            ],
+            [
+              0.64,
+              114.2857
+            ],
+            [
+              0.66,
+              95.2381
+            ],
+            [
+              0.68,
+              95.2381
+            ],
+            [
+              0.7,
+              86.0215
+            ],
+            [
+              0.72,
+              80.8081
+            ],
+            [
+              0.74,
+              75.4717
+            ],
+            [
+              0.76,
+              77.6699
+            ],
+            [
+              0.78,
+              84.2105
+            ],
+            [
+              0.88,
+              444.4444
+            ],
+            [
+              0.9,
+              83.3333
+            ],
+            [
+              0.92,
+              82.4742
+            ],
+            [
+              0.94,
+              80.8081
+            ],
+            [
+              1.04,
+              106.6667
+            ],
+            [
+              1.06,
+              242.4242
+            ],
+            [
+              1.16,
+              74.7664
+            ],
+            [
+              1.22,
+              72.0721
+            ],
+            [
+              1.24,
+              72.0721
+            ],
+            [
+              1.28,
+              363.6364
+            ],
+            [
+              1.44,
+              444.4444
+            ],
+            [
+              1.48,
+              84.2105
+            ],
+            [
+              1.5,
+              84.2105
+            ],
+            [
+              1.52,
+              82.4742
+            ],
+            [
+              1.54,
+              82.4742
+            ],
+            [
+              1.56,
+              82.4742
+            ],
+            [
+              1.58,
+              83.3333
+            ],
+            [
+              1.6,
+              81.6327
+            ],
+            [
+              1.62,
+              80.8081
+            ],
+            [
+              1.66,
+              93.0233
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5738,
+        "approx_words_per_second": 5.5901
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "just",
+            "do",
+            "not",
+            "tell",
+            "john",
+            "i",
+            "am",
+            "helping",
+            "you"
+          ],
+          "asr_tokens": [
+            "just",
+            "do",
+            "not",
+            "tell",
+            "john",
+            "i",
+            "am",
+            "helping",
+            "you"
+          ],
+          "differences": [],
+          "transcript": "Just don't tell John I'm helping you.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2928,
+              "no_speech_prob": 0.0027
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "just",
+            "do",
+            "not",
+            "tell",
+            "john",
+            "i",
+            "am",
+            "helping",
+            "you"
+          ],
+          "asr_tokens": [
+            "just",
+            "do",
+            "not",
+            "tell",
+            "john",
+            "i",
+            "am",
+            "helping",
+            "you"
+          ],
+          "differences": [],
+          "transcript": "Just don't tell John I'm helping you.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.3304,
+              "no_speech_prob": 0.0127
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "ui_gnome_009__02-single-retake-a.wav",
+      "text": "He doesn't like people being lazy.",
+      "speaker": "Assembler gnome",
+      "voice": "Algenib",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_gnome_009"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 25.9 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "6601c3bb68216cc41476be6f70aadb37e862f5ffafec6112e39805376a00deab",
+      "bytes": 134924,
+      "metrics": {
+        "duration_seconds": 2.81,
+        "active_span_seconds": 2.33,
+        "active_seconds": 2.11,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.34,
+        "longest_interior_silence_seconds": 0.09,
+        "interior_silences": [
+          {
+            "start": 0.59,
+            "duration": 0.09
+          },
+          {
+            "start": 1.38,
+            "duration": 0.09
+          },
+          {
+            "start": 1.11,
+            "duration": 0.02
+          },
+          {
+            "start": 1.64,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -1.4475,
+        "rms_dbfs": -19.5958,
+        "speech_span_rms_dbfs": -18.7827,
+        "activity_threshold_dbfs": -41.0511,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 75.4717,
+          "median": 93.5705,
+          "p90": 337.6812,
+          "p90_p10_semitones": 25.9398,
+          "frames": 68,
+          "contour_approx": [
+            [
+              0.24,
+              97.561
+            ],
+            [
+              0.26,
+              210.5263
+            ],
+            [
+              0.28,
+              210.5263
+            ],
+            [
+              0.3,
+              210.5263
+            ],
+            [
+              0.32,
+              222.2222
+            ],
+            [
+              0.34,
+              228.5714
+            ],
+            [
+              0.36,
+              235.2941
+            ],
+            [
+              0.38,
+              242.4242
+            ],
+            [
+              0.4,
+              242.4242
+            ],
+            [
+              0.42,
+              250.0
+            ],
+            [
+              0.44,
+              250.0
+            ],
+            [
+              0.46,
+              242.4242
+            ],
+            [
+              0.48,
+              242.4242
+            ],
+            [
+              0.5,
+              235.2941
+            ],
+            [
+              0.52,
+              106.6667
+            ],
+            [
+              0.54,
+              101.2658
+            ],
+            [
+              0.56,
+              89.8876
+            ],
+            [
+              0.74,
+              81.6327
+            ],
+            [
+              0.76,
+              80.0
+            ],
+            [
+              0.78,
+              86.9565
+            ],
+            [
+              0.8,
+              89.8876
+            ],
+            [
+              0.82,
+              91.954
+            ],
+            [
+              0.84,
+              94.1176
+            ],
+            [
+              0.86,
+              95.2381
+            ],
+            [
+              0.88,
+              96.3855
+            ],
+            [
+              0.9,
+              93.0233
+            ],
+            [
+              0.92,
+              86.0215
+            ],
+            [
+              0.94,
+              85.1064
+            ],
+            [
+              0.96,
+              94.1176
+            ],
+            [
+              0.98,
+              97.561
+            ],
+            [
+              1.0,
+              97.561
+            ],
+            [
+              1.02,
+              96.3855
+            ],
+            [
+              1.14,
+              82.4742
+            ],
+            [
+              1.16,
+              81.6327
+            ],
+            [
+              1.18,
+              82.4742
+            ],
+            [
+              1.2,
+              81.6327
+            ],
+            [
+              1.22,
+              81.6327
+            ],
+            [
+              1.32,
+              75.4717
+            ],
+            [
+              1.5,
+              93.0233
+            ],
+            [
+              1.52,
+              86.0215
+            ],
+            [
+              1.54,
+              80.0
+            ],
+            [
+              1.56,
+              75.4717
+            ],
+            [
+              1.6,
+              79.2079
+            ],
+            [
+              1.68,
+              80.0
+            ],
+            [
+              1.7,
+              77.6699
+            ],
+            [
+              1.74,
+              71.4286
+            ],
+            [
+              1.76,
+              72.0721
+            ],
+            [
+              1.82,
+              76.1905
+            ],
+            [
+              1.84,
+              72.7273
+            ],
+            [
+              1.86,
+              73.3945
+            ],
+            [
+              1.88,
+              75.4717
+            ],
+            [
+              1.92,
+              75.4717
+            ],
+            [
+              1.94,
+              76.9231
+            ],
+            [
+              1.96,
+              75.4717
+            ],
+            [
+              1.98,
+              76.9231
+            ],
+            [
+              2.0,
+              74.7664
+            ],
+            [
+              2.02,
+              74.0741
+            ],
+            [
+              2.04,
+              444.4444
+            ],
+            [
+              2.14,
+              421.0526
+            ],
+            [
+              2.16,
+              380.9524
+            ],
+            [
+              2.18,
+              333.3333
+            ],
+            [
+              2.2,
+              320.0
+            ],
+            [
+              2.22,
+              333.3333
+            ],
+            [
+              2.24,
+              307.6923
+            ],
+            [
+              2.32,
+              347.8261
+            ],
+            [
+              2.34,
+              363.6364
+            ],
+            [
+              2.36,
+              380.9524
+            ],
+            [
+              2.38,
+              380.9524
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6602,
+        "approx_words_per_second": 3.0043
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "he",
+            "does",
+            "not",
+            "like",
+            "people",
+            "being",
+            "lazy"
+          ],
+          "asr_tokens": [
+            "he",
+            "does",
+            "not",
+            "like",
+            "people",
+            "being",
+            "lazy"
+          ],
+          "differences": [],
+          "transcript": "He doesn't like people being lazy.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.64,
+              "avg_logprob": -0.3351,
+              "no_speech_prob": 0.0031
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "he",
+            "does",
+            "not",
+            "like",
+            "people",
+            "being",
+            "lazy"
+          ],
+          "asr_tokens": [
+            "he",
+            "does",
+            "not",
+            "like",
+            "people",
+            "being",
+            "lazy"
+          ],
+          "differences": [],
+          "transcript": "He doesn't like people being lazy.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.56,
+              "avg_logprob": -0.3442,
+              "no_speech_prob": 0.0105
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "ui_gnome_009__03-single-retake-a.wav",
+      "text": "He wants people to write the bits themselves",
+      "speaker": "Assembler gnome",
+      "voice": "Algenib",
+      "batch": "nonhuman",
+      "route_ids": [
+        "ui_gnome_009"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "9093caf948eb738ca6e5541afccc9b1bb3278be3150ec39aceb55d4d1c36ad7d",
+      "bytes": 134924,
+      "metrics": {
+        "duration_seconds": 2.81,
+        "active_span_seconds": 2.24,
+        "active_seconds": 1.94,
+        "lead_seconds": 0.13,
+        "tail_seconds": 0.44,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 1.21,
+            "duration": 0.06
+          },
+          {
+            "start": 0.59,
+            "duration": 0.05
+          },
+          {
+            "start": 0.76,
+            "duration": 0.04
+          },
+          {
+            "start": 1.6,
+            "duration": 0.04
+          },
+          {
+            "start": 1.37,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -3.6772,
+        "rms_dbfs": -21.019,
+        "speech_span_rms_dbfs": -20.0348,
+        "activity_threshold_dbfs": -42.7078,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 77.746,
+          "median": 132.2404,
+          "p90": 257.2581,
+          "p90_p10_semitones": 20.7165,
+          "frames": 52,
+          "contour_approx": [
+            [
+              0.28,
+              131.1475
+            ],
+            [
+              0.3,
+              129.0323
+            ],
+            [
+              0.32,
+              131.1475
+            ],
+            [
+              0.34,
+              135.5932
+            ],
+            [
+              0.36,
+              150.9434
+            ],
+            [
+              0.38,
+              170.2128
+            ],
+            [
+              0.4,
+              177.7778
+            ],
+            [
+              0.42,
+              177.7778
+            ],
+            [
+              0.44,
+              173.913
+            ],
+            [
+              0.46,
+              170.2128
+            ],
+            [
+              0.48,
+              160.0
+            ],
+            [
+              0.5,
+              160.0
+            ],
+            [
+              0.68,
+              380.9524
+            ],
+            [
+              0.7,
+              148.1481
+            ],
+            [
+              0.72,
+              140.3509
+            ],
+            [
+              0.82,
+              150.9434
+            ],
+            [
+              0.84,
+              140.3509
+            ],
+            [
+              0.86,
+              131.1475
+            ],
+            [
+              0.88,
+              111.1111
+            ],
+            [
+              0.9,
+              96.3855
+            ],
+            [
+              0.92,
+              85.1064
+            ],
+            [
+              0.94,
+              79.2079
+            ],
+            [
+              0.96,
+              74.7664
+            ],
+            [
+              0.98,
+              76.1905
+            ],
+            [
+              1.0,
+              74.7664
+            ],
+            [
+              1.02,
+              78.4314
+            ],
+            [
+              1.04,
+              81.6327
+            ],
+            [
+              1.1,
+              111.1111
+            ],
+            [
+              1.12,
+              109.589
+            ],
+            [
+              1.14,
+              115.942
+            ],
+            [
+              1.16,
+              123.0769
+            ],
+            [
+              1.18,
+              125.0
+            ],
+            [
+              1.28,
+              131.1475
+            ],
+            [
+              1.3,
+              103.8961
+            ],
+            [
+              1.32,
+              87.9121
+            ],
+            [
+              1.34,
+              80.8081
+            ],
+            [
+              1.42,
+              125.0
+            ],
+            [
+              1.44,
+              133.3333
+            ],
+            [
+              1.46,
+              135.5932
+            ],
+            [
+              1.7,
+              67.2269
+            ],
+            [
+              1.72,
+              69.5652
+            ],
+            [
+              1.96,
+              296.2963
+            ],
+            [
+              1.98,
+              296.2963
+            ],
+            [
+              2.0,
+              77.6699
+            ],
+            [
+              2.04,
+              216.2162
+            ],
+            [
+              2.06,
+              242.4242
+            ],
+            [
+              2.08,
+              258.0645
+            ],
+            [
+              2.1,
+              266.6667
+            ],
+            [
+              2.12,
+              258.0645
+            ],
+            [
+              2.14,
+              250.0
+            ],
+            [
+              2.16,
+              242.4242
+            ],
+            [
+              2.18,
+              235.2941
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6667,
+        "approx_words_per_second": 3.5714
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "he",
+            "wants",
+            "people",
+            "to",
+            "write",
+            "the",
+            "bits",
+            "themselves"
+          ],
+          "asr_tokens": [
+            "he",
+            "wants",
+            "people",
+            "to",
+            "write",
+            "the",
+            "bits",
+            "themselves"
+          ],
+          "differences": [],
+          "transcript": "He wants people to write the bits themselves?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.6,
+              "avg_logprob": -0.3579,
+              "no_speech_prob": 0.0022
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "he",
+            "wants",
+            "people",
+            "to",
+            "write",
+            "the",
+            "bits",
+            "themselves"
+          ],
+          "asr_tokens": [
+            "he",
+            "wants",
+            "people",
+            "to",
+            "write",
+            "the",
+            "bits",
+            "themselves"
+          ],
+          "differences": [],
+          "transcript": "He wants people to write the bits themselves?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.56,
+              "avg_logprob": -0.3815,
+              "no_speech_prob": 0.0158
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 7,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Alnilam": {
+      "n": 1,
+      "median_pitch_proxy_hz": 141.604,
+      "median_rms_dbfs": -13.5389
+    },
+    "Zubenelgenubi": {
+      "n": 2,
+      "median_pitch_proxy_hz": 145.1247,
+      "median_rms_dbfs": -15.6125
+    },
+    "Algenib": {
+      "n": 4,
+      "median_pitch_proxy_hz": 104.7562,
+      "median_rms_dbfs": -19.5277
+    }
+  },
+  "summary": {
+    "uncertain": 5,
+    "candidate": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    {
+      "filename": "ui_splitter_001__03-single-retake-a.wav",
+      "text": "On the worktable I look like this:",
+      "voice": "Zubenelgenubi",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: 'On the work table, I look like this.'. Expected: 'On the worktable I look like this:'. Inspect differences / retake if justified."
+        }
+      ]
+    },
+    {
+      "filename": "ui_gnome_003__01-single-retake-a.wav",
+      "text": "If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.",
+      "voice": "Algenib",
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "long_internal_pause",
+          "detail": "Longest internal near-silence 0.89 s; check against context and punctuation."
+        },
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Both models: \"If you want the ALU to simply return its instruction, write 0x at the start of the instruction. Then, you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\". Expected: \"If you want the ALU to simply return its instruction, write 0 at the start of the instruction; then you can write the number in decimal, and I'll translate it to binary and fill in the matching bits.\". Inspect differences / retake if justified."
+        }
+      ]
+    }
+  ],
+  "uncertain": [
+    {
+      "filename": "ui_bus_002__02-single-retake-a.wav",
+      "text": "I can be split into single wires or smaller buses with a splitter.",
+      "voice": "Alnilam",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "Exact normalized match from one model; other model differs: base.en"
+        }
+      ]
+    },
+    {
+      "filename": "ui_splitter_002__04-single-retake-a.wav",
+      "text": "If you flip me, I can be used the other way — I join several buses (or single wires) into one wider bus.",
+      "voice": "Zubenelgenubi",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.8 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "ui_gnome_009__01-single-retake-a.wav",
+      "text": "Just don't tell John I'm helping you.",
+      "voice": "Algenib",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.2 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "ui_gnome_009__02-single-retake-a.wav",
+      "text": "He doesn't like people being lazy.",
+      "voice": "Algenib",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 25.9 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "ui_gnome_009__03-single-retake-a.wav",
+      "text": "He wants people to write the bits themselves",
+      "voice": "Algenib",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    }
+  ]
+}

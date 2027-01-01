@@ -1,0 +1,44 @@
+[
+  {
+    "id": "livesay_office__01-female-retake-r2-a",
+    "filename": "livesay_office__01-female-retake-r2-a.wav",
+    "text": "Hi, you're Professor von Neumann's girl.",
+    "speaker": "Naomi Livesay",
+    "voice": "Sulafat",
+    "batch": "2.5-livesay",
+    "route_ids": [
+      "livesay_office_female"
+    ],
+    "direction": "Naturally greet a female player, read the same full sentence in Sulafat. Enunciate the final word girl (one syllable, rhymes with pearl, clearly audible r and l), not group or grew. Professor von Neumann’s, with NOY-man pronunciation, all words clear. No exaggeration.",
+    "whole_utterance": "Hi, you're Professor von Neumann's girl. You can go back to your station — I'll come over to you in a few minutes.",
+    "preceding_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "following_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate. Next: Next time, try to manage on your own. We don't want people to start asking questions.",
+    "sentence_before": null,
+    "sentence_after": "You can go back to your station — I'll come over to you in a few minutes.",
+    "sentence_direction": "Friendly busy colleague recognizes the player, then professionally gives short instruction and promises to come over. Not secretive or flustered. Use the identical delivery for guy/girl address variants; share the unchanged second sentence.",
+    "original_filename": "livesay_office__01-female.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "Two ASR passes repeatedly heard group or grew in place of girl."
+  },
+  {
+    "id": "livesay_office__01-female-retake-r2-b",
+    "filename": "livesay_office__01-female-retake-r2-b.wav",
+    "text": "Hi, you're Professor von Neumann's girl.",
+    "speaker": "Naomi Livesay",
+    "voice": "Sulafat",
+    "batch": "2.5-livesay",
+    "route_ids": [
+      "livesay_office_female"
+    ],
+    "direction": "Naturally greet a female player, read the same full sentence in Sulafat. Enunciate the final word girl (one syllable, rhymes with pearl, clearly audible r and l), not group or grew. Professor von Neumann’s, with NOY-man pronunciation, all words clear. No exaggeration.",
+    "whole_utterance": "Hi, you're Professor von Neumann's girl. You can go back to your station — I'll come over to you in a few minutes.",
+    "preceding_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate.",
+    "following_context": "Naomi recognizes player on first visit to her office, then comes to the workbench and helps with the binary notebook. After the first hint she asks the learner to try alone next time. Routine arithmetic hints should sound like a patient, discreet, normally voiced colleague; the generic notebook narrator is separate. Next: Next time, try to manage on your own. We don't want people to start asking questions.",
+    "sentence_before": null,
+    "sentence_after": "You can go back to your station — I'll come over to you in a few minutes.",
+    "sentence_direction": "Friendly busy colleague recognizes the player, then professionally gives short instruction and promises to come over. Not secretive or flustered. Use the identical delivery for guy/girl address variants; share the unchanged second sentence.",
+    "original_filename": "livesay_office__01-female.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "Two ASR passes repeatedly heard group or grew in place of girl."
+  }
+]
