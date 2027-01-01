@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "115_2.5_library-vn__01-single-retake-a.wav",
+    "text": "I hope you went over the material properly.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "05f241ea34ecce4a2fd7cc26dd8c319ef67474bcccb450e412075324493321cd",
+    "duration_seconds": 2.18
+  },
+  {
+    "filename": "124_2.5_bits-1__02-single-retake-a.wav",
+    "text": "Now we need to teach it to our computer.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b400045327b21dc06c9c986be5dcfce1d080df0f08be07e2814b6a7749f73140",
+    "duration_seconds": 2.31
+  }
+]

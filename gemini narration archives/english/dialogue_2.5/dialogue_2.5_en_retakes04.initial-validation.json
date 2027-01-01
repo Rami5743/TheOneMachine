@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "130_2.5_add-2__01-single-retake-a.wav",
+    "text": "The problem is that a card that adds 2 digits isn't enough for us.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b73f3ddc8728c51cf44827ce862440b594a86b91f376495ed5b93705a95355d8",
+    "duration_seconds": 4.47
+  },
+  {
+    "filename": "136_2.5_farewell__05-single-retake-a.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "2aafedfef49ee68b97ec67cd5461f2a1ee21c7c1aef2e798c65d2a7f9a6e09c4",
+    "duration_seconds": 3.85
+  }
+]

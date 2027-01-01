@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "127_2.5_bits-4__04-single-retake-a.wav",
+    "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cf19e5f3536842d61927fc0379c6a212dbef45258f4edee9486b5a0a2f5fa5a4",
+    "duration_seconds": 6.3
+  },
+  {
+    "filename": "128_2.5_bits-5__03-single-retake-a.wav",
+    "text": "For example, writing zero thirty-two instead of thirty-two.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c148fa0aad5cd4e015171a6e152f1d669ad77e8bcc0ed5ebd16e8bcd9322e3ef",
+    "duration_seconds": 4.61
+  }
+]

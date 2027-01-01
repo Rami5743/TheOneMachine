@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "117_2.5_binary-2__03-single-retake-a.wav",
+    "text": "When you write in binary, the rightmost digit is the ones digit (just like in decimal).",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "6f90e9878a1d6a0eb3456f0da18e94f52cde7ef81d6a8c25e5fc17d0fe78ec22",
+    "duration_seconds": 6.69
+  },
+  {
+    "filename": "119_2.5_workshop-vn__02-single-retake-a.wav",
+    "text": "Before you teach the computer to work with the binary system, you'd better get to know it well yourself.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c3b5327611cb66c9281051f8fcc9301ab4224a706a046472181ed46649da63e0",
+    "duration_seconds": 5.28
+  },
+  {
+    "filename": "119_2.5_workshop-vn__03-single-retake-a.wav",
+    "text": "I'm going to meet Niels Bohr now.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "73ac969c7d4a3b57e1c55cdc96a030135b1d71101306fbc1b6b2c742c3454c81",
+    "duration_seconds": 1.64
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "119_2.5_workshop-vn__05-single-retake-a.wav",
+    "text": "Lucky he managed to get out of Denmark at the last minute.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f501eb1ef868d0867db9fb69b969f75903e15470442d39e5949cc6b5923842c4",
+    "duration_seconds": 3.76
+  },
+  {
+    "filename": "125_2.5_bits-2__02-single-retake-a.wav",
+    "text": "The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "ce255310ff4f81a2194dcf0661ec9c239eee4ee738499c1509a00186c1f2f5f8",
+    "duration_seconds": 8.23
+  }
+]
