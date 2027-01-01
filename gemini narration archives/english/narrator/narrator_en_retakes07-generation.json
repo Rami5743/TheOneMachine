@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tasks-2_018__06-single-retake-a",
+    "wav": "tasks-2_018__06-single.wav",
+    "filename": "tasks-2_018__06-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "3. Control input - a single wire that comes in from the top and says whether we want to write something Output: a 16-bit bus that outputs what is written in the register we chose.",
+    "source_text": "3. Control input - a single wire that comes in from the top and says whether we want to write something Output: a 16-bit bus that outputs what is written in the register we chose.",
+    "spoken_text": "3. Control input - a single wire that comes in from the top and says whether we want to write something Output: a 16-bit bus that outputs what is written in the register we chose.",
+    "group": "tasks-2",
+    "batch": "tasks-2",
+    "route_id": "tasks-2_018",
+    "route_ids": [
+      "tasks-2_018",
+      "tasks-2_025",
+      "tasks-3_007",
+      "tasks-3_009",
+      "tasks-3_010"
+    ],
+    "whole_utterance": "RAM4 is a card with 3 inputs and one output. RAM4 contains 4 registers. Inputs: 1. Data input - a 16-bit bus with the data we want to store in memory 2. Address input - a 2-bit bus that says which register we want to write to or which register we want to read from (get what is written there) 3. Control input - a single wire that comes in from the top and says whether we want to write something Output: a 16-bit bus that outputs what is written in the register we chose. Note: the address bus has 4 possibilities. So that matches the number of registers. You can choose which address matches which register.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "2. Address input - a 2-bit bus that says which register we want to write to or which register we want to read from (get what is written there)",
+    "sentence_after": "Note: the address bus has 4 possibilities.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the leading list item number naturally before its own item, not as part of the previous sentence. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: '3. Control input. A single wire that comes in from the top and says whether we want to write something. Output. A 16-bit bus that outputs what is written in the register we chose.'; tiny.en: '3. Control input. A single wire that comes in from the top and says whether we want to write something. Output. A 16-bit bus that outputs what is written in the register we chose.'; unusually long interior pause The dash is punctuation, not a minus sign; do not read it. The Output label is the next section: a brief natural pause of about 0.4 seconds, not a long gap. Do not change any spoken words.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the leading list item number naturally before its own item, not as part of the previous sentence.",
+    "original_filename": "tasks-2_018__06-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: '3. Control input. A single wire that comes in from the top and says whether we want to write something. Output. A 16-bit bus that outputs what is written in the register we chose.'; tiny.en: '3. Control input. A single wire that comes in from the top and says whether we want to write something. Output. A 16-bit bus that outputs what is written in the register we chose.'; unusually long interior pause",
+    "qa_expected_text": "3. Control input; a single wire that comes in from the top and says whether we want to write something Output: a 16-bit bus that outputs what is written in the register we chose."
+  },
+  {
+    "id": "tasks-3_002__01-single-retake-a",
+    "wav": "tasks-3_002__01-single.wav",
+    "filename": "tasks-3_002__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "I'll place the 4 RAM4 cards inside the frame for you.",
+    "source_text": "I'll place the 4 RAM4 cards inside the frame for you.",
+    "spoken_text": "I'll place the 4 RAM4 cards inside the frame for you.",
+    "group": "tasks-3",
+    "batch": "tasks-3",
+    "route_id": "tasks-3_002",
+    "route_ids": [
+      "tasks-3_002"
+    ],
+    "whole_utterance": "I'll place the 4 RAM4 cards inside the frame for you. (Note: this will erase what you've built so far.)",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "(Note: this will erase what you've built so far.)",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"I'll place the 4x4 cards inside the frame for you.\"; tiny.en: \"I'll place the 4x4 cards inside the frame for you.\" Say “four RAM four cards” with a clearly audible initial r and final m in RAM. Do not say four by four.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible.",
+    "original_filename": "tasks-3_002__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"I'll place the 4x4 cards inside the frame for you.\"; tiny.en: \"I'll place the 4x4 cards inside the frame for you.\""
+  },
+  {
+    "id": "tasks-4_003__01-single-retake-a",
+    "wav": "tasks-4_003__01-single.wav",
+    "filename": "tasks-4_003__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "First of all, get rid of the first five bits — the card doesn't need them.",
+    "source_text": "First of all, get rid of the first five bits — the card doesn't need them.",
+    "spoken_text": "First of all, get rid of the first five bits — the card doesn't need them.",
+    "group": "tasks-4",
+    "batch": "tasks-4",
+    "route_id": "tasks-4_003",
+    "route_ids": [
+      "tasks-4_003"
+    ],
+    "whole_utterance": "First of all, get rid of the first five bits — the card doesn't need them. Of the eleven bits that are left, the first bit (the top one) is the one that decides: when it's 0 you go to RAM1024, and when it's 1 you go to Ports. The ten bits after it are the RAM1024 address, and the last three bits are the Ports address.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": "Of the eleven bits that are left, the first bit (the top one) is the one that decides: when it's 0 you go to RAM1024, and when it's 1 you go to Ports.",
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"First of all, get rid of the first five bits. The car doesn't need them.\"; tiny.en: \"First of all, get rid of the first five bits. The car doesn't need them.\" Make the final d in card audible before “doesn’t”; do not say car. Maintain natural phrasing.",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress.",
+    "original_filename": "tasks-4_003__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"First of all, get rid of the first five bits. The car doesn't need them.\"; tiny.en: \"First of all, get rid of the first five bits. The car doesn't need them.\""
+  }
+]

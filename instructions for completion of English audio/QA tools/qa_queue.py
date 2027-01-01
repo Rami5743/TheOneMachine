@@ -11,6 +11,9 @@ def ortho(s,expected):
  for name,variants in {'szilard':'szilard|silard|sillard|zilard|zalard|salard|zillard|selard|zelard|seelard','klara':'klara|clara','turing':'turing|turring|touring','livesay':'livesay|livesey|livsay|libsay|livease|livese|live say'}.items():
   if re.search(r'\b'+name+r'\b',expected.lower()):s=re.sub(r'\b(?:'+variants+r')\b',name,s)
  # ASR typography and exact homophones in named game labels do not establish an audio error.
+ for label in ('oports','iports'):
+  if re.search(r'\b'+label+r'\b',expected,re.I):s=re.sub(r'\b'+label[0]+r'[ -]?ports\b',label,s)
+ if re.search(r'\brole\b',expected,re.I) and not re.search(r'\broll\b',expected,re.I):s=re.sub(r'\broll\b','role',s)
  if re.search(r"\bnot(?:[’']s)?\b",expected,re.I) and 'knot' not in expected.lower():s=re.sub(r"\bknot(s|[’']s)?\b",lambda m:"not's" if m.group(1) else 'not',s)
  if re.search(r'\bnots\b',expected,re.I):s=re.sub(r"\bknots\b","nots",s).replace("not's","nots")
  if re.search(r'\bors\b',expected,re.I):s=re.sub(r'\boars\b','ors',s)
