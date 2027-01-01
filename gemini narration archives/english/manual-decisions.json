@@ -682,5 +682,35 @@
     "selected_member": "solutions-3_058__01-single-retake-focused-29-a.wav",
     "sha256": "6e2c9f94e920a4d8a415579c15fdbe9abaf632da075b496d9b247fb94c9dcabe",
     "reason": "Vosk explicitly confirms mucks four and mucks fours, and Whisper confirms the final control bit. Both preserve all remaining words."
+  },
+  "solutions-4_049__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-4_049__01-single.wav",
+    "sha256": "f7d713171320343dc5f8540e322038ba43c769d3a8a16d3d39f3a572895ba53d",
+    "reason": "Vosk explicitly recognizes mucks sixteen and both ASRs preserve the other words. MUC is Whisper label spelling; no acoustic flag."
+  },
+  "solutions-4_057__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-4_057__01-single.wav",
+    "sha256": "630ca4fccc31046274e1c7d1ac1a9585053a6bda2b421364e93eef030167200b",
+    "reason": "Both recognizers corroborate every number and all words. The only variation is intended verbalization of mathematical ellipsis as and so on; conveys the exact notation."
+  },
+  "solutions-5_007__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-5_007__01-single.wav",
+    "sha256": "ed52aabfc77266041fb03f1bc6abdb09dccfa01acd81a7522357c4d88304be8e",
+    "reason": "Vosk confirms addition and Whisper confirms in decimal plus the number 2. Different orthography of addition/edition and to/two; complementary evidence supports the source."
+  },
+  "solutions-3_016__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-3_016__01-single-retake-focused-30-a.wav",
+    "sha256": "76b44ff42765f21dce16b7fb316af238776ca33458ca3e381dd7a2dd83e64f2a",
+    "reason": "Vosk explicitly recognizes mucks sixteen and source result singular; Whisper confirms every control bit and exact when it is one. Complementary ASR evidence and no acoustic warnings."
+  },
+  "solutions-4_050__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-4_050__01-single.wav",
+    "sha256": "8b8e6cc9d62beaee8c4145a43c99cb370d7a1dd0a5888a974c07a98830ef2176",
+    "reason": "Halving is homophonous with having in American English: Cambridge Dictionary lists US halve /hæv/, silent L (https://dictionary.cambridge.org/pronunciation/english/halve). Both ASRs preserve all phonemes and the rest of the heading."
   }
 }

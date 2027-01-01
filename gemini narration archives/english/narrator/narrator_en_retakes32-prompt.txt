@@ -1,0 +1,38 @@
+Generate 9 actual whole-sentence WAVs using Gemini TTS only, English Erinome, mono PCM16 24kHz. Save flat narrator_en_retakes32.zip in private narrator_en folder. Read only Exact synthesis script; directions unspoken. No change to permissions or older files. Verify all files, real link and SHA256.
+
+solutions-1_039__01-single-retake-focused-32-a.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same.
+Exact synthesis script: The second difference: instead of kahn-t zero, a kahn-t sits here, and it gets all four bits.
+
+solutions-1_039__01-single-retake-focused-32-b.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same. Independent alternate with precise consonant closure.
+Exact synthesis script: The second difference: instead of kahnnt zero, a kahnnt sits here, and it gets all four bits.
+
+solutions-1_041__01-single-retake-focused-32-a.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the kahn-t — the one that says whether to jump — is its control input.
+
+solutions-1_041__01-single-retake-focused-32-b.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same. Independent alternate with precise consonant closure.
+Exact synthesis script: And the last difference: instead of P C zero, a P C sits here, and the fourth output of the kahnnt — the one that says whether to jump — is its control input.
+
+solutions-4_048__02-single-retake-focused-32-a.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. Say mucks (clear ks), then sixteen without running the consonants together.
+Exact synthesis script: With another mucks, sixteen we choose between them according to the first control bit.
+
+tasks-11_029__01-single-retake-focused-32-a.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same.
+Exact synthesis script: kahn-t has 4 outputs that say:
+
+tasks-11_029__01-single-retake-focused-32-b.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same. Independent alternate with precise consonant closure.
+Exact synthesis script: kahnnt has 4 outputs that say:
+
+tasks-8_007__01-single-retake-focused-32-a.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same.
+Exact synthesis script: Notice that the kahn-t needs more information than the kahn-t zero needed.
+
+tasks-8_007__01-single-retake-focused-32-b.wav (Erinome)
+Unspoken direction: Ordinary natural speech, Erinome English. Read exact full sentence, no extra words, no overacting. The hyphen is phonetic only, not a pause: say the single syllable kahn with final t closure. It rhymes with font. No vowel after t; no spelled letters; no diphthong or vowel as in cup. All occurrences the same. Independent alternate with precise consonant closure.
+Exact synthesis script: Notice that the kahnnt needs more information than the kahnnt zero needed.
+
