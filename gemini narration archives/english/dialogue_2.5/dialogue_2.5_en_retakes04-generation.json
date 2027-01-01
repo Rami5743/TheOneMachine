@@ -1,0 +1,44 @@
+[
+  {
+    "id": "130_2.5_add-2__01-single-retake-a",
+    "filename": "130_2.5_add-2__01-single-retake-a.wav",
+    "text": "The problem is that a card that adds 2 digits isn't enough for us.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "130_2.5_add-2"
+    ],
+    "direction": "State limitation without worry, then logical reason and solution. Don't separate “Because” from its continuation artificially. Articulate these expected words distinctly in their ordinary connected phrase: card. Do not substitute the mistranscribed words cart. Independent natural first take.",
+    "whole_utterance": "The problem is that a card that adds 2 digits isn't enough for us. Because after we add the ones digits, we'll also have to deal with the previous carry. So we also need to build a card that adds 3 digits.",
+    "preceding_context": "Von Neumann: The most basic arithmetic operation is addition. We want to build a card that adds 2 numbers. It will take 2 buses of 16 bits (which represent 2 numbers) and output a 16-bit bus (which represents their sum). We'll do it exactly the way you did when you added up 2 numbers in a column. The basic step is adding 2 digits. Notice that the result can have two digits. It has a ones digit and a twos digit. We'll use the ones digit as it is, and pass the twos digit on to the next digit. The digit that gets passed on is called the carry.",
+    "following_context": "Von Neumann: Once it's ready, we'll be able to build a card that adds multi-digit numbers (in our case, 16-digit numbers written in binary).",
+    "sentence_before": null,
+    "sentence_after": "Because after we add the ones digits, we'll also have to deal with the previous carry.",
+    "sentence_direction": "State limitation without worry, then logical reason and solution. Don't separate “Because” from its continuation artificially.",
+    "original_filename": "130_2.5_add-2__01-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['card']; recognized ['cart']. base.en: \"The problem is that a cart that adds two digits isn't enough for us.\"; tiny.en: \"The problem is that a cart that adds two digits isn't enough for us.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "136_2.5_farewell__05-single-retake-a",
+    "filename": "136_2.5_farewell__05-single-retake-a.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "136_2.5_farewell"
+    ],
+    "direction": "Natural humane shift, not melodramatic. Articulate these expected words distinctly in their ordinary connected phrase: niels. Do not substitute the mistranscribed words meals. Independent natural first take.",
+    "whole_utterance": "I need to get back to Niels. He has a crazy idea of sharing our project with the communists. I need to talk him out of it, and fast. True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little. On the other hand, it's hard to judge Niels. He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "preceding_context": "Von Neumann: I'm leaving you some devices here that convert buses with binary numbers into decimal numbers. You can use them to check what you're doing.",
+    "following_context": "Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "sentence_before": "True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little.",
+    "sentence_after": "He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "sentence_direction": "Natural humane shift, not melodramatic.",
+    "original_filename": "136_2.5_farewell__05-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['niels']; recognized ['meals']. base.en: \"On the other hand, it's hard to judge meals.\"; tiny.en: \"On the other hand, it's hard to judge meals.\" No corroborated signal/timing defect."
+  }
+]

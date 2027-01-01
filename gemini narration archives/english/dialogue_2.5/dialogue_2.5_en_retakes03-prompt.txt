@@ -1,0 +1,11 @@
+Produce exactly 2 actual English Gemini TTS WAV recordings, as independent whole-sentence retakes in the same named voices. Read only exact source text, not filename, context or directions. Normal conversational speech; no whisper, theatrical acting, stretched words, additions, music or effects. One WAV per filename, 24kHz mono PCM16. Save in existing private Drive folder dialogue_2.5_en as flat ZIP dialogue_2.5_en_retakes03.zip, separate README and SHA256SUMS; do not change permissions or existing files. Verify 2/2 WAVs and return actual download link.
+
+115_2.5_library-vn__01-single-retake-a.wav (Puck)
+Unspoken context: Normal checking-in and brisk encouragement to start work. “Come on” friendly and efficient, not impatient shouting.
+Unspoken direction: Matter-of-fact spoken check-in, relaxed unforced lower-mid register for this same Puck voice, only slight natural stresses, no theatrical upsweep; no whisper, no slowing down.
+Exact English text: I hope you went over the material properly.
+
+124_2.5_bits-1__02-single-retake-a.wav (Puck)
+Unspoken context: Quick satisfied “Excellent,” then lesson; not drawn-out praise. Last question is a genuine prompt to think, leave room, no theatrical rise.
+Unspoken direction: Ordinary pedagogical transition at comfortable voice pitch and pace, no excitement or dramatic emphasis on now, teach, or computer. Normal voiced speech; do not whisper.
+Exact English text: Now we need to teach it to our computer.

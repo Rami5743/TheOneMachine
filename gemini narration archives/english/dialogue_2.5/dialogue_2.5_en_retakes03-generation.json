@@ -1,0 +1,44 @@
+[
+  {
+    "id": "115_2.5_library-vn__01-single-retake-a",
+    "filename": "115_2.5_library-vn__01-single-retake-a.wav",
+    "text": "I hope you went over the material properly.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "115_2.5_library-vn"
+    ],
+    "direction": "Matter-of-fact spoken check-in, relaxed unforced lower-mid register for this same Puck voice, only slight natural stresses, no theatrical upsweep; no whisper, no slowing down.",
+    "whole_utterance": "I hope you went over the material properly. Come on, we have a lot of work.",
+    "preceding_context": "Von Neumann: Tomorrow at 7 in the morning, go to the library and go over the Stone-Millis arithmetic book so you'll be ready.",
+    "following_context": "Von Neumann: I need to tell you how calculating machines work with numbers. It's not convenient to work with digits. We prefer to work with bits. A bit has only two options: 0 and 1. So with one bit you can only write those numbers. If we want to write 2, we'll need another bit. Just like when we use digits, we need another digit for numbers bigger than 9.",
+    "sentence_before": null,
+    "sentence_after": "Come on, we have a lot of work.",
+    "sentence_direction": "Normal checking-in and brisk encouragement to start work. “Come on” friendly and efficient, not impatient shouting.",
+    "original_filename": "115_2.5_library-vn__01-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Independent periodicity estimate gave median F0 222 Hz and 51% voiced frames above 220 Hz, unusually high relative to Puck batch medians 134–153 Hz. Normal checking-in cue; compare a more ordinary take."
+  },
+  {
+    "id": "124_2.5_bits-1__02-single-retake-a",
+    "filename": "124_2.5_bits-1__02-single-retake-a.wav",
+    "text": "Now we need to teach it to our computer.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "124_2.5_bits-1"
+    ],
+    "direction": "Ordinary pedagogical transition at comfortable voice pitch and pace, no excitement or dramatic emphasis on now, teach, or computer. Normal voiced speech; do not whisper.",
+    "whole_utterance": "Excellent, I see you've understood the principle. Now we need to teach it to our computer. We can represent numbers using a sequence of bits. If we want to build a card that performs an operation on numbers, we'll feed it buses that represent numbers. A bus 4 bits wide can represent a 4-digit number in binary. I'm not sure that's enough for us. What's the largest number that can be represented this way?",
+    "preceding_context": "Von Neumann: Try to manage without help, so that as few people as possible see you",
+    "following_context": "Von Neumann: Right. The smallest five-digit number is one zero zero zero zero in binary, which is actually 16. So the largest four-digit number is one less than that: one one one one in binary, which is actually 15.",
+    "sentence_before": "Excellent, I see you've understood the principle.",
+    "sentence_after": "We can represent numbers using a sequence of bits.",
+    "sentence_direction": "Quick satisfied “Excellent,” then lesson; not drawn-out praise. Last question is a genuine prompt to think, leave room, no theatrical rise.",
+    "original_filename": "124_2.5_bits-1__02-single.wav",
+    "retake_type": "tone-or-signal",
+    "retake_reason": "Independent periodicity estimate gave 40% voiced frames above 220 Hz and 18.2 semitone p10-to-p90 spread, unusually animated for a neutral transition. Compare an ordinary pedagogical alternative."
+  }
+]
