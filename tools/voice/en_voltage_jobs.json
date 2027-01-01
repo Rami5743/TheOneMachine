@@ -1,0 +1,62 @@
+[
+  {
+    "id": "english-voltage-882",
+    "lang": "en",
+    "voice": "en-US-Andrew:DragonHDLatestNeural",
+    "text": "Look: if the control input is disconnected, we ignore the second input. Since the first input is connected to the output, the state stays the same. At first all the signals are low.",
+    "body": "Look: if the control input is disconnected, we ignore the second input. Since the first input is connected to the output, the state stays the same. At first all the signals are low.",
+    "out": "assets/audio/en/ff2a7fa17905f9fe.mp3",
+    "previous_text": "Look: if the control input is disconnected, we ignore the second input. Since the first input is connected to the output, the state stays the same. At first there is no power anywhere.",
+    "previous_file": "845246f017fbb489.mp3"
+  },
+  {
+    "id": "english-voltage-885",
+    "lang": "en",
+    "voice": "en-US-Andrew:DragonHDLatestNeural",
+    "text": "Now if we disconnect the control input, the output will still be high. And again, if we change the second input it won't change anything.",
+    "body": "Now if we disconnect the control input, the output will still be high. And again, if we change the second input it won&#x27;t change anything.",
+    "out": "assets/audio/en/06ce50054e889f00.mp3",
+    "previous_text": "Now if we disconnect the control input — there will still be power at the output. And again, if we change the second input it won't change anything.",
+    "previous_file": "d1c81b2a21bf0d0f.mp3"
+  },
+  {
+    "id": "english-voltage-886",
+    "lang": "en",
+    "voice": "en-US-Andrew:DragonHDLatestNeural",
+    "text": "Notice — we've built something that can store information. This circuit is called a Flip-Flop: when the control input is low, it keeps the information. And when the control input is high, we can change the information through the second input. A Flip-Flop has 2 states: its output can be high or low. So the information it stores is one bit. While with all the cards so far we only talked about the inputs and outputs, with the Flip-Flop we can also change its state. To change its state, we need to set its control input to 1.",
+    "body": "Notice — we&#x27;ve built something that can store information. This circuit is called a Flip-Flop: when the control input is low, it keeps the information. And when the control input is high, we can change the information through the second input. A Flip-Flop has 2 states: its output can be high or low. So the information it stores is one bit. While with all the cards so far we only talked about the inputs and outputs, with the Flip-Flop we can also change its state. To change its state, we need to set its control input to 1.",
+    "out": "assets/audio/en/a6a6f0e2bf7bda56.mp3",
+    "previous_text": "Notice — we've built something that can store information. This circuit is called a Flip-Flop: when the control input is disconnected from the power, it keeps the information. And when the control input is connected to the power, we can change the information through the second input. A Flip-Flop has 2 states: either it outputs power or it doesn't. So the information it stores is one bit. While with all the cards so far we only talked about the inputs and outputs, with the Flip-Flop we can also change its state. To change its state, we need to connect its control input.",
+    "previous_file": "317c03d13da4177d.mp3"
+  },
+  {
+    "id": "english-voltage-1139",
+    "lang": "en",
+    "voice": "en-US-Tyler:DragonHDLatestNeural",
+    "text": "As you've probably noticed, my output is high in every state unless both my inputs are high. You can check whether the output is high by connecting it to a lamp. My behavior can be summed up with a truth table:",
+    "body": "As you&#x27;ve probably noticed, my output is high in every state unless both my inputs are high. You can check whether the output is high by connecting it to a lamp. My behavior can be summed up with a truth table:",
+    "out": "assets/audio/en/cd06ee2f9015e70a.mp3",
+    "previous_text": "As you've probably noticed, I put out power at my output in every state unless both my inputs are connected to power. You can check whether there's power at the output by connecting it to a lamp. My behavior can be summed up with a truth table:",
+    "previous_file": "ce3776d8f92a1a2d.mp3"
+  },
+  {
+    "id": "english-voltage-1140",
+    "lang": "en",
+    "voice": "en-US-Tyler:DragonHDLatestNeural",
+    "text": "Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "body": "Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means a low logic level and 1 means a high logic level. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "out": "assets/audio/en/d21a08febc017341.mp3",
+    "previous_text": "Each row shows one possibility for the two inputs, and what the output will be in that case. 0 means no power and 1 means power. There are 4 possibilities in all for the two inputs, so there are 4 rows.",
+    "previous_file": "c2f7cd7fb250513a.mp3"
+  },
+  {
+    "id": "english-voltage-1141",
+    "lang": "en",
+    "voice": "en-US-Tyler:DragonHDLatestNeural",
+    "text": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high — just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And's output would be low in the same state.",
+    "body": "My name is Nand because I do the opposite of my brother And. His output is high only if both of his inputs are high — just like his name says: And outputs 1 only if the first input AND the second input are both 1. The N in my name is short for the word Not. So my output is high only if And&#x27;s output would be low in the same state.",
+    "out": "assets/audio/en/062050cc2f8d4dc9.mp3",
+    "previous_text": "My name is Nand because I do the opposite of my brother And. He puts out power only if both of his inputs have power — just like his name says: And puts out power only if the first input and the second input both get power. The N in my name is short for the word Not. So I put out power only if And would not put out power in the same state.",
+    "previous_file": "771eaba6f5fa7156.mp3"
+  }
+]
