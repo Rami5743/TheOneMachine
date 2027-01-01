@@ -1,0 +1,52 @@
+[
+  {
+    "id": "solutions-1_009__03-single-retake-a",
+    "wav": "solutions-1_009__03-single.wav",
+    "filename": "solutions-1_009__03-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "So we ignore that digit, and the sum of the third halfAdder is the 2s digit of the result.",
+    "source_text": "So we ignore that digit, and the sum of the third halfAdder is the 2s digit of the result.",
+    "spoken_text": "So we ignore that digit, and the sum of the third halfAdder is the 2s digit of the result.",
+    "group": "solutions-1",
+    "batch": "solutions-1",
+    "route_id": "solutions-1_009",
+    "route_ids": [
+      "solutions-1_009"
+    ],
+    "whole_utterance": "Note that in principle this sum could have been two digits. Its 2s digit is actually the 4s digit of the sum we are computing, so it must be 0 (the largest sum is 1+1+1=3=11 in binary, which is two digits). So we ignore that digit, and the sum of the third halfAdder is the 2s digit of the result.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "Its 2s digit is actually the 4s digit of the sum we are computing, so it must be 0 (the largest sum is 1+1+1=3=11 in binary, which is two digits).",
+    "sentence_after": null,
+    "direction": "Explain the next reasoning step naturally; continue the preceding thought with a soft logical emphasis. This continues the previous line; no isolated dramatic opening. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read place-value terms exactly (twos digit, fours digit, hundreds digit, thousands digit), not ordinal numbers. Clearly say the /dʒ/ of “digit”. Make the final /m/ in sum audible, not /n/ or “sun”. Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"So we ignore that digit, and the sum of the third half outer is the two's digit of the result.\"; tiny.en: \"So we ignore that digit, and the sum of the third half outer is the two's digit of the result.\" For synthesis input, render halfAdder as two ordinary English words “half adder”, the second rhymes with ladder (ADD-er, not outer or otter); do not pronounce it as a fused camel-case label.",
+    "sentence_direction": "Explain the next reasoning step naturally; continue the preceding thought with a soft logical emphasis. This continues the previous line; no isolated dramatic opening. Technical terms/symbols: refer to exact pronunciation rules; make every letter, number and symbol affecting meaning audible. Read place-value terms exactly (twos digit, fours digit, hundreds digit, thousands digit), not ordinal numbers. Clearly say the /dʒ/ of “digit”. Make the final /m/ in sum audible, not /n/ or “sun”.",
+    "original_filename": "solutions-1_009__03-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: \"So we ignore that digit, and the sum of the third half outer is the two's digit of the result.\"; tiny.en: \"So we ignore that digit, and the sum of the third half outer is the two's digit of the result.\""
+  },
+  {
+    "id": "tasks-11_056__01-single-retake-a",
+    "wav": "tasks-11_056__01-single.wav",
+    "filename": "tasks-11_056__01-single-retake-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Cont0 has 3 outputs that say:",
+    "source_text": "Cont0 has 3 outputs that say:",
+    "spoken_text": "Cont0 has 3 outputs that say:",
+    "group": "tasks-11",
+    "batch": "tasks-11",
+    "route_id": "tasks-11_056",
+    "route_ids": [
+      "tasks-11_056"
+    ],
+    "whole_utterance": "Cont0 has 3 outputs that say:",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. For synthesis input only, use the exact labels as spoken: Cont is “kont” (one syllable, clear n before final t, never control); Cont0 is “kont zero”; ng is N G (two separate letters, never and G), zr is Z R. Exact pronunciation rendering (same intended words): kont zero has 3 outputs that say: Read the exact sentence, ordinary voice, every word and technical label distinctly; no whisper, no added words. Independent alternative. Focus on the differing words/numbers shown in these independent transcriptions: Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'COT 0 has three outputs that say...'; tiny.en: \"Can't Zero has three outputs that say.\"",
+    "sentence_direction": "Read as a neutral instruction or numbered requirement; maintain clarity and natural logical stress. For synthesis input only, use the exact labels as spoken: Cont is “kont” (one syllable, clear n before final t, never control); Cont0 is “kont zero”; ng is N G (two separate letters, never and G), zr is Z R. Exact pronunciation rendering (same intended words): kont zero has 3 outputs that say:",
+    "original_filename": "tasks-11_056__01-single.wav",
+    "retake_reason": "Both transcripts differ in the same or overlapping content, or corroborating signal risk. base.en: 'COT 0 has three outputs that say...'; tiny.en: \"Can't Zero has three outputs that say.\""
+  }
+]

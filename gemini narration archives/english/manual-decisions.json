@@ -394,5 +394,29 @@
     "selected_member": "tasks-11-calculator-supplement_op3__01-single.wav",
     "sha256": "7d13769c68944f22de7434aef8c47325603ad5051adb1b17560b3fb451c0659d",
     "reason": "Unconstrained Vosk independently recognizes “three division in zero divided by in one” exactly, including the ordinary word in at both ports; Whisper label orthography only differs N0/N1. No corroborating signal defect."
+  },
+  "tasks-11_054__01-single.wav": {
+    "status": "pass",
+    "selected_member": "tasks-11_054__01-single.wav",
+    "sha256": "85213a22dca35fb3f0038521fe9d37c7c2a03c8d3ffce6525298b8ac2b89c0ab",
+    "reason": "All three independent recognizers agree on one right to D; write/right are exact homophones and 1 - is a descriptive pause."
+  },
+  "supplement_011__01-single.wav": {
+    "status": "pass",
+    "selected_member": "supplement_011__01-single.wav",
+    "sha256": "5624162b077545f27347c743c0b4062d3f2d6377d5abbda42b34afc2ffdf42f1",
+    "reason": "All three unconstrained models transcribe its/it’s loop; exact spoken homophones, no wording or signal discrepancy."
+  },
+  "solutions-1_009__02-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_009__02-single.wav",
+    "sha256": "b6d213b8dd7de1eb9ce8691b85a78cc4dac0bcad27d6d0918f8545b8cb61e255",
+    "reason": "Both Whisper models identify both possessive digit labels and full equation. Unconstrained Vosk independently recovers every spoken binary digit and all repeated arithmetic operators; its low-confidence weekday/for tokens reflect the identical sound of twos/fours, not a material omission."
+  },
+  "solutions-1_012__01-single.wav": {
+    "status": "pass",
+    "selected_member": "solutions-1_012__01-single.wav",
+    "sha256": "979afae70dccce2b63f340df7b29bc871f7f44a9c27aafb87c0862c4ffc57102",
+    "reason": "Both Whisper models recover present-tense join back; independent Vosk recovers reversed splitter exactly, including the final d; Vosk alone writes joined. Complementary recognizers cover both disputed words; no signal flag."
   }
 }
