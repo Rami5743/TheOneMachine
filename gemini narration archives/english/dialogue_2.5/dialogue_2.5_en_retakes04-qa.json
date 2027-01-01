@@ -1,0 +1,810 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.5_en_retakes04.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.5_en/dialogue_2.5_en_retakes04.zip",
+  "archive_sha256": "589324195ceb3507fa0bfcbaa89914efd373a42f86481f2556766128f2e21ccb",
+  "spec": "dialogue_2.5_en_retakes04-generation.json",
+  "spec_sha256": "94a5982561916fc804d227747b174f59be295caf20fe3668b7913e50300e4c23",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "130_2.5_add-2__01-single-retake-a.wav",
+      "text": "The problem is that a card that adds 2 digits isn't enough for us.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "130_2.5_add-2"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.2 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "b73f3ddc8728c51cf44827ce862440b594a86b91f376495ed5b93705a95355d8",
+      "bytes": 214604,
+      "metrics": {
+        "duration_seconds": 4.47,
+        "active_span_seconds": 4.21,
+        "active_seconds": 3.44,
+        "lead_seconds": 0.15,
+        "tail_seconds": 0.11,
+        "longest_interior_silence_seconds": 0.26,
+        "interior_silences": [
+          {
+            "start": 3.13,
+            "duration": 0.26
+          },
+          {
+            "start": 0.84,
+            "duration": 0.12
+          },
+          {
+            "start": 2.23,
+            "duration": 0.1
+          },
+          {
+            "start": 1.84,
+            "duration": 0.08
+          },
+          {
+            "start": 2.89,
+            "duration": 0.07
+          }
+        ],
+        "peak_dbfs": -1.8749,
+        "rms_dbfs": -19.0814,
+        "speech_span_rms_dbfs": -18.8212,
+        "activity_threshold_dbfs": -41.0128,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 104.853,
+          "median": 166.6667,
+          "p90": 337.6812,
+          "p90_p10_semitones": 20.2475,
+          "frames": 118,
+          "contour_approx": [
+            [
+              0.16,
+              137.931
+            ],
+            [
+              0.24,
+              121.2121
+            ],
+            [
+              0.34,
+              205.1282
+            ],
+            [
+              0.38,
+              242.4242
+            ],
+            [
+              0.42,
+              258.0645
+            ],
+            [
+              0.46,
+              275.8621
+            ],
+            [
+              0.5,
+              242.4242
+            ],
+            [
+              0.54,
+              163.2653
+            ],
+            [
+              0.58,
+              121.2121
+            ],
+            [
+              0.64,
+              85.1064
+            ],
+            [
+              0.68,
+              80.8081
+            ],
+            [
+              0.72,
+              163.2653
+            ],
+            [
+              0.76,
+              76.9231
+            ],
+            [
+              0.98,
+              117.6471
+            ],
+            [
+              1.02,
+              103.8961
+            ],
+            [
+              1.06,
+              105.2632
+            ],
+            [
+              1.1,
+              133.3333
+            ],
+            [
+              1.14,
+              131.1475
+            ],
+            [
+              1.18,
+              142.8571
+            ],
+            [
+              1.22,
+              123.0769
+            ],
+            [
+              1.34,
+              421.0526
+            ],
+            [
+              1.48,
+              153.8462
+            ],
+            [
+              1.52,
+              333.3333
+            ],
+            [
+              1.56,
+              186.0465
+            ],
+            [
+              1.6,
+              200.0
+            ],
+            [
+              1.64,
+              205.1282
+            ],
+            [
+              1.68,
+              195.122
+            ],
+            [
+              1.76,
+              181.8182
+            ],
+            [
+              1.8,
+              307.6923
+            ],
+            [
+              1.92,
+              421.0526
+            ],
+            [
+              1.96,
+              114.2857
+            ],
+            [
+              2.0,
+              111.1111
+            ],
+            [
+              2.04,
+              108.1081
+            ],
+            [
+              2.08,
+              101.2658
+            ],
+            [
+              2.12,
+              177.7778
+            ],
+            [
+              2.44,
+              190.4762
+            ],
+            [
+              2.48,
+              166.6667
+            ],
+            [
+              2.52,
+              170.2128
+            ],
+            [
+              2.56,
+              150.9434
+            ],
+            [
+              2.6,
+              137.931
+            ],
+            [
+              2.64,
+              150.9434
+            ],
+            [
+              2.68,
+              150.9434
+            ],
+            [
+              2.72,
+              142.8571
+            ],
+            [
+              2.8,
+              170.2128
+            ],
+            [
+              2.84,
+              170.2128
+            ],
+            [
+              3.38,
+              400.0
+            ],
+            [
+              3.42,
+              347.8261
+            ],
+            [
+              3.46,
+              195.122
+            ],
+            [
+              3.5,
+              166.6667
+            ],
+            [
+              3.54,
+              177.7778
+            ],
+            [
+              3.58,
+              186.0465
+            ],
+            [
+              3.62,
+              177.7778
+            ],
+            [
+              3.66,
+              163.2653
+            ],
+            [
+              3.7,
+              150.9434
+            ],
+            [
+              3.74,
+              142.8571
+            ],
+            [
+              3.78,
+              135.5932
+            ],
+            [
+              3.84,
+              114.2857
+            ],
+            [
+              4.02,
+              86.0215
+            ],
+            [
+              4.1,
+              347.8261
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7815,
+        "approx_words_per_second": 3.5629
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "problem",
+            "is",
+            "that",
+            "a",
+            "card",
+            "that",
+            "adds",
+            "two",
+            "digits",
+            "is",
+            "not",
+            "enough",
+            "for",
+            "us"
+          ],
+          "asr_tokens": [
+            "the",
+            "problem",
+            "is",
+            "that",
+            "a",
+            "card",
+            "that",
+            "adds",
+            "two",
+            "digits",
+            "is",
+            "not",
+            "enough",
+            "for",
+            "us"
+          ],
+          "differences": [],
+          "transcript": "The problem is that a card that adds two digits isn't enough for us.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.32,
+              "avg_logprob": -0.2038,
+              "no_speech_prob": 0.001
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "problem",
+            "is",
+            "that",
+            "a",
+            "card",
+            "that",
+            "adds",
+            "two",
+            "digits",
+            "is",
+            "not",
+            "enough",
+            "for",
+            "us"
+          ],
+          "asr_tokens": [
+            "the",
+            "problem",
+            "is",
+            "that",
+            "a",
+            "card",
+            "that",
+            "adds",
+            "two",
+            "digits",
+            "is",
+            "not",
+            "enough",
+            "for",
+            "us"
+          ],
+          "differences": [],
+          "transcript": "The problem is that a card that adds two digits isn't enough for us.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.4,
+              "avg_logprob": -0.2661,
+              "no_speech_prob": 0.003
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "136_2.5_farewell__05-single-retake-a.wav",
+      "text": "On the other hand, it's hard to judge Niels.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "136_2.5_farewell"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"On the other hand, it's hard to judge needles.\"; tiny: \"On the other hand, it's hard to judge meals.\". Expected: \"On the other hand, it's hard to judge Niels.\"."
+        }
+      ],
+      "sha256": "2aafedfef49ee68b97ec67cd5461f2a1ee21c7c1aef2e798c65d2a7f9a6e09c4",
+      "bytes": 184844,
+      "metrics": {
+        "duration_seconds": 3.85,
+        "active_span_seconds": 3.62,
+        "active_seconds": 2.84,
+        "lead_seconds": 0.09,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 0.52,
+        "interior_silences": [
+          {
+            "start": 1.64,
+            "duration": 0.52
+          },
+          {
+            "start": 2.18,
+            "duration": 0.11
+          },
+          {
+            "start": 1.32,
+            "duration": 0.07
+          },
+          {
+            "start": 2.7,
+            "duration": 0.04
+          },
+          {
+            "start": 2.53,
+            "duration": 0.03
+          }
+        ],
+        "peak_dbfs": -1.3547,
+        "rms_dbfs": -20.6616,
+        "speech_span_rms_dbfs": -20.3941,
+        "activity_threshold_dbfs": -42.7872,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 90.6027,
+          "median": 119.403,
+          "p90": 177.7778,
+          "p90_p10_semitones": 11.6694,
+          "frames": 88,
+          "contour_approx": [
+            [
+              0.14,
+              126.9841
+            ],
+            [
+              0.18,
+              129.0323
+            ],
+            [
+              0.22,
+              126.9841
+            ],
+            [
+              0.26,
+              133.3333
+            ],
+            [
+              0.3,
+              137.931
+            ],
+            [
+              0.34,
+              137.931
+            ],
+            [
+              0.38,
+              140.3509
+            ],
+            [
+              0.42,
+              140.3509
+            ],
+            [
+              0.46,
+              142.8571
+            ],
+            [
+              0.5,
+              160.0
+            ],
+            [
+              0.54,
+              163.2653
+            ],
+            [
+              0.58,
+              170.2128
+            ],
+            [
+              0.62,
+              140.3509
+            ],
+            [
+              0.66,
+              133.3333
+            ],
+            [
+              0.74,
+              115.942
+            ],
+            [
+              0.78,
+              125.0
+            ],
+            [
+              0.82,
+              121.2121
+            ],
+            [
+              0.86,
+              117.6471
+            ],
+            [
+              0.9,
+              115.942
+            ],
+            [
+              0.94,
+              112.6761
+            ],
+            [
+              0.98,
+              109.589
+            ],
+            [
+              1.02,
+              103.8961
+            ],
+            [
+              1.06,
+              103.8961
+            ],
+            [
+              1.1,
+              103.8961
+            ],
+            [
+              1.14,
+              94.1176
+            ],
+            [
+              1.28,
+              363.6364
+            ],
+            [
+              2.42,
+              177.7778
+            ],
+            [
+              2.46,
+              200.0
+            ],
+            [
+              2.5,
+              228.5714
+            ],
+            [
+              2.64,
+              133.3333
+            ],
+            [
+              2.68,
+              111.1111
+            ],
+            [
+              2.82,
+              115.942
+            ],
+            [
+              2.86,
+              98.7654
+            ],
+            [
+              2.9,
+              108.1081
+            ],
+            [
+              2.94,
+              111.1111
+            ],
+            [
+              2.98,
+              98.7654
+            ],
+            [
+              3.16,
+              88.8889
+            ],
+            [
+              3.2,
+              89.8876
+            ],
+            [
+              3.24,
+              98.7654
+            ],
+            [
+              3.28,
+              106.6667
+            ],
+            [
+              3.32,
+              102.5641
+            ],
+            [
+              3.36,
+              78.4314
+            ],
+            [
+              3.4,
+              76.1905
+            ],
+            [
+              3.44,
+              72.7273
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6984,
+        "approx_words_per_second": 2.7624
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "needles"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "needles",
+              "pos": 9
+            }
+          ],
+          "transcript": "On the other hand, it's hard to judge needles.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.3473,
+              "no_speech_prob": 0.0005
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9,
+          "word_error_rate": 0.1,
+          "expected_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "niels"
+          ],
+          "asr_tokens": [
+            "on",
+            "the",
+            "other",
+            "hand",
+            "it",
+            "is",
+            "hard",
+            "to",
+            "judge",
+            "meals"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "niels",
+              "asr": "meals",
+              "pos": 9
+            }
+          ],
+          "transcript": "On the other hand, it's hard to judge meals.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.0,
+              "avg_logprob": -0.3251,
+              "no_speech_prob": 0.008
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 29,
+      "median_pitch_proxy_hz": 137.931,
+      "median_rms_dbfs": -19.2956
+    }
+  },
+  "summary": {
+    "uncertain": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    {
+      "filename": "130_2.5_add-2__01-single-retake-a.wav",
+      "text": "The problem is that a card that adds 2 digits isn't enough for us.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 20.2 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "136_2.5_farewell__05-single-retake-a.wav",
+      "text": "On the other hand, it's hard to judge Niels.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"On the other hand, it's hard to judge needles.\"; tiny: \"On the other hand, it's hard to judge meals.\". Expected: \"On the other hand, it's hard to judge Niels.\"."
+        }
+      ]
+    }
+  ]
+}

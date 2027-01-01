@@ -1,0 +1,877 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.5_en_retakes03.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.5_en/dialogue_2.5_en_retakes03.zip",
+  "archive_sha256": "3747cc9d1a696652531722410c097d7f1bd64c607e55783d89d1fc1fdd251ccb",
+  "spec": "dialogue_2.5_en_retakes03-generation.json",
+  "spec_sha256": "6205f024542e2e1ddf0ea2640e0e06f42ac26fc4581d4ee68e5fb2d20db6cf9b",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "115_2.5_library-vn__01-single-retake-a.wav",
+      "text": "I hope you went over the material properly.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "115_2.5_library-vn"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.3 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "05f241ea34ecce4a2fd7cc26dd8c319ef67474bcccb450e412075324493321cd",
+      "bytes": 104684,
+      "metrics": {
+        "duration_seconds": 2.18,
+        "active_span_seconds": 1.96,
+        "active_seconds": 1.81,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.12,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.31,
+            "duration": 0.06
+          },
+          {
+            "start": 1.51,
+            "duration": 0.03
+          },
+          {
+            "start": 1.74,
+            "duration": 0.03
+          },
+          {
+            "start": 1.07,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.1486,
+        "rms_dbfs": -18.8706,
+        "speech_span_rms_dbfs": -18.4087,
+        "activity_threshold_dbfs": -41.6311,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 81.8851,
+          "median": 166.739,
+          "p90": 235.2941,
+          "p90_p10_semitones": 18.2735,
+          "frames": 64,
+          "contour_approx": [
+            [
+              0.14,
+              100.0
+            ],
+            [
+              0.22,
+              156.8627
+            ],
+            [
+              0.24,
+              181.8182
+            ],
+            [
+              0.26,
+              200.0
+            ],
+            [
+              0.28,
+              205.1282
+            ],
+            [
+              0.3,
+              210.5263
+            ],
+            [
+              0.36,
+              250.0
+            ],
+            [
+              0.38,
+              235.2941
+            ],
+            [
+              0.4,
+              235.2941
+            ],
+            [
+              0.42,
+              235.2941
+            ],
+            [
+              0.44,
+              228.5714
+            ],
+            [
+              0.46,
+              222.2222
+            ],
+            [
+              0.48,
+              205.1282
+            ],
+            [
+              0.5,
+              195.122
+            ],
+            [
+              0.52,
+              190.4762
+            ],
+            [
+              0.54,
+              177.7778
+            ],
+            [
+              0.56,
+              173.913
+            ],
+            [
+              0.58,
+              173.913
+            ],
+            [
+              0.6,
+              177.7778
+            ],
+            [
+              0.62,
+              177.7778
+            ],
+            [
+              0.64,
+              177.7778
+            ],
+            [
+              0.66,
+              177.7778
+            ],
+            [
+              0.68,
+              177.7778
+            ],
+            [
+              0.7,
+              173.913
+            ],
+            [
+              0.72,
+              163.2653
+            ],
+            [
+              0.74,
+              156.8627
+            ],
+            [
+              0.76,
+              156.8627
+            ],
+            [
+              0.78,
+              156.8627
+            ],
+            [
+              0.8,
+              153.8462
+            ],
+            [
+              0.82,
+              140.3509
+            ],
+            [
+              0.84,
+              137.931
+            ],
+            [
+              0.86,
+              131.1475
+            ],
+            [
+              0.88,
+              121.2121
+            ],
+            [
+              0.9,
+              222.2222
+            ],
+            [
+              0.92,
+              216.2162
+            ],
+            [
+              0.94,
+              210.5263
+            ],
+            [
+              0.96,
+              103.8961
+            ],
+            [
+              0.98,
+              101.2658
+            ],
+            [
+              1.0,
+              97.561
+            ],
+            [
+              1.02,
+              86.9565
+            ],
+            [
+              1.06,
+              82.4742
+            ],
+            [
+              1.18,
+              142.8571
+            ],
+            [
+              1.2,
+              148.1481
+            ],
+            [
+              1.22,
+              156.8627
+            ],
+            [
+              1.24,
+              163.2653
+            ],
+            [
+              1.26,
+              170.2128
+            ],
+            [
+              1.28,
+              170.2128
+            ],
+            [
+              1.3,
+              160.0
+            ],
+            [
+              1.32,
+              142.8571
+            ],
+            [
+              1.34,
+              125.0
+            ],
+            [
+              1.36,
+              108.1081
+            ],
+            [
+              1.38,
+              400.0
+            ],
+            [
+              1.4,
+              93.0233
+            ],
+            [
+              1.42,
+              250.0
+            ],
+            [
+              1.44,
+              81.6327
+            ],
+            [
+              1.56,
+              380.9524
+            ],
+            [
+              1.6,
+              80.8081
+            ],
+            [
+              1.64,
+              75.4717
+            ],
+            [
+              1.66,
+              74.7664
+            ],
+            [
+              1.68,
+              70.7965
+            ],
+            [
+              1.84,
+              250.0
+            ],
+            [
+              1.86,
+              62.9921
+            ],
+            [
+              1.94,
+              444.4444
+            ],
+            [
+              2.0,
+              76.1905
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6957,
+        "approx_words_per_second": 4.0816
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "i",
+            "hope",
+            "you",
+            "went",
+            "over",
+            "the",
+            "material",
+            "properly"
+          ],
+          "asr_tokens": [
+            "i",
+            "hope",
+            "you",
+            "went",
+            "over",
+            "the",
+            "material",
+            "properly"
+          ],
+          "differences": [],
+          "transcript": "I hope you went over the material properly.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2145,
+              "no_speech_prob": 0.0031
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "i",
+            "hope",
+            "you",
+            "went",
+            "over",
+            "the",
+            "material",
+            "properly"
+          ],
+          "asr_tokens": [
+            "i",
+            "hope",
+            "you",
+            "went",
+            "over",
+            "the",
+            "material",
+            "properly"
+          ],
+          "differences": [],
+          "transcript": "I hope you went over the material properly.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2838,
+              "no_speech_prob": 0.0117
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "124_2.5_bits-1__02-single-retake-a.wav",
+      "text": "Now we need to teach it to our computer.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "124_2.5_bits-1"
+      ],
+      "flags": [],
+      "sha256": "b400045327b21dc06c9c986be5dcfce1d080df0f08be07e2814b6a7749f73140",
+      "bytes": 110924,
+      "metrics": {
+        "duration_seconds": 2.31,
+        "active_span_seconds": 2.06,
+        "active_seconds": 1.9,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.15,
+        "longest_interior_silence_seconds": 0.04,
+        "interior_silences": [
+          {
+            "start": 1.59,
+            "duration": 0.04
+          },
+          {
+            "start": 0.99,
+            "duration": 0.03
+          },
+          {
+            "start": 1.34,
+            "duration": 0.03
+          },
+          {
+            "start": 1.76,
+            "duration": 0.03
+          },
+          {
+            "start": 1.18,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.3615,
+        "rms_dbfs": -17.1583,
+        "speech_span_rms_dbfs": -16.6609,
+        "activity_threshold_dbfs": -39.6196,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 112.837,
+          "median": 131.1475,
+          "p90": 221.6216,
+          "p90_p10_semitones": 11.6863,
+          "frames": 72,
+          "contour_approx": [
+            [
+              0.08,
+              126.9841
+            ],
+            [
+              0.1,
+              195.122
+            ],
+            [
+              0.12,
+              205.1282
+            ],
+            [
+              0.14,
+              216.2162
+            ],
+            [
+              0.16,
+              242.4242
+            ],
+            [
+              0.18,
+              137.931
+            ],
+            [
+              0.2,
+              148.1481
+            ],
+            [
+              0.22,
+              160.0
+            ],
+            [
+              0.24,
+              181.8182
+            ],
+            [
+              0.26,
+              205.1282
+            ],
+            [
+              0.28,
+              222.2222
+            ],
+            [
+              0.3,
+              222.2222
+            ],
+            [
+              0.32,
+              210.5263
+            ],
+            [
+              0.38,
+              421.0526
+            ],
+            [
+              0.4,
+              119.403
+            ],
+            [
+              0.42,
+              115.942
+            ],
+            [
+              0.44,
+              117.6471
+            ],
+            [
+              0.46,
+              121.2121
+            ],
+            [
+              0.48,
+              125.0
+            ],
+            [
+              0.5,
+              126.9841
+            ],
+            [
+              0.52,
+              125.0
+            ],
+            [
+              0.54,
+              119.403
+            ],
+            [
+              0.56,
+              114.2857
+            ],
+            [
+              0.58,
+              115.942
+            ],
+            [
+              0.6,
+              123.0769
+            ],
+            [
+              0.62,
+              125.0
+            ],
+            [
+              0.64,
+              125.0
+            ],
+            [
+              0.66,
+              125.0
+            ],
+            [
+              0.68,
+              125.0
+            ],
+            [
+              0.7,
+              125.0
+            ],
+            [
+              0.72,
+              126.9841
+            ],
+            [
+              0.74,
+              131.1475
+            ],
+            [
+              0.76,
+              131.1475
+            ],
+            [
+              0.78,
+              131.1475
+            ],
+            [
+              0.8,
+              129.0323
+            ],
+            [
+              0.82,
+              115.942
+            ],
+            [
+              0.84,
+              106.6667
+            ],
+            [
+              0.9,
+              137.931
+            ],
+            [
+              0.92,
+              131.1475
+            ],
+            [
+              0.94,
+              123.0769
+            ],
+            [
+              0.96,
+              112.6761
+            ],
+            [
+              1.08,
+              190.4762
+            ],
+            [
+              1.1,
+              186.0465
+            ],
+            [
+              1.12,
+              195.122
+            ],
+            [
+              1.14,
+              200.0
+            ],
+            [
+              1.16,
+              181.8182
+            ],
+            [
+              1.24,
+              195.122
+            ],
+            [
+              1.26,
+              347.8261
+            ],
+            [
+              1.28,
+              320.0
+            ],
+            [
+              1.3,
+              190.4762
+            ],
+            [
+              1.32,
+              181.8182
+            ],
+            [
+              1.42,
+              153.8462
+            ],
+            [
+              1.44,
+              145.4545
+            ],
+            [
+              1.46,
+              142.8571
+            ],
+            [
+              1.48,
+              135.5932
+            ],
+            [
+              1.5,
+              131.1475
+            ],
+            [
+              1.52,
+              129.0323
+            ],
+            [
+              1.54,
+              129.0323
+            ],
+            [
+              1.66,
+              135.5932
+            ],
+            [
+              1.68,
+              121.2121
+            ],
+            [
+              1.7,
+              115.942
+            ],
+            [
+              1.72,
+              105.2632
+            ],
+            [
+              1.86,
+              78.4314
+            ],
+            [
+              1.88,
+              296.2963
+            ],
+            [
+              1.9,
+              142.8571
+            ],
+            [
+              1.92,
+              137.931
+            ],
+            [
+              1.94,
+              363.6364
+            ],
+            [
+              1.98,
+              91.954
+            ],
+            [
+              2.0,
+              87.9121
+            ],
+            [
+              2.02,
+              82.4742
+            ],
+            [
+              2.04,
+              156.8627
+            ],
+            [
+              2.12,
+              108.1081
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.75,
+        "approx_words_per_second": 4.3689
+      },
+      "context_review_markers": [
+        "tone_context"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "now",
+            "we",
+            "need",
+            "to",
+            "teach",
+            "it",
+            "to",
+            "our",
+            "computer"
+          ],
+          "asr_tokens": [
+            "now",
+            "we",
+            "need",
+            "to",
+            "teach",
+            "it",
+            "to",
+            "our",
+            "computer"
+          ],
+          "differences": [],
+          "transcript": "Now, we need to teach it to our computer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.24,
+              "avg_logprob": -0.299,
+              "no_speech_prob": 0.001
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "now",
+            "we",
+            "need",
+            "to",
+            "teach",
+            "it",
+            "to",
+            "our",
+            "computer"
+          ],
+          "asr_tokens": [
+            "now",
+            "we",
+            "need",
+            "to",
+            "teach",
+            "it",
+            "to",
+            "our",
+            "computer"
+          ],
+          "differences": [],
+          "transcript": "Now we need to teach it to our computer.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.24,
+              "avg_logprob": -0.2908,
+              "no_speech_prob": 0.0128
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 29,
+      "median_pitch_proxy_hz": 137.931,
+      "median_rms_dbfs": -19.1996
+    }
+  },
+  "summary": {
+    "uncertain": 1,
+    "screened": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    {
+      "filename": "115_2.5_library-vn__01-single-retake-a.wav",
+      "text": "I hope you went over the material properly.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 18.3 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    }
+  ]
+}

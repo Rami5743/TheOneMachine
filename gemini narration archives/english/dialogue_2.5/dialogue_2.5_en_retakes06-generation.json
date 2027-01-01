@@ -1,0 +1,170 @@
+[
+  {
+    "id": "119_2.5_workshop-vn__03-single-retake-r2-a",
+    "filename": "119_2.5_workshop-vn__03-single-retake-r2-a.wav",
+    "text": "I'm going to meet Niels Bohr now.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "119_2.5_workshop-vn"
+    ],
+    "direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh. Say Niels Bohr, NEELS BOR, distinctly as the physicist's name, then short natural separation before now; Bohr ends in r, not n. No inserted syllables or word born. Do not read this guide. Independent natural first take.",
+    "whole_utterance": "Here are some exercises on the binary system. Before you teach the computer to work with the binary system, you'd better get to know it well yourself. I'm going to meet Niels Bohr now. He came from England. Lucky he managed to get out of Denmark at the last minute.",
+    "preceding_context": "Von Neumann: To show that we're writing a number in binary, we add a small 2 at the bottom of the number. For example, one-one-zero in binary equals 6.",
+    "following_context": "Von Neumann: If you get stuck, you can go to Naomi Livesay in the next room. She's in charge of training our computers. She'll be able to help you.",
+    "sentence_before": "Before you teach the computer to work with the binary system, you'd better get to know it well yourself.",
+    "sentence_after": "He came from England.",
+    "sentence_direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh.",
+    "original_filename": "119_2.5_workshop-vn__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['bohr', 'niels']; recognized ['born', \"neil's\"]. base.en: \"I'm going to meet Neil's born now.\"; tiny.en: \"I'm going to meet Neil's born now.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "119_2.5_workshop-vn__03-single-retake-r2-b",
+    "filename": "119_2.5_workshop-vn__03-single-retake-r2-b.wav",
+    "text": "I'm going to meet Niels Bohr now.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "119_2.5_workshop-vn"
+    ],
+    "direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh. Say Niels Bohr, NEELS BOR, distinctly as the physicist's name, then short natural separation before now; Bohr ends in r, not n. No inserted syllables or word born. Do not read this guide. Independent second take, slightly different natural timing.",
+    "whole_utterance": "Here are some exercises on the binary system. Before you teach the computer to work with the binary system, you'd better get to know it well yourself. I'm going to meet Niels Bohr now. He came from England. Lucky he managed to get out of Denmark at the last minute.",
+    "preceding_context": "Von Neumann: To show that we're writing a number in binary, we add a small 2 at the bottom of the number. For example, one-one-zero in binary equals 6.",
+    "following_context": "Von Neumann: If you get stuck, you can go to Naomi Livesay in the next room. She's in charge of training our computers. She'll be able to help you.",
+    "sentence_before": "Before you teach the computer to work with the binary system, you'd better get to know it well yourself.",
+    "sentence_after": "He came from England.",
+    "sentence_direction": "Helpful directions, mild teacher insistence, then ordinary departure. Last “Lucky...” sincere relief, small natural emotional change, not a sigh.",
+    "original_filename": "119_2.5_workshop-vn__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['bohr', 'niels']; recognized ['born', \"neil's\"]. base.en: \"I'm going to meet Neil's born now.\"; tiny.en: \"I'm going to meet Neil's born now.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "127_2.5_bits-4__04-single-retake-r2-a",
+    "filename": "127_2.5_bits-4__04-single-retake-r2-a.wav",
+    "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "127_2.5_bits-4"
+    ],
+    "direction": "“Right” short and affirmative, then explain progression plainly; no triumphant conclusion. Say 'which will do' as a grammatical relative clause about the numbers. Give will a clear short /wɪl/, not we'll /wiːl/, no separate we. Natural spoken English, not exaggerated. Independent natural first take.",
+    "whole_utterance": "Right. With 10 bits you can represent 1024 numbers, which is about 1000. After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us. But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "preceding_context": "Von Neumann: That's really not enough for us. Sometimes we need numbers in the tens of thousands. I suppose numbers up to 50,000 will be enough for us. How many bits will we need for that?",
+    "following_context": "Von Neumann: When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear. You can do this in decimal too. For example, writing zero thirty-two instead of thirty-two. In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time. So we set the number of digits in advance and write 0 in the digits we don't need. We're also careful never to go beyond the number of digits we set.",
+    "sentence_before": "After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us.",
+    "sentence_after": null,
+    "sentence_direction": "“Right” short and affirmative, then explain progression plainly; no triumphant conclusion.",
+    "original_filename": "127_2.5_bits-4__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['we']. base.en: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\"; tiny.en: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "127_2.5_bits-4__04-single-retake-r2-b",
+    "filename": "127_2.5_bits-4__04-single-retake-r2-b.wav",
+    "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "127_2.5_bits-4"
+    ],
+    "direction": "“Right” short and affirmative, then explain progression plainly; no triumphant conclusion. Say 'which will do' as a grammatical relative clause about the numbers. Give will a clear short /wɪl/, not we'll /wiːl/, no separate we. Natural spoken English, not exaggerated. Independent second take, slightly different natural timing.",
+    "whole_utterance": "Right. With 10 bits you can represent 1024 numbers, which is about 1000. After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us. But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "preceding_context": "Von Neumann: That's really not enough for us. Sometimes we need numbers in the tens of thousands. I suppose numbers up to 50,000 will be enough for us. How many bits will we need for that?",
+    "following_context": "Von Neumann: When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear. You can do this in decimal too. For example, writing zero thirty-two instead of thirty-two. In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time. So we set the number of digits in advance and write 0 in the digits we don't need. We're also careful never to go beyond the number of digits we set.",
+    "sentence_before": "After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us.",
+    "sentence_after": null,
+    "sentence_direction": "“Right” short and affirmative, then explain progression plainly; no triumphant conclusion.",
+    "original_filename": "127_2.5_bits-4__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['we']. base.en: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\"; tiny.en: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "128_2.5_bits-5__03-single-retake-r2-a",
+    "filename": "128_2.5_bits-5__03-single-retake-r2-a.wav",
+    "text": "For example, writing zero thirty-two instead of thirty-two.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "128_2.5_bits-5"
+    ],
+    "direction": "Teacher at conversational pace; distinguish illustrative notation from arithmetic. Parenthetical phrases and rhetorical “after all” ordinary, no needless dramatic pause. The example is the written number 032 with leading zero, not a decimal. Read the exact text 'zero thirty-two' as zero, then thirty-two with a tiny natural separation; no point, no extra words. Independent natural first take.",
+    "whole_utterance": "When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear. You can do this in decimal too. For example, writing zero thirty-two instead of thirty-two. In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time. So we set the number of digits in advance and write 0 in the digits we don't need. We're also careful never to go beyond the number of digits we set.",
+    "preceding_context": "Von Neumann: Right. With 10 bits you can represent 1024 numbers, which is about 1000. After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us. But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "following_context": "Von Neumann: The most basic arithmetic operation is addition. We want to build a card that adds 2 numbers. It will take 2 buses of 16 bits (which represent 2 numbers) and output a 16-bit bus (which represents their sum). We'll do it exactly the way you did when you added up 2 numbers in a column. The basic step is adding 2 digits. Notice that the result can have two digits. It has a ones digit and a twos digit. We'll use the ones digit as it is, and pass the twos digit on to the next digit. The digit that gets passed on is called the carry.",
+    "sentence_before": "You can do this in decimal too.",
+    "sentence_after": "In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time.",
+    "sentence_direction": "Teacher at conversational pace; distinguish illustrative notation from arithmetic. Parenthetical phrases and rhetorical “after all” ordinary, no needless dramatic pause.",
+    "original_filename": "128_2.5_bits-5__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['thirty']; recognized ['point', 'three']. base.en: 'For example, writing 0.32 instead of 32.'; tiny.en: 'For example, writing 032 instead of 32.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "128_2.5_bits-5__03-single-retake-r2-b",
+    "filename": "128_2.5_bits-5__03-single-retake-r2-b.wav",
+    "text": "For example, writing zero thirty-two instead of thirty-two.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "128_2.5_bits-5"
+    ],
+    "direction": "Teacher at conversational pace; distinguish illustrative notation from arithmetic. Parenthetical phrases and rhetorical “after all” ordinary, no needless dramatic pause. The example is the written number 032 with leading zero, not a decimal. Read the exact text 'zero thirty-two' as zero, then thirty-two with a tiny natural separation; no point, no extra words. Independent second take, slightly different natural timing.",
+    "whole_utterance": "When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear. You can do this in decimal too. For example, writing zero thirty-two instead of thirty-two. In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time. So we set the number of digits in advance and write 0 in the digits we don't need. We're also careful never to go beyond the number of digits we set.",
+    "preceding_context": "Von Neumann: Right. With 10 bits you can represent 1024 numbers, which is about 1000. After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us. But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "following_context": "Von Neumann: The most basic arithmetic operation is addition. We want to build a card that adds 2 numbers. It will take 2 buses of 16 bits (which represent 2 numbers) and output a 16-bit bus (which represents their sum). We'll do it exactly the way you did when you added up 2 numbers in a column. The basic step is adding 2 digits. Notice that the result can have two digits. It has a ones digit and a twos digit. We'll use the ones digit as it is, and pass the twos digit on to the next digit. The digit that gets passed on is called the carry.",
+    "sentence_before": "You can do this in decimal too.",
+    "sentence_after": "In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time.",
+    "sentence_direction": "Teacher at conversational pace; distinguish illustrative notation from arithmetic. Parenthetical phrases and rhetorical “after all” ordinary, no needless dramatic pause.",
+    "original_filename": "128_2.5_bits-5__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['thirty']; recognized ['point', 'three']. base.en: 'For example, writing 0.32 instead of 32.'; tiny.en: 'For example, writing 032 instead of 32.' No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "136_2.5_farewell__05-single-retake-r2-a",
+    "filename": "136_2.5_farewell__05-single-retake-r2-a.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "136_2.5_farewell"
+    ],
+    "direction": "Natural humane shift, not melodramatic. The name Niels is one syllable NEELS, beginning with n (not m), no extra syllable before the final z. End clearly with Niels and ordinary falling intonation; no extra word. Independent natural first take.",
+    "whole_utterance": "I need to get back to Niels. He has a crazy idea of sharing our project with the communists. I need to talk him out of it, and fast. True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little. On the other hand, it's hard to judge Niels. He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "preceding_context": "Von Neumann: I'm leaving you some devices here that convert buses with binary numbers into decimal numbers. You can use them to check what you're doing.",
+    "following_context": "Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "sentence_before": "True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little.",
+    "sentence_after": "He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "sentence_direction": "Natural humane shift, not melodramatic.",
+    "original_filename": "136_2.5_farewell__05-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['niels']; recognized ['meals', 'needles']. base.en: \"On the other hand, it's hard to judge needles.\"; tiny.en: \"On the other hand, it's hard to judge meals.\" No corroborated signal/timing defect."
+  },
+  {
+    "id": "136_2.5_farewell__05-single-retake-r2-b",
+    "filename": "136_2.5_farewell__05-single-retake-r2-b.wav",
+    "text": "On the other hand, it's hard to judge Niels.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "136_2.5_farewell"
+    ],
+    "direction": "Natural humane shift, not melodramatic. The name Niels is one syllable NEELS, beginning with n (not m), no extra syllable before the final z. End clearly with Niels and ordinary falling intonation; no extra word. Independent second take, slightly different natural timing.",
+    "whole_utterance": "I need to get back to Niels. He has a crazy idea of sharing our project with the communists. I need to talk him out of it, and fast. True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little. On the other hand, it's hard to judge Niels. He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "preceding_context": "Von Neumann: I'm leaving you some devices here that convert buses with binary numbers into decimal numbers. You can use them to check what you're doing.",
+    "following_context": "Von Neumann: Excellent. Good work. Now we have a machine that adds numbers. We'll need more machines that do other calculations. We want to build one machine that will do all the calculations we'll need. It will take the numbers we want to do the calculation on, plus another bus that tells it which calculation to do.",
+    "sentence_before": "True, right now we have a common enemy, but Stalin is not much less awful than Hitler, and it would be a disaster to give him a weapon like this, even if it moved our project along a little.",
+    "sentence_after": "He was in Denmark when the Nazis came in, and he heard up close about the Nazi atrocities that we only hear about from afar.",
+    "sentence_direction": "Natural humane shift, not melodramatic.",
+    "original_filename": "136_2.5_farewell__05-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['niels']; recognized ['meals', 'needles']. base.en: \"On the other hand, it's hard to judge needles.\"; tiny.en: \"On the other hand, it's hard to judge meals.\" No corroborated signal/timing defect."
+  }
+]

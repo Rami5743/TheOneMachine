@@ -1,0 +1,834 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.5_en_retakes05.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.5_en/dialogue_2.5_en_retakes05.zip",
+  "archive_sha256": "24ebc3a2b7081537e91ef9232581e857bbbb5490bf301b58a5636c8f39119056",
+  "spec": "dialogue_2.5_en_retakes05-generation.json",
+  "spec_sha256": "f3f60d4aa238c54bbf6356797ecbf9cea3528419dab7681600c258c03fd47fe4",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "119_2.5_workshop-vn__05-single-retake-a.wav",
+      "text": "Lucky he managed to get out of Denmark at the last minute.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "119_2.5_workshop-vn"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "f501eb1ef868d0867db9fb69b969f75903e15470442d39e5949cc6b5923842c4",
+      "bytes": 180524,
+      "metrics": {
+        "duration_seconds": 3.76,
+        "active_span_seconds": 3.34,
+        "active_seconds": 3.13,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.32,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 2.45,
+            "duration": 0.08
+          },
+          {
+            "start": 0.54,
+            "duration": 0.04
+          },
+          {
+            "start": 2.27,
+            "duration": 0.03
+          },
+          {
+            "start": 1.49,
+            "duration": 0.02
+          },
+          {
+            "start": 1.35,
+            "duration": 0.01
+          }
+        ],
+        "peak_dbfs": -5.1992,
+        "rms_dbfs": -22.9402,
+        "speech_span_rms_dbfs": -22.4259,
+        "activity_threshold_dbfs": -45.1952,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 84.2105,
+          "median": 100.0,
+          "p90": 234.1126,
+          "p90_p10_semitones": 17.7016,
+          "frames": 107,
+          "contour_approx": [
+            [
+              0.1,
+              421.0526
+            ],
+            [
+              0.14,
+              421.0526
+            ],
+            [
+              0.18,
+              421.0526
+            ],
+            [
+              0.28,
+              112.6761
+            ],
+            [
+              0.32,
+              102.5641
+            ],
+            [
+              0.36,
+              112.6761
+            ],
+            [
+              0.4,
+              129.0323
+            ],
+            [
+              0.44,
+              126.9841
+            ],
+            [
+              0.48,
+              129.0323
+            ],
+            [
+              0.66,
+              266.6667
+            ],
+            [
+              0.7,
+              250.0
+            ],
+            [
+              0.74,
+              228.5714
+            ],
+            [
+              0.78,
+              100.0
+            ],
+            [
+              0.9,
+              222.2222
+            ],
+            [
+              0.94,
+              210.5263
+            ],
+            [
+              0.98,
+              105.2632
+            ],
+            [
+              1.02,
+              109.589
+            ],
+            [
+              1.06,
+              106.6667
+            ],
+            [
+              1.1,
+              94.1176
+            ],
+            [
+              1.14,
+              103.8961
+            ],
+            [
+              1.18,
+              125.0
+            ],
+            [
+              1.22,
+              210.5263
+            ],
+            [
+              1.4,
+              106.6667
+            ],
+            [
+              1.44,
+              86.0215
+            ],
+            [
+              1.54,
+              102.5641
+            ],
+            [
+              1.58,
+              93.0233
+            ],
+            [
+              1.62,
+              101.2658
+            ],
+            [
+              1.66,
+              100.0
+            ],
+            [
+              1.7,
+              100.0
+            ],
+            [
+              1.76,
+              97.561
+            ],
+            [
+              1.8,
+              87.9121
+            ],
+            [
+              1.84,
+              80.8081
+            ],
+            [
+              1.96,
+              84.2105
+            ],
+            [
+              2.0,
+              195.122
+            ],
+            [
+              2.04,
+              98.7654
+            ],
+            [
+              2.08,
+              97.561
+            ],
+            [
+              2.12,
+              94.1176
+            ],
+            [
+              2.16,
+              94.1176
+            ],
+            [
+              2.2,
+              93.0233
+            ],
+            [
+              2.24,
+              84.2105
+            ],
+            [
+              2.4,
+              93.0233
+            ],
+            [
+              2.56,
+              93.0233
+            ],
+            [
+              2.6,
+              88.8889
+            ],
+            [
+              2.64,
+              88.8889
+            ],
+            [
+              2.68,
+              86.9565
+            ],
+            [
+              2.72,
+              84.2105
+            ],
+            [
+              2.76,
+              210.5263
+            ],
+            [
+              3.0,
+              347.8261
+            ],
+            [
+              3.14,
+              87.9121
+            ],
+            [
+              3.18,
+              84.2105
+            ],
+            [
+              3.22,
+              83.3333
+            ],
+            [
+              3.26,
+              81.6327
+            ],
+            [
+              3.32,
+              70.1754
+            ],
+            [
+              3.4,
+              285.7143
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6772,
+        "approx_words_per_second": 3.5928
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "lucky",
+            "he",
+            "managed",
+            "to",
+            "get",
+            "out",
+            "of",
+            "denmark",
+            "at",
+            "the",
+            "last",
+            "minute"
+          ],
+          "asr_tokens": [
+            "lucky",
+            "he",
+            "managed",
+            "to",
+            "get",
+            "out",
+            "of",
+            "denmark",
+            "at",
+            "the",
+            "last",
+            "minute"
+          ],
+          "differences": [],
+          "transcript": "Lucky he managed to get out of Denmark at the last minute.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.2369,
+              "no_speech_prob": 0.0037
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "lucky",
+            "he",
+            "managed",
+            "to",
+            "get",
+            "out",
+            "of",
+            "denmark",
+            "at",
+            "the",
+            "last",
+            "minute"
+          ],
+          "asr_tokens": [
+            "lucky",
+            "he",
+            "managed",
+            "to",
+            "get",
+            "out",
+            "of",
+            "denmark",
+            "at",
+            "the",
+            "last",
+            "minute"
+          ],
+          "differences": [],
+          "transcript": "Lucky he managed to get out of Denmark at the last minute.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.6,
+              "avg_logprob": -0.2708,
+              "no_speech_prob": 0.0157
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "125_2.5_bits-2__02-single-retake-a.wav",
+      "text": "The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.5",
+      "route_ids": [
+        "125_2.5_bits-2"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'The smallest 5-digit number is 1, 0, 0, 0, 0, and binary, which is actually 16.'; tiny: 'The smallest five digit number is 1-0-0-0-0 in binary, which is actually 16.'. Expected: 'The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.'."
+        }
+      ],
+      "sha256": "ce255310ff4f81a2194dcf0661ec9c239eee4ee738499c1509a00186c1f2f5f8",
+      "bytes": 395084,
+      "metrics": {
+        "duration_seconds": 8.23,
+        "active_span_seconds": 7.9,
+        "active_seconds": 6.63,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.32,
+        "interior_silences": [
+          {
+            "start": 6.24,
+            "duration": 0.32
+          },
+          {
+            "start": 5.47,
+            "duration": 0.19
+          },
+          {
+            "start": 1.98,
+            "duration": 0.17
+          },
+          {
+            "start": 4.34,
+            "duration": 0.17
+          },
+          {
+            "start": 2.9,
+            "duration": 0.15
+          }
+        ],
+        "peak_dbfs": -3.8973,
+        "rms_dbfs": -20.6699,
+        "speech_span_rms_dbfs": -20.4922,
+        "activity_threshold_dbfs": -43.4048,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 86.0215,
+          "median": 131.1475,
+          "p90": 236.7201,
+          "p90_p10_semitones": 17.525,
+          "frames": 249,
+          "contour_approx": [
+            [
+              0.1,
+              111.1111
+            ],
+            [
+              0.36,
+              258.0645
+            ],
+            [
+              0.48,
+              153.8462
+            ],
+            [
+              0.6,
+              210.5263
+            ],
+            [
+              0.96,
+              123.0769
+            ],
+            [
+              1.08,
+              133.3333
+            ],
+            [
+              1.2,
+              111.1111
+            ],
+            [
+              1.34,
+              106.6667
+            ],
+            [
+              1.56,
+              105.2632
+            ],
+            [
+              1.68,
+              205.1282
+            ],
+            [
+              1.8,
+              142.8571
+            ],
+            [
+              1.94,
+              195.122
+            ],
+            [
+              2.24,
+              80.8081
+            ],
+            [
+              2.4,
+              90.9091
+            ],
+            [
+              2.52,
+              112.6761
+            ],
+            [
+              2.64,
+              160.0
+            ],
+            [
+              2.76,
+              200.0
+            ],
+            [
+              2.88,
+              250.0
+            ],
+            [
+              3.12,
+              95.2381
+            ],
+            [
+              3.24,
+              123.0769
+            ],
+            [
+              3.36,
+              133.3333
+            ],
+            [
+              3.48,
+              137.931
+            ],
+            [
+              3.78,
+              80.8081
+            ],
+            [
+              3.9,
+              102.5641
+            ],
+            [
+              4.02,
+              444.4444
+            ],
+            [
+              4.14,
+              108.1081
+            ],
+            [
+              4.26,
+              108.1081
+            ],
+            [
+              4.66,
+              85.1064
+            ],
+            [
+              4.78,
+              83.3333
+            ],
+            [
+              4.9,
+              82.4742
+            ],
+            [
+              5.06,
+              285.7143
+            ],
+            [
+              5.18,
+              121.2121
+            ],
+            [
+              5.38,
+              106.6667
+            ],
+            [
+              5.72,
+              258.0645
+            ],
+            [
+              5.86,
+              166.6667
+            ],
+            [
+              5.98,
+              275.8621
+            ],
+            [
+              6.64,
+              102.5641
+            ],
+            [
+              6.82,
+              444.4444
+            ],
+            [
+              7.0,
+              156.8627
+            ],
+            [
+              7.26,
+              181.8182
+            ],
+            [
+              7.5,
+              148.1481
+            ],
+            [
+              7.8,
+              142.8571
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.793,
+        "approx_words_per_second": 2.1519
+      },
+      "context_review_markers": [
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9444,
+          "word_error_rate": 0.0556,
+          "expected_tokens": [
+            "the",
+            "smallest",
+            "five",
+            "digit",
+            "number",
+            "is",
+            "one",
+            "zero",
+            "zero",
+            "zero",
+            "zero",
+            "in",
+            "binary",
+            "which",
+            "is",
+            "actually",
+            "one",
+            "six"
+          ],
+          "asr_tokens": [
+            "the",
+            "smallest",
+            "five",
+            "digit",
+            "number",
+            "is",
+            "one",
+            "zero",
+            "zero",
+            "zero",
+            "zero",
+            "and",
+            "binary",
+            "which",
+            "is",
+            "actually",
+            "one",
+            "six"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "in",
+              "asr": "and",
+              "pos": 11
+            }
+          ],
+          "transcript": "The smallest 5-digit number is 1, 0, 0, 0, 0, and binary, which is actually 16.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.0,
+              "avg_logprob": -0.2625,
+              "no_speech_prob": 0.0025
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 4,
+          "similarity": 0.8182,
+          "word_error_rate": 0.2222,
+          "expected_tokens": [
+            "the",
+            "smallest",
+            "five",
+            "digit",
+            "number",
+            "is",
+            "one",
+            "zero",
+            "zero",
+            "zero",
+            "zero",
+            "in",
+            "binary",
+            "which",
+            "is",
+            "actually",
+            "one",
+            "six"
+          ],
+          "asr_tokens": [
+            "the",
+            "smallest",
+            "five",
+            "digit",
+            "number",
+            "is",
+            "one",
+            "minus",
+            "zero",
+            "minus",
+            "zero",
+            "minus",
+            "zero",
+            "minus",
+            "zero",
+            "in",
+            "binary",
+            "which",
+            "is",
+            "actually",
+            "one",
+            "six"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "minus",
+              "pos": 7
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "minus",
+              "pos": 8
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "minus",
+              "pos": 9
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "minus",
+              "pos": 10
+            }
+          ],
+          "transcript": "The smallest five digit number is 1-0-0-0-0 in binary, which is actually 16.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 8.32,
+              "avg_logprob": -0.3163,
+              "no_speech_prob": 0.0091
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 29,
+      "median_pitch_proxy_hz": 134.5393,
+      "median_rms_dbfs": -19.4401
+    }
+  },
+  "summary": {
+    "uncertain": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    {
+      "filename": "119_2.5_workshop-vn__05-single-retake-a.wav",
+      "text": "Lucky he managed to get out of Denmark at the last minute.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.7 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    },
+    {
+      "filename": "125_2.5_bits-2__02-single-retake-a.wav",
+      "text": "The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 17.5 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: 'The smallest 5-digit number is 1, 0, 0, 0, 0, and binary, which is actually 16.'; tiny: 'The smallest five digit number is 1-0-0-0-0 in binary, which is actually 16.'. Expected: 'The smallest five-digit number is one zero zero zero zero in binary, which is actually 16.'."
+        }
+      ]
+    }
+  ]
+}
