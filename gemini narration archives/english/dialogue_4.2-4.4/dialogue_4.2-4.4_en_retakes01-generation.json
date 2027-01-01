@@ -1,0 +1,254 @@
+[
+  {
+    "id": "235_4.2_checked-it__01-single-retake-a",
+    "filename": "235_4.2_checked-it__01-single-retake-a.wav",
+    "text": "Very good.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "235_4.2_checked-it"
+    ],
+    "direction": "Short restrained praise, then serious but practical testing reminder. “Eagle eyes” idiom not acted; no accusatory tone. Brief conversational praise in ordinary lower-middle register, genuinely pleased but very restrained. Do not leap to high pitch, squeal, shout or stretch. Independent natural take a.",
+    "whole_utterance": "Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "preceding_context": "Von Neumann: OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...",
+    "following_context": "Von Neumann: Here are the tasks for building the simple computer. I'm going back to work.",
+    "sentence_before": null,
+    "sentence_after": "We'll use this to test the computer.",
+    "sentence_direction": "Short restrained praise, then serious but practical testing reminder. “Eagle eyes” idiom not acted; no accusatory tone.",
+    "original_filename": "235_4.2_checked-it__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Brief conversational praise in ordinary lower-middle register, genuinely pleased but very restrained. Do not leap to high pitch, squeal, shout or stretch."
+  },
+  {
+    "id": "235_4.2_checked-it__01-single-retake-b",
+    "filename": "235_4.2_checked-it__01-single-retake-b.wav",
+    "text": "Very good.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "235_4.2_checked-it"
+    ],
+    "direction": "Short restrained praise, then serious but practical testing reminder. “Eagle eyes” idiom not acted; no accusatory tone. Brief conversational praise in ordinary lower-middle register, genuinely pleased but very restrained. Do not leap to high pitch, squeal, shout or stretch. Independent natural take b.",
+    "whole_utterance": "Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "preceding_context": "Von Neumann: OK. I'm going back to work. The guys working on the other mechanism are getting ahead of us. If we have an electronic computer, we'll get ahead of them. They don't need calculations, just lots and lots of centrifuges. Well, never mind, I'm not supposed to talk to you about that...",
+    "following_context": "Von Neumann: Here are the tasks for building the simple computer. I'm going back to work.",
+    "sentence_before": null,
+    "sentence_after": "We'll use this to test the computer.",
+    "sentence_direction": "Short restrained praise, then serious but practical testing reminder. “Eagle eyes” idiom not acted; no accusatory tone.",
+    "original_filename": "235_4.2_checked-it__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Brief conversational praise in ordinary lower-middle register, genuinely pleased but very restrained. Do not leap to high pitch, squeal, shout or stretch."
+  },
+  {
+    "id": "237_4.2_here-are-the-tasks__01-single-retake-a",
+    "filename": "237_4.2_here-are-the-tasks__01-single-retake-a.wav",
+    "text": "Here are the tasks for building the simple computer.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "237_4.2_here-are-the-tasks"
+    ],
+    "direction": "Simple task handover and departure. Read the simple computer, not this simple computer. Natural connected speech, definite article clearly audible. Independent natural take a.",
+    "whole_utterance": "Here are the tasks for building the simple computer. I'm going back to work.",
+    "preceding_context": "Von Neumann: Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "following_context": "Von Neumann: Fantastic! We have a simple computer. It's not yet the One Machine that will replace them all, but we're already close.",
+    "sentence_before": null,
+    "sentence_after": "I'm going back to work.",
+    "sentence_direction": "Simple task handover and departure.",
+    "original_filename": "237_4.2_here-are-the-tasks__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Read the simple computer, not this simple computer. Natural connected speech, definite article clearly audible."
+  },
+  {
+    "id": "237_4.2_here-are-the-tasks__01-single-retake-b",
+    "filename": "237_4.2_here-are-the-tasks__01-single-retake-b.wav",
+    "text": "Here are the tasks for building the simple computer.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "237_4.2_here-are-the-tasks"
+    ],
+    "direction": "Simple task handover and departure. Read the simple computer, not this simple computer. Natural connected speech, definite article clearly audible. Independent natural take b.",
+    "whole_utterance": "Here are the tasks for building the simple computer. I'm going back to work.",
+    "preceding_context": "Von Neumann: Very good. We'll use this to test the computer. I really hope you checked it with eagle eyes. If we have a mistake, we won't be able to tell what's going on with the computer. I'll check it myself too, just to be on the safe side.",
+    "following_context": "Von Neumann: Fantastic! We have a simple computer. It's not yet the One Machine that will replace them all, but we're already close.",
+    "sentence_before": null,
+    "sentence_after": "I'm going back to work.",
+    "sentence_direction": "Simple task handover and departure.",
+    "original_filename": "237_4.2_here-are-the-tasks__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Read the simple computer, not this simple computer. Natural connected speech, definite article clearly audible."
+  },
+  {
+    "id": "244_4.3_release-the-reset__01-single-retake-a",
+    "filename": "244_4.3_release-the-reset__01-single-retake-a.wav",
+    "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "244_4.3_release-the-reset"
+    ],
+    "direction": "Steady explanation of final reset step; neutral, mature delivery, no comic voice or exaggerated rise. Articulate the two separate contractions you will (you’ll) and we will (we’ll) with a clear we vowel for we’ll, preserve exact words. Ordinary natural delivery. Independent natural take a.",
+    "whole_utterance": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "preceding_context": "Von Neumann: You'll connect these buses to the buses that write into program memory. Don't forget to make sure reset is pressed while you're feeding the program into the computer.",
+    "following_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Steady explanation of final reset step; neutral, mature delivery, no comic voice or exaggerated rise.",
+    "original_filename": "244_4.3_release-the-reset__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Articulate the two separate contractions you will (you’ll) and we will (we’ll) with a clear we vowel for we’ll, preserve exact words. Ordinary natural delivery."
+  },
+  {
+    "id": "244_4.3_release-the-reset__01-single-retake-b",
+    "filename": "244_4.3_release-the-reset__01-single-retake-b.wav",
+    "text": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "244_4.3_release-the-reset"
+    ],
+    "direction": "Steady explanation of final reset step; neutral, mature delivery, no comic voice or exaggerated rise. Articulate the two separate contractions you will (you’ll) and we will (we’ll) with a clear we vowel for we’ll, preserve exact words. Ordinary natural delivery. Independent natural take b.",
+    "whole_utterance": "Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "preceding_context": "Von Neumann: You'll connect these buses to the buses that write into program memory. Don't forget to make sure reset is pressed while you're feeding the program into the computer.",
+    "following_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "sentence_before": null,
+    "sentence_after": null,
+    "sentence_direction": "Steady explanation of final reset step; neutral, mature delivery, no comic voice or exaggerated rise.",
+    "original_filename": "244_4.3_release-the-reset__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Articulate the two separate contractions you will (you’ll) and we will (we’ll) with a clear we vowel for we’ll, preserve exact words. Ordinary natural delivery."
+  },
+  {
+    "id": "246_4.3_here-is-the-description__03-single-retake-a",
+    "filename": "246_4.3_here-is-the-description__03-single-retake-a.wav",
+    "text": "Good luck!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "246_4.3_here-is-the-description"
+    ],
+    "direction": "Plain handover of description and table; “Good luck!” warm, short, normal volume rather than exclaimed. Plain and brief sincere wish, relaxed ordinary voiced speech, not breathy, shouted or artificially excited. Independent natural take a.",
+    "whole_utterance": "Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "preceding_context": "Von Neumann: Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "following_context": "Von Neumann: Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "sentence_before": "I also put in a table for you that tells you how to do a few common calculations on the ALU.",
+    "sentence_after": null,
+    "sentence_direction": "Plain handover of description and table; “Good luck!” warm, short, normal volume rather than exclaimed.",
+    "original_filename": "246_4.3_here-is-the-description__03-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Plain and brief sincere wish, relaxed ordinary voiced speech, not breathy, shouted or artificially excited."
+  },
+  {
+    "id": "246_4.3_here-is-the-description__03-single-retake-b",
+    "filename": "246_4.3_here-is-the-description__03-single-retake-b.wav",
+    "text": "Good luck!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "246_4.3_here-is-the-description"
+    ],
+    "direction": "Plain handover of description and table; “Good luck!” warm, short, normal volume rather than exclaimed. Plain and brief sincere wish, relaxed ordinary voiced speech, not breathy, shouted or artificially excited. Independent natural take b.",
+    "whole_utterance": "Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "preceding_context": "Von Neumann: Finally, you'll release reset, and we'll see the machine compute according to the instructions.",
+    "following_context": "Von Neumann: Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "sentence_before": "I also put in a table for you that tells you how to do a few common calculations on the ALU.",
+    "sentence_after": null,
+    "sentence_direction": "Plain handover of description and table; “Good luck!” warm, short, normal volume rather than exclaimed.",
+    "original_filename": "246_4.3_here-is-the-description__03-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Plain and brief sincere wish, relaxed ordinary voiced speech, not breathy, shouted or artificially excited."
+  },
+  {
+    "id": "248_4.3_groves-message__01-single-retake-a",
+    "filename": "248_4.3_groves-message__01-single-retake-a.wav",
+    "text": "Great!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "248_4.3_groves-message"
+    ],
+    "direction": "“Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. A quick, understated, matter-of-fact pleased Great, keep stable conversational midrange. No high-pitched exclamation, strain or stretch. Independent natural take a.",
+    "whole_utterance": "Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "preceding_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "following_context": "Von Neumann: See you tomorrow at 07:00",
+    "sentence_before": null,
+    "sentence_after": "It all worked.",
+    "sentence_direction": "Quick positive “Great!” normal volume, no stretched sound.",
+    "original_filename": "248_4.3_groves-message__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "A quick, understated, matter-of-fact pleased Great, keep stable conversational midrange. No high-pitched exclamation, strain or stretch."
+  },
+  {
+    "id": "248_4.3_groves-message__01-single-retake-b",
+    "filename": "248_4.3_groves-message__01-single-retake-b.wav",
+    "text": "Great!",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "248_4.3_groves-message"
+    ],
+    "direction": "“Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. A quick, understated, matter-of-fact pleased Great, keep stable conversational midrange. No high-pitched exclamation, strain or stretch. Independent natural take b.",
+    "whole_utterance": "Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "preceding_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "following_context": "Von Neumann: See you tomorrow at 07:00",
+    "sentence_before": null,
+    "sentence_after": "It all worked.",
+    "sentence_direction": "Quick positive “Great!” normal volume, no stretched sound.",
+    "original_filename": "248_4.3_groves-message__01-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "A quick, understated, matter-of-fact pleased Great, keep stable conversational midrange. No high-pitched exclamation, strain or stretch."
+  },
+  {
+    "id": "248_4.3_groves-message__02-single-retake-a",
+    "filename": "248_4.3_groves-message__02-single-retake-a.wav",
+    "text": "It all worked.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "248_4.3_groves-message"
+    ],
+    "direction": "“Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. Understated satisfaction, normal speaking volume and middle register. No triumphant or theatrical upturn. Independent natural take a.",
+    "whole_utterance": "Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "preceding_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "following_context": "Von Neumann: See you tomorrow at 07:00",
+    "sentence_before": "Great!",
+    "sentence_after": "We'll continue tomorrow.",
+    "sentence_direction": "Matter-of-fact success, no euphoric acting.",
+    "original_filename": "248_4.3_groves-message__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Understated satisfaction, normal speaking volume and middle register. No triumphant or theatrical upturn."
+  },
+  {
+    "id": "248_4.3_groves-message__02-single-retake-b",
+    "filename": "248_4.3_groves-message__02-single-retake-b.wav",
+    "text": "It all worked.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "4.2-4.4",
+    "route_ids": [
+      "248_4.3_groves-message"
+    ],
+    "direction": "“Great!” compact positive response; “It all worked” pleased but normal, no breath or actor's excitement. Turn to practical schedule, dry joke about time-wasters, then sincere measured recognition of Groves's competence, not sarcastic praise. Understated satisfaction, normal speaking volume and middle register. No triumphant or theatrical upturn. Independent natural take b.",
+    "whole_utterance": "Great! It all worked. We'll continue tomorrow. It's only 11 p.m. now, but General Groves wants to tell us something urgent. Lucky for you, you're spared these time-wasters; I'm not. Well, I have nothing to complain about: he hardly gets in the way of the work, and thanks to him this whole base runs like clockwork.",
+    "preceding_context": "Von Neumann: Here is the description of the program you'll need to write. I also put in a table for you that tells you how to do a few common calculations on the ALU. Good luck!",
+    "following_context": "Von Neumann: See you tomorrow at 07:00",
+    "sentence_before": "Great!",
+    "sentence_after": "We'll continue tomorrow.",
+    "sentence_direction": "Matter-of-fact success, no euphoric acting.",
+    "original_filename": "248_4.3_groves-message__02-single.wav",
+    "retake_type": "pronunciation-or-tone",
+    "retake_reason": "Understated satisfaction, normal speaking volume and middle register. No triumphant or theatrical upturn."
+  }
+]

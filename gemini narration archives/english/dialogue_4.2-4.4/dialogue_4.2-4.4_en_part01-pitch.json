@@ -1,0 +1,236 @@
+{
+  "english-production/archives/dialogue_4.2-4.4_en/dialogue_4.2-4.4_en_part01.zip": {
+    "235_4.2_checked-it__01-single.wav": {
+      "frames": 15,
+      "p10": 103.8,
+      "median": 347.7,
+      "p90": 354.7,
+      "range_semitones": 21.3,
+      "voiced_high_ratio": 0.6
+    },
+    "235_4.2_checked-it__02-single.wav": {
+      "frames": 28,
+      "p10": 97.0,
+      "median": 153.1,
+      "p90": 192.0,
+      "range_semitones": 11.8,
+      "voiced_high_ratio": 0.107
+    },
+    "235_4.2_checked-it__03-single.wav": {
+      "frames": 61,
+      "p10": 101.1,
+      "median": 142.6,
+      "p90": 179.1,
+      "range_semitones": 9.9,
+      "voiced_high_ratio": 0.033
+    },
+    "235_4.2_checked-it__04-single.wav": {
+      "frames": 79,
+      "p10": 103.7,
+      "median": 130.5,
+      "p90": 211.5,
+      "range_semitones": 12.3,
+      "voiced_high_ratio": 0.089
+    },
+    "235_4.2_checked-it__05-single.wav": {
+      "frames": 28,
+      "p10": 103.8,
+      "median": 145.6,
+      "p90": 175.5,
+      "range_semitones": 9.1,
+      "voiced_high_ratio": 0.0
+    },
+    "237_4.2_here-are-the-tasks__01-single.wav": {
+      "frames": 56,
+      "p10": 89.0,
+      "median": 103.4,
+      "p90": 186.1,
+      "range_semitones": 12.8,
+      "voiced_high_ratio": 0.0
+    },
+    "237_4.2_here-are-the-tasks__02-single.wav": {
+      "frames": 30,
+      "p10": 82.4,
+      "median": 123.0,
+      "p90": 155.5,
+      "range_semitones": 11.0,
+      "voiced_high_ratio": 0.0
+    },
+    "239_4.3_fantastic__01-single.wav": {
+      "frames": 6,
+      "p10": 162.3,
+      "median": 166.8,
+      "p90": 207.3,
+      "range_semitones": 4.2,
+      "voiced_high_ratio": 0.0
+    },
+    "239_4.3_fantastic__02-single.wav": {
+      "frames": 26,
+      "p10": 126.8,
+      "median": 199.3,
+      "p90": 211.8,
+      "range_semitones": 8.9,
+      "voiced_high_ratio": 0.0
+    },
+    "239_4.3_fantastic__03-single.wav": {
+      "frames": 129,
+      "p10": 93.0,
+      "median": 122.4,
+      "p90": 179.1,
+      "range_semitones": 11.3,
+      "voiced_high_ratio": 0.016
+    },
+    "240_4.3_not-enough-tests__01-single.wav": {
+      "frames": 85,
+      "p10": 80.9,
+      "median": 126.7,
+      "p90": 278.5,
+      "range_semitones": 21.4,
+      "voiced_high_ratio": 0.2
+    },
+    "240_4.3_not-enough-tests__02-single.wav": {
+      "frames": 39,
+      "p10": 90.8,
+      "median": 103.5,
+      "p90": 151.3,
+      "range_semitones": 8.9,
+      "voiced_high_ratio": 0.051
+    },
+    "240_4.3_not-enough-tests__03-single.wav": {
+      "frames": 127,
+      "p10": 97.0,
+      "median": 122.3,
+      "p90": 231.9,
+      "range_semitones": 15.1,
+      "voiced_high_ratio": 0.15
+    },
+    "241_4.3_you-will-write__01-single.wav": {
+      "frames": 18,
+      "p10": 98.1,
+      "median": 105.3,
+      "p90": 112.7,
+      "range_semitones": 2.4,
+      "voiced_high_ratio": 0.0
+    },
+    "241_4.3_you-will-write__02-single.wav": {
+      "frames": 100,
+      "p10": 103.2,
+      "median": 131.6,
+      "p90": 222.3,
+      "range_semitones": 13.3,
+      "voiced_high_ratio": 0.12
+    },
+    "242_4.3_punch-and-reader__01-single.wav": {
+      "frames": 92,
+      "p10": 103.7,
+      "median": 145.9,
+      "p90": 200.7,
+      "range_semitones": 11.4,
+      "voiced_high_ratio": 0.022
+    },
+    "242_4.3_punch-and-reader__02-single.wav": {
+      "frames": 101,
+      "p10": 107.8,
+      "median": 178.7,
+      "p90": 236.2,
+      "range_semitones": 13.6,
+      "voiced_high_ratio": 0.208
+    },
+    "243_4.3_connect-the-buses__01-single.wav": {
+      "frames": 107,
+      "p10": 107.6,
+      "median": 152.0,
+      "p90": 199.0,
+      "range_semitones": 10.6,
+      "voiced_high_ratio": 0.028
+    },
+    "243_4.3_connect-the-buses__02-single.wav": {
+      "frames": 96,
+      "p10": 89.6,
+      "median": 102.6,
+      "p90": 159.9,
+      "range_semitones": 10.0,
+      "voiced_high_ratio": 0.0
+    },
+    "244_4.3_release-the-reset__01-single.wav": {
+      "frames": 114,
+      "p10": 93.6,
+      "median": 137.2,
+      "p90": 227.1,
+      "range_semitones": 15.3,
+      "voiced_high_ratio": 0.123
+    },
+    "246_4.3_here-is-the-description__01-single.wav": {
+      "frames": 66,
+      "p10": 77.4,
+      "median": 167.8,
+      "p90": 266.3,
+      "range_semitones": 21.4,
+      "voiced_high_ratio": 0.333
+    },
+    "246_4.3_here-is-the-description__02-single.wav": {
+      "frames": 177,
+      "p10": 101.8,
+      "median": 141.5,
+      "p90": 265.5,
+      "range_semitones": 16.6,
+      "voiced_high_ratio": 0.203
+    },
+    "246_4.3_here-is-the-description__03-single.wav": {
+      "frames": 4,
+      "p10": 128.9,
+      "median": 162.7,
+      "p90": 202.7,
+      "range_semitones": 7.8,
+      "voiced_high_ratio": 0.0
+    },
+    "248_4.3_groves-message__01-single.wav": {
+      "frames": 2,
+      "p10": 278.3,
+      "median": 278.4,
+      "p90": 278.6,
+      "range_semitones": 0.0,
+      "voiced_high_ratio": 1.0
+    },
+    "248_4.3_groves-message__02-single.wav": {
+      "frames": 26,
+      "p10": 131.0,
+      "median": 166.5,
+      "p90": 281.4,
+      "range_semitones": 13.2,
+      "voiced_high_ratio": 0.192
+    },
+    "248_4.3_groves-message__03-single.wav": {
+      "frames": 44,
+      "p10": 130.5,
+      "median": 163.8,
+      "p90": 203.8,
+      "range_semitones": 7.7,
+      "voiced_high_ratio": 0.045
+    },
+    "248_4.3_groves-message__04-single.wav": {
+      "frames": 106,
+      "p10": 96.7,
+      "median": 126.3,
+      "p90": 213.5,
+      "range_semitones": 13.7,
+      "voiced_high_ratio": 0.085
+    },
+    "248_4.3_groves-message__05-single.wav": {
+      "frames": 82,
+      "p10": 79.3,
+      "median": 97.7,
+      "p90": 112.9,
+      "range_semitones": 6.1,
+      "voiced_high_ratio": 0.0
+    },
+    "248_4.3_groves-message__06-single.wav": {
+      "frames": 117,
+      "p10": 82.2,
+      "median": 115.7,
+      "p90": 151.1,
+      "range_semitones": 10.5,
+      "voiced_high_ratio": 0.017
+    }
+  }
+}

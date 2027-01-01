@@ -154,5 +154,17 @@
     "selected_member": "233_4.1_back-to-work__01-single.wav",
     "sha256": "b7fba8d8b52c78b2d468cad35605af9e9d0aa8eeedda416d23a3e0189ee4c7b7",
     "reason": "OK and Okay are identical spoken text; both ASRs agree; YIN 162.5 and ordinary duration."
+  },
+  "243_4.3_connect-the-buses__01-single.wav": {
+    "status": "pass",
+    "selected_member": "243_4.3_connect-the-buses__01-single.wav",
+    "sha256": "774156c22a4a43dbeed87422891831529be57cedc7b6c5e3b1ab12f7d3059a3b",
+    "reason": "ASR busses and buses are equivalent spelling and sound. YIN median 152.0."
+  },
+  "248_4.3_groves-message__06-single.wav": {
+    "status": "pass",
+    "selected_member": "248_4.3_groves-message__06-single.wav",
+    "sha256": "dfa3b3f3c3ee238da0bfcc7e4b7a81e84907777ffa36e31cd44a601b2467d476",
+    "reason": "Bass/base homophone; no actual acoustic disagreement. YIN median 115.7."
   }
 }
