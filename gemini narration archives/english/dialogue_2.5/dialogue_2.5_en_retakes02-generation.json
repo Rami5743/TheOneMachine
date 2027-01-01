@@ -1,0 +1,44 @@
+[
+  {
+    "id": "127_2.5_bits-4__04-single-retake-a",
+    "filename": "127_2.5_bits-4__04-single-retake-a.wav",
+    "text": "But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "127_2.5_bits-4"
+    ],
+    "direction": "“Right” short and affirmative, then explain progression plainly; no triumphant conclusion. Pronounce the complete phrase 'which will do just fine for now' with a distinct natural will, not the contraction we'll; do not overemphasize it. Independent natural first take.",
+    "whole_utterance": "Right. With 10 bits you can represent 1024 numbers, which is about 1000. After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us. But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "preceding_context": "Von Neumann: That's really not enough for us. Sometimes we need numbers in the tens of thousands. I suppose numbers up to 50,000 will be enough for us. How many bits will we need for that?",
+    "following_context": "Von Neumann: When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear. You can do this in decimal too. For example, writing zero thirty-two instead of thirty-two. In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time. So we set the number of digits in advance and write 0 in the digits we don't need. We're also careful never to go beyond the number of digits we set.",
+    "sentence_before": "After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us.",
+    "sentence_after": null,
+    "sentence_direction": "“Right” short and affirmative, then explain progression plainly; no triumphant conclusion.",
+    "original_filename": "127_2.5_bits-4__04-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words []; recognized ['we']. base.en: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\"; tiny.en: \"But with 16 bits, you can represent 64,000 numbers, which we'll do just fine for now.\" No corroborated signal/timing defect. Pitch/level proxy flags alone were not treated as a spoken error because of possible octave ambiguity."
+  },
+  {
+    "id": "128_2.5_bits-5__03-single-retake-a",
+    "filename": "128_2.5_bits-5__03-single-retake-a.wav",
+    "text": "For example, writing zero thirty-two instead of thirty-two.",
+    "speaker": "Von Neumann",
+    "voice": "Puck",
+    "batch": "2.5",
+    "route_ids": [
+      "128_2.5_bits-5"
+    ],
+    "direction": "Teacher at conversational pace; distinguish illustrative notation from arithmetic. Parenthetical phrases and rhetorical “after all” ordinary, no needless dramatic pause. Read 'zero thirty-two' as three naturally connected words, followed later by 'thirty-two'; do not say point or read 0.32 as a decimal. Preserve the exact punctuation and text. Independent natural first take.",
+    "whole_utterance": "When I talk about 16-digit numbers, I of course also include numbers with fewer digits; you can simply write 0 in the digits that don't appear. You can do this in decimal too. For example, writing zero thirty-two instead of thirty-two. In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time. So we set the number of digits in advance and write 0 in the digits we don't need. We're also careful never to go beyond the number of digits we set.",
+    "preceding_context": "Von Neumann: Right. With 10 bits you can represent 1024 numbers, which is about 1000. After that, each bit doubles it, so with 15 bits you can represent about 32,000 numbers, which still isn't enough for us. But with 16 bits you can represent 64,000 numbers, which will do just fine for now.",
+    "following_context": "Von Neumann: The most basic arithmetic operation is addition. We want to build a card that adds 2 numbers. It will take 2 buses of 16 bits (which represent 2 numbers) and output a 16-bit bus (which represents their sum). We'll do it exactly the way you did when you added up 2 numbers in a column. The basic step is adding 2 digits. Notice that the result can have two digits. It has a ones digit and a twos digit. We'll use the ones digit as it is, and pass the twos digit on to the next digit. The digit that gets passed on is called the carry.",
+    "sentence_before": "You can do this in decimal too.",
+    "sentence_after": "In everyday life people don't do that, because the 0 just looks unnecessary, but in the world of calculating machines it's very convenient, because our machines work with a fixed number of digits; after all, we don't want to rewire everything every time.",
+    "sentence_direction": "Teacher at conversational pace; distinguish illustrative notation from arithmetic. Parenthetical phrases and rhetorical “after all” ordinary, no needless dramatic pause.",
+    "original_filename": "128_2.5_bits-5__03-single.wav",
+    "retake_type": "exact-text",
+    "retake_reason": "No ASR matches; both show the same or overlapping expected-word discrepancy. Expected suspect words ['thirty']; recognized ['point', 'three']. base.en: 'For example, writing 032 instead of 32.'; tiny.en: 'For example, writing 0.32 instead of 32.' No corroborated signal/timing defect."
+  }
+]
