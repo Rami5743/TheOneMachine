@@ -1,0 +1,835 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "dialogue_2.6-3.3_en_retakes01.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/dialogue_2.6-3.3_en/dialogue_2.6-3.3_en_retakes01.zip",
+  "archive_sha256": "96c5b82ca1039ce4bc971bb5bd39aa8e242228695976d5951a56e43ad300c6b5",
+  "spec": "dialogue_2.6-3.3_en_retakes01-generation.json",
+  "spec_sha256": "3d049ea4ee3d90733f319dd8fd4a362665e172797b7833655a4442322d5c1759",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "tiny.en"
+  ],
+  "asr_errors": {},
+  "limitations": "No listening or actual speaker identification asserted. ASR spelling alternatives and pitch/level metrics are evidence for screening, not proof of perfect text or appropriate acting.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "139_2.6_alu-2__04-single-retake-a.wav",
+      "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.6-3.3",
+      "route_ids": [
+        "139_2.6_alu-2"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 24.1 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.\"; tiny: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.\". Expected: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.\"."
+        }
+      ],
+      "sha256": "a8fed8fe0df0610fdabf4bfce38d82aae1bb34806916b829b545bfeed5657953",
+      "bytes": 423884,
+      "metrics": {
+        "duration_seconds": 8.83,
+        "active_span_seconds": 8.3,
+        "active_seconds": 6.64,
+        "lead_seconds": 0.32,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.47,
+        "interior_silences": [
+          {
+            "start": 2.74,
+            "duration": 0.47
+          },
+          {
+            "start": 7.2,
+            "duration": 0.47
+          },
+          {
+            "start": 4.31,
+            "duration": 0.29
+          },
+          {
+            "start": 2.64,
+            "duration": 0.07
+          },
+          {
+            "start": 0.8,
+            "duration": 0.05
+          }
+        ],
+        "peak_dbfs": -2.1598,
+        "rms_dbfs": -18.977,
+        "speech_span_rms_dbfs": -18.7082,
+        "activity_threshold_dbfs": -41.0203,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 90.5076,
+          "median": 166.6667,
+          "p90": 363.6364,
+          "p90_p10_semitones": 24.0766,
+          "frames": 224,
+          "contour_approx": [
+            [
+              0.3,
+              216.2162
+            ],
+            [
+              0.4,
+              105.2632
+            ],
+            [
+              0.5,
+              250.0
+            ],
+            [
+              0.86,
+              177.7778
+            ],
+            [
+              0.96,
+              242.4242
+            ],
+            [
+              1.06,
+              444.4444
+            ],
+            [
+              1.16,
+              380.9524
+            ],
+            [
+              1.26,
+              173.913
+            ],
+            [
+              1.36,
+              166.6667
+            ],
+            [
+              1.5,
+              119.403
+            ],
+            [
+              1.64,
+              96.3855
+            ],
+            [
+              1.82,
+              333.3333
+            ],
+            [
+              1.94,
+              91.954
+            ],
+            [
+              2.04,
+              97.561
+            ],
+            [
+              2.14,
+              85.1064
+            ],
+            [
+              2.42,
+              86.0215
+            ],
+            [
+              2.62,
+              347.8261
+            ],
+            [
+              3.3,
+              153.8462
+            ],
+            [
+              3.4,
+              102.5641
+            ],
+            [
+              3.5,
+              93.0233
+            ],
+            [
+              3.6,
+              123.0769
+            ],
+            [
+              3.82,
+              186.0465
+            ],
+            [
+              3.94,
+              421.0526
+            ],
+            [
+              4.1,
+              200.0
+            ],
+            [
+              4.2,
+              216.2162
+            ],
+            [
+              4.6,
+              205.1282
+            ],
+            [
+              4.72,
+              400.0
+            ],
+            [
+              4.82,
+              133.3333
+            ],
+            [
+              4.92,
+              177.7778
+            ],
+            [
+              5.02,
+              235.2941
+            ],
+            [
+              5.12,
+              222.2222
+            ],
+            [
+              5.22,
+              333.3333
+            ],
+            [
+              5.32,
+              140.3509
+            ],
+            [
+              5.42,
+              121.2121
+            ],
+            [
+              5.52,
+              94.1176
+            ],
+            [
+              5.64,
+              105.2632
+            ],
+            [
+              5.74,
+              102.5641
+            ],
+            [
+              6.12,
+              133.3333
+            ],
+            [
+              6.22,
+              145.4545
+            ],
+            [
+              6.54,
+              80.8081
+            ],
+            [
+              6.84,
+              421.0526
+            ],
+            [
+              7.7,
+              129.0323
+            ],
+            [
+              7.8,
+              150.9434
+            ],
+            [
+              7.9,
+              190.4762
+            ],
+            [
+              8.14,
+              296.2963
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7417,
+        "approx_words_per_second": 2.8916
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9583,
+          "word_error_rate": 0.0417,
+          "expected_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "asr_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "one"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ones",
+              "asr": "one",
+              "pos": 23
+            }
+          ],
+          "transcript": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 7.0,
+              "avg_logprob": -0.2688,
+              "no_speech_prob": 0.0041
+            },
+            {
+              "start": 7.0,
+              "end": 9.0,
+              "avg_logprob": -0.2688,
+              "no_speech_prob": 0.0041
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9583,
+          "word_error_rate": 0.0417,
+          "expected_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "ones"
+          ],
+          "asr_tokens": [
+            "this",
+            "still",
+            "is",
+            "not",
+            "the",
+            "computer",
+            "we",
+            "want",
+            "to",
+            "make",
+            "because",
+            "this",
+            "machine",
+            "will",
+            "only",
+            "be",
+            "able",
+            "to",
+            "do",
+            "simple",
+            "calculations",
+            "one",
+            "step",
+            "once"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ones",
+              "asr": "once",
+              "pos": 23
+            }
+          ],
+          "transcript": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.4,
+              "avg_logprob": -0.3131,
+              "no_speech_prob": 0.0128
+            },
+            {
+              "start": 5.4,
+              "end": 7.92,
+              "avg_logprob": -0.3131,
+              "no_speech_prob": 0.0128
+            },
+            {
+              "start": 7.92,
+              "end": 8.68,
+              "avg_logprob": -0.3131,
+              "no_speech_prob": 0.0128
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "147_2.6_alu-progress__01-single-retake-a.wav",
+      "text": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+      "speaker": "Von Neumann",
+      "voice": "Puck",
+      "batch": "2.6-3.3",
+      "route_ids": [
+        "147_2.6_alu-progress"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 22.2 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ],
+      "sha256": "b74a41d74b67d8056b33bfaa4b92990ca7743b673290b43d8c5dbe10dccccf33",
+      "bytes": 285164,
+      "metrics": {
+        "duration_seconds": 5.94,
+        "active_span_seconds": 5.71,
+        "active_seconds": 4.5,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.13,
+        "longest_interior_silence_seconds": 0.44,
+        "interior_silences": [
+          {
+            "start": 4.29,
+            "duration": 0.44
+          },
+          {
+            "start": 4.86,
+            "duration": 0.26
+          },
+          {
+            "start": 4.09,
+            "duration": 0.07
+          },
+          {
+            "start": 2.26,
+            "duration": 0.06
+          },
+          {
+            "start": 2.98,
+            "duration": 0.05
+          }
+        ],
+        "peak_dbfs": -1.5648,
+        "rms_dbfs": -18.8805,
+        "speech_span_rms_dbfs": -18.709,
+        "activity_threshold_dbfs": -41.8929,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 92.1704,
+          "median": 170.2128,
+          "p90": 332.0,
+          "p90_p10_semitones": 22.1857,
+          "frames": 162,
+          "contour_approx": [
+            [
+              0.1,
+              166.6667
+            ],
+            [
+              0.18,
+              170.2128
+            ],
+            [
+              0.26,
+              190.4762
+            ],
+            [
+              0.34,
+              250.0
+            ],
+            [
+              0.42,
+              235.2941
+            ],
+            [
+              0.5,
+              205.1282
+            ],
+            [
+              0.58,
+              177.7778
+            ],
+            [
+              0.66,
+              170.2128
+            ],
+            [
+              0.74,
+              186.0465
+            ],
+            [
+              0.82,
+              307.6923
+            ],
+            [
+              0.9,
+              129.0323
+            ],
+            [
+              1.14,
+              242.4242
+            ],
+            [
+              1.22,
+              222.2222
+            ],
+            [
+              1.3,
+              186.0465
+            ],
+            [
+              1.4,
+              119.403
+            ],
+            [
+              1.48,
+              72.0721
+            ],
+            [
+              1.76,
+              333.3333
+            ],
+            [
+              1.92,
+              186.0465
+            ],
+            [
+              2.0,
+              117.6471
+            ],
+            [
+              2.08,
+              83.3333
+            ],
+            [
+              2.16,
+              117.6471
+            ],
+            [
+              2.24,
+              119.403
+            ],
+            [
+              2.38,
+              109.589
+            ],
+            [
+              2.5,
+              108.1081
+            ],
+            [
+              2.58,
+              205.1282
+            ],
+            [
+              2.66,
+              105.2632
+            ],
+            [
+              2.74,
+              103.8961
+            ],
+            [
+              2.82,
+              109.589
+            ],
+            [
+              2.9,
+              119.403
+            ],
+            [
+              3.04,
+              129.0323
+            ],
+            [
+              3.28,
+              285.7143
+            ],
+            [
+              3.44,
+              421.0526
+            ],
+            [
+              3.58,
+              86.0215
+            ],
+            [
+              3.74,
+              85.1064
+            ],
+            [
+              3.82,
+              86.9565
+            ],
+            [
+              3.9,
+              100.0
+            ],
+            [
+              4.82,
+              275.8621
+            ],
+            [
+              5.16,
+              177.7778
+            ],
+            [
+              5.4,
+              103.8961
+            ],
+            [
+              5.5,
+              177.7778
+            ],
+            [
+              5.62,
+              363.6364
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7465,
+        "approx_words_per_second": 2.9772
+      },
+      "context_review_markers": [
+        "tone_context",
+        "technical_or_names"
+      ],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "alu",
+            "is",
+            "still",
+            "not",
+            "a",
+            "computer",
+            "that",
+            "can",
+            "do",
+            "multi",
+            "step",
+            "calculations",
+            "but",
+            "it",
+            "is",
+            "progress"
+          ],
+          "asr_tokens": [
+            "the",
+            "alu",
+            "is",
+            "still",
+            "not",
+            "a",
+            "computer",
+            "that",
+            "can",
+            "do",
+            "multi",
+            "step",
+            "calculations",
+            "but",
+            "it",
+            "is",
+            "progress"
+          ],
+          "differences": [],
+          "transcript": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.84,
+              "avg_logprob": -0.2091,
+              "no_speech_prob": 0.0006
+            }
+          ]
+        },
+        "tiny.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "the",
+            "alu",
+            "is",
+            "still",
+            "not",
+            "a",
+            "computer",
+            "that",
+            "can",
+            "do",
+            "multi",
+            "step",
+            "calculations",
+            "but",
+            "it",
+            "is",
+            "progress"
+          ],
+          "asr_tokens": [
+            "the",
+            "alu",
+            "is",
+            "still",
+            "not",
+            "a",
+            "computer",
+            "that",
+            "can",
+            "do",
+            "multi",
+            "step",
+            "calculations",
+            "but",
+            "it",
+            "is",
+            "progress"
+          ],
+          "differences": [],
+          "transcript": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.84,
+              "avg_logprob": -0.2362,
+              "no_speech_prob": 0.0102
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {
+    "Puck": {
+      "n": 34,
+      "median_pitch_proxy_hz": 141.604,
+      "median_rms_dbfs": -18.9648
+    }
+  },
+  "summary": {
+    "uncertain": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    {
+      "filename": "139_2.6_alu-2__04-single-retake-a.wav",
+      "text": "This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 24.1 semitones; pitch tracker may be octave-ambiguous."
+        },
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Base: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step one.\"; tiny: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations. One step once.\". Expected: \"This still isn't the computer we want to make, because this machine will only be able to do simple calculations - one-step ones.\"."
+        }
+      ]
+    },
+    {
+      "filename": "147_2.6_alu-progress__01-single-retake-a.wav",
+      "text": "The ALU is still not a computer that can do multi-step calculations, but it's progress.",
+      "voice": "Puck",
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "wide_pitch_range",
+          "detail": "Approximate pitch spread 22.2 semitones; pitch tracker may be octave-ambiguous."
+        }
+      ]
+    }
+  ]
+}
