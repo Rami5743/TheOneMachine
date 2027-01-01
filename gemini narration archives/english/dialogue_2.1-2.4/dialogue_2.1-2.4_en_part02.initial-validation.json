@@ -1,0 +1,282 @@
+[
+  {
+    "filename": "095_2.3_feynman-meeting__01-shared.wav",
+    "text": "I have to go to a meeting with a young fellow, his name is Dick Feynman.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b89d48c92e8762bc9a9255c8d099f0dc482c102c242114f99a0c2dcf6aac215e",
+    "duration_seconds": 4.26
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__02-base.wav",
+    "text": "He's an unbearable character, behaves like a 5-year-old and is convinced he's the smartest man in the world; the problem is, he's probably right...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "55b2317b7e3b4f4bfb6430ed7f14b178cc9f4887cabddc5c82ba82109bd8806a",
+    "duration_seconds": 12.84
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__03-shared.wav",
+    "text": "Maybe I should introduce you two sometime.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "f880542dc8aeb001e999dc2bfe9835629ed78cbbe51af8b5e09f689193f55ec2",
+    "duration_seconds": 2.07
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__04-shared.wav",
+    "text": "Now he's got it into his head that we ought to tell the students who help with the calculations here what we're really doing here, so they'll stop goofing off and start working like human beings.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b67e20a07afbeca95a27d2ee4055f30d34003335f57bcea07564a0fdcf2028db",
+    "duration_seconds": 10.48
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__05-shared.wav",
+    "text": "He's probably right about that too...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4c7fda9db66120c46ec2eda8bccfdf76f0d768e056504f76ad841b26aa22974a",
+    "duration_seconds": 3.16
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__02-baby.wav",
+    "text": "He's an unbearable character, behaves like a baby and is convinced he's the smartest man in the world; the problem is, he's probably right...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b2c07895b59c2587cb5a20dd59d2ecf5685d0b871bbe50dfc77dafdc0143c869",
+    "duration_seconds": 9.59
+  },
+  {
+    "filename": "095_2.3_feynman-meeting__02-older.wav",
+    "text": "He's an unbearable character, behaves like a 15-year-old and is convinced he's the smartest man in the world; the problem is, he's probably right...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "8217042bfb7f54dae9a9795b73703f96b5b3351b72a5d66a1379eccd6e36dfb8",
+    "duration_seconds": 10.68
+  },
+  {
+    "filename": "097_2.4_intro__01-single.wav",
+    "text": "Excellent work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b3261d31b148db6c456d3b97b25eeb159a568391217fc2e27b9d547897613d43",
+    "duration_seconds": 1.16
+  },
+  {
+    "filename": "097_2.4_intro__02-single.wav",
+    "text": "All the cards you've built are very good, but they work with single bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "854c2c59dc83ed73f41b92e0b219a7d39d37fbf0530554fad2548ab7dd87c845",
+    "duration_seconds": 4.42
+  },
+  {
+    "filename": "097_2.4_intro__03-single.wav",
+    "text": "We need to be able to work with lots of bits at the same time.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "647fc33c3d783c36870472e74b546af86f0b0fcdc86821945b1031f2063384bb",
+    "duration_seconds": 3.48
+  },
+  {
+    "filename": "098_2.4_equipment__01-single.wav",
+    "text": "Here's some equipment that will help you with that.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "b361d45856b0bcbba4cbc7ba35276531701e6c736221eac33e234cdd906ccd4e",
+    "duration_seconds": 2.12
+  },
+  {
+    "filename": "100_2.4_tasks__01-single.wav",
+    "text": "And here are a few more tasks.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9445ae3e2a86f1f29e994574383e4b8fc6858a8b6201b8f3422809a34c314067",
+    "duration_seconds": 2.89
+  },
+  {
+    "filename": "101_2.4_break__01-single.wav",
+    "text": "Okay, I need a break.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9063aa9eba85bfa8d9d6e46dc84f76a15270c3db5d4eae09ef065bc0ca8b59f3",
+    "duration_seconds": 2.53
+  },
+  {
+    "filename": "101_2.4_break__02-single.wav",
+    "text": "That conversation with Dick killed me.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "af77c714a9da77971ce049a0e9cbf71fb60235063e69457dc4c8b919399d7cc4",
+    "duration_seconds": 2.89
+  },
+  {
+    "filename": "101_2.4_break__03-single.wav",
+    "text": "He really is an unbearable character.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "39a23bd4f35e5f360f9e398454abb7a2086cf5433f802aae6ea03ae1a5181e12",
+    "duration_seconds": 2.81
+  },
+  {
+    "filename": "101_2.4_break__04-single.wav",
+    "text": "Really talented, but unbearable.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "e7d550f83069ed7416087c96d1f9bc0b520d5b2bee7ecc74b0f0f0fab2ae8ec8",
+    "duration_seconds": 3.37
+  },
+  {
+    "filename": "101_2.4_break__05-single.wav",
+    "text": "You keep working.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "bc7e59a7da63aa5c3d21eb7f289032ec1e6c9f82a54237aa789a39b3e5c295be",
+    "duration_seconds": 1.04
+  },
+  {
+    "filename": "103_2.4_von-neumann__01-single.wav",
+    "text": "Playing again instead of working?",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "4c7cb90892c377c06b7f6eb831817d7c4256f0508bcbee1aea67d33b85fec468",
+    "duration_seconds": 2.73
+  },
+  {
+    "filename": "104_2.4_vn-done__01-single.wav",
+    "text": "Ahh, you finished everything.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "3693ce40367ab9bdd587aab1a3c94dc0e7feb885946f3c4f516cb16aa70b9c40",
+    "duration_seconds": 2.03
+  },
+  {
+    "filename": "104_2.4_vn-done__02-single.wav",
+    "text": "Well, good work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "51344da3ddd0757e04997d933004c395181869934198b84b3a61be3ff747d6f4",
+    "duration_seconds": 1.36
+  },
+  {
+    "filename": "105_2.4_vn-multibit__01-single.wav",
+    "text": "Now we need to build cards that know how to choose between more than 2 options.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "c34b40f77c2c95542b0bba6763d26495cb25f9ccf857e098c0be8b3bebc15155",
+    "duration_seconds": 5.96
+  },
+  {
+    "filename": "105_2.4_vn-multibit__02-single.wav",
+    "text": "For that they'll need more than one control bit.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "cc741dbe34a1effbf5399ef8c6b333702a1e6c5749db3b3cd024773c6a5f8f98",
+    "duration_seconds": 3.41
+  },
+  {
+    "filename": "105_2.4_vn-multibit__03-single.wav",
+    "text": "For example, to choose between 4 options we need 2 bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "23232309a576b56ac6150cfdbed9338ea32d0d912d3272239b646ab6c417bdb6",
+    "duration_seconds": 5.35
+  },
+  {
+    "filename": "105_2.4_vn-multibit__04-single.wav",
+    "text": "The first one chooses whether we want one of the first two options or one of the last two, and the second one chooses one of the two that the first bit chose.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "069c16270014b9ff010be4fee2bb118bf254a19ddaf3889fefeb134daad935ea",
+    "duration_seconds": 9.72
+  },
+  {
+    "filename": "106_2.4_vn-eight__01-single.wav",
+    "text": "Try to think how many bits you need to choose between 8 options...",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "82ffb7900cba35d21579b39945b8da0b37b5898ba28ebab80430d70ace8a9f16",
+    "duration_seconds": 4.56
+  },
+  {
+    "filename": "108_2.4_fermi__01-single.wav",
+    "text": "Here are your tasks.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "998182d28c83c3334194bd8432c502f71bf497d6af06418d9dcdeac9c5277bbb",
+    "duration_seconds": 1.18
+  },
+  {
+    "filename": "108_2.4_fermi__02-single.wav",
+    "text": "I need to meet Enrico Fermi; he just got here from Chicago.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "19e72c1a07201b81d761d95e24e684cd164ad4813457ec7c043a171973323eb8",
+    "duration_seconds": 3.06
+  },
+  {
+    "filename": "108_2.4_fermi__03-single.wav",
+    "text": "Now they need to copy the reactor he built there over here, and on a bigger scale.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "53f7b69b4fdacb3625aee5ffc19a7806dc491af8b433c1c494322784feb2be50",
+    "duration_seconds": 4.98
+  },
+  {
+    "filename": "110_2.4_vn-midnight__01-single.wav",
+    "text": "Excellent work.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "949453754b7d213d6b5d2c92f869d599fb3a2b1cb7aba383e8a58bab6542c2bf",
+    "duration_seconds": 1.37
+  },
+  {
+    "filename": "110_2.4_vn-midnight__02-single.wav",
+    "text": "It's already midnight.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "572f7a321c511049dafc57f952daf0b4850fa44ed8eb6d1c449ad2c0932f0839",
+    "duration_seconds": 1.33
+  },
+  {
+    "filename": "110_2.4_vn-midnight__03-single.wav",
+    "text": "You can go to sleep.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "47715273616dfdef0ed1f8cdee9bba865ed395c3a180a9e050bfa11431add454",
+    "duration_seconds": 1.27
+  },
+  {
+    "filename": "110_2.4_vn-midnight__04-single.wav",
+    "text": "We'll keep working tomorrow at 8 in the morning.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "9d4b6977c63b1241e11fb29b1373579080d2153459ec7d60359c4a444643f3e9",
+    "duration_seconds": 2.44
+  },
+  {
+    "filename": "110_2.4_vn-midnight__05-single.wav",
+    "text": "We need to teach our computer to work with numbers, and not just with bits.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "03794b8f52649bdab087290344bf7fb74ad207c423be5e353f89b2d04b1edb66",
+    "duration_seconds": 5.15
+  },
+  {
+    "filename": "110_2.4_vn-midnight__06-single.wav",
+    "text": "I need you to remember how to do arithmetic with big numbers.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "fb39d1b7a59f006a0f16fb1a7be0fe6c1274aedeb4361e043115d6d6946c3d94",
+    "duration_seconds": 4.41
+  },
+  {
+    "filename": "111_2.4_vn-library__01-single.wav",
+    "text": "Tomorrow at 7 in the morning, go to the library and go over the Stone-Millis arithmetic book so you'll be ready.",
+    "voice": "Puck",
+    "speaker": "Von Neumann",
+    "sha256": "1bf13b299d9e5a347e15c159b1c92ea19d3f109d30d5de6cc09a42adacdb94e9",
+    "duration_seconds": 6.44
+  }
+]
