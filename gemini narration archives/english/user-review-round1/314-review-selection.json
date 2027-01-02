@@ -1,0 +1,10 @@
+{
+  "canonical": "314_5.3_you-dont-count__01-single.wav",
+  "voice": "Sadachbia",
+  "text": "Aha-a, well, you don't count...",
+  "selected_archive": "english_review_round1_314_v2.zip",
+  "selected_member": "314_5.3_you-dont-count__01-single-retake-user-v2-b.wav",
+  "sha256": "847db2d8f0ad245b2a768bac0e2644a7b5e49ef47f742a0f1e50a80842eb142e",
+  "status": "pending-user-review",
+  "reason": "User rejected laughter. V2 B was recognized as Huh, well, you don\u2019t count; opening is soft and no repeated laugh pulses detected. Exact interjection and acting require human listening. V1 B recognized Haha, V1 C and V2 A lost the interjection, V1 A/V2 C recognized assent and have long pauses; V3 A possible extra but, V3 B omitted well. No text or game integration change."
+}
