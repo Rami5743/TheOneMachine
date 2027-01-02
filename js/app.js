@@ -6109,7 +6109,7 @@
     return `
       <div class="pace-dialog-overlay" role="presentation">
         <section class="pace-dialog-card words-bytes-card" role="dialog" aria-modal="false" aria-label="מילים ובתים">
-          <h2 class="words-bytes-title">מילים ובתים</h2>
+          <h2 class="words-bytes-title"${isFirst ? "" : " data-voice-skip"}>מילים ובתים</h2>
           <div class="words-bytes-body"><p>${esc(paras[page] || "")}</p></div>
           <div class="words-bytes-nav">
             <button class="btn" data-action="words-bytes-close" type="button">סגור</button>
@@ -8439,7 +8439,7 @@
     // The instruction's line is always drawn, empty on the closing word, so the
     // card is the same size from the first step to the last and does not jump
     // about under the pointer.
-    const heading = `<h2>${esc(walk.solution.title)}</h2>
+    const heading = `<h2${programSolutionAtStart() ? "" : " data-voice-skip"}>${esc(walk.solution.title)}</h2>
           <p class="prog-solution-code" dir="auto">${walk.finished ? "&nbsp;" : esc(walk.at?.code || "")}</p>`;
     const lead = walk.part < 0 && !walk.finished && open.step === 0 && walk.solution.lead
       ? `<p class="prog-solution-lead">${esc(isolateLatinRuns(walk.solution.lead))}</p>` : "";
@@ -14691,7 +14691,7 @@
     return `
       <div class="solution-overlay" role="presentation">
         <section class="solution-card" role="dialog" aria-modal="false" aria-label="פתרון ${esc(task?.label || taskId)}">
-          <h2>פתרון</h2>
+          <h2${stepIndex === 0 ? "" : " data-voice-skip"}>פתרון</h2>
           <p>${esc(isolateLatinRuns(adaptGender(step.text)))}</p>
           <div class="solution-actions">
             ${toggleButton}
@@ -14753,7 +14753,7 @@
     return `
       <div class="bit-overlay" role="presentation">
         <section class="bit-card" role="dialog" aria-modal="false" aria-label="מה זה ביט">
-          <h2>מה זה ביט?</h2>
+          <h2${step === 0 ? "" : " data-voice-skip"}>מה זה ביט?</h2>
           <p>${esc(adaptGender(BIT_EXPLANATION_STEPS[step]))}</p>
           <div class="bit-actions">
             <button class="btn btn-primary" data-action="${primaryAction}" type="button">${primaryLabel}</button>
