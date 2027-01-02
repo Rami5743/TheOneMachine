@@ -1654,12 +1654,22 @@ button { font: inherit; }
   text-align: center;
 }
 
+/* Bound the long refusal dialog to the padded overlay, including on a
+   narrow or short viewport. The implicit auto grid track otherwise expands
+   to the text's preferred height and can displace its action buttons. */
+.dialog-overlay:has(> .dialog-card-large) {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+
 /* The long message (the refusal to help): as tall as its text and no taller —
    a fixed height left a hole under the text on a wide screen and cut the last
    paragraphs off on a phone. When the text is taller than the screen, only the
    text scrolls; the buttons stay in view under it. */
 .dialog-card-large {
   width: min(980px, 100%);
+  max-height: 100%;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -3862,6 +3872,11 @@ g.component-ffCard.ff-materialize .ff-card {
   box-shadow: 0 18px 55px rgba(0,0,0,0.65);
   text-align: center;
   pointer-events: auto;
+}
+
+/* The intro has a dark background, but its truth table has a light one. */
+.workspace-task-intro-card .workspace-task-hint-table {
+  color: #1e1b16;
 }
 
 .workspace-task-intro-card p {
@@ -6809,6 +6824,21 @@ html[lang|="en"] .expl-truth-table td.expl-tt-sep {
 .voice-box-btn.icon-btn:hover { opacity: 1; }
 
 .voice-box-btn.voice-box-btn-out { top: -13px; inset-inline-start: -13px; }
-/* A dialog that opens straight on its text (no title) leaves a strip at the
-   top for the play button, so it never covers the first words. */
-.dialog-card:not(:has(> .dialog-title)):has(> .voice-box-btn) { padding-top: 48px; }
+/* Keep the audio control out of the content, including titles and tables.
+   The opposite logical corner follows the reading direction. Character
+   bubbles keep their existing outside-corner control. */
+.voice-box-btn.icon-btn:not(.voice-box-btn-out) {
+  inset-inline-start: auto;
+  inset-inline-end: 10px;
+}
+:has(> .voice-box-btn:not(.voice-box-btn-out)) {
+  padding-top: max(48px, 1em) !important;
+}
+/* Docked requirements and why panels already have a hide/size toggle and a
+   grip along their top edge. Place audio on its own strip below those controls. */
+:is(.workspace-task-hint, .workspace-why-note):has(> .voice-box-btn:not(.voice-box-btn-out)):has(.requirements-toggle, .requirements-size-toggle, .why-note-toggle, .panel-drag-handle) {
+  padding-top: 80px !important;
+}
+:is(.workspace-task-hint, .workspace-why-note):has(.requirements-toggle, .requirements-size-toggle, .why-note-toggle, .panel-drag-handle) > .voice-box-btn.icon-btn:not(.voice-box-btn-out) {
+  top: 40px;
+}

@@ -2546,6 +2546,7 @@
     ".bit-card", ".panel-object-popover", ".note-task-message", ".words-bytes-body",
     ".workspace-why-note:not(.workspace-why-note-collapsed) .why-note-body",
     ".workspace-task-hint:not(.workspace-task-hint-collapsed)",
+    ".workspace-task-intro-card--requirements",
     'html[lang|="en"] .bin-solution-caption', 'html[lang|="en"] .prog-task-text', 'html[lang|="en"] .prog-intro-text'
   ].join(",");
   const VOICE_SKIP = "button, .btn, input, textarea, select, nav, table, svg, a, script, style, .hint-list, [data-voice-skip]";
@@ -26915,7 +26916,12 @@
   function rejectInteractiveDialog() {
     if (state.dialog === "resetProgressPrompt") return setState({ dialog: null });
     if (state.dialog === "returnToNandPrompt") return setState({ dialog: null });
-    if (state.dialog === "helpPrompt") return setState({ dialog: "helpRefusal" });
+    if (state.dialog === "helpPrompt") {
+      // The refusal is a much larger dialog: it must not inherit the
+      // preceding question's remembered position or narrow width.
+      delete draggedDialogPositions["dialog-card"];
+      return setState({ dialog: "helpRefusal" });
+    }
     if (state.dialog === "helpRefusal") return exitApp();
   }
 
