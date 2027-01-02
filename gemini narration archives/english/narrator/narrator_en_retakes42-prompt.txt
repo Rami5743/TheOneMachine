@@ -1,0 +1,33 @@
+Generate 8 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes42.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+messages-1_046__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome, ordinary pace, no exaggerated theatrical or whispered voice. Read repeated one one as two separate digits, no point or slash between; no added words.
+Exact synthesis script: Port one one input.
+
+messages-1_059__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome, ordinary pace, no exaggerated theatrical or whispered voice. Internal followed by letter N /ɛn/ and letter G /dʒiː/ with clear boundaries. No energy.
+Exact synthesis script: Internal en gee input.
+
+messages-2_053__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome, ordinary pace, no exaggerated theatrical or whispered voice. Clear T release at the end of want, small audible boundary before to, not wanna. Cards final D and S clear, naturally spoken question.
+Exact synthesis script: Want, to test cards?
+
+messages-2_008__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome, ordinary pace, no exaggerated theatrical or whispered voice. Distinguish port from poured: clean unvoiced final T, small boundary then out and two; no extra words.
+Exact synthesis script: Port, out two output.
+
+messages-1_040__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome, ordinary pace, no exaggerated theatrical or whispered voice. MUX sounds exactly like mucks with unvoiced /ks/ (not mugs), no trailing possessive s, clean boundary before four.
+Exact synthesis script: Mucks four way sixteen control input.
+
+messages-3_017__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome, ordinary pace, no theatrical exaggeration or whisper. Speak at normal conversational pace, mildly skeptical not dramatic; do not rush, around 1.3–1.7 seconds including padding.
+Exact synthesis script: I don't think so.
+
+messages-3_022__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome, ordinary pace, no theatrical exaggeration or whisper. Naomi Livesay: follow established project pronunciation, LYE-v-say, first syllable rhymes with five, voiced V, final syllable say /seɪ/ and clear S. Natural question.
+Exact synthesis script: Do you want to try some more, or go look for Naomi Lyve-say?
+
+messages-3_023__01-single-retake-focused-42-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome, ordinary pace, no theatrical exaggeration or whisper. Naomi Livesay: LYE-v-say, first syllable rhymes with five, voiced V, final syllable say /seɪ/ and clear S. Calm instruction.
+Exact synthesis script: Go look for Naomi Lyve-say.

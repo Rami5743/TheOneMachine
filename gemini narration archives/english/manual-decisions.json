@@ -880,5 +880,29 @@
     "selected_member": "messages-2_022__01-single.wav",
     "sha256": "a125508f53de6725c54ac6428d4ff183936b123bbc5499347d3d247d460d9104",
     "reason": "Both independent transcripts match all phonemes and words; right is a homophone of write, correctly spoken in English. No extra or missing words and no corroborating signal issue."
+  },
+  "explain-2_059__01-single.wav": {
+    "status": "pass",
+    "selected_member": "explain-2_059__01-single-retake-focused-40-a.wav",
+    "sha256": "dc8bb918f8df176d7f15f3834d249bdd92fd4798c1ca66b7a97ee85af759f2e4",
+    "reason": "Whisper exact A L U three slash four; Vosk corroborates all three letter names, slash and homophonic for/four. Source slash is a label not division; all spoken words correct."
+  },
+  "messages-1_070__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-1_070__01-single-retake-focused-40-a.wav",
+    "sha256": "18b58c2081fddf466d877cce0122c3ed5ec1cbc19ff8dc16862d4f6814b2579a",
+    "reason": "Both independent transcriptions give internal port in to input, phonetically identical to in two. The synthesis script explicitly separated in and two; no actual word/digit discrepancy."
+  },
+  "messages-2_007__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-2_007__01-single-retake-focused-40-a.wav",
+    "sha256": "2affa6983a633655d223205fe1bcba19bfb52b75941eab45ee14468455b46116",
+    "reason": "Both independent transcriptions give internal port out to output, same spoken form as out two. The synthesis script specified out, two and no other mismatch."
+  },
+  "messages-2_041__04-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-2_041__04-single-retake-focused-41-a.wav",
+    "sha256": "07df6657dc957005ea4ebf592b182a6a3ac275f8a6cb7885eb0a368311acc5ce",
+    "reason": "Both independent transcriptions end exactly at taking without the formerly added it. Only too/to homophone and university-level spacing differ."
   }
 }
