@@ -536,7 +536,12 @@ function createTaskModeView({
         .split(/\n\s*\n/)
         .map((part) => part.trim())
         .filter(Boolean)
-        .map((part) => `<p>${escRich(part).replace(/^הערה/, "<strong>הערה</strong>")}</p>`)
+        .map((part) => {
+          // Translate the complete paragraph first: splitting off a bold
+          // heading defeats the full-sentence dictionary and narration keys.
+          const text = /^הערה:/.test(part) && window.I18N?.isEn() ? window.I18N.tr(part) : part;
+          return `<p>${escRich(text).replace(/^(הערה|Note)(?=:)/, "<strong>$1</strong>")}</p>`;
+        })
         .join("");
       // Numeric cards (adders/Inc/ALU) show a single-row table for the case under
       // test, with the inputs as decimal numbers, while a check runs or is frozen.

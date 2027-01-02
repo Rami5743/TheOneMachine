@@ -2654,17 +2654,17 @@
       return text ? [text] : [];
     }
     const out = [];
-    // In English, a full marked-up narration route is preferable to reading
-    // fragments around bold or formula nodes. Use exact recorded keys only,
-    // and leave the original text-node fallback unchanged for dynamic text.
-    const en = voiceLang() === "en";
+    // A complete recorded paragraph is preferable to fragments around bold
+    // text in either language. Keep the text-node fallback for dynamic text.
+    const lang = voiceLang();
+    const en = lang === "en";
     const joined = new Set();
     const takeJoined = (node) => {
-      if (!en || !node || joined.has(node)) return false;
+      if (!node || joined.has(node)) return false;
       const route = node.getAttribute("data-voice-route");
       if (!route && node.querySelector(VOICE_SKIP + "," + VOICED_SELECTOR)) return false;
       const text = window.VoiceAudio.norm(route || node.textContent);
-      if (!text || !window.VoiceAudio.lookup("en", text)) return false;
+      if (!text || !window.VoiceAudio.lookup(lang, text)) return false;
       joined.add(node);
       out.push(text);
       return true;
@@ -2675,7 +2675,7 @@
     while (n) {
       const host = n.parentElement;
       if (host && !host.closest(VOICE_SKIP) && host.closest(VOICED_SELECTOR) === el) {
-        const group = en && host.closest("[data-voice-route], p");
+        const group = host.closest("[data-voice-route], p");
         if (group && group.closest(VOICED_SELECTOR) === el && (joined.has(group) || takeJoined(group))) {
           n = walker.nextNode();
           continue;
