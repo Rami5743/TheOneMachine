@@ -1,0 +1,49 @@
+Generate 12 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes44.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+messages-1_059__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome EN-US, ordinary conversational pace, no exaggerated emotion or whisper. Read letter N clearly /ɛn/, no final D, followed by G /dʒiː/. Tiny boundary, no word AND.
+Exact synthesis script: Internal enn gee input.
+
+messages-1_059__01-single-retake-focused-44-b.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome EN-US, ordinary conversational pace, no exaggerated emotion or whisper. Say two letter names, N and G without a spoken and. N rhymes with ten, no D sound. Only subtle boundary.
+Exact synthesis script: Internal N. G. input.
+
+messages-3_022__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome EN-US, ordinary conversational pace, no exaggerated emotion or whisper. Surname pronounced LYE-v SAY: live rhymes with five, V voiced, say rhymes with day not see. Make want to distinct without unnatural pauses, genuine natural question.
+Exact synthesis script: Do you want, to try some more, or go look for Naomi live say?
+
+messages-3_022__01-single-retake-focused-44-b.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome EN-US, ordinary conversational pace, no exaggerated emotion or whisper. Surname two syllables /laɪv seɪ/, first rhymes with five, final say like day; not life-see. Natural question.
+Exact synthesis script: Do you want to try some more, or go look for Naomi Lyeve Say?
+
+messages-3_023__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome EN-US, ordinary conversational pace, no exaggerated emotion or whisper. Surname /laɪv seɪ/, live rhymes with five, voiced V, say like day, not see. Finish the last vowel at ordinary level and no rushing.
+Exact synthesis script: Go look for Naomi live say.
+
+messages-3_023__01-single-retake-focused-44-b.wav (Erinome)
+Unspoken direction: Natural clear fully voiced Erinome EN-US, ordinary conversational pace, no exaggerated emotion or whisper. Surname /laɪv seɪ/, LYE-v SAY, no F, second syllable like day. Clear natural instruction.
+Exact synthesis script: Go look for Naomi Lyeve Say.
+
+messages-3_061__02-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome EN-US, ordinary pace, no exaggerated emotion, hesitation or whisper. Clear want with final T then to, tiny boundary rather than wanna, natural question.
+Exact synthesis script: Want, to hear about me again?
+
+messages-4_016__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome EN-US, ordinary pace, no exaggerated emotion, hesitation or whisper. Very clear initial B in Bit, operand OH-per-and with final D, A L U exactly three letter names, one as decimal. Normal pace.
+Exact synthesis script: Bit seven chooses the operand; the lower six equal A L U one control.
+
+messages-4_017__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome EN-US, ordinary pace, no exaggerated emotion, hesitation or whisper. Zeros with clear initial Z and final Z, A L U as three letters, two exactly. Preserve every value and word.
+Exact synthesis script: Bit twelve: zero to control plus zeros; one to A L U two on the lower seven.
+
+messages-4_018__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome EN-US, ordinary pace, no exaggerated emotion, hesitation or whisper. Start directly with Sum, no article the before Sum. Clear final M in sum, and exactly seventeenth carry, ordinary pace.
+Exact synthesis script: Sum of two sixteen-bit numbers, the seventeenth carry is dropped.
+
+messages-4_020__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome EN-US, ordinary pace, no exaggerated emotion, hesitation or whisper. Half adders: two words, half with F, adders /ædərz/ (not half hours), clear D and final Z. Ordinary neutral label.
+Exact synthesis script: Three half adders.
+
+messages-4_023__01-single-retake-focused-44-a.wav (Erinome)
+Unspoken direction: Natural fully voiced Erinome EN-US, ordinary pace, no exaggerated emotion, hesitation or whisper. Inside /ɪnsaɪd/ with audible final D, not in sight. Natural concise label.
+Exact synthesis script: Data output, inside.

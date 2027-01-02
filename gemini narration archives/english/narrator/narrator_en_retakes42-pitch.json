@@ -1,0 +1,68 @@
+{
+  "english-production/archives/narrator_en/narrator_en_retakes42.zip": {
+    "messages-1_046__01-single-retake-focused-42-a.wav": {
+      "frames": 44,
+      "p10": 160.0,
+      "median": 238.9,
+      "p90": 273.1,
+      "range_semitones": 9.3,
+      "voiced_high_ratio": 0.545
+    },
+    "messages-1_059__01-single-retake-focused-42-a.wav": {
+      "frames": 46,
+      "p10": 145.5,
+      "median": 188.3,
+      "p90": 285.7,
+      "range_semitones": 11.7,
+      "voiced_high_ratio": 0.239
+    },
+    "messages-2_053__01-single-retake-focused-42-a.wav": {
+      "frames": 30,
+      "p10": 195.1,
+      "median": 200.0,
+      "p90": 381.0,
+      "range_semitones": 11.6,
+      "voiced_high_ratio": 0.233
+    },
+    "messages-2_008__01-single-retake-focused-42-a.wav": {
+      "frames": 30,
+      "p10": 137.7,
+      "median": 216.4,
+      "p90": 322.8,
+      "range_semitones": 14.7,
+      "voiced_high_ratio": 0.3
+    },
+    "messages-1_040__01-single-retake-focused-42-a.wav": {
+      "frames": 60,
+      "p10": 165.7,
+      "median": 219.2,
+      "p90": 258.9,
+      "range_semitones": 7.7,
+      "voiced_high_ratio": 0.233
+    },
+    "messages-3_017__01-single-retake-focused-42-a.wav": {
+      "frames": 29,
+      "p10": 200.0,
+      "median": 235.3,
+      "p90": 275.9,
+      "range_semitones": 5.6,
+      "voiced_high_ratio": 0.621
+    },
+    "messages-3_022__01-single-retake-focused-42-a.wav": {
+      "frames": 105,
+      "p10": 141.4,
+      "median": 216.2,
+      "p90": 347.8,
+      "range_semitones": 15.6,
+      "voiced_high_ratio": 0.419
+    },
+    "messages-3_023__01-single-retake-focused-42-a.wav": {
+      "frames": 68,
+      "p10": 163.3,
+      "median": 207.8,
+      "p90": 352.6,
+      "range_semitones": 13.3,
+      "voiced_high_ratio": 0.397
+    }
+  }
+}

@@ -904,5 +904,71 @@
     "selected_member": "messages-2_041__04-single-retake-focused-41-a.wav",
     "sha256": "07df6657dc957005ea4ebf592b182a6a3ac275f8a6cb7885eb0a368311acc5ce",
     "reason": "Both independent transcriptions end exactly at taking without the formerly added it. Only too/to homophone and university-level spacing differ."
+  },
+  "messages-1_046__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-1_046__01-single-retake-focused-42-a.wav",
+    "sha256": "96102da6871464d8ec94cb95b3f42788a6668c2c5a221db150caea6c4ba2ac9d",
+    "reason": "Independent transcripts agree on two spoken one digits, no added slash or point; base.en outputs 1-1 as printed convention, Vosk port one one input. Exact binary pronunciation."
+  },
+  "messages-2_053__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-2_053__01-single-retake-focused-42-a.wav",
+    "sha256": "6fcda28ddb60207eafb9f0a5ce3f965e199c1fdcc216eb1cd64686a14b8ad6ba",
+    "reason": "Independent transcripts agree on Want and to/two, homophones; full onset and final consonants distinguish the previously reduced wanna."
+  },
+  "messages-2_008__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-2_008__01-single.wav",
+    "sha256": "a138edda317651bb22583792c6612eefff6f27972064cad95c1f26adbe1dc319",
+    "reason": "Both independent ASRs agree on all spoken words Port out to output, phonetically identical to Port Out2 output. Original is more fluent at 1.99s with 0.14s longest interior silence than otherwise exact 3.26s retake with long pauses; retain original."
+  },
+  "messages-1_040__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-1_040__01-single-retake-focused-42-a.wav",
+    "sha256": "501bffb8f8e90bb022f211f7d4101027d6e464f7a1ae2a5778d764fb47abb8c2",
+    "reason": "whisper base.en exactly Mux 4-way 16 control input; Vosk mugs low confidence 0.30. Independent waveform confirms complete voiceless /ks/: vowel ends 0.31s, closure across 0.34–0.39s below -56 dBFS, release at 0.40s and strong unvoiced high-frequency frication (0.42–0.49s energy above 3 kHz virtually all signal, none below 700 Hz). Correct four way sixteen and remaining words."
+  },
+  "messages-4_006__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_006__01-single.wav",
+    "sha256": "169fa008e38bce9b6c4520998fcbff81cb94d04b329802fc81fc3d8fa2764437",
+    "reason": "Both ASRs recognize exactly loop 1024 to A; arrow is spoken to, no lexical difference."
+  },
+  "messages-4_007__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_007__01-single.wav",
+    "sha256": "b85d2ca858edec0e1dcd4314c9f62ce16786896b8de739eb49d5917fe8776161",
+    "reason": "Both ASRs recognize address 1028 and A; ten twenty-eight is natural four-digit address reading, matching exactly the intended decimal label."
+  },
+  "messages-4_008__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_008__01-single.wav",
+    "sha256": "df337af5c20536e7a78fe01912db8803ae4d2b7ecc3c9ff4c767ee5a3162fb82",
+    "reason": "Both ASRs recognize address 1029 and A; ten twenty-nine is natural four-digit address reading, matching exactly the intended decimal label."
+  },
+  "messages-4_010__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_010__01-single.wav",
+    "sha256": "9b69c49a3a45333516bed3389ca199acdd01eb3eb1146c21d1019e83f6f703c2",
+    "reason": "Both ASRs agree addresses zero to 1023 memory. Optional and in the number is ordinary English, and the range hyphen is read to."
+  },
+  "messages-4_013__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_013__01-single.wav",
+    "sha256": "4ecb2cf2b2df323db641a1769aeeccdd1442adae1b079a1dfe1280cff4c4663b",
+    "reason": "Whisper exact control zero to and one to addition. Vosk to/two are homophones; addition may be perceived as edition because the American reduced initial vowel can merge, consistent with prior technical term audit. All values and relation correct."
+  },
+  "messages-4_015__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_015__01-single.wav",
+    "sha256": "1c8c299af710b72e17700205eec32fa70d970683d0332a93bac2bcf442889aea",
+    "reason": "Both ASRs recognize six bit control zero one prepare input one two three input two four operation five NOT, including homophonic to/two and for/four. Printed hyphens and commas are not extra spoken words."
+  },
+  "messages-4_019__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_019__01-single.wav",
+    "sha256": "7c625fcf412fbf9d206f4c682e8e2784c81f5a2ede6f2a068c4b6de3710351ab",
+    "reason": "Whisper exact spoken words, some is an English homophone of sum; Vosk weak function-word pronunciations of/of-have and two/to, four/for, is/his do not corroborate an actual wrong technical term or value. Retain this fully voiced take."
   }
 }
