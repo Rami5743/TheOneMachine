@@ -3806,7 +3806,16 @@ g.component-ffCard.ff-materialize .ff-card {
 .workspace-task-hint.workspace-task-hint-dock:not(.workspace-task-hint-collapsed) {
   padding-top: 40px;
   overflow: visible;
-  max-height: none;
+  max-height: calc(100% - 28px);
+}
+/* The description and long truth/check table shrink independently. Keep
+   the hide, drag and audio controls on the stationary panel itself. */
+.workspace-task-hint.workspace-task-hint-dock:not(.workspace-task-hint-collapsed):has(> .workspace-task-hint-scroll) {
+  grid-template-rows: minmax(0, auto) minmax(0, auto);
+}
+.workspace-task-hint-dock:not(.workspace-task-hint-collapsed) > :is(p, .workspace-task-hint-scroll) {
+  min-height: 0;
+  overflow-y: auto;
 }
 .workspace-task-hint-dock .workspace-task-hint-scroll {
   max-height: min(58vh, 460px);
@@ -6819,6 +6828,7 @@ html[lang|="en"] .expl-truth-table td.expl-tt-sep {
   align-items: center;
   justify-content: center;
   opacity: 0.9;
+  pointer-events: auto;
 }
 .voice-box-btn.icon-btn .nav-icon { width: 16px; height: 16px; }
 .voice-box-btn.icon-btn:hover { opacity: 1; }

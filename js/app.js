@@ -3155,7 +3155,7 @@
         }
       });
     }
-    if (componentShapeChanged) fitEnglishFramePinLabels(componentLayer);
+    if (componentShapeChanged) fitFramePinLabels(componentLayer);
     clockComponentHtml = new Map(parts.map((part) => [part.id, part.html]));
     terminalLayer.innerHTML = renderTerminals();
     if (counter) counter.textContent = String(clockTick);
@@ -16296,8 +16296,8 @@
       if (list) list.scrollTop = prevToolboxScroll;
     }
     // Translate and fit the frame labels before measuring the scrollable canvas.
-    // English names may be wider than the authored Hebrew captions.
-    fitEnglishFramePinLabels();
+    // Either language may contain captions that cross the outline.
+    fitFramePinLabels();
     // Size the canvas to its content so the board scrolls when a task is taller
     // than the viewport, then restore the previous scroll position.
     fitWorkspaceCanvas();
@@ -16417,14 +16417,13 @@
     return { dx: 0, dy: 0 };
   }
 
-  function fitEnglishFramePinLabels(root = app) {
-    if (!window.I18N || !window.I18N.isEn()) return;
+  function fitFramePinLabels(root = app) {
     for (const shell of root.querySelectorAll(".workspace-task-shell")) {
       const frame = shell.querySelector(".workspace-task-shell-frame");
       if (!frame) continue;
       // The normal translation observer runs asynchronously after the render.
-      // Fit against the actual English text, not the previous Hebrew widths.
-      translateTree(shell);
+      // Fit both languages, using the actual text that will appear on screen.
+      if (window.I18N && window.I18N.isEn()) translateTree(shell);
       let rect;
       try { rect = frame.getBBox(); } catch { continue; }
       for (const label of shell.querySelectorAll(".workspace-task-shell-pin-label")) {
