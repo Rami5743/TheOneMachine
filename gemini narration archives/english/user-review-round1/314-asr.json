@@ -1,0 +1,113 @@
+{
+  "english-review-1/314_5.3_you-dont-count__01-single-retake-user-embarrassed-a.wav": [
+    {
+      "text": " Uh-huh well you don't count",
+      "words": [
+        {
+          "word": " Uh",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.380603551864624
+        },
+        {
+          "word": "-huh",
+          "start": 0.3,
+          "end": 0.6,
+          "probability": 0.8976877927780151
+        },
+        {
+          "word": " well",
+          "start": 0.6,
+          "end": 1.62,
+          "probability": 0.15299421548843384
+        },
+        {
+          "word": " you",
+          "start": 1.62,
+          "end": 2.86,
+          "probability": 0.5782073140144348
+        },
+        {
+          "word": " don't",
+          "start": 2.86,
+          "end": 3.02,
+          "probability": 0.9966926574707031
+        },
+        {
+          "word": " count",
+          "start": 3.02,
+          "end": 3.16,
+          "probability": 0.9980890154838562
+        }
+      ]
+    }
+  ],
+  "english-review-1/314_5.3_you-dont-count__01-single-retake-user-embarrassed-b.wav": [
+    {
+      "text": " Haha, well, you don't count",
+      "words": [
+        {
+          "word": " Haha,",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.4718592017889023
+        },
+        {
+          "word": " well,",
+          "start": 1.04,
+          "end": 1.1,
+          "probability": 0.9599469900131226
+        },
+        {
+          "word": " you",
+          "start": 1.74,
+          "end": 2.74,
+          "probability": 0.9710949063301086
+        },
+        {
+          "word": " don't",
+          "start": 2.74,
+          "end": 2.88,
+          "probability": 0.9977335929870605
+        },
+        {
+          "word": " count",
+          "start": 2.88,
+          "end": 3.06,
+          "probability": 0.999007523059845
+        }
+      ]
+    }
+  ],
+  "english-review-1/314_5.3_you-dont-count__01-single-retake-user-embarrassed-c.wav": [
+    {
+      "text": " Well, you don't count.",
+      "words": [
+        {
+          "word": " Well,",
+          "start": 0.0,
+          "end": 1.16,
+          "probability": 0.46457716822624207
+        },
+        {
+          "word": " you",
+          "start": 1.56,
+          "end": 1.9,
+          "probability": 0.9796746373176575
+        },
+        {
+          "word": " don't",
+          "start": 1.9,
+          "end": 2.1,
+          "probability": 0.9928708374500275
+        },
+        {
+          "word": " count.",
+          "start": 2.1,
+          "end": 2.26,
+          "probability": 0.9987694621086121
+        }
+      ]
+    }
+  ]
+}
