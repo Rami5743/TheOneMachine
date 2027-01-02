@@ -970,5 +970,41 @@
     "selected_member": "messages-4_019__01-single.wav",
     "sha256": "7c625fcf412fbf9d206f4c682e8e2784c81f5a2ede6f2a068c4b6de3710351ab",
     "reason": "Whisper exact spoken words, some is an English homophone of sum; Vosk weak function-word pronunciations of/of-have and two/to, four/for, is/his do not corroborate an actual wrong technical term or value. Retain this fully voiced take."
+  },
+  "messages-4_034__02-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_034__02-single.wav",
+    "sha256": "f0697018d04940eb636e7f79a04bc66b9d07bf3f083e56a55ca05c0702cb02d6",
+    "reason": "Whisper exact spoken sequence; rights and writes are homophones; Vosk makes/make mismatch isolated and not corroborated. Retake not required if obvious homophone; intended cannot be written captured exactly."
+  },
+  "messages-4_038__03-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_038__03-single.wav",
+    "sha256": "e370f176984fdb4707b59b99792efff8d98fb4b7bf3e34cb69c24a650f00db70",
+    "reason": "Both independent ASRs agree on full spoken text. Write and right are English homophones."
+  },
+  "messages-4_039__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_039__01-single.wav",
+    "sha256": "8cedfe59d2b1fc15436463be0cdbadc5e183489a6a9f7cbf4bf352fa6c6eaeb3",
+    "reason": "Whisper exact content and natural reading prog for component Prg. Vosk rights/writes homophones, Prague/prog approximate identical rhymes in American speech, releases it vs release is it is segmentation. No corroborated lexical or numeric discrepancy."
+  },
+  "messages-4_057__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_057__01-single.wav",
+    "sha256": "ad51691f82e6abb03c4c65ccebeba9de4f6649c18992a70527a432e3858ca545",
+    "reason": "Both transcripts have memories; memory’s and memories are identical in speech."
+  },
+  "messages-4_062__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_062__01-single.wav",
+    "sha256": "2ee31d008cf92da2db8e3f562c79b7411673806c064d8db555bca6cb66cef47f",
+    "reason": "Both ASRs recognize output port out too/to, homophonic out two. All spoken words correct."
+  },
+  "messages-5_016__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-5_016__01-single.wav",
+    "sha256": "de28fd5df9db3c082cdd27787df7a8fb4b336284ca9866003d77cd56a2847423",
+    "reason": "Vosk independently recognizes every spoken operation, value, and In labels exactly. Whisper transcribes n0/n1 from spoken in zero/in one; all arithmetic values and operations corroborate; no confirmed wrong digit."
   }
 }

@@ -1,0 +1,25 @@
+Generate 6 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes45.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+messages-4_028__01-single-retake-focused-45-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US. No theatrical stretch, whisper or extra words. Port /pɔrt/ not point, distinct T and R; zero one spoken separately, no added word, ordinary brisk label.
+Exact synthesis script: Port zero one output.
+
+messages-4_030__01-single-retake-focused-45-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US. No theatrical stretch, whisper or extra words. Binary 11: say one one, two separate digits, no point, slash or eleven. Ordinary brisk label.
+Exact synthesis script: Port one one output.
+
+messages-5_007__02-single-retake-focused-45-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US. No theatrical stretch, whisper or extra words. Speak want and to separately with audible final T; no wanna contraction. Natural question, not dramatic.
+Exact synthesis script: Want, to know the truth?
+
+messages-5_017__01-single-retake-focused-45-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US. No theatrical stretch, whisper or extra words. Read star A: star ends R, no T as in start, small boundary before letter A; write like right, natural short label.
+Exact synthesis script: Three, write to star, A.
+
+messages-3_037__01-single-retake-focused-45-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US. No theatrical stretch, whisper or extra words. First word want, not one. Make final T clearly audible before another, a tiny boundary, normal natural question.
+Exact synthesis script: Want, another hint?
+
+messages-3_045__02-single-retake-focused-45-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US. No theatrical stretch, whisper or extra words. Separate want from to; audible final T, not wanna. In a computer, not and a computer; ordinary question, no extra pauses.
+Exact synthesis script: Want, to know how everything in a computer is kept in sync?

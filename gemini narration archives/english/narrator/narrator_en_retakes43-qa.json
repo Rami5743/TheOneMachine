@@ -1,0 +1,815 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "narrator_en_retakes43.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/narrator_en/narrator_en_retakes43.zip",
+  "archive_sha256": "9f246ec00844093e337476c3a7ee5fb3a1c8a55cca484f62cb1abaf49b587369",
+  "spec": "narrator_en_retakes43-generation.json",
+  "spec_sha256": "ce2595edf7f34f35e4f3654e73b595ccf4c893e54813e3abac2cefcea4b46e3d",
+  "expected_count": 2,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "messages-3_037__01-single-retake-focused-43-a.wav",
+      "text": "Want another hint?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_037"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "4c68c9692a3754ba78c1df7a6da24f6c33087a9e106025eb9015f36233524ef4",
+      "bytes": 62924,
+      "metrics": {
+        "duration_seconds": 1.31,
+        "active_span_seconds": 1.0,
+        "active_seconds": 0.84,
+        "lead_seconds": 0.14,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.16,
+        "interior_silences": [
+          {
+            "start": 0.38,
+            "duration": 0.16
+          }
+        ],
+        "peak_dbfs": -2.4582,
+        "rms_dbfs": -18.4046,
+        "speech_span_rms_dbfs": -17.2321,
+        "activity_threshold_dbfs": -40.5842,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 167.02,
+          "median": 181.82,
+          "p90": 313.0,
+          "p90_p10_semitones": 10.87,
+          "frames": 32,
+          "contour_approx": [
+            [
+              0.16,
+              163.27
+            ],
+            [
+              0.18,
+              160.0
+            ],
+            [
+              0.2,
+              163.27
+            ],
+            [
+              0.22,
+              170.21
+            ],
+            [
+              0.24,
+              173.91
+            ],
+            [
+              0.26,
+              173.91
+            ],
+            [
+              0.28,
+              177.78
+            ],
+            [
+              0.3,
+              177.78
+            ],
+            [
+              0.56,
+              166.67
+            ],
+            [
+              0.58,
+              170.21
+            ],
+            [
+              0.6,
+              173.91
+            ],
+            [
+              0.62,
+              177.78
+            ],
+            [
+              0.64,
+              181.82
+            ],
+            [
+              0.66,
+              181.82
+            ],
+            [
+              0.68,
+              181.82
+            ],
+            [
+              0.7,
+              181.82
+            ],
+            [
+              0.72,
+              181.82
+            ],
+            [
+              0.74,
+              186.05
+            ],
+            [
+              0.76,
+              195.12
+            ],
+            [
+              0.78,
+              195.12
+            ],
+            [
+              0.8,
+              200.0
+            ],
+            [
+              0.82,
+              205.13
+            ],
+            [
+              0.84,
+              205.13
+            ],
+            [
+              0.86,
+              210.53
+            ],
+            [
+              0.88,
+              216.22
+            ],
+            [
+              0.9,
+              228.57
+            ],
+            [
+              0.92,
+              235.29
+            ],
+            [
+              0.94,
+              250.0
+            ],
+            [
+              0.98,
+              320.0
+            ],
+            [
+              1.0,
+              400.0
+            ],
+            [
+              1.02,
+              444.44
+            ],
+            [
+              1.04,
+              444.44
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7619047619047619,
+        "approx_words_per_second": 3.0
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "want",
+            "another",
+            "hint"
+          ],
+          "asr_tokens": [
+            "want",
+            "another",
+            "hint"
+          ],
+          "differences": [],
+          "transcript": "Want another hint?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.4177999070712498,
+              "no_speech_prob": 0.003060335060581565
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "want",
+            "another",
+            "hint"
+          ],
+          "asr_tokens": [
+            "one",
+            "another",
+            "hint"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "want",
+              "asr": "one",
+              "pos": 0
+            }
+          ],
+          "transcript": "one another hint",
+          "segments": [
+            {
+              "conf": 0.69921,
+              "end": 0.45,
+              "start": 0.12,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.9,
+              "start": 0.54,
+              "word": "another"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.2,
+              "start": 0.9,
+              "word": "hint"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-3_045__02-single-retake-focused-43-a.wav",
+      "text": "Want to know how everything in a computer is kept in sync?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_045"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "82d6a85245e56dba36cf42eb9c6314e62115ec495c65cdb98a87125ccd1bd47c",
+      "bytes": 146444,
+      "metrics": {
+        "duration_seconds": 3.05,
+        "active_span_seconds": 2.64,
+        "active_seconds": 2.32,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.31,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 2.18,
+            "duration": 0.1
+          },
+          {
+            "start": 2.66,
+            "duration": 0.06
+          },
+          {
+            "start": 0.82,
+            "duration": 0.04
+          },
+          {
+            "start": 1.48,
+            "duration": 0.04
+          },
+          {
+            "start": 1.12,
+            "duration": 0.02
+          },
+          {
+            "start": 1.16,
+            "duration": 0.02
+          },
+          {
+            "start": 2.06,
+            "duration": 0.02
+          },
+          {
+            "start": 2.1,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.5173,
+        "rms_dbfs": -18.4967,
+        "speech_span_rms_dbfs": -17.8698,
+        "activity_threshold_dbfs": -38.9068,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 165.99,
+          "median": 195.12,
+          "p90": 235.29,
+          "p90_p10_semitones": 6.04,
+          "frames": 69,
+          "contour_approx": [
+            [
+              0.1,
+              200.0
+            ],
+            [
+              0.12,
+              190.48
+            ],
+            [
+              0.14,
+              173.91
+            ],
+            [
+              0.16,
+              181.82
+            ],
+            [
+              0.18,
+              190.48
+            ],
+            [
+              0.2,
+              195.12
+            ],
+            [
+              0.22,
+              200.0
+            ],
+            [
+              0.24,
+              200.0
+            ],
+            [
+              0.26,
+              205.13
+            ],
+            [
+              0.28,
+              210.53
+            ],
+            [
+              0.3,
+              216.22
+            ],
+            [
+              0.32,
+              222.22
+            ],
+            [
+              0.34,
+              228.57
+            ],
+            [
+              0.36,
+              228.57
+            ],
+            [
+              0.38,
+              235.29
+            ],
+            [
+              0.4,
+              235.29
+            ],
+            [
+              0.42,
+              235.29
+            ],
+            [
+              0.44,
+              235.29
+            ],
+            [
+              0.46,
+              235.29
+            ],
+            [
+              0.48,
+              235.29
+            ],
+            [
+              0.5,
+              235.29
+            ],
+            [
+              0.52,
+              242.42
+            ],
+            [
+              0.54,
+              242.42
+            ],
+            [
+              0.56,
+              228.57
+            ],
+            [
+              0.66,
+              200.0
+            ],
+            [
+              0.7,
+              186.05
+            ],
+            [
+              0.72,
+              186.05
+            ],
+            [
+              1.02,
+              190.48
+            ],
+            [
+              1.04,
+              190.48
+            ],
+            [
+              1.06,
+              190.48
+            ],
+            [
+              1.08,
+              195.12
+            ],
+            [
+              1.1,
+              195.12
+            ],
+            [
+              1.16,
+              216.22
+            ],
+            [
+              1.18,
+              210.53
+            ],
+            [
+              1.2,
+              210.53
+            ],
+            [
+              1.22,
+              200.0
+            ],
+            [
+              1.24,
+              205.13
+            ],
+            [
+              1.26,
+              205.13
+            ],
+            [
+              1.28,
+              205.13
+            ],
+            [
+              1.3,
+              200.0
+            ],
+            [
+              1.32,
+              195.12
+            ],
+            [
+              1.34,
+              190.48
+            ],
+            [
+              1.36,
+              186.05
+            ],
+            [
+              1.38,
+              181.82
+            ],
+            [
+              1.4,
+              181.82
+            ],
+            [
+              1.42,
+              177.78
+            ],
+            [
+              1.44,
+              177.78
+            ],
+            [
+              1.56,
+              177.78
+            ],
+            [
+              1.58,
+              170.21
+            ],
+            [
+              1.6,
+              166.67
+            ],
+            [
+              1.62,
+              163.27
+            ],
+            [
+              1.72,
+              166.67
+            ],
+            [
+              1.74,
+              163.27
+            ],
+            [
+              1.76,
+              163.27
+            ],
+            [
+              1.78,
+              163.27
+            ],
+            [
+              1.82,
+              166.67
+            ],
+            [
+              1.84,
+              170.21
+            ],
+            [
+              1.86,
+              170.21
+            ],
+            [
+              1.88,
+              170.21
+            ],
+            [
+              1.9,
+              173.91
+            ],
+            [
+              1.92,
+              170.21
+            ],
+            [
+              1.94,
+              170.21
+            ],
+            [
+              1.96,
+              166.67
+            ],
+            [
+              2.32,
+              156.86
+            ],
+            [
+              2.34,
+              153.85
+            ],
+            [
+              2.36,
+              150.94
+            ],
+            [
+              2.58,
+              222.22
+            ],
+            [
+              2.62,
+              307.69
+            ],
+            [
+              2.64,
+              333.33
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5948275862068966,
+        "approx_words_per_second": 4.545
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "want",
+            "to",
+            "know",
+            "how",
+            "everything",
+            "in",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "asr_tokens": [
+            "want",
+            "to",
+            "know",
+            "how",
+            "everything",
+            "in",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "differences": [],
+          "transcript": "Want to know how everything in a computer is kept in sync?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.96,
+              "avg_logprob": -0.2692785859107971,
+              "no_speech_prob": 0.002028932562097907
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.75,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "want",
+            "to",
+            "know",
+            "how",
+            "everything",
+            "in",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "asr_tokens": [
+            "wanna",
+            "know",
+            "how",
+            "everything",
+            "and",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "want",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "wanna",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "in",
+              "asr": "and",
+              "pos": 5
+            }
+          ],
+          "transcript": "wanna know how everything and a computer is kept in sync",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.42,
+              "start": 0.09,
+              "word": "wanna"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.6,
+              "start": 0.42,
+              "word": "know"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.84,
+              "start": 0.6,
+              "word": "how"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.35,
+              "start": 0.84,
+              "word": "everything"
+            },
+            {
+              "conf": 0.876497,
+              "end": 1.47,
+              "start": 1.35,
+              "word": "and"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.5,
+              "start": 1.47,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.95,
+              "start": 1.5,
+              "word": "computer"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.07,
+              "start": 1.95,
+              "word": "is"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.31,
+              "start": 2.07,
+              "word": "kept"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.4,
+              "start": 2.31,
+              "word": "in"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.82,
+              "start": 2.4,
+              "word": "sync"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 2,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    "messages-3_037__01-single-retake-focused-43-a.wav",
+    "messages-3_045__02-single-retake-focused-43-a.wav"
+  ]
+}
