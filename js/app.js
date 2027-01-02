@@ -2546,7 +2546,7 @@
     ".bit-card", ".panel-object-popover", ".note-task-message", ".words-bytes-body",
     ".workspace-why-note:not(.workspace-why-note-collapsed) .why-note-body",
     ".workspace-task-hint:not(.workspace-task-hint-collapsed)",
-    'html[lang="en"] .bin-solution-caption', 'html[lang="en"] .prog-task-text', 'html[lang="en"] .prog-intro-text'
+    'html[lang|="en"] .bin-solution-caption', 'html[lang|="en"] .prog-task-text', 'html[lang|="en"] .prog-intro-text'
   ].join(",");
   const VOICE_SKIP = "button, .btn, input, textarea, select, nav, table, svg, a, script, style, .hint-list, [data-voice-skip]";
   // A character speaking in a bubble starts by itself; any other box (a dialog,
