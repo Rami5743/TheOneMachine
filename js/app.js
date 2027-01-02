@@ -16417,16 +16417,96 @@
     return { dx: 0, dy: 0 };
   }
 
+  // Rectangles are in the same coordinate system (frame-local or translated SVG).
+  function pinLabelRectShift(b, dx, dy) {
+    return { x: b.x + dx, y: b.y + dy, width: b.width, height: b.height };
+  }
+
+  function pinLabelRectOverlaps(a, b, gap = 0) {
+    const epsilon = 0.01;
+    return a.x < b.x + b.width + gap - epsilon && a.x + a.width + gap > b.x + epsilon &&
+      a.y < b.y + b.height + gap - epsilon && a.y + a.height + gap > b.y + epsilon;
+  }
+
+  function labelRegion(frame, x, y) {
+    if (y <= frame.y) return "top";
+    if (y >= frame.y + frame.height) return "bottom";
+    if (x < frame.x) return "left";
+    if (x > frame.x + frame.width) return "right";
+    return "inside";
+  }
+
+  function labelInRegion(frame, box, region, gap = 8) {
+    const right = frame.x + frame.width, bottom = frame.y + frame.height;
+    const epsilon = 1e-6;
+    if (region === "left") return box.x + box.width <= frame.x - gap + epsilon;
+    if (region === "right") return box.x >= right + gap - epsilon;
+    if (region === "top") return box.y + box.height <= frame.y - gap + epsilon;
+    if (region === "bottom") return box.y >= bottom + gap - epsilon;
+    return box.x >= frame.x + gap - epsilon && box.x + box.width <= right - gap + epsilon &&
+      box.y >= frame.y + gap - epsilon && box.y + box.height <= bottom - gap + epsilon;
+  }
+
+  function relocatePinLabel(frame, box, x, y, obstacles, boardBounds) {
+    const gap = 5, max = 112, region = labelRegion(frame, x, y);
+    const insideBoard = b => !boardBounds || (b.x >= boardBounds.x + 2 && b.y >= boardBounds.y + 2);
+    const valid = b => labelInRegion(frame, b, region) && insideBoard(b) &&
+      !obstacles.some(a => pinLabelRectOverlaps(b, a, gap));
+    if (valid(box)) return { dx: 0, dy: 0 };
+    // Candidate offsets put the text box just outside each neighboring object's
+    // edge. Try independent and combined moves, with the shortest movement first.
+    const near = obstacles.filter(a => pinLabelRectOverlaps(box, a, max + gap));
+    const xs = new Set([0]), ys = new Set([0]);
+    const ax = v => { if (Number.isFinite(v) && Math.abs(v) <= max) xs.add(v); };
+    const ay = v => { if (Number.isFinite(v) && Math.abs(v) <= max) ys.add(v); };
+    for (const a of near) {
+      ax(a.x - gap - (box.x + box.width)); ax(a.x + a.width + gap - box.x);
+      ay(a.y - gap - (box.y + box.height)); ay(a.y + a.height + gap - box.y);
+    }
+    ax(frame.x - 8 - (box.x + box.width)); ax(frame.x + frame.width + 8 - box.x);
+    ay(frame.y - 8 - (box.y + box.height)); ay(frame.y + frame.height + 8 - box.y);
+    if (boardBounds) {
+      ax(boardBounds.x + 2 - box.x); ay(boardBounds.y + 2 - box.y);
+    }
+    let best = null;
+    for (const dx of xs) for (const dy of ys) {
+      const score = Math.hypot(dx, dy) + 0.08 * Math.abs(dx);
+      if (best && score >= best.score - 1e-6) continue;
+      if (valid(pinLabelRectShift(box, dx, dy))) best = { dx, dy, score };
+    }
+    // A learner may deliberately crowd a pin. If there is no nearby free spot,
+    // keep its caption associated with that pin instead of sending it far away.
+    return best || { dx: 0, dy: 0 };
+  }
+
+  // Component groups and flip-flop frames can be translated or scaled: compare
+  // their actual painted boxes in the frame's local coordinate system.
+  function pinLabelBoxInShell(node, shell, localBox = null, strokePad = 0) {
+    try {
+      const box = localBox || node.getBBox();
+      const m = shell.getCTM().inverse().multiply(node.getCTM());
+      const corners = [[box.x, box.y], [box.x + box.width, box.y],
+        [box.x, box.y + box.height], [box.x + box.width, box.y + box.height]]
+        .map(([x, y]) => [m.a * x + m.c * y + m.e, m.b * x + m.d * y + m.f]);
+      const x = Math.min(...corners.map(p => p[0])) - strokePad;
+      const y = Math.min(...corners.map(p => p[1])) - strokePad;
+      return { x, y, width: Math.max(...corners.map(p => p[0])) + strokePad - x,
+        height: Math.max(...corners.map(p => p[1])) + strokePad - y };
+    } catch { return null; }
+  }
+
   function fitFramePinLabels(root = app) {
     for (const shell of root.querySelectorAll(".workspace-task-shell")) {
       const frame = shell.querySelector(".workspace-task-shell-frame");
       if (!frame) continue;
-      // The normal translation observer runs asynchronously after the render.
-      // Fit both languages, using the actual text that will appear on screen.
+      // Match the text that will be displayed, rather than the authored Hebrew.
       if (window.I18N && window.I18N.isEn()) translateTree(shell);
       let rect;
       try { rect = frame.getBBox(); } catch { continue; }
-      for (const label of shell.querySelectorAll(".workspace-task-shell-pin-label")) {
+      const labels = Array.from(shell.querySelectorAll(".workspace-task-shell-pin-label"));
+      // First leave the frame outline alone. Then account for the actual board:
+      // pre-placed lamps, the power source, and any other nearby circuit parts.
+      for (const label of labels) {
         const x = Number(label.getAttribute("x"));
         const y = Number(label.getAttribute("y"));
         if (!Number.isFinite(x) || !Number.isFinite(y)) continue;
@@ -16434,6 +16514,53 @@
         try { box = label.getBBox(); } catch { continue; }
         if (!box.width || !box.height) continue;
         const { dx, dy } = framePinLabelOffset(rect, box, x, y);
+        if (dx) label.setAttribute("x", x + dx);
+        if (dy) label.setAttribute("y", y + dy);
+      }
+      const svg = shell.ownerSVGElement;
+      if (!svg) continue;
+      const ownComponent = shell.closest(".workspace-component");
+      const componentBoxes = [];
+      for (const component of svg.querySelectorAll(".workspace-component")) {
+        if (component === ownComponent) continue;
+        // The source art has a transparent strip above its right-hand connector.
+        // Its visible body and connector are separate obstacles, so an input
+        // caption already clear of both is not needlessly moved away from its pin.
+        if (component.classList.contains("component-source")) {
+          const image = component.querySelector("image.component-svg");
+          if (image) {
+            let b;
+            try { b = image.getBBox(); } catch { /* use the component box below */ }
+            if (b?.width === 92 && b.height === 100) {
+              componentBoxes.push(pinLabelBoxInShell(image, shell,
+                { x: b.x + 6, y: b.y + 8, width: 60, height: 84 }));
+              componentBoxes.push(pinLabelBoxInShell(image, shell,
+                { x: b.x + 61, y: b.y + 45, width: 25, height: 10 }));
+              continue;
+            }
+          }
+        }
+        componentBoxes.push(pinLabelBoxInShell(component, shell));
+      }
+      const fixedBoxes = componentBoxes.filter(Boolean);
+      for (const el of shell.querySelectorAll(".workspace-task-shell-title, .splitter-width-label, .workspace-task-shell-pin, .workspace-task-shell-bus")) {
+        const pad = el.tagName.toLowerCase() === "line" ? (Number.parseFloat(getComputedStyle(el).strokeWidth) || 0) / 2 : 0;
+        const b = pinLabelBoxInShell(el, shell, null, pad);
+        if (b) fixedBoxes.push(b);
+      }
+      const boardOrigin = pinLabelBoxInShell(svg, shell, { x: 0, y: 0, width: 0, height: 0 });
+      for (const label of labels) {
+        const x = Number(label.getAttribute("x"));
+        const y = Number(label.getAttribute("y"));
+        let box;
+        try { box = label.getBBox(); } catch { continue; }
+        if (!box.width || !box.height) continue;
+        const obstacles = fixedBoxes.concat(labels.filter(other => other !== label)
+          .map(other => pinLabelBoxInShell(other, shell)).filter(Boolean));
+        // Leave existing clear labels unchanged; avoid the nearby component
+        // by the shortest move while remaining on the same side of their pin.
+        if (!obstacles.some(b => pinLabelRectOverlaps(box, b, 2))) continue;
+        const { dx, dy } = relocatePinLabel(rect, box, x, y, obstacles, boardOrigin);
         if (dx) label.setAttribute("x", x + dx);
         if (dy) label.setAttribute("y", y + dy);
       }
