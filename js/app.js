@@ -2545,7 +2545,8 @@
     ".subtraction-demo-speech", ".assembler-bubble-body", ".livesay-bubble", ".solution-card",
     ".bit-card", ".panel-object-popover", ".note-task-message", ".words-bytes-body",
     ".workspace-why-note:not(.workspace-why-note-collapsed) .why-note-body",
-    ".workspace-task-hint:not(.workspace-task-hint-collapsed)"
+    ".workspace-task-hint:not(.workspace-task-hint-collapsed)",
+    'html[lang="en"] .bin-solution-caption', 'html[lang="en"] .prog-task-text', 'html[lang="en"] .prog-intro-text'
   ].join(",");
   const VOICE_SKIP = "button, .btn, input, textarea, select, nav, table, svg, a, script, style, .hint-list, [data-voice-skip]";
   // A character speaking in a bubble starts by itself; any other box (a dialog,
@@ -2568,6 +2569,7 @@
   }
   // The topbar button plays the slide on a story screen, otherwise the topmost box.
   function mainVoiceTag() {
+    if (voiceLang() === "en" && Number(state.livesayVisit?.step) === 2) return "story";
     if (state.screen === "story" && !state.dialog && !state.hintSlides) return "story";
     if (state.hintSlides) return "hint-slides";
     const box = lastVoiceBox();
@@ -2650,11 +2652,32 @@
       return text ? [text] : [];
     }
     const out = [];
+    // In English, a full marked-up narration route is preferable to reading
+    // fragments around bold or formula nodes. Use exact recorded keys only,
+    // and leave the original text-node fallback unchanged for dynamic text.
+    const en = voiceLang() === "en";
+    const joined = new Set();
+    const takeJoined = (node) => {
+      if (!en || !node || joined.has(node)) return false;
+      const route = node.getAttribute("data-voice-route");
+      if (!route && node.querySelector(VOICE_SKIP + "," + VOICED_SELECTOR)) return false;
+      const text = window.VoiceAudio.norm(route || node.textContent);
+      if (!text || !window.VoiceAudio.lookup("en", text)) return false;
+      joined.add(node);
+      out.push(text);
+      return true;
+    };
+    if (en && (el.hasAttribute("data-voice-route") || !el.querySelector(VOICE_SKIP + "," + VOICED_SELECTOR)) && takeJoined(el)) return out;
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     let n = walker.nextNode();
     while (n) {
       const host = n.parentElement;
       if (host && !host.closest(VOICE_SKIP) && host.closest(VOICED_SELECTOR) === el) {
+        const group = en && host.closest("[data-voice-route], p");
+        if (group && group.closest(VOICED_SELECTOR) === el && (joined.has(group) || takeJoined(group))) {
+          n = walker.nextNode();
+          continue;
+        }
         const t = window.VoiceAudio.norm(n.nodeValue);
         if (t && /[A-Za-zא-ת]/.test(t)) out.push(t);
       }
@@ -4054,11 +4077,11 @@
   // The recorded narration (js/voice-audio.js) when a file was made for this
   // text. A text with no recording stays silent: the browser's own speech is
   // never used.
-  function speak(text, tag = "story") {
+  function speak(text, tag = "story", englishKey = null) {
     if (!state.soundOn || !text) return;
     stopSpeech();
     const english = Boolean(window.I18N && window.I18N.isEn());
-    const said = english ? narrationText(window.I18N.tr(text)) : narrationText(text);
+    const said = english ? (englishKey || narrationText(window.I18N.tr(text))) : narrationText(text);
     if (window.VoiceAudio) window.VoiceAudio.speak(english ? "en" : "he", said, null, tag);
   }
 
@@ -4162,12 +4185,18 @@
   // Every story slide is read on its own (captions such as "לאחר 3 שנים"
   // too); the hint slides wait for the play button. force = that button.
   function speakCurrent(force = false) {
+    if (voiceLang() === "en" && Number(state.livesayVisit?.step) === 2) { speakLivesayOffice(); return; }
     if (state.hintSlides) {
       if (force) speak(adaptGender(currentHintSlideReadText()), "hint-slides");
       return;
     }
     if (state.screen !== "story" || state.dialog) return;
-    speak(panelReadText(currentPanel()));
+    const panel = currentPanel();
+    const read = panelReadText(panel);
+    // Two separately recorded English story lines share the words Good luck.
+    const stem = imageFileStem(panelImageName(panel));
+    const distinct = stem === "177_3.5_program-memory-good-luck" || stem === "281_5.2_good-luck";
+    speak(read, "story", distinct ? "@story:" + stem : null);
   }
 
   function navIcon(name) {
@@ -7821,7 +7850,8 @@
   // where it is, which is what a list of operations needs — one to a line, and
   // not the airy gap between paragraphs between each of them.
   function taskTextHtml(text) {
-    return String(text || "")
+    const en = Boolean(window.I18N && window.I18N.isEn());
+    return (en ? window.I18N.tr(String(text || "")) : String(text || ""))
       .split(/\n\s*\n/)
       .map((part) => part.trim())
       .filter(Boolean)
@@ -7856,7 +7886,7 @@
       <section class="sheet-guide prog-window prog-window-task" data-prog-window="task"${programWindowPos("task")} aria-label="${esc(task.title)}">
         ${arrow}${head}
         <div class="sheet-guide-body">
-          <div class="prog-task-text">${taskTextHtml(task.text)}</div>
+          <div class="prog-task-text" data-voice-route="${esc(window.I18N && window.I18N.isEn() ? window.I18N.tr(task.text) : "")}">${taskTextHtml(task.text)}</div>
         </div>
       </section>`;
   }
@@ -8473,7 +8503,7 @@
       <div class="pace-dialog-overlay prog-dialog-overlay" role="presentation">
         <section class="pace-dialog-card prog-intro-card" role="dialog" aria-modal="true" aria-label="${esc(task.title)}">
           <h2 class="prog-intro-title">${esc(isolateLatinRuns(task.title))}</h2>
-          <div class="prog-intro-text">${taskTextHtml(task.text)}</div>
+          <div class="prog-intro-text" data-voice-route="${esc(window.I18N && window.I18N.isEn() ? window.I18N.tr(task.text) : "")}">${taskTextHtml(task.text)}</div>
           <div class="pace-dialog-actions">
             <button class="btn btn-primary" data-action="program-intro-ok" type="button">הבנתי</button>
           </div>
@@ -15193,13 +15223,19 @@
     setupPanelStage(image);
   }
 
+  function speakLivesayOffice() {
+    const enFemale = window.I18N && window.I18N.isEn() && isFemalePlayer();
+    const key = enFemale ? window.I18N.tr(LIVESAY_OFFICE_TEXT).replace("von Neumann's guy", "von Neumann's girl") : null;
+    speak(adaptGender(LIVESAY_OFFICE_TEXT), "story", key);
+  }
+
   // חזור on a visit slide: show it afresh and say its line again.
   function livesayVisitReplay() {
     const visit = state.livesayVisit;
     if (!visit) return;
     stopSpeech();
     setState({ replayNonce: state.replayNonce + 1 }, false);
-    if ((Number(visit.step) || 0) === 2) speak(adaptGender(LIVESAY_OFFICE_TEXT));
+    if ((Number(visit.step) || 0) === 2) speakLivesayOffice();
   }
 
   function livesayVisitNext() {
@@ -15208,7 +15244,7 @@
     if ((Number(visit.step) || 0) < 2) {
       const step = (Number(visit.step) || 0) + 1;
       setState({ livesayVisit: { ...visit, step }, replayNonce: state.replayNonce + 1 }, false);
-      if (step === 2) speak(adaptGender(LIVESAY_OFFICE_TEXT));
+      if (step === 2) speakLivesayOffice();
       return;
     }
     // Back at the workbench: the hint the learner asked for opens now.
@@ -18124,10 +18160,11 @@
     const en = Boolean(window.I18N && window.I18N.isEn());
     const whole = en ? window.I18N.tr(String(text)) : String(text);
     return whole.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => {
-      const safe = esc(en ? window.I18N.tr(p) : p)
+      const route = en ? window.I18N.tr(p) : p;
+      const safe = esc(route)
         .replace(/@\[([^\]]+)\]/g, '<span class="bin-ltr" dir="ltr">$1</span>')
         .replace(/\*([^*]+)\*/g, "<strong>$1</strong>");
-      return `<p>${safe}</p>`;
+      return `<p${en ? ' data-voice-route="' + esc(route) + '"' : ''}>${safe}</p>`;
     }).join("");
   }
 
