@@ -1006,5 +1006,47 @@
     "selected_member": "messages-5_016__01-single.wav",
     "sha256": "de28fd5df9db3c082cdd27787df7a8fb4b336284ca9866003d77cd56a2847423",
     "reason": "Vosk independently recognizes every spoken operation, value, and In labels exactly. Whisper transcribes n0/n1 from spoken in zero/in one; all arithmetic values and operations corroborate; no confirmed wrong digit."
+  },
+  "messages-3_023__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-3_023__01-single-retake-focused-44-a.wav",
+    "sha256": "85a2c2341da635b60414550d9d1b198287db0810cc9f36f0e3e601f99714db7d",
+    "reason": "Whisper exact Naomi Livesay and Vosk independently recognizes Naomi live say with clear voiced V and say (rather than prior see). Only surname spelling differs."
+  },
+  "messages-4_017__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_017__01-single-retake-focused-44-a.wav",
+    "sha256": "2d1cc6e30c003d2fca384989440f5cdcdb208925b0170a1827cf11e2111e9187",
+    "reason": "Both independent transcripts corroborate bit twelve, zero to control plus zeros/zeroes, one to ALU2 on lower seven. Vosk ale you to is phonetic A L U two; Whisper confirms exact letters and values."
+  },
+  "messages-4_018__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_018__01-single-retake-focused-44-a.wav",
+    "sha256": "95f6da40fd5a0b48a564a76253880981d00b30d2811258fd599f0228abadb7ab",
+    "reason": "Both transcripts no longer add the at start; sum/some are homophones, all values and remaining phrase confirmed. Whisper exact spoken text; Vosk of/have weak form ambiguity, no corroborated error."
+  },
+  "messages-1_059__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-1_059__01-single-retake-focused-44-b.wav",
+    "sha256": "3b6270898b1618d8919a1a2c7772855a5b5491484fac9e14b77711e0ee984f97",
+    "reason": "Whisper recognizes exact NG. Vosk injury is not supported acoustically: the middle label has precisely two vowel nuclei /ɛ/ (F1 532–569 Hz, F2 2312–2423 Hz), then nasal N (F1 falls to 238–341 Hz), affricated onset at 1.18–1.25 s and /iː/ (F1 333–362 Hz, F2 2473–2896 Hz). No third syllable or rhotic vowel. This matches N G."
+  },
+  "messages-4_016__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_016__01-single-retake-focused-44-a.wav",
+    "sha256": "79df84f684dc9dda2d72c610367b83765bb1bf49c1524bb281c78aff5637b795",
+    "reason": "Whisper recognizes exact operand and ALU1; Vosk upper and and ale you won approximate the phonetic sequence. Acoustic first vowel of operand is low back /ɑ/ (F1 ~827 Hz, F2 1169–1288 Hz), consonant P closure at 1.53–1.58 s, followed by reduced rhotic and a separate vowel/nasal with final release around 2.01 s. Supports operand rather than upper and. All values and rest of sentence match."
+  },
+  "messages-4_020__01-single.wav": {
+    "status": "pass",
+    "selected_member": "messages-4_020__01-single-retake-focused-44-a.wav",
+    "sha256": "7d29bc8cbcce9736db6de8f1f603c5a62ba11fd5647ee2c7f772bb71d24d2bb7",
+    "reason": "Whisper recognizes half-atters, consistent with American intervocalic flap in adders, Vosk hears hours. Independent acoustic check: first nucleus F1 791–920 Hz and F2 stable ~1568–1698 Hz from 0.82–0.94 s, then distinct stop closure at 0.96–0.98 s (below -33 dBFS), release 1.0s into reduced rhotic vowel followed by sibilant. This excludes hours with uninterrupted /aʊər/ and supports adders; clear three half preceding."
+  },
+  "messages-3_022__01-single.wav": {
+    "status": "uncertain",
+    "selected_member": "messages-3_022__01-single-retake-focused-44-b.wav",
+    "sha256": "90209c7170039b98fe87358fbd225a781212226ae0610aa7d5891a59a5bb3ffe",
+    "reason": "Multiple whole-sentence attempts. Latest take both recognizers heard say (not prior see), Whisper Live Say, Vosk life say; first diphthong /aɪ/ and final say clear, Vosk word timings recognize want to exactly. Voiced V versus F before S not independently settled by waveform. Include this one for review."
   }
 }

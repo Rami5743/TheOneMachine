@@ -1,0 +1,5921 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "narrator_en_retakes44.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/narrator_en/narrator_en_retakes44.zip",
+  "archive_sha256": "a8af106ad8822222a99774b2403e36d3b181fe56be26370a9e734ea41b89ac00",
+  "spec": "narrator_en_retakes44-generation.json",
+  "spec_sha256": "05769482f04ef326d5cbd10c81b57b171f2dff926f02ddf39847430415d87b25",
+  "expected_count": 12,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "messages-1_059__01-single-retake-focused-44-a.wav",
+      "text": "Internal ng input",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-1",
+      "route_ids": [
+        "messages-1_059"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "c096cd13b14e64b7b205782e75258815bcba702ec02bf007fd1921e90d471126",
+      "bytes": 91724,
+      "metrics": {
+        "duration_seconds": 1.91,
+        "active_span_seconds": 1.58,
+        "active_seconds": 1.42,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 0.68,
+            "duration": 0.08
+          },
+          {
+            "start": 1.28,
+            "duration": 0.04
+          },
+          {
+            "start": 1.48,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -4.3001,
+        "rms_dbfs": -17.5379,
+        "speech_span_rms_dbfs": -16.7142,
+        "activity_threshold_dbfs": -39.4435,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 143.9,
+          "median": 210.53,
+          "p90": 246.97,
+          "p90_p10_semitones": 9.35,
+          "frames": 45,
+          "contour_approx": [
+            [
+              0.1,
+              210.53
+            ],
+            [
+              0.12,
+              216.22
+            ],
+            [
+              0.14,
+              216.22
+            ],
+            [
+              0.16,
+              216.22
+            ],
+            [
+              0.18,
+              222.22
+            ],
+            [
+              0.2,
+              222.22
+            ],
+            [
+              0.22,
+              222.22
+            ],
+            [
+              0.24,
+              222.22
+            ],
+            [
+              0.36,
+              250.0
+            ],
+            [
+              0.38,
+              250.0
+            ],
+            [
+              0.4,
+              250.0
+            ],
+            [
+              0.42,
+              242.42
+            ],
+            [
+              0.44,
+              242.42
+            ],
+            [
+              0.46,
+              242.42
+            ],
+            [
+              0.48,
+              235.29
+            ],
+            [
+              0.5,
+              242.42
+            ],
+            [
+              0.52,
+              235.29
+            ],
+            [
+              0.54,
+              235.29
+            ],
+            [
+              0.56,
+              228.57
+            ],
+            [
+              0.58,
+              222.22
+            ],
+            [
+              0.6,
+              210.53
+            ],
+            [
+              0.78,
+              181.82
+            ],
+            [
+              0.8,
+              177.78
+            ],
+            [
+              0.82,
+              177.78
+            ],
+            [
+              0.84,
+              177.78
+            ],
+            [
+              0.86,
+              177.78
+            ],
+            [
+              0.88,
+              181.82
+            ],
+            [
+              0.9,
+              181.82
+            ],
+            [
+              0.92,
+              181.82
+            ],
+            [
+              0.94,
+              181.82
+            ],
+            [
+              0.96,
+              177.78
+            ],
+            [
+              0.98,
+              173.91
+            ],
+            [
+              1.08,
+              160.0
+            ],
+            [
+              1.1,
+              160.0
+            ],
+            [
+              1.12,
+              160.0
+            ],
+            [
+              1.14,
+              160.0
+            ],
+            [
+              1.16,
+              150.94
+            ],
+            [
+              1.18,
+              145.45
+            ],
+            [
+              1.2,
+              142.86
+            ],
+            [
+              1.34,
+              135.59
+            ],
+            [
+              1.36,
+              131.15
+            ],
+            [
+              1.38,
+              125.0
+            ],
+            [
+              1.4,
+              250.0
+            ],
+            [
+              1.42,
+              250.0
+            ],
+            [
+              1.44,
+              123.08
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6338028169014085,
+        "approx_words_per_second": 1.899
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "internal",
+            "ng",
+            "input"
+          ],
+          "asr_tokens": [
+            "internal",
+            "ng",
+            "input"
+          ],
+          "differences": [],
+          "transcript": "internal NG input.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6072169712611607,
+              "no_speech_prob": 0.059184953570365906
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "internal",
+            "ng",
+            "input"
+          ],
+          "asr_tokens": [
+            "internal",
+            "energy",
+            "input"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ng",
+              "asr": "energy",
+              "pos": 1
+            }
+          ],
+          "transcript": "internal energy input",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.72,
+              "start": 0.09,
+              "word": "internal"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.29,
+              "start": 0.75,
+              "word": "energy"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.8,
+              "start": 1.29,
+              "word": "input"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-1_059__01-single-retake-focused-44-b.wav",
+      "text": "Internal ng input",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-1",
+      "route_ids": [
+        "messages-1_059"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "3b6270898b1618d8919a1a2c7772855a5b5491484fac9e14b77711e0ee984f97",
+      "bytes": 100364,
+      "metrics": {
+        "duration_seconds": 2.09,
+        "active_span_seconds": 1.8,
+        "active_seconds": 1.58,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 0.82,
+            "duration": 0.1
+          },
+          {
+            "start": 1.48,
+            "duration": 0.08
+          },
+          {
+            "start": 0.32,
+            "duration": 0.02
+          },
+          {
+            "start": 1.72,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.11,
+        "rms_dbfs": -15.9705,
+        "speech_span_rms_dbfs": -15.3219,
+        "activity_threshold_dbfs": -39.0273,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 186.05,
+          "median": 222.22,
+          "p90": 275.86,
+          "p90_p10_semitones": 6.82,
+          "frames": 52,
+          "contour_approx": [
+            [
+              0.1,
+              216.22
+            ],
+            [
+              0.12,
+              228.57
+            ],
+            [
+              0.14,
+              235.29
+            ],
+            [
+              0.16,
+              250.0
+            ],
+            [
+              0.18,
+              258.06
+            ],
+            [
+              0.2,
+              275.86
+            ],
+            [
+              0.22,
+              296.3
+            ],
+            [
+              0.24,
+              320.0
+            ],
+            [
+              0.26,
+              333.33
+            ],
+            [
+              0.28,
+              333.33
+            ],
+            [
+              0.3,
+              333.33
+            ],
+            [
+              0.42,
+              275.86
+            ],
+            [
+              0.44,
+              266.67
+            ],
+            [
+              0.48,
+              242.42
+            ],
+            [
+              0.5,
+              235.29
+            ],
+            [
+              0.52,
+              235.29
+            ],
+            [
+              0.54,
+              228.57
+            ],
+            [
+              0.56,
+              235.29
+            ],
+            [
+              0.58,
+              228.57
+            ],
+            [
+              0.6,
+              228.57
+            ],
+            [
+              0.62,
+              222.22
+            ],
+            [
+              0.64,
+              222.22
+            ],
+            [
+              0.66,
+              222.22
+            ],
+            [
+              0.68,
+              222.22
+            ],
+            [
+              0.7,
+              222.22
+            ],
+            [
+              0.72,
+              222.22
+            ],
+            [
+              0.74,
+              222.22
+            ],
+            [
+              0.94,
+              190.48
+            ],
+            [
+              0.96,
+              195.12
+            ],
+            [
+              0.98,
+              200.0
+            ],
+            [
+              1.0,
+              210.53
+            ],
+            [
+              1.02,
+              222.22
+            ],
+            [
+              1.04,
+              222.22
+            ],
+            [
+              1.06,
+              222.22
+            ],
+            [
+              1.08,
+              222.22
+            ],
+            [
+              1.1,
+              222.22
+            ],
+            [
+              1.12,
+              216.22
+            ],
+            [
+              1.14,
+              210.53
+            ],
+            [
+              1.24,
+              186.05
+            ],
+            [
+              1.26,
+              186.05
+            ],
+            [
+              1.28,
+              186.05
+            ],
+            [
+              1.3,
+              186.05
+            ],
+            [
+              1.32,
+              186.05
+            ],
+            [
+              1.34,
+              186.05
+            ],
+            [
+              1.36,
+              200.0
+            ],
+            [
+              1.38,
+              200.0
+            ],
+            [
+              1.4,
+              190.48
+            ],
+            [
+              1.42,
+              190.48
+            ],
+            [
+              1.62,
+              153.85
+            ],
+            [
+              1.64,
+              150.94
+            ],
+            [
+              1.66,
+              145.45
+            ],
+            [
+              1.68,
+              140.35
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6582278481012658,
+        "approx_words_per_second": 1.667
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "internal",
+            "ng",
+            "input"
+          ],
+          "asr_tokens": [
+            "internal",
+            "ng",
+            "input"
+          ],
+          "differences": [],
+          "transcript": "internal NG input.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.510043808392116,
+              "no_speech_prob": 0.023430509492754936
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "internal",
+            "ng",
+            "input"
+          ],
+          "asr_tokens": [
+            "internal",
+            "injury",
+            "input"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "ng",
+              "asr": "injury",
+              "pos": 1
+            }
+          ],
+          "transcript": "internal injury input",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.84,
+              "start": 0.09,
+              "word": "internal"
+            },
+            {
+              "conf": 0.654624,
+              "end": 1.5,
+              "start": 0.9,
+              "word": "injury"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.01,
+              "start": 1.53,
+              "word": "input"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-3_022__01-single-retake-focused-44-a.wav",
+      "text": "Do you want to try some more, or go look for Naomi Livesay?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_022"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "7046c529a86bd4e035bd0f27f6ee4f9adfc9e705f87c63bff3b3b02a7e9c2df2",
+      "bytes": 159884,
+      "metrics": {
+        "duration_seconds": 3.33,
+        "active_span_seconds": 3.0,
+        "active_seconds": 2.68,
+        "lead_seconds": 0.16,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.12,
+        "interior_silences": [
+          {
+            "start": 0.6,
+            "duration": 0.12
+          },
+          {
+            "start": 2.22,
+            "duration": 0.08
+          },
+          {
+            "start": 1.9,
+            "duration": 0.04
+          },
+          {
+            "start": 2.88,
+            "duration": 0.04
+          },
+          {
+            "start": 1.54,
+            "duration": 0.02
+          },
+          {
+            "start": 2.18,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.7515,
+        "rms_dbfs": -17.3121,
+        "speech_span_rms_dbfs": -16.8591,
+        "activity_threshold_dbfs": -36.9539,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 153.85,
+          "median": 195.12,
+          "p90": 275.86,
+          "p90_p10_semitones": 10.11,
+          "frames": 92,
+          "contour_approx": [
+            [
+              0.18,
+              216.22
+            ],
+            [
+              0.2,
+              216.22
+            ],
+            [
+              0.22,
+              216.22
+            ],
+            [
+              0.24,
+              228.57
+            ],
+            [
+              0.26,
+              242.42
+            ],
+            [
+              0.28,
+              250.0
+            ],
+            [
+              0.3,
+              250.0
+            ],
+            [
+              0.32,
+              258.06
+            ],
+            [
+              0.34,
+              258.06
+            ],
+            [
+              0.36,
+              258.06
+            ],
+            [
+              0.38,
+              266.67
+            ],
+            [
+              0.4,
+              266.67
+            ],
+            [
+              0.42,
+              266.67
+            ],
+            [
+              0.44,
+              275.86
+            ],
+            [
+              0.46,
+              275.86
+            ],
+            [
+              0.48,
+              275.86
+            ],
+            [
+              0.5,
+              266.67
+            ],
+            [
+              0.52,
+              258.06
+            ],
+            [
+              0.54,
+              250.0
+            ],
+            [
+              0.56,
+              242.42
+            ],
+            [
+              0.82,
+              205.13
+            ],
+            [
+              0.84,
+              205.13
+            ],
+            [
+              0.86,
+              210.53
+            ],
+            [
+              0.88,
+              216.22
+            ],
+            [
+              0.9,
+              216.22
+            ],
+            [
+              1.04,
+              216.22
+            ],
+            [
+              1.06,
+              205.13
+            ],
+            [
+              1.08,
+              200.0
+            ],
+            [
+              1.1,
+              190.48
+            ],
+            [
+              1.12,
+              186.05
+            ],
+            [
+              1.14,
+              177.78
+            ],
+            [
+              1.16,
+              170.21
+            ],
+            [
+              1.18,
+              173.91
+            ],
+            [
+              1.2,
+              177.78
+            ],
+            [
+              1.22,
+              190.48
+            ],
+            [
+              1.24,
+              210.53
+            ],
+            [
+              1.26,
+              228.57
+            ],
+            [
+              1.3,
+              266.67
+            ],
+            [
+              1.32,
+              285.71
+            ],
+            [
+              1.34,
+              296.3
+            ],
+            [
+              1.36,
+              307.69
+            ],
+            [
+              1.38,
+              320.0
+            ],
+            [
+              1.4,
+              320.0
+            ],
+            [
+              1.42,
+              333.33
+            ],
+            [
+              1.44,
+              333.33
+            ],
+            [
+              1.46,
+              333.33
+            ],
+            [
+              1.62,
+              195.12
+            ],
+            [
+              1.64,
+              195.12
+            ],
+            [
+              1.66,
+              190.48
+            ],
+            [
+              1.68,
+              190.48
+            ],
+            [
+              1.7,
+              190.48
+            ],
+            [
+              1.72,
+              190.48
+            ],
+            [
+              1.74,
+              186.05
+            ],
+            [
+              1.76,
+              186.05
+            ],
+            [
+              1.78,
+              186.05
+            ],
+            [
+              1.8,
+              186.05
+            ],
+            [
+              1.82,
+              181.82
+            ],
+            [
+              1.84,
+              181.82
+            ],
+            [
+              1.86,
+              88.89
+            ],
+            [
+              1.96,
+              186.05
+            ],
+            [
+              1.98,
+              181.82
+            ],
+            [
+              2.0,
+              186.05
+            ],
+            [
+              2.02,
+              190.48
+            ],
+            [
+              2.04,
+              195.12
+            ],
+            [
+              2.06,
+              200.0
+            ],
+            [
+              2.08,
+              200.0
+            ],
+            [
+              2.1,
+              200.0
+            ],
+            [
+              2.12,
+              195.12
+            ],
+            [
+              2.14,
+              195.12
+            ],
+            [
+              2.16,
+              195.12
+            ],
+            [
+              2.34,
+              177.78
+            ],
+            [
+              2.36,
+              173.91
+            ],
+            [
+              2.38,
+              166.67
+            ],
+            [
+              2.4,
+              166.67
+            ],
+            [
+              2.42,
+              163.27
+            ],
+            [
+              2.44,
+              163.27
+            ],
+            [
+              2.46,
+              160.0
+            ],
+            [
+              2.48,
+              160.0
+            ],
+            [
+              2.5,
+              160.0
+            ],
+            [
+              2.52,
+              156.86
+            ],
+            [
+              2.54,
+              153.85
+            ],
+            [
+              2.56,
+              153.85
+            ],
+            [
+              2.58,
+              153.85
+            ],
+            [
+              2.6,
+              153.85
+            ],
+            [
+              2.62,
+              153.85
+            ],
+            [
+              2.64,
+              150.94
+            ],
+            [
+              2.66,
+              148.15
+            ],
+            [
+              2.68,
+              145.45
+            ],
+            [
+              2.7,
+              140.35
+            ],
+            [
+              2.72,
+              135.59
+            ],
+            [
+              2.74,
+              135.59
+            ],
+            [
+              3.14,
+              148.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6865671641791045,
+        "approx_words_per_second": 4.333
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1538,
+          "expected_tokens": [
+            "do",
+            "you",
+            "want",
+            "to",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "do",
+            "you",
+            "want",
+            "to",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "live",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "live",
+              "pos": 12
+            },
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "say",
+              "pos": 12
+            }
+          ],
+          "transcript": "Do you want to try some more or go look for Naomi Live Say?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2800000000000002,
+              "avg_logprob": -0.41238674852583146,
+              "no_speech_prob": 0.0012297567445784807
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 4,
+          "similarity": 0.6923,
+          "word_error_rate": 0.3077,
+          "expected_tokens": [
+            "do",
+            "you",
+            "want",
+            "to",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "do",
+            "you",
+            "wanna",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "life",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "want",
+              "asr": null,
+              "pos": 2
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "wanna",
+              "pos": 3
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "life",
+              "pos": 12
+            },
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "say",
+              "pos": 12
+            }
+          ],
+          "transcript": "do you wanna try some more or go look for naomi life say",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.24,
+              "start": 0.09,
+              "word": "do"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.346684,
+              "start": 0.24,
+              "word": "you"
+            },
+            {
+              "conf": 0.55612,
+              "end": 0.6,
+              "start": 0.36,
+              "word": "wanna"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.96,
+              "start": 0.69,
+              "word": "try"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.142527,
+              "start": 0.96,
+              "word": "some"
+            },
+            {
+              "conf": 0.878944,
+              "end": 1.56,
+              "start": 1.142527,
+              "word": "more"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.89,
+              "start": 1.56,
+              "word": "or"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.07,
+              "start": 1.92,
+              "word": "go"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.25,
+              "start": 2.07,
+              "word": "look"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.37,
+              "start": 2.25,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.73,
+              "start": 2.37,
+              "word": "naomi"
+            },
+            {
+              "conf": 0.839049,
+              "end": 2.94,
+              "start": 2.73,
+              "word": "life"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.21,
+              "start": 2.94,
+              "word": "say"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-3_022__01-single-retake-focused-44-b.wav",
+      "text": "Do you want to try some more, or go look for Naomi Livesay?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_022"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "90209c7170039b98fe87358fbd225a781212226ae0610aa7d5891a59a5bb3ffe",
+      "bytes": 182444,
+      "metrics": {
+        "duration_seconds": 3.8,
+        "active_span_seconds": 3.56,
+        "active_seconds": 3.14,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.14,
+        "longest_interior_silence_seconds": 0.2,
+        "interior_silences": [
+          {
+            "start": 1.96,
+            "duration": 0.2
+          },
+          {
+            "start": 1.4,
+            "duration": 0.06
+          },
+          {
+            "start": 0.3,
+            "duration": 0.04
+          },
+          {
+            "start": 0.5,
+            "duration": 0.04
+          },
+          {
+            "start": 2.52,
+            "duration": 0.04
+          },
+          {
+            "start": 2.44,
+            "duration": 0.02
+          },
+          {
+            "start": 2.48,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.0512,
+        "rms_dbfs": -16.7463,
+        "speech_span_rms_dbfs": -16.463,
+        "activity_threshold_dbfs": -37.3732,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 155.05,
+          "median": 181.82,
+          "p90": 256.97,
+          "p90_p10_semitones": 8.75,
+          "frames": 95,
+          "contour_approx": [
+            [
+              0.12,
+              190.48
+            ],
+            [
+              0.14,
+              181.82
+            ],
+            [
+              0.16,
+              177.78
+            ],
+            [
+              0.18,
+              190.48
+            ],
+            [
+              0.22,
+              266.67
+            ],
+            [
+              0.24,
+              296.3
+            ],
+            [
+              0.26,
+              307.69
+            ],
+            [
+              0.28,
+              333.33
+            ],
+            [
+              0.34,
+              444.44
+            ],
+            [
+              0.36,
+              444.44
+            ],
+            [
+              0.38,
+              444.44
+            ],
+            [
+              0.62,
+              228.57
+            ],
+            [
+              0.64,
+              222.22
+            ],
+            [
+              0.66,
+              222.22
+            ],
+            [
+              0.68,
+              222.22
+            ],
+            [
+              0.7,
+              235.29
+            ],
+            [
+              0.72,
+              242.42
+            ],
+            [
+              0.88,
+              210.53
+            ],
+            [
+              0.9,
+              195.12
+            ],
+            [
+              0.92,
+              186.05
+            ],
+            [
+              0.94,
+              177.78
+            ],
+            [
+              0.96,
+              166.67
+            ],
+            [
+              0.98,
+              163.27
+            ],
+            [
+              1.0,
+              160.0
+            ],
+            [
+              1.04,
+              140.35
+            ],
+            [
+              1.06,
+              133.33
+            ],
+            [
+              1.08,
+              133.33
+            ],
+            [
+              1.1,
+              137.93
+            ],
+            [
+              1.12,
+              142.86
+            ],
+            [
+              1.28,
+              363.64
+            ],
+            [
+              1.3,
+              380.95
+            ],
+            [
+              1.32,
+              363.64
+            ],
+            [
+              1.52,
+              186.05
+            ],
+            [
+              1.54,
+              186.05
+            ],
+            [
+              1.56,
+              186.05
+            ],
+            [
+              1.58,
+              181.82
+            ],
+            [
+              1.6,
+              181.82
+            ],
+            [
+              1.62,
+              177.78
+            ],
+            [
+              1.64,
+              177.78
+            ],
+            [
+              1.66,
+              177.78
+            ],
+            [
+              1.68,
+              177.78
+            ],
+            [
+              1.7,
+              177.78
+            ],
+            [
+              1.72,
+              177.78
+            ],
+            [
+              1.74,
+              177.78
+            ],
+            [
+              1.76,
+              177.78
+            ],
+            [
+              1.78,
+              177.78
+            ],
+            [
+              1.8,
+              173.91
+            ],
+            [
+              1.82,
+              173.91
+            ],
+            [
+              1.84,
+              170.21
+            ],
+            [
+              2.18,
+              190.48
+            ],
+            [
+              2.2,
+              190.48
+            ],
+            [
+              2.22,
+              195.12
+            ],
+            [
+              2.24,
+              200.0
+            ],
+            [
+              2.26,
+              205.13
+            ],
+            [
+              2.28,
+              210.53
+            ],
+            [
+              2.3,
+              216.22
+            ],
+            [
+              2.32,
+              222.22
+            ],
+            [
+              2.34,
+              235.29
+            ],
+            [
+              2.36,
+              235.29
+            ],
+            [
+              2.38,
+              228.57
+            ],
+            [
+              2.4,
+              222.22
+            ],
+            [
+              2.58,
+              195.12
+            ],
+            [
+              2.6,
+              190.48
+            ],
+            [
+              2.62,
+              186.05
+            ],
+            [
+              2.64,
+              181.82
+            ],
+            [
+              2.66,
+              181.82
+            ],
+            [
+              2.68,
+              177.78
+            ],
+            [
+              2.7,
+              181.82
+            ],
+            [
+              2.72,
+              177.78
+            ],
+            [
+              2.74,
+              177.78
+            ],
+            [
+              2.76,
+              177.78
+            ],
+            [
+              2.78,
+              173.91
+            ],
+            [
+              2.8,
+              173.91
+            ],
+            [
+              2.82,
+              173.91
+            ],
+            [
+              2.84,
+              170.21
+            ],
+            [
+              2.86,
+              170.21
+            ],
+            [
+              2.88,
+              166.67
+            ],
+            [
+              2.9,
+              166.67
+            ],
+            [
+              2.92,
+              166.67
+            ],
+            [
+              2.94,
+              166.67
+            ],
+            [
+              2.96,
+              163.27
+            ],
+            [
+              2.98,
+              160.0
+            ],
+            [
+              3.0,
+              156.86
+            ],
+            [
+              3.02,
+              153.85
+            ],
+            [
+              3.04,
+              150.94
+            ],
+            [
+              3.06,
+              148.15
+            ],
+            [
+              3.08,
+              153.85
+            ],
+            [
+              3.1,
+              153.85
+            ],
+            [
+              3.12,
+              156.86
+            ],
+            [
+              3.14,
+              166.67
+            ],
+            [
+              3.16,
+              170.21
+            ],
+            [
+              3.18,
+              173.91
+            ],
+            [
+              3.24,
+              190.48
+            ],
+            [
+              3.26,
+              195.12
+            ],
+            [
+              3.28,
+              190.48
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6050955414012739,
+        "approx_words_per_second": 3.652
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1538,
+          "expected_tokens": [
+            "do",
+            "you",
+            "want",
+            "to",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "do",
+            "you",
+            "want",
+            "to",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "live",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "live",
+              "pos": 12
+            },
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "say",
+              "pos": 12
+            }
+          ],
+          "transcript": "Do you want to try some more or go look for Naomi Live Say?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.7600000000000002,
+              "avg_logprob": -0.332587793469429,
+              "no_speech_prob": 0.001706025912426412
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8571,
+          "word_error_rate": 0.1538,
+          "expected_tokens": [
+            "do",
+            "you",
+            "want",
+            "to",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "do",
+            "you",
+            "want",
+            "to",
+            "try",
+            "some",
+            "more",
+            "or",
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "life",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "life",
+              "pos": 12
+            },
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "say",
+              "pos": 12
+            }
+          ],
+          "transcript": "do you want to try some more or go look for naomi life say",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.18,
+              "start": 0.06,
+              "word": "do"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.33,
+              "start": 0.18,
+              "word": "you"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.48,
+              "start": 0.33,
+              "word": "want"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.54,
+              "start": 0.48,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.78,
+              "start": 0.54,
+              "word": "try"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.99,
+              "start": 0.78,
+              "word": "some"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 0.99,
+              "word": "more"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.98,
+              "start": 1.44,
+              "word": "or"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.31,
+              "start": 2.1,
+              "word": "go"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.52,
+              "start": 2.31,
+              "word": "look"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.7,
+              "start": 2.52,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.09,
+              "start": 2.7,
+              "word": "naomi"
+            },
+            {
+              "conf": 0.620004,
+              "end": 3.39,
+              "start": 3.09,
+              "word": "life"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.69,
+              "start": 3.39,
+              "word": "say"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-3_023__01-single-retake-focused-44-a.wav",
+      "text": "Go look for Naomi Livesay",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_023"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "85a2c2341da635b60414550d9d1b198287db0810cc9f36f0e3e601f99714db7d",
+      "bytes": 89804,
+      "metrics": {
+        "duration_seconds": 1.87,
+        "active_span_seconds": 1.6,
+        "active_seconds": 1.58,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.17,
+        "longest_interior_silence_seconds": 0.02,
+        "interior_silences": [
+          {
+            "start": 1.62,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.1511,
+        "rms_dbfs": -16.1326,
+        "speech_span_rms_dbfs": -15.4554,
+        "activity_threshold_dbfs": -37.7057,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 150.94,
+          "median": 195.12,
+          "p90": 274.94,
+          "p90_p10_semitones": 10.38,
+          "frames": 52,
+          "contour_approx": [
+            [
+              0.1,
+              222.22
+            ],
+            [
+              0.12,
+              216.22
+            ],
+            [
+              0.14,
+              216.22
+            ],
+            [
+              0.16,
+              216.22
+            ],
+            [
+              0.18,
+              216.22
+            ],
+            [
+              0.2,
+              216.22
+            ],
+            [
+              0.22,
+              228.57
+            ],
+            [
+              0.24,
+              250.0
+            ],
+            [
+              0.26,
+              266.67
+            ],
+            [
+              0.28,
+              275.86
+            ],
+            [
+              0.3,
+              285.71
+            ],
+            [
+              0.32,
+              285.71
+            ],
+            [
+              0.48,
+              296.3
+            ],
+            [
+              0.5,
+              285.71
+            ],
+            [
+              0.52,
+              275.86
+            ],
+            [
+              0.54,
+              266.67
+            ],
+            [
+              0.56,
+              250.0
+            ],
+            [
+              0.58,
+              235.29
+            ],
+            [
+              0.6,
+              222.22
+            ],
+            [
+              0.62,
+              210.53
+            ],
+            [
+              0.64,
+              200.0
+            ],
+            [
+              0.66,
+              195.12
+            ],
+            [
+              0.68,
+              195.12
+            ],
+            [
+              0.7,
+              190.48
+            ],
+            [
+              0.72,
+              190.48
+            ],
+            [
+              0.74,
+              186.05
+            ],
+            [
+              0.76,
+              186.05
+            ],
+            [
+              0.78,
+              186.05
+            ],
+            [
+              0.8,
+              186.05
+            ],
+            [
+              0.82,
+              186.05
+            ],
+            [
+              0.84,
+              186.05
+            ],
+            [
+              0.86,
+              190.48
+            ],
+            [
+              0.88,
+              190.48
+            ],
+            [
+              0.9,
+              200.0
+            ],
+            [
+              0.92,
+              200.0
+            ],
+            [
+              0.94,
+              200.0
+            ],
+            [
+              0.96,
+              195.12
+            ],
+            [
+              0.98,
+              195.12
+            ],
+            [
+              1.0,
+              190.48
+            ],
+            [
+              1.02,
+              186.05
+            ],
+            [
+              1.04,
+              177.78
+            ],
+            [
+              1.06,
+              166.67
+            ],
+            [
+              1.08,
+              160.0
+            ],
+            [
+              1.1,
+              160.0
+            ],
+            [
+              1.16,
+              150.94
+            ],
+            [
+              1.18,
+              150.94
+            ],
+            [
+              1.2,
+              150.94
+            ],
+            [
+              1.22,
+              150.94
+            ],
+            [
+              1.28,
+              156.86
+            ],
+            [
+              1.3,
+              150.94
+            ],
+            [
+              1.32,
+              142.86
+            ],
+            [
+              1.66,
+              140.35
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6582278481012658,
+        "approx_words_per_second": 3.125
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "differences": [],
+          "transcript": "Go look for Naomi Livesay.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5202271521091462,
+              "no_speech_prob": 0.002481295960023999
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.6667,
+          "word_error_rate": 0.4,
+          "expected_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "live",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "live",
+              "pos": 4
+            },
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "say",
+              "pos": 4
+            }
+          ],
+          "transcript": "go look for naomi live say",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.24,
+              "start": 0.06,
+              "word": "go"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.42,
+              "start": 0.24,
+              "word": "look"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.6,
+              "start": 0.42,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.08,
+              "start": 0.6,
+              "word": "naomi"
+            },
+            {
+              "conf": 0.860479,
+              "end": 1.41,
+              "start": 1.08,
+              "word": "live"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.74,
+              "start": 1.41,
+              "word": "say"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-3_023__01-single-retake-focused-44-b.wav",
+      "text": "Go look for Naomi Livesay",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_023"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "0b31029457fb422943a31385df27987f195c9fa394d745f0de37fd8d695bc214",
+      "bytes": 123404,
+      "metrics": {
+        "duration_seconds": 2.57,
+        "active_span_seconds": 2.14,
+        "active_seconds": 1.96,
+        "lead_seconds": 0.22,
+        "tail_seconds": 0.21,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 0.68,
+            "duration": 0.08
+          },
+          {
+            "start": 0.6,
+            "duration": 0.04
+          },
+          {
+            "start": 1.96,
+            "duration": 0.04
+          },
+          {
+            "start": 2.32,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.9181,
+        "rms_dbfs": -15.5136,
+        "speech_span_rms_dbfs": -14.7185,
+        "activity_threshold_dbfs": -36.7317,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 152.39,
+          "median": 213.37,
+          "p90": 347.83,
+          "p90_p10_semitones": 14.29,
+          "frames": 76,
+          "contour_approx": [
+            [
+              0.24,
+              235.29
+            ],
+            [
+              0.26,
+              242.42
+            ],
+            [
+              0.28,
+              242.42
+            ],
+            [
+              0.3,
+              250.0
+            ],
+            [
+              0.32,
+              266.67
+            ],
+            [
+              0.34,
+              285.71
+            ],
+            [
+              0.36,
+              307.69
+            ],
+            [
+              0.38,
+              320.0
+            ],
+            [
+              0.4,
+              347.83
+            ],
+            [
+              0.42,
+              347.83
+            ],
+            [
+              0.44,
+              347.83
+            ],
+            [
+              0.46,
+              347.83
+            ],
+            [
+              0.48,
+              347.83
+            ],
+            [
+              0.5,
+              363.64
+            ],
+            [
+              0.52,
+              363.64
+            ],
+            [
+              0.54,
+              380.95
+            ],
+            [
+              0.56,
+              380.95
+            ],
+            [
+              0.58,
+              363.64
+            ],
+            [
+              0.78,
+              307.69
+            ],
+            [
+              0.8,
+              307.69
+            ],
+            [
+              0.82,
+              307.69
+            ],
+            [
+              0.84,
+              296.3
+            ],
+            [
+              0.86,
+              285.71
+            ],
+            [
+              0.88,
+              266.67
+            ],
+            [
+              0.9,
+              250.0
+            ],
+            [
+              0.92,
+              242.42
+            ],
+            [
+              0.94,
+              235.29
+            ],
+            [
+              0.96,
+              222.22
+            ],
+            [
+              0.98,
+              205.13
+            ],
+            [
+              1.0,
+              190.48
+            ],
+            [
+              1.02,
+              190.48
+            ],
+            [
+              1.04,
+              186.05
+            ],
+            [
+              1.06,
+              186.05
+            ],
+            [
+              1.08,
+              186.05
+            ],
+            [
+              1.1,
+              181.82
+            ],
+            [
+              1.12,
+              181.82
+            ],
+            [
+              1.14,
+              177.78
+            ],
+            [
+              1.16,
+              177.78
+            ],
+            [
+              1.18,
+              177.78
+            ],
+            [
+              1.2,
+              173.91
+            ],
+            [
+              1.22,
+              170.21
+            ],
+            [
+              1.24,
+              170.21
+            ],
+            [
+              1.26,
+              170.21
+            ],
+            [
+              1.28,
+              177.78
+            ],
+            [
+              1.3,
+              186.05
+            ],
+            [
+              1.32,
+              195.12
+            ],
+            [
+              1.34,
+              200.0
+            ],
+            [
+              1.36,
+              205.13
+            ],
+            [
+              1.38,
+              210.53
+            ],
+            [
+              1.4,
+              216.22
+            ],
+            [
+              1.42,
+              222.22
+            ],
+            [
+              1.44,
+              228.57
+            ],
+            [
+              1.46,
+              228.57
+            ],
+            [
+              1.48,
+              222.22
+            ],
+            [
+              1.5,
+              228.57
+            ],
+            [
+              1.52,
+              228.57
+            ],
+            [
+              1.54,
+              228.57
+            ],
+            [
+              1.56,
+              222.22
+            ],
+            [
+              1.58,
+              216.22
+            ],
+            [
+              1.6,
+              210.53
+            ],
+            [
+              1.62,
+              195.12
+            ],
+            [
+              1.64,
+              190.48
+            ],
+            [
+              1.66,
+              186.05
+            ],
+            [
+              1.68,
+              170.21
+            ],
+            [
+              1.7,
+              156.86
+            ],
+            [
+              1.72,
+              150.94
+            ],
+            [
+              1.74,
+              150.94
+            ],
+            [
+              1.8,
+              148.15
+            ],
+            [
+              1.82,
+              145.45
+            ],
+            [
+              1.84,
+              148.15
+            ],
+            [
+              1.86,
+              150.94
+            ],
+            [
+              1.88,
+              153.85
+            ],
+            [
+              1.9,
+              153.85
+            ],
+            [
+              1.92,
+              153.85
+            ],
+            [
+              2.02,
+              140.35
+            ],
+            [
+              2.04,
+              137.93
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7755102040816326,
+        "approx_words_per_second": 2.336
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8,
+          "word_error_rate": 0.2,
+          "expected_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livease"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "livease",
+              "pos": 4
+            }
+          ],
+          "transcript": "Go look for Naomi Livease.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.4,
+              "avg_logprob": -0.6171798348426819,
+              "no_speech_prob": 0.011671127751469612
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.5714,
+          "word_error_rate": 0.6,
+          "expected_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "livesay"
+          ],
+          "asr_tokens": [
+            "go",
+            "look",
+            "for",
+            "naomi",
+            "live",
+            "or",
+            "say"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "live",
+              "pos": 4
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "or",
+              "pos": 4
+            },
+            {
+              "kind": "substitute",
+              "expected": "livesay",
+              "asr": "say",
+              "pos": 4
+            }
+          ],
+          "transcript": "go look for naomi live or say",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.45,
+              "start": 0.15,
+              "word": "go"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.69,
+              "start": 0.45,
+              "word": "look"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.9,
+              "start": 0.69,
+              "word": "for"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.65,
+              "start": 0.9,
+              "word": "naomi"
+            },
+            {
+              "conf": 0.913887,
+              "end": 2.04,
+              "start": 1.65,
+              "word": "live"
+            },
+            {
+              "conf": 0.481088,
+              "end": 2.098391,
+              "start": 2.04,
+              "word": "or"
+            },
+            {
+              "conf": 0.923556,
+              "end": 2.46,
+              "start": 2.098391,
+              "word": "say"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-3_061__02-single-retake-focused-44-a.wav",
+      "text": "Want to hear about me again?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_061"
+      ],
+      "flags": [],
+      "sha256": "e81f28795683588497891daa3204343ee44bf3b27502eacb3bedaf65a965cf79",
+      "bytes": 91724,
+      "metrics": {
+        "duration_seconds": 1.91,
+        "active_span_seconds": 1.62,
+        "active_seconds": 1.52,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.19,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 0.54,
+            "duration": 0.1
+          }
+        ],
+        "peak_dbfs": -2.5189,
+        "rms_dbfs": -18.4215,
+        "speech_span_rms_dbfs": -17.7063,
+        "activity_threshold_dbfs": -38.4982,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.27,
+          "median": 172.06,
+          "p90": 238.6,
+          "p90_p10_semitones": 6.57,
+          "frames": 56,
+          "contour_approx": [
+            [
+              0.1,
+              177.78
+            ],
+            [
+              0.12,
+              173.91
+            ],
+            [
+              0.14,
+              170.21
+            ],
+            [
+              0.16,
+              170.21
+            ],
+            [
+              0.18,
+              170.21
+            ],
+            [
+              0.2,
+              166.67
+            ],
+            [
+              0.22,
+              166.67
+            ],
+            [
+              0.24,
+              166.67
+            ],
+            [
+              0.26,
+              166.67
+            ],
+            [
+              0.28,
+              166.67
+            ],
+            [
+              0.3,
+              166.67
+            ],
+            [
+              0.32,
+              170.21
+            ],
+            [
+              0.34,
+              170.21
+            ],
+            [
+              0.36,
+              173.91
+            ],
+            [
+              0.38,
+              177.78
+            ],
+            [
+              0.4,
+              177.78
+            ],
+            [
+              0.42,
+              181.82
+            ],
+            [
+              0.44,
+              181.82
+            ],
+            [
+              0.7,
+              195.12
+            ],
+            [
+              0.72,
+              186.05
+            ],
+            [
+              0.74,
+              177.78
+            ],
+            [
+              0.76,
+              170.21
+            ],
+            [
+              0.78,
+              170.21
+            ],
+            [
+              0.8,
+              166.67
+            ],
+            [
+              0.82,
+              173.91
+            ],
+            [
+              0.84,
+              177.78
+            ],
+            [
+              0.86,
+              177.78
+            ],
+            [
+              0.88,
+              173.91
+            ],
+            [
+              0.9,
+              173.91
+            ],
+            [
+              0.92,
+              170.21
+            ],
+            [
+              0.94,
+              170.21
+            ],
+            [
+              0.96,
+              170.21
+            ],
+            [
+              0.98,
+              170.21
+            ],
+            [
+              1.0,
+              170.21
+            ],
+            [
+              1.1,
+              163.27
+            ],
+            [
+              1.12,
+              163.27
+            ],
+            [
+              1.2,
+              153.85
+            ],
+            [
+              1.22,
+              153.85
+            ],
+            [
+              1.24,
+              156.86
+            ],
+            [
+              1.26,
+              160.0
+            ],
+            [
+              1.28,
+              160.0
+            ],
+            [
+              1.3,
+              163.27
+            ],
+            [
+              1.32,
+              170.21
+            ],
+            [
+              1.34,
+              177.78
+            ],
+            [
+              1.36,
+              190.48
+            ],
+            [
+              1.38,
+              195.12
+            ],
+            [
+              1.4,
+              205.13
+            ],
+            [
+              1.42,
+              210.53
+            ],
+            [
+              1.44,
+              210.53
+            ],
+            [
+              1.46,
+              210.53
+            ],
+            [
+              1.52,
+              266.67
+            ],
+            [
+              1.54,
+              275.86
+            ],
+            [
+              1.62,
+              400.0
+            ],
+            [
+              1.64,
+              421.05
+            ],
+            [
+              1.66,
+              444.44
+            ],
+            [
+              1.68,
+              444.44
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.7368421052631579,
+        "approx_words_per_second": 3.704
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "want",
+            "to",
+            "hear",
+            "about",
+            "me",
+            "again"
+          ],
+          "asr_tokens": [
+            "want",
+            "to",
+            "hear",
+            "about",
+            "me",
+            "again"
+          ],
+          "differences": [],
+          "transcript": "Want to hear about me again?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.2658783674240112,
+              "no_speech_prob": 0.006521427538245916
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "want",
+            "to",
+            "hear",
+            "about",
+            "me",
+            "again"
+          ],
+          "asr_tokens": [
+            "want",
+            "to",
+            "hear",
+            "about",
+            "me",
+            "again"
+          ],
+          "differences": [],
+          "transcript": "want to hear about me again",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.63,
+              "start": 0.12,
+              "word": "want"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.78,
+              "start": 0.63,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.99,
+              "start": 0.78,
+              "word": "hear"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.23,
+              "start": 0.99,
+              "word": "about"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 1.23,
+              "word": "me"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.8,
+              "start": 1.41,
+              "word": "again"
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "messages-4_016__01-single-retake-focused-44-a.wav",
+      "text": "bit 7 chooses the operand; the lower 6 = ALU1 control",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-4",
+      "route_ids": [
+        "messages-4_016"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "79df84f684dc9dda2d72c610367b83765bb1bf49c1524bb281c78aff5637b795",
+      "bytes": 275084,
+      "metrics": {
+        "duration_seconds": 5.73,
+        "active_span_seconds": 5.44,
+        "active_seconds": 4.66,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.19,
+        "longest_interior_silence_seconds": 0.48,
+        "interior_silences": [
+          {
+            "start": 2.04,
+            "duration": 0.48
+          },
+          {
+            "start": 3.52,
+            "duration": 0.08
+          },
+          {
+            "start": 3.28,
+            "duration": 0.06
+          },
+          {
+            "start": 1.54,
+            "duration": 0.04
+          },
+          {
+            "start": 3.7,
+            "duration": 0.04
+          },
+          {
+            "start": 0.16,
+            "duration": 0.02
+          },
+          {
+            "start": 1.36,
+            "duration": 0.02
+          },
+          {
+            "start": 3.76,
+            "duration": 0.02
+          },
+          {
+            "start": 5.02,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.8293,
+        "rms_dbfs": -16.9019,
+        "speech_span_rms_dbfs": -16.6765,
+        "activity_threshold_dbfs": -37.6625,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 134.01,
+          "median": 177.78,
+          "p90": 255.65,
+          "p90_p10_semitones": 11.18,
+          "frames": 114,
+          "contour_approx": [
+            [
+              0.1,
+              205.13
+            ],
+            [
+              0.12,
+              195.12
+            ],
+            [
+              0.14,
+              186.05
+            ],
+            [
+              0.16,
+              250.0
+            ],
+            [
+              0.18,
+              258.06
+            ],
+            [
+              0.2,
+              266.67
+            ],
+            [
+              0.22,
+              285.71
+            ],
+            [
+              0.24,
+              296.3
+            ],
+            [
+              0.54,
+              205.13
+            ],
+            [
+              0.56,
+              205.13
+            ],
+            [
+              0.58,
+              205.13
+            ],
+            [
+              0.6,
+              205.13
+            ],
+            [
+              0.62,
+              186.05
+            ],
+            [
+              0.64,
+              195.12
+            ],
+            [
+              0.66,
+              200.0
+            ],
+            [
+              0.68,
+              195.12
+            ],
+            [
+              0.7,
+              195.12
+            ],
+            [
+              0.72,
+              195.12
+            ],
+            [
+              0.74,
+              195.12
+            ],
+            [
+              0.76,
+              195.12
+            ],
+            [
+              0.78,
+              195.12
+            ],
+            [
+              0.8,
+              186.05
+            ],
+            [
+              0.92,
+              195.12
+            ],
+            [
+              0.94,
+              190.48
+            ],
+            [
+              0.96,
+              186.05
+            ],
+            [
+              0.98,
+              177.78
+            ],
+            [
+              1.0,
+              173.91
+            ],
+            [
+              1.02,
+              170.21
+            ],
+            [
+              1.1,
+              163.27
+            ],
+            [
+              1.12,
+              160.0
+            ],
+            [
+              1.14,
+              153.85
+            ],
+            [
+              1.24,
+              307.69
+            ],
+            [
+              1.26,
+              307.69
+            ],
+            [
+              1.42,
+              258.06
+            ],
+            [
+              1.74,
+              115.94
+            ],
+            [
+              1.76,
+              115.94
+            ],
+            [
+              1.78,
+              115.94
+            ],
+            [
+              1.8,
+              115.94
+            ],
+            [
+              1.9,
+              153.85
+            ],
+            [
+              1.92,
+              166.67
+            ],
+            [
+              1.94,
+              177.78
+            ],
+            [
+              1.96,
+              186.05
+            ],
+            [
+              2.52,
+              181.82
+            ],
+            [
+              2.54,
+              181.82
+            ],
+            [
+              2.56,
+              177.78
+            ],
+            [
+              2.58,
+              170.21
+            ],
+            [
+              2.6,
+              173.91
+            ],
+            [
+              2.64,
+              190.48
+            ],
+            [
+              2.66,
+              190.48
+            ],
+            [
+              2.68,
+              190.48
+            ],
+            [
+              2.7,
+              190.48
+            ],
+            [
+              2.72,
+              177.78
+            ],
+            [
+              2.74,
+              173.91
+            ],
+            [
+              2.76,
+              170.21
+            ],
+            [
+              2.78,
+              170.21
+            ],
+            [
+              2.8,
+              166.67
+            ],
+            [
+              2.82,
+              166.67
+            ],
+            [
+              2.84,
+              170.21
+            ],
+            [
+              3.08,
+              333.33
+            ],
+            [
+              3.62,
+              205.13
+            ],
+            [
+              3.64,
+              190.48
+            ],
+            [
+              3.66,
+              181.82
+            ],
+            [
+              3.68,
+              163.27
+            ],
+            [
+              3.78,
+              173.91
+            ],
+            [
+              3.8,
+              170.21
+            ],
+            [
+              3.82,
+              170.21
+            ],
+            [
+              3.84,
+              170.21
+            ],
+            [
+              3.86,
+              166.67
+            ],
+            [
+              3.88,
+              160.0
+            ],
+            [
+              3.9,
+              160.0
+            ],
+            [
+              3.92,
+              163.27
+            ],
+            [
+              4.06,
+              195.12
+            ],
+            [
+              4.08,
+              190.48
+            ],
+            [
+              4.1,
+              181.82
+            ],
+            [
+              4.12,
+              181.82
+            ],
+            [
+              4.14,
+              177.78
+            ],
+            [
+              4.16,
+              177.78
+            ],
+            [
+              4.18,
+              177.78
+            ],
+            [
+              4.2,
+              173.91
+            ],
+            [
+              4.22,
+              166.67
+            ],
+            [
+              4.24,
+              163.27
+            ],
+            [
+              4.26,
+              163.27
+            ],
+            [
+              4.28,
+              163.27
+            ],
+            [
+              4.3,
+              163.27
+            ],
+            [
+              4.32,
+              160.0
+            ],
+            [
+              4.34,
+              160.0
+            ],
+            [
+              4.36,
+              160.0
+            ],
+            [
+              4.38,
+              160.0
+            ],
+            [
+              4.4,
+              163.27
+            ],
+            [
+              4.42,
+              163.27
+            ],
+            [
+              4.44,
+              163.27
+            ],
+            [
+              4.46,
+              156.86
+            ],
+            [
+              4.48,
+              307.69
+            ],
+            [
+              4.5,
+              307.69
+            ],
+            [
+              4.52,
+              296.3
+            ],
+            [
+              4.54,
+              275.86
+            ],
+            [
+              4.56,
+              133.33
+            ],
+            [
+              4.58,
+              142.86
+            ],
+            [
+              4.6,
+              148.15
+            ],
+            [
+              4.62,
+              156.86
+            ],
+            [
+              4.64,
+              166.67
+            ],
+            [
+              4.66,
+              177.78
+            ],
+            [
+              4.68,
+              190.48
+            ],
+            [
+              4.7,
+              195.12
+            ],
+            [
+              4.72,
+              200.0
+            ],
+            [
+              4.74,
+              200.0
+            ],
+            [
+              4.9,
+              114.29
+            ],
+            [
+              4.92,
+              112.68
+            ],
+            [
+              4.94,
+              115.94
+            ],
+            [
+              4.96,
+              121.21
+            ],
+            [
+              4.98,
+              123.08
+            ],
+            [
+              5.12,
+              135.59
+            ],
+            [
+              5.14,
+              133.33
+            ],
+            [
+              5.16,
+              131.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4892703862660944,
+        "approx_words_per_second": 2.206
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "bit",
+            "seven",
+            "chooses",
+            "the",
+            "operand",
+            "the",
+            "lower",
+            "six",
+            "equals",
+            "alu",
+            "one",
+            "control"
+          ],
+          "asr_tokens": [
+            "bit",
+            "seven",
+            "chooses",
+            "the",
+            "operand",
+            "the",
+            "lower",
+            "six",
+            "equals",
+            "alu",
+            "one",
+            "control"
+          ],
+          "differences": [],
+          "transcript": "Bit7 chooses the operand, the lower 6 equal ALU1 control.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 5.84,
+              "avg_logprob": -0.3867441039336355,
+              "no_speech_prob": 0.007511686068028212
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 5,
+          "similarity": 0.6154,
+          "word_error_rate": 0.4167,
+          "expected_tokens": [
+            "bit",
+            "seven",
+            "chooses",
+            "the",
+            "operand",
+            "the",
+            "lower",
+            "six",
+            "equals",
+            "alu",
+            "one",
+            "control"
+          ],
+          "asr_tokens": [
+            "bit",
+            "seven",
+            "chooses",
+            "the",
+            "upper",
+            "and",
+            "lower",
+            "six",
+            "equals",
+            "ale",
+            "you",
+            "won",
+            "control"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "operand",
+              "asr": "upper",
+              "pos": 4
+            },
+            {
+              "kind": "substitute",
+              "expected": "the",
+              "asr": "and",
+              "pos": 5
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "ale",
+              "pos": 9
+            },
+            {
+              "kind": "substitute",
+              "expected": "alu",
+              "asr": "you",
+              "pos": 9
+            },
+            {
+              "kind": "substitute",
+              "expected": "one",
+              "asr": "won",
+              "pos": 10
+            }
+          ],
+          "transcript": "bit seven chooses the upper and lower six equal ale you won control",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.36,
+              "start": 0.09,
+              "word": "bit"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.84,
+              "start": 0.36,
+              "word": "seven"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.23,
+              "start": 0.84,
+              "word": "chooses"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.38,
+              "start": 1.23,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.74,
+              "start": 1.38,
+              "word": "upper"
+            },
+            {
+              "conf": 0.752106,
+              "end": 2.1,
+              "start": 1.74,
+              "word": "and"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.88,
+              "start": 2.547768,
+              "word": "lower"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.54,
+              "start": 2.88,
+              "word": "six"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.02,
+              "start": 3.57,
+              "word": "equal"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.35,
+              "start": 4.05,
+              "word": "ale"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.59,
+              "start": 4.35,
+              "word": "you"
+            },
+            {
+              "conf": 0.644352,
+              "end": 5.01,
+              "start": 4.59,
+              "word": "won"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.61,
+              "start": 5.01,
+              "word": "control"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-4_017__01-single-retake-focused-44-a.wav",
+      "text": "bit 12: 0 → control+zeros · 1 → ALU2 on the lower 7",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-4",
+      "route_ids": [
+        "messages-4_017"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "2d1cc6e30c003d2fca384989440f5cdcdb208925b0170a1827cf11e2111e9187",
+      "bytes": 291884,
+      "metrics": {
+        "duration_seconds": 6.08,
+        "active_span_seconds": 5.62,
+        "active_seconds": 4.34,
+        "lead_seconds": 0.22,
+        "tail_seconds": 0.24,
+        "longest_interior_silence_seconds": 0.48,
+        "interior_silences": [
+          {
+            "start": 1.04,
+            "duration": 0.48
+          },
+          {
+            "start": 3.28,
+            "duration": 0.42
+          },
+          {
+            "start": 0.42,
+            "duration": 0.1
+          },
+          {
+            "start": 2.4,
+            "duration": 0.06
+          },
+          {
+            "start": 4.22,
+            "duration": 0.06
+          },
+          {
+            "start": 2.06,
+            "duration": 0.04
+          },
+          {
+            "start": 4.72,
+            "duration": 0.04
+          },
+          {
+            "start": 2.48,
+            "duration": 0.02
+          },
+          {
+            "start": 5.68,
+            "duration": 0.02
+          },
+          {
+            "start": 5.76,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.4914,
+        "rms_dbfs": -17.6081,
+        "speech_span_rms_dbfs": -17.2665,
+        "activity_threshold_dbfs": -38.2259,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 136.53,
+          "median": 177.78,
+          "p90": 222.22,
+          "p90_p10_semitones": 8.43,
+          "frames": 125,
+          "contour_approx": [
+            [
+              0.22,
+              186.05
+            ],
+            [
+              0.24,
+              181.82
+            ],
+            [
+              0.26,
+              170.21
+            ],
+            [
+              0.32,
+              195.12
+            ],
+            [
+              0.38,
+              250.0
+            ],
+            [
+              0.4,
+              258.06
+            ],
+            [
+              0.6,
+              250.0
+            ],
+            [
+              0.62,
+              242.42
+            ],
+            [
+              0.76,
+              135.59
+            ],
+            [
+              0.78,
+              135.59
+            ],
+            [
+              0.8,
+              133.33
+            ],
+            [
+              0.82,
+              133.33
+            ],
+            [
+              0.84,
+              135.59
+            ],
+            [
+              0.86,
+              140.35
+            ],
+            [
+              0.96,
+              200.0
+            ],
+            [
+              0.98,
+              210.53
+            ],
+            [
+              1.0,
+              216.22
+            ],
+            [
+              1.52,
+              170.21
+            ],
+            [
+              1.54,
+              170.21
+            ],
+            [
+              1.56,
+              166.67
+            ],
+            [
+              1.66,
+              181.82
+            ],
+            [
+              1.68,
+              195.12
+            ],
+            [
+              1.7,
+              200.0
+            ],
+            [
+              1.72,
+              205.13
+            ],
+            [
+              1.74,
+              210.53
+            ],
+            [
+              1.76,
+              216.22
+            ],
+            [
+              1.78,
+              222.22
+            ],
+            [
+              1.8,
+              228.57
+            ],
+            [
+              1.82,
+              228.57
+            ],
+            [
+              1.84,
+              228.57
+            ],
+            [
+              1.86,
+              228.57
+            ],
+            [
+              1.88,
+              228.57
+            ],
+            [
+              1.9,
+              222.22
+            ],
+            [
+              1.92,
+              222.22
+            ],
+            [
+              1.94,
+              222.22
+            ],
+            [
+              1.96,
+              222.22
+            ],
+            [
+              2.02,
+              210.53
+            ],
+            [
+              2.04,
+              200.0
+            ],
+            [
+              2.14,
+              186.05
+            ],
+            [
+              2.16,
+              186.05
+            ],
+            [
+              2.18,
+              177.78
+            ],
+            [
+              2.32,
+              163.27
+            ],
+            [
+              2.34,
+              163.27
+            ],
+            [
+              2.36,
+              160.0
+            ],
+            [
+              2.56,
+              137.93
+            ],
+            [
+              2.74,
+              195.12
+            ],
+            [
+              2.76,
+              200.0
+            ],
+            [
+              2.78,
+              205.13
+            ],
+            [
+              2.8,
+              200.0
+            ],
+            [
+              2.82,
+              195.12
+            ],
+            [
+              2.84,
+              195.12
+            ],
+            [
+              2.86,
+              200.0
+            ],
+            [
+              2.88,
+              200.0
+            ],
+            [
+              2.9,
+              195.12
+            ],
+            [
+              2.92,
+              195.12
+            ],
+            [
+              2.94,
+              190.48
+            ],
+            [
+              2.96,
+              190.48
+            ],
+            [
+              2.98,
+              190.48
+            ],
+            [
+              3.0,
+              186.05
+            ],
+            [
+              3.02,
+              186.05
+            ],
+            [
+              3.04,
+              186.05
+            ],
+            [
+              3.06,
+              186.05
+            ],
+            [
+              3.08,
+              186.05
+            ],
+            [
+              3.1,
+              190.48
+            ],
+            [
+              3.12,
+              190.48
+            ],
+            [
+              3.14,
+              186.05
+            ],
+            [
+              3.7,
+              163.27
+            ],
+            [
+              3.72,
+              163.27
+            ],
+            [
+              3.74,
+              160.0
+            ],
+            [
+              3.76,
+              160.0
+            ],
+            [
+              3.78,
+              160.0
+            ],
+            [
+              3.8,
+              163.27
+            ],
+            [
+              3.82,
+              166.67
+            ],
+            [
+              3.84,
+              170.21
+            ],
+            [
+              3.86,
+              170.21
+            ],
+            [
+              3.88,
+              170.21
+            ],
+            [
+              3.9,
+              173.91
+            ],
+            [
+              3.92,
+              177.78
+            ],
+            [
+              3.94,
+              181.82
+            ],
+            [
+              3.96,
+              186.05
+            ],
+            [
+              3.98,
+              186.05
+            ],
+            [
+              4.0,
+              181.82
+            ],
+            [
+              4.02,
+              177.78
+            ],
+            [
+              4.04,
+              173.91
+            ],
+            [
+              4.28,
+              148.15
+            ],
+            [
+              4.3,
+              150.94
+            ],
+            [
+              4.32,
+              153.85
+            ],
+            [
+              4.34,
+              153.85
+            ],
+            [
+              4.36,
+              156.86
+            ],
+            [
+              4.38,
+              160.0
+            ],
+            [
+              4.4,
+              160.0
+            ],
+            [
+              4.42,
+              160.0
+            ],
+            [
+              4.44,
+              153.85
+            ],
+            [
+              4.46,
+              150.94
+            ],
+            [
+              4.48,
+              148.15
+            ],
+            [
+              4.5,
+              148.15
+            ],
+            [
+              4.52,
+              148.15
+            ],
+            [
+              4.54,
+              145.45
+            ],
+            [
+              4.56,
+              142.86
+            ],
+            [
+              4.58,
+              142.86
+            ],
+            [
+              4.6,
+              285.71
+            ],
+            [
+              4.62,
+              140.35
+            ],
+            [
+              4.64,
+              137.93
+            ],
+            [
+              4.66,
+              137.93
+            ],
+            [
+              4.68,
+              135.59
+            ],
+            [
+              4.88,
+              190.48
+            ],
+            [
+              4.9,
+              186.05
+            ],
+            [
+              4.92,
+              186.05
+            ],
+            [
+              4.94,
+              181.82
+            ],
+            [
+              4.96,
+              181.82
+            ],
+            [
+              4.98,
+              181.82
+            ],
+            [
+              5.0,
+              173.91
+            ],
+            [
+              5.02,
+              166.67
+            ],
+            [
+              5.08,
+              148.15
+            ],
+            [
+              5.1,
+              145.45
+            ],
+            [
+              5.12,
+              145.45
+            ],
+            [
+              5.14,
+              142.86
+            ],
+            [
+              5.16,
+              137.93
+            ],
+            [
+              5.18,
+              135.59
+            ],
+            [
+              5.2,
+              131.15
+            ],
+            [
+              5.22,
+              129.03
+            ],
+            [
+              5.24,
+              125.0
+            ],
+            [
+              5.26,
+              125.0
+            ],
+            [
+              5.32,
+              121.21
+            ],
+            [
+              5.82,
+              131.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.576036866359447,
+        "approx_words_per_second": 2.313
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.875,
+          "word_error_rate": 0.1429,
+          "expected_tokens": [
+            "bit",
+            "one",
+            "two",
+            "zero",
+            "control",
+            "plus",
+            "zeros",
+            "one",
+            "alu",
+            "two",
+            "on",
+            "the",
+            "lower",
+            "seven"
+          ],
+          "asr_tokens": [
+            "bit",
+            "one",
+            "two",
+            "zero",
+            "to",
+            "control",
+            "plus",
+            "zeros",
+            "one",
+            "to",
+            "alu",
+            "two",
+            "on",
+            "the",
+            "lower",
+            "seven"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "to",
+              "pos": 4
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "to",
+              "pos": 8
+            }
+          ],
+          "transcript": "Bit 12, 0 to control plus zeros, 1 to ALU2 on the lower 7.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 6.0,
+              "avg_logprob": -0.3040510960247206,
+              "no_speech_prob": 0.007522423751652241
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 6,
+          "similarity": 0.625,
+          "word_error_rate": 0.4615,
+          "expected_tokens": [
+            "bit",
+            "twelve",
+            "zero",
+            "control",
+            "plus",
+            "zeros",
+            "one",
+            "alu",
+            "two",
+            "on",
+            "the",
+            "lower",
+            "seven"
+          ],
+          "asr_tokens": [
+            "bit",
+            "twelve",
+            "zero",
+            "to",
+            "control",
+            "plus",
+            "zeroes",
+            "one",
+            "to",
+            "ale",
+            "you",
+            "to",
+            "on",
+            "the",
+            "lower",
+            "seven"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "to",
+              "pos": 3
+            },
+            {
+              "kind": "substitute",
+              "expected": "zeros",
+              "asr": "zeroes",
+              "pos": 5
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "to",
+              "pos": 7
+            },
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "ale",
+              "pos": 7
+            },
+            {
+              "kind": "substitute",
+              "expected": "alu",
+              "asr": "you",
+              "pos": 7
+            },
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 8
+            }
+          ],
+          "transcript": "bit twelve zero to control plus zeroes one to ale you to on the lower seven",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.51,
+              "start": 0.21,
+              "word": "bit"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.14,
+              "start": 0.51,
+              "word": "twelve"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.01,
+              "start": 1.5,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.07,
+              "start": 2.01,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.43,
+              "start": 2.07,
+              "word": "control"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.64,
+              "start": 2.43,
+              "word": "plus"
+            },
+            {
+              "conf": 0.596167,
+              "end": 3.3,
+              "start": 2.64,
+              "word": "zeroes"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.08,
+              "start": 3.6,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.26,
+              "start": 4.08,
+              "word": "to"
+            },
+            {
+              "conf": 0.887487,
+              "end": 4.56,
+              "start": 4.29,
+              "word": "ale"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.74,
+              "start": 4.56,
+              "word": "you"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.07,
+              "start": 4.74,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.19,
+              "start": 5.07,
+              "word": "on"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.28,
+              "start": 5.19,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.52,
+              "start": 5.28,
+              "word": "lower"
+            },
+            {
+              "conf": 1.0,
+              "end": 5.91,
+              "start": 5.52,
+              "word": "seven"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-4_018__01-single-retake-focused-44-a.wav",
+      "text": "sum of two 16-bit numbers (the 17th carry is dropped)",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-4",
+      "route_ids": [
+        "messages-4_018"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "95f6da40fd5a0b48a564a76253880981d00b30d2811258fd599f0228abadb7ab",
+      "bytes": 213644,
+      "metrics": {
+        "duration_seconds": 4.45,
+        "active_span_seconds": 4.12,
+        "active_seconds": 3.66,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.23,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.54,
+            "duration": 0.06
+          },
+          {
+            "start": 4.04,
+            "duration": 0.06
+          },
+          {
+            "start": 1.02,
+            "duration": 0.04
+          },
+          {
+            "start": 1.54,
+            "duration": 0.04
+          },
+          {
+            "start": 2.24,
+            "duration": 0.04
+          },
+          {
+            "start": 2.32,
+            "duration": 0.04
+          },
+          {
+            "start": 2.9,
+            "duration": 0.04
+          },
+          {
+            "start": 4.12,
+            "duration": 0.04
+          },
+          {
+            "start": 1.14,
+            "duration": 0.02
+          },
+          {
+            "start": 1.4,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.7343,
+        "rms_dbfs": -17.3401,
+        "speech_span_rms_dbfs": -17.0055,
+        "activity_threshold_dbfs": -38.5963,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 150.94,
+          "median": 222.22,
+          "p90": 296.3,
+          "p90_p10_semitones": 11.68,
+          "frames": 91,
+          "contour_approx": [
+            [
+              0.22,
+              250.0
+            ],
+            [
+              0.24,
+              242.42
+            ],
+            [
+              0.26,
+              242.42
+            ],
+            [
+              0.28,
+              250.0
+            ],
+            [
+              0.3,
+              258.06
+            ],
+            [
+              0.32,
+              266.67
+            ],
+            [
+              0.34,
+              275.86
+            ],
+            [
+              0.36,
+              296.3
+            ],
+            [
+              0.38,
+              320.0
+            ],
+            [
+              0.4,
+              320.0
+            ],
+            [
+              0.42,
+              307.69
+            ],
+            [
+              0.44,
+              296.3
+            ],
+            [
+              0.46,
+              258.06
+            ],
+            [
+              0.68,
+              258.06
+            ],
+            [
+              0.7,
+              250.0
+            ],
+            [
+              0.72,
+              250.0
+            ],
+            [
+              0.74,
+              250.0
+            ],
+            [
+              0.76,
+              242.42
+            ],
+            [
+              0.78,
+              250.0
+            ],
+            [
+              0.8,
+              242.42
+            ],
+            [
+              0.82,
+              235.29
+            ],
+            [
+              0.96,
+              250.0
+            ],
+            [
+              0.98,
+              250.0
+            ],
+            [
+              1.02,
+              242.42
+            ],
+            [
+              1.2,
+              228.57
+            ],
+            [
+              1.22,
+              228.57
+            ],
+            [
+              1.24,
+              222.22
+            ],
+            [
+              1.26,
+              222.22
+            ],
+            [
+              1.28,
+              216.22
+            ],
+            [
+              1.3,
+              210.53
+            ],
+            [
+              1.32,
+              210.53
+            ],
+            [
+              1.34,
+              205.13
+            ],
+            [
+              1.36,
+              190.48
+            ],
+            [
+              1.42,
+              170.21
+            ],
+            [
+              1.44,
+              166.67
+            ],
+            [
+              1.6,
+              228.57
+            ],
+            [
+              1.62,
+              258.06
+            ],
+            [
+              1.64,
+              275.86
+            ],
+            [
+              1.66,
+              285.71
+            ],
+            [
+              1.68,
+              307.69
+            ],
+            [
+              1.7,
+              320.0
+            ],
+            [
+              1.72,
+              320.0
+            ],
+            [
+              1.74,
+              307.69
+            ],
+            [
+              1.76,
+              296.3
+            ],
+            [
+              1.78,
+              275.86
+            ],
+            [
+              1.8,
+              228.57
+            ],
+            [
+              1.88,
+              195.12
+            ],
+            [
+              1.9,
+              190.48
+            ],
+            [
+              1.92,
+              190.48
+            ],
+            [
+              1.94,
+              190.48
+            ],
+            [
+              1.96,
+              190.48
+            ],
+            [
+              1.98,
+              190.48
+            ],
+            [
+              2.0,
+              190.48
+            ],
+            [
+              2.02,
+              190.48
+            ],
+            [
+              2.04,
+              190.48
+            ],
+            [
+              2.06,
+              186.05
+            ],
+            [
+              2.28,
+              222.22
+            ],
+            [
+              2.3,
+              228.57
+            ],
+            [
+              2.36,
+              190.48
+            ],
+            [
+              2.38,
+              190.48
+            ],
+            [
+              2.4,
+              186.05
+            ],
+            [
+              2.42,
+              186.05
+            ],
+            [
+              2.44,
+              186.05
+            ],
+            [
+              2.46,
+              181.82
+            ],
+            [
+              2.48,
+              181.82
+            ],
+            [
+              2.7,
+              222.22
+            ],
+            [
+              2.72,
+              222.22
+            ],
+            [
+              2.74,
+              222.22
+            ],
+            [
+              2.76,
+              222.22
+            ],
+            [
+              2.78,
+              222.22
+            ],
+            [
+              2.8,
+              235.29
+            ],
+            [
+              2.82,
+              235.29
+            ],
+            [
+              3.0,
+              222.22
+            ],
+            [
+              3.02,
+              216.22
+            ],
+            [
+              3.04,
+              210.53
+            ],
+            [
+              3.06,
+              195.12
+            ],
+            [
+              3.08,
+              190.48
+            ],
+            [
+              3.24,
+              181.82
+            ],
+            [
+              3.26,
+              173.91
+            ],
+            [
+              3.34,
+              150.94
+            ],
+            [
+              3.36,
+              150.94
+            ],
+            [
+              3.38,
+              150.94
+            ],
+            [
+              3.4,
+              150.94
+            ],
+            [
+              3.42,
+              150.94
+            ],
+            [
+              3.44,
+              150.94
+            ],
+            [
+              3.46,
+              150.94
+            ],
+            [
+              3.48,
+              150.94
+            ],
+            [
+              3.5,
+              148.15
+            ],
+            [
+              3.52,
+              145.45
+            ],
+            [
+              3.68,
+              156.86
+            ],
+            [
+              3.7,
+              145.45
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4972677595628415,
+        "approx_words_per_second": 2.67
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.9167,
+          "word_error_rate": 0.0833,
+          "expected_tokens": [
+            "sum",
+            "of",
+            "two",
+            "one",
+            "six",
+            "bit",
+            "numbers",
+            "the",
+            "seventeenth",
+            "carry",
+            "is",
+            "dropped"
+          ],
+          "asr_tokens": [
+            "some",
+            "of",
+            "two",
+            "one",
+            "six",
+            "bit",
+            "numbers",
+            "the",
+            "seventeenth",
+            "carry",
+            "is",
+            "dropped"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "sum",
+              "asr": "some",
+              "pos": 0
+            }
+          ],
+          "transcript": "Some of two 16-bit numbers, the 17th carry is dropped.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 4.4,
+              "avg_logprob": -0.27246803873115116,
+              "no_speech_prob": 0.0007005130755715072
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 3,
+          "similarity": 0.7273,
+          "word_error_rate": 0.2727,
+          "expected_tokens": [
+            "sum",
+            "of",
+            "two",
+            "sixteen",
+            "bit",
+            "numbers",
+            "the",
+            "seventeenth",
+            "carry",
+            "is",
+            "dropped"
+          ],
+          "asr_tokens": [
+            "some",
+            "have",
+            "to",
+            "sixteen",
+            "bit",
+            "numbers",
+            "the",
+            "seventeenth",
+            "carry",
+            "is",
+            "dropped"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "sum",
+              "asr": "some",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "of",
+              "asr": "have",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "two",
+              "asr": "to",
+              "pos": 2
+            }
+          ],
+          "transcript": "some have to sixteen bit numbers the seventeenth carry is dropped",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.42,
+              "start": 0.09,
+              "word": "some"
+            },
+            {
+              "conf": 0.580699,
+              "end": 0.57,
+              "start": 0.42,
+              "word": "have"
+            },
+            {
+              "conf": 0.796414,
+              "end": 0.87,
+              "start": 0.57,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.38,
+              "start": 0.87,
+              "word": "sixteen"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.59,
+              "start": 1.38,
+              "word": "bit"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.25,
+              "start": 1.59,
+              "word": "numbers"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.52,
+              "start": 2.28,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 3.18,
+              "start": 2.52,
+              "word": "seventeenth"
+            },
+            {
+              "conf": 0.652787,
+              "end": 3.63,
+              "start": 3.18,
+              "word": "carry"
+            },
+            {
+              "conf": 0.631511,
+              "end": 3.81,
+              "start": 3.63,
+              "word": "is"
+            },
+            {
+              "conf": 1.0,
+              "end": 4.29,
+              "start": 3.81,
+              "word": "dropped"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-4_020__01-single-retake-focused-44-a.wav",
+      "text": "Three halfAdders.",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-4",
+      "route_ids": [
+        "messages-4_020"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "7d29bc8cbcce9736db6de8f1f603c5a62ba11fd5647ee2c7f772bb71d24d2bb7",
+      "bytes": 85964,
+      "metrics": {
+        "duration_seconds": 1.79,
+        "active_span_seconds": 1.24,
+        "active_seconds": 1.18,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.45,
+        "longest_interior_silence_seconds": 0.04,
+        "interior_silences": [
+          {
+            "start": 0.74,
+            "duration": 0.04
+          },
+          {
+            "start": 0.96,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.5797,
+        "rms_dbfs": -19.5407,
+        "speech_span_rms_dbfs": -17.9467,
+        "activity_threshold_dbfs": -39.17,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.27,
+          "median": 202.56,
+          "p90": 222.22,
+          "p90_p10_semitones": 5.34,
+          "frames": 24,
+          "contour_approx": [
+            [
+              0.12,
+              190.48
+            ],
+            [
+              0.14,
+              186.05
+            ],
+            [
+              0.16,
+              195.12
+            ],
+            [
+              0.18,
+              200.0
+            ],
+            [
+              0.2,
+              200.0
+            ],
+            [
+              0.22,
+              400.0
+            ],
+            [
+              0.24,
+              200.0
+            ],
+            [
+              0.26,
+              205.13
+            ],
+            [
+              0.28,
+              210.53
+            ],
+            [
+              0.3,
+              216.22
+            ],
+            [
+              0.32,
+              222.22
+            ],
+            [
+              0.34,
+              222.22
+            ],
+            [
+              0.36,
+              222.22
+            ],
+            [
+              0.38,
+              222.22
+            ],
+            [
+              0.4,
+              222.22
+            ],
+            [
+              0.42,
+              222.22
+            ],
+            [
+              0.44,
+              222.22
+            ],
+            [
+              0.46,
+              210.53
+            ],
+            [
+              0.58,
+              170.21
+            ],
+            [
+              0.6,
+              166.67
+            ],
+            [
+              0.62,
+              163.27
+            ],
+            [
+              0.64,
+              163.27
+            ],
+            [
+              0.66,
+              163.27
+            ],
+            [
+              0.7,
+              150.94
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4067796610169492,
+        "approx_words_per_second": 1.613
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.3333,
+          "word_error_rate": 1.0,
+          "expected_tokens": [
+            "three",
+            "halfadders"
+          ],
+          "asr_tokens": [
+            "three",
+            "half",
+            "atters"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "half",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "halfadders",
+              "asr": "atters",
+              "pos": 1
+            }
+          ],
+          "transcript": "Three half-atters.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.8242037668824196,
+              "no_speech_prob": 0.030865436419844627
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.3333,
+          "word_error_rate": 1.0,
+          "expected_tokens": [
+            "three",
+            "halfadders"
+          ],
+          "asr_tokens": [
+            "three",
+            "half",
+            "hours"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "half",
+              "pos": 1
+            },
+            {
+              "kind": "substitute",
+              "expected": "halfadders",
+              "asr": "hours",
+              "pos": 1
+            }
+          ],
+          "transcript": "three half hours",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.48,
+              "start": 0.06,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.81,
+              "start": 0.48,
+              "word": "half"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 0.81,
+              "word": "hours"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-4_023__01-single-retake-focused-44-a.wav",
+      "text": "data output, inside",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-4",
+      "route_ids": [
+        "messages-4_023"
+      ],
+      "flags": [],
+      "sha256": "f80a4877f4114de5a9157543ed72dd62d62274862e30e0c86f92685482e5c16a",
+      "bytes": 85484,
+      "metrics": {
+        "duration_seconds": 1.78,
+        "active_span_seconds": 1.48,
+        "active_seconds": 1.34,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.2,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 0.72,
+            "duration": 0.08
+          },
+          {
+            "start": 0.52,
+            "duration": 0.02
+          },
+          {
+            "start": 1.0,
+            "duration": 0.02
+          },
+          {
+            "start": 1.5,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.493,
+        "rms_dbfs": -18.2836,
+        "speech_span_rms_dbfs": -17.4822,
+        "activity_threshold_dbfs": -39.4615,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 149.55,
+          "median": 202.82,
+          "p90": 228.57,
+          "p90_p10_semitones": 7.34,
+          "frames": 26,
+          "contour_approx": [
+            [
+              0.08,
+              195.12
+            ],
+            [
+              0.1,
+              186.05
+            ],
+            [
+              0.12,
+              181.82
+            ],
+            [
+              0.14,
+              170.21
+            ],
+            [
+              0.18,
+              228.57
+            ],
+            [
+              0.2,
+              228.57
+            ],
+            [
+              0.22,
+              222.22
+            ],
+            [
+              0.24,
+              210.53
+            ],
+            [
+              0.26,
+              210.53
+            ],
+            [
+              0.28,
+              216.22
+            ],
+            [
+              0.3,
+              222.22
+            ],
+            [
+              0.32,
+              228.57
+            ],
+            [
+              0.34,
+              228.57
+            ],
+            [
+              0.36,
+              228.57
+            ],
+            [
+              0.38,
+              222.22
+            ],
+            [
+              0.4,
+              216.22
+            ],
+            [
+              0.5,
+              421.05
+            ],
+            [
+              0.6,
+              186.05
+            ],
+            [
+              0.62,
+              186.05
+            ],
+            [
+              0.64,
+              186.05
+            ],
+            [
+              0.86,
+              177.78
+            ],
+            [
+              0.88,
+              170.21
+            ],
+            [
+              1.06,
+              150.94
+            ],
+            [
+              1.08,
+              148.15
+            ],
+            [
+              1.1,
+              148.15
+            ],
+            [
+              1.12,
+              148.15
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.3880597014925373,
+        "approx_words_per_second": 2.027
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "data",
+            "output",
+            "inside"
+          ],
+          "asr_tokens": [
+            "data",
+            "output",
+            "inside"
+          ],
+          "differences": [],
+          "transcript": "Data output inside.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.49875058446611675,
+              "no_speech_prob": 0.003536456963047385
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "data",
+            "output",
+            "inside"
+          ],
+          "asr_tokens": [
+            "data",
+            "output",
+            "inside"
+          ],
+          "differences": [],
+          "transcript": "data output inside",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.54,
+              "start": 0.09,
+              "word": "data"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.02,
+              "start": 0.57,
+              "word": "output"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.65,
+              "start": 1.02,
+              "word": "inside"
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    }
+  ],
+  "actual_count": 12,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 10,
+    "screened": 2
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [],
+  "uncertain": [
+    "messages-1_059__01-single-retake-focused-44-a.wav",
+    "messages-1_059__01-single-retake-focused-44-b.wav",
+    "messages-3_022__01-single-retake-focused-44-a.wav",
+    "messages-3_022__01-single-retake-focused-44-b.wav",
+    "messages-3_023__01-single-retake-focused-44-a.wav",
+    "messages-3_023__01-single-retake-focused-44-b.wav",
+    "messages-4_016__01-single-retake-focused-44-a.wav",
+    "messages-4_017__01-single-retake-focused-44-a.wav",
+    "messages-4_018__01-single-retake-focused-44-a.wav",
+    "messages-4_020__01-single-retake-focused-44-a.wav"
+  ]
+}
