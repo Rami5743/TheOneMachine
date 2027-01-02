@@ -1,0 +1,244 @@
+{
+  "archive": "narrator_en_part59.zip",
+  "sha256": "3d8f6b14b2ab0e9295ce748e64bda45468a0666efe9d950d42cb4abf171bc7bb",
+  "bytes": 4623160,
+  "expected_count": 39,
+  "actual_count": 39,
+  "entries": [
+    {
+      "filename": "messages-4_054__01-single.wav",
+      "sha256": "b41d7514e70c836904364707e0b41c4a6903d701fbdce7eb916b159e1ce074c5",
+      "bytes": 127244,
+      "duration_seconds": 2.65
+    },
+    {
+      "filename": "messages-4_055__01-single.wav",
+      "sha256": "e5315e0caa4db0e07cff494c9d583180b271f3ac9f75986910ae9fe50682142e",
+      "bytes": 144044,
+      "duration_seconds": 3.0
+    },
+    {
+      "filename": "messages-4_056__01-single.wav",
+      "sha256": "1bca34a40b95f0d53830aed82fed9b4ab9388cf30f97ac9761be4c247c197dfb",
+      "bytes": 58124,
+      "duration_seconds": 1.21
+    },
+    {
+      "filename": "messages-4_057__01-single.wav",
+      "sha256": "ad51691f82e6abb03c4c65ccebeba9de4f6649c18992a70527a432e3858ca545",
+      "bytes": 79724,
+      "duration_seconds": 1.66
+    },
+    {
+      "filename": "messages-4_058__01-single.wav",
+      "sha256": "28774103fbde5986763616d909590f32829947aa1c97002bbfe2173545bc1bb3",
+      "bytes": 52844,
+      "duration_seconds": 1.1
+    },
+    {
+      "filename": "messages-4_059__01-single.wav",
+      "sha256": "5b9f987520f2f638eee5a50171bf7aa9133f6589d87e05ff9aded809c97be216",
+      "bytes": 54284,
+      "duration_seconds": 1.13
+    },
+    {
+      "filename": "messages-4_060__01-single.wav",
+      "sha256": "4ae30fe915dfe5c38e7a07d76a764d7133e8cd1c1eb2be25bfa52547c563364a",
+      "bytes": 85484,
+      "duration_seconds": 1.78
+    },
+    {
+      "filename": "messages-4_061__01-single.wav",
+      "sha256": "819aabc65573941f9fa2e8192b61f344a47fc74e8a03ac8a9f6de817eba205de",
+      "bytes": 91244,
+      "duration_seconds": 1.9
+    },
+    {
+      "filename": "messages-4_062__01-single.wav",
+      "sha256": "2ee31d008cf92da2db8e3f562c79b7411673806c064d8db555bca6cb66cef47f",
+      "bytes": 79244,
+      "duration_seconds": 1.65
+    },
+    {
+      "filename": "messages-4_063__01-single.wav",
+      "sha256": "721a86ba5b51beb6e082f699b9e8ae1d048f909b03002ca2ba191e6455bbcc1e",
+      "bytes": 83084,
+      "duration_seconds": 1.73
+    },
+    {
+      "filename": "messages-4_064__01-single.wav",
+      "sha256": "7cd1a16eb3737369f1aa3054864091f16829325264bd139bd028a41e93649068",
+      "bytes": 91244,
+      "duration_seconds": 1.9
+    },
+    {
+      "filename": "messages-4_065__01-single.wav",
+      "sha256": "ae6adac1174b27d60d93c001e4a7d851efa3399f7915d4416a514ca31723afb5",
+      "bytes": 78764,
+      "duration_seconds": 1.64
+    },
+    {
+      "filename": "messages-4_066__01-single.wav",
+      "sha256": "882face0dd5e28a651547138c2881e80bcfb82aa3c5c30ac57e51017c8c94f05",
+      "bytes": 73484,
+      "duration_seconds": 1.53
+    },
+    {
+      "filename": "messages-4_067__01-single.wav",
+      "sha256": "11f31f6aadf638d19e5742f7f774aafea3ffc94a92a914a8f3228c620b5b34fa",
+      "bytes": 73484,
+      "duration_seconds": 1.53
+    },
+    {
+      "filename": "messages-5_001__01-single.wav",
+      "sha256": "9c50631e0657b393d0c34487b23484e509df159f8afeb90b4c8461c96e6cbb68",
+      "bytes": 58604,
+      "duration_seconds": 1.22
+    },
+    {
+      "filename": "messages-5_001__02-single.wav",
+      "sha256": "ad721b18be4959231b6e2edf227dcb7d25fc71b7c102f386eb067bfbc4b9b0fd",
+      "bytes": 73484,
+      "duration_seconds": 1.53
+    },
+    {
+      "filename": "messages-5_001__03-single.wav",
+      "sha256": "9d8bc17296e6cb13d6be8d96116cac1451d41997b800231bd541dabc758dd128",
+      "bytes": 80204,
+      "duration_seconds": 1.67
+    },
+    {
+      "filename": "messages-5_003__01-single.wav",
+      "sha256": "415e2c3caef1bf662c399d4dbd21341d16c937f4f2929ba64a4b66ddc55dc0fb",
+      "bytes": 130124,
+      "duration_seconds": 2.71
+    },
+    {
+      "filename": "messages-5_004__01-single.wav",
+      "sha256": "544e22d4dce91be91e6ab3b1df63cb45e3bc04b8b3621482c1531720cb8ead08",
+      "bytes": 309644,
+      "duration_seconds": 6.45
+    },
+    {
+      "filename": "messages-5_005__01-single.wav",
+      "sha256": "f1831e4660bb1e77270527a76f83692538271565e1e1d45aee9f3356da1fac89",
+      "bytes": 98924,
+      "duration_seconds": 2.06
+    },
+    {
+      "filename": "messages-5_006__01-single.wav",
+      "sha256": "680b6f33babea77befb95597a96fb70726b5880e0826847b4a1630131d679cd2",
+      "bytes": 77804,
+      "duration_seconds": 1.62
+    },
+    {
+      "filename": "messages-5_007__02-single.wav",
+      "sha256": "fcfc8a53bcba9bb9b668af949c0da02f41ac3e897fbc6758d1f4cf59a23cae99",
+      "bytes": 59564,
+      "duration_seconds": 1.24
+    },
+    {
+      "filename": "messages-5_007__03-single.wav",
+      "sha256": "d28398e756bc7d1a6133f9bed91a77396b6bcbab5483f66009332e50bea11508",
+      "bytes": 34604,
+      "duration_seconds": 0.72
+    },
+    {
+      "filename": "messages-5_008__01-single.wav",
+      "sha256": "c6603dabc83c3fd0d92ecc561b5b756c9e9da2ece81e94d9e967a42771341ebd",
+      "bytes": 112364,
+      "duration_seconds": 2.34
+    },
+    {
+      "filename": "messages-5_009__01-single.wav",
+      "sha256": "cdebc395e10b50ee6ce4eaf9525e59ef08e03d9f3741971dbfbcdbbe8b9608ff",
+      "bytes": 107564,
+      "duration_seconds": 2.24
+    },
+    {
+      "filename": "messages-5_009__02-single.wav",
+      "sha256": "acdaaa7fe29470ae1a300694339347e16b91ff744da5cb34b8de2becc922ab2d",
+      "bytes": 185804,
+      "duration_seconds": 3.87
+    },
+    {
+      "filename": "messages-5_010__01-single.wav",
+      "sha256": "36eb969c63adb575224613467093088f5b29b3deb1543444097fdbe308c6a4af",
+      "bytes": 89804,
+      "duration_seconds": 1.87
+    },
+    {
+      "filename": "messages-5_010__02-single.wav",
+      "sha256": "f48117a2d4cd255213740e7ad837b55b75df2762904de368b4dc0d3feb89745f",
+      "bytes": 232364,
+      "duration_seconds": 4.84
+    },
+    {
+      "filename": "messages-5_011__01-single.wav",
+      "sha256": "f57d70c4adad35d4295349700cfa275b79f6d5e6ce1b633f27682622572c5036",
+      "bytes": 95084,
+      "duration_seconds": 1.98
+    },
+    {
+      "filename": "messages-5_013__01-single.wav",
+      "sha256": "383c35a0fd7612964cfcbc92e3723e9f71cec9c6958c113bff2da8759dcc5a83",
+      "bytes": 218924,
+      "duration_seconds": 4.56
+    },
+    {
+      "filename": "messages-5_013__02-single.wav",
+      "sha256": "eb1136f1ad7d86191fd8e1699ab294a263a2f24cfcce439d30444b58a9c94bb3",
+      "bytes": 48044,
+      "duration_seconds": 1.0
+    },
+    {
+      "filename": "messages-5_013__03-single.wav",
+      "sha256": "92a0f0832e989cbc872ed39e5ed415853ad2adb7847531f8078cb61d6d5de612",
+      "bytes": 382124,
+      "duration_seconds": 7.96
+    },
+    {
+      "filename": "messages-5_014__01-single.wav",
+      "sha256": "4b1b53094bacc0c722693f77337ee8dd0ad2a3e83c888c3f2f8dc92050b7a223",
+      "bytes": 382124,
+      "duration_seconds": 7.96
+    },
+    {
+      "filename": "messages-5_014__02-single.wav",
+      "sha256": "f9861a450c01a040c57e54aefb80547accb81af31d4af8fc50e2c95e6a4638c0",
+      "bytes": 445484,
+      "duration_seconds": 9.28
+    },
+    {
+      "filename": "messages-5_014__03-single.wav",
+      "sha256": "d43eccb20cafc2ebd70bd2cd70072a0bc840d61fca756c845c17365c61631e8c",
+      "bytes": 46124,
+      "duration_seconds": 0.96
+    },
+    {
+      "filename": "messages-5_015__01-single.wav",
+      "sha256": "06d15c752ba902fe0c79960d32e15bbe20ead16c42efe6a407ae576ce37491af",
+      "bytes": 163724,
+      "duration_seconds": 3.41
+    },
+    {
+      "filename": "messages-5_015__02-single.wav",
+      "sha256": "18cfd06082ade9adfc3687fb286421dfcddc31247a351c0f8c2ba3e570850d49",
+      "bytes": 277004,
+      "duration_seconds": 5.77
+    },
+    {
+      "filename": "messages-5_016__01-single.wav",
+      "sha256": "de28fd5df9db3c082cdd27787df7a8fb4b336284ca9866003d77cd56a2847423",
+      "bytes": 799244,
+      "duration_seconds": 16.65
+    },
+    {
+      "filename": "messages-5_017__01-single.wav",
+      "sha256": "1a8ad068b62cb059dc971b11d5cbd9663f5a7e947a04a0a6eb211838cb864705",
+      "bytes": 96044,
+      "duration_seconds": 2.0
+    }
+  ],
+  "archive_structurally_valid": true
+}

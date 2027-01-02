@@ -1,0 +1,22 @@
+{
+  "archive": "narrator_en_retakes43.zip",
+  "sha256": "9f246ec00844093e337476c3a7ee5fb3a1c8a55cca484f62cb1abaf49b587369",
+  "bytes": 166074,
+  "expected_count": 2,
+  "actual_count": 2,
+  "entries": [
+    {
+      "filename": "messages-3_037__01-single-retake-focused-43-a.wav",
+      "sha256": "4c68c9692a3754ba78c1df7a6da24f6c33087a9e106025eb9015f36233524ef4",
+      "bytes": 62924,
+      "duration_seconds": 1.31
+    },
+    {
+      "filename": "messages-3_045__02-single-retake-focused-43-a.wav",
+      "sha256": "82d6a85245e56dba36cf42eb9c6314e62115ec495c65cdb98a87125ccd1bd47c",
+      "bytes": 146444,
+      "duration_seconds": 3.05
+    }
+  ],
+  "archive_structurally_valid": true
+}
