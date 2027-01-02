@@ -1,0 +1,1916 @@
+{
+  "schema": "english-gemini-qa-v1",
+  "archive": "narrator_en_retakes45.zip",
+  "archive_path": "/workspace/scratch/4b98f4d8a056/english-production/archives/narrator_en/narrator_en_retakes45.zip",
+  "archive_sha256": "adcff1e1cdeb499fb6727746b84aab167a3ae6a31bfa97ae853bc68f33e38b69",
+  "spec": "narrator_en_retakes45-generation.json",
+  "spec_sha256": "92e6f2d5629d259b1ded2bb83cffab56fb80566470578f1952fdac6cd76ffe4a",
+  "expected_count": 6,
+  "asr_models": [
+    "base.en",
+    "vosk-en-us"
+  ],
+  "asr_errors": {},
+  "limitations": "Independent ASR and waveform screening only; no claim of listening or speaker identity.",
+  "archive_flags": [],
+  "entries": [
+    {
+      "filename": "messages-4_028__01-single-retake-focused-45-a.wav",
+      "text": "port 01 output",
+      "qa_expected_text": "port zero one output",
+      "qa_binary_codes": [
+        "01"
+      ],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-4",
+      "route_ids": [
+        "messages-4_028"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "7326a515d1786f0fc1675740f10faa5c218b688f6f3496fd6c47d38fbb19fee0",
+      "bytes": 97484,
+      "metrics": {
+        "duration_seconds": 2.03,
+        "active_span_seconds": 1.32,
+        "active_seconds": 1.14,
+        "lead_seconds": 0.24,
+        "tail_seconds": 0.47,
+        "longest_interior_silence_seconds": 0.1,
+        "interior_silences": [
+          {
+            "start": 1.36,
+            "duration": 0.1
+          },
+          {
+            "start": 1.18,
+            "duration": 0.06
+          },
+          {
+            "start": 0.52,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -1.722,
+        "rms_dbfs": -18.2237,
+        "speech_span_rms_dbfs": -16.3548,
+        "activity_threshold_dbfs": -37.4051,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 150.94,
+          "median": 177.78,
+          "p90": 251.61,
+          "p90_p10_semitones": 8.85,
+          "frames": 29,
+          "contour_approx": [
+            [
+              0.36,
+              258.06
+            ],
+            [
+              0.38,
+              258.06
+            ],
+            [
+              0.4,
+              258.06
+            ],
+            [
+              0.42,
+              250.0
+            ],
+            [
+              0.54,
+              200.0
+            ],
+            [
+              0.64,
+              195.12
+            ],
+            [
+              0.66,
+              195.12
+            ],
+            [
+              0.68,
+              195.12
+            ],
+            [
+              0.7,
+              190.48
+            ],
+            [
+              0.72,
+              186.05
+            ],
+            [
+              0.74,
+              170.21
+            ],
+            [
+              0.76,
+              181.82
+            ],
+            [
+              0.78,
+              181.82
+            ],
+            [
+              0.8,
+              177.78
+            ],
+            [
+              0.82,
+              177.78
+            ],
+            [
+              0.84,
+              177.78
+            ],
+            [
+              0.86,
+              177.78
+            ],
+            [
+              0.88,
+              170.21
+            ],
+            [
+              0.9,
+              160.0
+            ],
+            [
+              0.92,
+              163.27
+            ],
+            [
+              0.98,
+              150.94
+            ],
+            [
+              1.0,
+              150.94
+            ],
+            [
+              1.02,
+              150.94
+            ],
+            [
+              1.04,
+              153.85
+            ],
+            [
+              1.06,
+              156.86
+            ],
+            [
+              1.08,
+              166.67
+            ],
+            [
+              1.1,
+              166.67
+            ],
+            [
+              1.12,
+              166.67
+            ],
+            [
+              1.26,
+              140.35
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5087719298245614,
+        "approx_words_per_second": 3.03
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "port",
+            "zero",
+            "one",
+            "output"
+          ],
+          "asr_tokens": [
+            "port",
+            "zero",
+            "minus",
+            "one",
+            "output"
+          ],
+          "differences": [
+            {
+              "kind": "insert",
+              "expected": null,
+              "asr": "minus",
+              "pos": 2
+            }
+          ],
+          "transcript": "Port 0-1 output.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6157544983757867,
+              "no_speech_prob": 0.026214508339762688
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.75,
+          "word_error_rate": 0.25,
+          "expected_tokens": [
+            "port",
+            "zero",
+            "one",
+            "output"
+          ],
+          "asr_tokens": [
+            "poor",
+            "zero",
+            "one",
+            "output"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "port",
+              "asr": "poor",
+              "pos": 0
+            }
+          ],
+          "transcript": "poor zero one output",
+          "segments": [
+            {
+              "conf": 0.787686,
+              "end": 0.54,
+              "start": 0.21,
+              "word": "poor"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.93,
+              "start": 0.57,
+              "word": "zero"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.2,
+              "start": 0.93,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.68,
+              "start": 1.23,
+              "word": "output"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-4_030__01-single-retake-focused-45-a.wav",
+      "text": "port 11 output",
+      "qa_expected_text": "port one one output",
+      "qa_binary_codes": [
+        "11"
+      ],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-4",
+      "route_ids": [
+        "messages-4_030"
+      ],
+      "flags": [],
+      "sha256": "4eea8a0a215be57a8d53daf659f3dd856175ead9da2eb2030287f62915fc7f20",
+      "bytes": 67244,
+      "metrics": {
+        "duration_seconds": 1.4,
+        "active_span_seconds": 1.06,
+        "active_seconds": 0.94,
+        "lead_seconds": 0.18,
+        "tail_seconds": 0.16,
+        "longest_interior_silence_seconds": 0.06,
+        "interior_silences": [
+          {
+            "start": 0.38,
+            "duration": 0.06
+          },
+          {
+            "start": 0.9,
+            "duration": 0.02
+          },
+          {
+            "start": 1.04,
+            "duration": 0.02
+          },
+          {
+            "start": 1.08,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -4.388,
+        "rms_dbfs": -18.8016,
+        "speech_span_rms_dbfs": -17.5935,
+        "activity_threshold_dbfs": -40.401,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 173.91,
+          "median": 181.82,
+          "p90": 230.59,
+          "p90_p10_semitones": 4.88,
+          "frames": 28,
+          "contour_approx": [
+            [
+              0.24,
+              222.22
+            ],
+            [
+              0.26,
+              222.22
+            ],
+            [
+              0.28,
+              228.57
+            ],
+            [
+              0.3,
+              235.29
+            ],
+            [
+              0.32,
+              235.29
+            ],
+            [
+              0.42,
+              181.82
+            ],
+            [
+              0.44,
+              177.78
+            ],
+            [
+              0.46,
+              170.21
+            ],
+            [
+              0.48,
+              177.78
+            ],
+            [
+              0.5,
+              186.05
+            ],
+            [
+              0.52,
+              186.05
+            ],
+            [
+              0.54,
+              186.05
+            ],
+            [
+              0.56,
+              186.05
+            ],
+            [
+              0.58,
+              177.78
+            ],
+            [
+              0.6,
+              177.78
+            ],
+            [
+              0.62,
+              173.91
+            ],
+            [
+              0.64,
+              173.91
+            ],
+            [
+              0.66,
+              177.78
+            ],
+            [
+              0.68,
+              181.82
+            ],
+            [
+              0.7,
+              181.82
+            ],
+            [
+              0.72,
+              181.82
+            ],
+            [
+              0.74,
+              177.78
+            ],
+            [
+              0.76,
+              177.78
+            ],
+            [
+              0.78,
+              177.78
+            ],
+            [
+              0.8,
+              177.78
+            ],
+            [
+              0.82,
+              181.82
+            ],
+            [
+              0.94,
+              142.86
+            ],
+            [
+              1.22,
+              307.69
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.5957446808510638,
+        "approx_words_per_second": 2.83
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "port",
+            "one",
+            "one",
+            "output"
+          ],
+          "asr_tokens": [
+            "port",
+            "one",
+            "one",
+            "output"
+          ],
+          "differences": [],
+          "binary_rendering_ambiguous": true,
+          "transcript": "Port 11 output.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.6078636135373797,
+              "no_speech_prob": 0.021409112960100174
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "port",
+            "one",
+            "one",
+            "output"
+          ],
+          "asr_tokens": [
+            "port",
+            "one",
+            "one",
+            "output"
+          ],
+          "differences": [],
+          "transcript": "port one one output",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.45,
+              "start": 0.12,
+              "word": "port"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.66,
+              "start": 0.45,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.9,
+              "start": 0.66,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.32,
+              "start": 0.9,
+              "word": "output"
+            }
+          ]
+        }
+      },
+      "status": "screened"
+    },
+    {
+      "filename": "messages-5_007__02-single-retake-focused-45-a.wav",
+      "text": "Want to know the truth?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-5",
+      "route_ids": [
+        "messages-5_007"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "both_asr_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "aa2e6d29f53df6a4d2cb1fade3154a47d8cbabf17c4c72af8d168858bdee7908",
+      "bytes": 60524,
+      "metrics": {
+        "duration_seconds": 1.26,
+        "active_span_seconds": 1.02,
+        "active_seconds": 0.94,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.12,
+        "longest_interior_silence_seconds": 0.04,
+        "interior_silences": [
+          {
+            "start": 0.66,
+            "duration": 0.04
+          },
+          {
+            "start": 1.08,
+            "duration": 0.04
+          }
+        ],
+        "peak_dbfs": -9.8803,
+        "rms_dbfs": -22.1562,
+        "speech_span_rms_dbfs": -21.2389,
+        "activity_threshold_dbfs": -45.0855,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 99.76,
+          "median": 213.37,
+          "p90": 228.57,
+          "p90_p10_semitones": 14.35,
+          "frames": 30,
+          "contour_approx": [
+            [
+              0.14,
+              173.91
+            ],
+            [
+              0.16,
+              177.78
+            ],
+            [
+              0.18,
+              181.82
+            ],
+            [
+              0.2,
+              186.05
+            ],
+            [
+              0.22,
+              195.12
+            ],
+            [
+              0.24,
+              205.13
+            ],
+            [
+              0.26,
+              210.53
+            ],
+            [
+              0.28,
+              216.22
+            ],
+            [
+              0.3,
+              228.57
+            ],
+            [
+              0.32,
+              228.57
+            ],
+            [
+              0.34,
+              228.57
+            ],
+            [
+              0.36,
+              228.57
+            ],
+            [
+              0.38,
+              222.22
+            ],
+            [
+              0.4,
+              222.22
+            ],
+            [
+              0.42,
+              228.57
+            ],
+            [
+              0.44,
+              228.57
+            ],
+            [
+              0.46,
+              228.57
+            ],
+            [
+              0.48,
+              228.57
+            ],
+            [
+              0.5,
+              235.29
+            ],
+            [
+              0.52,
+              235.29
+            ],
+            [
+              0.54,
+              228.57
+            ],
+            [
+              0.56,
+              222.22
+            ],
+            [
+              0.82,
+              91.95
+            ],
+            [
+              0.84,
+              95.24
+            ],
+            [
+              0.86,
+              97.56
+            ],
+            [
+              0.88,
+              100.0
+            ],
+            [
+              0.9,
+              100.0
+            ],
+            [
+              0.92,
+              101.27
+            ],
+            [
+              0.94,
+              205.13
+            ],
+            [
+              0.96,
+              205.13
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6382978723404256,
+        "approx_words_per_second": 4.902
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.6,
+          "word_error_rate": 0.4,
+          "expected_tokens": [
+            "want",
+            "to",
+            "know",
+            "the",
+            "truth"
+          ],
+          "asr_tokens": [
+            "wanna",
+            "know",
+            "the",
+            "truth"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "want",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "wanna",
+              "pos": 1
+            }
+          ],
+          "transcript": "Wanna know the truth?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.40627731217278373,
+              "no_speech_prob": 0.02373865246772766
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.6,
+          "word_error_rate": 0.4,
+          "expected_tokens": [
+            "want",
+            "to",
+            "know",
+            "the",
+            "truth"
+          ],
+          "asr_tokens": [
+            "one",
+            "and",
+            "know",
+            "the",
+            "truth"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "want",
+              "asr": "one",
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "and",
+              "pos": 1
+            }
+          ],
+          "transcript": "one and know the truth",
+          "segments": [
+            {
+              "conf": 0.579184,
+              "end": 0.36,
+              "start": 0.09,
+              "word": "one"
+            },
+            {
+              "conf": 0.579184,
+              "end": 0.444896,
+              "start": 0.36,
+              "word": "and"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.57,
+              "start": 0.444896,
+              "word": "know"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.69,
+              "start": 0.57,
+              "word": "the"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.17,
+              "start": 0.69,
+              "word": "truth"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-5_017__01-single-retake-focused-45-a.wav",
+      "text": "3 - write to *A",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-5",
+      "route_ids": [
+        "messages-5_017"
+      ],
+      "flags": [
+        {
+          "level": "candidate",
+          "reason": "both_asr_same_mismatch",
+          "detail": "Independent transcriptions do not match source"
+        }
+      ],
+      "sha256": "db7cd366e14734f88f2049f7293fa6637c97ec2720a0b2c7900c7972b0bc2485",
+      "bytes": 138764,
+      "metrics": {
+        "duration_seconds": 2.89,
+        "active_span_seconds": 2.2,
+        "active_seconds": 1.58,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.59,
+        "longest_interior_silence_seconds": 0.28,
+        "interior_silences": [
+          {
+            "start": 1.84,
+            "duration": 0.28
+          },
+          {
+            "start": 0.6,
+            "duration": 0.2
+          },
+          {
+            "start": 1.04,
+            "duration": 0.08
+          },
+          {
+            "start": 0.82,
+            "duration": 0.02
+          },
+          {
+            "start": 1.44,
+            "duration": 0.02
+          },
+          {
+            "start": 1.76,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -2.3979,
+        "rms_dbfs": -21.3764,
+        "speech_span_rms_dbfs": -20.1925,
+        "activity_threshold_dbfs": -40.9992,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 163.27,
+          "median": 195.12,
+          "p90": 242.42,
+          "p90_p10_semitones": 6.84,
+          "frames": 37,
+          "contour_approx": [
+            [
+              0.1,
+              235.29
+            ],
+            [
+              0.12,
+              228.57
+            ],
+            [
+              0.14,
+              222.22
+            ],
+            [
+              0.16,
+              222.22
+            ],
+            [
+              0.18,
+              228.57
+            ],
+            [
+              0.2,
+              242.42
+            ],
+            [
+              0.22,
+              250.0
+            ],
+            [
+              0.24,
+              250.0
+            ],
+            [
+              0.26,
+              242.42
+            ],
+            [
+              0.28,
+              235.29
+            ],
+            [
+              0.3,
+              222.22
+            ],
+            [
+              0.32,
+              210.53
+            ],
+            [
+              0.34,
+              195.12
+            ],
+            [
+              0.36,
+              186.05
+            ],
+            [
+              0.38,
+              177.78
+            ],
+            [
+              0.4,
+              170.21
+            ],
+            [
+              0.42,
+              166.67
+            ],
+            [
+              0.44,
+              166.67
+            ],
+            [
+              0.46,
+              163.27
+            ],
+            [
+              0.48,
+              163.27
+            ],
+            [
+              0.5,
+              163.27
+            ],
+            [
+              0.52,
+              163.27
+            ],
+            [
+              0.54,
+              166.67
+            ],
+            [
+              0.56,
+              177.78
+            ],
+            [
+              0.58,
+              195.12
+            ],
+            [
+              0.84,
+              190.48
+            ],
+            [
+              0.86,
+              195.12
+            ],
+            [
+              0.88,
+              190.48
+            ],
+            [
+              0.94,
+              216.22
+            ],
+            [
+              0.96,
+              222.22
+            ],
+            [
+              0.98,
+              242.42
+            ],
+            [
+              1.18,
+              195.12
+            ],
+            [
+              1.2,
+              195.12
+            ],
+            [
+              1.56,
+              153.85
+            ],
+            [
+              1.58,
+              153.85
+            ],
+            [
+              2.16,
+              170.21
+            ],
+            [
+              2.18,
+              166.67
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.46835443037974683,
+        "approx_words_per_second": 2.273
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8,
+          "word_error_rate": 0.2,
+          "expected_tokens": [
+            "three",
+            "write",
+            "to",
+            "star",
+            "a"
+          ],
+          "asr_tokens": [
+            "three",
+            "right",
+            "to",
+            "star",
+            "a"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 1
+            }
+          ],
+          "transcript": "3. Right to star A.",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.5947440683841705,
+              "no_speech_prob": 0.007447443436831236
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.8,
+          "word_error_rate": 0.2,
+          "expected_tokens": [
+            "three",
+            "write",
+            "to",
+            "star",
+            "a"
+          ],
+          "asr_tokens": [
+            "three",
+            "right",
+            "to",
+            "star",
+            "a"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "write",
+              "asr": "right",
+              "pos": 1
+            }
+          ],
+          "transcript": "three right to star a",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.63,
+              "start": 0.06,
+              "word": "three"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.11,
+              "start": 0.75,
+              "word": "right"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.26,
+              "start": 1.11,
+              "word": "to"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.92,
+              "start": 1.26,
+              "word": "star"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.49,
+              "start": 2.1,
+              "word": "a"
+            }
+          ]
+        }
+      },
+      "status": "candidate"
+    },
+    {
+      "filename": "messages-3_037__01-single-retake-focused-45-a.wav",
+      "text": "Want another hint?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_037"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "79ccd35dcd97387b48a7ba84f734a941c786d59d451be358f832c476c8693396",
+      "bytes": 89804,
+      "metrics": {
+        "duration_seconds": 1.87,
+        "active_span_seconds": 1.22,
+        "active_seconds": 0.92,
+        "lead_seconds": 0.12,
+        "tail_seconds": 0.53,
+        "longest_interior_silence_seconds": 0.22,
+        "interior_silences": [
+          {
+            "start": 0.38,
+            "duration": 0.22
+          },
+          {
+            "start": 1.24,
+            "duration": 0.06
+          },
+          {
+            "start": 0.82,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -5.8303,
+        "rms_dbfs": -21.394,
+        "speech_span_rms_dbfs": -19.5399,
+        "activity_threshold_dbfs": -39.7054,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 177.78,
+          "median": 190.48,
+          "p90": 221.05,
+          "p90_p10_semitones": 3.77,
+          "frames": 32,
+          "contour_approx": [
+            [
+              0.12,
+              200.0
+            ],
+            [
+              0.14,
+              195.12
+            ],
+            [
+              0.16,
+              190.48
+            ],
+            [
+              0.18,
+              190.48
+            ],
+            [
+              0.2,
+              195.12
+            ],
+            [
+              0.22,
+              195.12
+            ],
+            [
+              0.24,
+              195.12
+            ],
+            [
+              0.26,
+              190.48
+            ],
+            [
+              0.28,
+              186.05
+            ],
+            [
+              0.3,
+              181.82
+            ],
+            [
+              0.62,
+              177.78
+            ],
+            [
+              0.64,
+              181.82
+            ],
+            [
+              0.66,
+              190.48
+            ],
+            [
+              0.68,
+              195.12
+            ],
+            [
+              0.7,
+              195.12
+            ],
+            [
+              0.72,
+              190.48
+            ],
+            [
+              0.74,
+              190.48
+            ],
+            [
+              0.76,
+              190.48
+            ],
+            [
+              0.78,
+              186.05
+            ],
+            [
+              0.8,
+              177.78
+            ],
+            [
+              0.86,
+              177.78
+            ],
+            [
+              0.88,
+              173.91
+            ],
+            [
+              0.9,
+              170.21
+            ],
+            [
+              1.04,
+              186.05
+            ],
+            [
+              1.06,
+              186.05
+            ],
+            [
+              1.08,
+              190.48
+            ],
+            [
+              1.1,
+              200.0
+            ],
+            [
+              1.12,
+              210.53
+            ],
+            [
+              1.14,
+              222.22
+            ],
+            [
+              1.16,
+              242.42
+            ],
+            [
+              1.18,
+              266.67
+            ],
+            [
+              1.2,
+              307.69
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.6956521739130435,
+        "approx_words_per_second": 2.459
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "want",
+            "another",
+            "hint"
+          ],
+          "asr_tokens": [
+            "want",
+            "another",
+            "hint"
+          ],
+          "differences": [],
+          "transcript": "Want another hint?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 2.0,
+              "avg_logprob": -0.38217490911483765,
+              "no_speech_prob": 0.0033338977955281734
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 1,
+          "similarity": 0.6667,
+          "word_error_rate": 0.3333,
+          "expected_tokens": [
+            "want",
+            "another",
+            "hint"
+          ],
+          "asr_tokens": [
+            "one",
+            "another",
+            "hint"
+          ],
+          "differences": [
+            {
+              "kind": "substitute",
+              "expected": "want",
+              "asr": "one",
+              "pos": 0
+            }
+          ],
+          "transcript": "one another hint",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.45,
+              "start": 0.09,
+              "word": "one"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.96,
+              "start": 0.6,
+              "word": "another"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.41,
+              "start": 0.96,
+              "word": "hint"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    },
+    {
+      "filename": "messages-3_045__02-single-retake-focused-45-a.wav",
+      "text": "Want to know how everything in a computer is kept in sync?",
+      "qa_expected_text": null,
+      "qa_binary_codes": [],
+      "speaker": "Narrator",
+      "voice": "Erinome",
+      "batch": "messages-3",
+      "route_ids": [
+        "messages-3_045"
+      ],
+      "flags": [
+        {
+          "level": "uncertain",
+          "reason": "asr_disagreement",
+          "detail": "At least one recognizer matches exact text"
+        }
+      ],
+      "sha256": "17bbac287e1a7f0ecd134f791a7c1c82efe11008f786780d5afd67da394d2c5f",
+      "bytes": 161804,
+      "metrics": {
+        "duration_seconds": 3.37,
+        "active_span_seconds": 2.86,
+        "active_seconds": 2.58,
+        "lead_seconds": 0.1,
+        "tail_seconds": 0.41,
+        "longest_interior_silence_seconds": 0.08,
+        "interior_silences": [
+          {
+            "start": 2.32,
+            "duration": 0.08
+          },
+          {
+            "start": 0.78,
+            "duration": 0.06
+          },
+          {
+            "start": 1.46,
+            "duration": 0.04
+          },
+          {
+            "start": 2.86,
+            "duration": 0.04
+          },
+          {
+            "start": 1.12,
+            "duration": 0.02
+          },
+          {
+            "start": 1.16,
+            "duration": 0.02
+          },
+          {
+            "start": 2.2,
+            "duration": 0.02
+          }
+        ],
+        "peak_dbfs": -6.9149,
+        "rms_dbfs": -25.8306,
+        "speech_span_rms_dbfs": -25.118,
+        "activity_threshold_dbfs": -46.8217,
+        "clipped_samples": 0,
+        "clipped_fraction": 0.0,
+        "longest_clip_run": 0,
+        "pitch_hz": {
+          "p10": 152.71,
+          "median": 190.48,
+          "p90": 242.42,
+          "p90_p10_semitones": 8.0,
+          "frames": 59,
+          "contour_approx": [
+            [
+              0.14,
+              160.0
+            ],
+            [
+              0.16,
+              153.85
+            ],
+            [
+              0.18,
+              163.27
+            ],
+            [
+              0.2,
+              166.67
+            ],
+            [
+              0.22,
+              163.27
+            ],
+            [
+              0.24,
+              160.0
+            ],
+            [
+              0.28,
+              153.85
+            ],
+            [
+              0.3,
+              156.86
+            ],
+            [
+              0.32,
+              160.0
+            ],
+            [
+              0.34,
+              170.21
+            ],
+            [
+              0.36,
+              186.05
+            ],
+            [
+              0.38,
+              190.48
+            ],
+            [
+              0.4,
+              195.12
+            ],
+            [
+              0.42,
+              200.0
+            ],
+            [
+              0.44,
+              210.53
+            ],
+            [
+              0.46,
+              228.57
+            ],
+            [
+              0.48,
+              235.29
+            ],
+            [
+              0.5,
+              242.42
+            ],
+            [
+              0.52,
+              242.42
+            ],
+            [
+              0.54,
+              242.42
+            ],
+            [
+              0.56,
+              235.29
+            ],
+            [
+              0.58,
+              235.29
+            ],
+            [
+              0.62,
+              115.94
+            ],
+            [
+              0.64,
+              235.29
+            ],
+            [
+              0.66,
+              242.42
+            ],
+            [
+              0.68,
+              242.42
+            ],
+            [
+              0.7,
+              242.42
+            ],
+            [
+              1.02,
+              186.05
+            ],
+            [
+              1.04,
+              186.05
+            ],
+            [
+              1.06,
+              190.48
+            ],
+            [
+              1.08,
+              190.48
+            ],
+            [
+              1.2,
+              228.57
+            ],
+            [
+              1.22,
+              222.22
+            ],
+            [
+              1.24,
+              222.22
+            ],
+            [
+              1.26,
+              222.22
+            ],
+            [
+              1.28,
+              222.22
+            ],
+            [
+              1.3,
+              222.22
+            ],
+            [
+              1.32,
+              222.22
+            ],
+            [
+              1.34,
+              216.22
+            ],
+            [
+              1.36,
+              210.53
+            ],
+            [
+              1.38,
+              205.13
+            ],
+            [
+              1.4,
+              200.0
+            ],
+            [
+              1.42,
+              190.48
+            ],
+            [
+              1.56,
+              166.67
+            ],
+            [
+              1.58,
+              156.86
+            ],
+            [
+              1.82,
+              121.21
+            ],
+            [
+              1.9,
+              160.0
+            ],
+            [
+              1.92,
+              170.21
+            ],
+            [
+              1.94,
+              177.78
+            ],
+            [
+              1.96,
+              181.82
+            ],
+            [
+              2.46,
+              156.86
+            ],
+            [
+              2.48,
+              153.85
+            ],
+            [
+              2.5,
+              148.15
+            ],
+            [
+              2.7,
+              131.15
+            ],
+            [
+              2.72,
+              137.93
+            ],
+            [
+              2.74,
+              145.45
+            ],
+            [
+              2.76,
+              163.27
+            ],
+            [
+              2.78,
+              190.48
+            ],
+            [
+              2.82,
+              266.67
+            ]
+          ]
+        },
+        "voiced_frame_fraction": 0.4573643410852713,
+        "approx_words_per_second": 4.196
+      },
+      "context_review_markers": [],
+      "asr": {
+        "base.en": {
+          "match": true,
+          "edits": 0,
+          "similarity": 1.0,
+          "word_error_rate": 0.0,
+          "expected_tokens": [
+            "want",
+            "to",
+            "know",
+            "how",
+            "everything",
+            "in",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "asr_tokens": [
+            "want",
+            "to",
+            "know",
+            "how",
+            "everything",
+            "in",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "differences": [],
+          "transcript": "Want to know how everything in a computer is kept in sync?",
+          "segments": [
+            {
+              "start": 0.0,
+              "end": 3.2800000000000002,
+              "avg_logprob": -0.27161152102053165,
+              "no_speech_prob": 0.0035981268156319857
+            }
+          ]
+        },
+        "vosk-en-us": {
+          "match": false,
+          "edits": 2,
+          "similarity": 0.8333,
+          "word_error_rate": 0.1667,
+          "expected_tokens": [
+            "want",
+            "to",
+            "know",
+            "how",
+            "everything",
+            "in",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "asr_tokens": [
+            "wanna",
+            "know",
+            "how",
+            "everything",
+            "in",
+            "a",
+            "computer",
+            "is",
+            "kept",
+            "in",
+            "sync"
+          ],
+          "differences": [
+            {
+              "kind": "delete",
+              "expected": "want",
+              "asr": null,
+              "pos": 0
+            },
+            {
+              "kind": "substitute",
+              "expected": "to",
+              "asr": "wanna",
+              "pos": 1
+            }
+          ],
+          "transcript": "wanna know how everything in a computer is kept in sync",
+          "segments": [
+            {
+              "conf": 1.0,
+              "end": 0.45,
+              "start": 0.09,
+              "word": "wanna"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.6,
+              "start": 0.45,
+              "word": "know"
+            },
+            {
+              "conf": 1.0,
+              "end": 0.81,
+              "start": 0.6,
+              "word": "how"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.35,
+              "start": 0.84,
+              "word": "everything"
+            },
+            {
+              "conf": 0.760441,
+              "end": 1.44,
+              "start": 1.35,
+              "word": "in"
+            },
+            {
+              "conf": 1.0,
+              "end": 1.47,
+              "start": 1.44,
+              "word": "a"
+            },
+            {
+              "conf": 1.0,
+              "end": 2.07,
+              "start": 1.47,
+              "word": "computer"
+            },
+            {
+              "conf": 0.8731,
+              "end": 2.19,
+              "start": 2.07,
+              "word": "is"
+            },
+            {
+              "conf": 0.701774,
+              "end": 2.46,
+              "start": 2.19,
+              "word": "kept"
+            },
+            {
+              "conf": 0.701774,
+              "end": 2.55,
+              "start": 2.46,
+              "word": "in"
+            },
+            {
+              "conf": 0.701774,
+              "end": 3.0,
+              "start": 2.55,
+              "word": "sync"
+            }
+          ]
+        }
+      },
+      "status": "uncertain"
+    }
+  ],
+  "actual_count": 6,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "voice_baselines": {},
+  "summary": {
+    "uncertain": 4,
+    "screened": 1,
+    "candidate": 1
+  },
+  "archive_structurally_valid": true,
+  "retake_candidates": [
+    "messages-5_017__01-single-retake-focused-45-a.wav"
+  ],
+  "uncertain": [
+    "messages-4_028__01-single-retake-focused-45-a.wav",
+    "messages-5_007__02-single-retake-focused-45-a.wav",
+    "messages-3_037__01-single-retake-focused-45-a.wav",
+    "messages-3_045__02-single-retake-focused-45-a.wav"
+  ]
+}
