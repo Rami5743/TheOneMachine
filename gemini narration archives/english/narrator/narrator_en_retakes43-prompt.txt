@@ -1,0 +1,9 @@
+Generate 2 actual whole-sentence WAV files using Gemini TTS only, Erinome en-US, mono PCM16 24 kHz, exact named flat narrator_en_retakes43.zip in existing private narrator_en folder. Exact synthesis script is the only text spoken, directions not spoken. Verify count, link and SHA-256; preserve permissions and existing files.
+
+messages-3_037__01-single-retake-focused-43-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US, normal pace, not whispered or theatrical. Want /wɑnt/ with audible N and final T, not one. Small natural boundary before another, natural question.
+Exact synthesis script: Want, another hint?
+
+messages-3_045__02-single-retake-focused-43-a.wav (Erinome)
+Unspoken direction: Natural ordinary fully voiced Erinome EN-US, normal pace, not whispered or theatrical. Want then to separately and naturally with final T of want audible; no wanna reduction. Normal conversational question with gentle rise.
+Exact synthesis script: Want, to know how everything in a computer is kept in sync?

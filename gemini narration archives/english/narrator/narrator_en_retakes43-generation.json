@@ -1,0 +1,54 @@
+[
+  {
+    "id": "messages-3_037__01-single-retake-focused-43-a",
+    "wav": "messages-3_037__01-single.wav",
+    "filename": "messages-3_037__01-single-retake-focused-43-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Want another hint?",
+    "source_text": "Want another hint?",
+    "spoken_text": "Want another hint?",
+    "group": "messages-3",
+    "batch": "messages-3",
+    "route_id": "messages-3_037",
+    "route_ids": [
+      "messages-3_037"
+    ],
+    "whole_utterance": "Want another hint?",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": null,
+    "sentence_after": null,
+    "direction": "Natural ordinary fully voiced Erinome EN-US, normal pace, not whispered or theatrical. Want /wɑnt/ with audible N and final T, not one. Small natural boundary before another, natural question.",
+    "sentence_direction": "A genuine question or learner prompt; natural modest question inflection, no forced dramatic rise. Short line: normal brisk pace, no theatrical stretch or heightened pitch.",
+    "original_filename": "messages-3_037__01-single.wav",
+    "synthesis_text": "Want, another hint?",
+    "retake_reason": "Both ASRs found reduced or missing onset words; record whole sentence with clear word boundary."
+  },
+  {
+    "id": "messages-3_045__02-single-retake-focused-43-a",
+    "wav": "messages-3_045__02-single.wav",
+    "filename": "messages-3_045__02-single-retake-focused-43-a.wav",
+    "speaker": "Narrator",
+    "voice": "Erinome",
+    "text": "Want to know how everything in a computer is kept in sync?",
+    "source_text": "Want to know how everything in a computer is kept in sync?",
+    "spoken_text": "Want to know how everything in a computer is kept in sync?",
+    "group": "messages-3",
+    "batch": "messages-3",
+    "route_id": "messages-3_045",
+    "route_ids": [
+      "messages-3_045"
+    ],
+    "whole_utterance": "John didn't tell you the whole truth. Want to know how everything in a computer is kept in sync? Click here.",
+    "preceding_context": null,
+    "following_context": null,
+    "sentence_before": "John didn't tell you the whole truth.",
+    "sentence_after": "Click here.",
+    "direction": "Natural ordinary fully voiced Erinome EN-US, normal pace, not whispered or theatrical. Want then to separately and naturally with final T of want audible; no wanna reduction. Normal conversational question with gentle rise.",
+    "sentence_direction": "A genuine question or learner prompt; natural modest question inflection, no forced dramatic rise.",
+    "original_filename": "messages-3_045__02-single.wav",
+    "synthesis_text": "Want, to know how everything in a computer is kept in sync?",
+    "retake_reason": "Both ASRs found reduced or missing onset words; record whole sentence with clear word boundary."
+  }
+]
