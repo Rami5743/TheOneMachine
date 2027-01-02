@@ -1,0 +1,23 @@
+{
+  "he-male": {
+    "key": "אתה צריך לבנות את הכרטיס בתוך המסגרת. אל תשכח לחבר את הכניסות והיציאה של Not לרכיבים שאתה שם בפנים.",
+    "file": "344181f2e36c0e3c.mp3",
+    "voice": "Erinome",
+    "wav_sha256": "4130a8cd58f8f21c32d128ab7bff53607d16f423617e4800036cff27d652689d",
+    "mp3_sha256": "344181f2e36c0e3c3fe04d17e099c97eacc6c10cc84e58baea79f59e03b5ee39"
+  },
+  "he-female": {
+    "key": "את צריכה לבנות את הכרטיס בתוך המסגרת. אל תשכחי לחבר את הכניסות והיציאה של Not לרכיבים שאת שמה בפנים.",
+    "file": "400f35283c5f2c06.mp3",
+    "voice": "Erinome",
+    "wav_sha256": "bf81689692bfccd688b944da73ce5b2060021f754bbea99efac404409cb3205f",
+    "mp3_sha256": "400f35283c5f2c0694bfc47537ee1b8e874d0761d3d5198e181cd23902d23268"
+  },
+  "en": {
+    "key": "You need to build the card inside the frame. Don't forget to connect the inputs and output of Not to the parts you put inside.",
+    "file": "d1df4fb27b55ae06.mp3",
+    "voice": "Erinome",
+    "wav_sha256": "d7ac4114f2cd68206f76d8b58f0111535a8cf64d7c11764cd263e01d232565d0",
+    "mp3_sha256": "d1df4fb27b55ae06519eafc40b9d5d68caed645f04670e8b94d91319088d1358"
+  }
+}

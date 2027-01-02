@@ -2546,7 +2546,7 @@
     ".bit-card", ".panel-object-popover", ".note-task-message", ".words-bytes-body",
     ".workspace-why-note:not(.workspace-why-note-collapsed) .why-note-body",
     ".workspace-task-hint:not(.workspace-task-hint-collapsed)",
-    ".workspace-task-intro-card--requirements",
+    ".workspace-task-intro-card",
     ".workspace-build-help-prompt",
     'html[lang|="en"] .bin-solution-caption', 'html[lang|="en"] .prog-task-text', 'html[lang|="en"] .prog-intro-text'
   ].join(",");

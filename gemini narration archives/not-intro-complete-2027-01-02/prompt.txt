@@ -1,0 +1,5 @@
+Gemini TTS voice: Erinome, he-IL and en-US; ordinary natural and neutral explanatory speech, no theatrical emphasis or whispering, exact wording, no extra speech, no music or effects. Read each complete paragraph as one continuous take, clear consonants, natural punctuation and correct gender. NOT is the name of the logical gate, pronounced 'not' as one word. WAV mono PCM16 24 kHz.
+
+not-intro-he-male.wav: אַתָּה צָרִיךְ לִבְנוֹת אֶת הַכַּרְטִיס בְּתוֹךְ הַמִּסְגֶּרֶת. אַל תִּשְׁכַּח לְחַבֵּר אֶת הַכְּנִיסוֹת וְהַיְצִיאָה שֶׁל Not לָרְכִיבִים שֶׁאַתָּה שָׂם בִּפְנִים.
+not-intro-he-female.wav: אַתְּ צְרִיכָה לִבְנוֹת אֶת הַכַּרְטִיס בְּתוֹךְ הַמִּסְגֶּרֶת. אַל תִּשְׁכְּחִי לְחַבֵּר אֶת הַכְּנִיסוֹת וְהַיְצִיאָה שֶׁל Not לָרְכִיבִים שֶׁאַתְּ שָׂמָה בִּפְנִים.
+not-intro-en.wav: You need to build the card inside the frame. Don't forget to connect the inputs and output of Not to the parts you put inside.
