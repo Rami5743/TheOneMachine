@@ -16447,10 +16447,11 @@
       box.y >= frame.y + gap - epsilon && box.y + box.height <= bottom - gap + epsilon;
   }
 
-  function relocatePinLabel(frame, box, x, y, obstacles, boardBounds) {
-    const gap = 5, max = 112, region = labelRegion(frame, x, y);
+  function relocatePinLabel(frame, box, x, y, obstacles, boardBounds, title = false) {
+    const gap = 5, max = title ? frame.width / 2 + box.width / 2 : 112, region = labelRegion(frame, x, y);
     const insideBoard = b => !boardBounds || (b.x >= boardBounds.x + 2 && b.y >= boardBounds.y + 2);
     const valid = b => labelInRegion(frame, b, region) && insideBoard(b) &&
+      (!title || (b.x + b.width / 2 >= frame.x && b.x + b.width / 2 <= frame.x + frame.width)) &&
       !obstacles.some(a => pinLabelRectOverlaps(b, a, gap));
     if (valid(box)) return { dx: 0, dy: 0 };
     // Candidate offsets put the text box just outside each neighboring object's
@@ -16470,7 +16471,7 @@
     }
     let best = null;
     for (const dx of xs) for (const dy of ys) {
-      const score = Math.hypot(dx, dy) + 0.08 * Math.abs(dx);
+      const score = Math.hypot(dx, dy) + (title ? 2 * Math.abs(dy) : 0.08 * Math.abs(dx));
       if (best && score >= best.score - 1e-6) continue;
       if (valid(pinLabelRectShift(box, dx, dy))) best = { dx, dy, score };
     }
@@ -16540,27 +16541,55 @@
             }
           }
         }
+        // The splitters have large transparent drag-hit rectangles. Only their
+        // visible spine and branches count as obstacles, not the empty spaces.
+        if (component.classList.contains("component-splitter")) {
+          const shapes = component.querySelectorAll(".splitter-bar, .splitter-cable");
+          if (shapes.length) {
+            for (const shape of shapes) {
+              const pad = shape.tagName.toLowerCase() === "line" ? 2.5 : 0;
+              componentBoxes.push(pinLabelBoxInShell(shape, shell, null, pad));
+            }
+            continue;
+          }
+        }
         componentBoxes.push(pinLabelBoxInShell(component, shell));
       }
-      const fixedBoxes = componentBoxes.filter(Boolean);
-      for (const el of shell.querySelectorAll(".workspace-task-shell-title, .splitter-width-label, .workspace-task-shell-pin, .workspace-task-shell-bus")) {
-        const pad = el.tagName.toLowerCase() === "line" ? (Number.parseFloat(getComputedStyle(el).strokeWidth) || 0) / 2 : 0;
+      const components = componentBoxes.filter(Boolean);
+      const pinBoxes = [];
+      for (const el of shell.querySelectorAll(".workspace-task-shell-pin, .workspace-task-shell-bus")) {
+        const pad = (Number.parseFloat(getComputedStyle(el).strokeWidth) || 0) / 2;
         const b = pinLabelBoxInShell(el, shell, null, pad);
-        if (b) fixedBoxes.push(b);
+        if (b) pinBoxes.push(b);
       }
+      // The title and the bit-width numbers are captions too. In a few large
+      // walkthroughs a component protrudes above/beside the frame and obscures
+      // them. Apply the same collision check without disturbing clear captions.
+      const otherCaptions = Array.from(shell.querySelectorAll(".workspace-task-shell-title, .splitter-width-label"));
+      const allCaptions = labels.concat(otherCaptions);
       const boardOrigin = pinLabelBoxInShell(svg, shell, { x: 0, y: 0, width: 0, height: 0 });
-      for (const label of labels) {
+      for (const label of allCaptions) {
         const x = Number(label.getAttribute("x"));
         const y = Number(label.getAttribute("y"));
         let box;
         try { box = label.getBBox(); } catch { continue; }
         if (!box.width || !box.height) continue;
-        const obstacles = fixedBoxes.concat(labels.filter(other => other !== label)
+        const obstacles = components.concat(pinBoxes, allCaptions.filter(other => other !== label)
           .map(other => pinLabelBoxInShell(other, shell)).filter(Boolean));
-        // Leave existing clear labels unchanged; avoid the nearby component
-        // by the shortest move while remaining on the same side of their pin.
-        if (!obstacles.some(b => pinLabelRectOverlaps(box, b, 2))) continue;
-        const { dx, dy } = relocatePinLabel(rect, box, x, y, obstacles, boardOrigin);
+        // For the title and width numbers, change only an actual component
+        // collision, not their intentional close placement beside a bus.
+        const triggers = labels.includes(label) ? obstacles : components;
+        if (!triggers.some(b => pinLabelRectOverlaps(box, b, 2))) continue;
+        const title = label.classList.contains("workspace-task-shell-title");
+        if (title) {
+          // A title moved around an oversized solution must also avoid its cables.
+          // Only consult them for a title we already need to relocate.
+          for (const wire of svg.querySelectorAll(".workspace-wire-layer .wire-line:not(.wire-line-draft)")) {
+            const b = pinLabelBoxInShell(wire, shell, null, 3);
+            if (b) obstacles.push(b);
+          }
+        }
+        const { dx, dy } = relocatePinLabel(rect, box, x, y, obstacles, boardOrigin, title);
         if (dx) label.setAttribute("x", x + dx);
         if (dy) label.setAttribute("y", y + dy);
       }
