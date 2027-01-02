@@ -2547,6 +2547,7 @@
     ".workspace-why-note:not(.workspace-why-note-collapsed) .why-note-body",
     ".workspace-task-hint:not(.workspace-task-hint-collapsed)",
     ".workspace-task-intro-card--requirements",
+    ".workspace-build-help-prompt",
     'html[lang|="en"] .bin-solution-caption', 'html[lang|="en"] .prog-task-text', 'html[lang|="en"] .prog-intro-text'
   ].join(",");
   const VOICE_SKIP = "button, .btn, input, textarea, select, nav, table, svg, a, script, style, .hint-list, [data-voice-skip]";
@@ -3133,6 +3134,7 @@
     const sameShape = clockComponentHtml
       && componentLayer.children.length === parts.length
       && parts.every((part, i) => componentLayer.children[i]?.dataset.componentId === part.id);
+    let componentShapeChanged = !sameShape;
     if (!sameShape) {
       componentLayer.innerHTML = parts.map((part) => part.html).join("");
     } else {
@@ -3147,9 +3149,13 @@
         const holder = document.createElementNS("http://www.w3.org/2000/svg", "g");
         holder.innerHTML = part.html;
         const fresh = holder.firstElementChild;
-        if (fresh) componentLayer.replaceChild(fresh, componentLayer.children[i]);
+        if (fresh) {
+          componentLayer.replaceChild(fresh, componentLayer.children[i]);
+          componentShapeChanged = true;
+        }
       });
     }
+    if (componentShapeChanged) fitEnglishFramePinLabels(componentLayer);
     clockComponentHtml = new Map(parts.map((part) => [part.id, part.html]));
     terminalLayer.innerHTML = renderTerminals();
     if (counter) counter.textContent = String(clockTick);
@@ -16289,6 +16295,9 @@
       const list = app.querySelector(".toolbox-list");
       if (list) list.scrollTop = prevToolboxScroll;
     }
+    // Translate and fit the frame labels before measuring the scrollable canvas.
+    // English names may be wider than the authored Hebrew captions.
+    fitEnglishFramePinLabels();
     // Size the canvas to its content so the board scrolls when a task is taller
     // than the viewport, then restore the previous scroll position.
     fitWorkspaceCanvas();
@@ -16386,6 +16395,50 @@
         activeRow.scrollIntoView({ block: "nearest", inline: "nearest" });
       }
     });
+  }
+
+  // SVG text is positioned by its anchor, not its visible extent. Keep the
+  // authored anchor and only move a caption if the translated glyph bounds
+  // approach the frame. The labels, lines and rect share the same local SVG
+  // coordinates, including the translated flip-flop component group.
+  function framePinLabelOffset(frame, box, x, y) {
+    const gap = 8; // Includes the outline and the text's painted stroke.
+    const right = frame.x + frame.width;
+    const bottom = frame.y + frame.height;
+    if (y <= frame.y) return { dx: 0, dy: Math.min(0, frame.y - gap - (box.y + box.height)) };
+    if (y >= bottom) return { dx: 0, dy: Math.max(0, bottom + gap - box.y) };
+    if (x < frame.x) return { dx: Math.min(0, frame.x - gap - (box.x + box.width)), dy: 0 };
+    if (x > right) return { dx: Math.max(0, right + gap - box.x), dy: 0 };
+    // An inward-facing lower input is deliberately captioned inside the frame.
+    // Preserve that placement, just keep its baseline clear of the lower edge.
+    if (y > frame.y + frame.height / 2 && box.y + box.height > bottom - gap) {
+      return { dx: 0, dy: bottom - gap - (box.y + box.height) };
+    }
+    return { dx: 0, dy: 0 };
+  }
+
+  function fitEnglishFramePinLabels(root = app) {
+    if (!window.I18N || !window.I18N.isEn()) return;
+    for (const shell of root.querySelectorAll(".workspace-task-shell")) {
+      const frame = shell.querySelector(".workspace-task-shell-frame");
+      if (!frame) continue;
+      // The normal translation observer runs asynchronously after the render.
+      // Fit against the actual English text, not the previous Hebrew widths.
+      translateTree(shell);
+      let rect;
+      try { rect = frame.getBBox(); } catch { continue; }
+      for (const label of shell.querySelectorAll(".workspace-task-shell-pin-label")) {
+        const x = Number(label.getAttribute("x"));
+        const y = Number(label.getAttribute("y"));
+        if (!Number.isFinite(x) || !Number.isFinite(y)) continue;
+        let box;
+        try { box = label.getBBox(); } catch { continue; }
+        if (!box.width || !box.height) continue;
+        const { dx, dy } = framePinLabelOffset(rect, box, x, y);
+        if (dx) label.setAttribute("x", x + dx);
+        if (dy) label.setAttribute("y", y + dy);
+      }
+    }
   }
 
   // Grow the board canvas to fit any content below the visible fold so the
