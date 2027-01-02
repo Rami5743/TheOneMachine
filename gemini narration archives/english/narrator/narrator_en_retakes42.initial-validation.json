@@ -1,0 +1,58 @@
+{
+  "archive": "narrator_en_retakes42.zip",
+  "sha256": "8c8ffe29ea64d48020cdb0023459d3ecd5c827fb6f23cee2845d6019fd3f1e5f",
+  "bytes": 734279,
+  "expected_count": 8,
+  "actual_count": 8,
+  "entries": [
+    {
+      "filename": "messages-1_046__01-single-retake-focused-42-a.wav",
+      "sha256": "96102da6871464d8ec94cb95b3f42788a6668c2c5a221db150caea6c4ba2ac9d",
+      "bytes": 98444,
+      "duration_seconds": 2.05
+    },
+    {
+      "filename": "messages-1_059__01-single-retake-focused-42-a.wav",
+      "sha256": "344fe24ba769d04cf0b0d8bb0e06beac9d3ddad416be7e7ac01e003d8bdd7041",
+      "bytes": 104684,
+      "duration_seconds": 2.18
+    },
+    {
+      "filename": "messages-2_053__01-single-retake-focused-42-a.wav",
+      "sha256": "6fcda28ddb60207eafb9f0a5ce3f965e199c1fdcc216eb1cd64686a14b8ad6ba",
+      "bytes": 69164,
+      "duration_seconds": 1.44
+    },
+    {
+      "filename": "messages-2_008__01-single-retake-focused-42-a.wav",
+      "sha256": "1bcec8ac0262dc14b7ab8198452f74e5e346d5df978e5b4c24032a3a58f4121b",
+      "bytes": 156524,
+      "duration_seconds": 3.26
+    },
+    {
+      "filename": "messages-1_040__01-single-retake-focused-42-a.wav",
+      "sha256": "501bffb8f8e90bb022f211f7d4101027d6e464f7a1ae2a5778d764fb47abb8c2",
+      "bytes": 136844,
+      "duration_seconds": 2.85
+    },
+    {
+      "filename": "messages-3_017__01-single-retake-focused-42-a.wav",
+      "sha256": "afc6a81a6bcf8d166b7e619b57e5ae084dfe17d58e1ba958e5caba87a31e92e2",
+      "bytes": 74444,
+      "duration_seconds": 1.55
+    },
+    {
+      "filename": "messages-3_022__01-single-retake-focused-42-a.wav",
+      "sha256": "4d01e0a256fda970141281816f54c6530f539b8fe8a2abb6dc2238a5e235f3ed",
+      "bytes": 164684,
+      "duration_seconds": 3.43
+    },
+    {
+      "filename": "messages-3_023__01-single-retake-focused-42-a.wav",
+      "sha256": "f498e5f08ac95061dc2c846c1e3eb9a85e70b112947079d0d1e8e18e417346bd",
+      "bytes": 111404,
+      "duration_seconds": 2.32
+    }
+  ],
+  "archive_structurally_valid": true
+}
