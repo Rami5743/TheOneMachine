@@ -15,12 +15,18 @@ concurrency:
 jobs:
   assemble:
     if: github.repository == 'Rami5743/TheOneMachine' && github.ref == 'refs/heads/claude/github-project-editing-bw3mcp'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 1
+      - name: Install FFmpeg if needed
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
       - name: Assemble and verify audio
         run: |
           ffmpeg -version
