@@ -1,0 +1,34 @@
+{
+  "archive": "narrator_en_retakes41.zip",
+  "sha256": "4b261df353e5218dcebe48879ad33cb0476267325ec3c805926732f6365b7f1a",
+  "bytes": 566808,
+  "expected_count": 4,
+  "actual_count": 4,
+  "entries": [
+    {
+      "filename": "messages-2_020__01-single-retake-focused-41-a.wav",
+      "sha256": "291612a8f3dba77c6b65de3d7d109db338ad0801ec1277819228f3a275196f01",
+      "bytes": 105644,
+      "duration_seconds": 2.2
+    },
+    {
+      "filename": "messages-2_041__04-single-retake-focused-41-a.wav",
+      "sha256": "07df6657dc957005ea4ebf592b182a6a3ac275f8a6cb7885eb0a368311acc5ce",
+      "bytes": 382124,
+      "duration_seconds": 7.96
+    },
+    {
+      "filename": "messages-2_053__01-single-retake-focused-41-a.wav",
+      "sha256": "85a2b184f0da0d7781bc453ae9e1b5772450d31fe9af0710cea88807a48350fb",
+      "bytes": 66764,
+      "duration_seconds": 1.39
+    },
+    {
+      "filename": "messages-2_054__01-single-retake-focused-41-a.wav",
+      "sha256": "3cee1f9586509baf941a4934e04d310bd02d29f5404639f0dd96f2eb9d1c5617",
+      "bytes": 120524,
+      "duration_seconds": 2.51
+    }
+  ],
+  "archive_structurally_valid": true
+}
